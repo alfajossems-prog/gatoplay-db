@@ -7,6 +7,44 @@
   },
   "items": [
     {
+      "id": "tmdb_431693",
+      "type": "movie",
+      "title": "Espías a escondidas",
+      "year": "2019",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Acción",
+        "Aventura",
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kKBHCrorQRfFMksOXLq38yyDIJK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uG1v9Hk1XKICd6IJChRR20mBh8i.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956677878",
+      "synopsis": "El espía más genial del mundo, Lance Sterling y Walterio Benítez son casi opuestos. Lance es cool, encantador y elegante. Walterio…no. Pero lo que a Walterio le falta de habilidades sociales, lo compensa con inteligencia e inventiva, es el genio científico que crea los artefactos que Lance usa en sus misiones. Pero cuando las cosas dan un giro inesperado, de pronto Walterio y Lance tienen que confiar uno en el otro de una forma completamente nueva. Y si esta pareja dispareja no aprende a trabajar en equipo, el mundo entero está en peligro.",
+      "servers": [
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/cTe5yFJb"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Z1pAoPkkrztqQ43"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-11-28T17:25:38.275Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_23168",
       "type": "movie",
       "title": "Atracción peligrosa",
@@ -39,7 +77,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-11-28T16:56:57.204Z",
+      "updatedAt": "2026-11-28T17:25:38.275Z",
       "updatedBy": "GatoPlay"
     },
     {
