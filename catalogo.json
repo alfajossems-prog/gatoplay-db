@@ -134,22 +134,10 @@
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://voe.sx/e/egs2qmutsvti"
-        },
-        {
-          "name": "Pixeldrain",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://pixeldrain.com/u/WSrctpLg"
-        },
-        {
-          "name": "Streamtape",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://streamtape.com/e/VVzrPgxAVgTkWy"
+          "url": "#"
         }
       ],
-      "updatedAt": "2026-11-29T17:52:03.496Z",
+      "updatedAt": "2026-11-29T17:58:31.461Z",
       "updatedBy": "GatoPlay"
     },
     {
