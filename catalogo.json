@@ -7,6 +7,42 @@
   },
   "items": [
     {
+      "id": "tmdb_454639",
+      "type": "movie",
+      "title": "Amos del Universo",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Fantasía",
+        "Ciencia Ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bY9y1kR336h94xBiNvzkhG8FyP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5MUMB3aPEPEQPCIAaygXFUTWE9Y.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962486566",
+      "synopsis": "En las regiones más lejanas del espacio, el Reino de Eternia está amenazado por el villano Skeletor y sus traviesos ejércitos de oscuridad. Para salvar el reino de su padre y proteger las vidas de sus seres queridos, el joven príncipe Adam tiene que recuperar una espada mítica y convertirse en el legendario guerrero conocido como \"He-Man\".",
+      "servers": [
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/QvX9xkfY"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/e4A97L4L3jiYPVW"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-11-29T20:17:59.561Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_214756",
       "type": "movie",
       "title": "Ted 2",
