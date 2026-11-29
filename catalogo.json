@@ -173,10 +173,16 @@
           "name": "Pixeldrain",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://vkvideo.ru/video_ext.php?oid=-243806275&id=456239018&hd=2"
+          "url": "https://pixeldrain.com/u/q9rEKfA3"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/yPzPABMlrzSOlP"
         }
       ],
-      "updatedAt": "2026-11-29T03:19:48.088Z",
+      "updatedAt": "2026-11-29T03:24:06.398Z",
       "updatedBy": "GatoPlay"
     },
     {
