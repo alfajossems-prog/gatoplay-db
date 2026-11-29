@@ -176,12 +176,17 @@
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
-          "url": "#"
+          "url": "https://voe.sx/e/egs2qmutsvti"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/WSrctpLg"
         }
       ],
-      "updatedAt": "2026-11-29T18:02:45.340Z",
-      "updatedBy": "GatoPlay",
-      "hidden": true
+      "updatedAt": "2026-11-29T18:29:50.819Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_449443",
