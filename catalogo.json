@@ -129,22 +129,26 @@
       "synopsis": "Mientras planifica su próximo golpe, Doug MacRay, un atracador de bancos de Boston, tiene que esforzarse por controlar sus sentimientos por Claire, la directora de uno de los bancos que atracó. Al mismo tiempo, intenta esquivar al agente del FBI  que le sigue los pasos.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video_ext.php?oid=-243806275&id=456239018&hd=2"
+        },
+        {
           "name": "Pixeldrain",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://pixeldrain.com/u/WSrctpLg"
+          "url": "https://pixeldrain.com/u/q9rEKfA3"
         },
         {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://streamtape.com/e/VVzrPgxAVgTkWy"
+          "url": "https://streamtape.com/e/yPzPABMlrzSOlP"
         }
       ],
-      "updatedAt": "2026-11-28T22:17:43.490Z",
-      "updatedBy": "GatoPlay",
-      "subtitleOffset": -2,
-      "createdBy": "GatoPlay"
+      "updatedAt": "2026-11-29T03:21:55.495Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_449443",
