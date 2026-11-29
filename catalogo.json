@@ -34,10 +34,15 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/kw68eLqmPRUO74r"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video_ext.php?oid=-243806275&id=456239020&hd=2"
         }
       ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-11-29T00:29:45.732Z",
+      "updatedAt": "2026-11-29T05:24:02.743Z",
       "updatedBy": "GatoPlay"
     },
     {
