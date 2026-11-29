@@ -25,28 +25,20 @@
       "synopsis": "Se trata de una secuela de la exitosa comedia escrita y dirigida por el cómico Seth MacFarlane. Recién casados Ted y Tami-Lynn deciden tener un bebé. John se ofrece en donar su esperma para que su mejor amigo pueda cumplir su sueño de tener un hijo, pero inesperadamente reciben una carta legal que dice que el estado no le permite ser padre ya que no está demostrado que sea una persona. Todos juntos tendrán que unir fuerzas para luchar por sus derechos en un tribunal de justicia.",
       "servers": [
         {
-          "name": "VOE",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://voe.sx/e/egs2qmutsvti"
-        },
-        {
           "name": "Pixeldrain",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://pixeldrain.com/u/WSrctpLg"
+          "url": "https://pixeldrain.com/u/hkg769Zg"
         },
         {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://streamtape.com/e/VVzrPgxAVgTkWy"
+          "url": "https://streamtape.com/e/KwyKG1eKz4F003x"
         }
       ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-11-29T18:02:40.748Z",
-      "updatedBy": "GatoPlay",
-      "hidden": true
+      "updatedAt": "2026-11-29T20:12:29.305Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_1506401",
