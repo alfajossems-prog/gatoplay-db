@@ -7,6 +7,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1294189",
+      "type": "movie",
+      "title": "La mangosta",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2UkYw2GCXif38KoX3vDFNZnVlbi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962727524",
+      "synopsis": "Acusado de un delito que no cometió y sin nada que perder, un héroe de guerra llamado Ryan «Fang» Flanagan se enfrenta a las agresivas fuerzas del orden en una persecución en coche por todo el país, con la ayuda de sus compañeros de armas y de un público comprensivo que anima su huida.",
+      "servers": [
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/Je2GSHwA"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-11-30T12:24:16.888Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_324552",
       "type": "movie",
       "title": "John Wick 2: Un Nuevo Día para Matar",
