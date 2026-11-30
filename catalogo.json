@@ -7,6 +7,42 @@
   },
   "items": [
     {
+      "id": "tmdb_324552",
+      "type": "movie",
+      "title": "John Wick 2: Un Nuevo Día para Matar",
+      "year": "2017",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Suspenso",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/original/3jApZTvbOs7giIM01ddPpFWQagR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Aa9Lx6gotP0szl9tlt5SPCN08oF.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955475306",
+      "synopsis": "En esta secuela del éxito de 2014, el legendario asesino John Wick (Keanu Reeves) se ve obligado a salir del retiro por un ex-asociado que planea obtener el control de un misterioso grupo internacional de asesinos. Obligado a ayudarlo por un juramento de sangre, John emprende un viaje a Roma lleno de adrenalina estremecedora para pelear contra los asesinos más peligrosos del mundo.",
+      "servers": [
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/vZWG43aH"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/4DodQoJbaxfJAB"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-11-30T01:23:34.737Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_547016",
       "type": "movie",
       "title": "La vieja guardia",
