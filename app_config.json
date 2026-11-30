@@ -18,6 +18,7 @@
     "doodstream": true,
     "vimeos": true,
     "filemoon": true,
-    "vk_download": true
+    "vk_download": true,
+    "cast_enabled": false
   }
 }
