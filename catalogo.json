@@ -32,8 +32,9 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-11-30T00:26:44.132Z",
-      "updatedBy": "GatoPlay"
+      "updatedAt": "2026-11-30T00:27:24.192Z",
+      "updatedBy": "GatoPlay",
+      "hidden": true
     },
     {
       "id": "tmdb_454639",
