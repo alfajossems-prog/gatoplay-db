@@ -24,14 +24,18 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
       "backdrop": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "url": "https://streamtape.com/e/wr7xrjYaWvcJvMl",
+      "url": "https://voe.sx/e/v5c0cifrvxe0",
       "servers": [
+        {
+          "name": "VOE",
+          "url": "https://voe.sx/e/v5c0cifrvxe0"
+        },
         {
           "name": "Streamtape",
           "url": "https://streamtape.com/e/wr7xrjYaWvcJvMl"
         }
       ],
-      "updated_at": 1796166889
+      "updated_at": 1796166895
     },
     {
       "id": "tmdb_38",
