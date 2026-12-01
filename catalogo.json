@@ -58,6 +58,10 @@
       "synopsis": "Tras la devastación mundial causada por una pandemia, un hombre vive una existencia solitaria en un hangar de aviones en Colorado con su perro y un hosco pistolero con quien ha entablado amistad. Cuando escucha una misteriosa transmisión por radio mientras vuela su viejo Cessna, comienza una búsqueda para descubrir el origen del sonido.",
       "servers": [
         {
+          "name": "VOE",
+          "url": "https://voe.sx/e/ywayrchwwuye"
+        },
+        {
           "name": "Streamtape",
           "url": "https://streamtape.com/e/xmbdjkRPA2FkBVp"
         }
@@ -68,8 +72,8 @@
       "hidden": true,
       "tmdb_id": 1384216,
       "overview": "Tras la devastación mundial causada por una pandemia, un hombre vive una existencia solitaria en un hangar de aviones en Colorado con su perro y un hosco pistolero con quien ha entablado amistad. Cuando escucha una misteriosa transmisión por radio mientras vuela su viejo Cessna, comienza una búsqueda para descubrir el origen del sonido.",
-      "url": "https://streamtape.com/e/xmbdjkRPA2FkBVp",
-      "updated_at": 1796159831
+      "url": "https://voe.sx/e/ywayrchwwuye",
+      "updated_at": 1796159835
     },
     {
       "id": "tmdb_1294189",
