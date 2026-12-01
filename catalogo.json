@@ -8,6 +8,32 @@
   },
   "items": [
     {
+      "id": "tmdb_1458300",
+      "tmdb_id": 1458300,
+      "type": "movie",
+      "title": "The Mosquito Bowl: Un partido en plena guerra",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "overview": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+      "synopsis": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+      "rating": 7.5,
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "url": "https://streamtape.com/e/wr7xrjYaWvcJvMl",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "url": "https://streamtape.com/e/wr7xrjYaWvcJvMl"
+        }
+      ],
+      "updated_at": 1796166889
+    },
+    {
       "id": "tmdb_38",
       "type": "movie",
       "title": "Eterno resplandor de una mente sin recuerdos",
