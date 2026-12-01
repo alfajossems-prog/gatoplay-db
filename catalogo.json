@@ -750,10 +750,16 @@
       "synopsis": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo.",
       "servers": [
         {
-          "name": "Streamtape",
+          "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://streamtape.com/e/dP1PP9XqY8ikx0A"
+          "url": "https://voe.sx/e/uos4swaixiri"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/gBoae9Td"
         },
         {
           "name": "Mixdrop",
@@ -762,13 +768,13 @@
           "url": "https://mxdrop.sx/e/dkk0kvz1cl0og7"
         },
         {
-          "name": "VOE",
+          "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://pixeldrain.com/u/gBoae9Td"
+          "url": "https://streamtape.com/e/dP1PP9XqY8ikx0A"
         }
       ],
-      "updatedAt": "2026-11-30T02:47:00.033Z",
+      "updatedAt": "2026-12-01T03:23:34.797Z",
       "updatedBy": "GatoPlay"
     },
     {
