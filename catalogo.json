@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_38",
+      "type": "movie",
+      "title": "Eterno resplandor de una mente sin recuerdos",
+      "year": "2004",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Ciencia Ficción",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pQXtf7v3j7TQMIVTf4SqrWXPE1n.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/176476",
+      "synopsis": "Cuando descubre que su novia, Clementine, ha hecho que borren de su memoria todos los recuerdos de su tormentosa relación, Joel Barish se pone en contacto con el creador del proceso para que borre a Clementine de su memoria.",
+      "servers": [
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/V38pBM9C"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-01T05:32:12.243Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1384216",
       "type": "movie",
       "title": "La guerra de los últimos",
