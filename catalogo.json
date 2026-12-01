@@ -10,13 +10,17 @@
     "genres": [],
     "poster": "https://image.tmdb.org/t/p/w500/wT5SQXWGfgSiDwf9Y6vefBWSoqX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/original/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
-    "url": "https://streamtape.com/v/mlW21aw6GosbZM9/Vigilando_a_Jean_Seberg_%282019%29.mp4",
+    "url": "https://voe.sx/e/iljuwakdfod7",
     "servers": [
+      {
+        "name": "VOE",
+        "url": "https://voe.sx/e/iljuwakdfod7"
+      },
       {
         "name": "Streamtape",
         "url": "https://streamtape.com/v/mlW21aw6GosbZM9/Vigilando_a_Jean_Seberg_%282019%29.mp4"
       }
     ],
-    "updated_at": 1796157191
+    "updated_at": 1796157195
   }
 ]
