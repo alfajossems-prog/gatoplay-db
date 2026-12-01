@@ -3,28 +3,20 @@
     "id": "None",
     "tmdb_id": null,
     "type": "movie",
-    "title": "Eterno resplandor de una mente sin recuerdos",
-    "year": "2004",
-    "overview": "Cuando descubre que su novia, Clementine, ha hecho que borren de su memoria todos los recuerdos de su tormentosa relación, Joel Barish se pone en contacto con el creador del proceso para que borre a Clementine de su memoria.",
-    "rating": 8.091,
+    "title": "Vigilando a Jean Seberg",
+    "year": "2019",
+    "overview": "A un joven y ambicioso agente del FBI, Jack Solomon (Jack O’Connell), le encargan investigar a la estrella de cine francesa Jean Seberg, cuando la actriz se ve envuelta en el tumultuoso movimiento por los derechos civiles a finales de la década de 1960 en Los Ángeles. La relación de Seberg con el activista de los derechos civiles Hakim Jamal (Anthony Mackie) la convirtió en blanco de los despiadados intentos del FBI de interrumpir, desacreditar y exponer el movimiento del Black Power.",
+    "rating": 5.9,
     "genres": [],
-    "poster": "https://image.tmdb.org/t/p/w500/pQXtf7v3j7TQMIVTf4SqrWXPE1n.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
-    "url": "https://vkvideo.ru/video-243806275_456239039",
+    "poster": "https://image.tmdb.org/t/p/w500/wT5SQXWGfgSiDwf9Y6vefBWSoqX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
+    "url": "https://streamtape.com/v/mlW21aw6GosbZM9/Vigilando_a_Jean_Seberg_%282019%29.mp4",
     "servers": [
       {
-        "name": "VK Video",
-        "url": "https://vkvideo.ru/video-243806275_456239039"
-      },
-      {
-        "name": "VOE",
-        "url": "https://voe.sx/e/epnxrbathjsu"
-      },
-      {
         "name": "Streamtape",
-        "url": "https://streamtape.com/v/ZPZgrxm9mZtqzpz/tmdb_38.mp4"
+        "url": "https://streamtape.com/v/mlW21aw6GosbZM9/Vigilando_a_Jean_Seberg_%282019%29.mp4"
       }
     ],
-    "updated_at": 1796156498
+    "updated_at": 1796157191
   }
 ]
