@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1384216",
+      "type": "movie",
+      "title": "La guerra de los últimos",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Suspenso",
+        "Ciencia Ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/flipeYd0sa4y4kpIc7Pn59JeBIj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962708410",
+      "synopsis": "Tras la devastación mundial causada por una pandemia, un hombre vive una existencia solitaria en un hangar de aviones en Colorado con su perro y un hosco pistolero con quien ha entablado amistad. Cuando escucha una misteriosa transmisión por radio mientras vuela su viejo Cessna, comienza una búsqueda para descubrir el origen del sonido.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://m.vk.ru/video-243806275_456239036?list=3a83943af47c29273f"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-01T04:49:33.819Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1294189",
       "type": "movie",
       "title": "La mangosta",
