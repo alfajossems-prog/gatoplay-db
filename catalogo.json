@@ -3,20 +3,20 @@
     "id": "None",
     "tmdb_id": null,
     "type": "movie",
-    "title": "Vigilando a Jean Seberg (2019)",
-    "year": "",
-    "overview": "",
-    "rating": 0,
+    "title": "Eterno resplandor de una mente sin recuerdos",
+    "year": "2004",
+    "overview": "Cuando descubre que su novia, Clementine, ha hecho que borren de su memoria todos los recuerdos de su tormentosa relación, Joel Barish se pone en contacto con el creador del proceso para que borre a Clementine de su memoria.",
+    "rating": 8.091,
     "genres": [],
-    "poster": "",
-    "backdrop": "",
-    "url": "https://vkvideo.ru/video-243806275_456239038",
+    "poster": "https://image.tmdb.org/t/p/w500/pQXtf7v3j7TQMIVTf4SqrWXPE1n.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+    "url": "https://vkvideo.ru/video-243806275_456239039",
     "servers": [
       {
         "name": "VK Video",
-        "url": "https://vkvideo.ru/video-243806275_456239038"
+        "url": "https://vkvideo.ru/video-243806275_456239039"
       }
     ],
-    "updated_at": 1796100963
+    "updated_at": 1796101693
   }
 ]
