@@ -14,39 +14,45 @@
       "year": "2026",
       "quality": "1080p",
       "language": "LATINO",
-      "synopsis": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
       "rating": "7.5",
+      "featured": false,
       "genres": [
         "Bélica",
         "Drama"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962769013",
+      "synopsis": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
       "servers": [
         {
-          "name": "VOE",
-          "url": "https://voe.sx/e/v5c0cifrvxe0",
+          "name": "VK Video",
           "quality": "1080p",
-          "format": "MP4"
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239045"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/v5c0cifrvxe0"
         },
         {
           "name": "Streamtape",
-          "url": "https://streamtape.com/e/wr7xrjYaWvcJvMl",
           "quality": "1080p",
-          "format": "MP4"
+          "format": "MP4",
+          "url": "https://streamtape.com/e/wr7xrjYaWvcJvMl"
         },
         {
           "name": "Pixeldrain",
-          "url": "https://pixeldrain.com/u/Q23vHxmq",
           "quality": "1080p",
-          "format": "MP4"
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/Q23vHxmq"
         }
       ],
-      "featured": false,
       "createdBy": "GatoPlay",
-      "updatedBy": "GatoPlay",
-      "updatedAt": "2026-12-01T23:37:26.000Z",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962769997"
+      "updatedAt": "2026-12-01T23:54:32.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_38",
