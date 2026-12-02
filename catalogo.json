@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1280115",
+      "type": "movie",
+      "title": "El camino del pequeño guerrero",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.0",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/90ZboGgICWBdAojHVXyVuMypeko.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962768535",
+      "synopsis": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3AmkBm277atdzrL"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T00:52:19.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1458300",
       "type": "movie",
       "title": "The Mosquito Bowl: Un partido en plena guerra",
