@@ -27,6 +27,12 @@
       "synopsis": "John Grady Colle y su mejor amigo Lacey Rawlings abandonan Texas y cruzan la frontera en busca de aventuras. Ambos encuentran trabajo en un rancho, pero cuando Colle comienza un romance apasionado (y prohibido) con la bella hija del propietario del rancho, se desencadenará una serie de acontecimientos que cambiará para siempre la vida de todos.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/jjsyupinptyh"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T13:53:16.000Z",
+      "updatedAt": "2026-12-02T13:53:21.000Z",
       "updatedBy": "GatoPlay"
     },
     {
