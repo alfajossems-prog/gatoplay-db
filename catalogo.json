@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_21355",
+      "type": "movie",
+      "title": "Espíritu salvaje",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.7",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Western"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/y2fpcQOxtajgLgxVrV1PYOiPQXT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7U6WJ0qri2sACtcGa0wEpM9eAM1.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961682218",
+      "synopsis": "John Grady Colle y su mejor amigo Lacey Rawlings abandonan Texas y cruzan la frontera en busca de aventuras. Ambos encuentran trabajo en un rancho, pero cuando Colle comienza un romance apasionado (y prohibido) con la bella hija del propietario del rancho, se desencadenará una serie de acontecimientos que cambiará para siempre la vida de todos.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/r8YBQwbPzOTM0r"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T13:53:16.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1743695",
       "type": "movie",
       "title": "El Club del Pie Izquierdo",
