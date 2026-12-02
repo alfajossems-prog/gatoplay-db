@@ -25,6 +25,12 @@
       "synopsis": "El Club del Pie Izquierdo es una comedia dramática mexicana dirigida por Celso R. García y protagonizada por Adrián Uribe y María León. La historia sigue a un empleado aburrido que busca salir de su rutina diaria inscribiéndose en clases de baile, lo que transforma su vida por completo.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/h2mawd2r02eb"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T13:28:57.000Z",
+      "updatedAt": "2026-12-02T13:29:02.000Z",
       "updatedBy": "GatoPlay"
     },
     {
