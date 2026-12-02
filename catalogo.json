@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1743695",
+      "type": "movie",
+      "title": "El Club del Pie Izquierdo",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dcUSa8KQJvLjpdncudIIvmy6Sx8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6dDCdPSp7ULB1zYimKDE9D48795.jpg",
+      "subtitle": "",
+      "synopsis": "El Club del Pie Izquierdo es una comedia dramática mexicana dirigida por Celso R. García y protagonizada por Adrián Uribe y María León. La historia sigue a un empleado aburrido que busca salir de su rutina diaria inscribiéndose en clases de baile, lo que transforma su vida por completo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/De3yQQ0710Uko7Q"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T13:28:57.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1995",
       "type": "movie",
       "title": "Lara Croft: Tomb Raider",
