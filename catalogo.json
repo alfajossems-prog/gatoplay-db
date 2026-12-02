@@ -25,6 +25,12 @@
       "synopsis": "Cuando Lloyd, un chófer de una limousina, se enamora de una chica adinerada que desaparece dejando olvidado un maletín, él y su amigo Harry, un transportador de perros, emprenderán un viaje por todo el país para devolvérselo.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/h4iomofhfuyt"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T12:33:54.000Z",
+      "updatedAt": "2026-12-02T12:33:59.000Z",
       "updatedBy": "GatoPlay"
     },
     {
