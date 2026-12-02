@@ -25,6 +25,12 @@
       "synopsis": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/13un46tbcmb5"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T00:52:19.000Z",
+      "updatedAt": "2026-12-02T00:52:25.000Z",
       "updatedBy": "GatoPlay"
     },
     {
