@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_8467",
+      "type": "movie",
+      "title": "Una pareja de idiotas",
+      "year": "1994",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.7",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2cAKB58wkR0rSpJjYUGG1wqCkCh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8uBTDGRcNHhYChcoazP5rleRME7.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/27087",
+      "synopsis": "Cuando Lloyd, un chófer de una limousina, se enamora de una chica adinerada que desaparece dejando olvidado un maletín, él y su amigo Harry, un transportador de perros, emprenderán un viaje por todo el país para devolvérselo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/lrR0r28WbRH70px"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T12:33:54.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_9333",
       "type": "movie",
       "title": "El último hombre",
