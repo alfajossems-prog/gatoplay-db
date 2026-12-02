@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1290821",
+      "type": "movie",
+      "title": "El Guardián: Último refugio",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/buPFnHZ3xQy6vZEHxbHgL1Pc6CR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962165286",
+      "synopsis": "Un recluso en una remota isla escocesa rescata a una niña del mar, desencadenando una peligrosa secuencia de acontecimientos.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/elX0BdlWq7HYGGK"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T12:09:57.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1568060",
       "type": "movie",
       "title": "Perfectos mentirosos",
