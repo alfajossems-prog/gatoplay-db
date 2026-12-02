@@ -21,10 +21,16 @@
         "Comedia"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/mHW2L9jNxXj0maTu39VdbNQ4PJv.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962764273",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962763411",
       "synopsis": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz rivalidad y la transforma en algo inesperado.",
       "servers": [
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239050"
+        },
         {
           "name": "VOE",
           "quality": "1080p",
@@ -36,9 +42,16 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/vzeoxv0VGDS464J"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/B6vY8atm"
         }
       ],
-      "updatedAt": "2026-12-02T04:55:23.567Z",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T04:58:46.000Z",
       "updatedBy": "GatoPlay"
     },
     {
