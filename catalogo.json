@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1340206",
+      "type": "movie",
+      "title": "El afinador",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Romance",
+        "Música"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3B6mx5mhAPYvCHhyxYC83BlWGd0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962539526",
+      "synopsis": "Las meticulosas habilidades de un talentoso afinador de pianos le llevan a descubrir una inesperada aptitud para abrir cajas fuertes, lo que pone su vida patas arriba.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/eYaZ2PYVmYsY06Z"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T14:13:21.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_21355",
       "type": "movie",
       "title": "Espíritu salvaje",
