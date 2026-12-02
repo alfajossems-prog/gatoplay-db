@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1780407",
+      "type": "movie",
+      "title": "Snoopy presenta: 12 días de Snoopy",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.9",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bC0Rb0Mls2b493O3ic2IypUFo57.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962744536",
+      "synopsis": "Ansioso por salir de la lista negra de Santa, Snoopy se esfuerza por ser el beagle más amable del pueblo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/6mKW3Kp01xcvJj"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T14:53:06.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1616687",
       "type": "movie",
       "title": "No nos rendimos",
