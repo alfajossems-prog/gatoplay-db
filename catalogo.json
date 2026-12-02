@@ -26,6 +26,12 @@
       "synopsis": "Ansioso por salir de la lista negra de Santa, Snoopy se esfuerza por ser el beagle más amable del pueblo.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/vh3strhq6oi9"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T14:53:06.000Z",
+      "updatedAt": "2026-12-02T14:53:10.000Z",
       "updatedBy": "GatoPlay"
     },
     {
