@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_9333",
+      "type": "movie",
+      "title": "El último hombre",
+      "year": "1996",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lMzXEtP0kSwxeo3AfUfGkb2Ykia.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1lp39afLVrgLpMDCB2FT87Z3Scd.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952884316",
+      "synopsis": "John Smith es un pistolero sin moral que llega a un pueblo de Texas en la época de la prohibición. El pueblo vive en un ambiente sórdido en el que dos bandas rivales se apoderan del pueblo. Smith descubre entonces en él un peculiar sentido del honor.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Yw6QYOMlw7fvmaV"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T12:20:48.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1290821",
       "type": "movie",
       "title": "El Guardián: Último refugio",
