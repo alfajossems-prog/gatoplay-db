@@ -27,6 +27,12 @@
       "synopsis": "Las meticulosas habilidades de un talentoso afinador de pianos le llevan a descubrir una inesperada aptitud para abrir cajas fuertes, lo que pone su vida patas arriba.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239058"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -46,7 +52,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T14:16:19.000Z",
+      "updatedAt": "2026-12-02T14:21:34.000Z",
       "updatedBy": "GatoPlay"
     },
     {
