@@ -26,6 +26,12 @@
       "synopsis": "John Smith es un pistolero sin moral que llega a un pueblo de Texas en la época de la prohibición. El pueblo vive en un ambiente sórdido en el que dos bandas rivales se apoderan del pueblo. Smith descubre entonces en él un peculiar sentido del honor.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ycslgijhnsmw"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T12:20:48.000Z",
+      "updatedAt": "2026-12-02T12:20:55.000Z",
       "updatedBy": "GatoPlay"
     },
     {
