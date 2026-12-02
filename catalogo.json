@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1995",
+      "type": "movie",
+      "title": "Lara Croft: Tomb Raider",
+      "year": "2001",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.9",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gIv9ur6A76vOcAmC6fZ3MsoLji4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bL41GVWvp4YJDJ50PDcxaN4cds9.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/25475",
+      "synopsis": "La intrépida arqueóloga Lara Croft está en una carrera contra el tiempo para encontrar un antiguo artefacto con poderes cósmicos antes de que caiga en manos equivocadas. Con impresionantes acrobacias, emocionantes escenas de acción y un toque de misterio, Lara se embarca en una aventura global llena de peligros y revelaciones sobre su propio pasado.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/O4XG2mWX87CZqRx"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T12:45:48.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_8467",
       "type": "movie",
       "title": "Una pareja de idiotas",
