@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1480665",
+      "type": "movie",
+      "title": "Quasimodo, el alma de París",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "subtitle": "",
+      "synopsis": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Xrr241vzvAHDVex"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T04:14:54.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1571955",
       "type": "movie",
       "title": "Colisión",
