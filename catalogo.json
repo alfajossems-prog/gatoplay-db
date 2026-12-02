@@ -22,7 +22,7 @@
         "Suspense"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/u7V8S4zZTlgmvLzfDEM322YXAzg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962742747",
       "synopsis": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
       "servers": [
@@ -37,9 +37,16 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/7KQeWg8kmRiAdQK"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/EtibSvYw"
         }
       ],
-      "updatedAt": "2026-12-02T14:27:03.189Z",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-02T14:27:41.000Z",
       "updatedBy": "GatoPlay"
     },
     {
