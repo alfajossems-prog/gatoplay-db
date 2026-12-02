@@ -20,16 +20,10 @@
         "Drama"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fILFJb7okqkNdzAataH4CxywwZX.jpg",
       "subtitle": "",
       "synopsis": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
       "servers": [
-        {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239049"
-        },
         {
           "name": "VOE",
           "quality": "1080p",
@@ -41,17 +35,8 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/Xrr241vzvAHDVex"
-        },
-        {
-          "name": "Pixeldrain",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://pixeldrain.com/u/iMTPXfza"
         }
-      ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T04:21:26.000Z",
-      "updatedBy": "GatoPlay"
+      ]
     },
     {
       "id": "tmdb_1571955",
@@ -69,7 +54,7 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w1280/vQuBtjWEGLjQFzLotbzOsvFaAFN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962717597",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962719090",
       "synopsis": "En plena crisis económica, un grupo de atracadores asalta un banco de Madrid y desencadena una serie de acontecimientos imprevisibles. Lo que al principio parece un robo más se convierte en un juego de engaños, miedo y supervivencia, donde cada decisión cuenta, cada gesto esconde algo y todos buscan evitar algo más que ir la cárcel.",
       "servers": [
         {
@@ -91,7 +76,7 @@
           "url": "https://pixeldrain.com/u/iuJvz4Cs"
         }
       ],
-      "updatedAt": "2026-12-02T03:22:24.323Z",
+      "updatedAt": "2026-12-02T04:44:01.021Z",
       "updatedBy": "GatoPlay"
     },
     {
