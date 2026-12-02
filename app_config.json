@@ -20,5 +20,12 @@
     "filemoon": true,
     "vk_download": true,
     "cast_enabled": true
-  }
+  },
+  "disabled_genres": [
+    "Historia",
+    "Bélica",
+    "Western",
+    "Guerra y Política"
+  ],
+  "updated_at": "2026-12-02T17:06:51.213Z"
 }
