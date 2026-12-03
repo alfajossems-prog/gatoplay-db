@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_75",
+      "type": "movie",
+      "title": "¡Marcianos al ataque!",
+      "year": "1996",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Fantasía",
+        "Ciencia Ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/njdQeoZSv6OaiMTXepStJPYC2U6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ELsTifJ2lu4vsMhoHeZ5EnncHw.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/96698",
+      "synopsis": "Parodia de los filmes de ciencia ficción de los años 50. Unos platillos volantes procedentes de Marte sobrevuelan todas las capitales del mundo. La población, aterrada, espera conocer sus intenciones. Al presidente de los Estados Unidos, su asesor científico le asegura que serán absolutamente pacíficas. Sin embargo, sus asesores militares le aconsejan que aniquile a los marcianos antes de que sea demasiado tarde.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/6ybtaimbxefm"
+        }
+      ],
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-03T02:26:21.571Z",
+      "updatedBy": "Mauricio"
+    },
+    {
       "id": "tmdb_501929",
       "type": "movie",
       "title": "La familia Mitchell vs. las máquinas",
@@ -34,7 +64,7 @@
         }
       ],
       "createdBy": "Mauricio",
-      "updatedAt": "2026-12-03T02:17:59.722Z",
+      "updatedAt": "2026-12-03T02:26:21.571Z",
       "updatedBy": "Mauricio"
     },
     {
