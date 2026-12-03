@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1363387",
+      "type": "movie",
+      "title": "Insaciable",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zMYFsfuHttGtHnXquWkIWI9Min8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7NUx7bQAD4lo9yMDbprvIblhWo2.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962433278",
+      "synopsis": "Cuando Hana, una estudiante de medicina de primer año, se obsesiona con perder peso tras reencontrarse con una amiga que luce una transformación dramática, se ve arrastrada a un perturbador mundo de obsesión por la imagen corporal. Motivada por su interés amoroso, la influencer de fitness Alanya, para unirse a un programa de transformación extrema, Hana comienza a tomar las pastillas de dieta que su amiga le dio.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/QyM64X9vK7H071V"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T23:56:16.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_69668",
       "type": "movie",
       "title": "Detras De Las Paredes",
