@@ -607,37 +607,20 @@
         "Acción",
         "Crimen"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/4yBM8DZmX5cGWAEIO6w9nCycJMe.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/pCfiDA3TuRuCuQE90Z9dJ7asMVi.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952884316",
+      "poster": "https://image.tmdb.org/t/p/w500/lMzXEtP0kSwxeo3AfUfGkb2Ykia.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1lp39afLVrgLpMDCB2FT87Z3Scd.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952780444",
       "synopsis": "John Smith es un pistolero sin moral que llega a un pueblo de Texas en la época de la prohibición. El pueblo vive en un ambiente sórdido en el que dos bandas rivales se apoderan del pueblo. Smith descubre entonces en él un peculiar sentido del honor.",
       "servers": [
-        {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239053"
-        },
-        {
-          "name": "VOE",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://voe.sx/e/ycslgijhnsmw"
-        },
-        {
-          "name": "Streamtape",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://streamtape.com/e/Yw6QYOMlw7fvmaV"
-        },
         {
           "name": "Pixeldrain",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://pixeldrain.com/u/27PkufqX"
+          "url": "https://pixeldrain.com/u/hvJsgshx"
         }
       ],
-      "updatedAt": "2026-12-02T17:30:15.323Z",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T06:35:26.000Z",
       "updatedBy": "GatoPlay"
     },
     {
