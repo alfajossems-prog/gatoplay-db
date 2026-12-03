@@ -25,6 +25,12 @@
       "synopsis": "Es la historia de un deportista que es un poco más tonto que la mayoría de la gente, pero sin embargo, tiene éxito en conseguir un trabajo en un local deportivo . Tener este trabajo es el comienzo de un montón de problemas graciosos que causa debido a su mudez.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239071"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -44,7 +50,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-03T20:34:38.000Z",
+      "updatedAt": "2026-12-03T20:37:54.000Z",
       "updatedBy": "GatoPlay"
     },
     {
