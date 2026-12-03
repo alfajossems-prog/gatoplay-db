@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_501929",
+      "type": "movie",
+      "title": "La familia Mitchell vs. las máquinas",
+      "year": "2021",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.8",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/u6xUFPssUcBuQfgJOsRNfzqRXkc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vsZLf5uog08pAnfsMuDWrsLWUUF.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957215197",
+      "synopsis": "El apocalipsis robot llegó y puso freno al viaje por carretera de los Mitchell, la familia más rara del mundo. Ahora depende de ellos salvar a la raza humana.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/6ybtaimbxefm"
+        }
+      ],
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-03T02:17:59.722Z",
+      "updatedBy": "Mauricio"
+    },
+    {
       "id": "tmdb_13189",
       "type": "movie",
       "title": "Un cuento de Navidad",
