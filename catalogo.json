@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_13189",
+      "type": "movie",
+      "title": "Un cuento de Navidad",
+      "year": "1984",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Fantasía",
+        "Película de TV",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uRTI1i5X7UfTjOu6hW4SWcwVas3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1WQ4bHXzS7DpGppkS2PcpFvpY7T.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951630214",
+      "synopsis": "Ebenezer Scrooge es un hombre mezquino y desalmado. El día de Navidad se presentan en su casa los fantasmas de las Navidades Pasadas, Presentes y Futuras, que lo obligan a contemplar no sólo los errores que ha cometido, sino las consecuencias que su conducta tendrá en el futuro. Esa visión cambia el corazón del viejo Scrooge que intentará reparar todo el mal que ha hecho antes de que sea demasiado tarde. Adaptación televisiva del famoso relato del escritor inglés Charles Dickens.",
+      "servers": [
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/9tbn8rdnpp0q"
+        }
+      ],
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-03T02:10:47.429Z",
+      "updatedBy": "Mauricio"
+    },
+    {
       "id": "tmdb_1038392",
       "type": "movie",
       "title": "El Conjuro 4: Últimos ritos",
