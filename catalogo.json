@@ -27,6 +27,12 @@
       "synopsis": "Will Atenton, un editor de gran éxito, abandona su trabajo, un puesto con mucho poder en Manhattan, para irse a vivir con su mujer, Libby, y sus dos hijas a un pintoresco pueblo de Nueva Inglaterra. Pero cuando se empiezan a acostumbrar a su nueva vida, descubren que su perfecta casa ha sido el escenario del asesinato de una madre y sus hijos. Y todo el pueblo piensa que el crimen fue cometido por el marido, el único superviviente. Cuando Will comienza a investigar, no está seguro de si está empezando a ver fantasmas o es que la trágica historia le resulta demasiado cercana. Las únicas pistas provienen de Ann Patterson, una misteriosa vecina que conocía a los desaparecidos. Mientras Will y Ann van encajando las piezas del inquietante puzzle, tienen que descubrir quién asesinó a la familia antes de que vuelva a matar.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/lv940c1obax4"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-03T23:47:31.000Z",
+      "updatedAt": "2026-12-03T23:47:34.000Z",
       "updatedBy": "GatoPlay"
     },
     {
