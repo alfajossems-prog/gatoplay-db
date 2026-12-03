@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_1185806",
+      "type": "movie",
+      "title": "Paw Patrol: La dino película",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.2",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Familia",
+        "Fantasía",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fcBc0yfACuTU9oX9cm54IrFJzEW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dY4LyVSvjk9dN20YsxuouaMIMox.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962595049",
+      "synopsis": "Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/4W1K4gG1XvfKj72"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T23:05:48.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_6479",
       "type": "movie",
       "title": "Soy Leyenda",
