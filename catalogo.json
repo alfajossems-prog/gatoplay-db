@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_45189",
+      "type": "movie",
+      "title": "Sube y Baja",
+      "year": "1956",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7UH0vBGvFjFdm6SvsC7mHcDnYRg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uzIrfJUvMKFerp1s6SBzTXflWjf.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953282047",
+      "synopsis": "Es la historia de un deportista que es un poco más tonto que la mayoría de la gente, pero sin embargo, tiene éxito en conseguir un trabajo en un local deportivo . Tener este trabajo es el comienzo de un montón de problemas graciosos que causa debido a su mudez.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/rJDdW7lmdycbDzp"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T20:33:02.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1969",
       "type": "movie",
       "title": "Bandidas",
