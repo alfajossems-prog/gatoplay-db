@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_958182",
+      "type": "movie",
+      "title": "Heroico",
+      "year": "2023",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/tRD18JW9iKqmwkQKvzPYDQetRoI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uTVejvgvXQHX03bO66mlJbSOC2q.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1958416261",
+      "synopsis": "Luis, adolescente de origen nativo americano, se inscribe en un colegio militar en busca de un futuro mejor. Sus nuevos compañeros y él se ven sometidos a un sistema jerárquico brutal, en el que los alumnos veteranos humillan a los recién llegados.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/vxkmegRoRGiB7D"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T23:37:11.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1185806",
       "type": "movie",
       "title": "Paw Patrol: La dino película",
