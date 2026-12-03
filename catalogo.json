@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1273221",
+      "type": "movie",
+      "title": "Scary Movie: Terroríficamente incorrecta",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/cAvdDPtiuVCauhjCwqK4EX2woHL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962427865",
+      "synopsis": "Veintiséis años después de conseguir escapar de un asesino enmascarado sospechosamente familiar, el Core Four están de vuelta en el punto de mira del asesino y ninguna película de terror está a salvo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/QWwqDPmR1rH0lG4"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T17:35:16.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1588626",
       "type": "movie",
       "title": "In a Holidaze",
