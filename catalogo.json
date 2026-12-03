@@ -25,6 +25,12 @@
       "synopsis": "Cuando Hana, una estudiante de medicina de primer año, se obsesiona con perder peso tras reencontrarse con una amiga que luce una transformación dramática, se ve arrastrada a un perturbador mundo de obsesión por la imagen corporal. Motivada por su interés amoroso, la influencer de fitness Alanya, para unirse a un programa de transformación extrema, Hana comienza a tomar las pastillas de dieta que su amiga le dio.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/wfpdfnthujuo"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-03T23:56:16.000Z",
+      "updatedAt": "2026-12-03T23:56:19.000Z",
       "updatedBy": "GatoPlay"
     },
     {
