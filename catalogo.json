@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1723884",
+      "type": "movie",
+      "title": "Bob Esponja: Feliz Navidad, Sr. Plankton",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "10.0",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sZiPj77l3AzazIuZSckzat2stpy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
+      "subtitle": "",
+      "synopsis": "\"Merry Christmas, Mr. Plankton\"es un episodio especial de Bob Esponja de la temporada 18. En este episodio, cuando Plankton se apodera del Polo Norte, Bob Esponja, el Sr. Cangrejo y un grupo de inadaptados unen sus fuerzas para salvar la Navidad.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/1WXRdzAL8dUeoJw"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T01:16:10.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1543469",
       "type": "movie",
       "title": "Heartland",
