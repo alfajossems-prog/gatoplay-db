@@ -29,6 +29,12 @@
       "synopsis": "Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/2mbvqxur2dth"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -36,7 +42,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-03T23:05:48.000Z",
+      "updatedAt": "2026-12-03T23:05:50.000Z",
       "updatedBy": "GatoPlay"
     },
     {
