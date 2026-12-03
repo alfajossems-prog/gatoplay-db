@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1588626",
+      "type": "movie",
+      "title": "In a Holidaze",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Comedia",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/snenScnyZmElBoco92lOuITgl2I.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "subtitle": "",
+      "synopsis": "",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/q3bap7dqgpIzrlm"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T03:07:32.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_75",
       "type": "movie",
       "title": "¡Marcianos al ataque!",
