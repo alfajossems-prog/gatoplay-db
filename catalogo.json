@@ -58,26 +58,25 @@
       "rating": "7.3",
       "featured": false,
       "genres": [
-        "Ciencia Ficción",
+        "Ciencia ficción",
         "Aventura",
         "Acción"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/fvUJb08yatV2b3NUSwuYdQKYoFd.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961796474",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961796264",
       "synopsis": "Mientras el mundo pierde la fe en la bondad, Clark Kent, un periodista en Metrópolis, se embarca en un viaje para reconciliar su herencia kryptoniana con su educación humana como Superman.",
       "servers": [
         {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://mubiplex.lat/embed.php?id=1061474"
+          "url": "https://streamtape.com/e/pbrBxR24RrTrYzR"
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-02T15:01:09.504Z",
-      "updatedBy": "GatoPlay",
-      "hidden": true
+      "updatedAt": "2026-12-03T00:46:01.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_1616687",
