@@ -68,6 +68,12 @@
       "synopsis": "Mientras el mundo pierde la fe en la bondad, Clark Kent, un periodista en Metrópolis, se embarca en un viaje para reconciliar su herencia kryptoniana con su educación humana como Superman.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/mkvuysaxrdnt"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -75,7 +81,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-03T00:46:01.000Z",
+      "updatedAt": "2026-12-03T00:46:05.000Z",
       "updatedBy": "GatoPlay"
     },
     {
