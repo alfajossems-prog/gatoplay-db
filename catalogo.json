@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_838876",
+      "type": "movie",
+      "title": "La cena perfecta",
+      "year": "2022",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Crimen",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4XH3sYr0cIToimlORD5POTknhr3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sLtDm93tjmCOKGdw5BBshAxlV7F.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957909381",
+      "synopsis": "Carmine, un mafioso de la Camorra de buen corazón, dirige un restaurante para blanquear dinero sucio donde trabajará con Consuelo, una chef en busca de la perfección. El amor por la cocina y el sueño de ganar una estrella Michelin les dará a ambos una segunda oportunidad y una oportunidad de redención.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/rKQzBM7OgDUbmGM"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-03T21:12:40.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_45189",
       "type": "movie",
       "title": "Sube y Baja",
