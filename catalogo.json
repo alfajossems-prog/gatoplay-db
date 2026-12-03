@@ -28,6 +28,12 @@
       "synopsis": "Carmine, un mafioso de la Camorra de buen corazón, dirige un restaurante para blanquear dinero sucio donde trabajará con Consuelo, una chef en busca de la perfección. El amor por la cocina y el sueño de ganar una estrella Michelin les dará a ambos una segunda oportunidad y una oportunidad de redención.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/k6kgxksks4o9"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -35,7 +41,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-03T21:12:40.000Z",
+      "updatedAt": "2026-12-03T21:12:43.000Z",
       "updatedBy": "GatoPlay"
     },
     {
