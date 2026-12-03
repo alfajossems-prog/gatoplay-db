@@ -1524,6 +1524,12 @@
       "synopsis": "El espía más genial del mundo, Lance Sterling y Walterio Benítez son casi opuestos. Lance es cool, encantador y elegante. Walterio…no. Pero lo que a Walterio le falta de habilidades sociales, lo compensa con inteligencia e inventiva, es el genio científico que crea los artefactos que Lance usa en sus misiones. Pero cuando las cosas dan un giro inesperado, de pronto Walterio y Lance tienen que confiar uno en el otro de una forma completamente nueva. Y si esta pareja dispareja no aprende a trabajar en equipo, el mundo entero está en peligro.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239075"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -1543,7 +1549,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-03T23:32:24.000Z",
+      "updatedAt": "2026-12-03T23:35:06.000Z",
       "updatedBy": "GatoPlay"
     },
     {
