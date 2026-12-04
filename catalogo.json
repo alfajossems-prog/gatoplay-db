@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_1108427",
+      "type": "movie",
+      "title": "Moana",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Fantasía",
+        "Comedia",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uJNKHZLgnvWqveB4uai0kaWom6M.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962592126",
+      "synopsis": "Moana que quiere ser una viajera marinera. Cuando su isla natal se ve amenazada, Moana debe adentrarse en el mar junto a un semidiós llamado Maui para salvar a su pueblo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/wlaDABXkOXTJv8B"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T23:31:28.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1688652",
       "type": "movie",
       "title": "Gary",
