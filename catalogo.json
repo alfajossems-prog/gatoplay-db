@@ -28,6 +28,12 @@
       "synopsis": "Cuando una duende rebelde que le guarda rencor a Santa se roba la icónica bolsa roja, la Navidad de pronto está en peligro. La noche más importante del año está cada vez más próxima, así que Santa recluta a un ladrón (Ritchson) de su lista de niños malos. Pronto, este forma un equipo de hábiles mentes criminales, y un par de duendes y renos, para lograr el atraco más inesperado de sus vidas.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/oo9rk32jjybj"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -35,7 +41,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T04:01:14.000Z",
+      "updatedAt": "2026-12-04T04:01:17.000Z",
       "updatedBy": "GatoPlay"
     },
     {
