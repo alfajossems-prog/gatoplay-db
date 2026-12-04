@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1148365",
+      "type": "movie",
+      "title": "Matchbox: La película",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ev2GnYar3LUyui8sOu4gqeMXvLi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962669941",
+      "synopsis": "Cuando un grupo de antiguos amigos de la infancia reconecta, su reunión da un giro inesperado al descubrir un complot internacional y darse cuenta de que deben salvar al mundo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/wOAR4DKAvoul4m"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T22:37:09.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_412656",
       "type": "movie",
       "title": "Caos: El Inicio",
