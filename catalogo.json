@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_429200",
+      "type": "movie",
+      "title": "Good Time: Viviendo al límite",
+      "year": "2017",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Suspense",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/r5NnuVFCoQcdi9rSJkfHEx3TJ6k.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5AhkjcqqRxBdpYZ0TeOuTCuOUYq.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955737473",
+      "synopsis": "Después de que un fallido robo a un banco lleva a su hermano menor a prisión, Connie Nikas se embarca en una retorcida odisea a través del inframundo de la ciudad de Nueva York para sacar a su hermano Nick de la cárcel.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/4AOdegm669fKgJk"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T14:27:07.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1561726",
       "type": "movie",
       "title": "Masterplan",
