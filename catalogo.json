@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1726",
+      "type": "movie",
+      "title": "Iron man - El hombre de hierro",
+      "year": "2008",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bFj7XRg5avQDvuvWaag3IttjEAw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951869776",
+      "synopsis": "El multimillonario fabricante de armas Tony Stark (Robert Downey Jr.) debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en “El hombre de hierro”, un héroe que se dedica a combatir el mal en todo el mundo",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3Pom749AwOHdkda"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T14:35:29.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_429200",
       "type": "movie",
       "title": "Good Time: Viviendo al límite",
