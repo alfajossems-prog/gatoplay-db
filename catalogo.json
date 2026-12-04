@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_77866",
+      "type": "movie",
+      "title": "Contrabando",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Acción",
+        "Drama",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3Ftr7n5XuMSjlQJNyOFoP5vwLte.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3se6YngJYOQ8rpbp7ZeNcnSKmmM.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953079902",
+      "synopsis": "Cuando su cuñado se enfrenta con un capo de la droga, el hombre de familia Chris Farraday recurre a una habilidad que abandonó hace mucho tiempo, el contrabando, para pagar la deuda. Pero el trabajo sale mal, y Farraday se ve buscado por policías, ladrones y asesinos por igual.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jZ6pQp3747UzPqZ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T22:57:50.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_392044",
       "type": "movie",
       "title": "Asesinato en el Expreso de Oriente",
