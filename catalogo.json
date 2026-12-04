@@ -26,6 +26,12 @@
       "synopsis": "El reencuentro entre dos hermanas distanciadas se ve interrumpido por el surgimiento de demonios que poseen cuerpos, lo que las sumerge en una batalla primigenia por la supervivencia mientras se enfrentan a la versión más terrorífica de familia imaginable.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/z45itq3y8ek5"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T03:41:38.000Z",
+      "updatedAt": "2026-12-04T03:41:40.000Z",
       "updatedBy": "GatoPlay"
     },
     {
