@@ -25,6 +25,12 @@
       "synopsis": "A un grupo de amigos, que se reúne semanalmente para cenar, se les ocurre una original y extravagante apuesta: cada uno debe llevar a la cena al tipo más idiota que haya sido capaz de encontrar; el que invite al más idiota de todos será el ganador. Remake del popular film francés de Francis Veber (1998).",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/jr0hyovizsqi"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T00:36:49.000Z",
+      "updatedAt": "2026-12-04T00:36:52.000Z",
       "updatedBy": "GatoPlay"
     },
     {
