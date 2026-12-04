@@ -27,26 +27,32 @@
       "synopsis": "Jake Rosser está atormentado por el trastorno de estrés postraumático de sus días como oficial K-9 y se esfuerza por llevar una vida pacífica con su familia y su compañero K-9 retirado, Socks. Pero la tranquilidad se disuelve rápidamente cuando una despiadada banda los persigue en un brutal ataque. Decidido a proteger a sus seres queridos, Jake y su nuevo compañero K-9 \"Argos\" se adentran en los violentos entresijos de la delincuencia, donde Jake se enfrenta a funcionarios corruptos, descubre una peligrosa red de tráfico de drogas y lucha contra sus propios demonios internos.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239125"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://voe.sx/e/ucip6t6l175s"
+          "url": "https://voe.sx/e/uxxap9qgwmmt"
         },
         {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://streamtape.com/e/GMAw2RDM4pT116W"
+          "url": "https://streamtape.com/e/eqerXxzl0LiYvJv"
         },
         {
           "name": "Pixeldrain",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://pixeldrain.com/u/31uJVWtV"
+          "url": "https://pixeldrain.com/u/smkV4jg2"
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T20:24:36.000Z",
+      "updatedAt": "2026-12-04T20:28:05.000Z",
       "updatedBy": "GatoPlay"
     },
     {
