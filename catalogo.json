@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_284052",
+      "type": "movie",
+      "title": "Doctor Strange: Hechicero supremo",
+      "year": "2016",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Fantasía",
+        "Aventura",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sOsvKTJS0XwtfLsNMO3C0CVWJ4u.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955367351",
+      "synopsis": "La historia del famoso neurocirujano Dr. Stephen Strange cuya vida cambia para siempre luego de un accidente automovilístico que lo deja sin poder mover sus manos. Cuando la medicina tradicional falla, se ve obligado a buscar una cura y esperanzas en un lugar impensado: una comunidad aislada y misteriosa llamada Kamar-Taj. Rápidamente descubre que éste no es sólo un centro de recuperación, sino también la primera línea de una batalla en contra de fuerzas oscuras y ocultas empeñadas en destruir nuestra realidad. En poco tiempo, Strange, armado con sus poderes mágicos recientemente adquiridos, se ve obligado a elegir entre volver a su antigua vida de riqueza y estatus, o dejarlo todo para defender el mundo como el hechicero más poderoso del planeta.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/YZdA2vYkBYUvV6X"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T17:13:31.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_315635",
       "type": "movie",
       "title": "Spider-Man: De regreso a casa",
