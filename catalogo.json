@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T07:40:21.000Z",
+      "updatedAt": "2026-12-04T07:41:19.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -164,6 +164,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239098"
+                }
+              ]
+            },
+            {
+              "episode_number": 6,
+              "title": "Episodio 6",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/0AYLdxLM1MCg4Q"
                 }
               ]
             }
