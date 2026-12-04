@@ -2267,24 +2267,24 @@
       "featured": false,
       "genres": [
         "Terror",
-        "Ciencia Ficción",
+        "Ciencia ficción",
         "Aventura"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/ntmaNFJ7O60n45E1E6HZlXeSV5e.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/x0Sh6CnmHwWftPMQNalIFmb2io0.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962723807",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962625080",
       "synopsis": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
       "servers": [
         {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://streamtape.com/e/2Kx9k1ewjjsP7e/Reaident_evil_noche_cero_1080p.mp4"
+          "url": "https://streamtape.com/e/a7xpx4o1Retxv4b"
         }
       ],
-      "updatedAt": "2026-11-26T13:46:23.846Z",
-      "updatedBy": "GatoPlay",
-      "createdBy": "GatoPlay"
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T01:02:45.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_1263337",
