@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_1137888",
+      "type": "movie",
+      "title": "Misión bolsa mágica",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.0",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Acción",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8Hg3gYW2By2LoLtnSLCHPPWtdf2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+      "subtitle": "",
+      "synopsis": "Cuando una duende rebelde que le guarda rencor a Santa se roba la icónica bolsa roja, la Navidad de pronto está en peligro. La noche más importante del año está cada vez más próxima, así que Santa recluta a un ladrón (Ritchson) de su lista de niños malos. Pronto, este forma un equipo de hábiles mentes criminales, y un par de duendes y renos, para lograr el atraco más inesperado de sus vidas.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/90kYgvbzZBSBjO"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T04:01:14.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_713704",
       "type": "movie",
       "title": "Evil Dead: El despertar",
