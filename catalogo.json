@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_977942",
+      "type": "movie",
+      "title": "El hombre que desafió al rey",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Drama",
+        "Historia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/f2qc3mE7V8R7yAXBBB822mVZblo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962635587",
+      "synopsis": "En la Inglaterra del siglo XIV, asolada por la peste, un campesino desencadena una rebelión contra el rey Ricardo II y se convierte involuntariamente en una leyenda de la resistencia.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/G96VgqMY2VS1zMb"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T17:28:28.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_284052",
       "type": "movie",
       "title": "Doctor Strange: Hechicero supremo",
