@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_392044",
+      "type": "movie",
+      "title": "Asesinato en el Expreso de Oriente",
+      "year": "2017",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.7",
+      "featured": false,
+      "genres": [
+        "Misterio",
+        "Drama",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8D6yl9B8TPHWsdsKnt7V0bjCE8k.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/IQyEvPTYvrzsa7qstRj6VLQupr.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955817260",
+      "synopsis": "Durante un viaje en el legendario tren Orient Express, el detective belga Hercules Poirot investiga un asesinato cometido en el trayecto, y a resultas del cual todos los pasajeros del tren son sospechosos del mismo. ",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/7B36wW16yeHA0rZ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T22:51:54.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1148365",
       "type": "movie",
       "title": "Matchbox: La película",
