@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1439112",
+      "type": "movie",
+      "title": "En Busca De Venganza 2: Ciudad De Lobos",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Misterio"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/yBg2t8vuqrE8nqrxS3VzW3Qvzh3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncI1PlBcANixIkgQSnjsSRz4OyT.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962011173",
+      "synopsis": "Jake Rosser está atormentado por el trastorno de estrés postraumático de sus días como oficial K-9 y se esfuerza por llevar una vida pacífica con su familia y su compañero K-9 retirado, Socks. Pero la tranquilidad se disuelve rápidamente cuando una despiadada banda los persigue en un brutal ataque. Decidido a proteger a sus seres queridos, Jake y su nuevo compañero K-9 \"Argos\" se adentran en los violentos entresijos de la delincuencia, donde Jake se enfrenta a funcionarios corruptos, descubre una peligrosa red de tráfico de drogas y lucha contra sus propios demonios internos.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/eqerXxzl0LiYvJv"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T20:10:56.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_10710",
       "type": "movie",
       "title": "La envidia mata",
