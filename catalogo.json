@@ -70,6 +70,12 @@
       "synopsis": "Cuando su cuñado se enfrenta con un capo de la droga, el hombre de familia Chris Farraday recurre a una habilidad que abandonó hace mucho tiempo, el contrabando, para pagar la deuda. Pero el trabajo sale mal, y Farraday se ve buscado por policías, ladrones y asesinos por igual.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239131"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -89,7 +95,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T22:59:42.000Z",
+      "updatedAt": "2026-12-04T23:07:44.000Z",
       "updatedBy": "GatoPlay"
     },
     {
