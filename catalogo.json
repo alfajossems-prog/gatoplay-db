@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_118340",
+      "type": "movie",
+      "title": "Guardianes de la galaxia",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.9",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zqZNnuMtrmK99Xux91KiCdnZxgb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954370418",
+      "synopsis": "Peter Quill, debe mantener una incomoda alianza con Gamora, Drax, Rocket y Groot para asegurar un artefacto que pone en peligro a toda la galaxia no caiga en las manos del temible Ronan el Acusador.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/QPGq0XM1xYu0DlG"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T16:09:32.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_100402",
       "type": "movie",
       "title": "Capitán América y el Soldado del Invierno",
