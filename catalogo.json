@@ -28,6 +28,12 @@
       "synopsis": "Moana que quiere ser una viajera marinera. Cuando su isla natal se ve amenazada, Moana debe adentrarse en el mar junto a un semidiós llamado Maui para salvar a su pueblo.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/nacwkwvp0vzc"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -35,7 +41,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T23:31:28.000Z",
+      "updatedAt": "2026-12-04T23:31:30.000Z",
       "updatedBy": "GatoPlay"
     },
     {
