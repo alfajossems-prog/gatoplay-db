@@ -100,6 +100,12 @@
       "synopsis": "Hawai, 1920. Un médico recién llegado al pueblo encuentra a un niño huérfano de origen asiático, al que decide adoptar y criar bajo los conocimientos de la medicina, para que algún día ejerza la profesión junto a él. Cuando es apenas un niño, aunque muy ágil y veloz, su misión es llevar corriendo las medicinas a los trabajadores de los cafetales que están enfermos.  Años después, Jo acude junto al médico a la casa de un hombre adinerado, dueño de las plantaciones de café de la región, para atender a su hija Grace, una hermosa joven a la que ha visto crecer desde que era un niño y de la que lleva secretamente enamorado todos estos años. Sin embargo, el padre de Grace no verá con buenos ojos esa relación y hará todo lo posible por separarles, trayendo al pueblo a otro médico de la capital, al que intentará casar con su hija.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239081"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -119,7 +125,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T00:44:16.000Z",
+      "updatedAt": "2026-12-04T00:55:14.000Z",
       "updatedBy": "GatoPlay"
     },
     {
