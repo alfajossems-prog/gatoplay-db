@@ -65,6 +65,12 @@
       "synopsis": "A un grupo de amigos, que se reúne semanalmente para cenar, se les ocurre una original y extravagante apuesta: cada uno debe llevar a la cena al tipo más idiota que haya sido capaz de encontrar; el que invite al más idiota de todos será el ganador. Remake del popular film francés de Francis Veber (1998).",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239082"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -84,7 +90,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T00:47:04.000Z",
+      "updatedAt": "2026-12-04T01:04:21.000Z",
       "updatedBy": "GatoPlay"
     },
     {
