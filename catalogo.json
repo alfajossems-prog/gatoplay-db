@@ -27,6 +27,12 @@
       "synopsis": "Cuando los Elfos Oscuros intentan hundir el universo en la oscuridad, Thor debe embarcarse en un peligroso y personal viaje que lo reunirá con la doctora Jane Foster.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/dqalqnvg3auq"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T15:47:17.000Z",
+      "updatedAt": "2026-12-04T15:47:19.000Z",
       "updatedBy": "GatoPlay"
     },
     {
