@@ -28,6 +28,12 @@
       "synopsis": "El mundo exterior es una jungla para Blu, Jewel y sus tres hijos tras ser transportados precipitadamente desde Río de Janeiro a la selva amazónica. Mientras Blu intenta adaptarse, se enfrenta cara a cara con el vengativo Nigel y conoce al adversario más temible de todos: su suegro.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/fxfafd9cl07e"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -35,7 +41,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T23:58:41.000Z",
+      "updatedAt": "2026-12-04T23:58:43.000Z",
       "updatedBy": "GatoPlay"
     },
     {
