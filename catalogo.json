@@ -27,6 +27,12 @@
       "synopsis": "Después de que un fallido robo a un banco lleva a su hermano menor a prisión, Connie Nikas se embarca en una retorcida odisea a través del inframundo de la ciudad de Nueva York para sacar a su hermano Nick de la cárcel.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/vf5wljbczujc"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T14:27:07.000Z",
+      "updatedAt": "2026-12-04T14:27:10.000Z",
       "updatedBy": "GatoPlay"
     },
     {
