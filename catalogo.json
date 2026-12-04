@@ -27,6 +27,12 @@
       "synopsis": "A finales de los años 50, Rachel, una modesta oficinista de la pequeña ciudad de Châteauroux, conoce a Philippe, un joven brillante de familia burguesa. De este romance breve e intenso nace la pequeña Chantal, pero Philippe se niega a casarse fuera de su clase social. En adelante sus vidas serán moldeadas por el amor incondicional entre una madre y su hija, eclipsada por el amor imposible de una mujer por un hombre que la rechaza, y de una hija por un padre ausente y abusivo.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/nsqia4qs9jm9"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T00:07:46.000Z",
+      "updatedAt": "2026-12-04T00:07:48.000Z",
       "updatedBy": "GatoPlay"
     },
     {
