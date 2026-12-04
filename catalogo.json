@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_10710",
+      "type": "movie",
+      "title": "La envidia mata",
+      "year": "2004",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "4.9",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rbRXsxXKvPKTYUHFHrwePD1dr5r.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rgImWBvvXCGTl4mNJ3L5960svfV.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/102527",
+      "synopsis": "",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/b3wZmkV1yDID8p"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T19:39:49.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_977942",
       "type": "movie",
       "title": "El hombre que desafió al rey",
