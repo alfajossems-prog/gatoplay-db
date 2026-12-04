@@ -2276,6 +2276,12 @@
       "synopsis": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/oz5gnmdu1ol9"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -2283,7 +2289,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T01:02:45.000Z",
+      "updatedAt": "2026-12-04T01:02:48.000Z",
       "updatedBy": "GatoPlay"
     },
     {
