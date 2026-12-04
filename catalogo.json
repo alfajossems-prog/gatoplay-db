@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T11:27:26.000Z",
+      "updatedAt": "2026-12-04T11:29:05.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -189,6 +189,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/VjF5oXw5"
+                },
+                {
+                  "name": "VK Video",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://vkvideo.ru/video-243806275_456239100"
                 }
               ]
             }
