@@ -10,22 +10,19 @@
     {
       "id": "tmdb_288672",
       "type": "series",
-      "title": "Ein Volksfeind",
-      "year": "1937",
+      "title": "Pride and Prejudice",
+      "year": "2026",
       "quality": "1080p",
       "language": "LATINO",
-      "rating": "5.8",
+      "rating": "6.2",
       "featured": false,
       "genres": [
         "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/bw8oBKCGfv8x2APxpXTbf9hlZbU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4K2cdHwXRTHX01zMIbgtk0uNXUX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "subtitle": "",
       "synopsis": "",
-      "createdBy": "Mauricio",
-      "updatedAt": "2026-12-04T06:28:34.000Z",
-      "updatedBy": "GatoPlay",
       "seasons": [
         {
           "season_number": 1,
@@ -51,19 +48,15 @@
                   "name": "Pixeldrain",
                   "quality": "1080p",
                   "format": "MP4",
-                  "url": "https://pixeldrain.com/u/DgTroCtv"
-                },
-                {
-                  "name": "VK Video",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://vkvideo.ru/video-243806275_456239094"
+                  "url": "https://pixeldrain.com/u/8oDWgfxB"
                 }
               ]
             }
           ]
         }
-      ]
+      ],
+      "updatedAt": "2026-12-04T06:29:41.160Z",
+      "updatedBy": "Mauricio"
     },
     {
       "id": "tmdb_1655846",
