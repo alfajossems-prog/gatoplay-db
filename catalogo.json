@@ -63,9 +63,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zMYFsfuHttGtHnXquWkIWI9Min8.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/7NUx7bQAD4lo9yMDbprvIblhWo2.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962406446",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962433278",
       "synopsis": "Cuando Hana, una estudiante de medicina de primer año, se obsesiona con perder peso tras reencontrarse con una amiga que luce una transformación dramática, se ve arrastrada a un perturbador mundo de obsesión por la imagen corporal. Motivada por su interés amoroso, la influencer de fitness Alanya, para unirse a un programa de transformación extrema, Hana comienza a tomar las pastillas de dieta que su amiga le dio.",
       "servers": [
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239078"
+        },
         {
           "name": "VOE",
           "quality": "1080p",
@@ -77,10 +83,17 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/QyM64X9vK7H071V"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/QBCh8uaK"
         }
       ],
-      "updatedAt": "2026-12-03T23:59:12.274Z",
-      "updatedBy": "Mauricio"
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T00:12:27.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_69668",
