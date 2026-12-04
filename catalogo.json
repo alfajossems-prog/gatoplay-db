@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_24428",
+      "type": "movie",
+      "title": "Avengers: Los Vengadores",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/cWNIua1iPA4kGyQxJGvnx7UIzoT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953191101",
+      "synopsis": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro. Adaptación del cómic de Marvel \"Los Vengadores\", el legendario grupo de superhéroes formado por Ironman, Hulk, Thor y el Capitán América entre otros.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/MaZYD9YzjQtmVrB"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T15:39:26.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_10195",
       "type": "movie",
       "title": "Thor",
