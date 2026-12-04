@@ -27,12 +27,6 @@
       "synopsis": "El multimillonario fabricante de armas Tony Stark (Robert Downey Jr.) debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en “El hombre de hierro”, un héroe que se dedica a combatir el mal en todo el mundo",
       "servers": [
         {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239108"
-        },
-        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -52,7 +46,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T14:44:54.000Z",
+      "updatedAt": "2026-12-04T14:37:49.000Z",
       "updatedBy": "GatoPlay"
     },
     {
@@ -2164,8 +2158,8 @@
         "Acción",
         "Crimen"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/lMzXEtP0kSwxeo3AfUfGkb2Ykia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1lp39afLVrgLpMDCB2FT87Z3Scd.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cg14fwpH03LyI2nHgyLTvp5e3fV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pCfiDA3TuRuCuQE90Z9dJ7asMVi.jpg",
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952780444",
       "synopsis": "John Smith es un pistolero sin moral que llega a un pueblo de Texas en la época de la prohibición. El pueblo vive en un ambiente sórdido en el que dos bandas rivales se apoderan del pueblo. Smith descubre entonces en él un peculiar sentido del honor.",
       "servers": [
@@ -2176,10 +2170,8 @@
           "url": "https://pixeldrain.com/u/hvJsgshx"
         }
       ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T02:13:03.830Z",
-      "updatedBy": "Mauricio",
-      "subtitleOffset": -3.5
+      "updatedAt": "2026-12-04T14:45:50.854Z",
+      "updatedBy": "Mauricio"
     },
     {
       "id": "tmdb_1290821",
