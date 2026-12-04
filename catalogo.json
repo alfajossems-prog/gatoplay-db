@@ -27,6 +27,12 @@
       "synopsis": "Steve Rogers, un soldado militar rechazado, se transforma en el Capitán América después de tomar una dosis de un «suero de Súper-Soldado». Pero ser el Capitán América tiene un precio cuando intenta acabar con un belicista y una organización terrorista.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/wjdafoqv1ryd"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T04:39:52.000Z",
+      "updatedAt": "2026-12-04T04:39:54.000Z",
       "updatedBy": "GatoPlay"
     },
     {
