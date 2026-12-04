@@ -27,6 +27,12 @@
       "synopsis": "Basada en la novela semiautobiográfica \"Filip\" de Leopold Tyrmand y ambientada en 1943, \"Al servicio del Reich\" sigue la historia de un cínico y oportunista joven judío polaco que, tras sobrevivir al gueto de Varsovia y ocultar su identidad judía, se hace pasar por francés y trabaja como camarero en un hotel de Frankfurt. Esta fachada le permite llevar a cabo su particular venganza en plena Alemania nazi.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/aw713yoptaqv"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T20:29:56.000Z",
+      "updatedAt": "2026-12-04T20:29:59.000Z",
       "updatedBy": "GatoPlay"
     },
     {
