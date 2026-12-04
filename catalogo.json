@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_999125",
+      "type": "movie",
+      "title": "Al servicio del Reich",
+      "year": "2023",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Bélica"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/m45rsukE42bHTibKfHUVYKbPxCr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nDA3a2iQLYJs53kgcKHO5ZzQdnl.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961815370",
+      "synopsis": "Basada en la novela semiautobiográfica \"Filip\" de Leopold Tyrmand y ambientada en 1943, \"Al servicio del Reich\" sigue la historia de un cínico y oportunista joven judío polaco que, tras sobrevivir al gueto de Varsovia y ocultar su identidad judía, se hace pasar por francés y trabaja como camarero en un hotel de Frankfurt. Esta fachada le permite llevar a cabo su particular venganza en plena Alemania nazi.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Y6zvpZXeWwt24k"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T20:29:56.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1439112",
       "type": "movie",
       "title": "En Busca De Venganza 2: Ciudad De Lobos",
