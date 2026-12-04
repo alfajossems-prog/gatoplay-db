@@ -19,7 +19,7 @@
     "vimeos": true,
     "filemoon": true,
     "vk_download": true,
-    "cast_enabled": true
+    "cast_enabled": false
   },
   "disabled_genres": [
     "Historia",
