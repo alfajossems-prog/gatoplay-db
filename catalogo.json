@@ -98,9 +98,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kxolAi6NW7a8gWTu8Ua1zM5nvIA.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6eFU4wRgnL4YEvDagEianumeGpc.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952988916",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952989796",
       "synopsis": "Will Atenton, un editor de gran éxito, abandona su trabajo, un puesto con mucho poder en Manhattan, para irse a vivir con su mujer, Libby, y sus dos hijas a un pintoresco pueblo de Nueva Inglaterra. Pero cuando se empiezan a acostumbrar a su nueva vida, descubren que su perfecta casa ha sido el escenario del asesinato de una madre y sus hijos. Y todo el pueblo piensa que el crimen fue cometido por el marido, el único superviviente. Cuando Will comienza a investigar, no está seguro de si está empezando a ver fantasmas o es que la trágica historia le resulta demasiado cercana. Las únicas pistas provienen de Ann Patterson, una misteriosa vecina que conocía a los desaparecidos. Mientras Will y Ann van encajando las piezas del inquietante puzzle, tienen que descubrir quién asesinó a la familia antes de que vuelva a matar.",
       "servers": [
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239077"
+        },
         {
           "name": "VOE",
           "quality": "1080p",
@@ -120,8 +126,9 @@
           "url": "https://pixeldrain.com/u/cFFWkyNW"
         }
       ],
-      "updatedAt": "2026-12-03T23:59:41.577Z",
-      "updatedBy": "Mauricio"
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T00:12:03.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_958182",
