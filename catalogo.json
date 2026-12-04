@@ -25,6 +25,12 @@
       "synopsis": "La violencia se produce después de que una raza extraterrestre obligada a vivir en condiciones parecidas a las de los barrios bajos de la Tierra encuentra un alma gemela en un agente del gobierno expuesto a su biotecnología.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/hvyfypf7rspt"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T04:48:04.000Z",
+      "updatedAt": "2026-12-04T04:48:07.000Z",
       "updatedBy": "GatoPlay"
     },
     {
