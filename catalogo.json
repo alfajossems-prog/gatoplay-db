@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_76338",
+      "type": "movie",
+      "title": "Thor: un mundo oscuro",
+      "year": "2013",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/cs5YLwGBCJBold74avD3NecO5Zc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5o88bbqcV5STn56jqOeovaaWbAE.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953875564",
+      "synopsis": "Cuando los Elfos Oscuros intentan hundir el universo en la oscuridad, Thor debe embarcarse en un peligroso y personal viaje que lo reunirá con la doctora Jane Foster.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/kLKag3MRbWUOLJO"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T15:47:17.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_24428",
       "type": "movie",
       "title": "Avengers: Los Vengadores",
