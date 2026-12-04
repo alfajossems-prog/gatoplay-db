@@ -51,8 +51,9 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T04:10:17.000Z",
-      "updatedBy": "GatoPlay"
+      "updatedAt": "2026-12-04T04:19:28.313Z",
+      "updatedBy": "Mauricio",
+      "hidden": false
     },
     {
       "id": "tmdb_1137888",
@@ -69,8 +70,8 @@
         "Acción",
         "Fantasía"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/8Hg3gYW2By2LoLtnSLCHPPWtdf2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "subtitle": "",
       "synopsis": "Cuando una duende rebelde que le guarda rencor a Santa se roba la icónica bolsa roja, la Navidad de pronto está en peligro. La noche más importante del año está cada vez más próxima, así que Santa recluta a un ladrón (Ritchson) de su lista de niños malos. Pronto, este forma un equipo de hábiles mentes criminales, y un par de duendes y renos, para lograr el atraco más inesperado de sus vidas.",
       "servers": [
@@ -99,9 +100,8 @@
           "url": "https://pixeldrain.com/u/tDP4w5yq"
         }
       ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T04:08:45.000Z",
-      "updatedBy": "GatoPlay"
+      "updatedAt": "2026-12-04T04:19:28.313Z",
+      "updatedBy": "Mauricio"
     },
     {
       "id": "tmdb_713704",
