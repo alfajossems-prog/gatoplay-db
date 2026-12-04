@@ -26,6 +26,12 @@
       "synopsis": "Dos amigos van a un viaje de trabajo y se topan con desafíos inesperados. Mientras resuelven problemas y se conectan con los habitantes, la experiencia les deja una marca imborrable y les ofrece una nueva perspectiva de su amistad.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239133"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -45,7 +51,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T23:11:42.000Z",
+      "updatedAt": "2026-12-04T23:15:30.000Z",
       "updatedBy": "GatoPlay"
     },
     {
