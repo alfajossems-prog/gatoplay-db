@@ -29,6 +29,12 @@
       "synopsis": "Jo y Raissa se encuentran varadas en el fantástico mundo de la isla olvidada de Nakali. Descubren que su única forma de volver a casa podría ser a costa de toda una vida de recuerdos y emociones.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/lay3cvrpizhw"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -36,7 +42,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T00:20:47.000Z",
+      "updatedAt": "2026-12-04T00:20:50.000Z",
       "updatedBy": "GatoPlay"
     },
     {
