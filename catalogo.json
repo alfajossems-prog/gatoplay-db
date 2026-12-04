@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_337170",
+      "type": "movie",
+      "title": "Barry Seal: Sólo en América",
+      "year": "2017",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/b1AQVk1DfNvJ5mEvtLVlFOILtx2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5TKGbYKEwGrJlHFfTQzaz1FC5AJ.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955715084",
+      "synopsis": "Década de 1980. Después de haber trabajado como piloto de TWA, la mayor aerolínea estadounidense, Barry Seal se convierte en narcotraficante, y posteriormente es reclutado por la CIA para realizar labores de inteligencia. La película cuenta la historia de este ex piloto que se puso al cargo de una de las más importantes operaciones encubiertas de la CIA en la historia de los Estados Unidos. Esta hazaña, con la que se logró apresar a varios miembros del cartel de Medellín, estuvo cerca de provocar la caída del gobierno de la Casa Blanca durante la presidencia de Ronald Reagan, a causa del escándalo Irangate.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/wZLBq6YLGmcex4"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T12:29:23.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_533533",
       "type": "movie",
       "title": "TRON: Ares",
