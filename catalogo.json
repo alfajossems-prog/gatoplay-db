@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1561726",
+      "type": "movie",
+      "title": "Masterplan",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pLLvKhqTngUispTyDofvoEDKrxa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962689873",
+      "synopsis": "Cuando un ladrón legendario decide robarse la Mona Lisa, recluta a dos jóvenes desconocidos para que lo ayuden: Chiara, una experta cibercriminal italiana y Jay, un especialista en explosivos francés. Y luego les revela que es padre de ambos. Envueltos en una caótica reunión familiar, deben aprender a trabajar juntos sin matarse entre sí para lograr el robo del siglo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/kWxzpQk16kFD6a"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T14:12:14.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_438799",
       "type": "movie",
       "title": "Operación Overlord",
