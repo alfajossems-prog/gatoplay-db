@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_20544",
+      "type": "movie",
+      "title": "Una creación del Señor",
+      "year": "2004",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.0",
+      "featured": false,
+      "genres": [
+        "Película de TV",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/b2AhzLbl2hf6E7D0PwjNQTDBmhU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oT6z05HLXAfgD2CI3cPMuqG8OAW.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954642974",
+      "synopsis": "En Baltimore, en los años 40, el doctor Alfred Blalock (Alan Rickman) y su ayudante Vivien Thomas (Mos Def) trabajaban para encontrar una técnica revolucionaria que garantizaría el éxito de las operaciones de corazón en \"bebés azules\". A pesar de ser colegas, pertenecían a mundos muy distintos: Blalock, blanco y rico, era el jefe de cirugía del Hospital Johns Hopkins; Thomas, en cambio, era un hábil carpintero, negro y pobre. Mientras estos hombres abrían nuevos y espectaculares caminos en el campo de la medicina, las presiones sociales amenazaban con destruir tanto su trabajo como su amistad.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/eoyl6ALb6LUYGZl"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T01:12:03.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1483525",
       "type": "movie",
       "title": "Un amor posible",
