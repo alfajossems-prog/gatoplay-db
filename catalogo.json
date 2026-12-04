@@ -26,6 +26,12 @@
       "synopsis": "El reencuentro entre dos hermanas distanciadas se ve interrumpido por el surgimiento de demonios que poseen cuerpos, lo que las sumerge en una batalla primigenia por la supervivencia mientras se enfrentan a la versión más terrorífica de familia imaginable.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239087"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -45,7 +51,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T03:42:48.000Z",
+      "updatedAt": "2026-12-04T03:44:11.000Z",
       "updatedBy": "GatoPlay"
     },
     {
