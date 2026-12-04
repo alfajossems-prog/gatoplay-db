@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T07:41:21.000Z",
+      "updatedAt": "2026-12-04T11:27:26.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -183,6 +183,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/wslwphvyl3cs"
+                },
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/VjF5oXw5"
                 }
               ]
             }
