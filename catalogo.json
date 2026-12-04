@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_99861",
+      "type": "movie",
+      "title": "Avengers 2: Era de Ultrón",
+      "year": "2015",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ggyEm4OkePLo8zEdDm5Pac2fOgz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954736492",
+      "synopsis": "Cuando Tony Stark y Bruce Banner intentan poner en marcha un inactivo programa de mantenimiento de la paz llamado Ultrón, las cosas van terriblemente mal y depende de los héroes más poderosos de la Tierra evitar que el villano Ultrón lleve a cabo su terrible plan.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/b382egL4m0FJDX"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T16:18:01.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_118340",
       "type": "movie",
       "title": "Guardianes de la galaxia",
