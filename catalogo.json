@@ -27,6 +27,12 @@
       "synopsis": "La víspera del Día-D, un grupo de soldados aliados son enviados a la Francia ocupada por los nazis para completar una misión esencial para la victoria en la guerra. Sobre el terreno, descubren un laboratorio nazi en el que se llevan a cabo grotescos y descabellados experimentos con los habitantes de la localidad.  La formación básica que han recibido no les ha preparado para lo que tendrán que afrontar -habrán de salvar al mundo de una despiadada amenaza, librando una desigual batalla con una tropa de super soldados manipulados genéticamente...",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/q5qimn0w7ose"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T14:01:51.000Z",
+      "updatedAt": "2026-12-04T14:01:54.000Z",
       "updatedBy": "GatoPlay"
     },
     {
