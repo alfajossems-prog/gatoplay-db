@@ -8,6 +8,58 @@
   },
   "items": [
     {
+      "id": "tmdb_288672",
+      "type": "series",
+      "title": "Pride and Prejudice",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4K2cdHwXRTHX01zMIbgtk0uNXUX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "subtitle": "",
+      "synopsis": "",
+      "seasons": [
+        {
+          "season_number": 1,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title": "Episodio 1",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/Mywwz3gX9ztmVZV"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/ipw4phdv7jhs"
+                },
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/8oDWgfxB"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-04T05:23:12.211Z",
+      "updatedBy": "Mauricio"
+    },
+    {
       "id": "tmdb_1655846",
       "type": "series",
       "title": "Orgullo y Prejuicio",
@@ -22,7 +74,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T05:12:00.000Z",
+      "updatedAt": "2026-12-04T05:10:22.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -50,12 +102,6 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/8oDWgfxB"
-                },
-                {
-                  "name": "VK Video",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://vkvideo.ru/video-243806275_456239093"
                 }
               ]
             }
