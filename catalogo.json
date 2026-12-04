@@ -29,6 +29,12 @@
       "synopsis": "El Mandaloriano y Grogu asisten a una gran fiesta que sus peculiares aliados celebran en honor a su heroísmo.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/oqf6al1einbg"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -36,7 +42,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T23:53:00.000Z",
+      "updatedAt": "2026-12-04T23:53:03.000Z",
       "updatedBy": "GatoPlay"
     },
     {
