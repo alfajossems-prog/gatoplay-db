@@ -25,6 +25,12 @@
       "synopsis": "Un hombre desempleado y su esposa conocen a una cineasta documentalista y su pareja, y los cuatro se enfrentan a sus deseos escondidos.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/agzqgwuediqx"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T00:52:16.000Z",
+      "updatedAt": "2026-12-04T00:52:20.000Z",
       "updatedBy": "GatoPlay"
     },
     {
