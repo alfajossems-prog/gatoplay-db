@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_100402",
+      "type": "movie",
+      "title": "Capitán América y el Soldado del Invierno",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3Zv12uAqBxj4xAdeHeVySEQzY1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954254730",
+      "synopsis": "Mientras Steve Rogers lucha por asumir su papel en el mundo moderno, se une a un compañero Vengador y agente de S.H.I.E.L.D., Viuda Negra, para luchar contra una nueva amenaza de la historia: un asesino conocido como el Soldado de Invierno.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/K4OVRY2wGyu0dGy"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T16:01:53.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_68721",
       "type": "movie",
       "title": "Iron Man 3",
