@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_172385",
+      "type": "movie",
+      "title": "Rio 2",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xx1k3kCfIs95eAMa1pglXv74cRp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954314501",
+      "synopsis": "El mundo exterior es una jungla para Blu, Jewel y sus tres hijos tras ser transportados precipitadamente desde Río de Janeiro a la selva amazónica. Mientras Blu intenta adaptarse, se enfrenta cara a cara con el vengativo Nigel y conoce al adversario más temible de todos: su suegro.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/dAQVW4lrQdfkWK6"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T23:58:41.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1731694",
       "type": "movie",
       "title": "LEGO Star Wars: The Mandalorian",
