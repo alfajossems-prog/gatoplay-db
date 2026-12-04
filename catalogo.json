@@ -8,6 +8,46 @@
   },
   "items": [
     {
+      "id": "tmdb_264420",
+      "type": "movie",
+      "title": "Obediencia Perfecta",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fSGnBFS8elSE3f392w3YzDyKkjQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vvEeXRzhrTG7KRECHqo9h3nxFSm.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954416751",
+      "synopsis": "En el viaje de crecimiento espiritual que es necesario emprender para alcanzar la obediencia perfecta, el joven Julián es adoptado por el fundador de la orden en la que ha ingresado, Los Cruzados de Cristo; el padre Ángel de la Cruz enseguida muestra un especial favoritismo por el recién incorporado seminarista.",
+      "servers": [
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/hlq1kolycgst"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2rYGepO4ZoCWDB"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/WBPYd8cm"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T14:48:59.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1726",
       "type": "movie",
       "title": "Iron man - El hombre de hierro",
