@@ -27,6 +27,12 @@
       "synopsis": "Dos improbables compañeros se embarcan en una peligrosa aventura a través de las tierras baldías de un planeta inexplorado mientras intentan escapar de una realidad peligrosa y desorientadora, donde todos los pensamientos internos son vistos y escuchados por todos.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239128"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -46,7 +52,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T22:19:04.000Z",
+      "updatedAt": "2026-12-04T22:22:35.000Z",
       "updatedBy": "GatoPlay"
     },
     {
