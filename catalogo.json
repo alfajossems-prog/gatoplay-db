@@ -19,13 +19,10 @@
       "genres": [
         "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/bw8oBKCGfv8x2APxpXTbf9hlZbU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4K2cdHwXRTHX01zMIbgtk0uNXUX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "subtitle": "",
       "synopsis": "",
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T11:33:19.000Z",
-      "updatedBy": "GatoPlay",
       "seasons": [
         {
           "season_number": 1,
@@ -200,7 +197,9 @@
             }
           ]
         }
-      ]
+      ],
+      "updatedAt": "2026-12-04T11:54:37.380Z",
+      "updatedBy": "Mauricio"
     },
     {
       "id": "tmdb_1655846",
