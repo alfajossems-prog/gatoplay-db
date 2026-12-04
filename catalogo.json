@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_271110",
+      "type": "movie",
+      "title": "Capitán América: Civil War",
+      "year": "2016",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jPPy7tCfglppQo6J9nGwU6UmJ8X.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955196791",
+      "synopsis": "Después de que otro incidente internacional involucre a Los Vengadores, causando varios daños colaterales, aumentan las presiones políticas para instaurar un sistema que exija más responsabilidades y que determine cuándo deben contratar los servicios del grupo de superhéroes. Esta nueva situación dividirá a Los Vengadores, mientras intentan proteger al mundo de un nuevo y terrible villano. Tercera entrega de la saga Capitán América.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Mexp0kgp2rhmvp6"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-04T16:50:19.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_102899",
       "type": "movie",
       "title": "Ant-Man: El hombre Hormiga",
