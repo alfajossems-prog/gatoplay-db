@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "Mauricio",
-      "updatedAt": "2026-12-04T06:27:17.000Z",
+      "updatedAt": "2026-12-04T06:28:34.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -52,6 +52,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/DgTroCtv"
+                },
+                {
+                  "name": "VK Video",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://vkvideo.ru/video-243806275_456239094"
                 }
               ]
             }
