@@ -56,7 +56,7 @@
         }
       ],
       "createdBy": "Mauricio",
-      "updatedAt": "2026-12-04T05:23:12.211Z",
+      "updatedAt": "2026-12-04T05:23:32.974Z",
       "updatedBy": "Mauricio"
     },
     {
@@ -74,8 +74,8 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T05:10:22.000Z",
-      "updatedBy": "GatoPlay",
+      "updatedAt": "2026-12-04T05:23:32.974Z",
+      "updatedBy": "Mauricio",
       "seasons": [
         {
           "season_number": 1,
@@ -107,7 +107,8 @@
             }
           ]
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "tmdb_17654",
