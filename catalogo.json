@@ -27,6 +27,12 @@
       "synopsis": "Un grupo de jóvenes estadounidenses, debido a diferentes razones, cruzan el Atlántico para luchar contra los alemanes junto a sus aliados franceses. Sólo una década después del nacimiento del vuelo por propulsión, bajo el tutelaje del capitán Thenault y el experto aviador Cassidy, los jóvenes montan en sus frágiles avionetas para adentrarse en el infinito cielo y convertirse en los primeros pilotos de combate americanos de la historia.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/jsapjl5unaxe"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T18:58:57.000Z",
+      "updatedAt": "2026-12-05T18:59:00.000Z",
       "updatedBy": "GatoPlay"
     },
     {
