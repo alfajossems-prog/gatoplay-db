@@ -111,6 +111,12 @@
       "synopsis": "En México, SICARIO significa asesino a sueldo. En el área fronteriza y anárquica que se extiende entre los Estados Unidos y México, una agente idealista del FBI es reclutada por un funcionario gubernamental élite para ayudar en la creciente guerra contra las drogas. Dirigidos por un asesor enigmático con un pasado cuestionable, el equipo emprende un viaje clandestino, que obligará a Kate a cuestionar todas sus creencias con el fin de lograr sobrevivir.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239175"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -130,7 +136,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T13:31:20.000Z",
+      "updatedAt": "2026-12-05T13:44:58.000Z",
       "updatedBy": "GatoPlay"
     },
     {
