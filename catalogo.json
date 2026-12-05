@@ -22,7 +22,7 @@
         "Acción"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/lESwYExnRVCDscOmdvklWxZgWUp.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cZ4TIFlYiBXQn2QcUQBREW4u9FN.jpg",
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961775784",
       "synopsis": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enigmático heraldo, Silver Surfer.",
       "servers": [
@@ -37,17 +37,10 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/M0dPe0BKo6im8lO"
-        },
-        {
-          "name": "Pixeldrain",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://pixeldrain.com/u/qDL2C2qi"
         }
       ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T17:50:59.000Z",
-      "updatedBy": "GatoPlay"
+      "updatedAt": "2026-12-05T17:51:59.352Z",
+      "updatedBy": "Mauricio"
     },
     {
       "id": "tmdb_1594516",
