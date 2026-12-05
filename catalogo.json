@@ -27,6 +27,12 @@
       "synopsis": "La quinta y última entrega de la franquicia Jackass, donde el equipo se embarca en una última y descabellada cruzada.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/dnrmjuwrclm2"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T01:10:48.000Z",
+      "updatedAt": "2026-12-05T01:10:50.000Z",
       "updatedBy": "GatoPlay"
     },
     {
