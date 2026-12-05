@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1284041",
+      "type": "movie",
+      "title": "La Última Casa",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.7",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/we7cyd4WZrXlAa5vEU0RZ9vX5DU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1RhfevWmWCVHtEqxWBEjPOC5KG1.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962524361",
+      "synopsis": "Tras quedar atrapados en su propia casa, los miembros de una familia deben sobrevivir con recursos cada vez más escasos y enfrentar la fuerza oscura que los mantiene encerrados.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/P7JDxwl6Klc0mZP"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T01:03:26.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_25405",
       "type": "movie",
       "title": "Regresando a Casa",
