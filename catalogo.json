@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_1327819",
+      "type": "movie",
+      "title": "Hoppers: Operación castor",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia",
+        "Familia",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7NRpCaksHX0FEsXCNITOvhq7cZ3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962292606",
+      "synopsis": "Mabel, una amante de los animales, utiliza una nueva e inteligente tecnología diseñada para \"transmitir\" la conciencia humana a animales robóticos realistas en un intento de comunicarse con los castores, descubriendo misterios dentro del mundo animal más allá de lo que pudiera haber imaginado.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/WD39JXgdzDSWLY"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T12:09:25.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1265609",
       "type": "movie",
       "title": "Máquina de guerra",
