@@ -26,6 +26,12 @@
       "synopsis": "Para salvar su carrera, un ejecutivo publicitario cuarentón se une a unos veinteañeros en una alocada despedida de soltero en Miami cuando lo agregan por error al chat grupal.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/xfp9izhvexec"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T01:55:21.000Z",
+      "updatedAt": "2026-12-05T01:55:23.000Z",
       "updatedBy": "GatoPlay"
     },
     {
