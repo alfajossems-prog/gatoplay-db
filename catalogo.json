@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_533",
+      "type": "movie",
+      "title": "Wallace y Gromit: La Batalla de los Vegetales",
+      "year": "2005",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8qTrKbP4SR8wPllFngvmpK8F9pt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Aqvtwgu1G4eEwIf8nSIxiCN5ewC.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/187390",
+      "synopsis": "Se acerca el Concurso Anual de Verduras Gigantes y se desata una auténtica “vegetalmanía” en el pueblo donde residen Wallace y Gromit. Los dos amigos, tan emprendedores como siempre, se están haciendo de oro con su nuevo invento, el sistema “Anti-Pesto”, una forma humanitaria de controlar a los conejos que intentan invadir los preciados huertos. De pronto, todo se viene abajo cuando una enorme, misteriosa y voraz “bestia” empieza a aterrorizar al vecindario, atacando los huertos de noche y destrozándolo todo a su paso.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/W9ZzgboZMeubPJj"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T14:22:41.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_316152",
       "type": "movie",
       "title": "Lucha por la libertad",
