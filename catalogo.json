@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_166424",
+      "type": "movie",
+      "title": "Los 4 Fantásticos",
+      "year": "2015",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "4.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/auXAR5jfSNOWWtuEYFWcNadfzWX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/or5kDR8Ve3TtuPSdEf1X5NdQHyz.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954846222",
+      "synopsis": "Cuatro jóvenes inadaptados se teletransportan a un peligroso universo alternativo, lo que les confiere extraños poderes. Cuando sus vidas cambian de forma drástica e irremediable, deben aprender a controlar sus nuevas habilidades y trabajar en equipo para salvar al mundo de un viejo conocido que ahora se ha convertido en un temible enemigo. Adaptación contemporánea del equipo de superhéroes de Marvel",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Lk6YBgjBW0iRodw"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T17:54:48.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_617126",
       "type": "movie",
       "title": "Los 4 Fantásticos: Primeros pasos",
