@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_599975",
+      "type": "movie",
+      "title": "La hora de tu muerte",
+      "year": "2019",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jYwCTKSmvAey3PDvrj7TCZuso5q.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jGq40i1j9lrxt6HVKLFKSqREjXj.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956621595",
+      "synopsis": "Quinn, una joven enfermera, descarga una aplicación para el móvil llamada 'Countdown', que puede predecir el momento exacto en el que una persona va a morir. En ese momento descubre que a ella sólo le quedan tres días de vida. Con el tiempo jugando en su contra y tras ser perseguida por una persona desconocida, tratará desesperadamente de burlar al destino antes de que se le agote el tiempo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/R41ZvA8R6zidv0W"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T12:34:14.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1397385",
       "type": "movie",
       "title": "Hermanito",
