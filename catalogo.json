@@ -26,6 +26,12 @@
       "synopsis": "Cuando el contador desempleado Brian se reúne con Jeff, papá de tiempo completo, para que sus hijos jueguen juntos, él espera una tarde tranquila. En cambio, los persiguen unos mercenarios, y Brian no está preparado para sobrevivir a un obstáculo absurdo tras otro. La vida de un papá suburbano se convierte en una película de acción en esta caótica e hilarante aventura.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/uvvrdivryhkd"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T04:32:54.000Z",
+      "updatedAt": "2026-12-05T04:32:56.000Z",
       "updatedBy": "GatoPlay"
     },
     {
