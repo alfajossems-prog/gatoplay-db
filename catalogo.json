@@ -27,6 +27,12 @@
       "synopsis": "Luego de una cita a ciegas fallida, Lindsey y Philip se encuentran en Walt Disney World Resort, en donde un deseo de Navidad los lleva de “no quiero volver a verte” a “felices para siempre”.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/hr2wn20zikzn"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T16:36:11.000Z",
+      "updatedAt": "2026-12-05T16:36:14.000Z",
       "updatedBy": "GatoPlay"
     },
     {
