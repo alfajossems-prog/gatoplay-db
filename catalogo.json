@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_38057",
+      "type": "movie",
+      "title": "El secreto de la calabaza mágica",
+      "year": "2007",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Familia",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ubp2WXUMFaEUBdZTEg0aRgSvZDG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9Hilm6DFqRnq1p7ff7GMu73ooBI.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951928423",
+      "synopsis": "Cuando el escolar Wang Bao descubre una calabaza mágica que puede concederle todos sus deseos al instante, el torpe niño se convierte de repente en un héroe entre sus curiosos compañeros de clase. Cuando la calabaza resulta ser más una carga que una bendición y el niño decide deshacerse de ella, pronto descubre que es más fácil decirlo que hacerlo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/bQG9o2qG7lTPAyX"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T01:35:41.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1235746",
       "type": "movie",
       "title": "Muerte en invierno",
