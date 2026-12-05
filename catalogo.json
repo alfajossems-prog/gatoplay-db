@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_9573",
+      "type": "movie",
+      "title": "Deuda de sangre",
+      "year": "2002",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Crimen",
+        "Acción",
+        "Misterio",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mg55o7TbHCFlyVFpkaLvl2NY8se.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6Jatq6wjJ4c2YbPkE5e5VzukEI2.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/263009",
+      "synopsis": "Un agente federal abandona su retiro para resolver el asesinato de la mujer que le donará el corazón para su recuperación.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/W6vybpjLVjHbK0b"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T00:25:16.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_860508",
       "type": "movie",
       "title": "Susurran tu nombre",
