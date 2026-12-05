@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_25405",
+      "type": "movie",
+      "title": "Regresando a Casa",
+      "year": "2009",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Bélica",
+        "Película de TV"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zS4PxUbpJDCn82KHxxnWz7Tq5u8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kSKz1rGzYdCp3cXwaJgmDzZfs2C.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952123564",
+      "synopsis": "El teniente coronel Michael Strobl, una escolta militar voluntaria acompaña al cuerpo de Lance Cpl. Chance Phelps a su ciudad natal en Wyoming.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/J04pmZ9Pq0CjDdw"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T00:54:04.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1507696",
       "type": "movie",
       "title": "Apocalipsis Z: Nuevo mundo",
