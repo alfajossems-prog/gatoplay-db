@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9486",
+      "type": "movie",
+      "title": "Johnny English",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vjC6Rez0CiqHAX3JgeDh1Rsshmv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tGcIy7gA8jwYpi5W2UB1Rxrk2i6.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/116271",
+      "synopsis": "Detrás del robo de las joyas de la Corona, se esconde Pascal Sauvage (John Malkovich), que también conspira para apoderarse del trono. Le encargan la investigación del caso a Johnny English (Rowan Atkinson), un agente tan entregado al trabajo como inexperto. Desde ese momento la información confidencial, los coches de lujo y la tecnología más sofisticada forman parte de su rutina diaria. Su firme determinación para llegar al fondo del asunto se verá reforzada cuando conozca a la agente doble Lorna Campbell y se enamore de ella. (Natalie Imbruglia).",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jjKdJvaVpQUzRPq"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T19:12:27.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_58233",
       "type": "movie",
       "title": "Johnny English 2: Recargado",
