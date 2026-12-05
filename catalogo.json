@@ -25,6 +25,12 @@
       "synopsis": "Dos hermanos distanciados luchan por sobrevivir al huracán Otis en Acapulco, donde su unión y valentía transforman la adversidad en esperanza. Inspirada en una historia real.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ozeidccvszeh"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T01:43:59.000Z",
+      "updatedAt": "2026-12-05T01:44:02.000Z",
       "updatedBy": "GatoPlay"
     },
     {
