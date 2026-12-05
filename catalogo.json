@@ -69,6 +69,12 @@
       "synopsis": "Tras la repentina muerte de su madre, Ruth regresa a su pueblo natal y se reúne con su padre, cuyo extraño comportamiento la lleva a preguntarse qué fue lo que en realidad sucedió.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239153"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -88,7 +94,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T02:08:30.000Z",
+      "updatedAt": "2026-12-05T02:19:17.000Z",
       "updatedBy": "GatoPlay"
     },
     {
