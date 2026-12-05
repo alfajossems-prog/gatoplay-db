@@ -27,6 +27,12 @@
       "synopsis": "Los Cuatro Fantásticos aprenden que no son los únicos seres con superpoderes en el universo cuando se enfrentan al poderoso Silver Surfer y al come planetas Galactus.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239186"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -46,7 +52,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T18:15:23.000Z",
+      "updatedAt": "2026-12-05T18:21:49.000Z",
       "updatedBy": "GatoPlay"
     },
     {
