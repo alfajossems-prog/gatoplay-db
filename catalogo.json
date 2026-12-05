@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_949838",
+      "type": "movie",
+      "title": "72 horas",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.7",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uxUrEaqf7WnDj7UcEWcIE3Xo8hY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962491315",
+      "synopsis": "Para salvar su carrera, un ejecutivo publicitario cuarentón se une a unos veinteañeros en una alocada despedida de soltero en Miami cuando lo agregan por error al chat grupal.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/vkd9X44Kpot4ZQd"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T01:55:21.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1257009",
       "type": "movie",
       "title": "Emboscada Salvaje",
