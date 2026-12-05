@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1397385",
+      "type": "movie",
+      "title": "Hermanito",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/s8mudAYQcHmVoFSamqyv1Ron527.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bdwv8Hsu4Bnz8aRbH5MQ9clQ0DG.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962427350",
+      "synopsis": "Dos hermanos y un viaje inesperado que pone a prueba su vínculo La vida perfectamente organizada de Rudd, un exitoso agente inmobiliario, da un giro inesperado cuando Marcus, su excéntrico y problemático hermano menor, reaparece en su vida después de mucho tiempo. Obligados a emprender un caótico viaje por carretera, juntos deberán enfrentarse a viejos conflictos, recuerdos del pasado y diferencias que nunca lograron resolver.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/1xD6w838XlUeze9"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T12:27:40.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_574982",
       "type": "movie",
       "title": "The Blackout",
