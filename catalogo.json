@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1377237",
+      "type": "movie",
+      "title": "Entrega al límite",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gxrGVQdFmc3xxVn6UyY31ZjqM0s.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962632332",
+      "synopsis": "Hank es un mensajero encargado de transportar un órgano que puede salvarle la vida a un joven receptor. Pero la misión se vuelve una carrera contra el tiempo cuando un despiadado jefe del crimen hará lo que sea necesario para quedarse con él.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Lq01elbeaLfRzp1"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T18:51:25.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1198654",
       "type": "movie",
       "title": "La manzana podrida",
