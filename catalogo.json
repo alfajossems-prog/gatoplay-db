@@ -27,6 +27,12 @@
       "synopsis": "Cuando el escolar Wang Bao descubre una calabaza mágica que puede concederle todos sus deseos al instante, el torpe niño se convierte de repente en un héroe entre sus curiosos compañeros de clase. Cuando la calabaza resulta ser más una carga que una bendición y el niño decide deshacerse de ella, pronto descubre que es más fácil decirlo que hacerlo.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/4aqykwhq3vtg"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T01:35:41.000Z",
+      "updatedAt": "2026-12-05T01:35:44.000Z",
       "updatedBy": "GatoPlay"
     },
     {
