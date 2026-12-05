@@ -58,7 +58,7 @@
         "Película de TV"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/yLo1vqYnjHA7b41mbQs1JQNd1Hs.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/5qvjM2gndEjjOacQxFkqOEZtrRO.jpg",
       "subtitle": "",
       "synopsis": "Luego de una cita a ciegas fallida, Lindsey y Philip se encuentran en Walt Disney World Resort, en donde un deseo de Navidad los lleva de “no quiero volver a verte” a “felices para siempre”.",
       "servers": [
@@ -87,9 +87,8 @@
           "url": "https://pixeldrain.com/u/PZU9iBT9"
         }
       ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T16:44:44.000Z",
-      "updatedBy": "GatoPlay"
+      "updatedAt": "2026-12-05T17:50:22.469Z",
+      "updatedBy": "Mauricio"
     },
     {
       "id": "tmdb_533",
