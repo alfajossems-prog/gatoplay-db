@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_273481",
+      "type": "movie",
+      "title": "Sicario: Tierra de nadie",
+      "year": "2015",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/t0bJ16uBEqg0ahDI8kaqHBS0XKd.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fKPgObonYgPgCdu88yjV7Hpn7Dp.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955015328",
+      "synopsis": "En México, SICARIO significa asesino a sueldo. En el área fronteriza y anárquica que se extiende entre los Estados Unidos y México, una agente idealista del FBI es reclutada por un funcionario gubernamental élite para ayudar en la creciente guerra contra las drogas. Dirigidos por un asesor enigmático con un pasado cuestionable, el equipo emprende un viaje clandestino, que obligará a Kate a cuestionar todas sus creencias con el fin de lograr sobrevivir.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/KQeLvMww49i0qYZ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T13:25:52.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_152760",
       "type": "movie",
       "title": "Operación monumento",
