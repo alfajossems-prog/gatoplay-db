@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_49530",
+      "type": "movie",
+      "title": "El Precio del Mañana",
+      "year": "2011",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aNK0Pn4PegJeSkCuvBHgFdTbHlw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pxL08w7Eq0vKrQ3mJzYp0VHGaKG.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952993704",
+      "synopsis": "Ambientada en una sociedad futura. El hallazgo de una fórmula contra el envejecimiento trae consigo no sólo superpoblación, sino también la transformación del tiempo en moneda de cambio que permite sufragar tanto lujos como necesidades. Los ricos pueden vivir para siempre, pero los demás tendrán que negociar cada minuto de vida, y los pobres mueren jóvenes. Después de conseguir, por casualidad, una inmensa cantidad de tiempo Will Salas, un joven obrero, será perseguido por unos policías corruptos conocidos como “los guardianes del tiempo”. En su huida Will tomará una rehén, una joven de una familia adinerada.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/mLkgVWOgvPuBV0"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T04:50:14.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_120",
       "type": "movie",
       "title": "El señor de los anillos: La comunidad del anillo",
