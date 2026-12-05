@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_860508",
+      "type": "movie",
+      "title": "Susurran tu nombre",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pBooYCjOyHUY1UFBrrXfEa6VvwZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962574337",
+      "synopsis": "Tras la desaparición de su hijo, un viudo recurre a la ayuda de su padre ausente: un detective retirado que, años atrás, encarceló al asesino serial vinculado con este caso.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/GXPemBwdQws1311"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T00:15:41.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1339713",
       "type": "movie",
       "title": "Obsesión",
