@@ -61,10 +61,16 @@
         "Acción"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6sUsn029xHGQxO8VAJXfYcHmKB7.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/smstYBOuyK9oyQgFQy2j1dp1QGe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962584388",
       "synopsis": "El Mandaloriano y Grogu asisten a una gran fiesta que sus peculiares aliados celebran en honor a su heroísmo.",
       "servers": [
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239137"
+        },
         {
           "name": "VOE",
           "quality": "1080p",
@@ -84,8 +90,9 @@
           "url": "https://pixeldrain.com/u/7pwbyJsZ"
         }
       ],
-      "updatedAt": "2026-12-05T00:02:30.166Z",
-      "updatedBy": "Mauricio"
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T00:03:08.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_1137844",
