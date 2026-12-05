@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_120",
+      "type": "movie",
+      "title": "El señor de los anillos: La comunidad del anillo",
+      "year": "2001",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.5",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/c0JBwQgLm5bmXOg8oy7A65g9yf2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/22452",
+      "synopsis": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/4wXjOLR1M0FdZG"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T04:43:25.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1248226",
       "type": "movie",
       "title": "Un día fuera de control",
