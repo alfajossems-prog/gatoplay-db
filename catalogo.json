@@ -28,6 +28,12 @@
       "synopsis": "Narra la historia real del granjero sureño Newton Knight y su extraordinaria revuelta armada contra el Ejército Confederado durante la Guerra de Secesión americana. Harto de luchar por los intereses de los más ricos, Knight desertó, se alió con otros pequeños granjeros y con la ayuda de los esclavos locales, lideró un levantamiento que llevó al Condado de Jones en Mississippi a independizarse creando el Estado Libre de Jones. Su matrimonio con una antigua esclava, Rachel, y su posterior construcción de una comunidad interracial, distinguieron a Newton Knight como una luchadora y controvertida figura en el contexto de la Guerra Civil americana.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/zsdsaewe4pqn"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -35,7 +41,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T13:54:17.000Z",
+      "updatedAt": "2026-12-05T13:54:20.000Z",
       "updatedBy": "GatoPlay"
     },
     {
