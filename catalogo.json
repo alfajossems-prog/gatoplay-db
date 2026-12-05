@@ -115,6 +115,12 @@
       "synopsis": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239159"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -134,7 +140,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T04:30:21.000Z",
+      "updatedAt": "2026-12-05T04:45:44.000Z",
       "updatedBy": "GatoPlay"
     },
     {
