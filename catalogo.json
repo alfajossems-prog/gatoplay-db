@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_508947",
+      "type": "movie",
+      "title": "Red",
+      "year": "2022",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8Rou2JpeXyVh2KC2fzq4D5rQRek.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957576910",
+      "synopsis": "Mei Lee es una niña china-canadiense de trece años que se debate entre ser la hija obediente de su madre y el caos de la adolescencia. Y, por si los cambios en sus intereses, relaciones y cuerpo no fueran suficientes, cada vez que se emociona o estresa demasiado, se convierte en un panda rojo gigante.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Xw8o6Dq1eXcDDAQ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T19:28:42.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_9486",
       "type": "movie",
       "title": "Johnny English",
