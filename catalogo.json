@@ -61,7 +61,7 @@
         "Acción"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6sUsn029xHGQxO8VAJXfYcHmKB7.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/smstYBOuyK9oyQgFQy2j1dp1QGe.jpg",
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962584388",
       "synopsis": "El Mandaloriano y Grogu asisten a una gran fiesta que sus peculiares aliados celebran en honor a su heroísmo.",
       "servers": [
@@ -84,9 +84,8 @@
           "url": "https://pixeldrain.com/u/7pwbyJsZ"
         }
       ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-04T23:54:45.000Z",
-      "updatedBy": "GatoPlay"
+      "updatedAt": "2026-12-05T00:02:30.166Z",
+      "updatedBy": "Mauricio"
     },
     {
       "id": "tmdb_1137844",
@@ -107,12 +106,6 @@
       "synopsis": "Cuando un piloto naval estadounidense queda atrapado tras líneas enemigas en una misión secreta durante la Guerra Fría, su única oportunidad de sobrevivir es formar una alianza con un excéntrico exagente de la KGB.",
       "servers": [
         {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239136"
-        },
-        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -132,7 +125,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T00:01:19.000Z",
+      "updatedAt": "2026-12-04T23:51:23.000Z",
       "updatedBy": "GatoPlay"
     },
     {
