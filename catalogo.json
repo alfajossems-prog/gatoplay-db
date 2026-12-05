@@ -27,6 +27,12 @@
       "synopsis": "El teniente coronel Michael Strobl, una escolta militar voluntaria acompaña al cuerpo de Lance Cpl. Chance Phelps a su ciudad natal en Wyoming.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/25lrmgowmusb"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T00:54:04.000Z",
+      "updatedAt": "2026-12-05T00:54:07.000Z",
       "updatedBy": "GatoPlay"
     },
     {
