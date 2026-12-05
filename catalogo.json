@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1979",
+      "type": "movie",
+      "title": "Los 4 Fantásticos y Silver Surfer",
+      "year": "2007",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.6",
+      "featured": false,
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pRXgCDTRKEIUy5cySYA4zC5to5B.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/o2wYH40zW0JIYiYUTu6L4gsNy7E.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951671419",
+      "synopsis": "Los Cuatro Fantásticos aprenden que no son los únicos seres con superpoderes en el universo cuando se enfrentan al poderoso Silver Surfer y al come planetas Galactus.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/DaKpppzw0MTkPlW"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T18:12:42.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_9738",
       "type": "movie",
       "title": "Los 4 Fantásticos",
