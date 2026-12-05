@@ -26,6 +26,12 @@
       "synopsis": "Brian descubre que el chocolate le da una voz angelical, pero le advierten que si come demasiado, morirá. Mientras tanto, Peter está devastado porque eligen a Cleveland para hacer de Papá Noel en su lugar.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239198"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -45,7 +51,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T19:42:28.000Z",
+      "updatedAt": "2026-12-05T19:43:24.000Z",
       "updatedBy": "GatoPlay"
     },
     {
