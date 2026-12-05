@@ -69,6 +69,12 @@
       "synopsis": "Un estudiante de derecho en Yale vuelve a su pueblo de los Apalaches y reflexiona sobre la historia de su familia y sobre su futuro. Basada en la biografía del mismo título.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239176"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -88,7 +94,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T13:36:49.000Z",
+      "updatedAt": "2026-12-05T13:45:29.000Z",
       "updatedBy": "GatoPlay"
     },
     {
