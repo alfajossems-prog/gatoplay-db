@@ -29,6 +29,12 @@
       "synopsis": "Vivir en una pequeña ciudad como Retroville no es muy animado; por eso Jimmy y sus amigos esperan con expectación la noche de inauguración del nuevo parque de atracciones de Retroland. Mientras montan en la montaña rusa y se atiborran de algodón hilado, todos los adultos de Retroville se ven abducidos por los Yokians, unos alienígenas verdes con forma de huevo.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/9ftuulbjugai"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -36,7 +42,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T13:41:20.000Z",
+      "updatedAt": "2026-12-05T13:41:23.000Z",
       "updatedBy": "GatoPlay"
     },
     {
