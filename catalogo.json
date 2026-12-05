@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_152760",
+      "type": "movie",
+      "title": "Operación monumento",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Bélica",
+        "Drama",
+        "Historia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/br555neqUtRIU55xzubKBH8OfHy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vsLrBh3MALRGRB1pMErDQQz3l3c.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954237277",
+      "synopsis": "A finales de la II Guerra Mundial (1939-1945), a un selecto grupo de historiadores, directores de museos y expertos en arte, tanto británicos como norteamericanos, se les encomienda la importante y peligrosa misión de recuperar las obras de arte robadas por los nazis durante la guerra para devolvérselas a sus legítimos propietarios. Era una misión imposible: las obras estaban muy bien custodiadas y el ejército alemán tenía orden de destruirlas en cuanto el Reich cayera. Pero aquellos hombres, en una carrera contrarreloj, arriesgaron sus vidas para evitar la destrucción de miles de años de cultura de la humanidad.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/vD0rd32lLoCwzy"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T12:40:51.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_599975",
       "type": "movie",
       "title": "La hora de tu muerte",
