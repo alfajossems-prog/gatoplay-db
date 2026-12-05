@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_12589",
+      "type": "movie",
+      "title": "Jimmy Neutrón: El niño genio",
+      "year": "2001",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Aventura",
+        "Animación",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gYKPonJSRYmFPrCAr4OjKEjDoDa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9stTjA64EvFfNtrlO5XKvpBX351.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/265734",
+      "synopsis": "Vivir en una pequeña ciudad como Retroville no es muy animado; por eso Jimmy y sus amigos esperan con expectación la noche de inauguración del nuevo parque de atracciones de Retroland. Mientras montan en la montaña rusa y se atiborran de algodón hilado, todos los adultos de Retroville se ven abducidos por los Yokians, unos alienígenas verdes con forma de huevo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/vxKm49DPDrsaww"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T13:41:20.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_592984",
       "type": "movie",
       "title": "Hillbilly, una elegía rural",
