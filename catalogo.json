@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1811785",
+      "type": "movie",
+      "title": "Family Guy: The Simpsons Guy",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.0",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3azhl0TrF7fiILH4HXFlfvGusMP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cNIvekOE4znLmeEsGtqlX24I94k.jpg",
+      "subtitle": "",
+      "synopsis": "",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2koxOqqmLBtZgBv"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T19:37:06.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_508947",
       "type": "movie",
       "title": "Red",
