@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1100099",
+      "type": "movie",
+      "title": "El Tiempo Que Tenemos",
+      "year": "2024",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sKIoleUo0rav5rwJ9erG4faCpev.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961430793",
+      "synopsis": "Una historia de amor eterna protagonizada por los nominados al Premio de la Academia© Florence Pugh y Andrew Garfield.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/KXY91B0JxJSaGD"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T18:35:23.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1596275",
       "type": "movie",
       "title": "Velocidad y Deseo",
