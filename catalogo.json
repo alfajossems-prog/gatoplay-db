@@ -28,6 +28,12 @@
       "synopsis": "“Battleship” la batalla será entre la U.S. Navy y… ¡una flota alienígena! La historia nos propone una épica aventura de acción que transcurre en el mar, el cielo y la tierra, y en la que nuestro planeta lucha por sobrevivir contra una fuerza muy superior. Un oficial de la Marina destinado al John Paul Jones; Sam Shane, una fisioterapeuta de la Marina y novia de Hopper; Stone el hermano mayor de Hopper y comandante del Samson; la suboficial Raikes, especialista en armas del John Paul Jones; y el almirante Shane, el oficial superior de Hopper y Stone (y padre de Sam).",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/tabx0jxbqaia"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -35,7 +41,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T05:59:18.000Z",
+      "updatedAt": "2026-12-05T05:59:20.000Z",
       "updatedBy": "GatoPlay"
     },
     {
