@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1612018",
+      "type": "movie",
+      "title": "Jackass: La última y nos vamos",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Documental"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/15Hs6RG2V4zOEJKi8zRazYqQ5PQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962533725",
+      "synopsis": "La quinta y última entrega de la franquicia Jackass, donde el equipo se embarca en una última y descabellada cruzada.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jlBRAagw23U29G"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T01:10:48.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1284041",
       "type": "movie",
       "title": "La Última Casa",
