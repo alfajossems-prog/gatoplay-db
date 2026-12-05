@@ -27,6 +27,12 @@
       "synopsis": "Aunque no se ha dado ninguna circunstancia sobrenatural, la comunicación entre la mayor parte de los pueblos del planeta se ha cortado. Sin embargo, una ciudad de Europa del Este aún cuenta con electricidad, algo de lo que se percata la Estación Espacial mientras trata de encontrar sentido a lo acontecido. Cuando los ejércitos comienzan a movilizarse, descubren una situación de pesadilla: hay muertos en todos lados, aunque se desconocen las causas por las cuales el ser humano está siendo erradicado. Mientras tanto, el último reducto de la humanidad trata de sobrevivir a cualquier precio. La pregunta es: ¿lo conseguirán?",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/4zzpwqkkkqrn"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T12:19:55.000Z",
+      "updatedAt": "2026-12-05T12:19:57.000Z",
       "updatedBy": "GatoPlay"
     },
     {
