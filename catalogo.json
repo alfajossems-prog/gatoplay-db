@@ -69,6 +69,12 @@
       "synopsis": "Jack Russell es un descendiente de la rama de humanos alterados místicamente conocidos como Lycantropes. Durante la noche de la luna llena y las dos noches que lo rodean, se ve obligado a mutar en un hombre lobo, una forma grande y poderosa que es un híbrido de humano y lobo, y pierde su intelecto humano. A través de una serie de eventos, también es capaz de mutar voluntariamente fuera de la luna llena, momento en el que permanece en control.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239164"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -88,7 +94,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T05:33:27.000Z",
+      "updatedAt": "2026-12-05T05:46:56.000Z",
       "updatedBy": "GatoPlay"
     },
     {
