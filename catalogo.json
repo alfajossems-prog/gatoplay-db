@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_1257009",
+      "type": "movie",
+      "title": "Emboscada Salvaje",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Ciencia ficción",
+        "Terror",
+        "Acción",
+        "Bélica"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/hFp9Ytgs4kbuBfF4wg1867bRtEs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bWF5ImUscXXYia8owpm8coadR4m.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961866414",
+      "synopsis": "Vietnam. 1968. Una unidad de reconocimiento conocida como Escuadrón Buitre es enviada a un valle aislado de la jungla para descubrir el destino de un pelotón de Boina Verde desaparecido. Pronto descubren que no están solos.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/gdbmyXm3Grs3VZ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T01:48:31.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1780005",
       "type": "movie",
       "title": "Contra el huracán",
