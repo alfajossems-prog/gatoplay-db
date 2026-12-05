@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_150540",
+      "type": "movie",
+      "title": "Intensa-Mente",
+      "year": "2015",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.9",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Familia",
+        "Aventura",
+        "Drama",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/1Cp4fl3E6p6PkPHPR2u6b9otQfQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954803439",
+      "synopsis": "Riley es una chica que disfruta o padece toda clase de sentimientos. Aunque su vida ha estado marcada por la Alegría, también se ve afectada por otro tipo de emociones. Lo que Riley no entiende muy bien es por qué motivo tiene que existir la Tristeza en su vida. Una serie de acontecimientos hacen que Alegría y Tristeza se mezclen en una peligrosa aventura que dará un vuelco al mundo de Riley.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/YgqPAYdLO4UBe2"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T18:23:11.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1979",
       "type": "movie",
       "title": "Los 4 Fantásticos y Silver Surfer",
