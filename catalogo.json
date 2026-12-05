@@ -25,6 +25,12 @@
       "synopsis": "Dos hermanos y un viaje inesperado que pone a prueba su vínculo La vida perfectamente organizada de Rudd, un exitoso agente inmobiliario, da un giro inesperado cuando Marcus, su excéntrico y problemático hermano menor, reaparece en su vida después de mucho tiempo. Obligados a emprender un caótico viaje por carretera, juntos deberán enfrentarse a viejos conflictos, recuerdos del pasado y diferencias que nunca lograron resolver.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/1fz0iad3jgsv"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T12:27:40.000Z",
+      "updatedAt": "2026-12-05T12:27:42.000Z",
       "updatedBy": "GatoPlay"
     },
     {
