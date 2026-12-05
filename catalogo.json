@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_656663",
+      "type": "movie",
+      "title": "Jackass por Siempre",
+      "year": "2022",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Documental"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rCfviMjtmvMJUGBWK1xjUsQhn7S.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/f2J8DpT5bqV0AiI9VVcfiuqKo5l.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957593423",
+      "synopsis": "El equipo de Jackass ha vuelto para su cruzada final. Johnny Knoxville, Steve-O y el resto de la pandilla regresan para otra ronda de divertidas, salvajemente absurdas y a menudo, peligrosos retos.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/DzkOkzJL0Yskak0"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T01:19:56.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1612018",
       "type": "movie",
       "title": "Jackass: La última y nos vamos",
