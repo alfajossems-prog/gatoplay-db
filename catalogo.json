@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_58233",
+      "type": "movie",
+      "title": "Johnny English 2: Recargado",
+      "year": "2011",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Acción",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aPtr6wGncgx8bpZQYAAyJqlvYfP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/croOmkPszzl9p8ASq4NTYunFJ5E.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953006480",
+      "synopsis": "Johnny English (Rowan Atkinson), el poco ortodoxo espía del MI7, parece haber desaparecido de la faz de la Tierra, pero en realidad, ha estado perfeccionado sus extraordinarias habilidades en una lejana región de Oriente. Cuando sus jefes se enteran de que alguien planea un atentado contra el primer ministro chino, tratan de localizarlo: ahora tendrá la posibilidad de redimirse y utilizar lo último en tecnología punta para desenredar una complicada conspiración que implica al KGB, a la CIA e incluso al MI7. Faltan pocos días para que se celebre una conferencia estatal y él deberá usar todos sus trucos para proteger a todos los participantes. En la mente de Johnny English el desastre puede ser una opción, pero el fracaso, jamás.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/QWXRYRgXwAH9zp"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T19:07:06.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_9664",
       "type": "movie",
       "title": "Flyboys: Caballeros del Aire",
