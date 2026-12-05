@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_83533",
+      "type": "movie",
+      "title": "Avatar: Fuego y ceniza",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962044129",
+      "synopsis": "Devastados por la guerra contra la RDA y la perdida de su hijo mayor, Jake Sully y Neytiri se enfrentan a una nueva amenaza en Pandora: el pueblo de la ceniza, una violenta tribu Na'vi ávida de poder liderada por los despiadados Varang.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Lea0LeYPeoFRlVe"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T11:54:31.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_44833",
       "type": "movie",
       "title": "Battleship: Batalla Naval",
