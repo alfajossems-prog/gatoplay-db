@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1265609",
+      "type": "movie",
+      "title": "Máquina de guerra",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aq2vbzxcG5K3SSLReMqO5TettmE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962186075",
+      "synopsis": "En su última misión de entrenamiento, un ingeniero de combate debe liderar a su unidad en una lucha por sobrevivir ante una amenaza inimaginable.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/WeBzWvk6lxTbP9O"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T12:03:19.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_83533",
       "type": "movie",
       "title": "Avatar: Fuego y ceniza",
