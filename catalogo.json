@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1621552",
+      "type": "movie",
+      "title": "La captura",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.7",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Acción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962558394",
+      "synopsis": "Dos policías mexicanos, durante un control rutinario en las últimas horas de su turno, detienen un coche robado y se encuentran cara a cara con uno de los delincuentes más peligrosos del mundo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Rekx42wq8rSdlVa"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T00:41:29.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_9573",
       "type": "movie",
       "title": "Deuda de sangre",
