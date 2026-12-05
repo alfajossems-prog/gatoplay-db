@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1248226",
+      "type": "movie",
+      "title": "Un día fuera de control",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nWprcqzpw41jslTgGrGcf4QhZ7Z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5lQ4euO30sDin5nCifvi0vURFNd.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961942587",
+      "synopsis": "Cuando el contador desempleado Brian se reúne con Jeff, papá de tiempo completo, para que sus hijos jueguen juntos, él espera una tarde tranquila. En cambio, los persiguen unos mercenarios, y Brian no está preparado para sobrevivir a un obstáculo absurdo tras otro. La vida de un papá suburbano se convierte en una película de acción en esta caótica e hilarante aventura.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/MJrxj2v9JMsexv"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T04:32:54.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1496696",
       "type": "movie",
       "title": "El criadero",
