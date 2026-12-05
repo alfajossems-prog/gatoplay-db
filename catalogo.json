@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_894205",
+      "type": "movie",
+      "title": "Hombre Lobo por la noche",
+      "year": "2022",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Fantasía",
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jCZ92sCQkHv8jHLI9Cz6ETuj0cS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/l1ORpdYr8uFZ9MNYKoq1p6fIc4M.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957838270",
+      "synopsis": "Jack Russell es un descendiente de la rama de humanos alterados místicamente conocidos como Lycantropes. Durante la noche de la luna llena y las dos noches que lo rodean, se ve obligado a mutar en un hombre lobo, una forma grande y poderosa que es un híbrido de humano y lobo, y pierde su intelecto humano. A través de una serie de eventos, también es capaz de mutar voluntariamente fuera de la luna llena, momento en el que permanece en control.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Je1DPgPdoRf6Lv"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T05:31:09.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_49849",
       "type": "movie",
       "title": "Cowboys & Aliens",
