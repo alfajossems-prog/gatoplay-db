@@ -27,6 +27,12 @@
       "synopsis": "El policía de Los Ángeles, Brian O'Conner, debe decidir dónde está realmente su lealtad cuando se enamore del mundo de las carreras callejeras al que ha sido enviado de incógnito para destruir.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/got8j4ndyito"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T03:59:04.000Z",
+      "updatedAt": "2026-12-05T03:59:07.000Z",
       "updatedBy": "GatoPlay"
     },
     {
