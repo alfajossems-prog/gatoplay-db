@@ -27,6 +27,12 @@
       "synopsis": "A finales de la II Guerra Mundial (1939-1945), a un selecto grupo de historiadores, directores de museos y expertos en arte, tanto británicos como norteamericanos, se les encomienda la importante y peligrosa misión de recuperar las obras de arte robadas por los nazis durante la guerra para devolvérselas a sus legítimos propietarios. Era una misión imposible: las obras estaban muy bien custodiadas y el ejército alemán tenía orden de destruirlas en cuanto el Reich cayera. Pero aquellos hombres, en una carrera contrarreloj, arriesgaron sus vidas para evitar la destrucción de miles de años de cultura de la humanidad.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/2ncmypjly5ef"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T12:40:51.000Z",
+      "updatedAt": "2026-12-05T12:40:55.000Z",
       "updatedBy": "GatoPlay"
     },
     {
