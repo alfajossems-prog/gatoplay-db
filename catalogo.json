@@ -26,6 +26,12 @@
       "synopsis": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/pitt5iaylnp9"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T04:25:22.000Z",
+      "updatedAt": "2026-12-05T04:25:25.000Z",
       "updatedBy": "GatoPlay"
     },
     {
