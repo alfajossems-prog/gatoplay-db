@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_44833",
+      "type": "movie",
+      "title": "Battleship: Batalla Naval",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.0",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ddQI1uU1A7dm50J49tCTPGF179z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/85PMh0cKywekAJYDnRXfezYAmEc.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953101601",
+      "synopsis": "“Battleship” la batalla será entre la U.S. Navy y… ¡una flota alienígena! La historia nos propone una épica aventura de acción que transcurre en el mar, el cielo y la tierra, y en la que nuestro planeta lucha por sobrevivir contra una fuerza muy superior. Un oficial de la Marina destinado al John Paul Jones; Sam Shane, una fisioterapeuta de la Marina y novia de Hopper; Stone el hermano mayor de Hopper y comandante del Samson; la suboficial Raikes, especialista en armas del John Paul Jones; y el almirante Shane, el oficial superior de Hopper y Stone (y padre de Sam).",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/GK28ge21pRS1K64"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T05:59:18.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1153576",
       "type": "movie",
       "title": "Street Fighter",
