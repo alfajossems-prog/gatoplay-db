@@ -71,6 +71,12 @@
       "synopsis": "Mabel, una amante de los animales, utiliza una nueva e inteligente tecnología diseñada para \"transmitir\" la conciencia humana a animales robóticos realistas en un intento de comunicarse con los castores, descubriendo misterios dentro del mundo animal más allá de lo que pudiera haber imaginado.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239170"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -90,7 +96,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T12:13:08.000Z",
+      "updatedAt": "2026-12-05T12:24:49.000Z",
       "updatedBy": "GatoPlay"
     },
     {
