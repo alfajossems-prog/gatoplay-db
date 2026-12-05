@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_574982",
+      "type": "movie",
+      "title": "The Blackout",
+      "year": "2019",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/402bEqWsh5vGijCukLYr0BYzAHe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4phMeITqEnShF5C3ZD0Q8YQFMAB.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956797626",
+      "synopsis": "Aunque no se ha dado ninguna circunstancia sobrenatural, la comunicación entre la mayor parte de los pueblos del planeta se ha cortado. Sin embargo, una ciudad de Europa del Este aún cuenta con electricidad, algo de lo que se percata la Estación Espacial mientras trata de encontrar sentido a lo acontecido. Cuando los ejércitos comienzan a movilizarse, descubren una situación de pesadilla: hay muertos en todos lados, aunque se desconocen las causas por las cuales el ser humano está siendo erradicado. Mientras tanto, el último reducto de la humanidad trata de sobrevivir a cualquier precio. La pregunta es: ¿lo conseguirán?",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/1z33Qvypj6fLdy"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T12:19:55.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1327819",
       "type": "movie",
       "title": "Hoppers: Operación castor",
