@@ -6140,24 +6140,23 @@
       "genres": [
         "Acción",
         "Crimen",
-        "Suspenso"
+        "Suspense"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ySqkGvL7TS9U3u6rtaVZsd89wU5.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tnwMCH4yLBY4qpe6Nr4n66u4U3f.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956054255",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956053794",
       "synopsis": "La guerra contra las drogas en la frontera de EUA y México ha escalado y los carteles están pasando terroristas a través de la frontera. Para luchar en esta guerra, el agente federal Matt Graver debe trabajar con el volátil Alejandro.",
       "servers": [
         {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://vkvideo.ru/video_ext.php?oid=-238958341&id=456239040&hd=2"
+          "url": "https://streamtape.com/e/GjkpAJvm6LC18Gm"
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-11-29T03:19:31.619Z",
-      "updatedBy": "GatoPlay",
-      "hidden": true
+      "updatedAt": "2026-12-05T14:46:33.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_431693",
