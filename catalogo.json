@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1228710",
+      "type": "movie",
+      "title": "Star Wars: The Mandalorian and Grogu",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qWEGudNnHfEKp18IG1Wq1Qmp00l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962360243",
+      "synopsis": "Continuación de la serie \"The Mandalorian\" en forma de película. El malvado Imperio ha caído y los señores de la guerra imperiales siguen dispersos por toda la galaxia. Mientras la incipiente Nueva República trabaja para proteger todo por lo que luchó la Rebelión, ha reclutado la ayuda del legendario cazarrecompensas mandaloriano Din Djarin (Pedro Pascal) y su joven aprendiz Grogu.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/VaLR0ygo1kCKrAW"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T02:29:24.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1083381",
       "type": "movie",
       "title": "Backrooms: Sin salida",
