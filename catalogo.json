@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9664",
+      "type": "movie",
+      "title": "Flyboys: Caballeros del Aire",
+      "year": "2006",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Bélica"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sjQQc3LjSNPq5B23uPE0dsnY896.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/trKRuWe6zReYFhfA8m6DdHbTWs9.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951627510",
+      "synopsis": "Un grupo de jóvenes estadounidenses, debido a diferentes razones, cruzan el Atlántico para luchar contra los alemanes junto a sus aliados franceses. Sólo una década después del nacimiento del vuelo por propulsión, bajo el tutelaje del capitán Thenault y el experto aviador Cassidy, los jóvenes montan en sus frágiles avionetas para adentrarse en el infinito cielo y convertirse en los primeros pilotos de combate americanos de la historia.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/AK4GlrxWPvtXrrL"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T18:58:57.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1377237",
       "type": "movie",
       "title": "Entrega al límite",
