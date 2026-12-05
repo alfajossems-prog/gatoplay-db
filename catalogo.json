@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9738",
+      "type": "movie",
+      "title": "Los 4 Fantásticos",
+      "year": "2005",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.8",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Fantasía",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/l3Yk65bVdgiMOMeK6O8aZxEBt5J.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qq9ELjoyllBUMkGisZvcj0fCd43.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/144969",
+      "synopsis": "Un grupo de astronautas obtiene superpoderes después de una exposición a la radiación cósmica y debe usarlos para oponerse a los planes de su enemigo, el doctor Victor Von Doom",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/eYDvojjj74tYDL6"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T18:03:21.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_166424",
       "type": "movie",
       "title": "Los 4 Fantásticos",
