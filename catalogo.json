@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9799",
+      "type": "movie",
+      "title": "Rápido y furioso",
+      "year": "2001",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rjLC4CWLxcGKmCwQeJ6yp2sQDAr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jY9ef5nqY4xIIMu3yzW3qamUCoi.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/22078",
+      "synopsis": "El policía de Los Ángeles, Brian O'Conner, debe decidir dónde está realmente su lealtad cuando se enamore del mundo de las carreras callejeras al que ha sido enviado de incógnito para destruir.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/4oMBzbDoy7uVR1"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T03:59:04.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1058424",
       "type": "movie",
       "title": "Hope: El primer impacto",
