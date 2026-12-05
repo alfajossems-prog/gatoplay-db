@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1659155",
+      "type": "movie",
+      "title": "Los creyentes",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.7",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Drama",
+        "Misterio"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pUvs1iFFMDy3sNp5dNmkRak1oxD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2kQ71k6dq7DVNYuYY9ylNvRFKTv.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962491255",
+      "synopsis": "Tras la repentina muerte de su madre, Ruth regresa a su pueblo natal y se reúne con su padre, cuyo extraño comportamiento la lleva a preguntarse qué fue lo que en realidad sucedió.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/D0jmw7PgBrtBa3"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T02:03:40.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_949838",
       "type": "movie",
       "title": "72 horas",
