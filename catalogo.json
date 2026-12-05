@@ -29,6 +29,12 @@
       "synopsis": "Un agente federal abandona su retiro para resolver el asesinato de la mujer que le donará el corazón para su recuperación.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/fomtmolo50f2"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -36,7 +42,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T00:25:16.000Z",
+      "updatedAt": "2026-12-05T00:25:19.000Z",
       "updatedBy": "GatoPlay"
     },
     {
