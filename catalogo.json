@@ -8,6 +8,41 @@
   },
   "items": [
     {
+      "id": "tmdb_1827764",
+      "type": "movie",
+      "title": "Family Guy El mejor Santa Claus",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "9.0",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Animación"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sacCcCWSpdSafOL95f7F8IwIjnW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
+      "subtitle": "",
+      "synopsis": "Brian descubre que el chocolate le da una voz angelical, pero le advierten que si come demasiado, morirá. Mientras tanto, Peter está devastado porque eligen a Cleveland para hacer de Papá Noel en su lugar.",
+      "servers": [
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/bpoen6f1q8k9"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/DzBBwV4MyJskr9x"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T19:41:47.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1518204",
       "type": "movie",
       "title": "Allen",
