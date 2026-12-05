@@ -22,6 +22,7 @@
     "cast_enabled": false
   },
   "disabled_genres": [
+    "Documental",
     "Historia",
     "Música",
     "Misterio",
@@ -30,5 +31,5 @@
     "Western",
     "Guerra y Política"
   ],
-  "updated_at": "2026-12-03T11:36:24.610Z"
+  "updated_at": "2026-12-05T05:14:18.869Z"
 }
