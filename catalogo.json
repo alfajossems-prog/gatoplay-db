@@ -26,6 +26,12 @@
       "synopsis": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/s7tqhxexng56"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T05:49:08.000Z",
+      "updatedAt": "2026-12-05T05:49:10.000Z",
       "updatedBy": "GatoPlay"
     },
     {
