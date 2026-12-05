@@ -28,6 +28,12 @@
       "synopsis": "Se acerca el Concurso Anual de Verduras Gigantes y se desata una auténtica “vegetalmanía” en el pueblo donde residen Wallace y Gromit. Los dos amigos, tan emprendedores como siempre, se están haciendo de oro con su nuevo invento, el sistema “Anti-Pesto”, una forma humanitaria de controlar a los conejos que intentan invadir los preciados huertos. De pronto, todo se viene abajo cuando una enorme, misteriosa y voraz “bestia” empieza a aterrorizar al vecindario, atacando los huertos de noche y destrozándolo todo a su paso.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239180"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -47,7 +53,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T14:24:27.000Z",
+      "updatedAt": "2026-12-05T14:33:37.000Z",
       "updatedBy": "GatoPlay"
     },
     {
