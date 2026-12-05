@@ -27,6 +27,12 @@
       "synopsis": "Un ladrón en libertad condicional se hace pasar por policía para recuperar un diamante que escondió en una estación policíaca.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/sz16syldjqm4"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T02:13:03.000Z",
+      "updatedAt": "2026-12-05T02:13:07.000Z",
       "updatedBy": "GatoPlay"
     },
     {
