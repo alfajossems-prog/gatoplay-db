@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_11001",
+      "type": "movie",
+      "title": "De ladrón a policía",
+      "year": "1999",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/odeiv4PIh1AA0S0OvUNIZWxuamx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xDKuTzBVpJPqFc39H4hctrle87T.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/174949",
+      "synopsis": "Un ladrón en libertad condicional se hace pasar por policía para recuperar un diamante que escondió en una estación policíaca.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/VGdZRZrV6bcKA4O"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-05T02:13:03.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1659155",
       "type": "movie",
       "title": "Los creyentes",
