@@ -62,6 +62,12 @@
       "synopsis": "Para salvar su carrera, un ejecutivo publicitario cuarentón se une a unos veinteañeros en una alocada despedida de soltero en Miami cuando lo agregan por error al chat grupal.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239152"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -81,7 +87,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-05T01:57:46.000Z",
+      "updatedAt": "2026-12-05T02:06:09.000Z",
       "updatedBy": "GatoPlay"
     },
     {
