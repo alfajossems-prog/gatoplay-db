@@ -8,6 +8,54 @@
   },
   "items": [
     {
+      "id": "tmdb_4327",
+      "type": "movie",
+      "title": "Los ángeles de Charlie",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.9",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ciIJVVTyHmJWbvUXZ6fmFGzBpWW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bgEsPwPqz7hwAu98U0ajduHP2ma.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957312850",
+      "synopsis": "Una peculiar agencia de detectives dirigida por el multimillonario Charlie tiene en sus filas a Natalie (Cameron Diaz), Dylan (Drew Barrymore) y Alex (Lucy Liu), tres expertas en artes marciales, en disfraces y en la más avanzada tecnología. Juntas tendrán que ocuparse de un caso muy importante: el secuestro del genio de la informática Eric Knox (Sam Rockwell) por su rival Roger Corwin (Tim Curry). Si no consiguen liberarlo, quedaría destruida la intimidad de todo el mundo, incluido Charlie, su misterioso jefe.",
+      "servers": [
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239205"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/w2dfoflkhvfk"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/0LL4Wz3orxubd9d"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/Gg1YnLea"
+        }
+      ],
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-06T01:25:56.060Z",
+      "updatedBy": "Mauricio"
+    },
+    {
       "id": "tmdb_75948",
       "type": "movie",
       "title": "El brujo y la serpiente blanca",
