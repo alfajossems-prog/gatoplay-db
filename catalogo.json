@@ -26,6 +26,12 @@
       "synopsis": "El teniente coronel Soshnikov, el capitán Muravyov y el mayor Zakharov. Tres edades, tres personajes diferentes, tres destinos diferentes, que están destinados a encontrarse en la base militar de Khmeimim.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/x89ckt5maspa"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T12:34:48.000Z",
+      "updatedAt": "2026-12-06T12:34:51.000Z",
       "updatedBy": "GatoPlay"
     },
     {
