@@ -27,12 +27,6 @@
       "synopsis": "Los investigadores de fenómenos paranormales Ed y Lorraine Warren se enfrentan a un nuevo caso: el de un hombre acusado de un terrible asesinato, que asegura haber sido poseído por un demonio.",
       "servers": [
         {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239215"
-        },
-        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -43,16 +37,10 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/DejqlJrQJmikMbY"
-        },
-        {
-          "name": "Pixeldrain",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://pixeldrain.com/u/9wCH82RF"
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T16:25:59.000Z",
+      "updatedAt": "2026-12-06T16:22:37.000Z",
       "updatedBy": "GatoPlay"
     },
     {
@@ -5368,7 +5356,7 @@
     {
       "id": "tmdb_288672",
       "type": "series",
-      "title": "Ein Volksfeind",
+      "title": "Orgullo y prejuicio",
       "year": "1937",
       "quality": "1080p",
       "language": "LATINO",
@@ -5380,7 +5368,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/4K2cdHwXRTHX01zMIbgtk0uNXUX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "subtitle": "",
-      "synopsis": "",
+      "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
       "seasons": [
         {
           "season_number": 1,
@@ -5556,7 +5544,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-04T11:54:37.380Z",
+      "updatedAt": "2026-12-06T16:26:37.363Z",
       "updatedBy": "Mauricio"
     },
     {
