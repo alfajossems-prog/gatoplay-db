@@ -26,6 +26,12 @@
       "synopsis": "La historia de la película se basa en la leyenda china y se centra en un joven estudiante (Raymond Lam) que se enamora de una bella mujer (Huang Shengyi), sin saber que ella es una serpiente blanca que ha tomado forma humana. Un monje llamado Fahai (Jet Li) interviene para salvar el alma de joven encerrando a la serpiente blanca en un pozo profundo. Nuevo remake de un clásico de la Shaw Brothers. La cinta original de 1962, White Snake, ya tuvo una adaptación en 1993 titulada Green Snake que dirigio Tsui Hark y protagonizó entre otros, Maggie Cheung.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239206"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -45,7 +51,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T01:16:41.000Z",
+      "updatedAt": "2026-12-06T01:23:06.000Z",
       "updatedBy": "GatoPlay"
     },
     {
