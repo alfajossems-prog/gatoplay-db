@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_8960",
+      "type": "movie",
+      "title": "Hancock",
+      "year": "2008",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Fantasía",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5QkoSqDPwSVWx51r2lBCUre7GzE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xh0ZRdnL4pSqfW73HBf97xiNEFP.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951905723",
+      "synopsis": "Un desaliñado superhéroe llamado Hancock protege a los ciudadanos de Los Ángeles, pero provoca grandes daños colaterales después de realizar sus actos heroicos. Eso está bien con Hancock; a él no le importa lo que la gente piense y se le puede encontrar descansando en la banca de un parque, como salvando a una damisela en apuros. pero cuando salva la vida de un ejecutivo y conoce a su hermosa esposa, descubre que también tiene sentimientos.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/xgb089qb1LTkdrx"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T00:45:59.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_522241",
       "type": "movie",
       "title": "El espía inglés",
