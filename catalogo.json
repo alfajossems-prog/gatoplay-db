@@ -109,6 +109,12 @@
       "synopsis": "El terrible accidente automovilístico enlanza la vida de tres personas de clases sociales distintas con algo en común con el amor, la perdida y los perros.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239200"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -128,7 +134,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T00:37:16.000Z",
+      "updatedAt": "2026-12-06T00:51:35.000Z",
       "updatedBy": "GatoPlay"
     },
     {
