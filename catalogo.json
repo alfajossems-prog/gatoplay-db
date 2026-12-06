@@ -25,6 +25,12 @@
       "synopsis": "Ricky Bobby se introduce por primera vez en los circuitos de carreras como “jackman” para el descuidado piloto Terry Cheveaux y, accidentalmente, consigue su gran oportunidad para pilotar cuando Cheveaux hace una parada no programada en una carrera para zamparse un sándwich de pollo. Ricky salta dentro del coche y... empieza la balada de Ricky Bobby.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/h3o4g0uhf5nr"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -32,7 +38,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T02:32:44.000Z",
+      "updatedAt": "2026-12-06T02:32:46.000Z",
       "updatedBy": "GatoPlay"
     },
     {
