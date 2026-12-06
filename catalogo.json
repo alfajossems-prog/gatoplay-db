@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_818415",
+      "type": "movie",
+      "title": "Pilotos de Guerra: Una Historia Sobre el Honor y la Gloria",
+      "year": "2021",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.9",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Bélica"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/be8QfFTIOLG2dEaqladEFcWv1hO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yjCSTlT2Ni4hXdvQZLwAyTh3LqY.jpg",
+      "subtitle": "",
+      "synopsis": "El teniente coronel Soshnikov, el capitán Muravyov y el mayor Zakharov. Tres edades, tres personajes diferentes, tres destinos diferentes, que están destinados a encontrarse en la base militar de Khmeimim.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/rgWyXpJ4BJIb2w4"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T12:34:48.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_18240",
       "type": "movie",
       "title": "La propuesta",
