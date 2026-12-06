@@ -67,7 +67,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962111455",
       "synopsis": "La familia Garrity debe abandonar la seguridad del búnker de Groenlandia y embarcarse en un peligroso viaje a través del diezmado páramo helado de Europa para encontrar un nuevo hogar.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T18:38:30.000Z",
+      "updatedAt": "2026-12-06T18:47:16.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -87,6 +87,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/WP1nemKE"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239218"
         }
       ]
     },
