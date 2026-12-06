@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_840464",
+      "type": "movie",
+      "title": "El día del fin del mundo: Migración",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Suspense",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uoFJ6nGGvf8moZGpharm8Qyrpzm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962111455",
+      "synopsis": "La familia Garrity debe abandonar la seguridad del búnker de Groenlandia y embarcarse en un peligroso viaje a través del diezmado páramo helado de Europa para encontrar un nuevo hogar.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T18:36:37.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/VrvQmgBKkmtKrgJ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_524047",
       "type": "movie",
       "title": "El Día del Fin del Mundo",
