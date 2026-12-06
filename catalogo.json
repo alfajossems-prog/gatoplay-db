@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_13207",
+      "type": "movie",
+      "title": "Viernes 13",
+      "year": "2009",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.8",
+      "featured": false,
+      "genres": [
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wYQA4UwVLaI4Sf0d5IXEhGO2Ueh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/564Ei4zy6X2JfdBIW4PSeGfyqkI.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952139938",
+      "synopsis": "Buscando a su hermana desaparecida, Clay se dirige al bosque del legendario Crystal Lake, donde tropieza con los viejos y decrépitos restos de una cabaña que yace detrás de unos árboles cubiertos por denso musgo. Y esto no es lo único que se esconde entre la maleza… En contra del consejo de la policía y las advertencias de los habitantes de la zona, Clay continúa con su búsqueda, ayudado por una joven mujer que ha conocido entre un grupo de jóvenes estudiantes preparados para pasar un emocionante fin de semana. Sin embargo, ellos están a punto de encontrar algo más que no habían tenido en cuenta.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T20:56:46.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/BYXj90Gdb2cybAO"
+        }
+      ]
+    },
+    {
       "id": "tmdb_14430",
       "type": "movie",
       "title": "La Ley de Herodes",
