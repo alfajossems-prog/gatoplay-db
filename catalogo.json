@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_14430",
+      "type": "movie",
+      "title": "La Ley de Herodes",
+      "year": "1999",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.0",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Misterio",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/653dXbr6dXffXG0oN8OfZGShFRP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jVdPh0yUYnZZuNiwqP6BcZhDYZT.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962488622",
+      "synopsis": "México, 1949. La fábula de un conserje que se convirtió en alcalde de un pequeño pueblo perdido en el desierto mexicano, que gradualmente se da cuenta de lo lejos que puede llegar su nuevo poder y corrupción.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/K48bmyO8Wgc0dg9"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T20:53:12.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_68726",
       "type": "movie",
       "title": "Titanes Del Pacífico",
