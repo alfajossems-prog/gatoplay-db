@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_39254",
+      "type": "movie",
+      "title": "Gigantes de Acero",
+      "year": "2011",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2iYS1XVm8vh5vokZhO3N4dtgODn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2t8uXcm5CuChOoX5gEKl918yv6I.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953000633",
+      "synopsis": "En un futuro no muy lejano el boxeo es robótico: en los combates ya no se enfrentan seres humanos, sino robots humanoides, sofisticadas máquinas diseñadas para luchar. Charlie Kenton, un antiguo boxeador que casi llegó a alcanzar la gloria, está pasando una mala racha como promotor de combates. Un día, encuentra un viejo robot desechado y, al comprobar que es un gran boxeador, decide entrenarlo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/7kqXWaywRkcA70r"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T03:16:11.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_64682",
       "type": "movie",
       "title": "El gran Gatsby",
