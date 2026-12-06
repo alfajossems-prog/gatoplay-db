@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_522241",
+      "type": "movie",
+      "title": "El espía inglés",
+      "year": "2020",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Historia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ds77Sa621scYbnl3T9joIFiaTPK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sFEDBymGs32vSZ5rkfGWYpQpaEf.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957197283",
+      "synopsis": "Durante la Guerra Fría entre Estados Unidos y Rusia, el ingeniero eléctrico inglés Greville Wynne (Benedict Cumberbatch) es reclutado como espía en el MI6, servicio de inteligencia británico. Cuando la crisis de los misiles cubanos promete inclinar la balanza a favor del país soviético, Wynne comenzará a trabajar con la CIA para filtrar información sobre el plan que tienen en marcha los rusos y así evitar una catástrofe.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/kKJG7ZRko7HOJGZ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T00:39:48.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_55",
       "type": "movie",
       "title": "Amores perros",
