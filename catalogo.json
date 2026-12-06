@@ -37,10 +37,16 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/klWlooDLvpfOqyZ"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/LbSrmGhj"
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T00:54:03.000Z",
+      "updatedAt": "2026-12-06T00:57:24.000Z",
       "updatedBy": "GatoPlay"
     },
     {
