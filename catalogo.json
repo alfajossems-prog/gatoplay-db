@@ -25,6 +25,12 @@
       "synopsis": "En está ocasión, Lorraine y Ed Warren viajan al norte de Londres para ayudar a una madre soltera que cría a cuatro hijos sola en una casa plagada de espíritus malignos.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239216"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -44,7 +50,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T16:29:33.000Z",
+      "updatedAt": "2026-12-06T16:31:53.000Z",
       "updatedBy": "GatoPlay"
     },
     {
