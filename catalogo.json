@@ -104,6 +104,12 @@
       "synopsis": "Nueva York, años 20. En la alta sociedad norteamericana, llama la atención la presencia de Jay Gatsby, un hombre misterioso e inmensamente rico, al que todos consideran un advenedizo, lo que no impide que acudan a sus fastuosas fiestas en su gran mansión de Long Island. Gatsby vive obsesionado con la idea de recuperar al amor que dejó escapar años atrás. Para ello se hará amigo de su vecino recién llegado, el joven Nick Carraway.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239210"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -123,7 +129,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T03:11:08.000Z",
+      "updatedAt": "2026-12-06T03:22:19.000Z",
       "updatedBy": "GatoPlay"
     },
     {
