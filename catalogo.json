@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_18240",
+      "type": "movie",
+      "title": "La propuesta",
+      "year": "2009",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7pSdQ7KngvmwtqAgdGFTl5W4fWE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ojgXOhVi9Yk8irDpRfDkIzdD1LK.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952193665",
+      "synopsis": "Cuando se entera de que está en peligro de perder su estatus de visado y de ser deportada, la arrogante redactora de libros Margaret Tate obliga a su asistente, Andrew Paxton, a casarse con ella.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/LyqkB6LovguRp68"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T03:21:58.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_39254",
       "type": "movie",
       "title": "Gigantes de Acero",
