@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_64682",
+      "type": "movie",
+      "title": "El gran Gatsby",
+      "year": "2013",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/j4lLlVyOLzNVlLcBz6UGsAvSG2V.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cf4YmtSnNhdG7s9ERmXyaDEznEw.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953670396",
+      "synopsis": "Nueva York, años 20. En la alta sociedad norteamericana, llama la atención la presencia de Jay Gatsby, un hombre misterioso e inmensamente rico, al que todos consideran un advenedizo, lo que no impide que acudan a sus fastuosas fiestas en su gran mansión de Long Island. Gatsby vive obsesionado con la idea de recuperar al amor que dejó escapar años atrás. Para ello se hará amigo de su vecino recién llegado, el joven Nick Carraway.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/KJ1kxaPvqpioDG"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T03:07:56.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_664413",
       "type": "movie",
       "title": "365 días",
