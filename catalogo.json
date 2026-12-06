@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_577922",
+      "type": "movie",
+      "title": "Tenet",
+      "year": "2020",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jFAi1Uv3JjNPEgjKuneG5mBlAvA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956912469",
+      "synopsis": "Una acción épica que gira en torno al espionaje internacional, los viajes en el tiempo y la evolución, en la que un agente secreto debe evitar la Tercera Guerra Mundial.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/ogAqbp7lBRCJyDa"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T00:58:38.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1400940",
       "type": "movie",
       "title": "Clayface",
