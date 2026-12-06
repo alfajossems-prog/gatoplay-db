@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_9718",
+      "type": "movie",
+      "title": "Ricky Bobby: Loco por la velocidad",
+      "year": "2006",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zX5FH0aTvfDMduBhXnOL7lBVIbk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qTVgXx0pgBmsGqc8wJsfbd71ppa.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952215115",
+      "synopsis": "Ricky Bobby se introduce por primera vez en los circuitos de carreras como “jackman” para el descuidado piloto Terry Cheveaux y, accidentalmente, consigue su gran oportunidad para pilotar cuando Cheveaux hace una parada no programada en una carrera para zamparse un sándwich de pollo. Ricky salta dentro del coche y... empieza la balada de Ricky Bobby.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/86raD2Brq0uowkY"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T02:32:44.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_4327",
       "type": "movie",
       "title": "Los ángeles de Charlie",
