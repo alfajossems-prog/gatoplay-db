@@ -8,6 +8,40 @@
   },
   "items": [
     {
+      "id": "tmdb_1561687",
+      "type": "movie",
+      "title": "Un destino en Corea",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8bIkhMcRg2lFKV7J5ZtbTEwU3UH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5MaWBfAxdlbsqDpq8mjCBNVoLM3.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962200079",
+      "synopsis": "Una mujer de un pueblito en Tamil Nadu, India, se muda a Corea del Sur, su país soñado, pero encontrar su lugar en esas nuevas tierras no le resulta tan fácil.",
+      "servers": [
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/0dsfsjb38hwb"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/xOzDmeyMwxTkG4g"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T12:39:13.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_818415",
       "type": "movie",
       "title": "Pilotos de Guerra: Una Historia Sobre el Honor y la Gloria",
