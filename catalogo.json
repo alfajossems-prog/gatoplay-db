@@ -70,6 +70,12 @@
       "synopsis": "Riley, ahora adolescente, enfrenta una reforma en la Central de sus emociones. Alegría, Tristeza, Ira, Miedo y Asco deben adaptarse a la llegada de nuevas emociones: Ansiedad, Vergüenza, Envidia y Ennui.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239208"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -89,7 +95,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T02:40:36.000Z",
+      "updatedAt": "2026-12-06T02:49:55.000Z",
       "updatedBy": "GatoPlay"
     },
     {
