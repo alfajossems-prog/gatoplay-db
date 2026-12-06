@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_524047",
+      "type": "movie",
+      "title": "El Día del Fin del Mundo",
+      "year": "2020",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/XIfs0NIJWTeBwOntYtdP8zbrzn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2Fk3AB8E9dYIBc2ywJkxk8BTyhc.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956993159",
+      "synopsis": "Un matrimonio a punto de separarse debe tratar de garantizar la seguridad de su hijo y ellos mismos cuando una catástrofe se avecina hacia el planeta. Un objeto del espacio está a punto de colisionar con la Tierra y esta familia es escogida para entrar en un búnker subterráneo. Sin embargo, tienen poco tiempo. Tan solo cuentan con 48 horas antes de que el mundo que conocen se destruya para siempre.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/voA9or9MY2f4gRl"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T18:32:06.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_259693",
       "type": "movie",
       "title": "El Conjuro 2",
