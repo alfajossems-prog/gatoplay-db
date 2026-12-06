@@ -25,6 +25,12 @@
       "synopsis": "Una mujer de un pueblito en Tamil Nadu, India, se muda a Corea del Sur, su país soñado, pero encontrar su lugar en esas nuevas tierras no le resulta tan fácil.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239214"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -44,7 +50,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T12:40:58.000Z",
+      "updatedAt": "2026-12-06T12:43:27.000Z",
       "updatedBy": "GatoPlay"
     },
     {
