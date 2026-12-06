@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_75948",
+      "type": "movie",
+      "title": "El brujo y la serpiente blanca",
+      "year": "2011",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/woYStyBxObtdF3rc3AwnqvcXOzr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oIXnmpQXADWUF8JXSjKNlSw78qk.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953489811",
+      "synopsis": "La historia de la película se basa en la leyenda china y se centra en un joven estudiante (Raymond Lam) que se enamora de una bella mujer (Huang Shengyi), sin saber que ella es una serpiente blanca que ha tomado forma humana. Un monje llamado Fahai (Jet Li) interviene para salvar el alma de joven encerrando a la serpiente blanca en un pozo profundo. Nuevo remake de un clásico de la Shaw Brothers. La cinta original de 1962, White Snake, ya tuvo una adaptación en 1993 titulada Green Snake que dirigio Tsui Hark y protagonizó entre otros, Maggie Cheung.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/ro6jYqj67QsePx"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T01:11:23.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_292296",
       "type": "movie",
       "title": "Los Angeles Azules and Los Angeles de Charly: Duelo de Videos",
