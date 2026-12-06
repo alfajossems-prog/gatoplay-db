@@ -27,6 +27,12 @@
       "synopsis": "Durante la Guerra Fría entre Estados Unidos y Rusia, el ingeniero eléctrico inglés Greville Wynne (Benedict Cumberbatch) es reclutado como espía en el MI6, servicio de inteligencia británico. Cuando la crisis de los misiles cubanos promete inclinar la balanza a favor del país soviético, Wynne comenzará a trabajar con la CIA para filtrar información sobre el plan que tienen en marcha los rusos y así evitar una catástrofe.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/0tru13d0patl"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T00:39:48.000Z",
+      "updatedAt": "2026-12-06T00:39:50.000Z",
       "updatedBy": "GatoPlay"
     },
     {
