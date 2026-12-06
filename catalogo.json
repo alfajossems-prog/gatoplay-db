@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_1022789",
+      "type": "movie",
+      "title": "IntensaMente 2",
+      "year": "2024",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4HEJdpcmTGm3BWWic31G4aCnuC6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961171130",
+      "synopsis": "Riley, ahora adolescente, enfrenta una reforma en la Central de sus emociones. Alegría, Tristeza, Ira, Miedo y Asco deben adaptarse a la llegada de nuevas emociones: Ansiedad, Vergüenza, Envidia y Ennui.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/q7QewKra99hzgDQ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T02:38:25.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_9718",
       "type": "movie",
       "title": "Ricky Bobby: Loco por la velocidad",
