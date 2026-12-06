@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_423108",
+      "type": "movie",
+      "title": "El Conjuro 3: El diablo me obligó a hacerlo",
+      "year": "2021",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Misterio",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/k8HN29t4VxiOagq9jaVVwZJ6wIB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/p26c040MErns7DJYhisa1CpVB5i.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957263857",
+      "synopsis": "Los investigadores de fenómenos paranormales Ed y Lorraine Warren se enfrentan a un nuevo caso: el de un hombre acusado de un terrible asesinato, que asegura haber sido poseído por un demonio.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/DejqlJrQJmikMbY"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T16:22:34.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1561687",
       "type": "movie",
       "title": "Un destino en Corea",
