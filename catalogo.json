@@ -28,6 +28,12 @@
       "synopsis": "México, 1949. La fábula de un conserje que se convirtió en alcalde de un pequeño pueblo perdido en el desierto mexicano, que gradualmente se da cuenta de lo lejos que puede llegar su nuevo poder y corrupción.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/izi7tisfmwrl"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -35,7 +41,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T20:53:12.000Z",
+      "updatedAt": "2026-12-06T20:53:15.000Z",
       "updatedBy": "GatoPlay"
     },
     {
