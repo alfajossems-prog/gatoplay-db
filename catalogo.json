@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_664413",
+      "type": "movie",
+      "title": "365 días",
+      "year": "2020",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jz8T3hrU6GuMqSuQ4Rbd4MJUeaq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956812025",
+      "synopsis": "Massimo es miembro de la mafia siciliana y Laura es una directora de ventas. Ella no espera que un viaje a Sicilia salve su relación, pero Massimo la secuestrará durante 365 días para que se enamore de él.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/v29BJxxwmZU4zZZ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-06T02:44:25.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1022789",
       "type": "movie",
       "title": "IntensaMente 2",
