@@ -25,14 +25,26 @@
       "synopsis": "En está ocasión, Lorraine y Ed Warren viajan al norte de Londres para ayudar a una madre soltera que cría a cuatro hijos sola en una casa plagada de espíritus malignos.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ukpamcoyvjfh"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/v96zG7VloDCJmq"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/ejENx5wY"
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T16:28:10.000Z",
+      "updatedAt": "2026-12-06T16:29:33.000Z",
       "updatedBy": "GatoPlay"
     },
     {
