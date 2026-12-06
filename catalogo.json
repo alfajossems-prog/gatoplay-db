@@ -26,6 +26,12 @@
       "synopsis": "El terrible accidente automovilístico enlanza la vida de tres personas de clases sociales distintas con algo en común con el amor, la perdida y los perros.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ssucqcmufch4"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T00:34:27.000Z",
+      "updatedAt": "2026-12-06T00:34:30.000Z",
       "updatedBy": "GatoPlay"
     },
     {
