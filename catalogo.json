@@ -8,6 +8,48 @@
   },
   "items": [
     {
+      "id": "tmdb_331979",
+      "type": "series",
+      "title": "Delirio Mortal",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Misterio",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aJboceWct3FYptVPavlhUOjiiSe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cae4gjklRHnzQTmVCxpZnOdPw71.jpg",
+      "subtitle": "",
+      "synopsis": "Una profesora de un pueblo pequeño (Wan) intenta probar la inocencia de su padre (Narong), quien se convierte en el principal sospechoso de un asesinato mientras lidia con demencia y oscuros rumores sobre la leyenda local del \"Phii Pong\".",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T19:46:35.000Z",
+      "updatedBy": "GatoPlay",
+      "seasons": [
+        {
+          "season_number": 1,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title": "Episodio 1",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/Qg7D1wMGQ6C0LGA"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tmdb_741998",
       "type": "movie",
       "title": "El vínculo",
