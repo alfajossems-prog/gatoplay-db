@@ -8372,6 +8372,12 @@
       "synopsis": "Un grupo de ladrones planea su gran asalto final. Robar los 120 millones de dólares en efectivo que todos los días se sacan de la circulación y son destruidos por la Reserva Federal. Adelantarse a la policía de Los Ángeles y llegar primero al dinero será su reto.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239232"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -8391,7 +8397,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T05:24:24.000Z",
+      "updatedAt": "2026-12-07T05:26:53.000Z",
       "updatedBy": "GatoPlay"
     },
     {
