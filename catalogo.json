@@ -118,7 +118,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951633578",
       "synopsis": "En el año 1970, por caprichos del destino, el joven médico escocés Dr. Nicholas Garrigan acaba ejerciendo su profesión en Uganda, un país del que no sabía nada, y allí se ve irreversiblemente unido a un temible personaje: Idi Amin, el reciente nombrado presidente del país africano que comienza a gobernar de forma cruel y sanguinaria. Garrigan comienza a ser el médico personal de un dictador del que se dijo que llegó a practicar el canibalismo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T21:16:14.000Z",
+      "updatedAt": "2026-12-07T21:27:37.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -138,6 +138,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/yW5ka2hY"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239267"
         }
       ]
     },
