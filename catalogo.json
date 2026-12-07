@@ -8,6 +8,47 @@
   },
   "items": [
     {
+      "id": "tmdb_300054",
+      "type": "series",
+      "title": "Baki-Dou: El samurái invencible",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "9.0",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Action & Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wViuuy27uauEs3A8Vn69Q43MFAQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg",
+      "subtitle": "",
+      "synopsis": "Baki y los luchadores de la arena subterránea deben combatir una amenaza que regresa de la muerte: Musashi Miyamoto, el mejor samurái de Japón.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T21:36:39.000Z",
+      "updatedBy": "GatoPlay",
+      "seasons": [
+        {
+          "season_number": 1,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title": "Episodio 1",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/zkPGl8wDeLtYBJY"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tmdb_1314481",
       "type": "movie",
       "title": "El diablo viste a la moda 2",
