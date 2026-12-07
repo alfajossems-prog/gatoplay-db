@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T12:55:54.000Z",
+      "updatedAt": "2026-12-07T13:02:59.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -71,6 +71,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/gnKLDqrG"
+                }
+              ]
+            },
+            {
+              "episode_number": 4,
+              "title": "Episodio 4",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/VHbGFdAD"
                 }
               ]
             }
