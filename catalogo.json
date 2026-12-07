@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_181812",
+      "type": "movie",
+      "title": "Star Wars: El ascenso de Skywalker",
+      "year": "2019",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oeQxq6If4DcW6ADIYCF9SQwKov.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/auJKGst3vXpJozHZh4nMFs0xWIU.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956697285",
+      "synopsis": "Un año después de los eventos de \"Los últimos Jedi\", los restos de la Resistencia se enfrentarán una vez más a la Primera Orden, involucrando conflictos del pasado y del presente. Mientras tanto, el antiguo conflicto entre los Jedi y los Sith llegará a su clímax, lo que llevará a la saga de los Skywalker a un final definitivo. Final de la trilogía iniciada con \"El despertar de la Fuerza\".",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/WpzYL8X00xFRzJ"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T16:49:53.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1492640",
       "type": "movie",
       "title": "UNABOMBER",
