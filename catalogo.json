@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1523",
+      "type": "movie",
+      "title": "El último rey de Escocia",
+      "year": "2006",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xcrjndiih15ujufz8zEfBu06dOJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tO40eTUxPoKrmMKBDWViA9pVYg3.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951633578",
+      "synopsis": "En el año 1970, por caprichos del destino, el joven médico escocés Dr. Nicholas Garrigan acaba ejerciendo su profesión en Uganda, un país del que no sabía nada, y allí se ve irreversiblemente unido a un temible personaje: Idi Amin, el reciente nombrado presidente del país africano que comienza a gobernar de forma cruel y sanguinaria. Garrigan comienza a ser el médico personal de un dictador del que se dijo que llegó a practicar el canibalismo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T21:02:26.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/lPOM7BXkomC7rbQ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_872585",
       "type": "movie",
       "title": "Oppenheimer",
