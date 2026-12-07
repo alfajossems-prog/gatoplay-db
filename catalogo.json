@@ -8,38 +8,6 @@
   },
   "items": [
     {
-      "id": "tmdb_1117898",
-      "type": "movie",
-      "title": "El gato con sombrero",
-      "year": "2026",
-      "quality": "1080p",
-      "language": "LATINO",
-      "rating": "7.3",
-      "featured": false,
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Aventura",
-        "Familia",
-        "Comedia"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/5rS3PbnARmbbL3LiLhEX3Tr0l6k.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg",
-      "subtitle": "",
-      "synopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
-      "servers": [
-        {
-          "name": "Streamtape",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://cdn.filehosting.io/dd927959-d174-48ba-b9f4-cff3b92644e4?expires=1796669365&filename=Screen_Recording_20261206_214818.mp4&id=IiCF5vljV&sig=4985c8434e8a5685237156ed0bfd5593dc5efbb0078e82de7688440c5c6d4c28"
-        }
-      ],
-      "createdBy": "Mauricio",
-      "updatedAt": "2026-12-07T18:35:13.380Z",
-      "updatedBy": "Mauricio"
-    },
-    {
       "id": "tmdb_181812",
       "type": "movie",
       "title": "Star Wars: El ascenso de Skywalker",
