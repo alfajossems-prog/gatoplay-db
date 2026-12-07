@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_239563",
+      "type": "movie",
+      "title": "St. Vincent",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/1bb7MTHCIPhpKZFysDpxNaNrdMk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ltTMapHOSqmgMvVHVxdRkH6EQ9V.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954594701",
+      "synopsis": "Maggie es una madre separada que se muda a Brooklyn con su hijo de 12 años, Oliver. Al tener que trabajar muchas horas, no le queda más opción que dejar a Oliver al cargo de su nuevo vecino, Vincent, un jubilado cascarrabias aficionado al alcohol y a las apuestas. Pronto, una peculiar amistad florece entre ellos. Junto a una stripper embarazada llamada Daka, Vincent conduce al chico por todas las paradas que conforman su rutina diaria: las carreras de caballos, el club de striptease, y su bar habitual. Pero mientras Vincent cree que ayuda a Oliver a hacerse un hombre, éste comienza a ver en el viejo gruñón algo que nadie más ve: un hombre incomprendido de buen corazón.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://bingeapi.st /embed/movie/1137888?"
+        }
+      ],
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-07T06:17:34.297Z",
+      "updatedBy": "Mauricio"
+    },
+    {
       "id": "tmdb_254630",
       "type": "series",
       "title": "12 12 12",
