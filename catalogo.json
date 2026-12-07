@@ -168,7 +168,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T19:13:03.000Z",
+      "updatedAt": "2026-12-07T19:16:06.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -321,6 +321,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239239"
+                }
+              ]
+            },
+            {
+              "episode_number": 8,
+              "title": "Episodio 8",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/G2JM99VQVKt1jwy"
                 }
               ]
             }
