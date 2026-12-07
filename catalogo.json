@@ -168,7 +168,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T19:19:07.000Z",
+      "updatedAt": "2026-12-07T19:22:13.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -321,6 +321,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239239"
+                }
+              ]
+            },
+            {
+              "episode_number": 7,
+              "title": "Episodio 7",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/1q7D4JKqgmsb0O"
                 }
               ]
             },
