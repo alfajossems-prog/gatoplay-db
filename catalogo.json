@@ -24,12 +24,25 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T12:52:42.000Z",
+      "updatedAt": "2026-12-07T12:55:50.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
           "season_number": 1,
           "episodes": [
+            {
+              "episode_number": 1,
+              "title": "Episodio 1",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/01a3GzxAgbsg0W"
+                }
+              ]
+            },
             {
               "episode_number": 2,
               "title": "Episodio 2",
