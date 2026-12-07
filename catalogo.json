@@ -8376,10 +8376,28 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://vkvideo.ru/video-243806275_456239232"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/5Bjc9HLT"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/5ibwvikx2voe"
+        },
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/rxQzmrLP4BCbVJ9"
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T05:44:09.025Z",
+      "updatedAt": "2026-12-07T05:47:39.800Z",
       "updatedBy": "Mauricio"
     },
     {
