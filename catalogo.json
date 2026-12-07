@@ -120,6 +120,12 @@
       "synopsis": "A Stuart Bloom se le encomienda la tarea de restaurar la realidad después de provocar un Armagedón multiverso.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/a3m7akzwz0ao"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -127,7 +133,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T23:52:24.000Z",
+      "updatedAt": "2026-12-07T23:52:26.000Z",
       "updatedBy": "GatoPlay"
     },
     {
