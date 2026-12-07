@@ -118,47 +118,17 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
       "subtitle": "",
       "synopsis": "A Stuart Bloom se le encomienda la tarea de restaurar la realidad después de provocar un Armagedón multiverso.",
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T21:26:03.000Z",
-      "updatedBy": "GatoPlay",
-      "seasons": [
+      "servers": [
         {
-          "season_number": 1,
-          "episodes": [
-            {
-              "episode_number": 1,
-              "title": "Episodio 1",
-              "subtitle": "",
-              "servers": [
-                {
-                  "name": "Streamtape",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://streamtape.com/e/qyWPAylKAatZvA"
-                },
-                {
-                  "name": "VOE",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://voe.sx/e/ia6ifxq3cjll"
-                },
-                {
-                  "name": "Pixeldrain",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://pixeldrain.com/u/YgdyyfqP"
-                },
-                {
-                  "name": "VK Video",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://vkvideo.ru/video-243806275_456239268"
-                }
-              ]
-            }
-          ]
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/MZlq93eDBVCmPp1"
         }
-      ]
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T23:52:24.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_936075",
