@@ -125,7 +125,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956266630",
       "synopsis": "Un horticultor de 90 años y veterano de la Guerra de Corea son atrapados transportando $3 millones en cocaína a través de Illinois para un cartel de la droga mexicana.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T20:20:21.000Z",
+      "updatedAt": "2026-12-07T20:43:21.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -145,6 +145,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/X2dzjthB"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239259"
         }
       ]
     },
