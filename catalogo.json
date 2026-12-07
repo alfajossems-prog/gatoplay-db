@@ -155,7 +155,7 @@
       "subtitle": "",
       "synopsis": "Una profesora de un pueblo pequeño (Wan) intenta probar la inocencia de su padre (Narong), quien se convierte en el principal sospechoso de un asesinato mientras lidia con demencia y oscuros rumores sobre la leyenda local del \"Phii Pong\".",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T20:12:29.000Z",
+      "updatedAt": "2026-12-07T20:34:52.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -251,6 +251,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239258"
+                }
+              ]
+            },
+            {
+              "episode_number": 4,
+              "title": "Episodio 4",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/jgJ24q84oYcmVk"
                 }
               ]
             }
