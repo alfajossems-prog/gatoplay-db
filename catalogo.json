@@ -184,6 +184,12 @@
       "synopsis": "Durante una visita a la madre de su prometido, una mujer debe combatir una misteriosa y perversa maldición que intenta apoderarse de su hija.",
       "servers": [
         {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239254"
+        },
+        {
           "name": "VOE",
           "quality": "1080p",
           "format": "MP4",
@@ -203,7 +209,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T19:43:51.000Z",
+      "updatedAt": "2026-12-07T20:12:46.000Z",
       "updatedBy": "GatoPlay"
     },
     {
