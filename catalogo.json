@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1314481",
+      "type": "movie",
+      "title": "El diablo viste a la moda 2",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/21dtgk3LLCZ1azQc0vLjHHLzJRu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962315280",
+      "synopsis": "Sigue la lucha de Miranda Priestly contra Emily Charlton, su ex asistente convertida en ejecutiva rival, mientras compiten por los ingresos por publicidad en medio de la decadencia de los medios impresos y Miranda se acerca a la jubilación.",
+      "servers": [
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239265"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T21:27:47.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_287620",
       "type": "series",
       "title": "Stuart no logra salvar el Universo",
