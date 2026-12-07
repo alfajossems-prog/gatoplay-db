@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T13:02:59.000Z",
+      "updatedAt": "2026-12-07T13:03:23.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -71,6 +71,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/gnKLDqrG"
+                }
+              ]
+            },
+            {
+              "episode_number": 3,
+              "title": "Episodio 3",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/l7qkZoaWyPi7pWZ"
                 }
               ]
             },
