@@ -8384,12 +8384,6 @@
           "url": "https://voe.sx/e/5ibwvikx2voe"
         },
         {
-          "name": "Streamtape",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://streamtape.com/e/rxQzmrLP4BCbVJ9"
-        },
-        {
           "name": "Pixeldrain",
           "quality": "1080p",
           "format": "MP4",
@@ -8397,8 +8391,8 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T05:26:53.000Z",
-      "updatedBy": "GatoPlay"
+      "updatedAt": "2026-12-07T05:39:15.105Z",
+      "updatedBy": "Mauricio"
     },
     {
       "id": "tmdb_72105",
