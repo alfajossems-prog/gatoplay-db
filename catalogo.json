@@ -6470,36 +6470,29 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "subtitle": "",
       "synopsis": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad.",
-      "servers": [
-        {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239223"
-        },
-        {
-          "name": "VOE",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://voe.sx/e/a4ccdqkommjs"
-        },
-        {
-          "name": "Streamtape",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://streamtape.com/e/Y1GdVmLGDRUvDxR"
-        },
-        {
-          "name": "Pixeldrain",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://pixeldrain.com/u/C1m3zB2Z"
-        }
-      ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T01:39:19.000Z",
+      "updatedAt": "2026-12-07T16:55:15.000Z",
       "updatedBy": "GatoPlay",
-      "hidden": true
+      "seasons": [
+        {
+          "season_number": 1,
+          "episodes": [
+            {
+              "episode_number": 4,
+              "title": "Episodio 4",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/2LMGfgFX"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "tmdb_1137888",
