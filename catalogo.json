@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T13:13:39.000Z",
+      "updatedAt": "2026-12-07T13:13:43.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -122,6 +122,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/oxk67gzQroSJo7y"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/szr3uuwhegdg"
                 }
               ]
             }
