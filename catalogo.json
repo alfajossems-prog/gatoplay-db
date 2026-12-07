@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_741998",
+      "type": "movie",
+      "title": "El vínculo",
+      "year": "2020",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.5",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Suspense",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/paryhRl64APzhImIGTkR2xDJPaL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tOOfXpIKyY80kY108pwSgLozgRA.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956942024",
+      "synopsis": "Durante una visita a la madre de su prometido, una mujer debe combatir una misteriosa y perversa maldición que intenta apoderarse de su hija.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/LQvMbDpoAQfRK2r"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T19:40:11.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_181812",
       "type": "movie",
       "title": "Star Wars: El ascenso de Skywalker",
