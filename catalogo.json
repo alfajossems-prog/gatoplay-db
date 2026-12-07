@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_936075",
+      "type": "movie",
+      "title": "Michael",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.6",
+      "featured": false,
+      "genres": [
+        "Música",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zm0KAbOjlt9eR5y7vDiL2dEOwMl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962314795",
+      "synopsis": "Narra la vida de Michael Jackson más allá de la música, recorriendo su trayectoria desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en un artista visionario cuya ambición creativa le impulsó a convertirse en el artista más grande del mundo.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/w7DPm607KpSJmXb"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T21:06:43.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1523",
       "type": "movie",
       "title": "El último rey de Escocia",
