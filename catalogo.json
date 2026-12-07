@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T02:25:05.000Z",
+      "updatedAt": "2026-12-07T02:27:29.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -73,6 +73,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/6uh2nyrfzhkc"
+                },
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/7FvYqMV9"
                 }
               ]
             },
