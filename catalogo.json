@@ -6527,7 +6527,7 @@
       "subtitle": "",
       "synopsis": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T19:21:33.000Z",
+      "updatedAt": "2026-12-07T19:21:36.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -6543,6 +6543,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/vx0AO60QD3S4G2r"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/m34uj5wnfiji"
                 }
               ]
             },
