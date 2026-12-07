@@ -25,7 +25,7 @@
       "subtitle": "",
       "synopsis": "Baki y los luchadores de la arena subterránea deben combatir una amenaza que regresa de la muerte: Musashi Miyamoto, el mejor samurái de Japón.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T21:36:42.000Z",
+      "updatedAt": "2026-12-07T21:39:30.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -47,6 +47,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/zbjo8m9gmflm"
+                },
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/3t17Ufgu"
                 }
               ]
             }
