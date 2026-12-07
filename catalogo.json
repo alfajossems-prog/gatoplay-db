@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_872585",
+      "type": "movie",
+      "title": "Oppenheimer",
+      "year": "2023",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.0",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Bélica"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1958345908",
+      "synopsis": "Película sobre el físico J. Robert Oppenheimer y su papel como desarrollador de la bomba atómica. Basada en el libro 'American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer' de Kai Bird y Martin J. Sherwin.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T20:33:42.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/PGZ21W3JK1Ix4Q"
+        }
+      ]
+    },
+    {
       "id": "tmdb_338562",
       "type": "series",
       "title": "La ley de Alicia",
