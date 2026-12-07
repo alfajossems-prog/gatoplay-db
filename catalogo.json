@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "Una profesora de un pueblo pequeño (Wan) intenta probar la inocencia de su padre (Narong), quien se convierte en el principal sospechoso de un asesinato mientras lidia con demencia y oscuros rumores sobre la leyenda local del \"Phii Pong\".",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T19:56:42.000Z",
+      "updatedAt": "2026-12-07T19:56:53.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -79,6 +79,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/L15EfuPt"
+                }
+              ]
+            },
+            {
+              "episode_number": 3,
+              "title": "Episodio 3",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/61m62baR0Xi9Jqd"
                 }
               ]
             }
