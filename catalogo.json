@@ -8363,22 +8363,23 @@
       "featured": false,
       "genres": [
         "Crimen",
-        "Suspenso",
+        "Suspense",
         "Acción"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/jt2R8J2ZRmVLND5TceMOGdZWjPn.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/gQEfeFzEDhvz1YB3JXU2yUZspmH.jpg",
-      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955907050",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955898711",
       "synopsis": "Un grupo de ladrones planea su gran asalto final. Robar los 120 millones de dólares en efectivo que todos los días se sacan de la circulación y son destruidos por la Reserva Federal. Adelantarse a la policía de Los Ángeles y llegar primero al dinero será su reto.",
       "servers": [
         {
-          "name": "VOE",
+          "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
-          "url": "https://vkvideo.ru/video_ext.php?oid=-243806275&id=456239019&hash=7a7fd4679b7324c9&hd=2_F3HX5EJOAAAAA==="
+          "url": "https://streamtape.com/e/rxQzmrLP4BCbVJ9"
         }
       ],
-      "updatedAt": "2026-11-29T14:15:52.958Z",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-07T05:22:54.000Z",
       "updatedBy": "GatoPlay"
     },
     {
