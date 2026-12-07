@@ -972,51 +972,6 @@
       "updatedBy": "GatoPlay"
     },
     {
-      "id": "tmdb_292296",
-      "type": "movie",
-      "title": "Los Angeles Azules and Los Angeles de Charly: Duelo de Videos",
-      "year": "",
-      "quality": "1080p",
-      "language": "LATINO",
-      "rating": "0.0",
-      "featured": false,
-      "genres": [],
-      "poster": "",
-      "backdrop": "",
-      "subtitle": "",
-      "synopsis": "",
-      "servers": [
-        {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239205"
-        },
-        {
-          "name": "VOE",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://voe.sx/e/w2dfoflkhvfk"
-        },
-        {
-          "name": "Streamtape",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://streamtape.com/e/0LL4Wz3orxubd9d"
-        },
-        {
-          "name": "Pixeldrain",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://pixeldrain.com/u/Gg1YnLea"
-        }
-      ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-06T01:26:28.939Z",
-      "updatedBy": "Mauricio",
-      "hidden": true
-    },
-    {
       "id": "tmdb_577922",
       "type": "movie",
       "title": "Tenet",
