@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T13:10:24.000Z",
+      "updatedAt": "2026-12-07T13:13:39.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -109,6 +109,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/VHbGFdAD"
+                }
+              ]
+            },
+            {
+              "episode_number": 6,
+              "title": "Episodio 6",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/oxk67gzQroSJo7y"
                 }
               ]
             }
