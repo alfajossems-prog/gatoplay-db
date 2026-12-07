@@ -27,6 +27,12 @@
       "synopsis": "Durante una visita a la madre de su prometido, una mujer debe combatir una misteriosa y perversa maldición que intenta apoderarse de su hija.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/fpv3ax3lff0i"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T19:40:11.000Z",
+      "updatedAt": "2026-12-07T19:40:18.000Z",
       "updatedBy": "GatoPlay"
     },
     {
