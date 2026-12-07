@@ -173,7 +173,7 @@
       "subtitle": "",
       "synopsis": "Una profesora de un pueblo pequeño (Wan) intenta probar la inocencia de su padre (Narong), quien se convierte en el principal sospechoso de un asesinato mientras lidia con demencia y oscuros rumores sobre la leyenda local del \"Phii Pong\".",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T20:37:58.000Z",
+      "updatedAt": "2026-12-07T20:48:36.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -294,6 +294,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/KmtEcvAq"
+                },
+                {
+                  "name": "VK Video",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://vkvideo.ru/video-243806275_456239264"
                 }
               ]
             }
