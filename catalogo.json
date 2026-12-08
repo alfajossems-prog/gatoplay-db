@@ -26,7 +26,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955284271",
       "synopsis": "En la década de 1970, en Los Ángeles, un par de detectives privados incompatibles investigan una chica desaparecida y la misteriosa muerte de una estrella porno.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T20:47:54.000Z",
+      "updatedAt": "2026-12-08T20:58:48.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -46,6 +46,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/muiHerzB"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239317"
         }
       ]
     },
