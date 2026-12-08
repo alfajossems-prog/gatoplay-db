@@ -21,12 +21,12 @@
         "Drama"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/lcN6FRm3AXaUEj4FDiZ9z1HTd7p.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
       "subtitle": "",
       "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T17:56:55.000Z",
-      "updatedBy": "GatoPlay",
+      "updatedAt": "2026-12-08T18:01:51.921Z",
+      "updatedBy": "Mauricio",
       "servers": [
         {
           "name": "Streamtape",
@@ -52,7 +52,8 @@
           "format": "MP4",
           "url": "https://vkvideo.ru/video-243806275_456239310"
         }
-      ]
+      ],
+      "logo": ""
     },
     {
       "id": "tmdb_8326",
