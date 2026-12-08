@@ -133,7 +133,7 @@
       "subtitle": "",
       "synopsis": "Tras un ataque sin precedentes contra su unidad, un oficial de alto rango a punto de retirarse lidera una peligrosa misión que lo obliga a enfrentar su pasado.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T00:58:15.000Z",
+      "updatedAt": "2026-12-08T01:28:06.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -229,6 +229,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239277"
+                }
+              ]
+            },
+            {
+              "episode_number": 4,
+              "title": "Episodio 4",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/MJpmyJmGJKiBGp"
                 }
               ]
             },
