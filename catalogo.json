@@ -27,7 +27,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954890431",
       "synopsis": "La actriz e ídolo de Naruto, la controvertida Yukie Fujikaze, es en realidad la heredera al trono en el país de la Nieve, el cual se encuentra bajo el yugo de su severo tío y secuaces. Naruto, Sasuke y Sakura, acompañados por el maestro Kakashi y la compañía cinematográfica, llevarán de vuelta a su país a la princesa Yukie bajo el pretexto de rodar allí una escena... pero Yukie no estará muy dispuesta a regresar a su tierra natal...",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T14:35:08.000Z",
+      "updatedAt": "2026-12-08T14:42:05.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -41,6 +41,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/rqr387ylv4in"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/a3eqquNd"
         }
       ]
     },
