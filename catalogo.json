@@ -22,7 +22,7 @@
       "subtitle": "",
       "synopsis": "",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T21:58:19.000Z",
+      "updatedAt": "2026-12-08T21:58:22.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -30,6 +30,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/rgbg6ArmQzHbvvA"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/latu4id4ue6v"
         }
       ]
     },
