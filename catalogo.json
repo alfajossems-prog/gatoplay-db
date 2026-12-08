@@ -62,11 +62,17 @@
         "Romance",
         "Comedia"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/rpyXVpAqJSRBxo55Z5qTDCLhtgC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6c9iV3lRGln6AO1hN2HpmPt06fG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yOk1LP4qZoRzXEHUSunBIJaBLcX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lhpokM60CnLWcNETQqKMz2q9ryL.jpg",
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951647544",
       "synopsis": "Por siempre jamás cuenta la “verdadera” historia de Cenicienta. En la Edad Media, tras la muerte de su amado padre, la pequeña Danielle se queda huérfana y se convierte en la criada de su nueva madrastra, una mujer empeñada en casar a una de sus dos hijas con el alocado Príncipe Henry. A pesar del mal trato que recibe Danielle por parte de su madrastra y hermanastras, crece y se convierte en una damisela cuyo destino se cruzará fortuitamente con el del príncipe Henry, que también tiene problemas en su propia casa.",
       "servers": [
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239290"
+        },
         {
           "name": "VOE",
           "quality": "1080p",
@@ -87,9 +93,8 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T04:32:22.707Z",
-      "updatedBy": "Mauricio",
-      "logo": ""
+      "updatedAt": "2026-12-08T04:42:30.000Z",
+      "updatedBy": "GatoPlay"
     },
     {
       "id": "tmdb_10992",
