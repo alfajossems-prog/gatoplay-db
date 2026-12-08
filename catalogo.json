@@ -133,7 +133,7 @@
       "subtitle": "",
       "synopsis": "Tras un ataque sin precedentes contra su unidad, un oficial de alto rango a punto de retirarse lidera una peligrosa misión que lo obliga a enfrentar su pasado.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T01:28:06.000Z",
+      "updatedAt": "2026-12-08T01:28:09.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -242,6 +242,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/MJpmyJmGJKiBGp"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/7naf5o3jblul"
                 }
               ]
             },
