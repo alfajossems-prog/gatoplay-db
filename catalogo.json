@@ -8,6 +8,48 @@
   },
   "items": [
     {
+      "id": "tmdb_312359",
+      "type": "series",
+      "title": "Dragon Ball Super: Beerus",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "9.6",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "subtitle": "",
+      "synopsis": "Edición «mejorada» de «Dragon Ball Super» que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T12:45:36.000Z",
+      "updatedBy": "GatoPlay",
+      "seasons": [
+        {
+          "season_number": 1,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title": "Episodio 1",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/p2qKjXr67rIrYaD"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tmdb_890216",
       "type": "movie",
       "title": "Pacífico",
