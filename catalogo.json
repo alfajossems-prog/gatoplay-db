@@ -26,6 +26,12 @@
       "synopsis": "Un psicoanalista pragmático pierde la fe en los métodos habituales de la psicología y comienza a sobrepasar los límites con sus pacientes. Todo parece funcionar hasta que un escritor con un bloqueo creativo llega a su consulta.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/47rlraq0qq4t"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T03:49:37.000Z",
+      "updatedAt": "2026-12-08T03:49:40.000Z",
       "updatedBy": "GatoPlay"
     },
     {
