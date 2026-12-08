@@ -25,7 +25,7 @@
       "subtitle": "",
       "synopsis": "Un pequeño labrador llamado \"Little Q\" está entrenando para convertirse en un perro guía para los ciegos. Cuando finaliza su entrenamiento es enviado a ayudar a un famoso chef que ha perdido la vista recientemente, Lee Bo Ting. Irritable y poco amigable, Bo Ting duda al principio de si confiar en Little Q, y trata de alejarlo de él en distintas ocasiones. Sin embargo, a través de su perseverancia y lealtad, Little Q logra enseñar a Bo Ting que todavía vale la pena confiar en alguien, lo que abre un nuevo universo de posibilidades para el chef.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T21:47:06.000Z",
+      "updatedAt": "2026-12-08T21:48:36.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/u6ccbbuqrrx6"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/NXEUat7c"
         }
       ]
     },
