@@ -62,7 +62,7 @@
       "subtitle": "",
       "synopsis": "El equipo de crisis en el parlamento y el líder del Escuadrón Delta, Anton Block, se enfrentan al desafío final cuando desaparece el primer ministro. Un terrorista los obliga a participar en un juego mortal de ajedrez donde cada movimiento es un riesgo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T17:00:30.000Z",
+      "updatedAt": "2026-12-08T17:06:17.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -76,6 +76,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/dreu4ccfxsxz"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/tCYZZeCP"
         }
       ]
     },
