@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1487317",
+      "type": "movie",
+      "title": "Lo dejamos acá",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962693989",
+      "synopsis": "Un psicoanalista pragmático pierde la fe en los métodos habituales de la psicología y comienza a sobrepasar los límites con sus pacientes. Todo parece funcionar hasta que un escritor con un bloqueo creativo llega a su consulta.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/GGMPlAlJdPU11ey"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T03:49:37.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_608",
       "type": "movie",
       "title": "Hombres de Negro 2",
