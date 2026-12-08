@@ -18,12 +18,15 @@
       "featured": false,
       "genres": [
         "Comedia",
-        "Sci-Fi y Fantasía"
+        "Sci-Fi & Fantasy"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/vFatvMvG3svwTZ1WH9shKRpFhEH.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
       "subtitle": "",
       "synopsis": "A Stuart Bloom se le encomienda la tarea de restaurar la realidad después de provocar un Armagedón multiverso.",
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-08T01:04:55.000Z",
+      "updatedBy": "GatoPlay",
       "seasons": [
         {
           "season_number": 1,
@@ -31,9 +34,7 @@
             {
               "episode_number": 1,
               "title": "Episodio 1",
-              "duration": "45 min",
               "subtitle": "",
-              "url": "#",
               "servers": [
                 {
                   "server": "VOE",
@@ -41,15 +42,18 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "#"
+                },
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/jvq4BkLjWjuzZAb"
                 }
               ]
             }
           ]
         }
-      ],
-      "createdBy": "Mauricio",
-      "updatedAt": "2026-12-08T00:45:28.137Z",
-      "updatedBy": "Mauricio"
+      ]
     },
     {
       "id": "tmdb_281281",
