@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1100782",
+      "type": "movie",
+      "title": "Sonríe 2",
+      "year": "2024",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Misterio"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wjRkXpCVWiO7K8ouaertIIlra46.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iR79ciqhtaZ9BE7YFA1HpCHQgX4.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961416530",
+      "synopsis": "La estrella del pop mundial Skye Riley está a punto de embarcarse en una nueva gira mundial cuando empieza a experimentar una serie de sucesos cada vez más aterradores e inexplicables.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T19:27:40.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/bwpDDvgMV7FPewz"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1379537",
       "type": "movie",
       "title": "La galerista",
