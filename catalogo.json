@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_8326",
+      "type": "movie",
+      "title": "El misterio de los excavadores",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Familia",
+        "Drama",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qSX2wu3sy1nkBjr87vD9mUuu3RR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cVMK2k0Wbs8DV3IK5sS4ziVenrI.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952406398",
+      "synopsis": "Stanley Yelnats (palíndromo) es un joven que va a parar a un campo de trabajo juvenil por un delito que no ha cometido. La guardiana del campo obliga a los chicos a cavar grandes hoyos en un lago seco. Alega que, aunque esa actividad parezca inútil, contribuye a forjar el carácter; en realidad lo que ocurre es que está buscando un legendario tesoro.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T17:05:18.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/dprP8xD7gqFkwYx"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1052577",
       "type": "movie",
       "title": "La Nación Está En Jaque",
