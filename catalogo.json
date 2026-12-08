@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_290250",
+      "type": "movie",
+      "title": "Dos Tipos Peligrosos",
+      "year": "2016",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/90WQR6D6CVCr6euK13vClAnfXNU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oLp6ueqQXNWvWCFwrb6tXDnH0Ye.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955284271",
+      "synopsis": "En la década de 1970, en Los Ángeles, un par de detectives privados incompatibles investigan una chica desaparecida y la misteriosa muerte de una estrella porno.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T20:44:10.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/1drq84W6yMTel33"
+        }
+      ]
+    },
+    {
       "id": "tmdb_479718",
       "type": "movie",
       "title": "Ciudad sin Ley",
