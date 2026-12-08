@@ -27,7 +27,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957251517",
       "synopsis": "A raíz de presenciar apariciones en su hospital, dos médicos se obsesionan peligrosamente con obtener evidencia científica de que los fantasmas existen.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T21:43:03.000Z",
+      "updatedAt": "2026-12-08T21:43:07.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/zbbK8qglP3sYDva"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/0owzgssdgo65"
         }
       ]
     },
