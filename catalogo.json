@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "Tras un ataque sin precedentes contra su unidad, un oficial de alto rango a punto de retirarse lidera una peligrosa misión que lo obliga a enfrentar su pasado.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T00:43:26.000Z",
+      "updatedAt": "2026-12-08T00:45:12.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -48,6 +48,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/x2p3qpfrpfzf"
+                },
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/f3gMovNJ"
                 }
               ]
             },
