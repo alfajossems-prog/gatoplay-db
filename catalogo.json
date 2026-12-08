@@ -59,7 +59,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961368637",
       "synopsis": "Una familia atormentada por años por un espíritu maligno que se apoderó del mundo, cuya veracidad es cuestionada por el hijo de ellos. Generando dudas sobre su seguridad y entorno.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T16:33:40.000Z",
+      "updatedAt": "2026-12-08T16:40:49.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -73,6 +73,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/j215lochqzrv"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/iiFDnf2j"
         }
       ]
     },
