@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_350",
+      "type": "movie",
+      "title": "El diablo viste a la moda",
+      "year": "2006",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jrb2N2shjCCxsZBkc9Y4O3MccaT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951617825",
+      "synopsis": "Una joven del Medio Oeste se encuentra con una situación mucho más complicada de lo que esperaba cuando se muda a Nueva York para convertirse en escritora y termina siendo la asistente de la tiránica y extravagante editora en jefe de una importante revista de moda.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T19:46:20.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/MXw1zZJWLPhmgax"
+        }
+      ]
+    },
+    {
       "id": "tmdb_724885",
       "type": "movie",
       "title": "La maldición: El despertar de los muertos",
