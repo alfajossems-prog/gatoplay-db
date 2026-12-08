@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_241848",
+      "type": "movie",
+      "title": "El huésped",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Misterio",
+        "Suspense",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5uHD5IYNKPEvIClG4I0klwbejex.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tooNIFHXIY3rBjCMLCET8yC8cIb.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954749191",
+      "synopsis": "Los Peterson siguen llorando el fallecimiento de su hijo Caleb en la guerra de Afganistán. En pleno duelo, David (Dan Stevens) irrumpe en el hogar familiar y conquista a cada uno de sus miembros hasta que uno de ellos comienza a intuir que David no es quien parece ser.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T01:14:41.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/mwOZKBzRzlHbbrG"
+        }
+      ]
+    },
+    {
       "id": "tmdb_287620",
       "type": "series",
       "title": "Stuart no logra salvar el Universo",
