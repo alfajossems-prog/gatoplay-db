@@ -26,7 +26,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957576901",
       "synopsis": "Adam Reed es un viajero del tiempo del año 2050 que se ha aventurado en una misión de rescate para buscar a Laura, la mujer que ama, que se perdió en el continuo espacio-tiempo en circunstancias misteriosas. Cuando la nave de Adam se estropea, es enviado en espiral al año 2022, y al único lugar que conoce de esta época de su vida: su casa, donde vive su yo cuando tenía 13 años.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T16:45:49.000Z",
+      "updatedAt": "2026-12-08T16:54:07.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/7oo2qdxj5uch"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/TNkrBpgn"
         }
       ]
     },
