@@ -8,6 +8,50 @@
   },
   "items": [
     {
+      "id": "tmdb_287620",
+      "type": "series",
+      "title": "Stuart no logra salvar el Universo",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Sci-Fi y Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vFatvMvG3svwTZ1WH9shKRpFhEH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
+      "subtitle": "",
+      "synopsis": "A Stuart Bloom se le encomienda la tarea de restaurar la realidad después de provocar un Armagedón multiverso.",
+      "seasons": [
+        {
+          "season_number": 1,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title": "Episodio 1",
+              "duration": "45 min",
+              "subtitle": "",
+              "url": "#",
+              "servers": [
+                {
+                  "server": "VOE",
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "#"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-08T00:45:28.137Z",
+      "updatedBy": "Mauricio"
+    },
+    {
       "id": "tmdb_281281",
       "type": "series",
       "title": "GIGN: Unidad de élite",
