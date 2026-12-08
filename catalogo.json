@@ -27,6 +27,12 @@
       "synopsis": "Por siempre jamás cuenta la “verdadera” historia de Cenicienta. En la Edad Media, tras la muerte de su amado padre, la pequeña Danielle se queda huérfana y se convierte en la criada de su nueva madrastra, una mujer empeñada en casar a una de sus dos hijas con el alocado Príncipe Henry. A pesar del mal trato que recibe Danielle por parte de su madrastra y hermanastras, crece y se convierte en una damisela cuyo destino se cruzará fortuitamente con el del príncipe Henry, que también tiene problemas en su propia casa.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/lvtpjot8wb2h"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -34,7 +40,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T04:28:41.000Z",
+      "updatedAt": "2026-12-08T04:28:44.000Z",
       "updatedBy": "GatoPlay"
     },
     {
