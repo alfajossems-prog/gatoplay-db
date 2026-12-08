@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "La vida de Manuel da un vuelco cuando Esmeralda, su amor perdido de hace quince años, lo llama inesperadamente. A pesar de estar a punto de casarse con otra persona, él se reencontrará con Esmeralda y ambos se darán cuenta de que su amor trasciende el tiempo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T14:12:30.000Z",
+      "updatedAt": "2026-12-08T14:12:35.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/o9O3yD4KWAFJ2Ze"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/edrmjenxbwxk"
         }
       ]
     },
