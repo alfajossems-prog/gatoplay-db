@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_277",
+      "type": "movie",
+      "title": "Inframundo",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Fantasía",
+        "Acción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rFiP1gKeNiu28fe12sZCoNjj2kd.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pvVkWJZYsUoCgnvpkd62pgnet7r.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/70484",
+      "synopsis": "Durante siglos, dos razas han ido evolucionando en las profundidades de la Tierra: los aristocráticos y sofisticados vampiros y los brutales hombres-lobo (Lycans), cuya existencia siempre había formado parte del mundo de los mitos y las leyendas. Estas razas nocturnas son enemigas mortales y están condenadas a vivir en perpetua guerra hasta que sólo una de ellas sobreviva. En medio de este conflicto ancestral, una Guerrera Vampiro, Selene, descubre una conspiración de los Lycan para secuestrar a Michael, un joven médico. Después de seguirlo por toda la ciudad, Selene entabla una insólita relación con él, y cuando los Lycans se deciden a atacar, se interpone entre ellos y el médico. Mientras intenta salvar a Michael, descubre un plan de los Lycans para crear nuevas criaturas que combinen los poderes de ambas razas y carezcan de sus debilidades. Este proyecto, de hacerse realidad, favorecería a los Hombres-lobo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T21:53:27.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/79qYjvwwyOTAqm7"
+        }
+      ]
+    },
+    {
       "id": "tmdb_603772",
       "type": "movie",
       "title": "Eternos Compañeros",
