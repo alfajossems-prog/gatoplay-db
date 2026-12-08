@@ -22,12 +22,12 @@
         "Sci-Fi & Fantasy"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/nmhpTtwTU9TliNgLOnPvz3LemGP.jpg",
       "subtitle": "",
       "synopsis": "Edición «mejorada» de «Dragon Ball Super» que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T12:48:48.000Z",
-      "updatedBy": "GatoPlay",
+      "updatedAt": "2026-12-08T12:51:45.878Z",
+      "updatedBy": "Mauricio",
       "seasons": [
         {
           "season_number": 1,
@@ -78,7 +78,8 @@
             }
           ]
         }
-      ]
+      ],
+      "logo": ""
     },
     {
       "id": "tmdb_890216",
