@@ -26,7 +26,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954749191",
       "synopsis": "Los Peterson siguen llorando el fallecimiento de su hijo Caleb en la guerra de Afganistán. En pleno duelo, David (Dan Stevens) irrumpe en el hogar familiar y conquista a cada uno de sus miembros hasta que uno de ellos comienza a intuir que David no es quien parece ser.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T01:14:44.000Z",
+      "updatedAt": "2026-12-08T01:17:42.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/5wlwyrihe35o"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/nb43ozQi"
         }
       ]
     },
