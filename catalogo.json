@@ -29,14 +29,26 @@
       "synopsis": "Mario y Luigi se enfrentan una nueva amenaza: Bowser Jr., quién está decidido liberar a su padre del cautiverio y restaurar el legado familiar. Junto con nuevos y viejos compañeros, los hermanos viajan a través de las estrellas para detener la cruzada del joven heredero.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/i7m4kkqv4cty"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/l4KG11joZpc7R7l"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/SpcwAe8Q"
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T00:11:55.000Z",
+      "updatedAt": "2026-12-08T00:16:14.000Z",
       "updatedBy": "GatoPlay"
     },
     {
