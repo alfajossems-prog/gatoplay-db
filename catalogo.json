@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "Edición «mejorada» de «Dragon Ball Super» que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T12:54:15.000Z",
+      "updatedAt": "2026-12-08T12:54:18.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -92,6 +92,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/zrLgQPexVmiYLYw"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/fkfzy8bsoaur"
                 }
               ]
             }
