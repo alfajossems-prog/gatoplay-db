@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_603772",
+      "type": "movie",
+      "title": "Eternos Compañeros",
+      "year": "2019",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bhJOcIudt18f4SoKqczHgMmTkd6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zULVExh8h226IkxgDHI6zJAi76i.jpg",
+      "subtitle": "",
+      "synopsis": "Un pequeño labrador llamado \"Little Q\" está entrenando para convertirse en un perro guía para los ciegos. Cuando finaliza su entrenamiento es enviado a ayudar a un famoso chef que ha perdido la vista recientemente, Lee Bo Ting. Irritable y poco amigable, Bo Ting duda al principio de si confiar en Little Q, y trata de alejarlo de él en distintas ocasiones. Sin embargo, a través de su perseverancia y lealtad, Little Q logra enseñar a Bo Ting que todavía vale la pena confiar en alguien, lo que abre un nuevo universo de posibilidades para el chef.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T21:47:03.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/wx7L4Pkz97Tjm8"
+        }
+      ]
+    },
+    {
       "id": "tmdb_710871",
       "type": "movie",
       "title": "El experimento fantasma",
