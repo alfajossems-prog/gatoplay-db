@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_10992",
+      "type": "movie",
+      "title": "Como Perros y Gatos",
+      "year": "2001",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.4",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ee8wZ0jIVS2w7BJvVxbyu9DgEh6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3ipuPBeBfsxcsry7Gh5m9J1rwJ1.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/65630",
+      "synopsis": "Mr. Tinkles es un gato persa ansioso de poder y decide encabezar un masivo movimiento felino contra el mejor amigo del hombre, el perro. Los agentes caninos de primera, que han protegido siempre a la raza humana, se encuentran en apuros. Uno de los principales perros de campo se ha retirado del servicio y se han visto obligados a utilizar a un agente novato, un cachorro de Beagle llamado Lou que tendrá que demostrar su valía en el combate contra Mr. Tinkles y su ejército de soldados bien entrenados",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/MxdKy1kv6pfmVQz"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T03:54:47.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_1487317",
       "type": "movie",
       "title": "Lo dejamos acá",
