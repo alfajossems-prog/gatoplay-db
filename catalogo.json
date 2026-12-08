@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1379537",
+      "type": "movie",
+      "title": "La galerista",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lcN6FRm3AXaUEj4FDiZ9z1HTd7p.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "subtitle": "",
+      "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T17:44:41.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/6aj3vegRwMH9jvR"
+        }
+      ]
+    },
+    {
       "id": "tmdb_8326",
       "type": "movie",
       "title": "El misterio de los excavadores",
