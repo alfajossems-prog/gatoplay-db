@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_710871",
+      "type": "movie",
+      "title": "El experimento fantasma",
+      "year": "2021",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Terror",
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/FlR6q3Y5eMUr3FlHrwXIPx7aUi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ok5OH3S28TWsk764AS1KPe8ICin.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957251517",
+      "synopsis": "A raíz de presenciar apariciones en su hospital, dos médicos se obsesionan peligrosamente con obtener evidencia científica de que los fantasmas existen.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T21:43:03.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/zbbK8qglP3sYDva"
+        }
+      ]
+    },
+    {
       "id": "tmdb_647785",
       "type": "movie",
       "title": "La Deuda 2",
