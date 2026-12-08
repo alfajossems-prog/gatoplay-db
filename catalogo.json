@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_479718",
+      "type": "movie",
+      "title": "Ciudad sin Ley",
+      "year": "2017",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dAUqBHQkzGwsCwd6ZHioF6K0wuc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xord8lZ7mK8ctki6FBgNYrbpWCO.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955799657",
+      "synopsis": "Ma Seok-do trabaja como jefe de escuadrón de detectives. Su equipo lucha por reventar una red criminal que originalmente provenía de Yanbian, China y dirigida por Jang Chen.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T20:32:55.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/rB8ek7dRYZs3wo"
+        }
+      ]
+    },
+    {
       "id": "tmdb_116",
       "type": "movie",
       "title": "Match Point: La Provocacion",
