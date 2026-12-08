@@ -26,6 +26,12 @@
       "synopsis": "Pacífico sigue a un grupo de buceadores que viajan a la isla Malpelo para embarcarse en la aventura de su vida. Durante su inmersión final, desaparecen en el Océano Pacífico cuando una poderosa corriente los separa y los lleva en diferentes direcciones. Sin bote, sin sentido de dirección y a cientos de kilómetros de tierra, cada uno debe enfrentarse a un océano implacable. Mientras tanto, quienes los buscan solo pueden intentar adivinar dónde podrían estar.",
       "servers": [
         {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/omlreoaswynw"
+        },
+        {
           "name": "Streamtape",
           "quality": "1080p",
           "format": "MP4",
@@ -33,7 +39,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T04:42:59.000Z",
+      "updatedAt": "2026-12-08T04:43:03.000Z",
       "updatedBy": "GatoPlay"
     },
     {
