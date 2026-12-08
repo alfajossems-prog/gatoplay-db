@@ -258,53 +258,6 @@
       "updatedBy": "GatoPlay"
     },
     {
-      "id": "tmdb_287620",
-      "type": "series",
-      "title": "Stuart no logra salvar el Universo",
-      "year": "2026",
-      "quality": "1080p",
-      "language": "LATINO",
-      "rating": "8.1",
-      "featured": false,
-      "genres": [
-        "Comedia",
-        "Sci-Fi & Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/vFatvMvG3svwTZ1WH9shKRpFhEH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
-      "subtitle": "",
-      "synopsis": "A Stuart Bloom se le encomienda la tarea de restaurar la realidad después de provocar un Armagedón multiverso.",
-      "servers": [
-        {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239271"
-        },
-        {
-          "name": "VOE",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://voe.sx/e/a3m7akzwz0ao"
-        },
-        {
-          "name": "Streamtape",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://streamtape.com/e/MZlq93eDBVCmPp1"
-        },
-        {
-          "name": "Pixeldrain",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://pixeldrain.com/u/4xeSii9i"
-        }
-      ],
-      "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T23:55:22.000Z",
-      "updatedBy": "GatoPlay"
-    },
-    {
       "id": "tmdb_936075",
       "type": "movie",
       "title": "Michael",
