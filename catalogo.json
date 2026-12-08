@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_607",
+      "type": "movie",
+      "title": "Hombres de negro",
+      "year": "1997",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Comedia",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gkcT1QmvspJ34rKgFUvv0ho0VrD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aJMhYOP80cVBtq5ku3uyqASF3Ol.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/263691",
+      "synopsis": "Durante muchos años los extraterrestres han vivido en la Tierra, mezclados con los humanos, sin que nadie lo supiese. Los Hombres de Negro (Men in Black) son unos agentes, pertenecientes a una asociación altamente secreta del gobierno, encargados de controlar a los alienígenas. Ahora dos de estos agentes, uno veterano y otro recién incorporado, y que tienen como misión vigilar a los alienígenas que habitan en la ciudad de Nueva York, descubren a un terrorista galáctico que pretende acabar con la humanidad.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T14:29:24.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/7DLgd1kYDMHAkyA"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1428226",
       "type": "movie",
       "title": "Hasta el Fin del Mundo",
