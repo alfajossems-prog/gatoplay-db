@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_724885",
+      "type": "movie",
+      "title": "La maldición: El despertar de los muertos",
+      "year": "2021",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Misterio",
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dvjo3PsVWvMaI1gIBHGWKwQykgr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gkd9A6PKd3W4BryClsF4dcU7Qmq.jpg",
+      "subtitle": "",
+      "synopsis": "Un misterioso caso de asesinatos en serie tiene lugar por jaechaui (cadáveres que se han levantado de entre los muertos y pueden hablar). Pero estos cuerpos son manipulados por alguien.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T19:37:48.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/0zOjoyjxRlCbP0D"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1100782",
       "type": "movie",
       "title": "Sonríe 2",
