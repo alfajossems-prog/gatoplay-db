@@ -25,7 +25,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1955007883",
       "synopsis": "Cuando una familia nueva se muda a la antigua casa de Katie y Kristi, descubrirán una misteriosa cámara de video que revela la presencia de un viejo demonio que comienza a aterrorizarlos. Ahora, con el alma de la hija más pequeña en peligro, deberán luchar contra esta amenaza demoníaca antes de convertirse en sus próximas víctimas. Este es el capítulo más reciente de esta revolucionaria serie de películas de horror.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T16:39:36.000Z",
+      "updatedAt": "2026-12-08T16:39:39.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/6omQjJ1rdmS9XaR"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/awd3vnr29j2h"
         }
       ]
     },
