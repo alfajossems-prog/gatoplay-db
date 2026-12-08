@@ -187,12 +187,12 @@
         "Drama"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kwuQPxbJPfjU0TKXcVpdzJ0RvJ5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hmoNULa9OEIM5pCzXr1XnuTVgUT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uKcNHUS5QgcrFJMCADEDTXYFcdS.jpg",
       "subtitle": "",
       "synopsis": "La vida de Manuel da un vuelco cuando Esmeralda, su amor perdido de hace quince años, lo llama inesperadamente. A pesar de estar a punto de casarse con otra persona, él se reencontrará con Esmeralda y ambos se darán cuenta de que su amor trasciende el tiempo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T14:41:21.000Z",
-      "updatedBy": "GatoPlay",
+      "updatedAt": "2026-12-08T16:34:15.900Z",
+      "updatedBy": "Mauricio",
       "servers": [
         {
           "name": "Streamtape",
@@ -218,7 +218,8 @@
           "format": "MP4",
           "url": "https://vkvideo.ru/video-243806275_456239298"
         }
-      ]
+      ],
+      "logo": ""
     },
     {
       "id": "tmdb_312359",
