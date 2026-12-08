@@ -62,7 +62,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1951696995",
       "synopsis": "Chris Wilton (Jonathan Rhys Meyers) es un ambicioso y joven profesor de tenis con escasos recursos económicos. Gracias a su amistad con Tom Hewett (Mattew Goode), consigue entrar en la alta sociedad londinense y enamorar a su hermana Chloe (Emily Mortimer). Tom, por su parte, sale con Nola Rice (Johansson), una atractiva americana, de la que Chris se encapricha nada más verla. El azar, la pasión y, sobre todo, la ambición llevarán a Chris a cometer acciones que determinarán su vida y la de los demás para siempre.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T20:21:44.000Z",
+      "updatedAt": "2026-12-08T20:34:58.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -76,6 +76,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/lebzmqejaqvt"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/kDd8iYqj"
         }
       ]
     },
