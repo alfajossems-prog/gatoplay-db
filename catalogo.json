@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_696806",
+      "type": "movie",
+      "title": "El proyecto Adam",
+      "year": "2022",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Ciencia ficción",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/k5waciRFMN5bwudDrgFLffoAorm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ewUqXnwiRLhgmGhuksOdLgh49Ch.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1957576901",
+      "synopsis": "Adam Reed es un viajero del tiempo del año 2050 que se ha aventurado en una misión de rescate para buscar a Laura, la mujer que ama, que se perdió en el continuo espacio-tiempo en circunstancias misteriosas. Cuando la nave de Adam se estropea, es enviado en espiral al año 2022, y al único lugar que conoce de esta época de su vida: su casa, donde vive su yo cuando tenía 13 años.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T16:45:45.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/XyOOlOOlVPTDjy7"
+        }
+      ]
+    },
+    {
       "id": "tmdb_146301",
       "type": "movie",
       "title": "Actividad Paranormal: La dimensión fantasma",
