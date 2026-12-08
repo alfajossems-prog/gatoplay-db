@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1125899",
+      "type": "movie",
+      "title": "Rescate en las alturas",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6y8n9GEpr3y6QG5W4lIq7Ez9PH1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gsQJOfeW45KLiQeEIsom94QPQwb.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961600797",
+      "synopsis": "Después de que un grupo de activistas se apodere de la gala anual de una compañía energética para denunciar su corrupción, su justa causa es secuestrada por un extremista dispuesto a asesinar a las 300 personas presentes en el edificio para transmitir su mensaje anárquico. Una ex soldado convertida en limpiacristales, suspendida 50 pisos en el exterior del rascacielos londinense, es la encargada de intentar salvar a los que están atrapados dentro, incluido su hermano pequeño.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T00:07:21.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jlBBYDgJOpsJvb"
+        }
+      ]
+    },
+    {
       "id": "tmdb_300054",
       "type": "series",
       "title": "Baki-Dou: El samurái invencible",
