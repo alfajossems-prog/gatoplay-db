@@ -151,7 +151,7 @@
       "subtitle": "",
       "synopsis": "Un misterioso caso de asesinatos en serie tiene lugar por jaechaui (cadáveres que se han levantado de entre los muertos y pueden hablar). Pero estos cuerpos son manipulados por alguien.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T20:00:36.000Z",
+      "updatedAt": "2026-12-08T20:40:58.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -171,6 +171,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/BoXaDjBt"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239314"
         }
       ]
     },
