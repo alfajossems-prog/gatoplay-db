@@ -1389,8 +1389,8 @@
       "subtitle": "",
       "synopsis": "Baki y los luchadores de la arena subterránea deben combatir una amenaza que regresa de la muerte: Musashi Miyamoto, el mejor samurái de Japón.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T03:44:46.650Z",
-      "updatedBy": "Mauricio",
+      "updatedAt": "2026-12-08T18:32:10.000Z",
+      "updatedBy": "GatoPlay",
       "seasons": [
         {
           "season_number": 1,
@@ -1423,6 +1423,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239270"
+                }
+              ]
+            },
+            {
+              "episode_number": 2,
+              "title": "Episodio 2",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/k2qvlePB1MFOddV"
                 }
               ]
             }
