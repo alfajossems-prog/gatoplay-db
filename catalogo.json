@@ -983,12 +983,12 @@
         "Drama"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/aJboceWct3FYptVPavlhUOjiiSe.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/cae4gjklRHnzQTmVCxpZnOdPw71.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cxzFY1Wt0pXIrdrQShk4GIDj2W2.jpg",
       "subtitle": "",
       "synopsis": "Una profesora de un pueblo pequeño (Wan) intenta probar la inocencia de su padre (Narong), quien se convierte en el principal sospechoso de un asesinato mientras lidia con demencia y oscuros rumores sobre la leyenda local del \"Phii Pong\".",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-07T20:48:36.000Z",
-      "updatedBy": "GatoPlay",
+      "updatedAt": "2026-12-08T03:46:43.578Z",
+      "updatedBy": "Mauricio",
       "seasons": [
         {
           "season_number": 1,
@@ -1119,7 +1119,8 @@
             }
           ]
         }
-      ]
+      ],
+      "logo": ""
     },
     {
       "id": "tmdb_741998",
