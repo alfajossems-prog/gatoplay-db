@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "Edición «mejorada» de «Dragon Ball Super» que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T12:47:49.000Z",
+      "updatedAt": "2026-12-08T12:48:45.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -54,6 +54,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/hGiGgT5v"
+                }
+              ]
+            },
+            {
+              "episode_number": 2,
+              "title": "Episodio 2",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/LJDLPwglBduWMZ"
                 }
               ]
             }
