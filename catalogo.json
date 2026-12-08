@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_771",
+      "type": "movie",
+      "title": "Mi pobre angelito",
+      "year": "1990",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/iruzQaa7OHmtb6qKbW278v6Ml4b.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952253558",
+      "synopsis": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de su vecindario.",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/mla2QXxp9mcVWL"
+        }
+      ],
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-08T15:51:25.000Z",
+      "updatedBy": "GatoPlay"
+    },
+    {
       "id": "tmdb_16907",
       "type": "movie",
       "title": "Naruto la Película: ¡El Rescate de la Princesa de la Nieve!",
