@@ -25,7 +25,7 @@
       "subtitle": "",
       "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T17:44:44.000Z",
+      "updatedAt": "2026-12-08T17:53:33.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/m7lljnjdss6l"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/3Wvpx4gc"
         }
       ]
     },
