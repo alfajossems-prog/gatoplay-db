@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "Edición «mejorada» de «Dragon Ball Super» que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T12:58:02.000Z",
+      "updatedAt": "2026-12-08T13:52:35.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -85,6 +85,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/1MJgKX23"
+                },
+                {
+                  "name": "VK Video",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://vkvideo.ru/video-243806275_456239294"
                 }
               ]
             },
