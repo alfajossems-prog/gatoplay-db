@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_187017",
+      "type": "movie",
+      "title": "Comando Especial 2",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Comedia",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oQ4zCfYuXa5HAkC0wL0gjTveUlh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kdyYOwpKvvD2fSbwfnMM2YPAzfq.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1954415436",
+      "synopsis": "Después de pasar por la escuela secundaria (dos veces), se esperan grandes cambios para los oficiales Schmidt y Jenko cuando se infiltran en una universidad local. Pero cuando Jenko se encuentra con un espíritu afín en el equipo de fútbol, ​​y Schmidt se infiltra en la escena bohemia del arte, comienzan a cuestionar su asociación.  Ahora no solo tienen que resolver el caso, tienen que averiguar si pueden tener una relación madura. Si estos dos adolescentes crecidos pueden convertirse de estudiantes de primer año en hombres de verdad, la universidad podría ser lo mejor que les haya pasado.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T23:02:39.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/ew4kvMMZveSwqw"
+        }
+      ]
+    },
+    {
       "id": "tmdb_6951",
       "type": "movie",
       "title": "Socios y Sabuesos",
