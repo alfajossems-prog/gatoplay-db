@@ -20,13 +20,13 @@
         "Ciencia ficción",
         "Aventura"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5OrMnHwTlvndWr5vIWvyZhi4LfU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962258672",
       "synopsis": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T19:05:46.000Z",
-      "updatedBy": "GatoPlay",
+      "updatedAt": "2026-12-09T19:05:48.406Z",
+      "updatedBy": "Mauricio",
       "servers": [
         {
           "name": "Streamtape",
@@ -45,12 +45,6 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/TJZCuU2P"
-        },
-        {
-          "name": "VK Video",
-          "quality": "1080p",
-          "format": "MP4",
-          "url": "https://vkvideo.ru/video-243806275_456239347"
         }
       ],
       "logo": "https://image.tmdb.org/t/p/w500/q9wo9nqEenoYjmuOL99Wv2a8cQN.png"
