@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1198984",
+      "type": "movie",
+      "title": "Enterramos a los Muertos",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/AaW6mN2WU61xQRxWPZKXRiw8NVb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vbkW4KerpshPZnP84w9qwSfYrhu.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962128272",
+      "synopsis": "Ava, una mujer desesperada cuyo marido ha desaparecido tras un catastrófico experimento militar, se une a una \"unidad de recuperación de cadáveres\", pero su búsqueda da un giro escalofriante cuando los cadáveres que está enterrando empiezan a dar señales de vida.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T01:14:46.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2q4RwKW4yPfZMka"
+        }
+      ]
+    },
+    {
       "id": "tmdb_834",
       "type": "movie",
       "title": "Inframundo: La Evolución",
