@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "Han pasado dos años desde que se salvó el Hermitage y la Mona Lisa fue robada. Maurice los sueños del ratón de nuevas hazañas, Vincent y Cleopatra han reclutado dos gatitos inquietos que también están anhelando aventuras.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T17:48:55.000Z",
+      "updatedAt": "2026-12-09T17:53:56.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/nt0e2xkcut4h"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/JHWDrf8L"
         }
       ]
     },
