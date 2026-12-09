@@ -1508,7 +1508,7 @@
       "subtitle": "",
       "synopsis": "A Stuart Bloom se le encomienda la tarea de restaurar la realidad después de provocar un Armagedón multiverso.",
       "createdBy": "Mauricio",
-      "updatedAt": "2026-12-09T01:14:32.000Z",
+      "updatedAt": "2026-12-09T01:16:25.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -1722,6 +1722,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/nh6nyrWH"
+                }
+              ]
+            },
+            {
+              "episode_number": 9,
+              "title": "Episodio 9",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/yAZ7MbXarlC1Rp9"
                 }
               ]
             }
