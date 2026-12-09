@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_69645",
+      "type": "movie",
+      "title": "Un Quijote sin mancha",
+      "year": "1969",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fH8sscMwy7qNAL4FC1t5sN8FUP4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4hMrwgZAaO3PTCGkuJFj10OdVdU.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953559943",
+      "synopsis": "Un abogado que trata de fijar problemas de todo el mundo, en cambio causa problemas, que siempre terminan en situaciones graciosas.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T23:24:12.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jrgQaWVbAAsz1Pq"
+        }
+      ]
+    },
+    {
       "id": "tmdb_12",
       "type": "movie",
       "title": "Buscando a Nemo",
