@@ -25,7 +25,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962700909",
       "synopsis": "Alexander Rothstein acaba en prisión por tráfico de drogas, mientras su novia embarazada lo espera fuera. Para proteger a su familia, recurre a peligrosos aliados dentro y fuera de la cárcel. Juntos crean un imperio criminal.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T18:13:55.000Z",
+      "updatedAt": "2026-12-09T18:17:58.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/yj6lrmzvpt7r"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/sbMF1ZUY"
         }
       ]
     },
