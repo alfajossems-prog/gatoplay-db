@@ -28,7 +28,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962271714",
       "synopsis": "Charlie es un perro muy especial: curioso, optimista y con una sensibilidad única para entender a quienes le rodean. Aunque a simple vista parece un cachorro normal, Charlie tiene un don extraordinario que le permite vivir aventuras increíbles y cambiar la vida de los demás.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T17:57:51.000Z",
+      "updatedAt": "2026-12-09T17:57:54.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -36,6 +36,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/0JJRbjkbemiZ0o"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/zazn32umifwj"
         }
       ]
     },
