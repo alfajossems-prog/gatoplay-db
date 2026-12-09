@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "En el tranquilo pueblo de Pazos, Aniceto (Miguel Borines) y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo. Mientras Irene lucha por su vida en el hospital, Elías (Tristán Ulloa), un sargento de la Guardia Civil convencido de que Aniceto es el autor del crimen, se enfrenta a un sistema que le parece que no está dispuesto a escuchar sus advertencias ni a proteger a la víctima. Con Aniceto en libertad y la vida de Irene pendiendo de un hilo, ¿saldrá la verdad a la luz antes de que sea demasiado tarde?",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T01:32:30.000Z",
+      "updatedAt": "2026-12-09T01:35:28.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -85,6 +85,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/kSnTdi5o"
+                },
+                {
+                  "name": "VK Video",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://vkvideo.ru/video-243806275_456239330"
                 }
               ]
             }
