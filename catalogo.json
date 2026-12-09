@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_12",
+      "type": "movie",
+      "title": "Buscando a Nemo",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.8",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Familia",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kffFhbSRF20sY7DiqWcFWAxi58K.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/156419",
+      "synopsis": "El pececillo Nemo, que es hijo único, es muy querido y protegido por su padre. Pero después de ser capturado en un arrecife australiano va a parar a la pecera de la oficina de un dentista de Sidney, su tímido padre emprenderá una peligrosa aventura para rescatarlo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T23:09:32.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/0DqWX1gZJ3sboPB"
+        }
+      ]
+    },
+    {
       "id": "tmdb_187017",
       "type": "movie",
       "title": "Comando Especial 2",
