@@ -9,7 +9,7 @@
   "midroll_interval_min": 5,
   "cooldown_min": 1,
   "rewarded_for_download": true,
-  "premium_enabled": false,
+  "premium_enabled": true,
   "premium_price_text": "$49 MXN / mes",
   "premium_contact_url": "",
   "ad_format": "both",
@@ -34,6 +34,6 @@
     "Guerra y Política"
   ],
   "updated_at": "2026-12-07T17:41:24.981Z",
-  "premium_for_all": true,
+  "premium_for_all": false,
   "allowed_app_sha256": ""
 }
