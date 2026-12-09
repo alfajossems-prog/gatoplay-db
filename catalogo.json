@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1264821",
+      "type": "movie",
+      "title": "Guardianes Del Museo 2: Los Tesoros De Egipto",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Animación"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gOuw9cnXTiK3XrI0oNwqUEYRKg4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cEq9KqXxkGVFV5d7h5uP9ZMKg8d.jpg",
+      "subtitle": "",
+      "synopsis": "Han pasado dos años desde que se salvó el Hermitage y la Mona Lisa fue robada. Maurice los sueños del ratón de nuevas hazañas, Vincent y Cleopatra han reclutado dos gatitos inquietos que también están anhelando aventuras.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T17:48:51.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/OoG6BwJD4MI7XP"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1437511",
       "type": "movie",
       "title": "Cómo robar un banco",
