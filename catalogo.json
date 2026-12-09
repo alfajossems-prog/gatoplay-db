@@ -115,7 +115,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962445252",
       "synopsis": "Un operador de las fuerzas especiales estadounidenses y un contratista militar privado deben mantener un equilibrio entre atender las vidas de los civiles y rescatar a su hija, que fue tomada como rehén por las fuerzas rusas en Ucrania.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T18:33:32.000Z",
+      "updatedAt": "2026-12-09T18:49:43.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -135,6 +135,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/bm5MAqHn"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239344"
         }
       ]
     },
