@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_533535",
+      "type": "movie",
+      "title": "Deadpool & Wolverine",
+      "year": "2024",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961149221",
+      "synopsis": "Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T05:06:59.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Pblo0prRl6F0Ve3"
+        }
+      ]
+    },
+    {
       "id": "tmdb_293660",
       "type": "movie",
       "title": "Deadpool",
