@@ -24,7 +24,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953559943",
       "synopsis": "Un abogado que trata de fijar problemas de todo el mundo, en cambio causa problemas, que siempre terminan en situaciones graciosas.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T23:24:12.000Z",
+      "updatedAt": "2026-12-09T23:24:15.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/jrgQaWVbAAsz1Pq"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/5fiuos1sqz4x"
         }
       ]
     },
