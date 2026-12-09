@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_11",
+      "type": "movie",
+      "title": "La guerra de las galaxias",
+      "year": "1977",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.2",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ahT4ObS7XKedQkOSpGr1wQ97aKA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/27630",
+      "synopsis": "La princesa Leia es capturada y retenida como rehén por las malvadas fuerzas imperiales en su afán por apoderarse del Imperio Galáctico. El audaz Luke Skywalker y el audaz capitán Han Solo se unen al encantador dúo de robots R2-D2 y C-3PO para rescatar a la bella princesa y restaurar la paz y la justicia en el Imperio.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T19:56:47.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/7BAzy3BxyBFA69A"
+        }
+      ]
+    },
+    {
       "id": "tmdb_18",
       "type": "movie",
       "title": "El Quinto Elemento",
