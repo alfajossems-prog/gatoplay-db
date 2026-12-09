@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_570670",
+      "type": "movie",
+      "title": "El Hombre Invisible",
+      "year": "2020",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Ciencia ficción",
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xk4RpcvVQ7JmnrkQtZ479EwWieT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tweDJNQzBGgsWVF5MC8JhSAk07p.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956702640",
+      "synopsis": "Cecilia rehace su vida tras recibir la noticia de que su exnovio, un maltratador empedernido, ha fallecido. Sin embargo, su cordura comienza a tambalearse cuando empieza tener la certeza de que en realidad sigue vivo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T05:26:03.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/9R9PZbBWWYFBbj"
+        }
+      ]
+    },
+    {
       "id": "tmdb_602",
       "type": "movie",
       "title": "El Día de la Independencia",
