@@ -34,6 +34,6 @@
     "Guerra y Política"
   ],
   "updated_at": "2026-12-07T17:41:24.981Z",
-  "premium_for_all": false,
+  "premium_for_all": true,
   "allowed_app_sha256": ""
 }
