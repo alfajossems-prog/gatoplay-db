@@ -25,7 +25,7 @@
       "subtitle": "",
       "synopsis": "Rip y Beth Dutton arriesgan todo por una nueva vida en el Sur de Texas, pero la promesa de un futuro lejos de los fantasmas de Yellowstone choca con nuevas y brutales realidades y un rancho rival que a toda costa protege su imperio.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T01:43:54.000Z",
+      "updatedAt": "2026-12-09T01:43:57.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -66,6 +66,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/w4QkYZ7ZAKIJ1ZX"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/irhoarg5puck"
                 }
               ]
             }
