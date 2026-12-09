@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_18",
+      "type": "movie",
+      "title": "El Quinto Elemento",
+      "year": "1997",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4IgMSK6ehZcfniZoWFRLSxEPcHS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jW21PoKwqs79wk6bfiYezox63mK.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/51694",
+      "synopsis": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T19:48:42.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/BQrdwYW0XkCyk9m"
+        }
+      ]
+    },
+    {
       "id": "tmdb_16620",
       "type": "movie",
       "title": "La Bamba",
