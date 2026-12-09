@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1591961",
+      "type": "movie",
+      "title": "Las locuras de mi novia feminista",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "subtitle": "",
+      "synopsis": "La exnovia de un hombre que aún sigue enamorado se vuelve feminista y se enfrenta a él en torno al amor y los derechos.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T18:46:18.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/GXqPq1lPBYU1D6L"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1071585",
       "type": "movie",
       "title": "M3GAN 2.0",
