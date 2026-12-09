@@ -26,7 +26,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956702640",
       "synopsis": "Cecilia rehace su vida tras recibir la noticia de que su exnovio, un maltratador empedernido, ha fallecido. Sin embargo, su cordura comienza a tambalearse cuando empieza tener la certeza de que en realidad sigue vivo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T05:26:03.000Z",
+      "updatedAt": "2026-12-09T05:26:07.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/9R9PZbBWWYFBbj"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/fw3dtdevoefu"
         }
       ]
     },
