@@ -8,6 +8,47 @@
   },
   "items": [
     {
+      "id": "tmdb_299167",
+      "type": "series",
+      "title": "Rancho Dutton",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "9.1",
+      "featured": false,
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7dAzAtmmfHeW5H6xxuukXsBBfzH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ewlmL0nxo2lLqBj69upgp2gjHpV.jpg",
+      "subtitle": "",
+      "synopsis": "Rip y Beth Dutton arriesgan todo por una nueva vida en el Sur de Texas, pero la promesa de un futuro lejos de los fantasmas de Yellowstone choca con nuevas y brutales realidades y un rancho rival que a toda costa protege su imperio.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T01:39:23.000Z",
+      "updatedBy": "GatoPlay",
+      "seasons": [
+        {
+          "season_number": 1,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title": "Episodio 1",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/kv4J9gV7JAhOdQ0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tmdb_303182",
       "type": "series",
       "title": "El crimen de Pazos",
