@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_149910",
+      "type": "movie",
+      "title": "Los Súper Buddies",
+      "year": "2013",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.9",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/u7sMtMLSe5CrsLqOPVnYseJj7wE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dbFmo9Xm1eGiM1Z3zi96B2qNdZ.jpg",
+      "logo": "",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953684986",
+      "synopsis": "Un día cualquiera en Fernfield Farms se convierte en extraordinario cuando Budderball, Mudbud, B-Dawg, Buda y Rosebud descubren misteriosos anillos que les otorgan, a cada uno, un súper poder único. Los cachorros dan rienda suelta a sus habilidades y se lanzan al rescate cuando un matón, que cambia de forma desde el espacio exterior, amenaza el planeta. Pero, ¿pueden conseguirlo con éxito, sin revelar sus nuevas identidades secretas?",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://fpgvjbo5k8c8rd.org/e/hckv9wnzxnp1"
+        }
+      ],
+      "createdBy": "Mauricio",
+      "updatedAt": "2026-12-09T18:16:22.930Z",
+      "updatedBy": "Mauricio"
+    },
+    {
       "id": "tmdb_1300258",
       "type": "movie",
       "title": "Haps: Crime Doesn't Pay",
