@@ -1720,7 +1720,7 @@
       "subtitle": "",
       "synopsis": "A Stuart Bloom se le encomienda la tarea de restaurar la realidad después de provocar un Armagedón multiverso.",
       "createdBy": "Mauricio",
-      "updatedAt": "2026-12-09T01:56:09.000Z",
+      "updatedAt": "2026-12-09T01:56:36.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -1990,6 +1990,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/wuchp4qd85qp"
+                },
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/FYRAzS7J"
                 }
               ]
             }
