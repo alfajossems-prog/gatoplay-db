@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_687163",
+      "type": "movie",
+      "title": "Proyecto Fin del Mundo",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.6",
+      "featured": false,
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962258672",
+      "synopsis": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T18:57:54.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/PbZaJ7O8PXcDWo"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1591961",
       "type": "movie",
       "title": "Las locuras de mi novia feminista",
