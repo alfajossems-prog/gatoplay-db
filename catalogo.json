@@ -25,7 +25,7 @@
       "subtitle": "",
       "synopsis": "Rip y Beth Dutton arriesgan todo por una nueva vida en el Sur de Texas, pero la promesa de un futuro lejos de los fantasmas de Yellowstone choca con nuevas y brutales realidades y un rancho rival que a toda costa protege su imperio.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T01:46:54.000Z",
+      "updatedAt": "2026-12-09T01:47:14.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -78,6 +78,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/7VrmYZrh"
+                }
+              ]
+            },
+            {
+              "episode_number": 3,
+              "title": "Episodio 3",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/3aOxO7l2RBtdK3a"
                 }
               ]
             }
