@@ -28,7 +28,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1953532982",
       "synopsis": "Scott Turner es un meticuloso detective que está investigando un difícil caso de homicidio. Un día encuentra en la calle a un perro desgarbado, vulgar y con muy malos modales, al que decide adoptar y que pronto se convierte en el mejor ayudante que nunca ha tenido.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T22:31:10.000Z",
+      "updatedAt": "2026-12-09T22:34:45.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -48,6 +48,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/DRtYMKi5"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239352"
         }
       ]
     },
