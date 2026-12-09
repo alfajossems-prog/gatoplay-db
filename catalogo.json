@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1071585",
+      "type": "movie",
+      "title": "M3GAN 2.0",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6tPr2pXIpqIldCSTKUt6GCSyvnf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cT9ZfwoPDk8JbgkessmQgxAWiaM.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1961758195",
+      "synopsis": "Secuela de ‘M3GAN’ (2023). Con el futuro de la existencia humana en juego, Gemma se da cuenta de que la única opción es resucitar a M3GAN y darle unas cuantas mejoras, haciéndola más rápida, más fuerte y más letal.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T18:36:37.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/yPLOWWKalzsepo"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1705729",
       "type": "movie",
       "title": "Forjado en la guerra",
