@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1437511",
+      "type": "movie",
+      "title": "Cómo robar un banco",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/iHqjtNxzLmfWei4poUdckHmsBBz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962792619",
+      "synopsis": "Una banda de ladrones expertos en redes sociales transmite en vivo sus audaces robos bancarios, sin darse cuenta de que la fama viral que están ganando los ha puesto en la mira de un veterano agente del FBI y una brillante ingeniera de software. A pesar de que este dúo fuera de lo común los sigue cada vez más de cerca, la organización criminal lleva sus límites al extremo, arriesgándolo todo por sus ideales y por el golpe más ambicioso de sus vidas hasta ahora.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T15:25:32.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/RBywr7XZBlSd4O9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_570670",
       "type": "movie",
       "title": "El Hombre Invisible",
