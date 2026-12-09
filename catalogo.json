@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_1276521",
+      "type": "movie",
+      "title": "Charlie el SuperPerro",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Acción",
+        "Aventura",
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4YStvGhskYDbvDdvjK9uF145nzf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2skPNvhiF3B0pUigNm1L5KLWvrk.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962271714",
+      "synopsis": "Charlie es un perro muy especial: curioso, optimista y con una sensibilidad única para entender a quienes le rodean. Aunque a simple vista parece un cachorro normal, Charlie tiene un don extraordinario que le permite vivir aventuras increíbles y cambiar la vida de los demás.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-09T17:57:51.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/0JJRbjkbemiZ0o"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1264821",
       "type": "movie",
       "title": "Guardianes Del Museo 2: Los Tesoros De Egipto",
