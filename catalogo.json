@@ -1473,7 +1473,7 @@
       "subtitle": "",
       "synopsis": "A Stuart Bloom se le encomienda la tarea de restaurar la realidad después de provocar un Armagedón multiverso.",
       "createdBy": "Mauricio",
-      "updatedAt": "2026-12-09T00:59:06.000Z",
+      "updatedAt": "2026-12-09T01:02:07.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -1600,6 +1600,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239324"
+                }
+              ]
+            },
+            {
+              "episode_number": 6,
+              "title": "Episodio 6",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/RwdrYBzzKXsjPL"
                 }
               ]
             }
