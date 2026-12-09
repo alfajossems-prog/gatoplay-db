@@ -25,7 +25,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/176798",
       "synopsis": "Narra la meteórica carrera de Ritchie Valens, un mexicano-americano de 17 años, que pasó de ganarse la vida en el campo a convertirse en una estrella del Rock & Roll.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-09T19:34:00.000Z",
+      "updatedAt": "2026-12-09T19:34:04.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/P6bW0wLvPYUxO2"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/jsr1v29gim3v"
         }
       ]
     },
