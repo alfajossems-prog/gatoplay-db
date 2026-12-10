@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_14637",
+      "type": "movie",
+      "title": "Nada más que la verdad",
+      "year": "2008",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oFXNuwvsVFtnI1Vns5vB1bkGkHn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k5SLaqFAEdDLlMv6KaNOj5eL0SA.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_14637.srt",
+      "synopsis": "En Washington, una periodista se enfrenta a una pena de cárcel por desvelar el nombre de un agente de la CIA y ocultar sus fuentes de información. Basada en el caso real de Judith Miller, periodista del New York Times. Preestrenada en el Festival de Toronto, por problemas económicos de la distribuidora no llegó a estrenarse en cines, pasando directamente en primavera del 2009 al mercado de DVD. Obtuvo buenas críticas.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T11:47:43.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/G688A8lQeof1L3d"
+        }
+      ]
+    },
+    {
       "id": "tmdb_7326",
       "type": "movie",
       "title": "Juno: Crecer, correr y tropezar",
