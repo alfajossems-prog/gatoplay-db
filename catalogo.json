@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_204553.srt",
       "synopsis": "Un equipo de vigilancia de la policía intentará atrapar a un grupo de despiadados ladrones de bancos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T19:27:51.000Z",
+      "updatedAt": "2026-12-10T19:27:55.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/Dap2vj8roQfkOp9"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/w8jybz13hwg2"
         }
       ]
     },
