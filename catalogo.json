@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_41001",
+      "type": "movie",
+      "title": "El Extra",
+      "year": "1962",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2NJTzEUQWNL0tOPiZbllfW4pkrK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kNLKdjclbGpwYlhHOQTr0YSX8p8.jpg",
+      "subtitle": "",
+      "synopsis": "Cantinflas es un hombre que anda por los estudios y ayuda a cualquiera que necesite su consejo mientras que al mismo tiempo visualiza sus propias versiones de cómo se deben filmar ciertas escenas. Ambos ángulos brindan amplias oportunidades para aguijones muy ingeniosos y sutiles ante las debilidades de la industria.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T08:07:58.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/KWkkBAvm3DI0OKJ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_664",
       "type": "movie",
       "title": "Tornado",
