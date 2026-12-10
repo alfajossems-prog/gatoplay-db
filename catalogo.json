@@ -6572,7 +6572,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_300054_s01e12.srt",
       "synopsis": "Baki y los luchadores de la arena subterránea deben combatir una amenaza que regresa de la muerte: Musashi Miyamoto, el mejor samurái de Japón.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T17:29:03.000Z",
+      "updatedAt": "2026-12-10T17:29:08.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -6923,6 +6923,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/JY40G6O4PeCodQ"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/pqbvln38qcuv"
                 }
               ]
             }
