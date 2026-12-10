@@ -28,7 +28,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10003.srt",
       "synopsis": "El internacional ladrón maestro, Simon Templar, también conocido como El Santo, es pedido por un hombre rico desesperado para encontrar a su hija secuestrada. Sin embargo, además de evadir a las autoridades, Simon debe enfrentarse a un peligroso adversario de su pasado.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T13:25:54.000Z",
+      "updatedAt": "2026-12-10T13:31:49.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -48,6 +48,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/poKHLvSW"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239434"
         }
       ]
     },
