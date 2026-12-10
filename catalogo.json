@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_44040.srt",
       "synopsis": "Basada en una historia de M. Night Shyamalan. Un día cualquiera, cinco personas, que no se conocen, se quedan atrapadas en un ascensor de un gran edificio de oficinas. Muy pronto comienzan a suceder cosas extrañas y, poco a poco, se dan cuenta de que uno de ellos no es quien dice ser: es el mismísimo Satanás.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T14:09:17.000Z",
+      "updatedAt": "2026-12-10T14:09:21.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/KLRmBklDdWI06md"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/vg8xcuxwd7rh"
         }
       ]
     },
