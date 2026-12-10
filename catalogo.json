@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_508.srt",
       "synopsis": "Sigue la vida de ocho parejas muy diferentes en su vida amorosa en varios cuentos vagamente interrelacionados, todos ambientados durante un mes frenético antes de la Navidad en Londres, Inglaterra.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T09:58:09.000Z",
+      "updatedAt": "2026-12-10T09:58:13.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/39y8aj3DK1F3W3"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/bjt7tpx2o8tg"
         }
       ]
     },
