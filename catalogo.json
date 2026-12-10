@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_82779",
+      "type": "movie",
+      "title": "El Señor Fotógrafo",
+      "year": "1953",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.3",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gkCOqAYuDEiazLHKtskf8IqvgJt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sKAQmYZjCJAsg44WoctIGbo70oM.jpg",
+      "subtitle": "",
+      "synopsis": "Cantinflas, fotógrafo ambulante, es capturado por unos gángsters cuando trataba de tomar unas flores para su novia, Consuelo. Los gángsters le han confundido con el ayudante del doctor Penongo, científico que ha descubierto la fórmula de una nueva bomba atómica. Mientras tanto, Penongo ha sufrido un accidente de automóvil y ha perdido la memoria...",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T11:11:47.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/x2aVp7jB91uk4OM"
+        }
+      ]
+    },
+    {
       "id": "tmdb_11259",
       "type": "movie",
       "title": "Un horizonte lejano",
