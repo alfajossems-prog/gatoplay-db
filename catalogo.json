@@ -25,7 +25,7 @@
       "subtitle": "",
       "synopsis": "Cantinflas, fotógrafo ambulante, es capturado por unos gángsters cuando trataba de tomar unas flores para su novia, Consuelo. Los gángsters le han confundido con el ayudante del doctor Penongo, científico que ha descubierto la fórmula de una nueva bomba atómica. Mientras tanto, Penongo ha sufrido un accidente de automóvil y ha perdido la memoria...",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T11:16:59.000Z",
+      "updatedAt": "2026-12-10T11:25:54.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -45,6 +45,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/ukGAUGmu"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239425"
         }
       ]
     },
