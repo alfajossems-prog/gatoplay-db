@@ -97,7 +97,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4442.srt",
       "synopsis": "Alemania, siglo XIX. Los hermanos Jake y Will Grimm se dedican a recorrer los pueblos embaucando a los pobres lugareños: primero les cuentan historias de maldiciones, espíritus y fantasmas amenazadores y después fingen salvarlos por medio de exorcismos y rituales varios. Pero un día llegan a un pueblo sobre el que pesa una maldición real, un pueblo situado cerca de un bosque encantado en el que han desaparecido varias niñas. Los Grimm tendrán entonces que demostrar su valentía y coraje para salvar al pueblo de una amenaza terrorífica.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T21:09:13.000Z",
+      "updatedAt": "2026-12-10T21:27:53.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -117,6 +117,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/xp7vmKMV"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239491"
         }
       ]
     },
