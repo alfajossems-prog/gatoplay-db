@@ -162,7 +162,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_204553.srt",
       "synopsis": "Un equipo de vigilancia de la policía intentará atrapar a un grupo de despiadados ladrones de bancos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T19:30:03.000Z",
+      "updatedAt": "2026-12-10T20:03:45.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -182,6 +182,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/rpoMxsbz"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239482"
         }
       ]
     },
