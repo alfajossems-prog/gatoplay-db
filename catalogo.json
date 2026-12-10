@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1112417.srt",
       "synopsis": "A prueba es un drama deportivo donde tres vidas se entrelazan durante un histórico partido de cricket en Chennai, un test match decisivo que funciona como catalizador de crisis personales y decisiones irreversibles. La historia sigue a Arjun Venkataraman, un veterano jugador en declive que enfrenta la presión de retirarse mientras intenta recuperar su prestigio en lo que podría ser su último partido; paralelamente, Kumudha, una maestra que lucha por cumplir su deseo de ser madre pese a sus limitaciones económicas, y otros personajes conectados al evento deportivo, se ven empujados a confrontar sus propios dilemas. La película combina tensión emocional, ritmo intenso y un trasfondo deportivo para mostrar cómo un solo acontecimiento puede transformar vidas.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T09:21:57.000Z",
+      "updatedAt": "2026-12-10T09:24:02.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/lxftj4omhkz5"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/wXpeAyk2"
         }
       ]
     },
