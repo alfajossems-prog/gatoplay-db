@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_82783",
+      "type": "movie",
+      "title": "Entrega Inmediata",
+      "year": "1963",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/17EOPEXYgzmTcVQyYRH9xPq836w.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q47t31ayeHvQMsZwshvLrf5Rf3s.jpg",
+      "subtitle": "",
+      "synopsis": "Feliciano trabaja de cartero. La guapísima y seductora Carlota, dirigente principal de una red de espionaje, vuelve loco al pobre Feliciano. Y ella, sabiéndolo, engaña al inocente cartero consiguiendo que le entregue unos importantes documentos con informes sobre experimentos nucleares.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T03:49:14.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/w7Bl19MvkafJ2RZ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_397",
       "type": "movie",
       "title": "Beso Francés",
