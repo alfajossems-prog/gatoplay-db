@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "Cantinflas es un zapatero que consigue un trabajo en un circo como conserje, recomendado por la hermosa niña piloto del espectáculo. Pero más tarde, Cantinflas se mete en problemas cuando interviene en actos peligrosos, como el trapecio. Obviamente, nuestro amigo arriesgará su vida por el amor de su nueva novia.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T02:26:46.000Z",
+      "updatedAt": "2026-12-10T02:30:39.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/2cvrzxt8h5ch"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/Yc3TwvDn"
         }
       ]
     },
