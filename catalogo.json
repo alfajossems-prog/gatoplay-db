@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_10657",
+      "type": "movie",
+      "title": "La tienda",
+      "year": "1993",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/cBJv7Iygry6QmYLoz9DmOZHCvrs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hLxUpuwjYRh8c4k5iW8nTXUBO4I.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10657.srt",
+      "synopsis": "Leland Gaunt, un enigmático extranjero, inaugura la tienda\"Cosas necesarias\"en el pueblo de CastleRock. Gaunt parece conocer exactamente qué objeto colmará los deseos más íntimos de todo el mundo.  Pero hay algo misterioso en esta tienda, y nadie puede resistirse a su influjo...",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T07:22:15.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/MoMQ214xG2fm3R9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_12102",
       "type": "movie",
       "title": "Kramer vs. Kramer",
