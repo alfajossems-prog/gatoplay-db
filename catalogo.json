@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10313.srt",
       "synopsis": "Un reportero enviado a Irak descubre una increíble historia cuando conoce a Lyn, un hombre de orígenes misteriosos que fue entrenado para usar su mente como arma.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T20:56:58.000Z",
+      "updatedAt": "2026-12-10T20:57:03.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/aZkjWxBMyqIxGGd"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/n0vu3p2gnbrd"
         }
       ]
     },
