@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1801852",
+      "type": "movie",
+      "title": "Fraggle Rock: El espíritu de las fiestas",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Música"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/tCzsOg11zpNwfJivuu1G309DCe5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "subtitle": "",
+      "synopsis": "Son las fiestas en Fraggle Rock y Wembley está ansioso por esparcir alegría como Capitán del espíritu. Pero cuando el espíritu festivo empieza a desvanecerse, Wembley se aventura a descubrir lo que en realidad hace a esta época especial.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T02:03:27.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/mLZ4Xrjw3WtbLkL"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1519780",
       "type": "movie",
       "title": "El diario de greg: La escapada de Navidad",
