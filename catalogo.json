@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_41294.srt",
       "synopsis": "Fidencio Barrenillo, un boticario en una aldea en la frontera norte de México descubre un título antiguo de una mina en Arizona y decide reclamarlos. Al Tratar de cruzar la frontera es interceptado por un guardia de frontera el cual  exagera en la línea del deber. En el camino es capturado por una tribu de Apaches y está a punto de ser quemado vivo, pero gracias al Gran Jefe de la tribu el cual tiene dolor de muelas y descubre que Fidencio puede sanarlo, al sanarlo el jefe ordenó su liberación. Fidencio continuaria su camino y obtendría la eterna amistad del jefe apache.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T12:49:42.000Z",
+      "updatedAt": "2026-12-10T12:56:09.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/lktpvgvbh3yp"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/owdzYuyc"
         }
       ]
     },
