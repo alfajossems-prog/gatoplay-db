@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_18480.srt",
       "synopsis": "El extravagantemente gay reportero de la televisión austriaca Brüno provoca problemas con invitados desprevenidos y grandes multitudes a través de entrevistas brutalmente francas y exhibiciones públicas dolorosamente hilarantes de homosexualidad.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T03:26:58.000Z",
+      "updatedAt": "2026-12-10T03:29:56.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/8i4oxddeklk5"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/VFZwPJcr"
         }
       ]
     },
