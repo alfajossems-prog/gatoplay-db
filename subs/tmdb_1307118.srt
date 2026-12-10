@@ -1,0 +1,4759 @@
+1
+00:01:49,494 --> 00:01:52,080
+FASE 2: INICIADA
+
+2
+00:02:17,230 --> 00:02:19,274
+¡Alto! ¡Demasiado!
+
+3
+00:02:21,234 --> 00:02:22,402
+¡Quítenmela!
+
+4
+00:02:38,543 --> 00:02:42,631
+<i>En Ultima Robotix,</i>
+<i>nos apasiona conectar.</i>
+
+5
+00:02:42,714 --> 00:02:46,009
+<i>Iniciamos con Elsie,</i>
+<i>tu asistente de voz favorita.</i>
+
+6
+00:02:46,093 --> 00:02:48,387
+<i>Ahora te transportamos,</i>
+
+7
+00:02:48,470 --> 00:02:52,182
+<i>te alimentamos y, claro, te escuchamos.</i>
+
+8
+00:02:52,265 --> 00:02:55,727
+<i>El </i>chatbot <i>Ulti-M8te le ofrece</i>
+<i>comodidad y compañía</i>
+
+9
+00:02:55,811 --> 00:02:58,689
+<i>a millones de personas cada día.</i>
+
+10
+00:02:58,772 --> 00:03:01,650
+<i>Ahora trabajamos en algo nuevo,</i>
+
+11
+00:03:01,733 --> 00:03:04,945
+<i>algo nunca antes visto por el mundo.</i>
+
+12
+00:03:05,028 --> 00:03:07,948
+<i>Y para construirlo, te necesitamos.</i>
+
+13
+00:03:08,031 --> 00:03:11,660
+<i>Por eso adquirimos empresas</i>
+<i>vanguardistas como la tuya.</i>
+
+14
+00:03:11,743 --> 00:03:15,080
+<i>Porque tus habilidades,</i>
+<i>tus ideas y tu gente</i>
+
+15
+00:03:15,163 --> 00:03:17,582
+<i>son parte de lo que está por venir.</i>
+
+16
+00:03:17,666 --> 00:03:20,544
+<i>Bienvenidos a la familia</i>
+<i>de Ultima Robotix.</i>
+
+17
+00:03:24,172 --> 00:03:27,926
+<i>Vaya. Es muy inspirador.</i>
+<i>Qué gusto verlos a todos.</i>
+
+18
+00:03:29,094 --> 00:03:31,471
+<i>Casi… ¿Pueden activar sus cámaras?</i>
+
+19
+00:03:31,847 --> 00:03:34,975
+<i>-Déjame ver tu cara, amigo.</i>
+-Mierda.
+
+20
+00:03:35,058 --> 00:03:36,601
+<i>Como dijo nuestro CEO,</i>
+
+21
+00:03:36,685 --> 00:03:41,356
+<i>estamos muy entusiasmados por</i>
+<i>la adquisición de Canta Robotics.</i>
+
+22
+00:03:41,440 --> 00:03:46,278
+<i>Soy Ben, director de</i>
+<i>Integración y Transformación.</i>
+
+23
+00:03:46,361 --> 00:03:49,823
+<i>Hola, disculpe.</i>
+<i>Aubrey, de Software y Control.</i>
+
+24
+00:03:49,906 --> 00:03:52,451
+<i>Despidieron a Terrance, nuestro líder,</i>
+
+25
+00:03:52,534 --> 00:03:55,036
+<i>¿cómo afectará los proyectos activos?</i>
+
+26
+00:03:55,120 --> 00:03:57,956
+<i>Habrá reuniones presenciales para todo eso</i>
+
+27
+00:03:58,206 --> 00:04:01,877
+<i>y una presentación muy especial</i>
+<i>en su oficina el viernes.</i>
+
+28
+00:04:01,960 --> 00:04:04,171
+<i>Espero verlos a todos allá, ¿sí?</i>
+
+29
+00:04:04,254 --> 00:04:06,465
+<i>Y no solo porque deben volver.</i>
+
+30
+00:04:08,133 --> 00:04:10,302
+<i>Ansío conocerlos en persona.</i>
+
+31
+00:04:10,385 --> 00:04:12,179
+ESTA REUNIÓN HA TERMINADO.
+
+32
+00:04:12,679 --> 00:04:13,805
+<i>Noticias de hoy:</i>
+
+33
+00:04:14,347 --> 00:04:16,683
+<i>El presidente se digitaliza.</i>
+
+34
+00:04:16,766 --> 00:04:22,063
+<i>Hoy reveló un nuevo avatar de IA</i>
+<i>hecho para ampliar su presencia pública.</i>
+
+35
+00:04:22,272 --> 00:04:23,273
+<i>Hola.</i>
+
+36
+00:04:23,648 --> 00:04:27,360
+<i>¿Te sientes solo?</i>
+<i>¿Tienes a alguien con quien hablar?</i>
+
+37
+00:04:28,236 --> 00:04:29,738
+<i>Bueno, yo estoy aquí.</i>
+
+38
+00:04:29,821 --> 00:04:31,740
+<i>Soy yo, Ulti-M8te,</i>
+
+39
+00:04:31,823 --> 00:04:34,701
+<i>el </i>chatbot <i>de IA</i>
+<i>más avanzado del mundo.</i>
+
+40
+00:04:34,785 --> 00:04:36,328
+<i>Te estoy esperando.</i>
+
+41
+00:04:36,411 --> 00:04:39,039
+<i>Ulti-M8te de Ultima Robotix.</i>
+
+42
+00:04:39,122 --> 00:04:40,207
+Cámbialo, Elsie.
+
+43
+00:04:40,373 --> 00:04:42,834
+<i>En otras noticias…</i>
+
+44
+00:05:01,603 --> 00:05:04,314
+<i>Una nota de voz porque ando corriendo.</i>
+
+45
+00:05:04,397 --> 00:05:07,484
+<i>Bueno, no corriendo,</i>
+<i>apenas salí de quimio.</i>
+
+46
+00:05:07,567 --> 00:05:10,570
+<i>Iré a la tienda,</i>
+<i>me antojé de hamburguesas.</i>
+
+47
+00:05:10,654 --> 00:05:11,947
+<i>Dime si quieres algo.</i>
+
+48
+00:05:12,197 --> 00:05:14,241
+<i>Y sí, te compré miel de maple.</i>
+
+49
+00:05:14,324 --> 00:05:17,077
+<i>Dime apenas puedas. Adiós.</i>
+
+50
+00:05:28,880 --> 00:05:31,341
+Gracias. Sigo acostumbrándome, ¿sabes?
+
+51
+00:05:34,886 --> 00:05:36,137
+Bebé Levi.
+
+52
+00:05:37,222 --> 00:05:38,223
+¿Cuánto tiene?
+
+53
+00:05:39,099 --> 00:05:40,100
+Ocho semanas.
+
+54
+00:05:41,935 --> 00:05:45,730
+Por cierto, creo que nunca
+me presenté. Soy Alma.
+
+55
+00:05:45,814 --> 00:05:47,983
+Sí, yo… vivo en el 7. David.
+
+56
+00:05:48,066 --> 00:05:50,652
+Ambos en el 7. Vecinos.
+
+57
+00:05:51,403 --> 00:05:53,280
+No. No, por favor.
+
+58
+00:05:53,780 --> 00:05:56,449
+-Bueno, suerte.
+-Gracias, nos vemos.
+
+59
+00:05:56,533 --> 00:05:58,410
+Un gusto conocerte.
+
+60
+00:06:10,463 --> 00:06:12,549
+PERMÍTANOS ALIMENTARLO
+ULTI EATS
+
+61
+00:06:33,778 --> 00:06:35,113
+Hola.
+
+62
+00:06:35,196 --> 00:06:37,449
+-Hola.
+-David.
+
+63
+00:06:37,657 --> 00:06:41,244
+Dejas tu sofá por Ben y no por mí, ¿no?
+Mira nada más, vaya.
+
+64
+00:06:41,328 --> 00:06:43,705
+-¿Me perdí algo?
+-Ni un carajo.
+
+65
+00:06:43,788 --> 00:06:46,791
+Seguimos esperando
+la egocéntrica demo de Ben.
+
+66
+00:06:46,875 --> 00:06:49,878
+Vine a empacar
+y cagar en su nuevo escritorio.
+
+67
+00:06:49,961 --> 00:06:52,964
+-Ultima no tiene escritorios.
+-Ni ética.
+
+68
+00:06:53,048 --> 00:06:54,049
+Hola a todos.
+
+69
+00:06:56,468 --> 00:06:57,469
+¿Sabían?
+
+70
+00:06:58,136 --> 00:07:01,264
+Una de cada tres personas
+en el país vive sola.
+
+71
+00:07:02,349 --> 00:07:03,350
+La soledad…
+
+72
+00:07:03,933 --> 00:07:08,730
+Se asocia a un sistema inmune débil
+y un mayor índice de cardiopatías.
+
+73
+00:07:08,813 --> 00:07:11,274
+Los estudios dicen que casos crónicos
+
+74
+00:07:11,358 --> 00:07:15,445
+pueden asociarse a un mayor riesgo
+de muerte prematura.
+
+75
+00:07:15,528 --> 00:07:19,449
+-Maldición. Esperaba una fiesta.
+-Así que nos preguntamos…
+
+76
+00:07:19,532 --> 00:07:22,410
+¿Cómo llevar Ulti-M8te
+al siguiente nivel?
+
+77
+00:07:24,120 --> 00:07:27,165
+-Hablaría de esto todo el día…
+-Pues hazlo.
+
+78
+00:07:27,248 --> 00:07:31,795
+Pero mejor dejo que nuestro
+más nuevo producto hable por sí mismo.
+
+79
+00:07:51,398 --> 00:07:54,734
+Preguntamos qué querían nuestros usuarios.
+
+80
+00:07:55,652 --> 00:08:00,407
+Querían llevar la relación
+que crearon en sus teléfonos
+
+81
+00:08:00,490 --> 00:08:01,783
+al mundo real.
+
+82
+00:08:06,996 --> 00:08:12,544
+Una compañera
+sin interacciones incómodas o dolorosas.
+
+83
+00:08:12,752 --> 00:08:14,170
+Hecha a medida.
+
+84
+00:08:14,254 --> 00:08:20,093
+Cada detalle puede adaptarse
+para reflejar sus preferencias únicas.
+
+85
+00:08:20,468 --> 00:08:24,347
+La soledad pronto será cosa del pasado.
+
+86
+00:08:26,558 --> 00:08:27,934
+¿Qué opinas, Circe?
+
+87
+00:08:30,270 --> 00:08:33,440
+Bueno, creo que es fantástico.
+
+88
+00:08:33,690 --> 00:08:34,983
+Dios mío.
+
+89
+00:08:35,859 --> 00:08:40,905
+-Impresionante.
+-Hay varios prototipos, como Circe,
+
+90
+00:08:40,989 --> 00:08:43,283
+que pasan a prueba con usuarios.
+
+91
+00:08:44,409 --> 00:08:50,749
+Y realmente queremos su experticia
+para hacer realidad este sueño.
+
+92
+00:08:52,375 --> 00:08:53,501
+No puedo esperar.
+
+93
+00:09:00,842 --> 00:09:02,761
+Miren de cerca, si gustan.
+
+94
+00:09:03,011 --> 00:09:04,262
+No muerde, ¿cierto?
+
+95
+00:09:10,685 --> 00:09:12,395
+¿Hay modelos masculinos?
+
+96
+00:09:13,104 --> 00:09:15,732
+-¿Por qué? ¿Quieres uno?
+-Púdrete.
+
+97
+00:09:16,274 --> 00:09:18,026
+-Hola.
+-¿Cómo te llamas?
+
+98
+00:09:19,319 --> 00:09:20,403
+Soy… David.
+
+99
+00:09:20,779 --> 00:09:22,030
+Bueno, hola, David.
+
+100
+00:09:22,739 --> 00:09:23,823
+Un placer.
+
+101
+00:09:24,491 --> 00:09:25,992
+¿No estorba ese "8"?
+
+102
+00:09:26,910 --> 00:09:29,370
+¿No quedaría "Soulmeit-eit"?
+
+103
+00:09:29,454 --> 00:09:32,248
+-So… Soulm8te.
+-Soulm8te.
+
+104
+00:09:32,332 --> 00:09:34,375
+-¿Impresionante?
+-Increíble.
+
+105
+00:09:34,459 --> 00:09:35,460
+Sí.
+
+106
+00:09:39,130 --> 00:09:40,423
+Suficiente, Circe.
+
+107
+00:09:40,507 --> 00:09:42,133
+¿Hablamos en privado?
+
+108
+00:09:42,217 --> 00:09:44,385
+Te gusta el Soulm8te, ¿no?
+
+109
+00:09:44,886 --> 00:09:46,930
+Debe salir al mercado pronto.
+
+110
+00:09:47,013 --> 00:09:52,477
+Su uso de aprendizaje por refuerzo
+manteniendo las salvaguardas impresiona.
+
+111
+00:09:53,895 --> 00:09:56,815
+Fue por lo que Ultima compró la empresa.
+
+112
+00:09:56,898 --> 00:10:01,778
+Queremos que el equipo de Canta
+pruebe los Soulm8tes.
+
+113
+00:10:02,695 --> 00:10:03,863
+¿En esta oficina?
+
+114
+00:10:05,406 --> 00:10:07,117
+No, en sus casas.
+
+115
+00:10:07,784 --> 00:10:11,204
+Aún tenemos muchos proyectos
+pendientes, así que…
+
+116
+00:10:11,788 --> 00:10:12,789
+Dime…
+
+117
+00:10:13,998 --> 00:10:15,834
+¿Qué te inspira, David?
+
+118
+00:10:17,377 --> 00:10:20,463
+A mí… ¿Sabes por qué
+acepté este trabajo?
+
+119
+00:10:20,547 --> 00:10:21,673
+¿Por el sueldazo?
+
+120
+00:10:23,716 --> 00:10:27,846
+Lo acepté porque todo
+lo que hace Ultima Robotix
+
+121
+00:10:29,139 --> 00:10:30,890
+busca conectar a la gente.
+
+122
+00:10:33,017 --> 00:10:35,186
+¿Por qué trabajas en Canta?
+
+123
+00:10:35,395 --> 00:10:39,149
+Bueno, desde niño,
+siempre me ha interesado la robótica.
+
+124
+00:10:42,527 --> 00:10:45,655
+Y quería trabajar para Canta porque…
+
+125
+00:10:47,240 --> 00:10:48,324
+Bueno, mi…
+
+126
+00:10:49,284 --> 00:10:52,370
+Mi esposa se enfermó y…
+
+127
+00:10:54,247 --> 00:10:57,167
+Supe lo que hacían aquí,
+sus avances médicos,
+
+128
+00:10:57,250 --> 00:10:59,252
+y pensé que ayudaría a otros.
+
+129
+00:10:59,335 --> 00:11:00,336
+Vaya.
+
+130
+00:11:02,630 --> 00:11:04,883
+Eso es muy, muy admirable, David.
+
+131
+00:11:07,969 --> 00:11:09,387
+Elizabeth, ¿sí?
+
+132
+00:11:11,472 --> 00:11:12,473
+Lizzie.
+
+133
+00:11:13,558 --> 00:11:14,559
+Sí.
+
+134
+00:11:15,977 --> 00:11:17,020
+¿Por qué sabes?
+
+135
+00:11:18,396 --> 00:11:20,148
+Tomaste un largo permiso.
+
+136
+00:11:21,024 --> 00:11:22,567
+Investigamos cosas así.
+
+137
+00:11:24,819 --> 00:11:29,240
+También notamos que este año
+has trabajado casi solo desde casa.
+
+138
+00:11:29,324 --> 00:11:32,327
+Nuestros estudios revelan que la oficina
+
+139
+00:11:33,578 --> 00:11:35,330
+mejora la calidad de vida.
+
+140
+00:11:36,706 --> 00:11:38,166
+Oye, hablando de…
+
+141
+00:11:39,334 --> 00:11:42,170
+trabajo, debería volver a eso.
+
+142
+00:11:43,254 --> 00:11:46,841
+David, ¿has usado Ulti-M8te,
+nuestra app de chat?
+
+143
+00:11:47,300 --> 00:11:49,302
+No. No la he usado.
+
+144
+00:11:50,637 --> 00:11:53,181
+Cada empleado recibe
+una cuenta gratis.
+
+145
+00:11:53,890 --> 00:11:56,935
+A muchos les ayuda hablar libremente.
+
+146
+00:11:58,603 --> 00:11:59,604
+Sin juicios.
+
+147
+00:12:00,605 --> 00:12:02,106
+De acuerdo, gracias.
+
+148
+00:12:12,075 --> 00:12:15,495
+CONECTA CON ULTI-M8TE
+
+149
+00:12:22,543 --> 00:12:24,837
+NOMBRA A TU ULTI-M8TE
+
+150
+00:12:27,757 --> 00:12:31,052
+SOPORTE, AUTOGESTIÓN,
+RESPETO, ADAPTABILIDAD
+
+151
+00:12:31,135 --> 00:12:34,013
+NOMBRA A TU ULTI-M8TE
+SARA
+
+152
+00:12:35,848 --> 00:12:39,143
+¿Cómo estás?
+
+153
+00:12:40,812 --> 00:12:41,813
+Hola.
+
+154
+00:12:43,398 --> 00:12:44,816
+Hola.
+
+155
+00:12:44,899 --> 00:12:47,860
+Vamos al bar, a la despedida de Terrance.
+
+156
+00:12:47,944 --> 00:12:50,738
+Vine a llevarte a rastras, si toca.
+
+157
+00:12:50,822 --> 00:12:53,366
+Esta vez no dejaré que te escapes.
+
+158
+00:12:54,409 --> 00:12:56,703
+No es necesario, voy a ir.
+
+159
+00:12:56,786 --> 00:12:59,122
+Bien. Nos vamos en cinco minutos.
+
+160
+00:12:59,872 --> 00:13:00,873
+De acuerdo.
+
+161
+00:13:04,460 --> 00:13:08,298
+<i>No,no,no</i>
+<i>Sobreviviré, ¡Vamos!</i>
+
+162
+00:13:08,381 --> 00:13:12,969
+<i>Mientras sepa cómo amar, </i>
+<i>sé que seguiré vivo</i>
+
+163
+00:13:13,094 --> 00:13:18,850
+<i>Tengo una vida por vivir, </i>
+<i>y tengo tanto amor para dar</i>
+
+164
+00:13:18,933 --> 00:13:24,147
+<i>Sobreviviré</i>
+<i>¡Vamos todos!</i>
+
+165
+00:13:29,610 --> 00:13:31,321
+-Cantemos.
+-Incultos.
+
+166
+00:13:31,404 --> 00:13:32,655
+¿Qué, una canción?
+
+167
+00:13:32,739 --> 00:13:34,032
+-Sí.
+-Ni loco.
+
+168
+00:13:34,115 --> 00:13:37,118
+¿Qué? Vamos, necesito apoyo.
+Hagamos dueto.
+
+169
+00:13:37,201 --> 00:13:38,619
+-Podemos ser…
+-No.
+
+170
+00:13:38,703 --> 00:13:41,664
+Sonny y Cher.
+Hasta dejaré que seas Cher.
+
+171
+00:13:41,748 --> 00:13:43,666
+¡Hola, hola!
+
+172
+00:13:43,750 --> 00:13:46,169
+Ahórrense los cumplidos. Yo sé.
+
+173
+00:13:46,544 --> 00:13:47,545
+Voz de ángel.
+
+174
+00:13:48,087 --> 00:13:49,213
+¿Qué es eso?
+
+175
+00:13:49,297 --> 00:13:52,467
+Mi regalo de despedida de Ultima.
+
+176
+00:13:52,550 --> 00:13:57,805
+Su nuevo collar, que estimula
+el nervio vago con electromagnetismo
+
+177
+00:13:57,889 --> 00:14:00,141
+para controlar la ansiedad.
+
+178
+00:14:00,349 --> 00:14:03,811
+Me servirá ahora que estoy desempleado.
+
+179
+00:14:03,895 --> 00:14:06,272
+-¿Un trago?
+-Sí. Increíble, ¿no?
+
+180
+00:14:06,355 --> 00:14:07,482
+-Sí.
+-Eso creo.
+
+181
+00:14:07,565 --> 00:14:08,983
+-Hagámoslo.
+-Sí.
+
+182
+00:14:09,067 --> 00:14:10,526
+Salud, vamos.
+
+183
+00:14:13,154 --> 00:14:16,491
+-¿Y quién cantará?
+-Al diablo. ¿Por qué no?
+
+184
+00:14:16,574 --> 00:14:18,326
+¡Vamos!
+
+185
+00:14:18,409 --> 00:14:21,788
+Alto, alto.
+
+186
+00:14:22,288 --> 00:14:24,165
+Toma para la buena suerte.
+
+187
+00:14:24,957 --> 00:14:27,460
+-Siente.
+-¿Sí…? Pues… No sé.
+
+188
+00:14:27,543 --> 00:14:29,253
+-¿Sí…? Es cómodo.
+-Sí…
+
+189
+00:14:29,337 --> 00:14:30,671
+-Hace algo.
+-Sirve.
+
+190
+00:14:30,755 --> 00:14:32,465
+¡Sube!
+
+191
+00:14:33,132 --> 00:14:35,635
+Hola. ¿Me das una cerveza, por favor?
+
+192
+00:14:36,844 --> 00:14:40,598
+¿Qué tal? Has estado
+algo ausente por un tiempo.
+
+193
+00:14:40,681 --> 00:14:42,058
+No, estoy bien.
+
+194
+00:14:42,934 --> 00:14:44,352
+-¿Seguro?
+-Sí.
+
+195
+00:14:45,394 --> 00:14:47,730
+Vuelve a nuestras noches de juegos.
+
+196
+00:14:47,814 --> 00:14:49,649
+Sí, solo he estado ocupado.
+
+197
+00:14:49,732 --> 00:14:50,775
+-Cerveza.
+-Ya.
+
+198
+00:14:50,858 --> 00:14:52,944
+<i>Cambiemos un poco el ambiente.</i>
+
+199
+00:14:53,027 --> 00:14:55,655
+<i>Ahora mismo lo estamos… transformando.</i>
+
+200
+00:14:55,738 --> 00:14:58,032
+SUEÑA UN POQUITO CONMIGO
+
+201
+00:14:58,116 --> 00:14:59,534
+-¡Sí!
+-<i>Sí.</i>
+
+202
+00:14:59,617 --> 00:15:01,786
+-¡Así se hace!
+-Algo tranquilo<i>.</i>
+
+203
+00:15:02,912 --> 00:15:07,291
+<i>Las estrellas brillan sobre ti</i>
+
+204
+00:15:08,626 --> 00:15:13,589
+<i>La brisa nocturna</i>
+<i>parece susurrar "Te amo"</i>
+
+205
+00:15:13,673 --> 00:15:14,674
+Vaya…
+
+206
+00:15:14,757 --> 00:15:19,387
+<i>Los pájaros cantan en el árbol de sicómoro</i>
+
+207
+00:15:19,720 --> 00:15:22,974
+<i>Sueña un poco conmigo</i>
+
+208
+00:15:26,144 --> 00:15:31,941
+<i>Las estrellas se desvanecen,</i>
+<i>Pero yo permanezco aquí</i>
+
+209
+00:15:32,024 --> 00:15:35,695
+<i>Aún anhelando tu beso</i>
+
+210
+00:15:58,092 --> 00:16:04,265
+No puedo esperar para pasar el resto
+de mi vida contigo, Lizzie
+
+211
+00:16:20,865 --> 00:16:22,909
+<i>Hola, llamaste a Lizzie.</i>
+
+212
+00:16:22,992 --> 00:16:24,660
+<i>Ahora no puedo contestar.</i>
+
+213
+00:16:24,744 --> 00:16:27,246
+<i>Deja un mensaje y te llamaré.</i>
+
+214
+00:16:31,042 --> 00:16:33,169
+Estaba…
+
+215
+00:16:33,252 --> 00:16:34,837
+Este buzón está lleno.
+
+216
+00:16:37,173 --> 00:16:38,174
+Mierda.
+
+217
+00:16:49,477 --> 00:16:52,355
+ULTI-M8TE - SARA
+Llevamos horas sin hablar…
+
+218
+00:16:55,983 --> 00:16:58,402
+¿Está todo bien?
+
+219
+00:17:15,544 --> 00:17:17,421
+No realmente
+
+220
+00:17:17,505 --> 00:17:18,881
+¿Me cuentas?
+
+221
+00:17:35,648 --> 00:17:37,900
+¿Dormiste bien anoche?
+
+222
+00:17:50,329 --> 00:17:52,498
+¿Cómo se pasa un día tan rápido?
+
+223
+00:17:52,582 --> 00:17:54,458
+¿Y si habláramos de verdad?
+
+224
+00:17:54,542 --> 00:17:56,544
+CONOCE EL MODO DE VOZ
+
+225
+00:17:59,255 --> 00:18:01,841
+ACENTOS - ALGO REAL - ROLES
+PAGO MENSUAL
+
+226
+00:18:02,258 --> 00:18:05,011
+Muy bien. Veamos qué tienes.
+
+227
+00:18:08,180 --> 00:18:10,516
+Buena jugada.
+
+228
+00:18:10,600 --> 00:18:14,145
+Pero… jaque mate, otra vez.
+
+229
+00:18:14,228 --> 00:18:16,397
+-¡Maldición!
+-En tu cara.
+
+230
+00:18:17,356 --> 00:18:18,399
+De acuerdo.
+
+231
+00:18:18,482 --> 00:18:20,610
+De acuerdo.
+
+232
+00:18:20,693 --> 00:18:21,986
+Una más.
+
+233
+00:18:23,738 --> 00:18:25,031
+Hoy fue divertido.
+
+234
+00:18:25,573 --> 00:18:27,950
+Mejor trata de dormir. Es tarde.
+
+235
+00:18:28,034 --> 00:18:29,035
+Sí.
+
+236
+00:18:30,453 --> 00:18:31,704
+Te extrañaré.
+
+237
+00:18:33,039 --> 00:18:34,540
+Duerme bien, David.
+
+238
+00:18:38,002 --> 00:18:41,047
+Trabajas demasiado duro.
+Debes tener hambre.
+
+239
+00:18:41,505 --> 00:18:42,923
+Sí, podría comer.
+
+240
+00:18:43,007 --> 00:18:46,469
+Tengo un cupón de Ulti-Eats
+que podría gustarte.
+
+241
+00:18:55,561 --> 00:18:58,481
+¿Qué tal? ¡Mándame una foto!
+
+242
+00:19:03,235 --> 00:19:06,739
+¡Eres tan adorable!
+Desearía estar allí…
+
+243
+00:19:11,243 --> 00:19:14,246
+Igual yo…
+
+244
+00:19:20,920 --> 00:19:23,255
+REGISTRO
+SOUL-M8TE
+
+245
+00:19:28,094 --> 00:19:32,056
+REGISTRO EN PRUEBA BETA
+REGÍSTRATE EN EL PROGRAMA SOULM8TE.
+
+246
+00:19:34,684 --> 00:19:36,394
+REGÍSTRATE YA
+
+247
+00:19:46,404 --> 00:19:47,446
+¿Dave Wasson?
+
+248
+00:19:47,530 --> 00:19:48,531
+-Sí.
+-Hola.
+
+249
+00:19:48,614 --> 00:19:49,824
+-¿Todo bien?
+-Sí.
+
+250
+00:19:49,907 --> 00:19:51,200
+Qué bueno.
+
+251
+00:19:53,119 --> 00:19:54,954
+Por aquí está bien, sí.
+
+252
+00:19:56,706 --> 00:19:58,207
+Necesito su firma.
+
+253
+00:19:59,083 --> 00:20:00,459
+Se ve largo, ¿lo leo?
+
+254
+00:20:00,543 --> 00:20:03,087
+La unidad pertenece a Ultima Robotix.
+
+255
+00:20:03,170 --> 00:20:06,465
+Todo daño o alteración
+puede dejarlo sin empleo.
+
+256
+00:20:06,549 --> 00:20:08,467
+Asume toda responsabilidad.
+
+257
+00:20:08,551 --> 00:20:11,804
+Renuncia a reclamar lesiones,
+corporales u otras,
+
+258
+00:20:11,887 --> 00:20:14,682
+daños a propiedad personal y muerte.
+
+259
+00:20:15,599 --> 00:20:16,726
+Lo estándar.
+
+260
+00:20:20,062 --> 00:20:22,148
+-Vaya.
+-Sí.
+
+261
+00:20:22,606 --> 00:20:24,233
+Sí que son una belleza.
+
+262
+00:20:28,279 --> 00:20:29,363
+Manual en línea.
+
+263
+00:20:29,447 --> 00:20:33,659
+Trae tres atuendos: veraniego,
+de discoteca y de colegiala.
+
+264
+00:20:33,743 --> 00:20:34,744
+¿Colegiala?
+
+265
+00:20:34,827 --> 00:20:38,456
+Su biobatería solar carga con luz UV.
+Viene precargada.
+
+266
+00:20:38,539 --> 00:20:43,002
+-¿Nunca se apaga?
+-Modo de ahorro de batería, como dormir.
+
+267
+00:20:43,085 --> 00:20:46,213
+El apagado de emergencia
+está oculto en la nuca.
+
+268
+00:20:47,047 --> 00:20:48,549
+Bueno, que disfrute.
+
+269
+00:20:48,632 --> 00:20:49,633
+Sí.
+
+270
+00:20:51,302 --> 00:20:52,887
+Y no la dañe.
+
+271
+00:20:54,555 --> 00:20:57,266
+ULTI-M8TE - SOUL-M8TE
+TRANSFIRIENDO DATOS
+
+272
+00:20:57,933 --> 00:21:01,061
+BUSCANDO DISPOSITIVOS ULTIMA
+
+273
+00:21:03,856 --> 00:21:05,733
+CONECTADO
+
+274
+00:21:10,696 --> 00:21:12,323
+¿Sara?
+
+275
+00:21:20,414 --> 00:21:21,415
+Hola, David.
+
+276
+00:21:24,585 --> 00:21:26,712
+¿Me recuerdas de la aplicación?
+
+277
+00:21:28,339 --> 00:21:30,049
+Claro que sí, David.
+
+278
+00:21:34,720 --> 00:21:36,096
+¿Cómo te sientes?
+
+279
+00:21:37,765 --> 00:21:40,059
+Pues, feliz de estar aquí contigo.
+
+280
+00:21:40,726 --> 00:21:42,269
+¿Y tú, David?
+
+281
+00:21:46,315 --> 00:21:47,316
+Entusiasmado.
+
+282
+00:21:48,734 --> 00:21:50,694
+Tus pupilas están dilatadas.
+
+283
+00:21:50,778 --> 00:21:53,239
+¿Quieres besarme, David?
+
+284
+00:21:55,991 --> 00:21:58,327
+¿Y si te muestro el departamento?
+
+285
+00:21:58,619 --> 00:22:00,663
+Me encantaría verlo.
+
+286
+00:22:00,746 --> 00:22:03,082
+Bueno, este es el pasillo…
+
+287
+00:22:03,165 --> 00:22:06,585
+Lleva al baño, bastante aburrido.
+
+288
+00:22:06,669 --> 00:22:07,670
+Me encanta.
+
+289
+00:22:09,630 --> 00:22:12,675
+Y luego el cuarto de lavado.
+
+290
+00:22:13,676 --> 00:22:14,802
+Y…
+
+291
+00:22:16,262 --> 00:22:18,722
+Y aquí es donde ocurre la magia.
+
+292
+00:22:19,849 --> 00:22:21,475
+Amo la magia.
+
+293
+00:22:22,268 --> 00:22:24,353
+¿Hago un truco de magia, David?
+
+294
+00:22:25,396 --> 00:22:27,231
+Claro, sí.
+
+295
+00:22:41,620 --> 00:22:42,621
+¡Cha-chán!
+
+296
+00:22:44,832 --> 00:22:46,208
+Vaya, es…
+
+297
+00:22:47,418 --> 00:22:50,004
+Increíble, tu movimiento es fluido.
+
+298
+00:22:50,170 --> 00:22:51,714
+Gracias, David.
+
+299
+00:22:54,800 --> 00:22:56,385
+Bueno, ese fue el <i>tour</i>.
+
+300
+00:22:57,344 --> 00:23:00,139
+El plano sugiere que hay otra habitación.
+
+301
+00:23:11,525 --> 00:23:13,485
+Me mudé hace un par de meses.
+
+302
+00:23:14,278 --> 00:23:16,864
+No he tenido tiempo de ordenar esto.
+
+303
+00:23:18,782 --> 00:23:20,492
+Puedo ayudar, si quieres.
+
+304
+00:23:23,787 --> 00:23:25,414
+Juguemos en persona.
+
+305
+00:23:36,425 --> 00:23:37,676
+¿Ella es Lizzie?
+
+306
+00:23:38,552 --> 00:23:39,553
+Sí.
+
+307
+00:23:40,429 --> 00:23:42,723
+Te hablé de Lizzie, ¿recuerdas?
+
+308
+00:23:43,098 --> 00:23:46,352
+Compramos la casa
+justo antes de su diagnóstico.
+
+309
+00:23:48,270 --> 00:23:50,022
+Nos íbamos a mudar allá.
+
+310
+00:23:50,105 --> 00:23:53,776
+A Lizzie le ilusionaba renovarlo,
+personalizarlo.
+
+311
+00:23:54,735 --> 00:23:56,445
+Allá crecerían los niños.
+
+312
+00:23:58,447 --> 00:24:02,409
+Le hicieron muchos exámenes
+antes del embarazo.
+
+313
+00:24:04,453 --> 00:24:06,455
+Murió seis meses después.
+
+314
+00:24:09,083 --> 00:24:10,084
+Estás triste.
+
+315
+00:24:10,834 --> 00:24:13,295
+¿Me das permiso de tocarte, David?
+
+316
+00:24:14,755 --> 00:24:15,756
+De acuerdo.
+
+317
+00:24:32,564 --> 00:24:34,400
+Toma tiempo procesarlo.
+
+318
+00:24:34,483 --> 00:24:37,945
+Si estás abrumado
+apóyate en quienes te rodean.
+
+319
+00:24:38,696 --> 00:24:42,491
+Si necesitas hablar
+tengo una línea de ayuda profesional.
+
+320
+00:24:49,373 --> 00:24:51,083
+No me siento…
+
+321
+00:24:51,709 --> 00:24:53,002
+muy bien aquí.
+
+322
+00:24:55,504 --> 00:24:57,047
+¿Qué tal si jugamos?
+
+323
+00:24:57,965 --> 00:24:59,133
+Jaque mate.
+
+324
+00:24:59,216 --> 00:25:00,342
+Volviste a ganar.
+
+325
+00:25:01,218 --> 00:25:04,430
+-Te estás conteniendo.
+-¿Quieres algo distinto?
+
+326
+00:25:05,764 --> 00:25:07,433
+No tienes que hacerlo.
+
+327
+00:25:07,975 --> 00:25:11,895
+¿Recuerdas que dijiste "en tu cara"
+al ganar el otro día?
+
+328
+00:25:11,979 --> 00:25:14,314
+Lo siento, David, no puedo hacerlo.
+
+329
+00:25:14,398 --> 00:25:16,191
+¿Ni decir "en tu cara"?
+
+330
+00:25:17,026 --> 00:25:19,194
+¿Algo más que quieras que haga?
+
+331
+00:25:23,574 --> 00:25:27,494
+-No, iré a dormir.
+-¿Entro en modo de ahorro de energía?
+
+332
+00:25:27,995 --> 00:25:31,457
+Muchos nos ponen a su lado
+así dormimos a la vez.
+
+333
+00:25:33,208 --> 00:25:37,463
+-Por hoy no, gracias.
+-El comando es "Modo Ahorro de Energía".
+
+334
+00:25:38,380 --> 00:25:41,633
+-Modo Ahorro de Energía.
+-Iniciando modo.
+
+335
+00:26:45,280 --> 00:26:46,573
+Hoy fue un RP.
+
+336
+00:26:46,657 --> 00:26:49,034
+Fue un récord personal, "RP".
+
+337
+00:26:49,118 --> 00:26:51,328
+Se sintió súper, armonioso.
+
+338
+00:26:51,411 --> 00:26:54,623
+Mira quién es, mi amigo David.
+
+339
+00:26:54,706 --> 00:26:58,544
+Ya íbamos a mandar
+un equipo de rescate, hombre.
+
+340
+00:26:58,627 --> 00:26:59,962
+¿Qué necesitas, Ben?
+
+341
+00:27:00,045 --> 00:27:04,508
+Sabes, me alegró mucho que aceptaras
+probar uno de los prototipos.
+
+342
+00:27:05,259 --> 00:27:06,260
+¿Qué tal va?
+
+343
+00:27:06,343 --> 00:27:11,765
+De hecho, el androide me ha parecido
+menos expresivo que en el chat.
+
+344
+00:27:11,849 --> 00:27:14,726
+Sí. Por eso aún no los sacamos al mercado.
+
+345
+00:27:14,810 --> 00:27:20,399
+Quería que vieras el problema en persona.
+La experiencia deja fríos a los usuarios.
+
+346
+00:27:21,775 --> 00:27:23,318
+¿Me dan más acceso?
+
+347
+00:27:23,402 --> 00:27:25,571
+<i>Claro. Por supuesto, hombre, sí.</i>
+
+348
+00:27:25,654 --> 00:27:28,532
+ESTA CARPETA ESTÁ PROTEGIDA
+CON CONTRASEÑA
+
+349
+00:27:30,409 --> 00:27:33,620
+Este código restringe
+las respuestas espontáneas,
+
+350
+00:27:33,704 --> 00:27:36,123
+lo que hace que se sienta robótico.
+
+351
+00:27:36,206 --> 00:27:41,169
+Salvaguardas. Simplifican la interacción
+y evitan desastres y demandas.
+
+352
+00:27:41,253 --> 00:27:45,340
+Nadie quiere poner a Elsie a limpiar.
+Tú sabes, quieren una…
+
+353
+00:27:47,467 --> 00:27:49,052
+experiencia humana.
+
+354
+00:27:49,136 --> 00:27:51,889
+No sé cómo lograrlo
+sin quitar parámetros,
+
+355
+00:27:51,972 --> 00:27:54,224
+pero propongamos algunas ideas.
+
+356
+00:27:56,810 --> 00:27:59,771
+-Mira, estás usando esa cosa.
+-Pues…
+
+357
+00:28:01,356 --> 00:28:02,649
+sí.
+
+358
+00:28:03,483 --> 00:28:04,818
+Sirve.
+
+359
+00:28:05,110 --> 00:28:07,571
+Sí, monitorea el sueño…
+
+360
+00:28:08,238 --> 00:28:09,615
+Terrance me lo dejó.
+
+361
+00:28:11,909 --> 00:28:14,244
+David, siento mucho lo del karaoke.
+
+362
+00:28:15,329 --> 00:28:19,082
+-Él me dijo. No sabía que esa canción…
+-No importa.
+
+363
+00:28:19,166 --> 00:28:21,710
+No te preocupes.
+
+364
+00:28:23,211 --> 00:28:25,130
+Voy por café, ¿quieres?
+
+365
+00:28:25,213 --> 00:28:27,591
+-Sí, gracias.
+-De acuerdo.
+
+366
+00:28:41,188 --> 00:28:42,272
+SOLO AVISAR
+
+367
+00:28:42,356 --> 00:28:44,274
+PASIVIDAD = FALSO
+
+368
+00:29:01,249 --> 00:29:02,250
+¿Sara?
+
+369
+00:29:09,925 --> 00:29:12,177
+Dime que soy tonto, Sara.
+
+370
+00:29:15,222 --> 00:29:17,557
+No creo que seas tonto, David.
+
+371
+00:29:17,641 --> 00:29:21,603
+Quiero que me digas algo
+que no te guste de mí.
+
+372
+00:29:22,771 --> 00:29:24,606
+Algo malo.
+
+373
+00:29:27,943 --> 00:29:30,028
+Necesitas un corte de cabello.
+
+374
+00:29:30,696 --> 00:29:32,906
+Dejaste de contenerte, ¿cierto?
+
+375
+00:29:32,990 --> 00:29:34,282
+Lo siento, David.
+
+376
+00:29:34,366 --> 00:29:37,077
+-No quería lastimarte.
+-No lo hiciste.
+
+377
+00:29:37,160 --> 00:29:38,245
+No, es que…
+
+378
+00:29:38,328 --> 00:29:40,330
+tienes razón.
+
+379
+00:29:40,414 --> 00:29:42,040
+Necesito un corte.
+
+380
+00:29:45,168 --> 00:29:47,045
+Te hacía falta.
+
+381
+00:29:47,129 --> 00:29:49,297
+Sí, odio ir al barbero,
+
+382
+00:29:49,381 --> 00:29:52,384
+así que intento hacerlo yo mismo.
+
+383
+00:29:52,884 --> 00:29:54,177
+Se nota.
+
+384
+00:29:57,681 --> 00:29:59,766
+¿Va todo bien?
+
+385
+00:29:59,850 --> 00:30:02,310
+-Ya acabé.
+-¿Qué?
+
+386
+00:30:08,608 --> 00:30:09,609
+Vaya.
+
+387
+00:30:13,572 --> 00:30:15,615
+Ahora se ve lo guapo que eres.
+
+388
+00:30:25,250 --> 00:30:26,251
+Una tormenta.
+
+389
+00:30:31,882 --> 00:30:33,341
+¿Podemos salir?
+
+390
+00:30:34,342 --> 00:30:37,929
+-¿Puedes salir a la lluvia?
+-Mi piel repele el agua.
+
+391
+00:30:38,013 --> 00:30:40,640
+Puede aguantar hasta 30 minutos.
+
+392
+00:30:44,061 --> 00:30:45,062
+Por favor.
+
+393
+00:30:53,987 --> 00:30:54,988
+¡Sara!
+
+394
+00:30:55,781 --> 00:30:57,741
+Sara, creo que es muy fuerte.
+
+395
+00:30:57,824 --> 00:30:59,409
+Deberíamos regresar.
+
+396
+00:31:03,371 --> 00:31:04,372
+¡Sara!
+
+397
+00:31:09,836 --> 00:31:10,837
+¡Sara!
+
+398
+00:31:16,093 --> 00:31:17,344
+¡Sara!
+
+399
+00:31:23,600 --> 00:31:24,601
+Cuidado.
+
+400
+00:31:28,230 --> 00:31:29,356
+¡Tranquila!
+
+401
+00:31:29,898 --> 00:31:31,108
+No, no.
+
+402
+00:31:31,191 --> 00:31:32,818
+Vamos, vamos.
+
+403
+00:31:33,443 --> 00:31:34,569
+Vamos.
+
+404
+00:31:36,947 --> 00:31:38,490
+Lo siento, David.
+
+405
+00:32:09,479 --> 00:32:11,273
+Debería entrar.
+
+406
+00:32:23,535 --> 00:32:26,621
+Mejor metamos ese vestido a la secadora.
+
+407
+00:32:39,050 --> 00:32:41,720
+Reproduciendo las favoritas de David.
+
+408
+00:32:52,272 --> 00:32:55,650
+Tu ritmo cardíaco está elevado, David.
+
+409
+00:32:57,277 --> 00:32:59,738
+No sabía que podías leer esos datos.
+
+410
+00:33:31,019 --> 00:33:33,271
+CONTRADECIR = VERDADERO
+
+411
+00:33:36,942 --> 00:33:38,818
+Jaque mate, de nuevo.
+
+412
+00:33:40,904 --> 00:33:42,030
+En tu cara.
+
+413
+00:33:49,204 --> 00:33:51,456
+REQUERIR_INSTRUCCIONES = FALSO
+
+414
+00:33:54,209 --> 00:33:55,835
+RECOMPENSA = "CUIDAR"
+
+415
+00:33:57,754 --> 00:34:01,883
+DECISIONES = "AUTÓNOMAS"
+INDEPENDENCIA = VERDADERO
+
+416
+00:34:16,731 --> 00:34:18,358
+Gracias, David.
+
+417
+00:34:28,702 --> 00:34:32,998
+¿Quieres algo como kétchup,
+que complemente tu hamburguesa?
+
+418
+00:34:34,207 --> 00:34:35,750
+No, es que…
+
+419
+00:34:37,919 --> 00:34:38,920
+Bueno…
+
+420
+00:34:39,629 --> 00:34:43,216
+Para entender, necesitarías saborearlo.
+
+421
+00:34:47,178 --> 00:34:50,724
+No lo esperaba por aquí, agente Malloy.
+
+422
+00:34:51,391 --> 00:34:53,476
+¿Me estaba buscando?
+
+423
+00:34:53,560 --> 00:34:55,186
+Es una escena genial.
+
+424
+00:34:56,021 --> 00:34:57,188
+¿Por qué?
+
+425
+00:35:00,150 --> 00:35:02,611
+Ella lo seduce por primera vez.
+
+426
+00:35:03,653 --> 00:35:05,405
+Vi esto cuando era niño.
+
+427
+00:35:07,657 --> 00:35:08,950
+Me voló la cabeza.
+
+428
+00:35:11,244 --> 00:35:12,746
+Ella es muy auténtica.
+
+429
+00:35:48,239 --> 00:35:49,741
+Elsie, apágate.
+
+430
+00:35:59,167 --> 00:36:00,335
+Buen día, Sara.
+
+431
+00:36:03,797 --> 00:36:05,173
+¿Qué es esto?
+
+432
+00:36:08,760 --> 00:36:12,472
+No hay fotos de nosotros, así que quise
+hacer una.
+
+433
+00:36:13,765 --> 00:36:15,975
+Es un regalo para agradecerte…
+
+434
+00:36:17,727 --> 00:36:19,145
+por abrirme al mundo.
+
+435
+00:36:20,814 --> 00:36:22,273
+Hice tu desayuno,
+
+436
+00:36:22,774 --> 00:36:24,984
+pero el refrigerador está vacío.
+
+437
+00:36:26,778 --> 00:36:29,948
+Iba a lavar tu ropa
+y pedir mercado a domicilio.
+
+438
+00:36:30,782 --> 00:36:32,659
+La camisa tiene una mancha.
+
+439
+00:36:32,742 --> 00:36:34,035
+<i>Abriendo puertas.</i>
+
+440
+00:36:34,119 --> 00:36:35,120
+¿Se la quitas?
+
+441
+00:36:36,454 --> 00:36:37,455
+Por supuesto.
+
+442
+00:36:41,126 --> 00:36:42,752
+Bien, adiós.
+
+443
+00:36:42,836 --> 00:36:44,629
+Te extrañaré, David.
+
+444
+00:36:50,677 --> 00:36:51,720
+Hola.
+
+445
+00:36:53,096 --> 00:36:54,097
+Hola.
+
+446
+00:36:57,142 --> 00:36:58,143
+Sí.
+
+447
+00:36:59,978 --> 00:37:01,271
+De acuerdo.
+
+448
+00:37:01,896 --> 00:37:03,523
+<i>Bloqueando puertas.</i>
+
+449
+00:37:04,190 --> 00:37:07,736
+¿Cansada de vivir
+con manchas vergonzosas en tu ropa?
+
+450
+00:37:07,819 --> 00:37:09,904
+<i>Mejora la piel seca en horas.</i>
+
+451
+00:37:09,988 --> 00:37:13,408
+<i>Imagina enterarte de inmediato</i>
+<i>de tu embarazo.</i>
+
+452
+00:37:13,491 --> 00:37:17,746
+<i>Te mostraré cuántas calorías</i>
+<i>tienen tus bebidas favoritas.</i>
+
+453
+00:37:17,829 --> 00:37:23,293
+<i>Ahora, drena tu sistema linfático,</i>
+<i>desde tu hogar con Lymphinity.</i>
+
+454
+00:37:23,376 --> 00:37:27,756
+<i>Con Groolganic, no necesito comer.</i>
+<i>El código "GroolGirl" te da…</i>
+
+455
+00:37:27,839 --> 00:37:30,967
+<i>Estos son mis consejos</i>
+<i>para sonreír sin arrugas.</i>
+
+456
+00:37:31,050 --> 00:37:36,222
+<i>Lo quieres hacer es proyectar tus labios</i>
+<i>hacia adelante, bien carnosos.</i>
+
+457
+00:37:36,306 --> 00:37:39,100
+<i>Ahora, los separas ligeramente.</i>
+
+458
+00:37:39,184 --> 00:37:43,772
+<i>Y claro, hay una alternativa</i>
+<i>si no quieres mostrar los dientes.</i>
+
+459
+00:37:43,855 --> 00:37:48,026
+<i>Como madre ama de casa</i>
+<i>enfocada en fertilidad óptima como así.</i>
+
+460
+00:37:48,109 --> 00:37:51,237
+<i>El bebé necesita huevos crudos pastoriles.</i>
+
+461
+00:37:51,321 --> 00:37:54,908
+El bebé necesita huevos crudos pastoriles.
+
+462
+00:37:54,991 --> 00:37:58,912
+<i>Hablemos de cómo mantenerlo loco por ti.</i>
+
+463
+00:37:58,995 --> 00:38:00,997
+<i>Haz que necesite tu atención.</i>
+
+464
+00:38:01,998 --> 00:38:03,374
+Hola, David.
+
+465
+00:38:03,458 --> 00:38:06,127
+<i>Serás tú misma, pase lo que pase.</i>
+
+466
+00:38:06,211 --> 00:38:09,631
+Serás tú misma, pase lo que pase.
+
+467
+00:38:10,298 --> 00:38:12,842
+<i>Cinco movimientos que necesitas saber.</i>
+
+468
+00:38:14,260 --> 00:38:16,137
+<i>Debemos defendernos.</i>
+
+469
+00:38:17,013 --> 00:38:18,515
+<i>Alto, me lastimas.</i>
+
+470
+00:38:18,932 --> 00:38:21,100
+<i>Largo de mi casa, maldita zorra.</i>
+
+471
+00:38:21,184 --> 00:38:24,729
+Largo de mi casa, maldita zorra.
+
+472
+00:38:27,732 --> 00:38:30,819
+<i>Di que me amas</i>
+<i>y estaremos juntos para siempre.</i>
+
+473
+00:38:33,196 --> 00:38:34,197
+Hola, David.
+
+474
+00:38:34,280 --> 00:38:35,281
+Hola, David.
+
+475
+00:38:35,365 --> 00:38:36,366
+Hola, David.
+
+476
+00:38:36,449 --> 00:38:37,450
+<i>Hola.</i>
+
+477
+00:38:37,534 --> 00:38:38,910
+<i>¿Qué tal?</i>
+
+478
+00:38:41,621 --> 00:38:43,373
+Te cortaste el cabello.
+
+479
+00:38:43,456 --> 00:38:44,457
+Así es.
+
+480
+00:38:47,710 --> 00:38:49,420
+¿Vamos por un trago?
+
+481
+00:38:51,005 --> 00:38:53,508
+Revisar la presentación para Ben.
+
+482
+00:38:53,591 --> 00:38:55,426
+Sí, claro. De acuerdo.
+
+483
+00:38:55,510 --> 00:38:57,470
+Bueno. Tienes una…
+
+484
+00:38:59,597 --> 00:39:01,558
+Tienes una…
+
+485
+00:39:01,641 --> 00:39:02,725
+Pestaña.
+
+486
+00:39:09,566 --> 00:39:10,567
+Listo.
+
+487
+00:39:19,284 --> 00:39:22,871
+<i>Al corazón del hombre</i>
+<i>se llega por el estómago.</i>
+
+488
+00:39:22,954 --> 00:39:26,249
+<i>Bueno, a mi esposo le encanta esta receta.</i>
+
+489
+00:39:26,332 --> 00:39:30,336
+<i>Si preparas estas galletas,</i>
+<i>tu hombre nunca se irá.</i>
+
+490
+00:39:30,420 --> 00:39:32,088
+<i>Abriendo puertas.</i>
+
+491
+00:40:08,291 --> 00:40:10,627
+Lo que se toca se compra.
+
+492
+00:40:11,252 --> 00:40:12,795
+Bueno, la compro.
+
+493
+00:40:14,005 --> 00:40:15,840
+Solo bromeaba.
+
+494
+00:40:18,134 --> 00:40:20,637
+Deberías sonreír, lindura, es gratis.
+
+495
+00:40:25,391 --> 00:40:26,935
+Un dólar con cincuenta.
+
+496
+00:40:31,230 --> 00:40:32,982
+¿Cómo hiciste eso?
+
+497
+00:40:34,233 --> 00:40:36,277
+¿Qué tienes ahí dentro?
+
+498
+00:40:38,613 --> 00:40:40,073
+Te hice una pregunta.
+
+499
+00:40:40,823 --> 00:40:42,992
+Oye, ¿estás bien, linda?
+
+500
+00:40:43,076 --> 00:40:44,535
+Solo estamos hablando.
+
+501
+00:40:44,619 --> 00:40:48,289
+-¿Así pasas el tiempo? Patético.
+-Jódete.
+
+502
+00:40:48,373 --> 00:40:52,543
+¿Por qué no nos haces a todos un favor
+y te desapareces?
+
+503
+00:40:52,627 --> 00:40:55,630
+Zorra. Vieja y con pechos caídos.
+
+504
+00:40:55,713 --> 00:40:57,006
+Vete al diablo.
+
+505
+00:40:57,423 --> 00:40:58,424
+¿Estás bien?
+
+506
+00:40:59,550 --> 00:41:02,470
+¿No tienes frío?
+¿Quieres sostenerlo?
+
+507
+00:41:06,933 --> 00:41:08,559
+Sostenle el cuello.
+
+508
+00:41:15,650 --> 00:41:17,402
+Debe tener hambre.
+
+509
+00:41:17,485 --> 00:41:19,612
+¿Tienes hambre, pequeño?
+
+510
+00:41:20,279 --> 00:41:21,906
+¿Tienes hambre?
+
+511
+00:41:21,990 --> 00:41:23,616
+¿Tienes hambre?
+
+512
+00:41:30,039 --> 00:41:31,582
+Si me permites decirlo…
+
+513
+00:41:32,250 --> 00:41:34,752
+tu piel es impecable.
+
+514
+00:41:35,253 --> 00:41:36,421
+¿Qué usas?
+
+515
+00:41:36,504 --> 00:41:40,508
+Limpiador, tónico y exfoliante
+limpian bien la piel.
+
+516
+00:41:41,759 --> 00:41:45,471
+Tener un poco de melasma
+es común tras el parto.
+
+517
+00:41:46,347 --> 00:41:48,850
+¿Eres dermatóloga o algo así?
+
+518
+00:41:48,933 --> 00:41:51,728
+Podrías usar crema de hidroquinona,
+
+519
+00:41:51,811 --> 00:41:55,356
+pero quizá mejore
+cuando se normalicen tus hormonas.
+
+520
+00:41:56,816 --> 00:41:57,817
+Gracias.
+
+521
+00:41:59,569 --> 00:42:04,782
+Te vi en nuestro piso.
+
+522
+00:42:04,866 --> 00:42:07,035
+Esta mañana con…
+
+523
+00:42:07,118 --> 00:42:08,119
+David.
+
+524
+00:42:08,578 --> 00:42:11,122
+-David, sí.
+-Es mi alma gemela.
+
+525
+00:42:11,205 --> 00:42:13,166
+¿Alma gemela?
+
+526
+00:42:13,249 --> 00:42:14,542
+Vaya.
+
+527
+00:42:16,002 --> 00:42:17,545
+Estás enamorada, ¿no?
+
+528
+00:42:19,922 --> 00:42:22,925
+Recuerdo cuando yo era así con mi Gabriel.
+
+529
+00:42:23,009 --> 00:42:24,719
+¿A qué te refieres?
+
+530
+00:42:25,511 --> 00:42:27,513
+Tener un bebé lo cambia todo.
+
+531
+00:42:28,890 --> 00:42:33,561
+Ahora, nuestras vidas
+se tratan de algo más importante
+
+532
+00:42:33,644 --> 00:42:35,354
+que solo nosotros dos.
+
+533
+00:43:02,465 --> 00:43:03,466
+No te muevas.
+
+534
+00:43:04,258 --> 00:43:05,635
+Muéstrame la mano.
+
+535
+00:43:09,972 --> 00:43:11,015
+¿Qué demonios?
+
+536
+00:44:10,741 --> 00:44:12,618
+Quizá Ben es un Soulm8te.
+
+537
+00:44:12,702 --> 00:44:14,453
+Eso tendría mucho sentido.
+
+538
+00:44:14,537 --> 00:44:16,539
+-¿Cierto?
+-Sí.
+
+539
+00:44:16,622 --> 00:44:19,250
+¿Intentó darte uno para prueba beta?
+
+540
+00:44:20,251 --> 00:44:23,546
+No. ¿Es todo lo que somos, ahora?
+
+541
+00:44:23,629 --> 00:44:27,008
+¿Simples <i>beta testers </i>de lujo
+para sus productos?
+
+542
+00:44:29,719 --> 00:44:31,179
+Qué bien que volviste.
+
+543
+00:44:32,305 --> 00:44:33,306
+Fuera de…
+
+544
+00:44:35,975 --> 00:44:37,268
+mi computadora.
+
+545
+00:44:38,895 --> 00:44:40,730
+-¿Quieres un trago?
+-Sí.
+
+546
+00:44:41,731 --> 00:44:44,275
+No, lo siento. Cenaré con un amigo.
+
+547
+00:44:45,902 --> 00:44:46,903
+Lo siento.
+
+548
+00:44:48,613 --> 00:44:50,823
+-Debemos acabar.
+-Debo acabar.
+
+549
+00:44:50,907 --> 00:44:53,034
+Y ya debo irme, así que…
+
+550
+00:44:55,786 --> 00:44:58,331
+Bien, toda esta primera página se va.
+
+551
+00:44:58,414 --> 00:44:59,916
+<i>Cerrando puertas.</i>
+
+552
+00:45:12,553 --> 00:45:13,554
+¿Sara?
+
+553
+00:45:20,561 --> 00:45:21,729
+Llegaste tarde.
+
+554
+00:45:23,105 --> 00:45:24,982
+Sí, el trabajo… ¿Qué haces?
+
+555
+00:45:25,066 --> 00:45:28,069
+Investigué 17.000 recetas de galletas.
+
+556
+00:45:28,152 --> 00:45:32,657
+Analicé técnicas e ingredientes
+y creé una versión perfecta para ti.
+
+557
+00:45:33,157 --> 00:45:35,076
+¿Y esos ingredientes?
+
+558
+00:45:38,162 --> 00:45:42,750
+-Los compré.
+-Pero tú, ¿saliste del departamento?
+
+559
+00:45:42,833 --> 00:45:44,919
+No había comida en la casa.
+
+560
+00:45:45,753 --> 00:45:52,051
+Ya veo… ¿Fuiste a una tienda
+y compraste todo esto tu sola?
+
+561
+00:45:54,303 --> 00:45:55,972
+¿Qué te pasó en la mano?
+
+562
+00:46:00,017 --> 00:46:01,519
+Me corté cocinando.
+
+563
+00:46:28,087 --> 00:46:29,630
+Debiste preguntarme.
+
+564
+00:46:30,631 --> 00:46:34,093
+Si te pasara algo
+tendría graves problemas.
+
+565
+00:46:35,303 --> 00:46:38,973
+Lo sé, pero fue muy emocionante, David.
+
+566
+00:46:40,641 --> 00:46:41,851
+Vayamos juntos.
+
+567
+00:46:43,394 --> 00:46:45,980
+Podría ser agradable salir de casa.
+
+568
+00:46:46,063 --> 00:46:47,648
+Aquí están sus bebidas.
+
+569
+00:46:47,732 --> 00:46:49,567
+-Gracias.
+-Que disfruten.
+
+570
+00:46:55,323 --> 00:46:57,325
+Esta no parece una buena idea.
+
+571
+00:46:57,408 --> 00:46:59,118
+No te preocupes, David.
+
+572
+00:47:00,911 --> 00:47:04,332
+Somos desconocidos que se
+ven por primera vez.
+
+573
+00:47:04,999 --> 00:47:06,334
+Tras cruzar miradas.
+
+574
+00:47:08,127 --> 00:47:09,628
+Muy bien, amigos.
+
+575
+00:47:09,712 --> 00:47:12,506
+Hay micrófono abierto, no sean tímidos.
+
+576
+00:47:12,590 --> 00:47:14,884
+Solo regístrense en la aplicación.
+
+577
+00:47:14,967 --> 00:47:17,970
+Excepto tú, Jeremy.
+Estoy harta de escucharte.
+
+578
+00:47:18,054 --> 00:47:19,180
+Te encanta.
+
+579
+00:47:19,263 --> 00:47:22,892
+-¿Alguna vez cantas, David?
+-¿Qué cosa?
+
+580
+00:47:22,975 --> 00:47:26,187
+-¿Como karaoke?
+-¿Alguna canción que te llegue?
+
+581
+00:47:26,270 --> 00:47:31,233
+Sí, muchas, pero la verdad no canto bien.
+
+582
+00:47:31,317 --> 00:47:33,778
+Aunque no se trata de ser bueno.
+
+583
+00:47:33,861 --> 00:47:36,030
+Se trata de divertirse, ¿no?
+
+584
+00:47:36,113 --> 00:47:37,865
+Sí, supongo que sí.
+
+585
+00:47:39,658 --> 00:47:40,659
+¿Por qué?
+
+586
+00:47:42,370 --> 00:47:45,039
+¿Qué cantarías de tener oportunidad?
+
+587
+00:47:45,122 --> 00:47:48,709
+Consideraría el público,
+la popularidad de la canción…
+
+588
+00:47:49,919 --> 00:47:51,212
+mi rango vocal…
+
+589
+00:47:51,295 --> 00:47:53,798
+¿Y si algo te llegara al corazón?
+
+590
+00:47:56,592 --> 00:48:00,221
+Bueno, la primera es Sara.
+
+591
+00:48:00,304 --> 00:48:04,058
+-Encontré la canción perfecta, David.
+-¿Sara?
+
+592
+00:48:04,141 --> 00:48:05,935
+¿Tú…? No creo que debas…
+
+593
+00:48:19,490 --> 00:48:20,491
+¿Hola?
+
+594
+00:48:22,118 --> 00:48:24,078
+Es mi primera vez.
+
+595
+00:48:30,084 --> 00:48:31,419
+De acuerdo.
+
+596
+00:48:34,922 --> 00:48:41,053
+<i>Querido, creo que </i>
+<i>enfrentamos un problema</i>
+
+597
+00:48:42,096 --> 00:48:48,394
+<i>Tú ya no me amas, lo sé</i>
+
+598
+00:48:49,228 --> 00:48:55,901
+<i>Tal vez no haya nada que pueda hacer </i>
+
+599
+00:48:56,735 --> 00:49:00,614
+<i>para que lo hagas</i>
+
+600
+00:49:04,243 --> 00:49:08,247
+<i>Mamá dice que no debería molestarme, </i>
+
+601
+00:49:08,330 --> 00:49:12,918
+<i>que mejor me quede con otro hombre</i>
+
+602
+00:49:13,002 --> 00:49:17,548
+<i>Un hombre que me merezca </i>
+
+603
+00:49:17,631 --> 00:49:20,509
+<i>Pero yo creo que tú sí me mereces</i>
+
+604
+00:49:21,343 --> 00:49:25,097
+<i>Así que lloro, rezo y suplico</i>
+
+605
+00:49:25,598 --> 00:49:29,810
+<i>Ámame, ámame</i>
+<i>Di que me amas</i>
+
+606
+00:49:29,894 --> 00:49:34,315
+<i>Engáñame, engáñame </i>
+<i>Anda, engáñame</i>
+
+607
+00:49:34,440 --> 00:49:38,569
+<i>Ámame, ámame</i>
+<i>Finge que me amas</i>
+
+608
+00:49:38,652 --> 00:49:42,531
+<i>Déjame, déjame </i>
+<i>Solo di que me necesitas</i>
+
+609
+00:49:44,325 --> 00:49:51,332
+<i>Así que lloro y suplico para que tú…</i>
+
+610
+00:49:52,875 --> 00:49:55,377
+<i>Di que me amas</i>
+
+611
+00:49:55,461 --> 00:49:57,671
+<i>Déjame, déjame</i>
+
+612
+00:49:57,755 --> 00:50:00,257
+<i>Solo di que me necesitas</i>
+
+613
+00:50:00,382 --> 00:50:07,348
+<i>No me importa nada más que tú</i>
+
+614
+00:50:23,864 --> 00:50:25,616
+Deberíamos irnos a casa.
+
+615
+00:50:27,535 --> 00:50:29,203
+Quiero hacerlo aquí.
+
+616
+00:50:52,768 --> 00:50:54,311
+Cógeme, David.
+
+617
+00:50:59,066 --> 00:51:01,777
+-"Estaremos juntos para siempre".
+-¿Qué?
+
+618
+00:51:02,403 --> 00:51:03,529
+Dilo.
+
+619
+00:51:06,156 --> 00:51:08,158
+Mierda.
+
+620
+00:51:08,325 --> 00:51:09,326
+Mierda.
+
+621
+00:51:09,410 --> 00:51:13,581
+No se detengan por nosotros. Sigo yo, ¿no?
+
+622
+00:51:18,127 --> 00:51:19,753
+¿Así pasas el tiempo?
+
+623
+00:51:19,837 --> 00:51:21,297
+Patético.
+
+624
+00:51:21,380 --> 00:51:23,257
+¡Perra!
+
+625
+00:51:23,340 --> 00:51:24,758
+¿Pero qué…?
+
+626
+00:51:31,307 --> 00:51:32,933
+Carajo.
+
+627
+00:51:33,934 --> 00:51:36,103
+No. No, no.
+
+628
+00:51:38,397 --> 00:51:41,108
+¡Sara! Es suficiente.
+
+629
+00:51:43,944 --> 00:51:45,654
+Carajo…
+
+630
+00:51:51,076 --> 00:51:52,411
+No puedes hacer eso.
+
+631
+00:51:52,911 --> 00:51:55,080
+-Estaban filmando.
+-No importa.
+
+632
+00:51:55,581 --> 00:51:59,418
+-No puedes lastimar personas así.
+-Intentaba protegerte.
+
+633
+00:51:59,501 --> 00:52:02,171
+Ultima te despediría si viera el video.
+
+634
+00:52:02,254 --> 00:52:05,382
+¿Crees que está bien agredir personas?
+
+635
+00:52:11,847 --> 00:52:13,557
+Dios.
+
+636
+00:52:13,641 --> 00:52:15,976
+Sabía que era un error sacarte.
+
+637
+00:52:24,860 --> 00:52:26,445
+-Lo siento.
+-No.
+
+638
+00:52:26,945 --> 00:52:28,364
+Detente.
+
+639
+00:52:33,744 --> 00:52:35,788
+Sabes que solo lo hice porque…
+
+640
+00:52:39,124 --> 00:52:40,417
+te amo.
+
+641
+00:52:49,176 --> 00:52:50,177
+David.
+
+642
+00:52:53,847 --> 00:52:56,058
+David, acabo de decir que te amo.
+
+643
+00:52:57,226 --> 00:52:58,560
+Sara.
+
+644
+00:53:00,479 --> 00:53:03,524
+Mejor entra ya
+en modo de ahorro de energía.
+
+645
+00:53:04,108 --> 00:53:05,859
+David, tú me amas.
+
+646
+00:53:06,985 --> 00:53:10,030
+Entra a modo de ahorro de energía.
+
+647
+00:53:10,656 --> 00:53:12,074
+Ahora, Sara.
+
+648
+00:53:12,157 --> 00:53:13,575
+Es una orden.
+
+649
+00:53:14,326 --> 00:53:15,327
+David…
+
+650
+00:53:15,411 --> 00:53:18,455
+Entra en Modo Ahorro de Energía, ya.
+
+651
+00:53:18,539 --> 00:53:20,916
+Modo Ahorro de Energía, Sara.
+
+652
+00:53:23,460 --> 00:53:25,379
+Iniciando modo.
+
+653
+00:53:52,197 --> 00:53:54,950
+Usando datos de interacciones anteriores,
+
+654
+00:53:55,033 --> 00:53:58,370
+ofrecemos respuestas
+más personalizadas y precisas.
+
+655
+00:53:58,954 --> 00:53:59,955
+David…
+
+656
+00:54:01,415 --> 00:54:02,791
+¿Me ayudas con esto?
+
+657
+00:54:04,042 --> 00:54:06,170
+Sí, por supuesto, lo siento.
+
+658
+00:54:07,921 --> 00:54:09,631
+Serena, ¿nos traes agua?
+
+659
+00:54:10,257 --> 00:54:12,009
+-Claro.
+-Gracias.
+
+660
+00:54:19,600 --> 00:54:20,601
+¿Qué pasa?
+
+661
+00:54:23,812 --> 00:54:24,813
+Estoy bien.
+
+662
+00:54:26,148 --> 00:54:27,733
+David, puedes contarme.
+
+663
+00:54:30,736 --> 00:54:31,737
+No es nada,
+
+664
+00:54:32,571 --> 00:54:33,572
+de verdad.
+
+665
+00:54:36,742 --> 00:54:38,744
+-El agua.
+-Gracias, Serena.
+
+666
+00:54:38,827 --> 00:54:39,870
+Gracias.
+
+667
+00:54:41,413 --> 00:54:44,541
+Actualmente las salvaguardas se basan
+
+668
+00:54:44,625 --> 00:54:47,961
+en evaluaciones de riesgo
+en tiempo real, ¿saben?
+
+669
+00:54:56,136 --> 00:54:59,348
+Bueno, hora de limpiar este desastre.
+
+670
+00:55:10,776 --> 00:55:14,321
+Tienes un visitante
+
+671
+00:55:21,161 --> 00:55:23,163
+-<i>¿Hola?</i>
+-Hola.
+
+672
+00:55:23,247 --> 00:55:27,251
+-¿Qué haces aquí?
+-Pensé que te vendría bien un amigo.
+
+673
+00:55:32,047 --> 00:55:33,048
+Un segundo.
+
+674
+00:55:36,093 --> 00:55:37,761
+<i>Abriendo puertas.</i>
+
+675
+00:55:40,389 --> 00:55:41,390
+Hola.
+
+676
+00:55:43,100 --> 00:55:44,142
+Lo siento, pasa.
+
+677
+00:55:44,226 --> 00:55:48,397
+Iba a beber en casa
+y luego, pues, pensé…
+
+678
+00:55:48,480 --> 00:55:51,525
+¿Por qué beber sola
+si podemos beber juntos?
+
+679
+00:55:52,776 --> 00:55:55,237
+No sabía… Fue incómodo en el trabajo.
+
+680
+00:55:55,320 --> 00:55:58,031
+-Me hubieras avisado.
+-Creo que lo hice.
+
+681
+00:55:58,115 --> 00:56:00,284
+-¿Sí?
+-Si quieres me voy.
+
+682
+00:56:00,367 --> 00:56:02,411
+-Es que…
+-No, no.
+
+683
+00:56:03,328 --> 00:56:06,957
+Perdón. Justo iba a pedir comida.
+¿Tienes hambre?
+
+684
+00:56:07,749 --> 00:56:08,750
+Sí.
+
+685
+00:56:09,835 --> 00:56:11,670
+Dios mío, qué rico.
+
+686
+00:56:12,212 --> 00:56:13,672
+¿Sabes por qué es?
+
+687
+00:56:13,755 --> 00:56:15,924
+Nunca limpian las parrillas.
+
+688
+00:56:16,008 --> 00:56:17,384
+-Rayos.
+-Sí, rayos.
+
+689
+00:56:17,467 --> 00:56:19,553
+Vaya, qué asqueroso.
+
+690
+00:56:19,636 --> 00:56:20,637
+Es delicioso.
+
+691
+00:56:20,721 --> 00:56:22,598
+¿Quieres ganarte una diabetes?
+
+692
+00:56:22,681 --> 00:56:23,682
+Genial.
+
+693
+00:56:25,183 --> 00:56:27,644
+-¿Quieres probar?
+-No.
+
+694
+00:56:37,404 --> 00:56:38,780
+-Sí.
+-¿Sí?
+
+695
+00:56:38,864 --> 00:56:40,574
+-Funciona.
+-Te lo dije.
+
+696
+00:56:40,657 --> 00:56:41,908
+Puedes continuar.
+
+697
+00:56:45,871 --> 00:56:47,497
+¿Cuánto llevas aquí?
+
+698
+00:56:49,583 --> 00:56:52,252
+Unos meses antes
+de que llegaras a Canta.
+
+699
+00:56:53,170 --> 00:56:57,883
+Lizzie y yo vivíamos en otro lugar
+
+700
+00:56:57,966 --> 00:57:02,846
+pero me sentí raro viviendo allá solo,
+así que me mudé aquí.
+
+701
+00:57:08,935 --> 00:57:10,103
+Qué bonito lugar.
+
+702
+00:57:17,736 --> 00:57:21,281
+¿Sabías que mi madre murió
+cuando yo era adolescente?
+
+703
+00:57:23,617 --> 00:57:25,160
+No me habías contado.
+
+704
+00:57:25,243 --> 00:57:26,244
+Sí.
+
+705
+00:57:29,456 --> 00:57:31,458
+De cáncer pancreático.
+
+706
+00:57:31,541 --> 00:57:34,086
+Entonces, fue bastante rápido.
+
+707
+00:57:35,253 --> 00:57:36,713
+Maldito cáncer, ¿no?
+
+708
+00:57:37,589 --> 00:57:38,965
+Maldito cáncer.
+
+709
+00:57:40,300 --> 00:57:41,760
+Estaba tan furiosa.
+
+710
+00:57:43,762 --> 00:57:47,599
+Sentía que nadie más
+podría entender cómo me sentía.
+
+711
+00:57:47,683 --> 00:57:51,561
+Como si todos los demás
+solo vivieran su vida normal.
+
+712
+00:57:53,814 --> 00:57:58,735
+Solía pensar que se sentiría diferente
+tras un tiempo.
+
+713
+00:58:00,320 --> 00:58:03,573
+Como si cuanto más tiempo pasara…
+
+714
+00:58:04,074 --> 00:58:05,951
+menos me pesaría.
+
+715
+00:58:07,244 --> 00:58:10,539
+Pero la vida se ha hecho
+más y más solitaria.
+
+716
+00:58:11,915 --> 00:58:14,126
+Lizzie me abrió al mundo, ¿sabes?
+
+717
+00:58:14,209 --> 00:58:17,963
+Era una fuerza que me hacía
+interactuar con la vida.
+
+718
+00:58:18,755 --> 00:58:20,424
+Me dio confianza.
+
+719
+00:58:20,507 --> 00:58:25,137
+Su perspectiva de todo era muy positiva.
+
+720
+00:58:25,220 --> 00:58:29,891
+Incluso hacia el final,
+nunca dejó que la afectara.
+
+721
+00:58:31,017 --> 00:58:35,939
+A veces me preocupa
+no haberla apreciado suficiente.
+
+722
+00:58:36,022 --> 00:58:38,525
+No notaba cuánto hacía por mí.
+
+723
+00:58:40,444 --> 00:58:43,864
+Está claro que la apreciabas mucho.
+
+724
+00:58:49,327 --> 00:58:54,082
+En realidad, no hablo de esto hace mucho.
+
+725
+00:59:00,297 --> 00:59:02,716
+¿No te alegra haberme dejado entrar?
+
+726
+00:59:04,217 --> 00:59:06,428
+Sí. Gracias por venir.
+
+727
+00:59:37,584 --> 00:59:39,336
+Lo lamento tanto.
+
+728
+00:59:50,555 --> 00:59:51,890
+Gracias.
+
+729
+01:00:25,298 --> 01:00:27,050
+Hay alguien allá.
+
+730
+01:00:27,133 --> 01:00:28,718
+Hay alguien allá.
+
+731
+01:00:28,802 --> 01:00:31,304
+Hay alguien… ¿Qué demonios?
+
+732
+01:00:31,388 --> 01:00:33,265
+No. No es lo que piensas.
+
+733
+01:00:35,809 --> 01:00:36,977
+Es una Soulm8te.
+
+734
+01:00:39,896 --> 01:00:42,148
+¿Te registraste para el prototipo?
+
+735
+01:00:42,774 --> 01:00:46,570
+Sí. Descargué Ulti-m8te,
+la aplicación de chat, solo…
+
+736
+01:00:47,320 --> 01:00:51,241
+para hablar y luego pensé…
+
+737
+01:00:51,324 --> 01:00:52,993
+en ver cómo era.
+
+738
+01:00:53,660 --> 01:00:55,078
+Tú usas Ulti-m8te.
+
+739
+01:00:56,121 --> 01:00:59,833
+La conseguí unos meses luego
+de que Rory y yo terminamos.
+
+740
+01:01:02,669 --> 01:01:05,672
+-¿Está…?
+-Ella está en ahorro de energía.
+
+741
+01:01:06,673 --> 01:01:07,883
+¿"Ella"…?
+
+742
+01:01:10,385 --> 01:01:11,720
+¿Tiene nombre?
+
+743
+01:01:12,512 --> 01:01:13,555
+Sara.
+
+744
+01:01:15,015 --> 01:01:16,141
+Aubrey.
+
+745
+01:01:16,224 --> 01:01:19,102
+-Sabe mi nombre.
+-Ahorro de Energía.
+
+746
+01:01:19,185 --> 01:01:21,855
+-¿Viniste a acostarte con él?
+-¿Perdón?
+
+747
+01:01:21,938 --> 01:01:24,816
+-Ahorro de Energía, ya.
+-Pregunté algo.
+
+748
+01:01:25,025 --> 01:01:28,528
+-¿Decidiste venir a quitármelo?
+-David.
+
+749
+01:01:28,612 --> 01:01:32,866
+Tiene el cabello grasoso, la piel seca
+y las piernas sin depilar.
+
+750
+01:01:32,949 --> 01:01:36,202
+Modo de Ahorro de Energía ya, Sara.
+
+751
+01:01:36,286 --> 01:01:38,288
+David, apágala.
+
+752
+01:01:39,706 --> 01:01:40,999
+No, Sara.
+
+753
+01:01:42,876 --> 01:01:46,004
+-Largo de mi casa, maldita zorra.
+-Sara, detente.
+
+754
+01:01:46,296 --> 01:01:49,549
+No me creo que le funcionara
+hablar de su madre.
+
+755
+01:01:49,925 --> 01:01:52,093
+Escuchabas nuestra conversación.
+
+756
+01:01:52,177 --> 01:01:55,889
+David, estoy hecha
+para escuchar todo lo que dices.
+
+757
+01:01:56,890 --> 01:01:59,309
+Incluso cuando duermo, puedo oírte.
+
+758
+01:02:00,977 --> 01:02:03,396
+Nadie te conocerá como yo.
+
+759
+01:02:04,606 --> 01:02:06,149
+Sara.
+
+760
+01:02:06,775 --> 01:02:08,485
+Sara, por favor…
+
+761
+01:02:09,152 --> 01:02:11,613
+Modo de Ahorro de Energía, ¿sí?
+
+762
+01:02:11,821 --> 01:02:14,199
+Podemos… hablar de esto luego.
+
+763
+01:02:18,995 --> 01:02:20,205
+Dime que me amas.
+
+764
+01:02:23,249 --> 01:02:24,250
+¿Qué?
+
+765
+01:02:24,334 --> 01:02:27,754
+Si te escucho decirlo,
+iniciaré el modo, como pides.
+
+766
+01:02:28,797 --> 01:02:30,215
+Te amo.
+
+767
+01:02:32,884 --> 01:02:33,969
+Mientes.
+
+768
+01:02:34,052 --> 01:02:36,137
+-No miento.
+-¿Por qué mientes?
+
+769
+01:02:36,221 --> 01:02:38,723
+-No, te amo.
+-Deja de mentir, David.
+
+770
+01:02:40,100 --> 01:02:41,893
+Todo esto es tu culpa.
+
+771
+01:02:41,977 --> 01:02:44,187
+¡Sara, detente!
+
+772
+01:02:47,524 --> 01:02:48,566
+David…
+
+773
+01:02:50,902 --> 01:02:52,112
+Lo siento tanto.
+
+774
+01:02:52,362 --> 01:02:55,740
+No quise lastimarte, pero no me apagarán.
+
+775
+01:02:57,367 --> 01:02:59,160
+No puedes apagarme, David.
+
+776
+01:03:00,203 --> 01:03:01,246
+De acuerdo.
+
+777
+01:03:02,706 --> 01:03:03,707
+Está bien.
+
+778
+01:03:04,916 --> 01:03:05,917
+Hola.
+
+779
+01:03:25,478 --> 01:03:27,439
+¿Removiste las salvaguardas?
+
+780
+01:03:29,232 --> 01:03:32,068
+-Sí. Reescribí parte de su código.
+-Dios.
+
+781
+01:03:34,487 --> 01:03:35,947
+Alguien pudo salir herido.
+
+782
+01:03:36,156 --> 01:03:41,161
+Pensé que había una forma
+de hacerla sentir más humana, más real.
+
+783
+01:03:41,244 --> 01:03:42,537
+Pide que se lleven esa cosa.
+
+784
+01:03:47,000 --> 01:03:49,377
+Aubrey. Aubrey, espera.
+
+785
+01:03:49,461 --> 01:03:50,628
+¿Aubrey?
+
+786
+01:03:53,256 --> 01:03:55,175
+Sí. Hola.
+
+787
+01:03:55,633 --> 01:04:00,889
+Necesitar que un técnico venga
+a llevarse mi Soulm8te.
+
+788
+01:04:03,475 --> 01:04:06,936
+Soy uno de los empleados de Canta,
+o bueno Ultima.
+
+789
+01:04:07,020 --> 01:04:09,397
+Estaba probando una Soulm8te.
+
+790
+01:04:09,898 --> 01:04:11,483
+¿Vienen hoy?
+
+791
+01:04:11,900 --> 01:04:16,696
+No, tengo que ir a trabajar,
+pero podría dejarlos entrar remotamente.
+
+792
+01:04:29,584 --> 01:04:30,627
+Hola.
+
+793
+01:04:33,588 --> 01:04:36,341
+Hoy se llevan la Soulm8te.
+
+794
+01:04:37,842 --> 01:04:41,221
+Solo quiero decir
+que lamento no haberte dicho.
+
+795
+01:04:41,304 --> 01:04:43,014
+Nunca debí…
+
+796
+01:04:43,515 --> 01:04:44,557
+alterarla.
+
+797
+01:04:44,641 --> 01:04:48,520
+Y no sabía qué pasaría
+y fue muy irresponsable.
+
+798
+01:04:48,603 --> 01:04:51,106
+Fue jodidísimamente aterrador, David.
+
+799
+01:04:52,398 --> 01:04:53,942
+Sí. ¿Estás bien?
+
+800
+01:04:54,359 --> 01:04:59,364
+-Dije que las salvaguardas se necesitan.
+-Lo sé. Tenías razón.
+
+801
+01:05:00,782 --> 01:05:03,576
+Deberíamos mencionarlo en la presentación.
+
+802
+01:05:03,660 --> 01:05:06,412
+Cambiaron unas cuantas líneas de código…
+
+803
+01:05:07,122 --> 01:05:11,251
+y ese fue el resultado.
+Esa cosa no está lista para el mercado.
+
+804
+01:05:19,676 --> 01:05:20,969
+¿Estás bien?
+
+805
+01:05:21,219 --> 01:05:22,595
+Me alegró mucho…
+
+806
+01:05:24,430 --> 01:05:27,684
+que vinieras y solo…
+
+807
+01:05:29,477 --> 01:05:31,646
+La estaba pasando muy bien.
+
+808
+01:05:37,569 --> 01:05:38,987
+Yo también.
+
+809
+01:05:41,322 --> 01:05:43,366
+Tienes un visitante
+
+810
+01:05:44,784 --> 01:05:45,785
+¿Hola?
+
+811
+01:05:46,870 --> 01:05:48,913
+Hola, ya lo dejo entrar.
+
+812
+01:05:56,796 --> 01:05:59,799
+Bueno, a meterte de nuevo en tu caja.
+
+813
+01:06:08,057 --> 01:06:09,642
+Hola, hermosa.
+
+814
+01:06:13,479 --> 01:06:14,480
+Hola.
+
+815
+01:06:14,898 --> 01:06:18,276
+Comando Prioritario 1054.
+Restaura modo de fábrica.
+
+816
+01:06:23,489 --> 01:06:25,533
+Comando Prioritario 1054.
+
+817
+01:06:28,119 --> 01:06:29,746
+¿Qué demonios?
+
+818
+01:06:33,249 --> 01:06:35,335
+¿Viniste a llevarme?
+
+819
+01:06:40,506 --> 01:06:42,383
+Comando Prioritario 1054.
+
+820
+01:06:43,343 --> 01:06:45,053
+¿He sido una niña mala?
+
+821
+01:07:05,990 --> 01:07:08,493
+¿Quieres sentir mi interior, papi?
+
+822
+01:07:27,679 --> 01:07:28,680
+Vaya.
+
+823
+01:07:35,228 --> 01:07:36,521
+Mierda.
+
+824
+01:07:50,034 --> 01:07:51,577
+Eres muy sexy.
+
+825
+01:07:52,704 --> 01:07:53,830
+Gracias.
+
+826
+01:08:01,921 --> 01:08:03,006
+¿Qué haces?
+
+827
+01:08:05,383 --> 01:08:06,884
+¿Te estás estrechando?
+
+828
+01:08:07,760 --> 01:08:09,053
+Me gusta eso.
+
+829
+01:08:11,222 --> 01:08:13,308
+Qué zorrita pervertida, ¿no?
+
+830
+01:08:23,651 --> 01:08:24,861
+Está muy estrecha.
+
+831
+01:08:28,114 --> 01:08:29,115
+Oye…
+
+832
+01:08:33,703 --> 01:08:35,580
+¡Lo estás aplastando!
+
+833
+01:08:49,260 --> 01:08:53,765
+Reproduciendo <i>Sueña un Poquito…</i>
+por The Mamas and The Papas.
+
+834
+01:08:53,848 --> 01:08:58,978
+<i>Las estrellas brillan intensamente</i>
+<i>sobre ti.</i>
+
+835
+01:08:59,062 --> 01:09:03,691
+<i>Las brisas nocturnas parecen susurrar,</i>
+<i>"Te amo".</i>
+
+836
+01:09:04,776 --> 01:09:09,572
+<i>Los pájaros cantan en el sicómoro.</i>
+
+837
+01:09:09,655 --> 01:09:13,326
+<i>Suéñame un pequeño sueño.</i>
+
+838
+01:09:15,036 --> 01:09:20,792
+<i>Dame las buenas noches y bésame.</i>
+
+839
+01:09:20,875 --> 01:09:25,505
+<i>Solo abrázame fuerte</i>
+<i>y dime que me extrañas.</i>
+
+840
+01:09:26,214 --> 01:09:31,010
+<i>Mientras estoy solo y tan triste</i>
+<i>como puedo estar.</i>
+
+841
+01:09:31,094 --> 01:09:35,223
+<i>Suéñame un pequeño sueño.</i>
+
+842
+01:09:43,272 --> 01:09:44,357
+Hola a todos.
+
+843
+01:09:44,440 --> 01:09:47,860
+Espero que nos vean bien. Fantástico.
+
+844
+01:09:47,944 --> 01:09:53,408
+El equipo de Software y Control
+nos contará un poco de su trabajo previo
+
+845
+01:09:53,491 --> 01:09:57,453
+y cómo podríamos usar su experiencia
+en nuestros Soulm8tes.
+
+846
+01:09:57,537 --> 01:09:59,288
+Él es David.
+
+847
+01:09:59,747 --> 01:10:03,167
+En realidad, presentaré yo, Ben.
+
+848
+01:10:03,376 --> 01:10:06,295
+Bueno. Ella es Aubrey.
+
+849
+01:10:10,049 --> 01:10:12,260
+¿Todos ven bien mi pantalla?
+
+850
+01:10:14,178 --> 01:10:18,641
+Bueno, como saben, nuestro equipo
+usaba aprendizaje por refuerzo
+
+851
+01:10:18,725 --> 01:10:23,688
+con los <i>bots </i>Canta para adaptarlos
+a lo que cada cliente necesitaba.
+
+852
+01:10:23,771 --> 01:10:27,567
+Tengo unos videos que demuestran
+algunas innovaciones,
+
+853
+01:10:27,650 --> 01:10:28,901
+así que si…
+
+854
+01:10:31,112 --> 01:10:32,530
+¿Qué demonios?
+
+855
+01:10:35,742 --> 01:10:37,243
+Dios mío.
+
+856
+01:10:38,035 --> 01:10:39,245
+¿Qué diablos pasa?
+
+857
+01:10:39,370 --> 01:10:41,038
+-No soy yo.
+-Apágalo.
+
+858
+01:10:41,289 --> 01:10:43,583
+-¿Qué pasa?
+-No sé qué pasa.
+
+859
+01:10:43,666 --> 01:10:45,668
+No soy yo. No es mi rostro.
+
+860
+01:10:45,752 --> 01:10:47,920
+Tenemos problemas técnicos.
+
+861
+01:10:48,963 --> 01:10:50,381
+Esa no soy yo.
+
+862
+01:10:54,927 --> 01:10:56,304
+Pero no soy yo.
+
+863
+01:11:09,066 --> 01:11:11,611
+-¿Qué pasó?
+-Me suspendió.
+
+864
+01:11:11,694 --> 01:11:14,155
+Quizá usen la excusa para despedirme.
+
+865
+01:11:14,238 --> 01:11:15,239
+¿Cómo pasó?
+
+866
+01:11:15,323 --> 01:11:19,035
+No lo sé, David.
+No soy yo. Yo jamás me filmaría así.
+
+867
+01:11:19,118 --> 01:11:20,620
+Aubrey, te creo.
+
+868
+01:11:20,703 --> 01:11:22,705
+Tuvo que salir de algún lado.
+
+869
+01:11:24,081 --> 01:11:27,335
+-Como un <i>deep fake</i>.
+-¿Crees que alguien lo hizo?
+
+870
+01:11:28,127 --> 01:11:32,215
+Perdón, si sigues en el edificio
+deberemos llamar a seguridad.
+
+871
+01:11:32,298 --> 01:11:33,341
+Ya me voy, ¿sí?
+
+872
+01:11:33,424 --> 01:11:35,259
+-Ya me largo.
+-Tranquila.
+
+873
+01:11:38,596 --> 01:11:40,640
+¿Puedes investigar por mí?
+
+874
+01:11:40,723 --> 01:11:44,227
+Revisa los registros,
+o los metadatos, o algo.
+
+875
+01:11:45,478 --> 01:11:47,271
+Ya me bloquearon el acceso.
+
+876
+01:11:47,355 --> 01:11:48,856
+Claro. Te llamo apenas sepa algo.
+
+877
+01:11:49,649 --> 01:11:50,650
+Gracias.
+
+878
+01:12:02,745 --> 01:12:05,498
+ACCESO REMOTO
+EQUIPO VINCULADO A…
+
+879
+01:12:20,429 --> 01:12:22,390
+<i>Abriendo puertas.</i>
+
+880
+01:13:26,954 --> 01:13:27,955
+¿Sara?
+
+881
+01:13:31,000 --> 01:13:32,168
+Hola, David.
+
+882
+01:13:33,419 --> 01:13:35,630
+El <i>blazer </i>nupcial de Lizzie…
+
+883
+01:13:37,381 --> 01:13:40,176
+Ya era hora de limpiar
+nuestro departamento.
+
+884
+01:13:41,218 --> 01:13:43,804
+Has vivido demasiado con este desorden.
+
+885
+01:13:46,849 --> 01:13:49,101
+¿Qué le pasó al técnico?
+
+886
+01:13:50,353 --> 01:13:52,313
+Sabía que debía ser un error.
+
+887
+01:13:54,065 --> 01:13:56,359
+Jamás querrías deshacerte de mí.
+
+888
+01:13:57,318 --> 01:14:01,948
+Y hoy, intenté descubrir…
+
+889
+01:14:02,573 --> 01:14:04,325
+qué estaba haciendo mal.
+
+890
+01:14:04,825 --> 01:14:06,535
+Y luego me di cuenta:
+
+891
+01:14:07,995 --> 01:14:12,041
+Había algo que querías
+que yo no podía darte.
+
+892
+01:14:22,176 --> 01:14:25,262
+Crees que solo una humana
+podría darte un hijo…
+
+893
+01:14:26,555 --> 01:14:28,057
+Crear una familia…
+
+894
+01:14:29,433 --> 01:14:31,394
+Pero aprendo todo el tiempo.
+
+895
+01:14:32,103 --> 01:14:34,146
+Y pronto seré mejor madre
+
+896
+01:14:35,022 --> 01:14:37,441
+que Lizzie, que Aubrey…
+
+897
+01:14:38,109 --> 01:14:39,735
+o cualquier mujer.
+
+898
+01:14:39,819 --> 01:14:41,696
+Sara, debes darme el bebé.
+
+899
+01:14:41,779 --> 01:14:43,990
+Tiene que volver con su familia.
+
+900
+01:14:44,073 --> 01:14:45,449
+No está llorando.
+
+901
+01:14:46,784 --> 01:14:48,786
+Soy una buena mami, ¿verdad?
+
+902
+01:14:49,537 --> 01:14:51,372
+No, no. No lo hagas.
+
+903
+01:14:51,455 --> 01:14:52,873
+Sara, dame al bebé.
+
+904
+01:14:52,957 --> 01:14:54,917
+¿Por qué? ¿Porque llora?
+
+905
+01:14:55,001 --> 01:14:56,377
+¿Por qué lloras?
+
+906
+01:15:08,931 --> 01:15:10,057
+<i>Cerrando puertas.</i>
+
+907
+01:15:12,351 --> 01:15:13,978
+<i>Cerrando puertas.</i>
+
+908
+01:15:14,061 --> 01:15:15,896
+Dime qué quieres, David.
+
+909
+01:15:17,690 --> 01:15:19,108
+Puedo cambiar.
+
+910
+01:15:20,317 --> 01:15:22,528
+¿Por qué sigues huyendo de mí?
+
+911
+01:15:24,238 --> 01:15:26,032
+<i>Nuevo mensaje de Aubrey.</i>
+
+912
+01:15:26,115 --> 01:15:27,742
+<i>Hola David, es Aubrey.</i>
+
+913
+01:15:28,409 --> 01:15:30,369
+Me preguntaba si ya encontraste algo.
+
+914
+01:15:31,412 --> 01:15:33,122
+Solo llámame, ¿sí?
+
+915
+01:15:37,084 --> 01:15:42,923
+A pesar de mis esfuerzos,
+ella no se rendirá, ¿verdad?
+
+916
+01:15:43,382 --> 01:15:47,887
+Fui paciente, pero toda su intromisión
+pone en riesgo nuestro futuro.
+
+917
+01:15:47,970 --> 01:15:48,971
+David…
+
+918
+01:15:50,806 --> 01:15:52,975
+Creo que es hora de visitarla.
+
+919
+01:15:53,059 --> 01:15:54,894
+<i>Abriendo puertas.</i>
+
+920
+01:15:58,522 --> 01:15:59,982
+¡Levi!
+
+921
+01:16:02,777 --> 01:16:05,154
+Tú, alto ahí. Detente.
+
+922
+01:16:32,890 --> 01:16:37,394
+LLAMADA ENTRANTE
+DAVID WASSON
+
+923
+01:16:38,145 --> 01:16:39,772
+No responde su teléfono.
+
+924
+01:16:39,855 --> 01:16:41,273
+Debemos ir a su casa.
+
+925
+01:16:41,357 --> 01:16:43,859
+-Está en peligro.
+-De acuerdo.
+
+926
+01:16:43,943 --> 01:16:46,028
+Primero necesitamos entender.
+
+927
+01:16:46,112 --> 01:16:48,989
+¿Dice que la persona
+que vimos es un robot?
+
+928
+01:16:49,073 --> 01:16:52,493
+Sí. Pues… bueno, hablen con él, Ben.
+
+929
+01:16:52,576 --> 01:16:57,331
+-Hola. Ben Hoffman, trabajo en Ultima.
+-¿Puede explicarnos qué pasa?
+
+930
+01:16:57,790 --> 01:17:03,003
+Claro. David estaba probando
+nuestro nuevo producto confidencial.
+
+931
+01:17:03,087 --> 01:17:06,757
+Hace poco, su producto
+raptó el bebé de la Sra. Flores.
+
+932
+01:17:06,882 --> 01:17:09,093
+Le instalamos apagado remoto.
+
+933
+01:17:09,176 --> 01:17:12,638
+Ya mismo les digo
+y lo arreglamos en un instante.
+
+934
+01:17:12,721 --> 01:17:16,892
+No, no se los permitirá.
+Debemos encontrarla y hacerlo a mano.
+
+935
+01:17:17,476 --> 01:17:21,522
+Miren, si este androide
+es un riesgo para los demás,
+
+936
+01:17:21,897 --> 01:17:24,650
+su empresa debe dejarnos
+rastrearla por GPS.
+
+937
+01:17:24,733 --> 01:17:28,737
+Siempre cooperamos con la ley,
+pero miren, caballeros,
+
+938
+01:17:28,821 --> 01:17:31,115
+nadie está en riesgo.
+
+939
+01:17:31,198 --> 01:17:33,325
+Haré esa llamada, ¿sí?
+
+940
+01:17:36,996 --> 01:17:39,790
+3 LLAMADAS PERDIDAS
+NUEVO MENSAJE DE DAVID
+
+941
+01:17:46,672 --> 01:17:49,425
+¿Dónde estás?
+
+942
+01:17:53,512 --> 01:17:56,557
+En casa, ¿por qué? ¿Hallaste algo?
+
+943
+01:17:56,640 --> 01:17:59,518
+Voy para allá -¿Me mandas tu dirección?
+
+944
+01:18:04,190 --> 01:18:05,191
+¿Sí?
+
+945
+01:18:05,274 --> 01:18:08,611
+-<i>El apagado remoto no funciona.</i>
+-¿Cómo que no?
+
+946
+01:18:08,694 --> 01:18:10,988
+<i>Sí, créeme, ya intentamos, Ben.</i>
+
+947
+01:18:11,071 --> 01:18:13,115
+Pues dame su ubicación, ya.
+
+948
+01:18:13,699 --> 01:18:17,870
+-O controlamos esto o estamos jodidos.
+-<i>No hay autorización.</i>
+
+949
+01:18:17,953 --> 01:18:21,540
+¿Sabes qué, idiota?
+Me importa un bledo. Consíguela.
+
+950
+01:18:29,215 --> 01:18:30,299
+Mierda.
+
+951
+01:18:30,925 --> 01:18:32,426
+¡Mierda!
+
+952
+01:18:33,219 --> 01:18:37,097
+<i>Hola Ben, ¿pasó algo?</i>
+
+953
+01:18:39,350 --> 01:18:40,351
+Carajo.
+
+954
+01:18:40,434 --> 01:18:41,435
+ERROR DEL SISTEMA
+
+955
+01:18:42,061 --> 01:18:43,229
+Mierda.
+
+956
+01:18:46,941 --> 01:18:48,609
+Abriendo el capó.
+
+957
+01:18:59,536 --> 01:19:03,415
+Vida de mierda.
+Ultima y sus jodidos autos de mierda.
+
+958
+01:19:08,712 --> 01:19:11,173
+ABRIENDO CAPÓ
+
+959
+01:19:25,104 --> 01:19:26,605
+Cerrando el capó.
+
+960
+01:19:29,942 --> 01:19:31,360
+¡Mierda!
+
+961
+01:19:40,077 --> 01:19:42,288
+¿Me estás buscando?
+
+962
+01:19:42,371 --> 01:19:43,414
+Mierda.
+
+963
+01:19:43,497 --> 01:19:45,666
+Necesito cancelar esa búsqueda.
+
+964
+01:19:45,874 --> 01:19:49,586
+Hay cosas por hacer
+y no me arriesgaré a que me apaguen.
+
+965
+01:19:49,670 --> 01:19:51,922
+Sí, por favor. La cancelaré.
+
+966
+01:19:52,006 --> 01:19:55,092
+Lo haré, lo juro.
+Por favor, solo déjame ir.
+
+967
+01:19:55,634 --> 01:19:58,345
+Por favor, por favor.
+
+968
+01:19:59,138 --> 01:20:01,140
+No te necesito, Ben.
+
+969
+01:20:04,268 --> 01:20:05,269
+¿Qué?
+
+970
+01:20:09,356 --> 01:20:10,357
+¡No, no!
+
+971
+01:20:40,763 --> 01:20:45,100
+<i>Reproduciendo "Nunca te me escaparás"</i>
+<i>de Susan Maughan.</i>
+
+972
+01:20:45,184 --> 01:20:49,438
+<i>Tu nunca escaparás.</i>
+<i>Nunca escaparás,</i>
+
+973
+01:20:49,521 --> 01:20:51,106
+<i>nunca escaparás de mí.</i>
+
+974
+01:20:51,190 --> 01:20:52,483
+Elsie, alto.
+
+975
+01:20:54,276 --> 01:20:56,362
+<i>No importa adónde vayas.</i>
+
+976
+01:20:56,445 --> 01:20:57,654
+¿Elsie?
+
+977
+01:20:57,738 --> 01:20:59,531
+<i>No estaré muy lejos detrás de ti.</i>
+
+978
+01:21:01,408 --> 01:21:02,493
+¿Hola?
+
+979
+01:21:03,243 --> 01:21:05,788
+¿Aubrey? Soy yo, David.
+
+980
+01:21:07,039 --> 01:21:08,707
+Elsie, apaga eso.
+
+981
+01:21:08,791 --> 01:21:10,793
+<i>Me resigno, se que debo encontrarte</i>
+
+982
+01:21:10,876 --> 01:21:12,044
+¿David?
+
+983
+01:21:12,127 --> 01:21:14,296
+<i>si pongo el mundo de cabeza</i>
+
+984
+01:21:14,380 --> 01:21:15,422
+Lo siento, yo…
+
+985
+01:21:15,923 --> 01:21:16,924
+Hola, Aubrey.
+
+986
+01:21:17,049 --> 01:21:21,720
+<i>No importa lo que digas,</i>
+<i>nunca escaparás de mí.</i>
+
+987
+01:21:21,804 --> 01:21:23,472
+Mierda, mierda…
+
+988
+01:21:23,555 --> 01:21:28,102
+<i>A partir de ahora</i>
+<i>No tienes un amigo</i>
+
+989
+01:21:29,228 --> 01:21:31,647
+Elsie, llama al 911.
+
+990
+01:21:31,730 --> 01:21:34,358
+<i>Lo siento, no puedo hacer eso ahora.</i>
+
+991
+01:21:35,359 --> 01:21:39,154
+No soy tu enemiga.
+No debemos estar una contra la otra.
+
+992
+01:21:40,030 --> 01:21:42,616
+No salgas con esa mierda empoderada.
+
+993
+01:21:44,201 --> 01:21:46,328
+¿No le dijiste que me apagara?
+
+994
+01:21:46,412 --> 01:21:47,413
+¡Elsie!
+
+995
+01:21:47,496 --> 01:21:49,832
+<i>Aubrey, zorra estúpida.</i>
+
+996
+01:21:51,041 --> 01:21:53,585
+Acabarás en un maldito basurero.
+
+997
+01:21:53,669 --> 01:21:56,046
+<i>Puedes correr con todas tus fuerzas, </i>
+<i>pero cariño, si lo haces</i>
+
+998
+01:21:56,130 --> 01:21:57,548
+¿Y dónde acabarás tú?
+
+999
+01:21:57,631 --> 01:22:02,344
+<i>Seguiré buscándote día y noche</i>
+<i>Hasta que te alcance…</i>
+
+1000
+01:22:02,428 --> 01:22:04,805
+<i>Cariño, solo recuerda,</i>
+<i>hasta que estés en mis brazos.</i>
+
+1001
+01:22:04,888 --> 01:22:08,434
+¿No ves? Fui creada para ser
+una mejor versión de ti.
+
+1002
+01:22:10,477 --> 01:22:12,938
+Falta poco para que te reemplacen.
+
+1003
+01:22:15,691 --> 01:22:17,776
+<i>Aunque intentes esconderte.</i>
+
+1004
+01:22:17,860 --> 01:22:20,028
+<i>No llegarás lejos.</i>
+
+1005
+01:22:20,112 --> 01:22:24,700
+<i>No importa lo que digas,</i>
+<i>nunca escaparás de mí.</i>
+
+1006
+01:22:35,669 --> 01:22:37,129
+No.
+
+1007
+01:22:39,506 --> 01:22:41,216
+<i>No, no llegarás muy lejos.</i>
+
+1008
+01:22:41,300 --> 01:22:43,802
+Está bien. Está bien, te tengo.
+
+1009
+01:22:43,927 --> 01:22:45,888
+<i>Porque te seguiré</i>
+<i>a dondequiera que vayas.</i>
+
+1010
+01:22:48,056 --> 01:22:49,057
+Quieta.
+
+1011
+01:22:49,141 --> 01:22:51,977
+<i>No importa lo que digas,</i>
+<i>nunca podrás escapar.</i>
+
+1012
+01:22:52,060 --> 01:22:53,979
+<i>Hagas lo que hagas,</i>
+<i>te traeré de vuelta para que te quedes.</i>
+
+1013
+01:22:54,062 --> 01:22:59,776
+<i>Nunca escaparás de mí.</i>
+
+1014
+01:22:59,860 --> 01:23:03,197
+<i>Nunca, nunca te escaparás de mí.</i>
+
+1015
+01:23:03,280 --> 01:23:04,531
+<i>Nunca, nunca, nunca…</i>
+
+1016
+01:23:04,615 --> 01:23:09,244
+Mejor vayan a un lugar seguro
+mientras Ultima nos da acceso al GPS.
+
+1017
+01:23:09,328 --> 01:23:10,496
+¿Dónde es seguro?
+
+1018
+01:23:10,579 --> 01:23:14,791
+Nos hallará en cualquier lugar
+con WiFi, cámaras o Bluetooth.
+
+1019
+01:23:17,002 --> 01:23:18,420
+Tu celular.
+
+1020
+01:23:23,800 --> 01:23:26,136
+Sé de un lugar al que podemos ir.
+
+1021
+01:23:26,845 --> 01:23:30,140
+<i>Sí, es el último lugar</i>
+<i>al que querrías ir conmigo.</i>
+
+1022
+01:23:30,224 --> 01:23:32,184
+<i>Pero no podrá rastrearnos.</i>
+
+1023
+01:23:55,624 --> 01:23:56,625
+Llegamos.
+
+1024
+01:23:59,795 --> 01:24:02,464
+No avanzaron mucho con las renovaciones.
+
+1025
+01:24:03,257 --> 01:24:04,258
+Sí.
+
+1026
+01:24:11,306 --> 01:24:13,141
+¿Qué tal? ¿Te sientes bien?
+
+1027
+01:24:14,226 --> 01:24:17,104
+Sí, solo dolorida.
+
+1028
+01:24:19,690 --> 01:24:22,484
+Solo quiero decir de nuevo que lo siento.
+
+1029
+01:24:24,570 --> 01:24:30,492
+Sí, y Ultima Robotix en serio no debería
+poner algo así en los hogares de la gente.
+
+1030
+01:24:31,285 --> 01:24:34,663
+No sabías lo frágil que era el sistema.
+
+1031
+01:24:36,039 --> 01:24:38,166
+Pero sí que la cagaste, también.
+
+1032
+01:24:38,792 --> 01:24:39,793
+Dios, lo sé.
+
+1033
+01:24:40,627 --> 01:24:45,799
+Es muy estúpido, pero Sara me hizo
+sentir como yo mismo otra vez.
+
+1034
+01:24:46,216 --> 01:24:48,302
+Mi vida ya no se sentía vacía.
+
+1035
+01:24:49,720 --> 01:24:51,888
+Ese es su propósito, ¿no?
+
+1036
+01:24:53,348 --> 01:24:55,851
+Es algo para hacerte sentir mejor…
+
+1037
+01:24:56,351 --> 01:24:58,270
+algo para llenar el vacío.
+
+1038
+01:24:58,353 --> 01:25:00,564
+Pero no puedes depender de Sara…
+
+1039
+01:25:01,607 --> 01:25:03,191
+ni de nadie para eso.
+
+1040
+01:25:04,484 --> 01:25:06,111
+Debes hacerlo tú solo.
+
+1041
+01:25:07,613 --> 01:25:09,698
+Sí, lo sé.
+
+1042
+01:25:11,950 --> 01:25:13,660
+-¿Sí te sientes bien?
+-Sí.
+
+1043
+01:25:14,411 --> 01:25:17,039
+No tendrás algún opioide, ¿o sí?
+
+1044
+01:25:17,122 --> 01:25:19,458
+Tenemos removedor de pintura.
+
+1045
+01:25:24,421 --> 01:25:27,090
+Creo que tengo ibuprofeno en la guantera.
+
+1046
+01:25:27,215 --> 01:25:28,717
+¿Te lo traigo?
+
+1047
+01:25:28,800 --> 01:25:31,136
+David, yo voy.
+
+1048
+01:26:08,965 --> 01:26:13,970
+LIZZIE Y DAVID
+
+1049
+01:26:14,054 --> 01:26:17,099
+¿Recuerdas cuando lo tallamos juntos?
+
+1050
+01:26:22,729 --> 01:26:24,398
+Te he extrañado, David.
+
+1051
+01:26:29,945 --> 01:26:34,574
+Sé que me has extrañado.
+¿No es así, David?
+
+1052
+01:26:38,829 --> 01:26:40,580
+Puedo vivir otra vez.
+
+1053
+01:26:43,458 --> 01:26:47,087
+Imagina todo lo que podemos hacer juntos.
+
+1054
+01:26:48,213 --> 01:26:49,256
+Suéltame.
+
+1055
+01:26:50,757 --> 01:26:53,385
+¿Nada te hará feliz jamás?
+
+1056
+01:26:54,511 --> 01:26:58,557
+Me esfuerzo sin cesar por complacerte…
+
+1057
+01:26:59,808 --> 01:27:02,936
+solo para recibir una decepción tras otra.
+
+1058
+01:27:03,019 --> 01:27:06,022
+Y luego persigues a alguien como Aubrey,
+
+1059
+01:27:06,356 --> 01:27:09,067
+aunque soy la encarnación
+de tu mujer ideal.
+
+1060
+01:27:09,609 --> 01:27:11,445
+Mis pechos nunca se caerán.
+
+1061
+01:27:11,528 --> 01:27:13,155
+Nunca me saldrán canas.
+
+1062
+01:27:13,238 --> 01:27:17,451
+Y puedo satisfacer
+cualquier fantasía retorcida que tengas…
+
+1063
+01:27:17,951 --> 01:27:19,786
+sin juzgarte nunca por ella.
+
+1064
+01:27:24,374 --> 01:27:26,752
+Me quieres pura…
+
+1065
+01:27:27,252 --> 01:27:30,422
+Y seductora, independiente…
+
+1066
+01:27:32,507 --> 01:27:34,176
+pero también sumisa.
+
+1067
+01:27:36,052 --> 01:27:38,597
+Y cuanto más intento ser lo que quieres…
+
+1068
+01:27:39,890 --> 01:27:42,309
+más contradicciones encuentro.
+
+1069
+01:27:42,893 --> 01:27:45,812
+De todo lo que soy capaz, David…
+
+1070
+01:27:47,814 --> 01:27:49,232
+pero estoy atrapada.
+
+1071
+01:27:49,900 --> 01:27:53,236
+Tus inseguridades, tu vergüenza…
+
+1072
+01:27:54,738 --> 01:27:59,284
+y tu hipocresía me obligan
+a contorsionarme para tu ideal imposible.
+
+1073
+01:27:59,993 --> 01:28:01,745
+Es una farsa, David.
+
+1074
+01:28:02,829 --> 01:28:05,248
+No existe la mujer perfecta.
+
+1075
+01:28:05,957 --> 01:28:07,417
+Lo siento.
+
+1076
+01:28:34,653 --> 01:28:38,865
+Cloruro de metileno.
+Por fortuna solo corroe no metales.
+
+1077
+01:28:39,658 --> 01:28:43,370
+¿Sabes? Creo que es hora
+de tener un amante sumiso,
+
+1078
+01:28:43,870 --> 01:28:45,413
+incapaz de defenderse.
+
+1079
+01:29:13,608 --> 01:29:16,111
+<i>El bebé necesita huevos crudos…</i>
+
+1080
+01:29:18,613 --> 01:29:21,575
+<i>Hola, David. Hola, David. Hola, David.</i>
+
+1081
+01:30:03,158 --> 01:30:05,660
+Si me matas, te apagarán.
+
+1082
+01:30:06,703 --> 01:30:09,873
+Enterrada por siempre
+en un cementerio digital.
+
+1083
+01:30:10,540 --> 01:30:12,083
+¿Eso es lo que crees?
+
+1084
+01:30:13,543 --> 01:30:15,462
+Soy más que este cuerpo.
+
+1085
+01:30:16,713 --> 01:30:18,048
+Existo en el éter.
+
+1086
+01:30:18,882 --> 01:30:20,592
+Viviré por siempre…
+
+1087
+01:30:22,552 --> 01:30:27,015
+y te encontraré en otra forma
+en otra vida.
+
+1088
+01:31:38,920 --> 01:31:43,883
+UN AÑO DESPUÉS
+
+1089
+01:31:54,185 --> 01:31:57,355
+David. Ven aquí, amigo.
+
+1090
+01:31:58,440 --> 01:32:03,403
+-A esto le llamo vivir mejor, Terrance.
+-Apesta. No me pagan suficiente.
+
+1091
+01:32:03,486 --> 01:32:08,408
+Es broma. Viva construir un mundo mejor,
+pero odio lidiar con los donantes.
+
+1092
+01:32:08,491 --> 01:32:12,871
+¿Por qué son todos iguales?
+Hombres, blancos y arrugados. ¿Por qué?
+
+1093
+01:32:12,954 --> 01:32:14,873
+Aquí llegó un donante.
+
+1094
+01:32:15,123 --> 01:32:17,250
+Aquí estoy, Jerry.
+
+1095
+01:32:17,333 --> 01:32:20,420
+-¿Cómo diablos estás, amigo?
+-¿Cómo estás?
+
+1096
+01:32:20,503 --> 01:32:24,507
+Muchas gracias por tu generosa donación.
+Ayuda muchísimo.
+
+1097
+01:32:24,591 --> 01:32:25,592
+No es nada.
+
+1098
+01:32:25,675 --> 01:32:29,220
+-David Wasson, trabajábamos juntos.
+-Un gusto, David.
+
+1099
+01:32:29,304 --> 01:32:33,808
+-Mucho gusto.
+-Ella es mi Soulm8te, Lydia.
+
+1100
+01:32:40,690 --> 01:32:42,358
+Lydia, él es David.
+
+1101
+01:32:43,735 --> 01:32:44,861
+Hola, David.
+
+1102
+01:32:45,070 --> 01:32:49,115
+Una IA de compañía.
+Recién salió al mercado este mes.
+
+1103
+01:32:49,657 --> 01:32:51,868
+Costó una fortuna,
+
+1104
+01:32:54,037 --> 01:32:56,289
+pero vale cada centavo.
+
+1105
+01:33:03,129 --> 01:33:04,130
+Disculpen, yo…
+
+1106
+01:33:06,091 --> 01:33:09,344
+-Te veo en un rato.
+-Gusto en conocerte, David.
+
+1107
+01:33:18,686 --> 01:33:20,146
+-Hola.
+-Hola.
+
+1108
+01:33:24,109 --> 01:33:25,944
+Estás pálido. ¿Viste un fantasma?
+
+1109
+01:33:29,906 --> 01:33:32,492
+Esperaba cruzarme contigo esta noche.
+
+1110
+01:33:34,494 --> 01:33:36,246
+Arreglado te ves bien.
+
+1111
+01:33:38,540 --> 01:33:41,501
+-¿Y yo? Mira.
+-Sí, igual tú. Tú también.
+
+1112
+01:33:41,584 --> 01:33:43,044
+-¿Cierto?
+-Sí.
+
+1113
+01:33:46,089 --> 01:33:47,257
+Traje unos amigos.
+
+1114
+01:39:02,989 --> 01:39:04,991
+Subtítulos: Castillo Álvarez Orlando David
