@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_864.srt",
       "synopsis": "Derice, Sanka, Junio Bevil y Yul son cuatro atletas jamaicanos, sin apenas recursos y sin tener conocimiento o adaptación a la nieve, pero dispuestos a alcanzar una difícil meta: ganar la medalla de oro nada menos que en los Juegos Olímpicos de invierno de Calgary, Canadá. Para ello reclutan como entrenador a un ex-campeón norteamericano (John Candy), quien aceptará la imposible tarea debido a su precaria situación económica.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T14:49:55.000Z",
+      "updatedAt": "2026-12-10T14:52:31.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/mfm3ptve7kib"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/hRCn1bE7"
         }
       ]
     },
