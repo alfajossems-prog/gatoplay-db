@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_339397",
+      "type": "movie",
+      "title": "Café Society",
+      "year": "2016",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2nViWO4N08Y8F4rOjixqaqKjPXv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jnpcEllPWx4MUhbuikYcAwV2VLV.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_339397.srt",
+      "synopsis": "Hollywood, años 30. Bobby Dorfman es un joven con ganas de comerse el mundo. Su deseo, por encima de todo, es dedicarse a la interpretación. Por eso, se traslada de Nueva York a Los Ángeles con la idea de hacerse un hueco en el mundo del cine. Allí aprovecha los contactos de su tío Phil Stern, un feroz y todopoderoso magnate de la industria cinematográfica. Será entonces cuando conozca a Vonnie, la glamurosa secretaria de su pariente, quien mira con escepticismo el fulgor de las estrellas.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T19:37:44.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jPzvz4zRl4izpjP"
+        }
+      ]
+    },
+    {
       "id": "tmdb_204553",
       "type": "movie",
       "title": "Vigilancia extrema",
