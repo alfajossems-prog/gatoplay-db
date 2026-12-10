@@ -4531,7 +4531,7 @@
       "subtitle": "",
       "synopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T06:26:44.000Z",
+      "updatedAt": "2026-12-10T06:29:07.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -5025,6 +5025,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/DhqGmRen"
+                }
+              ]
+            },
+            {
+              "episode_number": 18,
+              "title": "Episodio 18",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/6bgG9oBqp8txVr"
                 }
               ]
             }
