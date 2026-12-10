@@ -4531,7 +4531,7 @@
       "subtitle": "",
       "synopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T05:21:18.000Z",
+      "updatedAt": "2026-12-10T05:22:58.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -4627,6 +4627,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239382"
+                }
+              ]
+            },
+            {
+              "episode_number": 4,
+              "title": "Muerte",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/Rky9ewZL6QCd18G"
                 }
               ]
             }
