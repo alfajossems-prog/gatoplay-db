@@ -63,7 +63,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10461.srt",
       "synopsis": "Jack Carter trabaja en Las Vegas como asesino a sueldo; se encarga de ajustar las cuentas a quienes no pagan sus deudas. Sus métodos son expeditivos y violentos. Sin embargo, llega un momento en que el hastío que le produce su oficio provoca en él un drástico cambio en su forma de pensar, en su concepto del honor y de la familia.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T15:10:41.000Z",
+      "updatedAt": "2026-12-10T15:15:40.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -77,6 +77,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/qwymwxehmbcj"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/K8jJ9B7N"
         }
       ]
     },
