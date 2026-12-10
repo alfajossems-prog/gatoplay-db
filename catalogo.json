@@ -4531,7 +4531,7 @@
       "subtitle": "",
       "synopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T06:15:34.000Z",
+      "updatedAt": "2026-12-10T06:17:34.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -4975,6 +4975,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/Cpkkn9Pa"
+                }
+              ]
+            },
+            {
+              "episode_number": 16,
+              "title": "Episodio 16",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/90w9M27mYzUo4K"
                 }
               ]
             }
