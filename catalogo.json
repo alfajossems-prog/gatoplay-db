@@ -27,7 +27,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952049032",
       "synopsis": "Narra las aventuras de Chloe, una consentida perrita Chihuahua de Beverly Hills que se pierde en las humildes calles de México, sin ningún spa ni tienda exclusiva de Rodeo Drive a la vista. Sola por primera vez en su vida, no tiene más remedio que confiar en algunos inesperados amigos - un pastor alemán callejero y un tierno cachorro- para que le \"echen una pata\" y la ayuden a recuperar el coraje que necesita para volver a casa.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T00:42:32.000Z",
+      "updatedAt": "2026-12-10T00:42:36.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/Wqp8L4Ma1vFbD0O"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/okpnwfknhzuq"
         }
       ]
     },
