@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_436",
+      "type": "movie",
+      "title": "Maria llena eres de gracia",
+      "year": "2004",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ygSWLfwtvLt7BarnQGnuU0zXjOn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q6xEN0Lx214QUXXXlQfLaoJS7EB.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_436.srt",
+      "synopsis": "María, una joven de 17 años, en una pequeña población al norte de Bogotá. Ella y Blanca trabajan en una gran plantación de rosas preparando las flores para la exportación. La única distracción de María son los bailes a los que acude cada fin de semana con su novio Juan. Un día, para sorpresa de su familia, abandona su trabajo y decide irse a Bogotá. Lo que nadie sospecha es que María está embarazada. Durante el viaje, se encuentra con un conocido que le habla de su lucrativo trabajo como correo en el tráfico de drogas y la convence para que ella y su amiga Blanca se unan a la banda.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T02:43:18.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Gp4xbp2WKOu1KWR"
+        }
+      ]
+    },
+    {
       "id": "tmdb_69057",
       "type": "movie",
       "title": "Romeo y Julieta",
