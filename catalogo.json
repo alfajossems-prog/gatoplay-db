@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_37257",
+      "type": "movie",
+      "title": "Testigo de cargo",
+      "year": "1957",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.2",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Misterio",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zvhSdC8NmanfKdmE2em57Eei5TG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/evUB9YKE5IPPtQOchcEF6hS90BO.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_37257.srt",
+      "synopsis": "Un brillante y achacoso abogado, Sir Wilfrid Robarts, hace oídos sordos a los consejos de su asistenta, Miss Plimsoll, y decide aceptar la defensa de Leonard Vole, acusado de un asesinato, a pesar de que el médico le había recomendado que se mantuviera al margen de los casos más complicados. Vole está acusado del asesinato de una anciana viuda que se había enamorado de él y le había nombrado heredero de su fortuna.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T16:28:54.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Y1lgGdP4xgSvXGQ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_4995",
       "type": "movie",
       "title": "Boogie Nights: Juegos de placer",
