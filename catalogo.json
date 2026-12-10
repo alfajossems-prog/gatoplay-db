@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_294016.srt",
       "synopsis": "En los años 40, Dalton Trumbo, el guionista mejor pagado de Hollywood, disfruta de sus exitos. Pero entonces comienza la caza de brujas: la Comisión de Actividades Antiamericanas inicia una campaña anticomunista. Trumbo, uno de los llamados \"10 de Hollywood\", entra en la lista negra por sus ideas políticas. Biopic del famoso guionista Dalton Trumbo (“Espartaco” o “Vacaciones en Roma”) que tuvo que escribir bajo pseudónimo tras ser acusado de comunista.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T10:12:51.000Z",
+      "updatedAt": "2026-12-10T10:20:02.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/dmhdw4fiutv4"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/y9qcbDfQ"
         }
       ]
     },
