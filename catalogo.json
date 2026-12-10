@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9350",
+      "type": "movie",
+      "title": "Riesgo Total",
+      "year": "1993",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zSn3V9oNU5e3Vs5ZEgglev2s4J5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hPTaANKrpghMQeRIOcPJbJA4Yia.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9350.srt",
+      "synopsis": "Gabe Walker, un alpinista dedicado al rescate de alta montaña, todavía no ha superado la muerte de su compañera en una caída al vacío un año atrás. Ahora le piden que vuelva a la misma montaña de la tragedia para rescatar a un grupo de personas extraviadas. Lo que Gabe desconoce es que se trata de peligrosos delincuentes que acaban de perpetrar un asalto a un avión para hacerse con un botín de cien millones de dólares.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T12:41:24.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/wZK2GOqO18TWGv"
+        }
+      ]
+    },
+    {
       "id": "tmdb_11517",
       "type": "movie",
       "title": "Asalto al tren del dinero",
