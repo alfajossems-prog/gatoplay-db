@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1284016.srt",
       "synopsis": "Una edificante historia musical sobre una cantante de bodas, una estrella del rock y la canción que se interpone entre ellas.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T16:38:22.000Z",
+      "updatedAt": "2026-12-10T18:34:02.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -46,6 +46,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/qEz3Vktp"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239476"
         }
       ]
     },
