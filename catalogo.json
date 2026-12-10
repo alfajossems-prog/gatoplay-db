@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_37056.srt",
       "synopsis": "Una muchacha americana durante vacaciones en Italia encuentra una \"carta sin contestar a Julieta\" - una de las miles de misivas dejadas en el patio de Verona del amante ficticio, que típicamente se contestan por las «secretarias de Julieta» - y continúa una búsqueda para encontrar a los amantes referidos en la carta sin contestar.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T13:49:15.000Z",
+      "updatedAt": "2026-12-10T13:51:57.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/0zpsq9gxvsxw"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/ynGuxxrp"
         }
       ]
     },
