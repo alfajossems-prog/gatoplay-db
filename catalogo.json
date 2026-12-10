@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_891",
+      "type": "movie",
+      "title": "Todos los Hombres del Presidente",
+      "year": "1976",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.7",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Misterio",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wmocd5vF8Nt0oz06qCKMEL1mjBD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/p2U4wScUValTXnvikXy7kfQNDsH.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_891.srt",
+      "synopsis": "En el edificio Watergate cuatro ladrones son detenidos y las revelaciones implican al presidente. Los reporteros del Washington Post, Bob Woodward y Carl Bernstein, toman la historia y se involucran en un problema de grandes dimensiones...",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T10:38:07.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jrWe1a4QAbCJ3b"
+        }
+      ]
+    },
+    {
       "id": "tmdb_642",
       "type": "movie",
       "title": "Dos hombres y un destino",
