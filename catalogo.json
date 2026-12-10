@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_41294",
+      "type": "movie",
+      "title": "Por mis pistolas",
+      "year": "1968",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.8",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Western"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ssKgWBjx2CmoFvqE8EwbialwRFo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hPEaVto3cA5b6IDQnngj0vUpPYk.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_41294.srt",
+      "synopsis": "Fidencio Barrenillo, un boticario en una aldea en la frontera norte de México descubre un título antiguo de una mina en Arizona y decide reclamarlos. Al Tratar de cruzar la frontera es interceptado por un guardia de frontera el cual  exagera en la línea del deber. En el camino es capturado por una tribu de Apaches y está a punto de ser quemado vivo, pero gracias al Gran Jefe de la tribu el cual tiene dolor de muelas y descubre que Fidencio puede sanarlo, al sanarlo el jefe ordenó su liberación. Fidencio continuaria su camino y obtendría la eterna amistad del jefe apache.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T12:49:39.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Yg4Qyovz8PCvQAZ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_9350",
       "type": "movie",
       "title": "Riesgo Total",
