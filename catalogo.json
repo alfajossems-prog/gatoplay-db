@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_9767",
+      "type": "movie",
+      "title": "Viviendo con mi ex",
+      "year": "2006",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.9",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/insiczDliFOXbTVCeELJIbRKlcA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tukmcuDcTgFesqveQQWKhKXKEzg.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9767.srt",
+      "synopsis": "Relato sobre las consecuencias de una ruptura sentimental. Gary (Vince Vaughn) y Brooke (Jennifer Aniston), tras dos años de noviazgo, descubren que el amor que se habían profesado ha desaparecido. El detonante es una pequeña discusión doméstica que acaba convirtiéndose en una pelea desaforada. El problema es que ninguno de los dos quiere dejar el apartamento; empieza así una batalla en la que no faltan amigos y parientes que les aconsejan recurrir a la guerra \"psicológica\" para conseguir que el otro abandone el hogar...",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T23:53:41.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/WrwxwyJbWvT0vo"
+        }
+      ]
+    },
+    {
       "id": "tmdb_49521",
       "type": "movie",
       "title": "El hombre de acero",
