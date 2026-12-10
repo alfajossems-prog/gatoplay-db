@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_11517",
+      "type": "movie",
+      "title": "Asalto al tren del dinero",
+      "year": "1995",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.9",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/um0DjdiCWm0IdKqySjQAlkV6rvv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gyaBJn7eR8Ol205wmT2Xpi6IuhA.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11517.srt",
+      "synopsis": "Los hermanos John y Charlie Foster trabajan como policías en el metro de Nueva York. Mientras a uno la vida le va bien, el otro no levanta cabeza y acaba siendo despedido de su trabajo. Se le ocurre entonces asaltar un tren que transporta las recaudaciones del metro. Su principal obstáculo será Donald Patterson, el jefe de la seguridad metropolitana.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T12:33:02.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jj0YD0Wp4ktz8Q6"
+        }
+      ]
+    },
+    {
       "id": "tmdb_184346",
       "type": "movie",
       "title": "Líbranos del mal",
