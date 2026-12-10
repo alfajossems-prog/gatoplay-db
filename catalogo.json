@@ -113,7 +113,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/156419",
       "synopsis": "El pececillo Nemo, que es hijo único, es muy querido y protegido por su padre. Pero después de ser capturado en un arrecife australiano va a parar a la pecera de la oficina de un dentista de Sidney, su tímido padre emprenderá una peligrosa aventura para rescatarlo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T00:02:08.000Z",
+      "updatedAt": "2026-12-10T00:10:45.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -133,6 +133,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/mSzrWmM2"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239359"
         }
       ]
     },
