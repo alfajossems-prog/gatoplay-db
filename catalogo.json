@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_1421552",
+      "type": "movie",
+      "title": "Operación Panda 2: La tribu mágica",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qqDnKkIJ495FUtKtOs75zB72HqX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jmWgUSrqvlLytWgBHvNuRyKq0WZ.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1421552.srt",
+      "synopsis": "El panda gigante Hu Hu y Jackie Chan tropiezan accidentalmente con una misteriosa tribu primitiva, dando comienzo a una desternillante aventura sin precedentes.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T20:41:53.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/eGx1v4DGkaCY0VP"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1432547",
       "type": "movie",
       "title": "Solo necesitas matar",
