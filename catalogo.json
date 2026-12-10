@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_10708",
+      "type": "movie",
+      "title": "La guardería de Papá",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.9",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7W6ParHnAmCoRrOJ8NAxv9dmKqR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gQ9uxP1hBIJd0dw4jMTCkToQQly.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10708.srt",
+      "synopsis": "Tras no obtener los resultados esperados en una campaña publicitaria sobre cereales vegetales, Charlie y Phil (Eddie Murphy & Jeff Garlin) son despedidos de sus trabajos. Después de fracasar en la búsqueda de un empleo, y quedarse al mando de sus casas y de sus hijos pequeños, Charlie tiene una idea: ¿Si Phil y él pueden arreglárselas para cuidar de 2 niños, porqué no cuidar a 10? Golosinas, superhéroes y destrozar todo lo que haya a la vista son los hobbies de los traviesos residentes de \"La Guarderia de Papá\", la loca pero divertida guardería montada en su propia casa, para el cuidado de niños durante el día... para irritación de su principal competidora, la estricta Srta. Gwyneth Harridan (Angelica Huston).",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T19:03:12.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/VBOOQ9r1pVFKwPo"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10782",
       "type": "movie",
       "title": "Básico y letal",
