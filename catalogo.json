@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1411773",
+      "type": "movie",
+      "title": "La Ultima Batalla De Ellen Cole",
+      "year": "2024",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.2",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Western"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/94bYVJ7mdrkQCNLfDYaQjspnKhI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rRIz3KweJDjnJ4GtCZJT3JPEYgL.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1411773.srt",
+      "synopsis": "Sigue a un nefasto promotor inmobiliario que consigue más de lo que esperaba cuando intenta intimidar a una viuda de 80 años para que abandone su rancho de Montana.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T15:15:18.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/g0AJXQj9gJfqMW6"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10461",
       "type": "movie",
       "title": "El implacable",
