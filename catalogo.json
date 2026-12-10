@@ -74,7 +74,7 @@
       "subtitle": "",
       "synopsis": "La familia Heffley toma la decisión de última hora de escaparse a un resort isleño con todo incluido para disfrutar de un merecido descanso. Para el disgusto de Greg y su familia, pronto descubren que el paraíso no es tan idílico como parece.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T02:11:58.000Z",
+      "updatedAt": "2026-12-10T02:21:02.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -94,6 +94,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/92Rsug3V"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239367"
         }
       ]
     },
