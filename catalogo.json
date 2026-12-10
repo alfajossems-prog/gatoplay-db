@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_14405.srt",
       "synopsis": "Narra las aventuras de Chloe, una consentida perrita Chihuahua de Beverly Hills que se pierde en las humildes calles de México, sin ningún spa ni tienda exclusiva de Rodeo Drive a la vista. Sola por primera vez en su vida, no tiene más remedio que confiar en algunos inesperados amigos - un pastor alemán callejero y un tierno cachorro- para que le \"echen una pata\" y la ayuden a recuperar el coraje que necesita para volver a casa.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T00:47:17.000Z",
+      "updatedAt": "2026-12-10T00:51:57.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -47,6 +47,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/tMK8Egmb"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239363"
         }
       ]
     },
