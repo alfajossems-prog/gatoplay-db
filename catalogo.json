@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_334543.srt",
       "synopsis": "Saroo Brierley es un niño que con tan sólo cinco años se perdió en las calles de Calcuta, a miles de kilómetros de casa. Tras un largo viaje acabó siendo adoptado por una pareja australiana. Veinticinco años después, con la única ayuda de Google Earth, Saroo intentará encontrar a su familia biológica.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T20:02:27.000Z",
+      "updatedAt": "2026-12-10T20:05:36.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -44,6 +44,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/GwkUG64w"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239485"
         }
       ]
     },
