@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_37786",
+      "type": "movie",
+      "title": "Sexo en la Ciudad 2",
+      "year": "2010",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.0",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dvabdIQ4JW3Jlwn3LpEMwor7oCN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gPqqEBBpSl7E4Fz8uMBqoBLxcTP.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_37786.srt",
+      "synopsis": "La trama de la secuela gira en torno a la vida de recién casados de Carrie (Sarah Jessica Parker) y Big (Chris Noth), así como de las esporádicas tentaciones que podrían arruinar su matrimonio. Charlotte (Kristin Davis) tendrá que apañárselas como mamá, Miranda (Cynthia Nixon) cambia de carrera y Samantha (Kim Cattrall) vuelve a ver a Smith.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T04:08:31.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3rQMgLwJoQudP4P"
+        }
+      ]
+    },
+    {
       "id": "tmdb_41309",
       "type": "movie",
       "title": "El Supersabio",
