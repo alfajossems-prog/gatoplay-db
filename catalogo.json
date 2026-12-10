@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_45190.srt",
       "synopsis": "Lopitos, que es horriblemente ineficaz, pero rápido de ingenio, está invitado (a causa de la superstición del actual embajador alrededor de 13 sentado a una comida) a un banquete con la asistencia de los embajadores de ambas superpotencias. Después de la noticia de una serie de golpes de estado en Los Cocos llega durante toda la comida, Lopitos se convierte en el embajador oficial. En una cumbre de líderes mundiales, los representantes de las dos superpotencias del mundo cortejan las lealtades de los diplomáticos del tercer mundo para inclinar el equilibrio del poder global en su favor. El último diplomático que permaneció sin alineación, Lopitos en lugar harangues las superpotencias por violar los derechos de los países en desarrollo a la libre determinación, hablando con ellos con su punto de vista como un ciudadano no como embajador porque organizó su fallecimiento como embajador un día antes de su discurso.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T08:42:35.000Z",
+      "updatedAt": "2026-12-10T08:45:25.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/tqr38t9dbgkw"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/RV8M1aex"
         }
       ]
     },
