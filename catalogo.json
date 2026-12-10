@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1140521",
+      "type": "movie",
+      "title": "El Árbol Mágico",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Familia",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4poO5nHvYDTHPWgoWONLJnNXtPl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1140521.srt",
+      "synopsis": "Polly, Tim, y sus tres hijos son una familia moderna que se ve obligada a mudarse a la remota campiña inglesa. Poco después de su llegada, los niños descubren un árbol mágico y a sus extraordinarios y excéntricos habitantes.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T10:46:51.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/QK1Lbwjl30UJGX"
+        }
+      ]
+    },
+    {
       "id": "tmdb_891",
       "type": "movie",
       "title": "Todos los Hombres del Presidente",
