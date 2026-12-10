@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_87827",
+      "type": "movie",
+      "title": "Una aventura extraordinaria",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/y7Uix8uMV6W4xEUyUyCGzACtTtb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/21YsCNMub5455NQCn3jh9SmRFyG.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_87827.srt",
+      "synopsis": "Pi Patel es un muchacho cuyo padre es el dueño del zoológico de la ciudad de la India en la que viven. Su familia decide marcharse a Canadá, pero una tormenta hace naufragar el barco en el que viajan. Pi consigue salvarse gracias a una barcaza en la que también hay otro “pasajero”, un tigre de Bengala al que el joven intentará domar para poder sobrevivir.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T09:45:17.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Q2mYL41aMahyGw"
+        }
+      ]
+    },
+    {
       "id": "tmdb_980477",
       "type": "movie",
       "title": "Ne Zha 2: El Renacer del Alma",
