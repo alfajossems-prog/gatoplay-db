@@ -4531,7 +4531,7 @@
       "subtitle": "",
       "synopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T05:35:15.000Z",
+      "updatedAt": "2026-12-10T05:35:19.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -4727,6 +4727,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/3oPaPpYBKaudmJG"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/caekwkq5a2zg"
                 }
               ]
             }
