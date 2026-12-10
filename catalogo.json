@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1411773.srt",
       "synopsis": "Sigue a un nefasto promotor inmobiliario que consigue más de lo que esperaba cuando intenta intimidar a una viuda de 80 años para que abandone su rancho de Montana.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T15:15:23.000Z",
+      "updatedAt": "2026-12-10T15:17:52.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/ik5d280pusqm"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/WcuDTn9b"
         }
       ]
     },
