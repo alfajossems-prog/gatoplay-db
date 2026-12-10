@@ -108,7 +108,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_41004.srt",
       "synopsis": "Se trata de un médico de México que viene a la capital mientras se construye una clínica en su ciudad natal... él brinda su cuidado y compasión hacia otros en el hospital con su humor e ingenio.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T01:55:53.000Z",
+      "updatedAt": "2026-12-10T02:17:41.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -128,6 +128,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/Hm4Sg4o2"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239365"
         }
       ]
     },
