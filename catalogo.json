@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_37257.srt",
       "synopsis": "Un brillante y achacoso abogado, Sir Wilfrid Robarts, hace oídos sordos a los consejos de su asistenta, Miss Plimsoll, y decide aceptar la defensa de Leonard Vole, acusado de un asesinato, a pesar de que el médico le había recomendado que se mantuviera al margen de los casos más complicados. Vole está acusado del asesinato de una anciana viuda que se había enamorado de él y le había nombrado heredero de su fortuna.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T16:28:54.000Z",
+      "updatedAt": "2026-12-10T16:28:59.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/Y1lgGdP4xgSvXGQ"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/6iiceih8i98p"
         }
       ]
     },
