@@ -116,7 +116,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_97038.srt",
       "synopsis": "Mónica, de 13 años, lleva una vida en la calle, ganándose la vida vendiendo flores a parejas en locales nocturnos, se le une Andrea, de 10 años, que sale corriendo de su casa después de que su madre la golpea.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T19:13:41.000Z",
+      "updatedAt": "2026-12-10T19:36:11.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -136,6 +136,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/nKTg8c92"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239480"
         }
       ]
     },
