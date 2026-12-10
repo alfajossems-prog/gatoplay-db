@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_184346",
+      "type": "movie",
+      "title": "Líbranos del mal",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Crimen",
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uvhfvwbM39csF1RXdVUfgSuINRK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/JFQJDXEHnZmfJC1sWNbIrz0WS7.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_184346.srt",
+      "synopsis": "Cuando una espantosa ola de violencia recorre la ciudad de Nueva York, Sarchie, un policía problemático, no logra encontrar una explicación racional de los crímenes bizarros. Sin embargo, sus ojos se abren a una realidad alterna aterradora cuando el renegado sacerdote jesuita, Mendoza le convence que la posesión demoníaca puede ser la culpa de los horrendos asesinatos. Juntos, realizan una valiente lucha sobrenatural para librar a la ciudad de un mal de otro mundo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T12:23:38.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/aYOpJGPvMBCMZ8"
+        }
+      ]
+    },
+    {
       "id": "tmdb_826",
       "type": "movie",
       "title": "El puente sobre el río Kwai",
