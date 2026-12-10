@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_18480",
+      "type": "movie",
+      "title": "Brüno",
+      "year": "2009",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.7",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wcUc7TYtsb72dHVb51sYaGIvQsr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vxeo16JiRxxpRYCteDPlmLIZwrb.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_18480.srt",
+      "synopsis": "El extravagantemente gay reportero de la televisión austriaca Brüno provoca problemas con invitados desprevenidos y grandes multitudes a través de entrevistas brutalmente francas y exhibiciones públicas dolorosamente hilarantes de homosexualidad.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T03:26:55.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/j4XlyJvDObCzXJL"
+        }
+      ]
+    },
+    {
       "id": "tmdb_12715",
       "type": "movie",
       "title": "El Templo del oro",
