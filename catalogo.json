@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_8676.srt",
       "synopsis": "Finn (Matthew McConaughey) y Tess (Kate Hudson) son un matrimonio que se dedican a la búsqueda de tesoros, pero que atraviesan una aguda una crisis matrimonial. Parece que encontrar una gran fortuna sería la única manera de salvar su relación.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T20:10:07.000Z",
+      "updatedAt": "2026-12-10T20:10:11.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/pdvwyrZOZkir8vK"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/5ja2fhzo7ybi"
         }
       ]
     },
