@@ -25,7 +25,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/139571",
       "synopsis": "En la imponente Nueva York, Jack Lucas (Jeff Bridges), un famoso locutor de radio caído en desgracia, y Parry (Robin Williams), un enajenado profesor de historia, emprenden la búsqueda del Santo Grial.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T00:35:13.000Z",
+      "updatedAt": "2026-12-10T00:40:46.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -45,6 +45,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/E7bDNdwT"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239362"
         }
       ]
     },
