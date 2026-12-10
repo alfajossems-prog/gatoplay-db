@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_642",
+      "type": "movie",
+      "title": "Dos hombres y un destino",
+      "year": "1969",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Western",
+        "Crimen",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qbnt01nfEiTFxriAiRqtGAYKi78.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/C6jcUqld8M6hZQmzBxgwHuQ4qT.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_642.srt",
+      "synopsis": "Un grupo de jóvenes pistoleros se dedica a asaltar los bancos del estado de Wyoming y el tren-correo de la Union Pacific. El jefe de la banda es el carismático Butch Cassidy, y Sundance Kid es su inseparable compañero. Un día, después de un atraco, el grupo se disuelve. Será entonces cuando Butch, Sundance y una joven maestra de Denver formen un trío de románticos forajidos que, huyendo de la ley, llegan hasta Bolivia.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T10:21:45.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2Pmr3O8eVKHZ0xY"
+        }
+      ]
+    },
+    {
       "id": "tmdb_294016",
       "type": "movie",
       "title": "Trumbo: La lista negra de Hollywood",
