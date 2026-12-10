@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_5994",
+      "type": "movie",
+      "title": "Hombre de familia",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oGy8y1kGC6KHEh78vICQQ6JtRFW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gnosJeDIDQXy9uDewXphEpDWNYT.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_5994.srt",
+      "synopsis": "Jack Campbell es un exitoso corredor de bolsa que tras un encuentro mágico se despierta en una realidad alternativa donde tiene una familia. Enfrentado a decisiones pasadas y nuevas oportunidades, Jack aprende sobre el verdadero significado del amor y la felicidad.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T14:39:24.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3Dzr6bbyOmsdYkz"
+        }
+      ]
+    },
+    {
       "id": "tmdb_5375",
       "type": "movie",
       "title": "El hermano de Santa",
