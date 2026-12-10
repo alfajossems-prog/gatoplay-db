@@ -6569,10 +6569,10 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/wViuuy27uauEs3A8Vn69Q43MFAQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg",
-      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_300054_s01e13.srt",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_300054_s01e01.srt",
       "synopsis": "Baki y los luchadores de la arena subterránea deben combatir una amenaza que regresa de la muerte: Musashi Miyamoto, el mejor samurái de Japón.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T17:33:46.000Z",
+      "updatedAt": "2026-12-10T17:36:06.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -6587,7 +6587,7 @@
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
-                  "url": "https://streamtape.com/e/2L6y62jdr3CW98"
+                  "url": "https://streamtape.com/e/kgmAxpX3wBs9mZ"
                 },
                 {
                   "name": "VOE",
