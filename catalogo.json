@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_10003",
+      "type": "movie",
+      "title": "El Santo",
+      "year": "1997",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Acción",
+        "Romance",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lTfhfGiwXTEiK3NQwsAwbw7aTEb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oPUA0nsrakgXUnMx1O2LQveCtOU.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10003.srt",
+      "synopsis": "El internacional ladrón maestro, Simon Templar, también conocido como El Santo, es pedido por un hombre rico desesperado para encontrar a su hija secuestrada. Sin embargo, además de evadir a las autoridades, Simon debe enfrentarse a un peligroso adversario de su pasado.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T13:23:36.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/D00kqWY9XqHkl4k"
+        }
+      ]
+    },
+    {
       "id": "tmdb_30131",
       "type": "movie",
       "title": "El Siete Machos",
