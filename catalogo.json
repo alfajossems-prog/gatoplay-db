@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4413.srt",
       "synopsis": "Erica Bain es una locutora de radio neoyorquina, cuya vida da un giro dramático cuando una noche, en plena calle, ella y su prometido reciben una brutal paliza a raíz de la cual él muere. Incapaz de superar la tragedia, Erica sigue rondando la zona en la que los atacaron, buscando pistas que la conduzcan hasta los responsables. Un agente de policía intuye sus intenciones y trata de evitar que se tome la justicia por su mano.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T14:20:45.000Z",
+      "updatedAt": "2026-12-10T14:22:59.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/3ulxo9zvpwcx"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/ubVffnVp"
         }
       ]
     },
