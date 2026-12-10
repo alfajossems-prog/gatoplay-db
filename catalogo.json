@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_82787",
+      "type": "movie",
+      "title": "Soy un prófugo",
+      "year": "1946",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3DfDpe2ACfjTgd8LliG6FwJqUvY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mxWdfUMDtvB80NLYNd83UUrfAME.jpg",
+      "subtitle": "",
+      "synopsis": "Un portero en un banco grande se acusa del tiramiento de un atraco principal. Se obliga a hacerse un fugitivo cazando para los verdaderos culpables.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T08:38:15.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/WrbZAjDry4FrVA"
+        }
+      ]
+    },
+    {
       "id": "tmdb_45191",
       "type": "movie",
       "title": "El barrendero",
