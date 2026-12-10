@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1284016",
+      "type": "movie",
+      "title": "Letras Robadas",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Música",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/1WKC0csxnncUMgXPpZE0MkDWc9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/euUEDjof7fVX2t3nYFvLLN9ADK2.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1284016.srt",
+      "synopsis": "Una edificante historia musical sobre una cantante de bodas, una estrella del rock y la canción que se interpone entre ellas.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T16:36:16.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/M0bd9WLoDMSmk7g"
+        }
+      ]
+    },
+    {
       "id": "tmdb_37257",
       "type": "movie",
       "title": "Testigo de cargo",
