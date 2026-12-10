@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_5375.srt",
       "synopsis": "Al Polo Norte, donde vive Santa Claus (Paul Giamatti), regresa la oveja negra de la familia: Fred Claus (Vince Vaughn), el hermano resentido y fracasado de Santa...",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T14:31:21.000Z",
+      "updatedAt": "2026-12-10T14:33:31.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/nvrpkeyep3va"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/U25seodB"
         }
       ]
     },
