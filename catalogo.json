@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_16237",
+      "type": "movie",
+      "title": "Los Jovenes Titanes: Misión Tokio",
+      "year": "2006",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.9",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Acción",
+        "Ciencia ficción",
+        "Película de TV"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qaDfL5fQru8ecfCrpCMH1T4dSaR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fey7NzJ61KAAVPfUgcpaahW5gZ5.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_16237.srt",
+      "synopsis": "Cuando unos ninjas con altas tecnologías atacan la torre de la ciudad, Robin, Starfire, Cyborg, Raven y Beast Boy entran en acción. Robin descubre que los ninjas han sido enviados por el misterioso y amenazante criminal japonés conocido como Brushogun, por lo que los titanes deberán viajar hasta Tokio para detener al villano.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T19:18:10.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/XYdVRY9lJltDa3a"
+        }
+      ]
+    },
+    {
       "id": "tmdb_97038",
       "type": "movie",
       "title": "La vendedora de rosas",
