@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11969.srt",
       "synopsis": "En 1879, llegan a la violenta ciudad de Tombstone, Arizona, Wyatt Earp y su familia, con la intención de retirarse y regentar un bar. Pero Earp es elegido sheriff del lugar y se tendrá que enfrentar con los Clanton, una pandilla que pretende la supremacía local.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T08:59:11.000Z",
+      "updatedAt": "2026-12-10T08:59:14.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/49eWMJZX1mFKMAd"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/eoji9l8dxy5v"
         }
       ]
     },
