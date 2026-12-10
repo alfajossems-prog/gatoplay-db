@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_6552.srt",
       "synopsis": "La mano derecha de un adolescente holgazán es poseída con intenciones asesinas.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T13:37:34.000Z",
+      "updatedAt": "2026-12-10T13:42:29.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/s9liwffzqbet"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/9JdGwMux"
         }
       ]
     },
