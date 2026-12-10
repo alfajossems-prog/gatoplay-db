@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10957.srt",
       "synopsis": "Un aspirante a guerrero y sus amigos no deben permitir que un artefacto caiga en las garras de un malévolo rey",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T03:07:52.000Z",
+      "updatedAt": "2026-12-10T03:07:55.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/me6qYOdOkeTboXm"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/enls4v6g9u8f"
         }
       ]
     },
