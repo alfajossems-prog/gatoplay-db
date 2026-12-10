@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_4995",
+      "type": "movie",
+      "title": "Boogie Nights: Juegos de placer",
+      "year": "1997",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/njDsPPXygxLluTcWrRKtePKIWk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ArpTzQZHWh4UVsgUvV6S7WjTq1n.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4995.srt",
+      "synopsis": "A finales de los 70, Jack Horner, un director de cine porno que considera su trabajo una forma de arte descubre a Eddie Adams, un joven ingenuo que desea triunfar y que tiene unas características físicas muy adecuadas para ese tipo de cine. Eddie cambia su nombre por el de Dirk Diggler, se adapta inmediatamente a nuevo estilo de vida y pronto se convierte en una gran estrella del porno.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T16:19:26.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/rx9624VZ0eCb6mK"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1411773",
       "type": "movie",
       "title": "La Ultima Batalla De Ellen Cole",
