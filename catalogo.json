@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_87827.srt",
       "synopsis": "Pi Patel es un muchacho cuyo padre es el dueño del zoológico de la ciudad de la India en la que viven. Su familia decide marcharse a Canadá, pero una tormenta hace naufragar el barco en el que viajan. Pi consigue salvarse gracias a una barcaza en la que también hay otro “pasajero”, un tigre de Bengala al que el joven intentará domar para poder sobrevivir.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T09:45:17.000Z",
+      "updatedAt": "2026-12-10T09:45:23.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/Q2mYL41aMahyGw"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/mmcfwnennqgc"
         }
       ]
     },
