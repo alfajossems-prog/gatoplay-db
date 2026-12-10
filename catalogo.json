@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_1432547",
+      "type": "movie",
+      "title": "Solo necesitas matar",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Acción",
+        "Misterio",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6ILkBzgLiwDfhpyWBWKvh8iA35X.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yFDR62ZwlorTho3p9ZgAco5seI8.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1432547.srt",
+      "synopsis": "Una soldado revive una y otra vez el día antes de morir en batalla contra una invasión alienígena. Para romper el ciclo y cambiar su destino, debe descubrir la clave para sobrevivir.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T20:31:52.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/a4047LVwroUxjVO"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1307118",
       "type": "movie",
       "title": "Soulmate",
