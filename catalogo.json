@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "Cantinflas es el vivo retrato de Manolete, el famoso torero. Manolete está invitado a la fiesta de Anita y Cantinflas también quiere ir. Manolete viaja en en tren y Cantinflas en el mismo, pero sin billete. Para escapar del revisor Cantinflas roba la ropa de un viajero, que resulta ser Manolete. Manolete acaba en la cárcel mientras Cantinflas es recibido con todos los honores en la finca de Anita.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T00:17:01.000Z",
+      "updatedAt": "2026-12-10T00:19:24.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/wgn40uc9mx20"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/rh8nQsyo"
         }
       ]
     },
