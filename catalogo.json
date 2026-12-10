@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_50321",
+      "type": "movie",
+      "title": "Marte Necesita Mamás",
+      "year": "2011",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.0",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Familia",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xbUoWCdb3v0bAak7XQTc1dmTXtM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sU9wVEAgWPXPULYQMctd0T5MCdI.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_50321.srt",
+      "synopsis": "Cuando los marcianos secuestran repentinamente a su madre, el travieso Milo se apresura al rescate y descubre por qué todas las madres son tan especiales.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T04:17:28.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/zDbBBAv4VQtYlre"
+        }
+      ]
+    },
+    {
       "id": "tmdb_37786",
       "type": "movie",
       "title": "Sexo en la Ciudad 2",
