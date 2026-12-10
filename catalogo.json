@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10782.srt",
       "synopsis": "Un agente de la DEA con métodos poco convencionales debe investigar y esclarecer la muerte de varios soldados cuando realizaban maniobras en la selva de Panamá.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T18:53:33.000Z",
+      "updatedAt": "2026-12-10T18:53:37.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/3Od4Xl0rmYCdQdz"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ssqbukkgnei3"
         }
       ]
     },
