@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_6552",
+      "type": "movie",
+      "title": "El diablo metió la mano",
+      "year": "1999",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Terror",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dTxy4Y6Ik4fMPi7dTyf7paGn5kB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aPdLqBzNo5rBfnZxy15VTc65lO2.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_6552.srt",
+      "synopsis": "La mano derecha de un adolescente holgazán es poseída con intenciones asesinas.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T13:37:31.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Zoj2Wmqya4HqLXm"
+        }
+      ]
+    },
+    {
       "id": "tmdb_15121",
       "type": "movie",
       "title": "La novicia rebelde",
