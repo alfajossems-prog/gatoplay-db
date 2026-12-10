@@ -111,7 +111,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_15121.srt",
       "synopsis": "Austria, 1938. María es una alegre novicia que abandona la abadía para convertirse en la institutriz de los siete hijos de un militar retirado, el capitán von Trapp, viudo desde hace poco tiempo. La casa de los von Trapp funciona como un cuartel, pero María consigue devolver la alegría a los niños y ganarse su respeto y cariño.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T13:41:27.000Z",
+      "updatedAt": "2026-12-10T13:52:45.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -131,6 +131,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/HK8Gao2m"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239435"
         }
       ]
     },
