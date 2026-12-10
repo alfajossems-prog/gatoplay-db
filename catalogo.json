@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_5994.srt",
       "synopsis": "Jack Campbell es un exitoso corredor de bolsa que tras un encuentro mágico se despierta en una realidad alternativa donde tiene una familia. Enfrentado a decisiones pasadas y nuevas oportunidades, Jack aprende sobre el verdadero significado del amor y la felicidad.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T14:39:24.000Z",
+      "updatedAt": "2026-12-10T14:39:28.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/3Dzr6bbyOmsdYkz"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/j5eigzzsecqs"
         }
       ]
     },
