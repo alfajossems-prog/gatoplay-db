@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_975511.srt",
       "synopsis": "Después de 20 años de ausencia, Odiseo llega a las costas de Ítaca, demacrado e irreconocible. El Rey finalmente ha regresado a casa, pero mucho ha cambiado en su reino desde que partió para luchar en la guerra de Troya.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T18:44:52.000Z",
+      "updatedAt": "2026-12-10T18:47:31.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/xur7hmgwmo1r"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/LAVWtHx7"
         }
       ]
     },
