@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_826",
+      "type": "movie",
+      "title": "El puente sobre el río Kwai",
+      "year": "1957",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.8",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Bélica"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/z5uKyonXIGiVub5RtJKaPgGevlI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cGi9obHiooPoNR4JX72L9RooeOY.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_826.srt",
+      "synopsis": "Durante la Segunda Guerra Mundial (1939-1945), un grupo de prisioneros británicos son obligados por los japoneses a construir un puente. Los oficiales, capitaneados por su flemático coronel, se opondrán a toda orden que viole la Convención de Ginebra sobre los derechos y las condiciones de vida de los prisioneros de guerra.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T11:59:14.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/mqkQmwvWXbsb3Ow"
+        }
+      ]
+    },
+    {
       "id": "tmdb_14637",
       "type": "movie",
       "title": "Nada más que la verdad",
