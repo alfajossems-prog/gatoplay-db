@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_45191.srt",
       "synopsis": "Un alegre barrendero,  baila mientras recolecta basura, y las criadas del vecindario se ponen celosas porque invita a otra mujer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T08:26:35.000Z",
+      "updatedAt": "2026-12-10T08:28:32.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/ecnekcyelw2o"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/K4B8sQbd"
         }
       ]
     },
