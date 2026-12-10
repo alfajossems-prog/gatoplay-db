@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_2565",
+      "type": "movie",
+      "title": "Joe contra el volcán",
+      "year": "1990",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.8",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dF4FGS5ZABivqYpLzamhRZV74Z9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qZ8t05qidOjhSSsaByxxpu6CKOH.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_2565.srt",
+      "synopsis": "Joe Banks es un hombre un tanto maniático que odia su trabajo: odia las luces fluorescentes porque cree que le enferman, y tiembla ante la presencia de su jefe Frank Watori; además, se siente atraído por su secretaria, pero no se atreve a hablar con ella. Inesperadamente, su vida cambia cuando, tras visitar al doctor Ellison, se entera de que tiene un tumor cerebral y de que, aunque se sienta bien, morirá en un plazo de cinco meses. Contra todo pronóstico, Joe experimentará un fuerte sentimiento de liberación y de pasión por la vida.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T07:02:45.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3J3YBLYmOriA8V"
+        }
+      ]
+    },
+    {
       "id": "tmdb_50321",
       "type": "movie",
       "title": "Marte Necesita Mamás",
