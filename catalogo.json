@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1421552.srt",
       "synopsis": "El panda gigante Hu Hu y Jackie Chan tropiezan accidentalmente con una misteriosa tribu primitiva, dando comienzo a una desternillante aventura sin precedentes.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T20:41:53.000Z",
+      "updatedAt": "2026-12-10T20:42:00.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/eGx1v4DGkaCY0VP"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/7sithzlpmyqy"
         }
       ]
     },
