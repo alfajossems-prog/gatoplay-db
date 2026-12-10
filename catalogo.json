@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "Un portero en un banco grande se acusa del tiramiento de un atraco principal. Se obliga a hacerse un fugitivo cazando para los verdaderos culpables.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T08:38:20.000Z",
+      "updatedAt": "2026-12-10T08:41:59.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/zgiqjauyovan"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/RCXboN6s"
         }
       ]
     },
