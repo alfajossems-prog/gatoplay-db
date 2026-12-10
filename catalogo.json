@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_975511",
+      "type": "movie",
+      "title": "La Odisea: El Regreso",
+      "year": "2024",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Historia",
+        "Drama",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zsR7yrkTNqlqu6zJjn1iVcyEiX2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vgT0kAaWU88do5RrCfHhXRVPnXM.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_975511.srt",
+      "synopsis": "Después de 20 años de ausencia, Odiseo llega a las costas de Ítaca, demacrado e irreconocible. El Rey finalmente ha regresado a casa, pero mucho ha cambiado en su reino desde que partió para luchar en la guerra de Troya.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T18:44:47.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/KGaPXDXgPqfbMV"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1284016",
       "type": "movie",
       "title": "Letras Robadas",
