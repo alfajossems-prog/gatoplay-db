@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "La paz de Verona es perturbada por la rivalidad entre familias nobles: el Montesco y el Capuleto, enemigos irreconciliables. Las dos familias han continuado luchando para hacer la vida insoportable en la ciudad italiana. El príncipe de Verona informa a los jefes que las dos familias responden con sus vidas si hay nuevas luchas. En una pelota en honor de Julieta, la hija de Capuleto, encuentra de paso a Romeo, hijo de Montesco. Ambos se enamoran inmediatamente, sin saber que su amor es imposible.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T02:34:33.000Z",
+      "updatedAt": "2026-12-10T02:38:34.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/0qwvy96d1dkb"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/37Yd4DyE"
         }
       ]
     },
