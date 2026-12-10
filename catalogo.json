@@ -54,7 +54,7 @@
       "subtitle": "",
       "synopsis": "Feliciano trabaja de cartero. La guapísima y seductora Carlota, dirigente principal de una red de espionaje, vuelve loco al pobre Feliciano. Y ella, sabiéndolo, engaña al inocente cartero consiguiendo que le entregue unos importantes documentos con informes sobre experimentos nucleares.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T03:53:29.000Z",
+      "updatedAt": "2026-12-10T04:03:44.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -74,6 +74,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/a3kWPCLP"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239375"
         }
       ]
     },
