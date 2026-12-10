@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_10461",
+      "type": "movie",
+      "title": "El implacable",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.2",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Drama",
+        "Suspense",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/eC9HBVKP0x2k1WZCQz8yFFCLu97.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6TXJyG1MqcSZmcTjk1wrjsrhBWT.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10461.srt",
+      "synopsis": "Jack Carter trabaja en Las Vegas como asesino a sueldo; se encarga de ajustar las cuentas a quienes no pagan sus deudas. Sus métodos son expeditivos y violentos. Sin embargo, llega un momento en que el hastío que le produce su oficio provoca en él un drástico cambio en su forma de pensar, en su concepto del honor y de la familia.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T15:10:37.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Voo6rbPy1vtKKdv"
+        }
+      ]
+    },
+    {
       "id": "tmdb_864",
       "type": "movie",
       "title": "Jamaica Bajo Cero",
