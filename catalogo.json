@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_184346.srt",
       "synopsis": "Cuando una espantosa ola de violencia recorre la ciudad de Nueva York, Sarchie, un policía problemático, no logra encontrar una explicación racional de los crímenes bizarros. Sin embargo, sus ojos se abren a una realidad alterna aterradora cuando el renegado sacerdote jesuita, Mendoza le convence que la posesión demoníaca puede ser la culpa de los horrendos asesinatos. Juntos, realizan una valiente lucha sobrenatural para librar a la ciudad de un mal de otro mundo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T12:23:38.000Z",
+      "updatedAt": "2026-12-10T12:23:43.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/aYOpJGPvMBCMZ8"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/wnngude3ftud"
         }
       ]
     },
