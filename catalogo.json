@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_11667",
+      "type": "movie",
+      "title": "Street Fighter: La última batalla",
+      "year": "1994",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "4.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2s6Twiwwc0RnmhtmcTV6JBVKOdP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vmXRiIs6alZFDtlHlUT3Tx5rHww.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11667.srt",
+      "synopsis": "En una inexpugnable fortaleza el renegado señor de la guerra General Bison (Raul Julia) mantiene a 63 rehenes, a los que matará si no recibe un desorbitado rescate de 20.000 millones de dólares. El coronel Guile (Jean-Claude Van Damme) y una docena de hombres, héroes multiétnicos, tratarán de localizar y liberar a los secuestrados...",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T09:09:34.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/grPaZ7xk9ytBKe"
+        }
+      ]
+    },
+    {
       "id": "tmdb_11969",
       "type": "movie",
       "title": "Tombstone",
