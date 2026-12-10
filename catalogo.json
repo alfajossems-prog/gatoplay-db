@@ -294,7 +294,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_664.srt",
       "synopsis": "El meteorólogo de televisión Bill Harding está tratando de conseguir que su esposa, la cazadora de tormentas, Jo, firme documentos de divorcio para poder casarse con su novia Melissa. Pero la Madre Naturaleza, en forma de una serie de intensas tormentas que recorren Oklahoma, tiene otros planes. Pronto, los tres se unieron al equipo de stormchasers mientras intentaban insertar un revolucionario dispositivo de medición en el corazón de varios tornados extremadamente violentos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T08:06:30.000Z",
+      "updatedAt": "2026-12-10T08:56:43.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -314,6 +314,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/L9r9HtN1"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239406"
         }
       ]
     },
