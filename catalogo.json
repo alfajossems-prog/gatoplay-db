@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_69057",
+      "type": "movie",
+      "title": "Romeo y Julieta",
+      "year": "1943",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/e9D5mgeZj9BVrBiz2CNuAGpmvEn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fVuqfHTBQEpbXHfav1GsNHu23Rh.jpg",
+      "subtitle": "",
+      "synopsis": "La paz de Verona es perturbada por la rivalidad entre familias nobles: el Montesco y el Capuleto, enemigos irreconciliables. Las dos familias han continuado luchando para hacer la vida insoportable en la ciudad italiana. El príncipe de Verona informa a los jefes que las dos familias responden con sus vidas si hay nuevas luchas. En una pelota en honor de Julieta, la hija de Capuleto, encuentra de paso a Romeo, hijo de Montesco. Ambos se enamoran inmediatamente, sin saber que su amor es imposible.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T02:34:29.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/6K468q08meT90WD"
+        }
+      ]
+    },
+    {
       "id": "tmdb_82775",
       "type": "movie",
       "title": "El Circo",
