@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_864",
+      "type": "movie",
+      "title": "Jamaica Bajo Cero",
+      "year": "1993",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Aventura",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wYnKZnRt43EYy10e5lgqA8ZMu9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ucFDgf7Nw6cEwPh5o4cacp3k1aW.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_864.srt",
+      "synopsis": "Derice, Sanka, Junio Bevil y Yul son cuatro atletas jamaicanos, sin apenas recursos y sin tener conocimiento o adaptación a la nieve, pero dispuestos a alcanzar una difícil meta: ganar la medalla de oro nada menos que en los Juegos Olímpicos de invierno de Calgary, Canadá. Para ello reclutan como entrenador a un ex-campeón norteamericano (John Candy), quien aceptará la imposible tarea debido a su precaria situación económica.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T14:49:52.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/1WrDjo8OwzseaM4"
+        }
+      ]
+    },
+    {
       "id": "tmdb_82776",
       "type": "movie",
       "title": "El ministro y yo",
