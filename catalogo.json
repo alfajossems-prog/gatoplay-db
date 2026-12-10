@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_37786.srt",
       "synopsis": "La trama de la secuela gira en torno a la vida de recién casados de Carrie (Sarah Jessica Parker) y Big (Chris Noth), así como de las esporádicas tentaciones que podrían arruinar su matrimonio. Charlotte (Kristin Davis) tendrá que apañárselas como mamá, Miranda (Cynthia Nixon) cambia de carrera y Samantha (Kim Cattrall) vuelve a ver a Smith.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T04:08:31.000Z",
+      "updatedAt": "2026-12-10T04:08:35.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/3rQMgLwJoQudP4P"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/zipjxumkdrys"
         }
       ]
     },
