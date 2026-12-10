@@ -4531,7 +4531,7 @@
       "subtitle": "",
       "synopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T06:22:26.000Z",
+      "updatedAt": "2026-12-10T06:24:37.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -5006,6 +5006,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/QQwpUXAk"
+                }
+              ]
+            },
+            {
+              "episode_number": 17,
+              "title": "Episodio 17",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/DhqGmRen"
                 }
               ]
             }
