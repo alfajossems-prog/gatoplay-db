@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_334543",
+      "type": "movie",
+      "title": "Un camino a casa",
+      "year": "2016",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.0",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vhOT98bfS0WeCKJkEqmCauuGx7c.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ycABRSIK1Ff10Tc2A6WJHagp1Co.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_334543.srt",
+      "synopsis": "Saroo Brierley es un niño que con tan sólo cinco años se perdió en las calles de Calcuta, a miles de kilómetros de casa. Tras un largo viaje acabó siendo adoptado por una pareja australiana. Veinticinco años después, con la única ayuda de Google Earth, Saroo intentará encontrar a su familia biológica.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T19:59:35.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/gv7BR7MmAWTqd4o"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1302904",
       "type": "movie",
       "title": "Hechizo de amor: La magia continúa",
