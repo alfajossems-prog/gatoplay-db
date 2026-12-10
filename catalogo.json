@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_10957",
+      "type": "movie",
+      "title": "Tarón y el caldero mágico",
+      "year": "1985",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Familia",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kI6BO7ptdRff5da1lEbLa92rFvn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dQgzIGv3UjuZa52rH49gXKGS9pD.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10957.srt",
+      "synopsis": "Un aspirante a guerrero y sus amigos no deben permitir que un artefacto caiga en las garras de un malévolo rey",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T03:07:52.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/me6qYOdOkeTboXm"
+        }
+      ]
+    },
+    {
       "id": "tmdb_436",
       "type": "movie",
       "title": "Maria llena eres de gracia",
