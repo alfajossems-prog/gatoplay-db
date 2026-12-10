@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_4413",
+      "type": "movie",
+      "title": "Valiente",
+      "year": "2007",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pKBdtPkz2bkhmntzpKzsn1be7PT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/42peqRwvHPIvl4gZWBa2X9xZ67T.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4413.srt",
+      "synopsis": "Erica Bain es una locutora de radio neoyorquina, cuya vida da un giro dramático cuando una noche, en plena calle, ella y su prometido reciben una brutal paliza a raíz de la cual él muere. Incapaz de superar la tragedia, Erica sigue rondando la zona en la que los atacaron, buscando pistas que la conduzcan hasta los responsables. Un agente de policía intuye sus intenciones y trata de evitar que se tome la justicia por su mano.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T14:20:42.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/qOMwLymx77uzb49"
+        }
+      ]
+    },
+    {
       "id": "tmdb_44040",
       "type": "movie",
       "title": "La reunión del diablo",
