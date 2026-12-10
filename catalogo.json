@@ -4531,7 +4531,7 @@
       "subtitle": "",
       "synopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T05:26:39.000Z",
+      "updatedAt": "2026-12-10T05:27:39.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -4677,6 +4677,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/ixg3xyoiivgl"
+                },
+                {
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/mNC3s7dR"
                 }
               ]
             }
