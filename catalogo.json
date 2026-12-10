@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "Cantinflas es un hombre que anda por los estudios y ayuda a cualquiera que necesite su consejo mientras que al mismo tiempo visualiza sus propias versiones de cómo se deben filmar ciertas escenas. Ambos ángulos brindan amplias oportunidades para aguijones muy ingeniosos y sutiles ante las debilidades de la industria.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T08:07:58.000Z",
+      "updatedAt": "2026-12-10T08:08:01.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/KWkkBAvm3DI0OKJ"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/966chrq5nbat"
         }
       ]
     },
