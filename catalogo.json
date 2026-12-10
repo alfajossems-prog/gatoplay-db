@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_41309",
+      "type": "movie",
+      "title": "El Supersabio",
+      "year": "1948",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.0",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Misterio",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lcTNipPCGw16nWIvV8DOcJ74Ddc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/otbeY41ccuO6NYNWFcROulCREq9.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_41309.srt",
+      "synopsis": "La ambiciosa familia Montes tiene alojados en su hogar al científico Arquímedes Monteagudo y su ayudante Cantinflas, quién vela por el bienestar de ambos. El profesor está a punto de realizar un gran descubrimiento: Extraer del agua de mar los componentes de un combustible que sustituiría la gasolina, el carburex. Cantinflas a su vez quiere descubrir un compuesto que permita prolongar la longevidad de las rosas.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T03:55:40.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/HWiqcWZp"
+        }
+      ]
+    },
+    {
       "id": "tmdb_82783",
       "type": "movie",
       "title": "Entrega Inmediata",
