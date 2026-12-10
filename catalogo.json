@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1032863",
+      "type": "movie",
+      "title": "La hipótesis del amor",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.8",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ylrSdW6fZYwaInYH6WAqvIEnSiV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1032863.srt",
+      "synopsis": "Basada en el éxito del New York Times, La hipótesis del amor sigue a Olive, una estudiante de doctorado que besa por impulso al profesor más intimidante del departamento, Adam Carlsen. Ambos necesitan fingir que están en una relación y comienzan un experimento de química que podría resultar en amor.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T21:27:51.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/w6kaP0zZV2iJ06r"
+        }
+      ]
+    },
+    {
       "id": "tmdb_40996",
       "type": "movie",
       "title": "El bombero atómico",
