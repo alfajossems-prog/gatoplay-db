@@ -68,7 +68,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_891.srt",
       "synopsis": "En el edificio Watergate cuatro ladrones son detenidos y las revelaciones implican al presidente. Los reporteros del Washington Post, Bob Woodward y Carl Bernstein, toman la historia y se involucran en un problema de grandes dimensiones...",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T10:42:26.000Z",
+      "updatedAt": "2026-12-10T10:54:14.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -88,6 +88,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/bozB74VE"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239421"
         }
       ]
     },
