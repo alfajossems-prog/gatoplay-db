@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_97038",
+      "type": "movie",
+      "title": "La vendedora de rosas",
+      "year": "1998",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.9",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oZgWtVMiq0IuuvmArTtLzWKIra3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7M4HDajGdVAMvG4GprGcFu3Xn1H.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_97038.srt",
+      "synopsis": "Mónica, de 13 años, lleva una vida en la calle, ganándose la vida vendiendo flores a parejas en locales nocturnos, se le une Andrea, de 10 años, que sale corriendo de su casa después de que su madre la golpea.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T19:10:20.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/J3rmRZd33kFjDkx"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10708",
       "type": "movie",
       "title": "La guardería de Papá",
