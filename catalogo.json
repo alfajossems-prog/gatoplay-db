@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_980477.srt",
       "synopsis": "Después de la catástrofe, aunque las almas de Nezha y Aobing fueron salvadas, sus cuerpos pronto serían destrozados. Taiyi Zhenren planeaba usar el loto de siete colores para reconstruir sus cuerpos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T09:34:39.000Z",
+      "updatedAt": "2026-12-10T09:41:01.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -41,6 +41,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/sts6cbbw5oku"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/APcmc33v"
         }
       ]
     },
