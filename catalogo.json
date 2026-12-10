@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "Son las fiestas en Fraggle Rock y Wembley está ansioso por esparcir alegría como Capitán del espíritu. Pero cuando el espíritu festivo empieza a desvanecerse, Wembley se aventura a descubrir lo que en realidad hace a esta época especial.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T02:08:43.000Z",
+      "updatedAt": "2026-12-10T02:19:14.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -46,6 +46,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/GEGSbU9g"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239366"
         }
       ]
     },
