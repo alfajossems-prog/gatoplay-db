@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_18585",
+      "type": "movie",
+      "title": "Recetas del alma",
+      "year": "2008",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Comedia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5gQ8FrK5YcnzMTSpzjpJDGL2t8c.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/21mAnWSUYLAIJpmqUd1QgzblpcM.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_18585.srt",
+      "synopsis": "Abandonada inesperadamente por su novio, una joven norteamericana llamada Abby (Brittany Murphy) se encuentra de repente sola y sin saber qué hacer en la ciudad de Tokyo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T08:56:04.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/b1D4mwG4g9hPz71"
+        }
+      ]
+    },
+    {
       "id": "tmdb_45190",
       "type": "movie",
       "title": "Su Excelencia",
