@@ -97,7 +97,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10718.srt",
       "synopsis": "Biker Cary Ford está enmarcado por un viejo rival y líder de una pandilla de motociclistas por el asesinato de otro miembro de una pandilla que resulta ser el hermano de Trey, líder de la pandilla de motociclistas más temida del país. Ford ahora está huyendo tratando de limpiar su nombre del asesinato con Trey y su pandilla buscando su sangre.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T07:45:32.000Z",
+      "updatedAt": "2026-12-10T07:58:32.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -117,6 +117,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/S4bC96JN"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239404"
         }
       ]
     },
