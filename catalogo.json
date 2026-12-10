@@ -4531,7 +4531,7 @@
       "subtitle": "",
       "synopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T05:44:53.000Z",
+      "updatedAt": "2026-12-10T05:48:57.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -4813,6 +4813,19 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239388"
+                }
+              ]
+            },
+            {
+              "episode_number": 10,
+              "title": "Precipicios",
+              "subtitle": "",
+              "servers": [
+                {
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/17J31wgWr9IJqv"
                 }
               ]
             }
