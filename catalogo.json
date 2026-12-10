@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11667.srt",
       "synopsis": "En una inexpugnable fortaleza el renegado señor de la guerra General Bison (Raul Julia) mantiene a 63 rehenes, a los que matará si no recibe un desorbitado rescate de 20.000 millones de dólares. El coronel Guile (Jean-Claude Van Damme) y una docena de hombres, héroes multiétnicos, tratarán de localizar y liberar a los secuestrados...",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T09:09:34.000Z",
+      "updatedAt": "2026-12-10T09:09:37.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/grPaZ7xk9ytBKe"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/e68beopjpy08"
         }
       ]
     },
