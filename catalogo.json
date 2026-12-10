@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1432547.srt",
       "synopsis": "Una soldado revive una y otra vez el día antes de morir en batalla contra una invasión alienígena. Para romper el ciclo y cambiar su destino, debe descubrir la clave para sobrevivir.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T20:34:05.000Z",
+      "updatedAt": "2026-12-10T20:38:11.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -47,6 +47,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/udpn4bM2"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239488"
         }
       ]
     },
