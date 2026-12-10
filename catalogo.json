@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11259.srt",
       "synopsis": "Irlanda, 1892. Joseph y sus hermanos malviven del cultivo de unas tierras que son propiedad, como toda la comarca, del poderoso señor Christie. Cuando el padre de Joseph muere en un accidente provocado por los hombres de Christie, el joven decide vengarse, pero no lo consigue. Poco después, para evitar un duelo, emigra a América junto a Shannon, la bella hija de Christie. Nada más llegar a los Estados Unidos, a Shannon le roban todo su dinero; entonces Joseph decide protegerla haciéndola pasar por su hermana.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T10:58:56.000Z",
+      "updatedAt": "2026-12-10T10:58:59.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/rlpwgZWr7mSbW32"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/gdz9gjbevav5"
         }
       ]
     },
