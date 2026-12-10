@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_37056",
+      "type": "movie",
+      "title": "Cartas a Julieta",
+      "year": "2010",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/f0shQtWiBevTC15dgvADID99k5b.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2dCkaxVGvXnPfQC07cweMAT2n3F.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_37056.srt",
+      "synopsis": "Una muchacha americana durante vacaciones en Italia encuentra una \"carta sin contestar a Julieta\" - una de las miles de misivas dejadas en el patio de Verona del amante ficticio, que típicamente se contestan por las «secretarias de Julieta» - y continúa una búsqueda para encontrar a los amantes referidos en la carta sin contestar.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T13:49:11.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/KP3dOGY7voT0xzY"
+        }
+      ]
+    },
+    {
       "id": "tmdb_6552",
       "type": "movie",
       "title": "El diablo metió la mano",
