@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_1595124",
+      "type": "movie",
+      "title": "Hermanastras",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Aventura",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1595124.srt",
+      "synopsis": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T07:34:12.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3V2OmadrGKHdvAZ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10657",
       "type": "movie",
       "title": "La tienda",
