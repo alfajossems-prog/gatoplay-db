@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_204553",
+      "type": "movie",
+      "title": "Vigilancia extrema",
+      "year": "2013",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Acción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/u6f8gYPI7UN7vKZwcQDwjtDSVQf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bE4XWNy9CZD4TbJoFlRejbjI71X.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_204553.srt",
+      "synopsis": "Un equipo de vigilancia de la policía intentará atrapar a un grupo de despiadados ladrones de bancos.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T19:27:51.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Dap2vj8roQfkOp9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_16237",
       "type": "movie",
       "title": "Los Jovenes Titanes: Misión Tokio",
