@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_339397.srt",
       "synopsis": "Hollywood, años 30. Bobby Dorfman es un joven con ganas de comerse el mundo. Su deseo, por encima de todo, es dedicarse a la interpretación. Por eso, se traslada de Nueva York a Los Ángeles con la idea de hacerse un hueco en el mundo del cine. Allí aprovecha los contactos de su tío Phil Stern, un feroz y todopoderoso magnate de la industria cinematográfica. Será entonces cuando conozca a Vonnie, la glamurosa secretaria de su pariente, quien mira con escepticismo el fulgor de las estrellas.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T19:37:44.000Z",
+      "updatedAt": "2026-12-10T19:37:48.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/jPzvz4zRl4izpjP"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/l4mreftkmdcl"
         }
       ]
     },
