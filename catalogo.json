@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11517.srt",
       "synopsis": "Los hermanos John y Charlie Foster trabajan como policías en el metro de Nueva York. Mientras a uno la vida le va bien, el otro no levanta cabeza y acaba siendo despedido de su trabajo. Se le ocurre entonces asaltar un tren que transporta las recaudaciones del metro. Su principal obstáculo será Donald Patterson, el jefe de la seguridad metropolitana.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T12:33:02.000Z",
+      "updatedAt": "2026-12-10T12:33:07.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/jj0YD0Wp4ktz8Q6"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ptdocpgtcvot"
         }
       ]
     },
