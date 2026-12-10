@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_10782",
+      "type": "movie",
+      "title": "Básico y letal",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Crimen",
+        "Misterio"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/m093A3q14uv9LWrV2YzBoZUSQau.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nbQccqxcpAV1dwofccLeM3c6qzn.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10782.srt",
+      "synopsis": "Un agente de la DEA con métodos poco convencionales debe investigar y esclarecer la muerte de varios soldados cuando realizaban maniobras en la selva de Panamá.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T18:53:33.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3Od4Xl0rmYCdQdz"
+        }
+      ]
+    },
+    {
       "id": "tmdb_975511",
       "type": "movie",
       "title": "La Odisea: El Regreso",
