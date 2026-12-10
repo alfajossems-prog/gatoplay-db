@@ -65,7 +65,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11287.srt",
       "synopsis": "En 1943, mientras los hombres estaban en la guerra, el béisbol estuvo a punto de desaparecer. Se formó entonces una liga femenina que intentaba captar la atención del público. Dottie y Mae formaban parte de uno de esos equipos femeninos que debían demostrar que eran capaces de competir y luchar como hombres. Lo peor era que tenían que soportar a Jimmy, un sarcástico y alcohólico entrenador.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T08:25:59.000Z",
+      "updatedAt": "2026-12-10T08:33:00.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -85,6 +85,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/qi18rrk6"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239408"
         }
       ]
     },
