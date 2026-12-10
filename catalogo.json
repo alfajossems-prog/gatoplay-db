@@ -6569,10 +6569,10 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/wViuuy27uauEs3A8Vn69Q43MFAQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg",
-      "subtitle": "",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_300054_s01e01.srt",
       "synopsis": "Baki y los luchadores de la arena subterránea deben combatir una amenaza que regresa de la muerte: Musashi Miyamoto, el mejor samurái de Japón.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-08T18:40:39.000Z",
+      "updatedAt": "2026-12-10T16:48:27.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -6580,14 +6580,14 @@
           "episodes": [
             {
               "episode_number": 1,
-              "title": "Episodio 1",
-              "subtitle": "",
+              "title": "El bostezo imparable",
+              "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_300054_s01e01.srt",
               "servers": [
                 {
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
-                  "url": "https://streamtape.com/e/zkPGl8wDeLtYBJY"
+                  "url": "https://streamtape.com/e/2L6y62jdr3CW98"
                 },
                 {
                   "name": "VOE",
