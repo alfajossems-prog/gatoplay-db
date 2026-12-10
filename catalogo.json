@@ -28,7 +28,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1595124.srt",
       "synopsis": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T07:34:12.000Z",
+      "updatedAt": "2026-12-10T07:34:16.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -36,6 +36,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/3V2OmadrGKHdvAZ"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/b9rwgqoh4jm6"
         }
       ]
     },
