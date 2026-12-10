@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11860.srt",
       "synopsis": "Sabrina Fairchild (Julia Ormond), la hija del chófer de la acaudalada familia de los Larrabee, desde niña se sintió fascinada por los hermanos Larrabee, especialmente por David. Convertida ya en una jovencita, gracias a los ahorros de su padre, se va a París. Cuando regresa a Estados Unidos, se ha transformado en una bella y sofisticada joven que deslumbra a David hasta tal punto que está dispuesto a romper su compromiso matrimonial con una millonaria. Pero Linus (Harrison Ford), el hermano mayor, ha cerrado un trato comercial con el padre de la novia de David y no está dispuesto a consentir que nadie interfiera en sus negocios.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T10:57:38.000Z",
+      "updatedAt": "2026-12-10T10:57:42.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/gvPYDwmeJqSqpR9"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/zjlvsg8uwbi4"
         }
       ]
     },
