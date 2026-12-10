@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_7326.srt",
       "synopsis": "Ante un embarazo no planificado, Juno MacGuff, una estudiante de secundaria de dieciséis años, toma una decisión inusual con respecto a su hijo por nacer.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T11:29:48.000Z",
+      "updatedAt": "2026-12-10T11:29:52.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/JJZ7dw1XDxsj1e4"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/zpc40me5agti"
         }
       ]
     },
