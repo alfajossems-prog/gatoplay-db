@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_2565.srt",
       "synopsis": "Joe Banks es un hombre un tanto maniático que odia su trabajo: odia las luces fluorescentes porque cree que le enferman, y tiembla ante la presencia de su jefe Frank Watori; además, se siente atraído por su secretaria, pero no se atreve a hablar con ella. Inesperadamente, su vida cambia cuando, tras visitar al doctor Ellison, se entera de que tiene un tumor cerebral y de que, aunque se sienta bien, morirá en un plazo de cinco meses. Contra todo pronóstico, Joe experimentará un fuerte sentimiento de liberación y de pasión por la vida.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T07:05:02.000Z",
+      "updatedAt": "2026-12-10T07:09:39.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -46,6 +46,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/3q8Fj1FE"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239400"
         }
       ]
     },
