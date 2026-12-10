@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1302904",
+      "type": "movie",
+      "title": "Hechizo de amor: La magia continúa",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Fantasía",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/eNdtnb2Ga4H9fl4hEGhOLrgdKqq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1302904.srt",
+      "synopsis": "En un mundo envuelto en travesuras a la luz de la luna y una poderosa magia ancestral, las hermanas Owens deberán enfrentar la oscura maldición que amenaza con destruir a su familia de una vez por todas.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T19:49:06.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/6PKG2AZywmt99zG"
+        }
+      ]
+    },
+    {
       "id": "tmdb_339397",
       "type": "movie",
       "title": "Café Society",
