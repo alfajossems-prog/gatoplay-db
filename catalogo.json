@@ -69,7 +69,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_16237.srt",
       "synopsis": "Cuando unos ninjas con altas tecnologías atacan la torre de la ciudad, Robin, Starfire, Cyborg, Raven y Beast Boy entran en acción. Robin descubre que los ninjas han sido enviados por el misterioso y amenazante criminal japonés conocido como Brushogun, por lo que los titanes deberán viajar hasta Tokio para detener al villano.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T19:21:23.000Z",
+      "updatedAt": "2026-12-10T19:33:22.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -89,6 +89,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/Mavdq1eh"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239481"
         }
       ]
     },
