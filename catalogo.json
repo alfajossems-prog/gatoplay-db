@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_980477",
+      "type": "movie",
+      "title": "Ne Zha 2: El Renacer del Alma",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.2",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Acción",
+        "Fantasía",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rSBlnopTGL6aGpD2gTG1Bfqb2Om.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gd9kxeEEONj5SECs4GA8Ddn3czI.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_980477.srt",
+      "synopsis": "Después de la catástrofe, aunque las almas de Nezha y Aobing fueron salvadas, sus cuerpos pronto serían destrozados. Taiyi Zhenren planeaba usar el loto de siete colores para reconstruir sus cuerpos.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T09:34:35.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/qKDaxKGqq4tzm82"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1112417",
       "type": "movie",
       "title": "A prueba",
