@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_40996",
+      "type": "movie",
+      "title": "El bombero atómico",
+      "year": "1952",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.5",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mmCL1R78oJwzn1ZtGISUzuQqlY3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oKpAL9evr4gYzE9IfDFj3rOtyT.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_40996.srt",
+      "synopsis": "Cantinflas es un torpe bombero, que un día recibe la visita de su pequeña ahijada, cuya madre murió recientemente en la selva. Después de haber trabajado en unos cuantos incendios, Cantinflas decidió dejar de fumar y convertirse en policía, porque es menos peligroso. Todo va bien hasta que una pandilla de gángsters secuestra a la chica, debido a una herencia monetaria.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T21:15:43.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/XqymlWr9Z2cD9r6"
+        }
+      ]
+    },
+    {
       "id": "tmdb_4442",
       "type": "movie",
       "title": "Los Hermanos Grimm",
