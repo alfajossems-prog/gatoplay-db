@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_82776",
+      "type": "movie",
+      "title": "El ministro y yo",
+      "year": "1976",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/77sTJrC54qXyHxRTuaSDvpPlQHb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zbv6SjSP974NluiswP2OSprT10J.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_82776.srt",
+      "synopsis": "Mateo Melgarejo,  es notario y escriba para los analfabetos de Santo Domingo, un barrio al norte del Zócalo de la Ciudad de México. Un amigo Squatter pide su ayuda en la negociación con la oficina de censo de la tierra para regularizar un título de la tierra. Después de una gran frustración con la burocracia del gobierno, escribe una carta al ministro, ganando una audiencia con él. El ministro contrata a Melgarejo para reformar la oficina, y el designado procede a dar una conferencia a los funcionarios sobre sus deberes en una sociedad democrática. Al final, abandona el puesto, regresando a Santo Domingo para ayudar a sus pobres residentes.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-10T14:43:48.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/eKlwX06q0MSY41r"
+        }
+      ]
+    },
+    {
       "id": "tmdb_5994",
       "type": "movie",
       "title": "Hombre de familia",
