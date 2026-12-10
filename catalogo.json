@@ -69,7 +69,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1307118.srt",
       "synopsis": "Un hombre adquiere un androide con Inteligencia Artificial para hacer frente a la pérdida de su esposa recientemente fallecida. En un intento por crear una pareja verdaderamente sensible, sin darse cuenta convierte a un inofensivo robot del amor en un alma gemela mortal.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T20:24:25.000Z",
+      "updatedAt": "2026-12-10T20:35:58.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -89,6 +89,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/AYGmRhp2"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239487"
         }
       ]
     },
