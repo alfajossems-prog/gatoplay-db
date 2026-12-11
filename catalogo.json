@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1458215.srt",
       "synopsis": "Un ladrón maestro retirado debe proteger a su impulsivo hermano del desastre cuando el robo de un yate valorado en 100 millones de dólares se convierte en una peligrosa red de engaños. Viejos enemigos reaparecen a medida que aumenta el riesgo, obligándolo a usar todas sus artimañas para sobrevivir.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T11:43:41.000Z",
+      "updatedAt": "2026-12-11T11:43:45.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/9oleyW1mzlIagzp"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/wm9zxmznv5d0"
         }
       ]
     },
