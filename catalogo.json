@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1589248.srt",
       "synopsis": "Olli y Matze son dos mejores amigos que viven, trabajan y planean viajar por el mundo juntos…, hasta que el romance de Matze y Rebecca pone todo patas arriba.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T11:22:26.000Z",
+      "updatedAt": "2026-12-11T11:26:52.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -44,6 +44,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/p1swFiwJ"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239533"
         }
       ]
     },
