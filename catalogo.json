@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1263532",
+      "type": "movie",
+      "title": "Carrera de bestias",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6Qwd9xKb1TnO7juMlZqHNiiJLWm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1WWukZCoavYEofNVRHJqE4t1urW.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1263532.srt",
+      "synopsis": "En un Río de Janeiro futuro, un joven líder de la resistencia debe entrar en una competencia mortal inspirada en el parkour para salvar la vida de su hermana.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T17:03:28.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/wZGA6bXoeLTJ88v"
+        }
+      ]
+    },
+    {
       "id": "tmdb_8390",
       "type": "movie",
       "title": "Definitivamente, tal vez",
