@@ -69,7 +69,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_563710.srt",
       "synopsis": "En Nochebuena, Angela tiene una idea extraordinaria cuando va a la iglesia con la familia. Una historia conmovedora basada en el cuento de Frank McCourt.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T05:40:38.000Z",
+      "updatedAt": "2026-12-11T05:53:07.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -89,6 +89,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/XeNfTdeF"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239515"
         }
       ]
     },
