@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_13051.srt",
       "synopsis": "Adaptación de un aclamado videojuego que mezcla el thriller con el cine negro, la historia gira en torno a Max Payne (Wahlberg), un ex-policía de Nueva York que busca a los asesinos de su esposa y su bebé, ambos asesinados bajo los efectos de una fuerte droga sintética.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T05:57:01.000Z",
+      "updatedAt": "2026-12-11T05:59:41.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/ursqln8a3xnf"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/mWZhR5rK"
         }
       ]
     },
