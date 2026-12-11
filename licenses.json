@@ -1,5 +1,16 @@
 [
   {
+    "code": "GP-VG7H-XXDL",
+    "note": "BOT_PROMO",
+    "status": "active",
+    "days": 30,
+    "device_id": "",
+    "email": "",
+    "created_by": "GatoPlay",
+    "created_at": "2026-12-11T23:33:27.564Z",
+    "expires_at": "2027-01-10T23:33:27.564Z"
+  },
+  {
     "code": "GP-E6CQ-T8FG",
     "note": "",
     "status": "active",
