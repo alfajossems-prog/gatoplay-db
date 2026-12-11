@@ -449,7 +449,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_2133.srt",
       "synopsis": "En el octubre de 1991, una confluencia de condiciones meteorológicas se combinó para formar una tormenta del asesino en el Atlántico del Norte. Agarrado en la tormenta era el barco que pesca la espada Andrea Gail. El presagio magnífico y la anticipación llenan este drama de vida verdadera mientras los detalles minuciosos de los barcos de pesca, su marcha y el tiempo se yuxtaponen con la aventura de mar.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T18:27:36.000Z",
+      "updatedAt": "2026-12-11T20:02:32.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -469,6 +469,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://vkvideo.ru/video-243806275_456239555"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/g24mCD2x"
         }
       ]
     },
