@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_80585",
+      "type": "movie",
+      "title": "La Era del Rock",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance",
+        "Música"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dQmuM653eux4Ip5dvJjGS3FCVhq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9b1KGgzmZsUl7g3p1bjjpMRxANe.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_80585.srt",
+      "synopsis": "Adaptación cinematográfica del musical homónimo de Broadway. Los Ángeles, 1987. Un aspirante a roquero y una chica que trabajan en el mismo club se enamoran y tratan de impedir que el local caiga en manos de unos empresarios que quieren demolerlo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T15:56:57.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3w2412XJxGFdOXJ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_544",
       "type": "movie",
       "title": "Loco por Mary",
