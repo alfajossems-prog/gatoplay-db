@@ -12,6 +12,11 @@
         "device_id": "test-device-1",
         "device_name": "Android",
         "last_seen": 1796952147021
+      },
+      {
+        "device_id": "a969b0a096404a72",
+        "device_name": "Infinix X6873",
+        "last_seen": 1796952238839
       }
     ]
   }
