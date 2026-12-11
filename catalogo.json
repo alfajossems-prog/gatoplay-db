@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_41300.srt",
       "synopsis": "Cantinflas es un singular barbero (peluquero en otras zonas de Latinoamérica), quien intercambia con un anciano vecino de profesión abogado, lecciones de leyes a cambio de cortes de cabello y rasuradas. Éste le propone asesoramiento para defender en los tribunales a los desfavorecidos del barrio. Su éxito le procura los votos de diputado, ya que el otro candidato, don Próculo, no es aceptado por nadie más que por sus propios guardaespaldas. Don Próculo hará uso de cuanta artimaña conozca para ganar las elecciones por la Diputación, y también por el cariño de \"Sarita\"",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T00:04:08.000Z",
+      "updatedAt": "2026-12-11T00:04:13.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/APj12kPgR1UX78d"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/27jklri3ihyw"
         }
       ]
     },
