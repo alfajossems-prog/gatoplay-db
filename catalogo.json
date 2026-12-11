@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_563710",
+      "type": "movie",
+      "title": "La Navidad de Ángela",
+      "year": "2017",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/cbydzuHkKxrMIZN2O7XP6yQ4zcu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8uj9vrZtZHJKIyYEKH6DuU0B6Sr.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_563710.srt",
+      "synopsis": "En Nochebuena, Angela tiene una idea extraordinaria cuando va a la iglesia con la familia. Una historia conmovedora basada en el cuento de Frank McCourt.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T05:39:17.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/mwAWrVq61JuGX3"
+        }
+      ]
+    },
+    {
       "id": "tmdb_23210",
       "type": "movie",
       "title": "Seis Grados De Separación",
