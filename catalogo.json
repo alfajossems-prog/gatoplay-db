@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_11864",
+      "type": "movie",
+      "title": "Enemigo mío",
+      "year": "1985",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vuphbYxqjsTLfTFykpZj7dy2mRg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dMjNyPk3aBwXYYfAuSAwSRz1ewa.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11864.srt",
+      "synopsis": "Enemigos por instinto, amigos por necesidad, un humano y un alienígena con aspecto de reptil libran en un planeta hostil una dura batalla, parte de la salvaje guerra que enfrenta a la tierra con el planeta Dracon, habitado por seres monstruosos. Esta guerra alcanza una dimensión que puede poner en peligro la supervivencia de ambos planetas y puede conducir al exterminio total, pero sólo forzados a confiar el uno en el otro conseguirán sobrevivir.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T07:13:04.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/VybZ76ZMP6HKpVD"
+        }
+      ]
+    },
+    {
       "id": "tmdb_261023",
       "type": "movie",
       "title": "Pacto criminal",
