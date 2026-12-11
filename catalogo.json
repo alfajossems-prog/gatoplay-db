@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_346034",
+      "type": "movie",
+      "title": "3 Idiotas",
+      "year": "2017",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/hZB9NvNLcxdmoiAh58ZfG8vdXjf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/73icc1rjNGZwuAa9Ife6frwHQnN.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_346034.srt",
+      "synopsis": "Un conjunto de amigos de siempre van a una aventura salvaje llena de risas, en pos de uno de sus compañeros universitarios más próximos que desaparecieron sin dejar indicio un día ya antes de su gran día de graduación. 5 años tras graduarse de la universidad, Felipe y Beto deciden buscar a Pancho, su amigo perdido hace bastante tiempo y líder incontrovertible de la manada.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T16:16:16.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3kQlzVMAlWHRVR"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1487861",
       "type": "movie",
       "title": "Elize: Sombras de una Mujer",
