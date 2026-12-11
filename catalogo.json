@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_13682.srt",
       "synopsis": "Cuando Roo se va solo al Bosque de los Cien Acres, descubre a un amistoso y juguetón efelante llamado Lumpy.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T04:53:32.000Z",
+      "updatedAt": "2026-12-11T04:53:35.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/gvkQ4zoevXtq7xl"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/qwzq1tgm0fh5"
         }
       ]
     },
