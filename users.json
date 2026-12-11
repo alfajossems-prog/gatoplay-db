@@ -4,8 +4,8 @@
     "name": "Prueba",
     "password_salt": "74bf38d2ee71def48a43edf06b8de3c2",
     "password_hash": "749100818b66dddc7bc738589ff29174fc206ab25496a91462f2053a35f1b24f",
-    "is_premium": true,
-    "expires_at": 1799544428885,
+    "is_premium": false,
+    "expires_at": 0,
     "created_at": 1796952147021,
     "devices": [
       {
