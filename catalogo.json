@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1242265.srt",
       "synopsis": "Los obreros de una construcción en Londres desentierran una bomba de la Segunda Guerra Mundial sin explotar, lo que obliga a la población a evacuar la ciudad. Unos ladrones oportunistas, aprovechan el caos para llevar a cabo un elaborado atraco.​",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T23:55:41.000Z",
+      "updatedAt": "2026-12-11T23:57:58.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/rscs0qpdgtop"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/JRKGresq"
         }
       ]
     },
