@@ -60,7 +60,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11812.srt",
       "synopsis": "La atractiva Christina Walters (Cameron Diaz), inesperadamente y tras años evitando relaciones serias con los hombres, una noche de fiesta conoce al que parece ser su media naranja, Pete (Thomas Jane). Pero cuando a la mañana siguiente Christina se entera de que Pete ha dejado la ciudad, Christina y su mejor amiga, Courtney (Christina Applegate), salen en su búsqueda y se encuentran con una serie de contratiempos durante su viaje",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T21:26:40.000Z",
+      "updatedAt": "2026-12-11T21:47:48.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -80,6 +80,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/3tCegbMp"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239572"
         }
       ]
     },
