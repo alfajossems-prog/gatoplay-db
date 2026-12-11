@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_4824",
+      "type": "movie",
+      "title": "El Chacal",
+      "year": "1997",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/hxfWi0GCG6Jj6aTN9iEQuCRkK26.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ctu2jbJ4NpQX2SKXdIMCYfwDCsO.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4824.srt",
+      "synopsis": "A un asesino sin escrúpulos, conocido por el pseudónimo de \"Chacal\", lo contrata un jefe de la mafia rusa para que elimine a un alto mandatario del gobierno de los Estados Unidos como represalia por la muerte de su hermano. El director del FBI se enfrenta al reto más grande de su carrera: con la ayuda de Valentina Koslova, una agente de la inteligencia rusa, tendrá que localizar al \"Chacal\" y echar por tierra sus planes. Pero, para ello, necesita la colaboración de alguien que piense como él: Declan, un antiguo activista del IRA.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T12:52:38.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/eA8Ogv4BDwiY4gx"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1477963",
       "type": "movie",
       "title": "Las chicas no lloran",
