@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11528.srt",
       "synopsis": "A comienzos de los años 60 Scotty Smalls, un alumno de quinto, se traslada a una nueva ciudad con sus padres. Sus compañeros le llaman memo por no saber lanzar una pelota de béisbol. Pero todo cambia cuando el líder de la pandilla del barrio le pide que juegue con ellos en el descampado. Es el comienzo de un verano mágico de béisbol, aventuras desenfrenadas, primeros besos y confrontaciones aterradoras con la espeluznante bestia y su dueño, quien vive tras una valla que colinda con el descampado. En poco tiempo, los nueve chicos acaban haciéndose inseparables, Scotty se mete en el equipo y su líder se convierte en la leyenda local.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T18:28:43.000Z",
+      "updatedAt": "2026-12-11T18:28:47.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/vKLOO4JDkVh4zOW"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/hkhufnjicits"
         }
       ]
     },
