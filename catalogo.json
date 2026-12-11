@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_2757",
+      "type": "movie",
+      "title": "El ladrón de orquídeas",
+      "year": "2002",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wUlVtGYA40SCRFxkfT8xFfBg1rs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mkjdussWOjts0Se6hEwfTQdwCv2.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_2757.srt",
+      "synopsis": "El confundido guionista de Los Ángeles, Charlie Kaufman, está abrumado por sentimientos de insuficiencia, frustración sexual, autodesprecio y por las ambiciones de guionista de su hermano gemelo Donald. Mientras se esfuerza por adaptar \"El ladrón de orquídeas\", de Susan Orlean, la vida de Kaufman pasa de lo patético a lo extraño. Las vidas de Kaufman, el libro de Orlean, se entrelazan extrañamente a medida que la búsqueda de pasión de cada uno choca con la de los demás.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T00:19:17.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/8V0K1pyBX9i2Ax"
+        }
+      ]
+    },
+    {
       "id": "tmdb_41300",
       "type": "movie",
       "title": "Si yo fuera diputado",
