@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9408",
+      "type": "movie",
+      "title": "Reyes de las olas",
+      "year": "2007",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oVxhYpFUvOETqpVuS4mGjceC16v.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Y50RfoNVKIj9dSJavE8uBdN377.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9408.srt",
+      "synopsis": "Seguido por un equipo que documenta su vida, Cody Maverick, un pingüino surfista, deja a su familia por participar en un campeonato de surf.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T16:32:22.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/re3OBoLQdkhbZgK"
+        }
+      ]
+    },
+    {
       "id": "tmdb_346034",
       "type": "movie",
       "title": "3 Idiotas",
