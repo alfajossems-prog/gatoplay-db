@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1477963",
+      "type": "movie",
+      "title": "Las chicas no lloran",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.0",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qhh7YObM1CkODfc03SDI0v3fRcJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1477963.srt",
+      "synopsis": "En un pueblo de Nueva Zelanda en 2006, una chica de 14 años lucha por parecer mayor mientras lidia con sus sentimientos. La llegada de su hermana y su amiga Freya despierta en Sid una búsqueda de autoconocimiento en medio de fiestas y amistades.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T12:00:09.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/1AkAG7MY71ce2Rg"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1458215",
       "type": "movie",
       "title": "El ladrón caballero",
