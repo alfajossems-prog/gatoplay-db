@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_11812",
+      "type": "movie",
+      "title": "La cosa más dulce",
+      "year": "2002",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.6",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/m9Ik7hzYKzea3ACUMQ2Mpbt69OY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7rQm6TZAB3CLB1UNDuocQ8EMdHk.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11812.srt",
+      "synopsis": "La atractiva Christina Walters (Cameron Diaz), inesperadamente y tras años evitando relaciones serias con los hombres, una noche de fiesta conoce al que parece ser su media naranja, Pete (Thomas Jane). Pero cuando a la mañana siguiente Christina se entera de que Pete ha dejado la ciudad, Christina y su mejor amiga, Courtney (Christina Applegate), salen en su búsqueda y se encuentran con una serie de contratiempos durante su viaje",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T21:23:48.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2K3jPbyp3dFZ7zy"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10366",
       "type": "movie",
       "title": "Soldado Universal 2: El regreso",
