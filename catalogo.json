@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1325678.srt",
       "synopsis": "En el siglo XX, la fe de una niña afroamericana la lleva a creer que hay petróleo en la tierra que le asignaron, y resulta ser verdad. Sin embargo, cuando magnates del petróleo acechan, recurre a su familia y a perforadores independientes para defender su tierra.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T20:33:06.000Z",
+      "updatedAt": "2026-12-11T20:35:37.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/9xl5icsp88pr"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/iqsVHxqM"
         }
       ]
     },
