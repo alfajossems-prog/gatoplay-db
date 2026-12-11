@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_1419406",
+      "type": "movie",
+      "title": "Operación Sombra [Shadow Edge]",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wjlVzxQ0qKgrwm66nc6nRnxWJ3J.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1419406.srt",
+      "synopsis": "Unos astutos y traicioneros ladrones desafian a la Policía Judicial de Macao. La Policía, que se encontraba en una dura batalla, invita de nuevo al experto en rastreo Huang De Zhong, retirado desde hace muchos años, a unir fuerzas con la joven élite del Departamento de Investigación Criminal de la Policía Judicial. Bajo la colisión de las técnicas tradicionales de rastreo y la alta tecnología, la policía y los criminales luchan con ingenio y valentía, y se lanzan a un duelo entre el bien y el mal parecido al juego del gato y el ratón.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T17:13:52.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/zQZyRRolKDSYagx"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1263532",
       "type": "movie",
       "title": "Carrera de bestias",
