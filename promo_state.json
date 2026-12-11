@@ -1,0 +1,13 @@
+{
+  "claims": [],
+  "pending": {
+    "903b770834813e0962": {
+      "email": "prueba@gatoplay.app",
+      "device_id": "a969b0a096404a72",
+      "user_name": "Prueba",
+      "campaign_id": "promo_1",
+      "created_at": 1797032150812,
+      "exp": 1797033950812
+    }
+  }
+}
