@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1588838",
+      "type": "movie",
+      "title": "La fiera",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wYCJdVniQwV7x61g37ffb6bX99Q.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vIYxi7G0nK64cgiiVwSV0sFeQ7F.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1588838.srt",
+      "synopsis": "Un grupo de amigos unidos por su amor a los deportes extremos descubre el salto base en traje de alas…, pero sentir que vuelas es uno de los mayores riesgos.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T10:42:51.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/g0XqvePAgkT4oX"
+        }
+      ]
+    },
+    {
       "id": "tmdb_4421",
       "type": "movie",
       "title": "Hasta el Límite",
