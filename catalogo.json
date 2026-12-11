@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1242265",
+      "type": "movie",
+      "title": "Zona de riesgo",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8f3EHn2nFe4xbtcwNX9hmM0kb4m.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8wIaBCeGv3UhIn5CJOWQGHT1Cif.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1242265.srt",
+      "synopsis": "Los obreros de una construcción en Londres desentierran una bomba de la Segunda Guerra Mundial sin explotar, lo que obliga a la población a evacuar la ciudad. Unos ladrones oportunistas, aprovechan el caos para llevar a cabo un elaborado atraco.​",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T23:55:38.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/XjlRoKQBPXfDab3"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1126336",
       "type": "movie",
       "title": "Aniversario",
