@@ -118,7 +118,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4421.srt",
       "synopsis": "Las presiones de una senadora del Congreso de los EE.UU. convierten a la teniente Jordan O ́Neil en la primera mujer de una unidad de élite del ejército estadounidense. En el fondo, nadie espera que supere un régimen de entrenamiento severísimo que el sesenta por ciento de los reclutas masculinos no consiguen terminar. Sin embargo O ́Neil está dispuesta a demostrar que todo el mundo se equivoca.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T10:41:04.000Z",
+      "updatedAt": "2026-12-11T11:29:35.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -138,6 +138,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://vkvideo.ru/video-243806275_456239531"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/q8mUYPJT"
         }
       ]
     },
