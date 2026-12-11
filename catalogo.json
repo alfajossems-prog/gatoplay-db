@@ -68,7 +68,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_273271.srt",
       "synopsis": "Tres amigos encuentran una misteriosa máquina que toma fotografías de lo que sucederá 24 horas después, y los chicos decidirán usarlo para hacerse ricos ganando apuestas. Sin embargo, pronto llegarán los problemas cuando molesten a la gente indebida, y la máquina empezará a vaticinar un futuro inmediato peligroso.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T18:45:47.000Z",
+      "updatedAt": "2026-12-11T18:57:11.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -88,6 +88,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/KhkMbvEa"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239558"
         }
       ]
     },
