@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1433367",
+      "type": "movie",
+      "title": "Solo por una noche",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dfuqSiCp3Y24nO1z1YembfTrrtn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1433367.srt",
+      "synopsis": "Dos desconocidos, ávidos de amor, se topan por casualidad en la única noche del año en que las personas solteras tienen permitido tener relaciones sexuales.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T06:27:18.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/LLoJM984Kqu4dw"
+        }
+      ]
+    },
+    {
       "id": "tmdb_12100",
       "type": "movie",
       "title": "Codigos de Guerra",
