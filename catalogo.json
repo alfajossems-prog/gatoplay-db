@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10687.srt",
       "synopsis": "Un grupo de reclutas pasa por el Entrenamiento Avanzado de Infantería en Fort Polk, la infame Tigerland de Louisiana, la última parada antes de Vietnam para decenas de miles de jóvenes en 1971.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T06:36:46.000Z",
+      "updatedAt": "2026-12-11T06:36:50.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/WbpkbjPO8pfbay2"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/oatriedrydcp"
         }
       ]
     },
