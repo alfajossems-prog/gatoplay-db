@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_2133",
+      "type": "movie",
+      "title": "Una Tormenta Perfecta",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Aventura",
+        "Acción",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/75aRoXgG74D5wbSqEQAYFpFFJ0V.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rI93O7kcRPq4JE7AdBWU9VeVzKj.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_2133.srt",
+      "synopsis": "En el octubre de 1991, una confluencia de condiciones meteorológicas se combinó para formar una tormenta del asesino en el Atlántico del Norte. Agarrado en la tormenta era el barco que pesca la espada Andrea Gail. El presagio magnífico y la anticipación llenan este drama de vida verdadera mientras los detalles minuciosos de los barcos de pesca, su marcha y el tiempo se yuxtaponen con la aventura de mar.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T18:14:01.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/qJPpWb39weuz2g9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_18079",
       "type": "movie",
       "title": "Nueve reinas",
