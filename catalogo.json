@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_85350.srt",
       "synopsis": "Desde los 6 hasta los 18 años, muestra un íntimo viajé en la vida de Mason. Pero a medida que crece con el tiempo, se produce todo tipo de cambios.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T07:27:53.000Z",
+      "updatedAt": "2026-12-11T07:27:57.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/PwzgRxZlkdIgvZ"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/24pvalcf5jjg"
         }
       ]
     },
