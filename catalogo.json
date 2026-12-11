@@ -26,7 +26,7 @@
       "subtitle": "",
       "synopsis": "Guo Jing abandonó su ciudad natal y adquirió un enorme poder en las artes marciales para cambiar su destino. Aunque era valorado por los maestros de kung fu que transmitieron las artes marciales sin parangón en el mundo \"Manual de los Nueve Yin\" y \"Dieciocho Palmas Subyugadoras del Dragón\", se formaron celos hacia él por parte de todos, convirtiéndose en el blanco de las críticas públicas. Guo Jing y Huang Rong cambiaron las tornas y protegieron la frontera de la dinastía Song del Sur en medio de la lluvia de flechas.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T20:44:35.000Z",
+      "updatedAt": "2026-12-11T20:48:05.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/cnjr4lbzrf37"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/GxoLnUiJ"
         }
       ]
     },
