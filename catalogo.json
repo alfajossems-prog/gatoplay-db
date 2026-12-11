@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1050981.srt",
       "synopsis": "La valiente Judy Heumann convierte su indignación en revolución. En 1977, manifestantes por los derechos de las personas con discapacidad y ella levantaron la voz: El sistema es el que está roto, nosotros no.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T05:28:45.000Z",
+      "updatedAt": "2026-12-11T05:30:56.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/g3zi0rw36xpy"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/bJ4XiCxW"
         }
       ]
     },
