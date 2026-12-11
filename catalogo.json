@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_169917",
+      "type": "movie",
+      "title": "Un Paseo por las Tumbas",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uAO6y1WHji2rJewD5Mz214KB0jU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k23FPWl97XKpJ1oTaDyADzxWxs6.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_169917.srt",
+      "synopsis": "Matt Scudder, un expolicía de Nueva York, trabaja como detective privado a pesar de que no tiene licencia. Cuando accede a regañadientes a ayudar a un traficante de heroína a cazar a los hombres que secuestraron y asesinaron brutalmente a su esposa, descubre que no es la primera vez que esos hombres han cometido este tipo de crímenes. Entonces decide recorrer las calles de Nueva York para detener a los asesinos antes de que vuelvan a matar.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T23:19:54.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/6PQOM9AP49tlz2"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1318621",
       "type": "movie",
       "title": "Descendientes: Un malvado País de las Maravillas",
