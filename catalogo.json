@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_7520",
+      "type": "movie",
+      "title": "Coctel",
+      "year": "1988",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xvB7e1uAxwbHko3fhgCssr711wn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/knYXryj3073w9fBMD5Xatk0ECiS.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_7520.srt",
+      "synopsis": "Brian Flanagan (Tom Cruise), un joven ambicioso recién licenciado del ejército, trabaja como camarero en un local de copas de Nueva York para costearse los estudios. Gracias a los consejos de su jefe Douglas Coughlin (Brian Brown), se convierte en la atracción del local. Pero él aspira a abrir su propio local con el nombre de \"Coktails y Sueños\". Para conseguir el dinero necesario se va a Jamaica a trabajar de camarero. Allí conoce a Jordan Mooney (Elisabeth Shue), una ingenua joven que está de vacaciones en la isla.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T19:31:29.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/pl6LK1xBQ9fRV7"
+        }
+      ]
+    },
+    {
       "id": "tmdb_967",
       "type": "movie",
       "title": "Espartaco",
