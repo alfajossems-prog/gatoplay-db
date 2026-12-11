@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_322",
+      "type": "movie",
+      "title": "Río Místico",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.7",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Drama",
+        "Misterio",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5XmP7mdjoxDVw9F3mBTgMQLbExu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4ycpMe25LYpzGW42U9amyW9gM53.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_322.srt",
+      "synopsis": "Las vidas de tres hombres que eran amigos de la infancia se ven destrozadas cuando uno de ellos sufre una tragedia familiar.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T17:45:29.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/ak3wjQa3AZf29M"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1760646",
       "type": "movie",
       "title": "Escondida en mi cabeza",
