@@ -445,11 +445,11 @@
         "Terror"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/p6Fe34oDVmyE4LYp6sRQr8lZ45N.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/biwEwIkjZhMUfXzz59bpeDzwYB6.jpg",
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1212763.srt",
       "synopsis": "Tras la muerte de su esposo, una mujer busca consuelo en sus suegros. A medida que uno a uno se transforman en muertos vivientes, descubre que los votos que hizo en vida perduran incluso en la muerte.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T18:56:37.000Z",
+      "updatedAt": "2026-12-11T20:28:35.891Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -476,7 +476,8 @@
           "format": "MP4",
           "url": "https://vkvideo.ru/video-243806275_456239556"
         }
-      ]
+      ],
+      "logo": ""
     },
     {
       "id": "tmdb_2133",
