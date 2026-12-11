@@ -67,7 +67,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1611380.srt",
       "synopsis": "Valeria y sus excompañeros de colegio se reúnen veinticinco años después en el lugar donde compartieron su último verano inolvidable. En el reencuentro, salen a flote viejas rivalidades que los llevan a hilarantes situaciones en las que descubrirán el verdadero valor de la amistad y el peso del pasado en el presente.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T00:34:44.000Z",
+      "updatedAt": "2026-12-11T00:42:57.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -87,6 +87,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/keBA1PNQ"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239501"
         }
       ]
     },
