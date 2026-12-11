@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_41298",
+      "type": "movie",
+      "title": "El Patrullero 777",
+      "year": "1978",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.9",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/yvKNyUKczXCWA9dg5IoHfOIfj2e.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4ZFaTsMRsMK65r2NOVAx2CopNgx.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_41298.srt",
+      "synopsis": "Sigue a Diógenes mientras vive su día como oficial de policía. Es propenso a hacer las cosas de la manera correcta, rodeado por un departamento de policía bastante corrupto y distante, y siempre resuelve sus deberes con un método personal.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T06:45:43.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/KzXV2wkgKKuAZz"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10687",
       "type": "movie",
       "title": "Tigerland",
