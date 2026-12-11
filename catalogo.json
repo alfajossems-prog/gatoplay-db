@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_273271",
+      "type": "movie",
+      "title": "Lapso de tiempo",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Ciencia ficción",
+        "Misterio",
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sa7YUzQurXbV6zUt8oQVCOXptX4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dmiyWvFdoId9CJ0fCLQRKruRkBt.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_273271.srt",
+      "synopsis": "Tres amigos encuentran una misteriosa máquina que toma fotografías de lo que sucederá 24 horas después, y los chicos decidirán usarlo para hacerse ricos ganando apuestas. Sin embargo, pronto llegarán los problemas cuando molesten a la gente indebida, y la máquina empezará a vaticinar un futuro inmediato peligroso.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T18:43:26.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/LYzRADQ4aOiRwv9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_11528",
       "type": "movie",
       "title": "Nuestra Pandilla",
