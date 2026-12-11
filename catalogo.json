@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1429520.srt",
       "synopsis": "El mariscal de campo estrella Drayton y el bailarín Dallas enfrentan desafíos en su relación en medio de su recuperación de un revés y dudas sobre su futuro. Su vínculo se tensa conforme lidian con la distancia y los cambios personales.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T10:15:48.000Z",
+      "updatedAt": "2026-12-11T10:17:54.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/mvuf5ifumcye"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/pSXqQCXE"
         }
       ]
     },
