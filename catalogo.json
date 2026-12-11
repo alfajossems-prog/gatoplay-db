@@ -67,7 +67,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_87496.srt",
       "synopsis": "La tranquila vida de Jim Grant, un abogado y dedicado padre viudo, quien vive junto a su hija en los suburbios de Nueva York, se ve sacudida luego de que un joven periodista revela su verdadera identidad. La de un antiguo activista de los años 70, prófugo de la justicia y acusado de asesinato.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T21:54:29.000Z",
+      "updatedAt": "2026-12-11T22:04:09.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -87,6 +87,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/WMVHejcb"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239573"
         }
       ]
     },
