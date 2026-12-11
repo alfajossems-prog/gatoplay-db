@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_505379",
+      "type": "movie",
+      "title": "Rebeca",
+      "year": "2020",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Misterio",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dRKYTktDtP9jub4gthGkZDfAaTx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rVkptIl9QkhpB5xM6BnUAHOJ43b.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_505379.srt",
+      "synopsis": "Una joven contrae matrimonio con un aristócrata y se traslada a vivir a su mansión, de nombre Manderley, situada en Cornualles. Sin embargo, ahí continúa presente la sombra de Rebeca, la anterior mujer del millonario, fallecida en extrañas circunstancias.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T00:40:25.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Wy1vAPXZgzub8om"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1611380",
       "type": "movie",
       "title": "Mi mejor enemiga",
