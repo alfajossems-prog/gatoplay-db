@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259695.srt",
       "synopsis": "Un juego de la historia en la Era de la Prohibición y centrado alrededor de un grupo de individuos y sus tratos en el mundo de crimen organizado.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T20:59:38.000Z",
+      "updatedAt": "2026-12-11T20:59:45.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/pVPOa1Bj92HXgM"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/hglvg8ykoqxd"
         }
       ]
     },
