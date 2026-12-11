@@ -122,7 +122,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_80585.srt",
       "synopsis": "Adaptación cinematográfica del musical homónimo de Broadway. Los Ángeles, 1987. Un aspirante a roquero y una chica que trabajan en el mismo club se enamoran y tratan de impedir que el local caiga en manos de unos empresarios que quieren demolerlo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T15:59:36.000Z",
+      "updatedAt": "2026-12-11T16:22:28.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -142,6 +142,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/3ZMzjZXc"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239543"
         }
       ]
     },
