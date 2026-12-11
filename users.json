@@ -26,7 +26,13 @@
     "is_premium": false,
     "expires_at": 0,
     "created_at": 1796952546913,
-    "devices": [],
+    "devices": [
+      {
+        "device_id": "a969b0a096404a72",
+        "device_name": "Infinix X6873",
+        "last_seen": 1797032408978
+      }
+    ],
     "activated_code": "ADMIN-CMS",
     "code_history": [
       {
