@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_41308",
+      "type": "movie",
+      "title": "El padrecito",
+      "year": "1964",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.2",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6JFwd5sPetqxOvVc64idZftcSA6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9AGFKROeShI8JtO4xLro6HlyVQm.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_41308.srt",
+      "synopsis": "El sacerdote padre Sebastián es asignado a una parroquia de San Jerónimo el Alto, donde no es bien recibido por la comunidad, particularmente por el sacerdote residente Padre Damián. El recién llegado poco a poco gana la confianza de la gente a través del humor, pero con firmeza capta sus corazones por salvar la fiesta de la ciudad por la lucha contra un toro cuando el torero contratado no se muestra.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T06:50:37.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2DvwRwym40hQMA"
+        }
+      ]
+    },
+    {
       "id": "tmdb_41298",
       "type": "movie",
       "title": "El Patrullero 777",
