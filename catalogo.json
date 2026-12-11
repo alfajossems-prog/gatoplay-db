@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10897.srt",
       "synopsis": "Sus aventuras comienzan en una reunion de emergencia de “El Club de Machos Anti-Mujeres”. El problema es que Alfalfa se ha enamorado de Darla, amenazando los ideales de su club, y además les han robado su mini auto “The BLur” ¿Como podrán ganar la competencia y el trofeo que han ganado durante cinco años consecutivos?. Adicionado a su tragedia, hay un nuevo chico en su cuadra, Waldo, un chico refinado y rico, el cual tambien corteja a Darla. Con travesuras, trucos e ingenio, la pandilla aprenderá el valor de la amistad verdadera e incluso el aprecio hacia las niñas...",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T13:06:59.000Z",
+      "updatedAt": "2026-12-11T13:14:31.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/j8nx0hvxu5bp"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/7eLQZmqW"
         }
       ]
     },
