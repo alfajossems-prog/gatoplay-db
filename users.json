@@ -8,5 +8,21 @@
     "expires_at": 1799544428885,
     "created_at": 1796952147021,
     "devices": []
+  },
+  {
+    "email": "josseanm@gmail.com",
+    "name": "Jose",
+    "password_salt": "d0ffc8dc2688a550b5f52d97273164fc",
+    "password_hash": "501fa140f5d6736fda40f6b94dc91bec0be449f2c4ea1425a6781a9e96148503",
+    "is_premium": false,
+    "expires_at": 0,
+    "created_at": 1796952546913,
+    "devices": [
+      {
+        "device_id": "a969b0a096404a72",
+        "device_name": "Infinix X6873",
+        "last_seen": 1796952546913
+      }
+    ]
   }
 ]
