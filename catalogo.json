@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1760646",
+      "type": "movie",
+      "title": "Escondida en mi cabeza",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "0.0",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bkiAtGRwXhqa0EKmBYrkbx94Rzw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yyeLKMyd2tqr36R0dMzFe9BQo2r.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1760646.srt",
+      "synopsis": "Erni pierde el mismo día su trabajo en un parque de atracciones y el amor de Coni. Esa noche, en un bar, un desconocido excéntrico lo convence de invertir toda su indemnización en bitcoins, poco antes de que un accidente lo deje en coma. Catorce años después despierta con su madre cubierta de deudas y una billetera virtual que vale millones, pero no recuerda la contraseña. Para recuperar esa fortuna y sostener a su familia, debe volver sobre su propio pasado.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T17:34:33.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/V0ygbXdoZxTKBX7"
+        }
+      ]
+    },
+    {
       "id": "tmdb_5236",
       "type": "movie",
       "title": "Entre besos y tiros",
