@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1126336",
+      "type": "movie",
+      "title": "Aniversario",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/puHyA47Zer2maa1dAvcD9Be3i6p.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mNUciC3vHhoskveYsO3hiFypqMz.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1126336.srt",
+      "synopsis": "Cuando Josh, el hijo de Ellen y Paul, presenta a su nueva novia en la fiesta de su vigesimoquinto aniversario, nadie sospecha que es el principio del fin para esta familia feliz. La nueva novia es Liz, una antigua alumna de Ellen que dejó la universidad unos años antes, después de que Ellen la confrontara en clase por su ideología radical.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T23:44:43.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/41b9lY39PQIKm89"
+        }
+      ]
+    },
+    {
       "id": "tmdb_169917",
       "type": "movie",
       "title": "Un Paseo por las Tumbas",
