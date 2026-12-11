@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10366.srt",
       "synopsis": "Luc Deveraux, el \"soldado universal\", está a punto de entrar en acción de nuevo. Cuando Seth, el ultra guerrero controlado por ordenador, decide vengarse y destrozar a sus creadores, el único que lo puede detener es Luc. El infierno comienza cuando Luc se enfrenta a Seth y a un terrible ejército de soldados perfectos en un combate que opone a los hombres contra las máquinas y al bien contra el mal.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T21:12:48.000Z",
+      "updatedAt": "2026-12-11T21:15:58.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/dq4islrhfm0j"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/C4siGDBs"
         }
       ]
     },
