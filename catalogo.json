@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_87496",
+      "type": "movie",
+      "title": "Causas y consecuencias",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/9nOv9LzWVqlwvYfbTwXpW5QkSx7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bG1FUzeF5GxtAuHLwzoqOO848Rl.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_87496.srt",
+      "synopsis": "La tranquila vida de Jim Grant, un abogado y dedicado padre viudo, quien vive junto a su hija en los suburbios de Nueva York, se ve sacudida luego de que un joven periodista revela su verdadera identidad. La de un antiguo activista de los años 70, prófugo de la justicia y acusado de asesinato.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T21:44:35.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2Kqe4WmvDAfj39"
+        }
+      ]
+    },
+    {
       "id": "tmdb_11812",
       "type": "movie",
       "title": "La cosa más dulce",
