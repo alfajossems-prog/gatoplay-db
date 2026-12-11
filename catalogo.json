@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1325678",
+      "type": "movie",
+      "title": "Sarah's Oil: el oro negro",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.9",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7l575QbEINSb2apIPfI3bhlzdzR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/43vbVQDJlY7VoY3VPo8MipicxXk.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1325678.srt",
+      "synopsis": "En el siglo XX, la fe de una niña afroamericana la lleva a creer que hay petróleo en la tierra que le asignaron, y resulta ser verdad. Sin embargo, cuando magnates del petróleo acechan, recurre a su familia y a perforadores independientes para defender su tierra.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T20:33:02.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/zMlrgV9YV0IQkW"
+        }
+      ]
+    },
+    {
       "id": "tmdb_20055",
       "type": "movie",
       "title": "La traición",
