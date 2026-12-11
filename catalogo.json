@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_26428.srt",
       "synopsis": "En el siglo IV, Egipto era una provincia del Imperio Romano. Su ciudad más emblemática, Alejandría, se había convertido en el último baluarte de un mundo en crisis, confuso y violento. En el año 391, las revueltas callejeras alcanzaron una de sus instituciones más legendarias: la biblioteca. Atrapada tras sus muros, la brillante astrónoma Hypatia, filósofa y atea, lucha por salvar la sabiduría del mundo antiguo, sin percibir que su joven esclavo, Davo, se debate entre el amor que le profesa en secreto y la libertad que podría alcanzar uniéndose al imparable ascenso del cristianismo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T07:46:28.000Z",
+      "updatedAt": "2026-12-11T07:46:31.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/R7MAZOXWZJfdwm7"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ecbsmimfgupv"
         }
       ]
     },
