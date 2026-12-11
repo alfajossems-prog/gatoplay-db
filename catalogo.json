@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1589248",
+      "type": "movie",
+      "title": "Mi mejor amigo, su novia y yo",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/slZ1c32UqVgl94XV3CMDFjiZdTZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oAFBdUTyyJZ7EMImZAdMGuPvt6V.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1589248.srt",
+      "synopsis": "Olli y Matze son dos mejores amigos que viven, trabajan y planean viajar por el mundo juntos…, hasta que el romance de Matze y Rebecca pone todo patas arriba.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T11:20:11.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/GXOeRW4pQDu1gjO"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1588838",
       "type": "movie",
       "title": "La fiera",
