@@ -35,5 +35,8 @@
   ],
   "updated_at": "2026-12-07T17:41:24.981Z",
   "premium_for_all": false,
-  "allowed_app_sha256": ""
+  "allowed_app_sha256": "",
+  "promo_bot_enabled": true,
+  "promo_bot_username": "GatoPlaySeller_bot",
+  "promo_campaign_id": "promo_1"
 }
