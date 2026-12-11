@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_903.srt",
       "synopsis": "Luke Jackson, un joven rebelde e impulsivo, es condenado a dos años de prisión tras causar graves destrozos estando borracho. En la cárcel, su indomable carácter chocará de frente con las rígidas normas de la institución, así como con el de otros presos, especialmente el brutal Dragline, que era el líder de los convictos hasta su llegada. Pero Luke es un veterano de guerra que no está dispuesto a ceder, y tendrá que pagar un alto precio por seguir siendo quien es.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T02:34:50.000Z",
+      "updatedAt": "2026-12-11T02:36:54.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/fo2x3dzmtq5g"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/MXhWgCox"
         }
       ]
     },
