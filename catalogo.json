@@ -250,7 +250,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1032863.srt",
       "synopsis": "Basada en el éxito del New York Times, La hipótesis del amor sigue a Olive, una estudiante de doctorado que besa por impulso al profesor más intimidante del departamento, Adam Carlsen. Ambos necesitan fingir que están en una relación y comienzan un experimento de química que podría resultar en amor.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-10T21:31:21.000Z",
+      "updatedAt": "2026-12-11T00:26:07.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -270,6 +270,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/X34o1FxK"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239498"
         }
       ]
     },
