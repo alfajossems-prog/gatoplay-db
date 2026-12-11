@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1318621.srt",
       "synopsis": "Tras cambiar la historia y evitar que la Reina de Corazones se vuelva malvada, además de salvar a Cenicienta, todo parece perfecto para Red y Chloe. Pero alterar el pasado tiene consecuencias inesperadas. Cuando Maddox Sombrerero, un antiguo amigo de Red, surge como un nuevo villano y captura a la Reina, Red y Chloe deben volver por la madriguera del conejo. Allí, se unen a Pink, la hermana de Red; Luis, el hijo de Luisa Madrigal, y un equipo de villanos liderado por Max, el hijo de Maddox, para salvar a la Reina y a todo el País de las Maravillas.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T23:09:30.000Z",
+      "updatedAt": "2026-12-11T23:12:11.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -41,6 +41,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/j6djtggioonr"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/fcVYW7bQ"
         }
       ]
     },
