@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_18079",
+      "type": "movie",
+      "title": "Nueve reinas",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.8",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Suspense",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/v8l85vxFe9J1uEvK9qyIMBlYJNv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/e4tZvefBtA6P1T0vAPfeXG4Bj3r.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_18079.srt",
+      "synopsis": "Buenos Aires. Juan y Marcos son dos estafadores de poca monta, uno joven y un veterano en el arte del timpo, que casualmente se ven envueltos en un asunto que les puede hacer millonarios: tienen menos de un día para hacer una estafa que no puede fallar.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T18:01:47.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/QgxvryBXlyt0XB9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_322",
       "type": "movie",
       "title": "Río Místico",
