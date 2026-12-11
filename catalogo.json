@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1429520",
+      "type": "movie",
+      "title": "Otro amor fuera de tiempo",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wBkpsqsVO9PGsmS5iTwNw47WKIp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tYT4DdVw1utDPE4QIsBHxlKHai8.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1429520.srt",
+      "synopsis": "El mariscal de campo estrella Drayton y el bailarín Dallas enfrentan desafíos en su relación en medio de su recuperación de un revés y dudas sobre su futuro. Su vínculo se tensa conforme lidian con la distancia y los cambios personales.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T10:15:44.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/lAKy72V16ps7GlP"
+        }
+      ]
+    },
+    {
       "id": "tmdb_82",
       "type": "movie",
       "title": "Miami Vice",
