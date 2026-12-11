@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_975",
+      "type": "movie",
+      "title": "La Patrulla Infernal",
+      "year": "1957",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.3",
+      "featured": false,
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/io2Jvff3mZKryN0wDgfU4pMipsf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nbMY2UcNnaAr3jrrowzN0NaxQyr.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_975.srt",
+      "synopsis": "Primera Guerra Mundial (1914-1918). En 1916, en Francia, el general Boulard ordena la conquista de una inexpugnable posición alemana y encarga esa misión al ambicioso general Mireau. El encargado de dirigir el ataque será el coronel Dax. La toma de la colina resulta un infierno, y el regimiento emprende la retirada hacia las trincheras. El alto mando militar, irritado por la derrota, decide imponer al regimiento un terrible castigo que sirva de ejemplo a los demás soldados.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T22:33:39.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/APJdqa3bDOcX0D9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_448776",
       "type": "movie",
       "title": "Una oración antes del amanecer",
