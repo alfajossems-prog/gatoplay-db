@@ -68,7 +68,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_85350.srt",
       "synopsis": "Desde los 6 hasta los 18 años, muestra un íntimo viajé en la vida de Mason. Pero a medida que crece con el tiempo, se produce todo tipo de cambios.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T07:30:55.000Z",
+      "updatedAt": "2026-12-11T07:42:13.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -88,6 +88,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/z3gXwHzp"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239525"
         }
       ]
     },
