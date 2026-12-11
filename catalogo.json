@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_82.srt",
       "synopsis": "Adaptación al cine de la conocida serie de TV de los años ochenta. Sonny Crockett (Colin Farrell) y Ricardo Tubbs (Jamie Foxx) son una pareja de agentes de la Brigada Antivicio del Departamento de Policía de Miami. En medio de una operación menor, ambos se enteran de que un soplo en las altas esferas ha causado la muerte de dos agentes federales y la masacre de una familia por un asunto de drogas. Autorizada por el teniente Castillo (Barry Shabaka Henley), la DEA encarga a Sonny y Ricardo que trabajen para los narcotraficantes hispanoamericanos, que exportan grandes cargamentos a los Estados Unidos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T07:59:08.000Z",
+      "updatedAt": "2026-12-11T08:03:10.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/c1w0cn2ukbwx"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/VBR52Nnt"
         }
       ]
     },
