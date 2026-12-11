@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_12100",
+      "type": "movie",
+      "title": "Codigos de Guerra",
+      "year": "2002",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Bélica",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nDVe8IpViR0bdFrraEN2IZnBanN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uncshHisPRoNUXnfbVETnL0ym8N.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_12100.srt",
+      "synopsis": "Dos marines estadounidenses en la Segunda Guerra Mundial están asignados a proteger a los marines navajos, que utilizan su lengua materna como código de radio inquebrantable.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T06:15:31.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Pk0rg97aW3uAex"
+        }
+      ]
+    },
+    {
       "id": "tmdb_13051",
       "type": "movie",
       "title": "Max Payne",
