@@ -110,7 +110,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_579974.srt",
       "synopsis": "India, años 20 del siglo XX. Tras el secuestro de una niña perteneciente a una tribu marginada, Bheem viajará a Delhi para su rescate. En su travesía se cruzará con Rama Raju, un oficial del Raj que tiene por misión perseguirlo para meterlo a la cárcel.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T14:46:31.000Z",
+      "updatedAt": "2026-12-11T15:11:04.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -130,6 +130,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/7e4VPEMs"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239538"
         }
       ]
     },
