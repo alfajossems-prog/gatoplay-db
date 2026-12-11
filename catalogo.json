@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1311031",
+      "type": "movie",
+      "title": "Demon Slayer: Kimetsu no Yaiba Castillo infinito",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.8",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Acción",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6N21gcFbhT4ocdTU4MGREAaM5Vz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1311031.srt",
+      "synopsis": "Tanjirō Kamado es un chico que se unió a una organización dedicada a cazar demonios después de que su hermana menor, Nezuko, fuera convertida. Mientras los miembros de la organización y los Pilares participaban en un programa de entrenamiento grupal, como preparación para la inminente batalla contra los demonios, Muzan Kibutsuji aparece en la Mansión Ubuyashiki. Con el jefe de la organización en peligro, Tanjirō y los Pilares corren hacia la mansión, pero son arrastrados a un espacio misterioso por obra de Kibutsuji. El lugar al que han caído Tanjirō y los cazadores es el bastión de los demonios: el Castillo Infinito. Así, el campo de batalla queda establecido para dar fin a la guerra entre humanos y demonios.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T19:18:48.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/XABXBdPx2rUDa8l"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1481343",
       "type": "movie",
       "title": "Nunca debimos entrar",
