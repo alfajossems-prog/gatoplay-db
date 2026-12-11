@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1263532.srt",
       "synopsis": "En un Río de Janeiro futuro, un joven líder de la resistencia debe entrar en una competencia mortal inspirada en el parkour para salvar la vida de su hermana.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T17:03:34.000Z",
+      "updatedAt": "2026-12-11T17:05:57.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/knvdbywzp9zf"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/qFZboVnF"
         }
       ]
     },
