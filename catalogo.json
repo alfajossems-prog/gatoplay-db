@@ -158,12 +158,12 @@
         "Misterio",
         "Suspense"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/gaW5bvDp1B8gQraGFNSJNSemKwo.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jPBfFTwmgco94oS9ikdt9tqHsxm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/8c2WPelCYb3ArKYAnBCJ5RVSnBe.jpg",
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1101383.srt",
       "synopsis": "Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T04:47:19.000Z",
+      "updatedAt": "2026-12-11T05:27:51.156Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -190,7 +190,8 @@
           "format": "MP4",
           "url": "https://vkvideo.ru/video-243806275_456239508"
         }
-      ]
+      ],
+      "logo": ""
     },
     {
       "id": "tmdb_82767",
