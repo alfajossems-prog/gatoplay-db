@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1361774.srt",
       "synopsis": "A Dusty “El Martillo” Boyd, un tenista profesional venido a menos, le vendría bien un triunfo. Por intentar salvar un club de campo en aprietos y conseguir el respeto de su padre, Dusty rompe un pacto sagrado y hace algo inconcebible: jugar pickleball.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T20:55:42.000Z",
+      "updatedAt": "2026-12-11T20:55:45.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/JWWvGyggZPUj8qD"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/fkpyt7agu9yg"
         }
       ]
     },
