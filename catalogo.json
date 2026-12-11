@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9945",
+      "type": "movie",
+      "title": "Vampiros",
+      "year": "1998",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Fantasía",
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oa67yugnWstYxJDHvGS0XTN0aSL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uzlGbsQkpK6C3ZiqRqKw9CwK0Do.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9945.srt",
+      "synopsis": "Jack Crow es el jefe de una banda de mercenarios cuyo objetivo es liquidar a todos los vampiros de la Tierra, de la cual se están haciendo dueños, y en especial de Jan Valek, un vampiro que lleva más de 660 años haciendo el mal allí donde está. La película nos situa en un desierto de Nuevo México, donde Crow y los suyos se disponen a acabar con un nido de vampiros donde se sospecha que se puede encontrar Valek. Acaban con todos ellos, pero Valek no está allí",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T10:28:11.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/pryJVRBAPZtrvGL"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1429520",
       "type": "movie",
       "title": "Otro amor fuera de tiempo",
