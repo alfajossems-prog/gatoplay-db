@@ -107,7 +107,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1623125.srt",
       "synopsis": "El experimentado naturalista David Attenborough narra la historia de un sorprendente grupo de gorilas, desde su primer encuentro en la década de los setenta hasta la actualidad.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T05:24:11.000Z",
+      "updatedAt": "2026-12-11T05:36:39.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -127,6 +127,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/ZHxjURpa"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239512"
         }
       ]
     },
