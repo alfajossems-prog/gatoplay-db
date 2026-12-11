@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_940139.srt",
       "synopsis": "Ambientada en una única habitación de Nueva Inglaterra, sigue a las numerosas parejas y familias a lo largo de generaciones, desde el pasado hasta el futuro.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T22:59:21.000Z",
+      "updatedAt": "2026-12-11T23:03:27.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/5k1medg30v8v"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/BodDMCKY"
         }
       ]
     },
