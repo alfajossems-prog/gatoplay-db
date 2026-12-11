@@ -27,7 +27,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952262762",
       "synopsis": "Jamie Taylor (Melissa George) parece tener una vida perfecta junto a su familia: vive con un marido encantador y un hijo adorable en una bonita casa de los suburbios. Pero un día tras un accidente de coche se despierta para descubrir que ha sido secuestrada por un captor con una máscara, que le dice que su marido es un asesino...",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T20:06:57.000Z",
+      "updatedAt": "2026-12-11T20:07:05.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/gar1rZPZOytq2Or"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/thlyyecbzxri"
         }
       ]
     },
