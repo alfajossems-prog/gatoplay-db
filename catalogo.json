@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_20055",
+      "type": "movie",
+      "title": "La traición",
+      "year": "2008",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.9",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sjwH0J5ORcbnMo2gJZKxAU2mkR9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3YUDie8xndNcH7n19wdpGV6MLIp.jpg",
+      "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952262762",
+      "synopsis": "Jamie Taylor (Melissa George) parece tener una vida perfecta junto a su familia: vive con un marido encantador y un hijo adorable en una bonita casa de los suburbios. Pero un día tras un accidente de coche se despierta para descubrir que ha sido secuestrada por un captor con una máscara, que le dice que su marido es un asesino...",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T20:06:57.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/gar1rZPZOytq2Or"
+        }
+      ]
+    },
+    {
       "id": "tmdb_15",
       "type": "movie",
       "title": "El Ciudadano Kane",
