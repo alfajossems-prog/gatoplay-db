@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1458215",
+      "type": "movie",
+      "title": "El ladrón caballero",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zXgZAvcnivBwrAY8BpQpAthMc8H.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1458215.srt",
+      "synopsis": "Un ladrón maestro retirado debe proteger a su impulsivo hermano del desastre cuando el robo de un yate valorado en 100 millones de dólares se convierte en una peligrosa red de engaños. Viejos enemigos reaparecen a medida que aumenta el riesgo, obligándolo a usar todas sus artimañas para sobrevivir.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T11:43:41.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/9oleyW1mzlIagzp"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1589248",
       "type": "movie",
       "title": "Mi mejor amigo, su novia y yo",
