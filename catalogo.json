@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1477963.srt",
       "synopsis": "En un pueblo de Nueva Zelanda en 2006, una chica de 14 años lucha por parecer mayor mientras lidia con sus sentimientos. La llegada de su hermana y su amiga Freya despierta en Sid una búsqueda de autoconocimiento en medio de fiestas y amistades.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T12:05:14.000Z",
+      "updatedAt": "2026-12-11T12:12:09.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -44,6 +44,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/Zk2WTNdm"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239535"
         }
       ]
     },
