@@ -61,7 +61,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_448776.srt",
       "synopsis": "Basada en la experiencia vivida por el joven británico Billy Moore, que sobrevivió a una dura experiencia en una cárcel en Tailandia convirtiéndose dentro en boxeador en la versión de artes marciales Muay Thai -boxeo tailandés-.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T22:28:02.000Z",
+      "updatedAt": "2026-12-11T22:36:46.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -81,6 +81,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/TxhhfbuJ"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239576"
         }
       ]
     },
