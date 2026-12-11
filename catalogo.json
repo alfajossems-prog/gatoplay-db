@@ -74,7 +74,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9314.srt",
       "synopsis": "Anhelando la libertad, el humilde burócrata del Ministerio de la Verdad, Winston Smith, reúne el coraje para escribir sus deseos tácitos en su pequeño diario secreto. Sirviendo silenciosamente al placer del sombrío y autocrático hiper-estado de Oceanía, Smith sabe que el líder supremo del Partido Socialista Inglés, el omnipotente Gran Hermano, observa cada uno de sus movimientos, condenando al pueblo ya aterrorizado a una vida de esclavitud. En esas terribles circunstancias, a medida que el asfixiante dominio del gobierno totalitario se aprieta cada vez más, Julia, otro miembro del partido igualmente sedicioso, se cruza con Winston y comienza una peligrosa aventura clandestina. Ahora no hay vuelta atrás y, tarde o temprano, la pareja ilícita tendrá que pagar por sus horribles crímenes contra el estado dictatorial. ¿Qué hace a un buen ciudadano?",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T15:01:45.000Z",
+      "updatedAt": "2026-12-11T15:25:24.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -94,6 +94,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/LPsZ9NKh"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239539"
         }
       ]
     },
