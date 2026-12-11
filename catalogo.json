@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_23210.srt",
       "synopsis": "Paul consigue introducirse hábilmente en el mundo de los marchantes de arte neoyorquinos Ouisa y Flan Kittredge, diciendo ser el hijo de Sidney Poitier. Pero, antes de que empiece a desentrañarse quién es Paul, éste aporta a sus anfitriones mucho más que una simple anécdota para contar en sus fiestas: desencadena una serie de acontecimientos que alterará el curso de sus vidas para siempre.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T05:32:10.000Z",
+      "updatedAt": "2026-12-11T05:33:54.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/utc3irhwfmjh"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/1orr8pBd"
         }
       ]
     },
