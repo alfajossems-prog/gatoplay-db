@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4824.srt",
       "synopsis": "A un asesino sin escrúpulos, conocido por el pseudónimo de \"Chacal\", lo contrata un jefe de la mafia rusa para que elimine a un alto mandatario del gobierno de los Estados Unidos como represalia por la muerte de su hermano. El director del FBI se enfrenta al reto más grande de su carrera: con la ayuda de Valentina Koslova, una agente de la inteligencia rusa, tendrá que localizar al \"Chacal\" y echar por tierra sus planes. Pero, para ello, necesita la colaboración de alguien que piense como él: Declan, un antiguo activista del IRA.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T12:52:43.000Z",
+      "updatedAt": "2026-12-11T12:54:51.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/tshup6g1wajy"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/DJYq3Ywf"
         }
       ]
     },
