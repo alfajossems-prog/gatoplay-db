@@ -68,7 +68,7 @@
       "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952007447",
       "synopsis": "En 1882, en Nuevo México, el sheriff Virgil Cole y su socio Everett Hitch reciben el encargo de pacificar Appaloosa, una ciudad sin ley que vive de las minas y que está dominada por Randall Bragg, un despiadado y poderoso ranchero. Pero la llegada de Allison French, una atractiva viuda, amenaza con destruir la larga amistad entre Virgil y Everett.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T22:02:19.000Z",
+      "updatedAt": "2026-12-11T22:13:22.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -88,6 +88,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/4zsKZ133"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239574"
         }
       ]
     },
