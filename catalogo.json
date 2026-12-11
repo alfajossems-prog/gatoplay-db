@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1487861",
+      "type": "movie",
+      "title": "Elize: Sombras de una Mujer",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Crimen",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/a3y0aWIJdJEw7pme6Y9W0aReIN9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/z8mTDyKdAWjKsD0vwa7e9LTSY1j.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1487861.srt",
+      "synopsis": "En esta versión de un caso real, una exescort descubre la infidelidad de su esposo rico y lucha por sobrellevarlo mientras la traición envenena su matrimonio.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T16:07:13.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/k3b9eXP7BjiO74O"
+        }
+      ]
+    },
+    {
       "id": "tmdb_80585",
       "type": "movie",
       "title": "La Era del Rock",
