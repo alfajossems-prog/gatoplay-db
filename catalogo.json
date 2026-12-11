@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1396749.srt",
       "synopsis": "Veinte años después del escándalo que separó a un popular trío de K‑pop, sus integrantes se reúnen para un concierto…, pero primero deben superar una serie de obstáculos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T18:53:15.000Z",
+      "updatedAt": "2026-12-11T18:55:22.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/tmd1zmdujvtc"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/FVjh2qsn"
         }
       ]
     },
