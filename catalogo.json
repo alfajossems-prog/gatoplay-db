@@ -28,7 +28,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1401778.srt",
       "synopsis": "Un matrimonio se embarca en una aventura en globo aerostático, pero circunstancias imprevistas provocan situaciones de riesgo vital que ponen a prueba su amor y resistencia mientras luchan por sobrevivir.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T05:45:45.000Z",
+      "updatedAt": "2026-12-11T05:48:34.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -42,6 +42,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/bebexmh0cqa1"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/xD9K3Kqg"
         }
       ]
     },
