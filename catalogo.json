@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_10843",
+      "type": "movie",
+      "title": "Después de Hora",
+      "year": "1985",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Suspense",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xF98wR8hvZsvNqDu8CZeWlsIHM9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tV2KZZR5JaqTSXiNKowGqQMQtex.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10843.srt",
+      "synopsis": "Al finalizar su jornada laboral, un solitario empleado de una compañía de informática (Griffin Dunne) se ve envuelto en una serie de extrañas circunstancias que le llevan a uno de los peores barrios de Nueva York. Allí, vivirá una interminable y alocada noche…",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T22:08:31.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/0A3QvA7YlZhbl8G"
+        }
+      ]
+    },
+    {
       "id": "tmdb_12690",
       "type": "movie",
       "title": "Entre la vida y la muerte",
