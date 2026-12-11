@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1212763",
+      "type": "movie",
+      "title": "Evil Dead: En llamas",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/p6Fe34oDVmyE4LYp6sRQr8lZ45N.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1212763.srt",
+      "synopsis": "Tras la muerte de su esposo, una mujer busca consuelo en sus suegros. A medida que uno a uno se transforman en muertos vivientes, descubre que los votos que hizo en vida perduran incluso en la muerte.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T18:22:54.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/bQKzeWOkbMfRPY"
+        }
+      ]
+    },
+    {
       "id": "tmdb_2133",
       "type": "movie",
       "title": "Una Tormenta Perfecta",
