@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_574.srt",
       "synopsis": "Una familia americana, compuesta por el doctor Ben MacKenna, su mujer y su hijo Hank, está pasando unas vacaciones en Marruecos. Tras la muerte de un espía en brazos de Ben, mientras visitaban el mercado de Marrakech, el matrimonio descubre que su hijo ha sido secuestrado. Sin saber en quién confiar, los MacKenna se ven envueltos en una angustiosa pesadilla que tiene que ver con una operación de espionaje internacional.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T00:49:50.000Z",
+      "updatedAt": "2026-12-11T00:49:54.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/12mXVWYQl8TeeXg"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/krpvssdwbzbu"
         }
       ]
     },
