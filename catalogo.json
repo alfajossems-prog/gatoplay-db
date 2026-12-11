@@ -70,7 +70,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_505379.srt",
       "synopsis": "Una joven contrae matrimonio con un aristócrata y se traslada a vivir a su mansión, de nombre Manderley, situada en Cornualles. Sin embargo, ahí continúa presente la sombra de Rebeca, la anterior mujer del millonario, fallecida en extrañas circunstancias.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T00:41:58.000Z",
+      "updatedAt": "2026-12-11T00:53:55.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -90,6 +90,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/XNEziYmX"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239502"
         }
       ]
     },
