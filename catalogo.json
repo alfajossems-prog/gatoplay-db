@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_579974",
+      "type": "movie",
+      "title": "RRR",
+      "year": "2022",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Historia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ljHw5eIMnki3HekwkKwCCHsRSbH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_579974.srt",
+      "synopsis": "India, años 20 del siglo XX. Tras el secuestro de una niña perteneciente a una tribu marginada, Bheem viajará a Delhi para su rescate. En su travesía se cruzará con Rama Raju, un oficial del Raj que tiene por misión perseguirlo para meterlo a la cárcel.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T14:43:56.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/aqgXkQ9rzxFxqr9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10897",
       "type": "movie",
       "title": "La Pandilla: Los Pequeños Traviesos",
