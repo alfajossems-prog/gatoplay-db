@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_845",
+      "type": "movie",
+      "title": "Pacto siniestro",
+      "year": "1951",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.7",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Suspense",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4o0mXvFkVBr7lzH5sOsHGKmsNI5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8Tnn2UOlecCKNLKG8ZK5Mu6bK94.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_845.srt",
+      "synopsis": "Inspirada en la novela homónima de Patricia Higsmith. Durante un viaje en tren, Guy, un joven campeón de tenis (Farley Granger), es abordado por Bruno (Walker), un joven que conoce su vida y milagros a través de la prensa y que, inesperadamente, le propone un doble asesinato, pero intercambiando las víctimas con el fin de garantizarse recíprocamente la impunidad. Así podrían resolver sus respectivos problemas: él suprimiría a la mujer de Guy (que no quiere concederle el divorcio) y, a cambio, Guy debería asesinar al padre de Bruno para que éste pudiera heredar una gran fortuna y vivir a su aire.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T05:07:44.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/xXygjWeOXvUkdd3"
+        }
+      ]
+    },
+    {
       "id": "tmdb_13682",
       "type": "movie",
       "title": "Winnie Pooh y el pequeño efelante",
