@@ -68,7 +68,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_967.srt",
       "synopsis": "Espartaco era un esclavo tracio que fue vendido como gladiador a Léntulo Batiato. En Italia promovió y dirigió la rebelión de los esclavos (73-71 a.C.) contra la República romana. A medida que recorrían el país, innumerables esclavos se iban sumando a la rebelión. Espartaco intentará llegar con su ejército al sur de Italia para poner rumbo a sus hogares.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T19:26:09.000Z",
+      "updatedAt": "2026-12-11T19:34:23.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -88,6 +88,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/dehFFusX"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239562"
         }
       ]
     },
