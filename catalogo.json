@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_967",
+      "type": "movie",
+      "title": "Espartaco",
+      "year": "1960",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Historia",
+        "Drama",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/azXoEA108BvWjeKxIW9tfYlxY2I.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9caD0fGCrp96JTFFeGyI0CGNj7.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_967.srt",
+      "synopsis": "Espartaco era un esclavo tracio que fue vendido como gladiador a Léntulo Batiato. En Italia promovió y dirigió la rebelión de los esclavos (73-71 a.C.) contra la República romana. A medida que recorrían el país, innumerables esclavos se iban sumando a la rebelión. Espartaco intentará llegar con su ejército al sur de Italia para poner rumbo a sus hogares.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T19:24:14.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/03KJKRbRGmh6V6"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1311031",
       "type": "movie",
       "title": "Demon Slayer: Kimetsu no Yaiba Castillo infinito",
