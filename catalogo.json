@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_259695",
+      "type": "movie",
+      "title": "Vivir de noche",
+      "year": "2016",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.3",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Historia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zHTsieY4btfQ3vty2hxxsOWTvqL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8OCo2aJRWcdnzKkzqplP1V0sgYU.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259695.srt",
+      "synopsis": "Un juego de la historia en la Era de la Prohibición y centrado alrededor de un grupo de individuos y sus tratos en el mundo de crimen organizado.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T20:59:38.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/pVPOa1Bj92HXgM"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1361774",
       "type": "movie",
       "title": "The Dink: Pasión por el pickleball",
