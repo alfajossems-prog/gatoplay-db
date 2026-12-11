@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9268",
+      "type": "movie",
+      "title": "El Protector",
+      "year": "1996",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Misterio",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aU6TLs2Fdkg0putTw5tOzXuuxAC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8n6ZCFJWwK7UiX7NYuIEvHLRPYG.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9268.srt",
+      "synopsis": "John Kruger, Eraser, es un destacado oficial del Programa Federal de Protección de Testigos. Ahora se enfrenta a un gran reto profesional: suministrar una nueva identidad a Lee Cullen. Esta joven ha descubierto una conspiración en la que están implicados importantes personajes de la política y la industria armamentística, por lo que su supervivencia está en manos de Eraser.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T00:58:30.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/x24jZAoAa1HkOBW"
+        }
+      ]
+    },
+    {
       "id": "tmdb_574",
       "type": "movie",
       "title": "El Hombre Que Sabía Demasiado",
