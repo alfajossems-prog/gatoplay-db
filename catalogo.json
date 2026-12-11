@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_15.srt",
       "synopsis": "Un periodista se obsesiona con el hecho de comprender el significado de la última palabra que Charles Foster Kane dijo antes de morir: Rosebud. Para descubrir el misterio investiga a varias personas del pasado del magnate.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T19:54:29.000Z",
+      "updatedAt": "2026-12-11T19:56:56.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/kzzpukkh5n4a"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/957R4NL1"
         }
       ]
     },
