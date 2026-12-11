@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_8390",
+      "type": "movie",
+      "title": "Definitivamente, tal vez",
+      "year": "2008",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rQw6G2yfLzqG3u3J8HNd3LsGakR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/myH9ZNzJqJJVldyZJIeGDoqPFfO.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_8390.srt",
+      "synopsis": "Will es un padre de treinta y tantos años, residente en Manhattan, a punto de divorciarse. Maya, su hija de diez años, empieza a preguntarle sobre su vida antes de casarse. Maya quiere saberlo todo, cómo se conocieron sus padres y cómo se enamoraron. La historia de Will empieza en 1992, cuando todavía era un joven e ingenuo aspirante a político que se mudó de Wisconsin a Nueva York para trabajar en la campaña presidencial. Para satisfacer la curiosidad de Maya, Will rememora el pasado de un joven idealista que aprende los tejemanejes de la política en una gran urbe, y le cuenta que conoció a tres mujeres muy diferentes.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T16:49:13.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/rKw9MPvXbaCe62"
+        }
+      ]
+    },
+    {
       "id": "tmdb_9433",
       "type": "movie",
       "title": "Al filo del peligro",
