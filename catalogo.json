@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "id": "tmdb_1401778",
+      "type": "movie",
+      "title": "Turbulencia: Pánico en el aire",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Suspense",
+        "Acción",
+        "Aventura",
+        "Drama",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pGLC5iMPqkZwiOGi88iPQZD3cif.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vOV4Qy3g791OTzEndiSGoJwuI2M.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1401778.srt",
+      "synopsis": "Un matrimonio se embarca en una aventura en globo aerostático, pero circunstancias imprevistas provocan situaciones de riesgo vital que ponen a prueba su amor y resistencia mientras luchan por sobrevivir.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T05:45:42.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/pLRKDG10ejFrO3l"
+        }
+      ]
+    },
+    {
       "id": "tmdb_563710",
       "type": "movie",
       "title": "La Navidad de Ángela",
