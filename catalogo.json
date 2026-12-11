@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_10366",
+      "type": "movie",
+      "title": "Soldado Universal 2: El regreso",
+      "year": "1999",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.9",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/m9snWHsV6Sb6NZAUQJCOunxKGQX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7mTsm6R2LAOxOsQ1BooJ27WwzAl.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10366.srt",
+      "synopsis": "Luc Deveraux, el \"soldado universal\", está a punto de entrar en acción de nuevo. Cuando Seth, el ultra guerrero controlado por ordenador, decide vengarse y destrozar a sus creadores, el único que lo puede detener es Luc. El infierno comienza cuando Luc se enfrenta a Seth y a un terrible ejército de soldados perfectos en un combate que opone a los hombres contra las máquinas y al bien contra el mal.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T21:12:42.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/6aWdKrmJYkI9XM4"
+        }
+      ]
+    },
+    {
       "id": "tmdb_259695",
       "type": "movie",
       "title": "Vivir de noche",
