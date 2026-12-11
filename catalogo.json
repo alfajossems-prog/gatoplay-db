@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_12100.srt",
       "synopsis": "Dos marines estadounidenses en la Segunda Guerra Mundial están asignados a proteger a los marines navajos, que utilizan su lengua materna como código de radio inquebrantable.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T06:15:37.000Z",
+      "updatedAt": "2026-12-11T06:19:10.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/6ch1celt4gr3"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/SLnngn7G"
         }
       ]
     },
