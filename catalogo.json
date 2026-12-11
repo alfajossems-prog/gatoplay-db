@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_7520.srt",
       "synopsis": "Brian Flanagan (Tom Cruise), un joven ambicioso recién licenciado del ejército, trabaja como camarero en un local de copas de Nueva York para costearse los estudios. Gracias a los consejos de su jefe Douglas Coughlin (Brian Brown), se convierte en la atracción del local. Pero él aspira a abrir su propio local con el nombre de \"Coktails y Sueños\". Para conseguir el dinero necesario se va a Jamaica a trabajar de camarero. Allí conoce a Jordan Mooney (Elisabeth Shue), una ingenua joven que está de vacaciones en la isla.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T19:34:15.000Z",
+      "updatedAt": "2026-12-11T19:44:11.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -46,6 +46,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/cJULXKKy"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239563"
         }
       ]
     },
