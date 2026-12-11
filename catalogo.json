@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_82767",
+      "type": "movie",
+      "title": "¡A Volar, Joven!",
+      "year": "1947",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rRHhKdTAV0gvkJfW56mPuhl590R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6CKWl8o7aUcNW46Pivcv3oc6fMV.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_82767.srt",
+      "synopsis": "Cantinflas es un privado, que no sabe nada acerca de la disciplina o seguir las reglas. Sólo quiere pensar en su novia, la sirvienta en una hacienda opulenta. El propietario tiene una hija fea y tímida, que está enamorada de Cantinflas. Los problemas llegan cuando la familia organiza una boda entre la niña fea y Cantinflas, quien para evitar el compromiso se hace detener. Durante el castigo, Cantinflas aprenderá a volar con un instructor tonto y no muy entrenado.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T04:29:24.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/PLg3P9pBVGtGQM"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1641629",
       "type": "movie",
       "title": "Tú+Yo - Los dos contra todos",
