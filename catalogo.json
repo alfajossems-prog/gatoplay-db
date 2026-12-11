@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_10687",
+      "type": "movie",
+      "title": "Tigerland",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Bélica"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/tZ5XU1OUXQohVjvov35VkmHBck3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rn2EB8kitYpAhCrZR2rXePyZJ7j.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10687.srt",
+      "synopsis": "Un grupo de reclutas pasa por el Entrenamiento Avanzado de Infantería en Fort Polk, la infame Tigerland de Louisiana, la última parada antes de Vietnam para decenas de miles de jóvenes en 1971.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T06:36:46.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/WbpkbjPO8pfbay2"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1433367",
       "type": "movie",
       "title": "Solo por una noche",
