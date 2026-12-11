@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1504358",
+      "type": "movie",
+      "title": "No se desea buena suerte",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Música",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/eSHrRxvVxXH0JYdj2NdBD78FC6B.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yzdMGn8IRHSGuV8AIzw19wkRU2W.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1504358.srt",
+      "synopsis": "Sophie Birenbaum está lista para ser el centro de atención como la protagonista del musical escolar, hasta que debe enfrentar más drama en casa que en el escenario.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T15:07:26.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/7zdQJPdd3QtMVP"
+        }
+      ]
+    },
+    {
       "id": "tmdb_9314",
       "type": "movie",
       "title": "1984",
