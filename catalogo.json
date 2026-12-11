@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9433.srt",
       "synopsis": "Un multimillonario intelectual y otros dos hombres luchan por unirse y sobrevivir después de quedar varados en el desierto de Alaska con un oso Kodiak hambriento que los persigue.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T16:37:24.000Z",
+      "updatedAt": "2026-12-11T16:37:29.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/jAGeZGMWMRTGdr"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/nkd9kgyszclh"
         }
       ]
     },
