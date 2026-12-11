@@ -158,11 +158,11 @@
         "Suspense"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zXgZAvcnivBwrAY8BpQpAthMc8H.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/57CkD4PQ0qwvKAKP3yS5V0eP9Xl.jpg",
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1458215.srt",
       "synopsis": "Un ladrón maestro retirado debe proteger a su impulsivo hermano del desastre cuando el robo de un yate valorado en 100 millones de dólares se convierte en una peligrosa red de engaños. Viejos enemigos reaparecen a medida que aumenta el riesgo, obligándolo a usar todas sus artimañas para sobrevivir.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T12:25:58.000Z",
+      "updatedAt": "2026-12-11T14:32:12.802Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -189,7 +189,8 @@
           "format": "MP4",
           "url": "https://vkvideo.ru/video-243806275_456239534"
         }
-      ]
+      ],
+      "logo": ""
     },
     {
       "id": "tmdb_1589248",
