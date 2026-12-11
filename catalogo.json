@@ -66,7 +66,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_2649.srt",
       "synopsis": "El multimillonario Nicholas Van Orton (Michael Douglas) tiene todo lo que un hombre puede desear. Pero Conrad (Sean Penn), su díscolo hermano, aún es capaz de encontrar un regalo de cumpleaños que pueda sorprenderle: su ingreso en un club de ocio capaz de diseñar a su medida aventuras y pasatiempos exclusivos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T22:42:40.000Z",
+      "updatedAt": "2026-12-11T23:04:44.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -86,6 +86,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/eoHnwsao"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239578"
         }
       ]
     },
