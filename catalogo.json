@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_940139",
+      "type": "movie",
+      "title": "Aquí",
+      "year": "2024",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/65zTu9QL4v1iTnz1KX4laWNZah2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zrms2WPltCxTPoiNFNPtTih6NMf.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_940139.srt",
+      "synopsis": "Ambientada en una única habitación de Nueva Inglaterra, sigue a las numerosas parejas y familias a lo largo de generaciones, desde el pasado hasta el futuro.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T22:59:16.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/0rgbjaXdBlib1pd"
+        }
+      ]
+    },
+    {
       "id": "tmdb_2649",
       "type": "movie",
       "title": "El juego",
