@@ -7,7 +7,13 @@
     "is_premium": true,
     "expires_at": 1799544428885,
     "created_at": 1796952147021,
-    "devices": []
+    "devices": [
+      {
+        "device_id": "a969b0a096404a72",
+        "device_name": "Infinix X6873",
+        "last_seen": 1796953239766
+      }
+    ]
   },
   {
     "email": "josseanm@gmail.com",
