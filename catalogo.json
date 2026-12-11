@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_2649",
+      "type": "movie",
+      "title": "El juego",
+      "year": "1997",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Misterio"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/us1lgJerKgrDqfGyMMwM9m9UIMj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k7GM13qRYSour3lk90Dq1EwdpoW.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_2649.srt",
+      "synopsis": "El multimillonario Nicholas Van Orton (Michael Douglas) tiene todo lo que un hombre puede desear. Pero Conrad (Sean Penn), su díscolo hermano, aún es capaz de encontrar un regalo de cumpleaños que pueda sorprenderle: su ingreso en un club de ocio capaz de diseñar a su medida aventuras y pasatiempos exclusivos.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T22:40:18.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/RAWzPkrQr0td12k"
+        }
+      ]
+    },
+    {
       "id": "tmdb_975",
       "type": "movie",
       "title": "La Patrulla Infernal",
