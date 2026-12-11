@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_261023",
+      "type": "movie",
+      "title": "Pacto criminal",
+      "year": "2015",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Historia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3EcVMUbFxkQO9RrT9PBYSQ1uuiV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mK4J2Qk4S4UQGOeMqsgei9DyPwW.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_261023.srt",
+      "synopsis": "Boston, años 70. El agente del FBI John Connolly convence a Whitey Bulger, un mafioso irlandés que acaba de salir de la cárcel, para que colabore con el FBI con el fin de eliminar a un enemigo común: la mafia italiana. Esta nefasta alianza provoca una espiral de violencia que permite a Whitey eludir el control de la ley, consolidar su poder y convertirse en uno de los más implacables y poderosos gangsters de la historia de Boston.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T07:04:38.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/AqZqVmReoqiXpOa"
+        }
+      ]
+    },
+    {
       "id": "tmdb_41308",
       "type": "movie",
       "title": "El padrecito",
