@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_23210",
+      "type": "movie",
+      "title": "Seis Grados De Separación",
+      "year": "1993",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Misterio",
+        "Drama",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/q4pTy0Dpkxb8ZgeBNvSqERp87nA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/e9L5dpi41k3YkbavwgOGXnQGCe1.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_23210.srt",
+      "synopsis": "Paul consigue introducirse hábilmente en el mundo de los marchantes de arte neoyorquinos Ouisa y Flan Kittredge, diciendo ser el hijo de Sidney Poitier. Pero, antes de que empiece a desentrañarse quién es Paul, éste aporta a sus anfitriones mucho más que una simple anécdota para contar en sus fiestas: desencadena una serie de acontecimientos que alterará el curso de sus vidas para siempre.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T05:32:07.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/G94vDozljvSVDO"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1050981",
       "type": "movie",
       "title": "Ser Heumann",
