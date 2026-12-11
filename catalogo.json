@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1481343",
+      "type": "movie",
+      "title": "Nunca debimos entrar",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/f4UDphdrM9qwvI6VPKoqTeJd9Yz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pLyaH6k69OJHnONSmN3R7Peh6HE.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1481343.srt",
+      "synopsis": "Cinco amigos exploran el sistema de cuevas tailandés de la Boca del diablo para tener una última aventura antes de comenzar su vida en el mundo adulto. Sin embargo, pronto descubren que algo los acecha bajo el agua... rápido, silencioso y mortal. En la sofocante oscuridad, la confianza se erosiona, el pánico se extiende y cada giro se transforma en una lucha por la supervivencia.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-11T19:10:56.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2qXQpjP2yzFZ7q4"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1396749",
       "type": "movie",
       "title": "Un comeback salvaje",
