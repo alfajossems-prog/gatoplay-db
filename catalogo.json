@@ -156,7 +156,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1212763.srt",
       "synopsis": "Tras la muerte de su esposo, una mujer busca consuelo en sus suegros. A medida que uno a uno se transforman en muertos vivientes, descubre que los votos que hizo en vida perduran incluso en la muerte.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T18:24:52.000Z",
+      "updatedAt": "2026-12-11T18:56:37.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -176,6 +176,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/5zg8X8xu"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239556"
         }
       ]
     },
