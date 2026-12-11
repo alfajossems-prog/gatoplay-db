@@ -28,7 +28,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_382517.srt",
       "synopsis": "Cuando por una confusión de identidad tanto humanos como animales creen que hay un hombre lobo suelto en el Bosque Timberline, el ex cazador Shaw aprovecha la oportunidad para reabrir la temporada de caza. Shaw anda suelto y todos los animales corren peligro, así que Boog, Elliot y Mr. Weenie tendrán que enfrentarse a sus miedos, perseguir al esquivo hombre lobo y cerrar la temporada de caza permanentemente, antes de que Shaw pueda hacerles daño.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-11T07:35:52.000Z",
+      "updatedAt": "2026-12-11T07:35:56.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -36,6 +36,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/ZPV831Ym7btqpKA"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/rhbno8w4c4vj"
         }
       ]
     },
