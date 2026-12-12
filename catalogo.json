@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_14317",
+      "type": "movie",
+      "title": "Los Thornberrys: la película",
+      "year": "2002",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Aventura",
+        "Animación"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/28KmgwVpcmSy51AfeuFcUFbnPE2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xAsjesWKuxkMub8w8GRoMjZYRZm.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_14317.srt",
+      "synopsis": "Eliza y Debbie son dos hermanas que no siempre se llevan bien. Pero su relación se pone a prueba cuando la vida de Debbie corre peligro y Eliza podría tener que renunciar a su poder de hablar con los animales.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T07:52:47.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/mlmZO0ZDVGTGWr"
+        }
+      ]
+    },
+    {
       "id": "tmdb_314",
       "type": "movie",
       "title": "Gatúbela",
