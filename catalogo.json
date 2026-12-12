@@ -67,7 +67,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1397201.srt",
       "synopsis": "Asirpa descubre que su padre podría ser el responsable de robar el oro ainu. Para descubrir la verdad, ella y Sugimoto se dirigen a la prisión de Abashiri para interrogar a Noppera-Bo, desencadenando una sangrienta batalla a tres bandas por el tesoro con el ejército y otros fugitivos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T00:24:54.000Z",
+      "updatedAt": "2026-12-12T00:55:38.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -87,6 +87,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/GuWsf4KP"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239585"
         }
       ]
     },
