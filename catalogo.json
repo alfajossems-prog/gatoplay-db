@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1451344",
+      "type": "movie",
+      "title": "Maridos en acción",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.3",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Acción",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rdmXkKPjGw43u4wp3aod4aIPiH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/doasZ6ROBhD0xIRsvAFdTeZsKhp.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1451344.srt",
+      "synopsis": "Un detective se une al nuevo esposo de su ex para encontrar a quienes la secuestraron. ¿Este singular dúo podrá superar sus diferencias para lograr un rescate increíble?",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T10:32:47.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/8XjDwy7JyLFoxja"
+        }
+      ]
+    },
+    {
       "id": "tmdb_51170",
       "type": "movie",
       "title": "Open Season 3: Más salvajes que nunca",
