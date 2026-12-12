@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_404.srt",
       "synopsis": "Alvin Straight (Richard Farnsworth) es un achacoso anciano que vive en Iowa con una hija discapacitada (Sissy Spacek). Además de sufrir un enfisema y pérdida de visión, tiene graves problemas de cadera que casi le impiden permanecer de pie. Cuando recibe la noticia de que su hermano Lyle (Stanton), con el que está enemistado desde hace diez años, ha sufrido un infarto, a pesar de su precario estado de salud, decide ir a verlo a Wisconsin. Para ello tendrá que recorrer unos 500 kilometros, y lo hace en el único medio de transporte del que dispone: una máquina cortacésped.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T03:13:56.000Z",
+      "updatedAt": "2026-12-12T03:13:59.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/PWDp33oWBYF0pkP"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/cadttn3qudyh"
         }
       ]
     },
