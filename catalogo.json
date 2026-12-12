@@ -1,10 +1,10 @@
 {
   "site_config": {
-    "hero_mode": "premiere",
-    "hero_count": 10,
+    "hero_mode": "recent",
+    "hero_count": 5,
     "site_name": "GATO<b>PLAY</b>",
     "accent_color": "#00A8E1",
-    "hero_year": "2026"
+    "hero_year": "current"
   },
   "items": [
     {
