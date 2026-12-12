@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_22787.srt",
       "synopsis": "En una base científica de la Antártida, en el lugar más aislado e inhóspito del planeta, la agente Carrie Stetko, única representante de la ley en el lugar, se ocupa de la seguridad. Durante los últimos 2 años su labor ha estado marcada por el tedio pero justo ahora, cuando está a punto de volver por fin a su hogar, un piloto descubre un cadáver en medio de la nieve y todo indica que se trata de un asesinato. Con todo el personal a punto de evacuar la base ante la llegada de una gigantesca tormenta, el culpable está a apenas unas horas de escapar. El tiempo corre en contra de la agente Stetko.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T01:03:06.000Z",
+      "updatedAt": "2026-12-12T01:06:02.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -41,6 +41,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/hx2793qlpbmx"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/weCb4vq3"
         }
       ]
     },
