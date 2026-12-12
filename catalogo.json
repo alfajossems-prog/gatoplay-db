@@ -68,7 +68,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9457.srt",
       "synopsis": "En el Mar de China, un trasatlántico de lujo ha sido atacado por misteriosos monstruos marinos que han devorado a la mayor parte de la tripulación y los pasajeros. Unos mercenarios que abordan el barco para atracarlo tendrán que enfrentarse a las feroces criaturas junto a los pocos supervivientes que encuentran.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T11:11:08.000Z",
+      "updatedAt": "2026-12-12T11:40:40.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -88,6 +88,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/9Pe8pe61"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239638"
         }
       ]
     },
