@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_314.srt",
       "synopsis": "Patience Philips (Halle Berry) trabaja como diseñadora gráfica para una empresa de cosméticos, dirigida por el despótico George Hedare (Lambert Wilson) y su esposa, la supermodelo Laurel (Sharon Stone). Se entera por casualidad de un terrible secreto sobre un revolucionario producto de belleza que está a punto de ponerse a la venta y es eliminada por unos sicarios. Sin embargo, misteriosamente, vuelve a la vida con unas cualidades y una fuerza extraordinaria. Se convierte entonces en \"Gatúbela\" y prepara su venganza con la ayuda de la enigmática Ophelia Powers (Frances Conroy). Pero su doble vida complica su relación con el apuesto detective Tom Lone (Benjamin Bratt).",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T07:42:35.000Z",
+      "updatedAt": "2026-12-12T07:45:51.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/sfwsagbd4hcq"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/TBa1565y"
         }
       ]
     },
