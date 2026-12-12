@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1844",
+      "type": "movie",
+      "title": "La Emboscada",
+      "year": "1999",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Misterio"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/x2VZLl2Y8g5lotzIMP2StWdb4fq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rsV4f4dzHyJIZ3WGNykh7K2WMHZ.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1844.srt",
+      "synopsis": "Siguiendo la pista de una valiosa pieza de arte robada, la agente de seguros Gin Baker convence a su compañía para que le permitan llevar a cabo un golpe en colaboración con un prestigioso y veterano ladrón, Robert \"Mac\" MacDouglas. Pero Mac la someterá a una serie de duros entrenamientos y pruebas antes de confiar en ella.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T14:31:48.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/69jL6RDx3zSo4J"
+        }
+      ]
+    },
+    {
       "id": "tmdb_9792",
       "type": "movie",
       "title": "El despertar del diablo",
