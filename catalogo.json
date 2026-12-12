@@ -65,7 +65,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1817.srt",
       "synopsis": "En medio de la calle y a plena luz del día el joven Stu Shepard (Colin Farrell), un ambicioso publicista de Nueva York, se encuentra de repente atrapado en una cabina telefónica debido a las amenazas de un francotirador armado con un rifle con mira telescópica que le está apuntando: si cuelga el aparato, morirá.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T07:05:10.000Z",
+      "updatedAt": "2026-12-12T07:13:41.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -85,6 +85,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/Fgp6XtrM"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239614"
         }
       ]
     },
