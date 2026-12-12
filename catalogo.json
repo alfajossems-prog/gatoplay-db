@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_178.srt",
       "synopsis": "En Boston se produce una explosión tan terrorífica que conmociona tanto a la población como a los agentes más curtidos de la brigada antiexplosivos de la ciudad. Todas las pistas apuntan al terrorista más temible y más hábil al que se han enfrentado nunca. Jimmy Dove, un veterano policía de la brigada de artificieros, trabaja como profesor de los jóvenes que se incorporan al departamento. Cuando unos días después de dejar el puesto, su sustituto es víctima de una bomba, Dove empieza a investigar lo sucedido.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T06:52:11.000Z",
+      "updatedAt": "2026-12-12T06:54:15.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/vpgnm63wxhh9"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/ex1LgPdS"
         }
       ]
     },
