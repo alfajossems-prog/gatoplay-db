@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_138",
+      "type": "movie",
+      "title": "Drácula",
+      "year": "1931",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Terror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kFIp8X8JTPEJ1O8L5sOn6fzFqS6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cemjdP7HrUyJAry85vRT19Hidbi.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_138.srt",
+      "synopsis": "Ésta es una de las primeras versiones sobre el mítico vampiro. Fue realizada por la Universal, productora especializada en el cine de terror. El conde Drácula abandona los Cárpatos y se traslada a Occidente, llevándose como sirviente a un contable. Una vez instalado, se enamora de una joven que ya está prometida. Empieza a a visitarla por las noches y va bebiendo su sangre poco a poco para convertirla así en su esposa. Pero el malestar que sufre la joven alerta a su familia, que busca la ayuda del doctor Van Helsing.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T12:06:31.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/4WoyxgWbJOtK61A"
+        }
+      ]
+    },
+    {
       "id": "tmdb_9482",
       "type": "movie",
       "title": "El Juez",
