@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_314",
+      "type": "movie",
+      "title": "Gatúbela",
+      "year": "2004",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "4.6",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Fantasía",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/l40ot7UBtLOmse1qn4NI97w3ve3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cxAr9Su5gYfx16vxtS2Zi6qc5DZ.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_314.srt",
+      "synopsis": "Patience Philips (Halle Berry) trabaja como diseñadora gráfica para una empresa de cosméticos, dirigida por el despótico George Hedare (Lambert Wilson) y su esposa, la supermodelo Laurel (Sharon Stone). Se entera por casualidad de un terrible secreto sobre un revolucionario producto de belleza que está a punto de ponerse a la venta y es eliminada por unos sicarios. Sin embargo, misteriosamente, vuelve a la vida con unas cualidades y una fuerza extraordinaria. Se convierte entonces en \"Gatúbela\" y prepara su venganza con la ayuda de la enigmática Ophelia Powers (Frances Conroy). Pero su doble vida complica su relación con el apuesto detective Tom Lone (Benjamin Bratt).",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T07:42:32.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jZBPPa9W6Mhzpdj"
+        }
+      ]
+    },
+    {
       "id": "tmdb_133790",
       "type": "movie",
       "title": "Borrar Historial",
