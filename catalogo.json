@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_283587",
+      "type": "movie",
+      "title": "Bestias sin Patria",
+      "year": "2015",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Bélica"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/1D4vcJmJc58WXarpRtwgd2do9Rg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vDfbeUK3OhoeyQRlUODwfSy6tyE.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_283587.srt",
+      "synopsis": "En plena guerra civil de un país africano, el pequeño Agu (Abraham Attah), separado de su madre, pierde al resto de si familia y se convierte en un niño soldado, manipulado por un temible señor de la guerra, el Comandante (Idris Elba), que le enseñará a matar y le instruirá en los caminos de la guerra.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T04:39:26.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/3DOklMmeVdhaxv"
+        }
+      ]
+    },
+    {
       "id": "tmdb_6964",
       "type": "movie",
       "title": "Alguien tiene que ceder",
