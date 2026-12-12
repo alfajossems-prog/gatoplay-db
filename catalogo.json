@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_146233",
+      "type": "movie",
+      "title": "Intriga",
+      "year": "2013",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sxNRj5VftRw0Vu5nhoJuAkDEpBm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_146233.srt",
+      "synopsis": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T04:16:03.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/XjxRy3YxrMTDbl6"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1245347",
       "type": "movie",
       "title": "La Mitad Que Falta",
