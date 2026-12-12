@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_5551",
+      "type": "movie",
+      "title": "Jinetes Del Espacio",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/udlLPfclr4tmfi1Sb8YGplTz6q5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sUye6BrOjlpoAKRMjcP0YwiUvHW.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_5551.srt",
+      "synopsis": "Cuatro veteranos pilotos del ejército del aire de los EE.UU. ven cumplidos sus deseos de convertirse en astronautas y viajar al espacio aunque sea con cuarenta años de retraso. Su misión es reparar un gran satélite de comunicaciones ruso, que se ha salido de su órbita, para evitar que caiga sobre la Tierra. El satélite en cuestión había sido diseñado por Frank Corvin, el capitán de la expedición. Tras un severo y, a veces, hilarante entrenamiento, estos veteranos astronautas tropezarán en el espacio con problemas más difíciles de lo que esperaban.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T03:43:36.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/vpr9KPkdJMf4eDO"
+        }
+      ]
+    },
+    {
       "id": "tmdb_11619",
       "type": "movie",
       "title": "Lo que el agua se llevó",
