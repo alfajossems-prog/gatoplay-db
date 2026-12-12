@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_22073.srt",
       "synopsis": "Nueva York, años treinta. Un gángster negro se hace cargo del negocio de las loterías de Harlem tras el ingreso en prisión de la mujer para la que trabajaba como guardaespaldas. La próspera marcha del negocio provocará las iras de otros gángsteres como Dutch Schultz y Lucky Luciano.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T10:02:22.000Z",
+      "updatedAt": "2026-12-12T10:07:10.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -45,6 +45,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/KPmzXtcr"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239631"
         }
       ]
     },
