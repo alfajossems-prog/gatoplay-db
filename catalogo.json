@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_10802",
+      "type": "movie",
+      "title": "Showgirls",
+      "year": "1995",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.6",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mPHcQLyR2WXl30X4rOGHyuuWPEr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gxKQROLWX3TSYjyMmbK3jJtMZqV.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10802.srt",
+      "synopsis": "La joven y ambiciosa Nomi Malone (Elizabeth Berkley) viaja a Las Vegas con el objetivo de convertirse en una estrella del espectáculo. Empieza trabajando como bailarina de strip-tease, pero acaba consiguiendo una audición para cantar en el coro de una obra del Casino Stardust, donde trabaja la starlette Cristal (Gina Gershon). Sin embargo, Nomi no tardará en darse cuenta de que el mundo que la rodea es más duro y menos brillante de lo que pensaba.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T12:34:23.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/W3YjPkYaBqie4Z"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10996",
       "type": "movie",
       "title": "Stuart Little 2: La aventura continúa",
