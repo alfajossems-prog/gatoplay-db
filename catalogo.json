@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_449992",
+      "type": "movie",
+      "title": "La noche nos persigue",
+      "year": "2018",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ljkR4piN5kxG7qYMeXRoHG8AaBZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9uoZrTXUiByDECmWopkIJhZxSzw.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_449992.srt",
+      "synopsis": "Un antiguo sicario debe proteger a una joven mientras trata de escapar de la tríada a la que pertenecía. En su fuga, desatará una violenta batalla en las calles de Djakarta. Una hiperbólica cinta de acción urbana, indispensable para cualquier fan de la adrenalina.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T02:26:16.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jlyA2p246qIGAL"
+        }
+      ]
+    },
+    {
       "id": "tmdb_4104",
       "type": "movie",
       "title": "Benny y Joon",
