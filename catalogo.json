@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_1301421",
+      "type": "movie",
+      "title": "Las ovejas detectives",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.8",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Misterio",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/iryjE7zrVxML5UM5vCPJGtKYvWC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1301421.srt",
+      "synopsis": "Cada noche, un pastor lee en voz alta un asesinato misterioso, fingiendo que sus ovejas pueden entenderlo. Cuando lo encuentran muerto, las ovejas se dan cuenta enseguida de que ha sido un asesinato y creen saber cómo resolverlo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T09:19:43.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/QWwkVVPA82F0Dr7"
+        }
+      ]
+    },
+    {
       "id": "tmdb_5559",
       "type": "movie",
       "title": "Bee Movie: La historia de una abeja",
