@@ -47,7 +47,7 @@
   "startup_offer_title": "Hazte Premium hoy",
   "startup_offer_desc": "Sin anuncios, calidad Full HD 1080p y 20 descargas offline en 2 dispositivos.",
   "video_promo_enabled": true,
-  "video_promo_min": 15,
+  "video_promo_min": 1,
   "video_promo_title": "Disfruta esta película sin interrupciones",
   "video_promo_sub": "Elimina todos los anuncios y activa Full HD + descargas offline.",
   "startup_offer_image": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/ads/startup_1797041476203.jpg",
