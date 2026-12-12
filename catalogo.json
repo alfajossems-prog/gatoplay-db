@@ -67,7 +67,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1239134.srt",
       "synopsis": "Un hombre que hereda un palacio decide usarlo para celebrar la boda de su hermana, pero el siniestro pasado del lugar amenaza con arruinar la celebración.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T11:38:37.000Z",
+      "updatedAt": "2026-12-12T11:52:06.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -87,6 +87,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/p1QthyZa"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239639"
         }
       ]
     },
