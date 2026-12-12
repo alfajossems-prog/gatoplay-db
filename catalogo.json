@@ -66,7 +66,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10679.srt",
       "synopsis": "En los últimos momentos de la Segunda Guerra Mundial, un programa espacial Nazi secreto evadió la destrucción al huir al Lado Oscuro de la Luna. Durante 70 años de absoluto secreto, los nazis construyen una gigantesca fortaleza espacial con una enorme armada de platillos voladores.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T13:10:50.000Z",
+      "updatedAt": "2026-12-12T13:19:45.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -86,6 +86,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/3mRsXUSZ"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239649"
         }
       ]
     },
