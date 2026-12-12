@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1368314.srt",
       "synopsis": "Tras presenciar un espantoso accidente de tráfico en la autopista, una joven pareja pronto se da cuenta de que no salieron solos del lugar del accidente, ya que una presencia demoníaca llamada el Pasajero, que no se detendrá hasta reclamarlos a ambos, convierte su aventura en furgoneta en una pesadilla.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T03:26:16.000Z",
+      "updatedAt": "2026-12-12T03:26:19.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/aV06yLzWWYsMyG"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/r4vce12ide4x"
         }
       ]
     },
