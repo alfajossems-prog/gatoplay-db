@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_50032",
+      "type": "movie",
+      "title": "Stuart: una vida al revés",
+      "year": "2007",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Película de TV"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/9y1r0orJ8F1jAofsuQgLRcJGm4m.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rwTNWPrWC1OCane7eoOEEYPcAZM.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_50032.srt",
+      "synopsis": "Stuart Shorter y Alexander Marsters. Un vagabundo alcohólico de pasado violento y un escritor que trabaja en ayudas sociales. Cuando entre ellos se crea una insólita amistad, Alexander le pide permiso para escribir su historia y Stuart la va desvelando hacia atrás, \"para hacerla más emocionante\". A través de atracos, intentos de suicidio, encierros en numerosas instituciones y traumas infantiles, Alexander ofrece al mundo un vistazo dentro de un mundo totalmente ajeno para comprender cómo la vida de Stuart quedó tan fuera de control.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T05:46:57.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/m66omMoeR2fbqKQ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_3432",
       "type": "movie",
       "title": "Mr.  Brooks",
