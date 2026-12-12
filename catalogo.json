@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_4970",
+      "type": "movie",
+      "title": "Espíritus ocultos: En compañía del miedo",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Misterio",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4o7Ix3VkbxOimOWf0VLcqeOTkCb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eLBHPVQkJZyaSEUAGAFWNJJwmeo.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4970.srt",
+      "synopsis": "La doctora Miranda Grey, una dedicada y exitosa psicóloga criminal, se despierta un día para encontrase que es una paciente en la propia institución mental donde trabaja, sin ningún recuerdo del asesinato que aparentemente ella ha cometido. Pronto descubre que su marido fue brutalmente asesinado tres días atrás, y las pruebas de sangre la incriminan a ella.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T07:27:01.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/XJkdgLOlGGsDVWA"
+        }
+      ]
+    },
+    {
       "id": "tmdb_947",
       "type": "movie",
       "title": "Lawrence de Arabia",
