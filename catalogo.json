@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1245347",
+      "type": "movie",
+      "title": "La Mitad Que Falta",
+      "year": "2025",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.2",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xdgg1CujzwKsFc28RmfWIPwbRBM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fnvTC96lA7pf8ZlMKI2FgBZ86AP.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1245347.srt",
+      "synopsis": "Dos jóvenes se conocen en un grupo de apoyo a gemelos en duelo y forman un inesperado vínculo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T04:07:15.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/928wkJzrz1uarvk"
+        }
+      ]
+    },
+    {
       "id": "tmdb_860",
       "type": "movie",
       "title": "Juegos de guerra",
