@@ -68,7 +68,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_71859.srt",
       "synopsis": "Eva, una mujer satisfecha consigo misma, es autora y editora de guías de viaje. Casada desde hace años con Franklin, un fotógrafo que trabaja en publicidad, decide, con casi cuarenta años y tras muchas dudas, tener un hijo. Así nacerá Kevin. Pero, ya desde el principio, empiezan a surgir dificultades... Adaptación de la novela homónima de Lionel Shriver.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T00:07:54.000Z",
+      "updatedAt": "2026-12-12T00:44:31.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -88,6 +88,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/HLiggk1c"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239584"
         }
       ]
     },
