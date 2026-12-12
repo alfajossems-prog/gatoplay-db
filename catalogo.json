@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_8976.srt",
       "synopsis": "Dos jóvenes se conocen durante un largo viaje en avión. Oliver (Kutcher) acaba de salir de la Universidad y tiene planes muy concretos y estrictos para lograr el éxito en los negocios y en el amor. Emily (Peet) es un alma audaz, libre y espontánea, que se siente atraída por las situaciones extremas y desenfrenadas. Son, en principio, las suyas dos formas incompatibles de ver y encarar la vida. Sin embargo, a pesar de que continúan con su dispares vidas, parece que a ambos su encuentro les ha dejado huella, algo totalmente inexplicable los mantiene unidos. De hecho, vuelven a verse, año tras año, en distintas ciudades.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T12:18:31.000Z",
+      "updatedAt": "2026-12-12T12:20:51.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/7nxrk0axjs84"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/csoeQq4j"
         }
       ]
     },
