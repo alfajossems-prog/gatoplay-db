@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "Ruby Bell (Harriet Herbig-Matten), una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort (Damian Hardung), un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T15:18:19.000Z",
+      "updatedAt": "2026-12-12T15:18:23.000Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -40,6 +40,12 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/8ZgrA08rG1IoLPr"
+                },
+                {
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/ypjs4jmova7e"
                 }
               ]
             },
