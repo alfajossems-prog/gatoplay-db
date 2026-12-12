@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_154400.srt",
       "synopsis": "En Brooklyn, un solitario camarero rescata a un cachorro de un cubo de basura. Sus problemas empiezan cuando aparece el dueño del animal, un hombre con problemas mentales que, además, está involucrado en una conspiración criminal que se planea en el bar en el que trabaja el camarero.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T08:07:13.000Z",
+      "updatedAt": "2026-12-12T08:13:41.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -39,6 +39,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/c8mqqqsaphcl"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/U7F1JxGc"
         }
       ]
     },
