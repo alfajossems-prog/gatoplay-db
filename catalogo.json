@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_14317.srt",
       "synopsis": "Eliza y Debbie son dos hermanas que no siempre se llevan bien. Pero su relación se pone a prueba cuando la vida de Debbie corre peligro y Eliza podría tener que renunciar a su poder de hablar con los animales.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T07:57:29.000Z",
+      "updatedAt": "2026-12-12T08:04:22.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -47,6 +47,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/4cgagZ7w"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239620"
         }
       ]
     },
