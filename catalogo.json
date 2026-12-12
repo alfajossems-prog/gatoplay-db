@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_711.srt",
       "synopsis": "Conocido en su barrio por su condición de solitario, Forrester es un hombre cuyo misterio y excentricidad son casi míticos. Cuando Jamal, un destacado estudiante y atleta negro logra colarse en su apartamento con una cartera repleta de trabajos literarios, de manera inesperada e insólita, se establece entre ellos una relación altamente provechosa.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T09:36:28.000Z",
+      "updatedAt": "2026-12-12T09:42:02.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -45,6 +45,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/xXco4bNr"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239628"
         }
       ]
     },
