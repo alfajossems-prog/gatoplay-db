@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_10679",
+      "type": "movie",
+      "title": "Llegamos en son de paz",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.7",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jDrXLeRoh8pEkI1gteCRaX8GHEl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bMVhgI3jFvsoDeCseRsaxYR1nUA.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10679.srt",
+      "synopsis": "En los últimos momentos de la Segunda Guerra Mundial, un programa espacial Nazi secreto evadió la destrucción al huir al Lado Oscuro de la Luna. Durante 70 años de absoluto secreto, los nazis construyen una gigantesca fortaleza espacial con una enorme armada de platillos voladores.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T13:08:28.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/olagVl7g2rTJkOl"
+        }
+      ]
+    },
+    {
       "id": "tmdb_82505",
       "type": "movie",
       "title": "La casa de al lado",
