@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_4104",
+      "type": "movie",
+      "title": "Benny y Joon",
+      "year": "1993",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ddQPEl97zfJby4Mm9QEKF4sB2L4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zkWodV1ToZhYXzume3SQjvabWLS.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4104.srt",
+      "synopsis": "Tras la muerte de sus padres, Joon (Masterson), una chica sensible y delicada, se ha convertido en una persona mentalmente desequilibrada, que vive bajo la estricta tutela y protección de su hermano Benny (Quinn). Como consecuencia de una disparatada apuesta en una partida de póker, Benny tiene que aceptar que Sam (Depp), un muchacho extravagante y solitario que tiene un don especial para la pantomima (homenaje al cine mudo), se vaya a vivir con ellos. Joon y Sam simpatizan enseguida y acaban enamorándose.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T01:54:31.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/6xbdpyyjGvT9zjk"
+        }
+      ]
+    },
+    {
       "id": "tmdb_9838",
       "type": "movie",
       "title": "Las minas del rey Salomón",
