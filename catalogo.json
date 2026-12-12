@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1817",
+      "type": "movie",
+      "title": "Enlace Mortal",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8mf98d0EZ4g7ImF16l0ZN7KXoy1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7JI7LrqD53rRVUBC0hoce65bDpb.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1817.srt",
+      "synopsis": "En medio de la calle y a plena luz del día el joven Stu Shepard (Colin Farrell), un ambicioso publicista de Nueva York, se encuentra de repente atrapado en una cabina telefónica debido a las amenazas de un francotirador armado con un rifle con mira telescópica que le está apuntando: si cuelga el aparato, morirá.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T06:58:28.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/KApbJZL2zxSbqZ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_178",
       "type": "movie",
       "title": "Lluvia de fuego",
