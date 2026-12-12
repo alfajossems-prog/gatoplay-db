@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_82505",
+      "type": "movie",
+      "title": "La casa de al lado",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.8",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/h2aYJ7BaPdNAlSqrQUwqOKyFnno.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/czaJqcaFFq6KSvlOZsDu3eJa35V.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_82505.srt",
+      "synopsis": "Una señora y su hija  se mudan a un pueblo y se encuentran viviendo al lado de una casa donde una niña pequeña asesinó a sus padres. Cuando la hija se hace amiga del niño que sobrevivió al ataque, ella aprende que la historia está muy lejos de terminar.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T12:59:41.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/8DmGlAx70RtoqdG"
+        }
+      ]
+    },
+    {
       "id": "tmdb_819",
       "type": "movie",
       "title": "Los hijos de la calle",
