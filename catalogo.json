@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_11172",
+      "type": "movie",
+      "title": "Letra y música",
+      "year": "2007",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Música",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dmGnuYzkZj1bJFmmKoM1L9sxBmZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cLZsdMMC3hoVQy9xwn3YJ4CR9Pd.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11172.srt",
+      "synopsis": "Alex Fletcher, un ex cantante pop de los 80 que está en plena decadencia, se limita a actuar en las ferias de pueblo y otros lugares de diversión. Cuando, de repente, la diva Cora Corman lo invita a hacer un dueto en su nuevo disco, Alex, que no ha escrito una canción desde hace muchos años, tiene que crear un \"hit\" en pocos días. Pero su amiga Sophie Fisher le ayudará a escribir la letra. Al principio, Sophie, que acaba de salir de una mala relación amorosa, no tiene ánimo para colaborar con nadie. Pero, finalmente, tanto ella como Álex se dan cuenta de que deben enfrentarse a sus miedos.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T10:12:56.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/PDaWWmex1ptgDv"
+        }
+      ]
+    },
+    {
       "id": "tmdb_22073",
       "type": "movie",
       "title": "El gángster",
