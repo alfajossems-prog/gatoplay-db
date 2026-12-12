@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_553839.srt",
       "synopsis": "Año Unificado 1926. Tras salir victoriosos de la campaña del sur contra los remanentes de la República, la mayor Tanya Degurechaff y el 203.° Batallón de Magos Aéreos del Ejército Imperial esperan unas merecidas vacaciones. Sin embargo, al regresar a la capital, el Estado Mayor les encomienda una nueva misión de emergencia: movilizarse hacia la frontera con la Federación para vigilar maniobras enemigas.  Mientras la tensión escala y el Imperio decide invadir el territorio de la Federación, Tanya se enfrenta a una sangrienta guerra de desgaste en un frente congelado. Para empeorar las cosas, entre las filas del ejército enemigo se encuentra Mary Sioux, una joven impulsada por el deseo obsesivo de venganza que busca matar a Tanya a toda costa para avengar la muerte de su padre.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T05:25:42.000Z",
+      "updatedAt": "2026-12-12T05:29:58.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -47,6 +47,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/NmUnfm9Z"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239607"
         }
       ]
     },
