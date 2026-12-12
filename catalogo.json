@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_391",
+      "type": "movie",
+      "title": "Por un puñado de dólares",
+      "year": "1964",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.8",
+      "featured": false,
+      "genres": [
+        "Western"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/la1A6gknPnZd0bZgL6C7poN11v.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_391.srt",
+      "synopsis": "Un forastero llega al pequeño pueblo de San Miguel. Silvanito, el posadero de la ciudad, le cuenta al forastero sobre una disputa entre dos familias que compiten por obtener el control de un pueblo de hombres muertos y mujeres viudas.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T01:13:55.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/rgRXrwjxzBSa3J"
+        }
+      ]
+    },
+    {
       "id": "tmdb_22787",
       "type": "movie",
       "title": "Terror en la Antártida",
