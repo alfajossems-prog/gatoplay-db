@@ -69,7 +69,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4836.srt",
       "synopsis": "Después de haber acumulado una considerable cantidad de dinero, un vendedor de cocaína londinense se dispone a abandonar Inglaterra y comenzar una nueva vida. Sin embargo, sus planes no coinciden con los de su jefe Jimmy Price, que quiere encargarle un último trabajo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T08:48:14.000Z",
+      "updatedAt": "2026-12-12T09:11:32.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -89,6 +89,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/iX5xhfn9"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239624"
         }
       ]
     },
