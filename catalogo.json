@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1844.srt",
       "synopsis": "Siguiendo la pista de una valiosa pieza de arte robada, la agente de seguros Gin Baker convence a su compañía para que le permitan llevar a cabo un golpe en colaboración con un prestigioso y veterano ladrón, Robert \"Mac\" MacDouglas. Pero Mac la someterá a una serie de duros entrenamientos y pruebas antes de confiar en ella.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T14:34:08.000Z",
+      "updatedAt": "2026-12-12T14:38:14.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -46,6 +46,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/qsDLG91z"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239653"
         }
       ]
     },
