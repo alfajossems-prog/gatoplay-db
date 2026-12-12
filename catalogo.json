@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_13483.srt",
       "synopsis": "Un joven (Hayden Christensen) se somete a una cirugía, despierta durante el procedimiento, queda paralítico, pero no puede avisarle a los médicos de su condición. Mientras tanto, su esposa (Jessica Alba) se enfrenta a sus propios demonios mientras su marido está sufriendo una dura prueba.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T09:52:08.000Z",
+      "updatedAt": "2026-12-12T09:54:03.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/0vaudrsidll8"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/HfQVrxHE"
         }
       ]
     },
