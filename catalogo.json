@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1398050.srt",
       "synopsis": "Jeremy, estudiante de último curso de instituto, no quiere cortar con su novia, Samantha, que ya está en la universidad. Cuando ella le llama borracha, él piensa que lo va a dejar y roba un coche de autoescuela con tres compañeros para ir a Chapel Hill y reconquistarla. A lo largo de 24 caóticas horas, los persiguen agentes de seguridad, delincuentes y sus propias malas decisiones.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T08:17:37.000Z",
+      "updatedAt": "2026-12-12T08:19:38.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/ftsdxj42xiwc"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/7hsS5GNf"
         }
       ]
     },
