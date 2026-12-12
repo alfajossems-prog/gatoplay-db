@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_133790.srt",
       "synopsis": "Tras un terrible fracaso laboral, Nathan Flomm decide mudarse a una isla y cambia de nombre, pero diez años después, su pasado estará de regreso.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T07:39:48.000Z",
+      "updatedAt": "2026-12-12T07:39:52.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/o67JO28GJ8sjlb"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/frvhr3ckv3el"
         }
       ]
     },
