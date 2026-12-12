@@ -61,7 +61,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_179.srt",
       "synopsis": "Silvia Broome, una mujer de origen africano, es intérprete de las Naciones Unidas. Un día, casualmente, oye cómo amenazan de muerte a un presidente africano acusado de genocidio, que está a punto de pronunciar un discurso en la Asamblea General. Tobin Keller es el agente federal encargado de protegerla, pero poco a poco comienza a sospechar de los ideales que la mueven.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T06:16:41.000Z",
+      "updatedAt": "2026-12-12T06:41:25.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -81,6 +81,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/ZYWRnL7p"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239611"
         }
       ]
     },
