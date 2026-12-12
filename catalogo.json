@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_6964",
+      "type": "movie",
+      "title": "Alguien tiene que ceder",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.6",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oEOIsGknfIBEMjH6AkbMXxytwxc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xTQXtSQQZY5ZbJ1GxEcSCRP4aWV.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_6964.srt",
+      "synopsis": "Harry Sanborn es un solterón recalcitrante que sólo sale con mujeres mucho más jóvenes que él. Él y Marin, su última conquista, han planeado un romántico fin de semana en la casa de la playa de la madre de ella. Cuando Harry sufre un infarto, la madre de Marin, Erica Barrry, una famosa escritora divorciada, acepta a regañadientes cuidarlo hasta que se reponga. La sorpresa de Harry es grande cuando se da cuenta de que se siente atraído por ella, que, a su vez, gracias a Harry, descubre de nuevo el amor. Pero a Erica también la corteja un joven y encantador médico. Una vez recuperado, Harry vuelve a su casa y a sus viejos hábitos. Sin embargo, la relación con Erica ha alterado su vida y sus sentimientos.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T04:32:05.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/brJl9QKvqzFQPw"
+        }
+      ]
+    },
+    {
       "id": "tmdb_146233",
       "type": "movie",
       "title": "Intriga",
