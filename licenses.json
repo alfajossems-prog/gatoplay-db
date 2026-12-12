@@ -1,5 +1,16 @@
 [
   {
+    "code": "GP-RYFZ-SZZZ",
+    "note": "BOT_PROMO",
+    "status": "active",
+    "days": 30,
+    "device_id": "",
+    "email": "",
+    "created_by": "GatoPlay",
+    "created_at": "2026-12-12T18:10:43.208Z",
+    "expires_at": "2027-01-11T18:10:43.208Z"
+  },
+  {
     "code": "GP-XEU9-MWGV",
     "note": "BOT_PROMO (promo_1) · prueba@gatoplay.app",
     "status": "used",
