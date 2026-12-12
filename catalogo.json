@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_22073",
+      "type": "movie",
+      "title": "El gángster",
+      "year": "1997",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uCFC1LbwEl34YgyNJrmpD7RYOAo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4kr8dUmxSxCHQnaI6hYtEz49OvR.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_22073.srt",
+      "synopsis": "Nueva York, años treinta. Un gángster negro se hace cargo del negocio de las loterías de Harlem tras el ingreso en prisión de la mujer para la que trabajaba como guardaespaldas. La próspera marcha del negocio provocará las iras de otros gángsteres como Dutch Schultz y Lucky Luciano.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T09:59:44.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/jrr1JBqG13igXQ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_13483",
       "type": "movie",
       "title": "Bajo anestesia",
