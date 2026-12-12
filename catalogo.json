@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_1397201",
+      "type": "movie",
+      "title": "Golden Kamuy: Asalto a la prisión de Abashiri",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Drama",
+        "Historia",
+        "Aventura"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/82GKBbN5ovZJiz5H2dSbDBrHcJ2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eeiZikJBrnx5H5AQOaTD9Lt6DU3.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1397201.srt",
+      "synopsis": "Asirpa descubre que su padre podría ser el responsable de robar el oro ainu. Para descubrir la verdad, ella y Sugimoto se dirigen a la prisión de Abashiri para interrogar a Noppera-Bo, desencadenando una sangrienta batalla a tres bandas por el tesoro con el ejército y otros fugitivos.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T00:21:44.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/6eq0xBkPR2C9Mqa"
+        }
+      ]
+    },
+    {
       "id": "tmdb_71859",
       "type": "movie",
       "title": "Tenemos que hablar de Kevin",
