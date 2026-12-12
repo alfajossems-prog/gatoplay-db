@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_2323",
+      "type": "movie",
+      "title": "El Campo de los Sueños",
+      "year": "1989",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/60goRjnV5olTMdXZ6r6tkhyCZ2b.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/g5gwbwR98yN1TvycqHCJZhCPa7O.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_2323.srt",
+      "synopsis": "Un granjero de Iowa, casado y con una hija, tiene un día una experiencia sobrenatural: una misteriosa voz le ordena construir en sus tierras de cultivo un campo de béisbol para que las viejas glorias de ese deporte bajen del cielo y vuelvan a jugar...",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T09:43:22.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/xyMgqp4ZwOikYXe"
+        }
+      ]
+    },
+    {
       "id": "tmdb_711",
       "type": "movie",
       "title": "Descubriendo a Forrester",
