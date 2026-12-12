@@ -12,5 +12,14 @@
       "redeemed_at": 1797032211627
     }
   ],
-  "pending": {}
+  "pending": {
+    "d715e7460ab59907af": {
+      "email": "streamnf21@gmail.com",
+      "device_id": "cb8369b6a996de78",
+      "user_name": "José Salas",
+      "campaign_id": "promo_1",
+      "created_at": 1797102011561,
+      "exp": 1797103811561
+    }
+  }
 }
