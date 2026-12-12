@@ -54,12 +54,6 @@
       }
     ],
     "created_at": 1797101939470,
-    "devices": [
-      {
-        "device_id": "cb8369b6a996de78",
-        "device_name": "Infinix X6873",
-        "last_seen": 1797101939470
-      }
-    ]
+    "devices": []
   }
 ]
