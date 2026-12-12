@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10715.srt",
       "synopsis": "Los Looney Tunes buscan al padre desaparecido de un hombre y el mítico diamante Mono Azul.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T02:38:48.000Z",
+      "updatedAt": "2026-12-12T02:38:51.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/vwal9w1v11C4vaM"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/st7w1pgai2tg"
         }
       ]
     },
