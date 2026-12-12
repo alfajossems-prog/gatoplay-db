@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10361.srt",
       "synopsis": "Tras una sobredosis de la droga que la protege de convertirse en hombre lobo, Brigitte es encerrada en una clínica de rehabilitación para drogadictos. Sin las dosis, su transformación empieza a acelerarse. Todo empeora cuando, además, será perseguida por el fantasma de su hermana y por otro licántropo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T07:06:51.000Z",
+      "updatedAt": "2026-12-12T07:06:54.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/4wlOWJZDrbUGpg"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ueqkewpr3xao"
         }
       ]
     },
