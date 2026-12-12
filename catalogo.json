@@ -67,7 +67,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1245347.srt",
       "synopsis": "Dos jóvenes se conocen en un grupo de apoyo a gemelos en duelo y forman un inesperado vínculo.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T04:09:11.000Z",
+      "updatedAt": "2026-12-12T04:19:19.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -87,6 +87,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/C9RPi8CN"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239601"
         }
       ]
     },
