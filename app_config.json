@@ -1,7 +1,7 @@
 {
   "ads_enabled": true,
   "unity_game_id": "",
-  "unity_test_mode": true,
+  "unity_test_mode": false,
   "interstitial_placement": "Interstitial_Android",
   "rewarded_placement": "Rewarded_Android",
   "preroll_enabled": true,
@@ -34,7 +34,7 @@
     "Guerra y Política"
   ],
   "updated_at": "2026-12-07T17:41:24.981Z",
-  "premium_for_all": true,
+  "premium_for_all": false,
   "allowed_app_sha256": "",
   "promo_bot_enabled": true,
   "promo_bot_username": "",
