@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_10715",
+      "type": "movie",
+      "title": "Looney Tunes: De nuevo en acción",
+      "year": "2003",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.4",
+      "featured": false,
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6QIy1WUEX4piBh2mXkJAZ6zEU6r.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iZiYzix7sMS0NEWsHURSzHF1wxt.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10715.srt",
+      "synopsis": "Los Looney Tunes buscan al padre desaparecido de un hombre y el mítico diamante Mono Azul.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T02:38:48.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/vwal9w1v11C4vaM"
+        }
+      ]
+    },
+    {
       "id": "tmdb_449992",
       "type": "movie",
       "title": "La noche nos persigue",
