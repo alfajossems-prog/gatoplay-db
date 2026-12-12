@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_6947.srt",
       "synopsis": "Cuando un joven voluntario intenta aventurarse más allá de su aldea secuestrada de Pensilvania, sus acciones desencadenan una cadena de incidentes escalofriantes que alterarán a la comunidad para siempre.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T02:49:31.000Z",
+      "updatedAt": "2026-12-12T02:52:06.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/bnmucnihtelz"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/XZPnTY88"
         }
       ]
     },
