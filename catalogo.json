@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_22787",
+      "type": "movie",
+      "title": "Terror en la Antártida",
+      "year": "2009",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.6",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Misterio",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/hyIUVE1tHd9II9U11vAQSHI4zRH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/18uabdgGRxX4bJr3i6Zon7EXGlA.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_22787.srt",
+      "synopsis": "En una base científica de la Antártida, en el lugar más aislado e inhóspito del planeta, la agente Carrie Stetko, única representante de la ley en el lugar, se ocupa de la seguridad. Durante los últimos 2 años su labor ha estado marcada por el tedio pero justo ahora, cuando está a punto de volver por fin a su hogar, un piloto descubre un cadáver en medio de la nieve y todo indica que se trata de un asesinato. Con todo el personal a punto de evacuar la base ante la llegada de una gigantesca tormenta, el culpable está a apenas unas horas de escapar. El tiempo corre en contra de la agente Stetko.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T01:03:02.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2OKLPZqpJlfZyM9"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1309083",
       "type": "movie",
       "title": "Dolly: Juega conmigo",
