@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_257444",
+      "type": "movie",
+      "title": "El Niño",
+      "year": "2015",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.8",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Terror",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vqHJ7mV2EmVSO7cxb4SN49vRWgu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/seSEfSOzDSMC3FPivmiD7sVV8To.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_257444.srt",
+      "synopsis": "Es el verano de 1989, Ted Henley, de 9 años de edad, y su padre John son los propietarios del Motel Vista, situado en las montañas del oeste americano. Desde que la madre de Ted murió, John ha caído en una depresión, dejando que Ted se cuide por si mismo. En este trashing los impulsos más oscuros de Ted comienzan a manifestarse.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T09:28:34.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/WGLDpKpjjdSbKob"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1301421",
       "type": "movie",
       "title": "Las ovejas detectives",
