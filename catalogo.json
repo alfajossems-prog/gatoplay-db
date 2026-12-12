@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_15616.srt",
       "synopsis": "Cuando la esponjosa rubia estrella de cine de chicle Megan Valentine de repente se encuentra arruinada y humillada a la vista del público, se aleja de los escombros de un accidente automovilístico y se alista sin sentido en el ejército de los EE. UU. con la esperanza en vano de que eso cambie su vida.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T13:15:28.000Z",
+      "updatedAt": "2026-12-12T13:18:12.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/ffclugddozf6"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/Cd3F3S4n"
         }
       ]
     },
