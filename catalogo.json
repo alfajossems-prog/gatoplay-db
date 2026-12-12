@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_138.srt",
       "synopsis": "Ésta es una de las primeras versiones sobre el mítico vampiro. Fue realizada por la Universal, productora especializada en el cine de terror. El conde Drácula abandona los Cárpatos y se traslada a Occidente, llevándose como sirviente a un contable. Una vez instalado, se enamora de una joven que ya está prometida. Empieza a a visitarla por las noches y va bebiendo su sangre poco a poco para convertirla así en su esposa. Pero el malestar que sufre la joven alerta a su familia, que busca la ayuda del doctor Van Helsing.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T12:06:31.000Z",
+      "updatedAt": "2026-12-12T12:06:34.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/4WoyxgWbJOtK61A"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/ymk8ghuymmio"
         }
       ]
     },
