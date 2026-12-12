@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_1239134",
+      "type": "movie",
+      "title": "La boda maldita",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.6",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/um4i1TVAAkHrcxPLhZl3XOcsIHM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/A2tzVTVtnTvpji96IZmleN78KKv.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1239134.srt",
+      "synopsis": "Un hombre que hereda un palacio decide usarlo para celebrar la boda de su hermana, pero el siniestro pasado del lugar amenaza con arruinar la celebración.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T11:35:58.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/vYAZZkAKdYT430x"
+        }
+      ]
+    },
+    {
       "id": "tmdb_9457",
       "type": "movie",
       "title": "Terror profundo",
