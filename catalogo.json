@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_5551.srt",
       "synopsis": "Cuatro veteranos pilotos del ejército del aire de los EE.UU. ven cumplidos sus deseos de convertirse en astronautas y viajar al espacio aunque sea con cuarenta años de retraso. Su misión es reparar un gran satélite de comunicaciones ruso, que se ha salido de su órbita, para evitar que caiga sobre la Tierra. El satélite en cuestión había sido diseñado por Frank Corvin, el capitán de la expedición. Tras un severo y, a veces, hilarante entrenamiento, estos veteranos astronautas tropezarán en el espacio con problemas más difíciles de lo que esperaban.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T03:43:36.000Z",
+      "updatedAt": "2026-12-12T03:43:40.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/vpr9KPkdJMf4eDO"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/2z1t7ckmcsga"
         }
       ]
     },
