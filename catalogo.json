@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_257444.srt",
       "synopsis": "Es el verano de 1989, Ted Henley, de 9 años de edad, y su padre John son los propietarios del Motel Vista, situado en las montañas del oeste americano. Desde que la madre de Ted murió, John ha caído en una depresión, dejando que Ted se cuide por si mismo. En este trashing los impulsos más oscuros de Ted comienzan a manifestarse.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T09:28:34.000Z",
+      "updatedAt": "2026-12-12T09:28:37.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/WGLDpKpjjdSbKob"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/wyvboan2phyd"
         }
       ]
     },
