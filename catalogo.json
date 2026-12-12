@@ -24,7 +24,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1309083.srt",
       "synopsis": "Una joven llamada Macy es secuestrada por una criatura monstruosa que busca criarla como si fuera su propia hija.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T00:49:24.000Z",
+      "updatedAt": "2026-12-12T00:49:28.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -32,6 +32,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/0z6JX3ezpbublwR"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/gywowwkav8ef"
         }
       ]
     },
