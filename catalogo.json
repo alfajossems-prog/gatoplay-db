@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_103663",
+      "type": "movie",
+      "title": "La caza",
+      "year": "2012",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "8.1",
+      "featured": false,
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8lDIdAJb1IaC6qA48sTv62HlZZM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7zN7m5jEyrNxFYm2EbQJAZwAG5i.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_103663.srt",
+      "synopsis": "Tras un divorcio difícil, Lucas, un hombre de cuarenta años, ha encontrado una nueva novia, un nuevo trabajo y trata de reconstruir su relación con Marcus, su hijo adolescente. Pero algo empieza a ir mal: un detalle cualquiera, un comentario inocente y una mentira insignificante que se extiende como un virus invisible sembrando el estupor y la desconfianza en una pequeña población..",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T08:24:45.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/adyVjJRePpsxjov"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1398050",
       "type": "movie",
       "title": "Licencia para robar",
