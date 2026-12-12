@@ -42,10 +42,17 @@
     "name": "José Salas",
     "password_salt": "8495fe82ec76aec1746c41f059e30547",
     "password_hash": "0e10ed7fc9048264647b90f59bcf37b7bb2cf8c0cc856c32e81e2bfa3e0c5989",
-    "is_premium": false,
-    "expires_at": 0,
-    "activated_code": "",
-    "code_history": [],
+    "is_premium": true,
+    "expires_at": 1799697605774,
+    "activated_code": "GP-PDFE-NHR9",
+    "code_history": [
+      {
+        "code": "GP-PDFE-NHR9",
+        "days": 30,
+        "note": "VENTA_1M",
+        "used_at": 1797105605774
+      }
+    ],
     "created_at": 1797101939470,
     "devices": [
       {
