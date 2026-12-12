@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_146",
+      "type": "movie",
+      "title": "El tigre y el dragón",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.4",
+      "featured": false,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Acción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mdAh06X2sCPpgfmMp6wx0glHZOO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nSm9cij9VRrGDoZoS16CPnX0FqK.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_146.srt",
+      "synopsis": "China del año 43 (1779) y ambientada en la historia de la Dinastía Quing. Li Mu Bai, un virtuoso de las artes marciales, tiene en su poder una espada mágica conocida como \"Destino Verde\". Éste no quiere seguir siendo un guerrero, por lo que decide darle la espada a su mejor amigo, Sir Te. Antes de que llegue el momento de entregarla, se la confía a su enamorada, la guerrera Yu Shu Lien, quien será la encargada de llevarla a la ciudad de Pekín, donde se encuentra su compañero. Sin embargo, una noche, un enmascarado entra en la casa de Sir Te y roba la espada. Así, Mu Bai y Shu Lien se lanzarán en la búsqueda de \"Destino Verde\", despertando, con ello, viejos fantasmas del pasado.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T11:49:11.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/1qpom1x1KmsemYy"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1239134",
       "type": "movie",
       "title": "La boda maldita",
