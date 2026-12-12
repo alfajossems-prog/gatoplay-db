@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_4148",
+      "type": "movie",
+      "title": "Sólo un sueño",
+      "year": "2008",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.0",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/yeTx1svAS6vvR6lzMVvAh96oVSW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zmXMm9DI5qdPPPM92uShv8c2IBP.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4148.srt",
+      "synopsis": "Años 50. Frank (Leonardo DiCaprio) y April (Kate Winslet) se conocen en una fiesta y se enamoran. Ella quiere ser actriz. Él sueña con viajar para huir de la rutina y experimentar emociones nuevas. Con el tiempo se convierten en un estable matrimonio con dos hijos que vive en las afueras de Connecticut, pero no son felices. Ambos se enfrentan a un difícil dilema: o luchar por los sueños e ideales que siempre han perseguido o conformarse con su gris y mediocre vida cotidiana",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T12:46:34.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2OaxyR86p8fWOl"
+        }
+      ]
+    },
+    {
       "id": "tmdb_10802",
       "type": "movie",
       "title": "Showgirls",
