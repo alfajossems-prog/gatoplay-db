@@ -67,7 +67,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_4148.srt",
       "synopsis": "Años 50. Frank (Leonardo DiCaprio) y April (Kate Winslet) se conocen en una fiesta y se enamoran. Ella quiere ser actriz. Él sueña con viajar para huir de la rutina y experimentar emociones nuevas. Con el tiempo se convierten en un estable matrimonio con dos hijos que vive en las afueras de Connecticut, pero no son felices. Ambos se enfrentan a un difícil dilema: o luchar por los sueños e ideales que siempre han perseguido o conformarse con su gris y mediocre vida cotidiana",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T12:48:36.000Z",
+      "updatedAt": "2026-12-12T12:54:39.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -87,6 +87,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/ite3nxNa"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239646"
         }
       ]
     },
