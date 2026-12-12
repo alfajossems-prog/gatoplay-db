@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_3432.srt",
       "synopsis": "Earl Brooks (Kevin Costner), un brillante hombre de negocios que lleva una vida aparentemente tranquila, es en realidad un asesino en serie. Brooks se esfuerza por reprimir sus instintos homicidas, pero su alter ego (William Hurt) se lo impide. Una dura y tenaz detective (Demi Moore) capta la atención del misterioso asesino al que persigue.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T05:40:01.000Z",
+      "updatedAt": "2026-12-12T05:40:06.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/Jwlexq2p0QtjYjD"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/tx75ssgzwksy"
         }
       ]
     },
