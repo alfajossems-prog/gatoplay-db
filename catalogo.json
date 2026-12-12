@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_3580",
+      "type": "movie",
+      "title": "El sustituto",
+      "year": "2008",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/hH72fHzB267kcW2Vlx0l0i4ublb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yWs9QUP2kamsnfdV4cloxLM5RUw.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_3580.srt",
+      "synopsis": "Drama basado en hechos reales sobre una madre soltera que lucha contra la corrupción policial de Los Ángeles en la década de 1920 después de que su hijo desaparece misteriosamente, enfrentándose a un sistema que intenta silenciarla y desacreditarla.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T02:57:15.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/XbOvbRLkrZhD7op"
+        }
+      ]
+    },
+    {
       "id": "tmdb_6947",
       "type": "movie",
       "title": "La aldea",
