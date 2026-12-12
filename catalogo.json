@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_8976",
+      "type": "movie",
+      "title": "Muy parecido al amor",
+      "year": "2005",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jcWCiPOoYhhq29bAicsG7fR9rAL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kRpzc3knsyOzLFOi4C4ZUbLPScu.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_8976.srt",
+      "synopsis": "Dos jóvenes se conocen durante un largo viaje en avión. Oliver (Kutcher) acaba de salir de la Universidad y tiene planes muy concretos y estrictos para lograr el éxito en los negocios y en el amor. Emily (Peet) es un alma audaz, libre y espontánea, que se siente atraída por las situaciones extremas y desenfrenadas. Son, en principio, las suyas dos formas incompatibles de ver y encarar la vida. Sin embargo, a pesar de que continúan con su dispares vidas, parece que a ambos su encuentro les ha dejado huella, algo totalmente inexplicable los mantiene unidos. De hecho, vuelven a verse, año tras año, en distintas ciudades.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T12:18:26.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/m9A2GMRbA2tbABq"
+        }
+      ]
+    },
+    {
       "id": "tmdb_138",
       "type": "movie",
       "title": "Drácula",
