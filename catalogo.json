@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_71859",
+      "type": "movie",
+      "title": "Tenemos que hablar de Kevin",
+      "year": "2011",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.5",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/p2JnJNAW2qXUTN7RWjWmGvuAucH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k7lwdrpZ92BDahx6TLdkPE65cpJ.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_71859.srt",
+      "synopsis": "Eva, una mujer satisfecha consigo misma, es autora y editora de guías de viaje. Casada desde hace años con Franklin, un fotógrafo que trabaja en publicidad, decide, con casi cuarenta años y tras muchas dudas, tener un hijo. Así nacerá Kevin. Pero, ya desde el principio, empiezan a surgir dificultades... Adaptación de la novela homónima de Lionel Shriver.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T00:04:54.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/PZBvblb1BwHAy7"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1242265",
       "type": "movie",
       "title": "Zona de riesgo",
