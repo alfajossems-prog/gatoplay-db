@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1515392",
+      "type": "movie",
+      "title": "Un mal día",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bzAtbMrSaZhCNzeAXAwJtUiOhhY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "subtitle": "",
+      "synopsis": "En el día más caótico de su vida, la madre soltera Joy intenta hasta lo imposible para cumplir la promesa que le hizo a su hija. Una comedia con Cameron Diaz.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T15:57:37.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/1qLpO04pJ8Ce3wm"
+        }
+      ]
+    },
+    {
       "id": "tmdb_250670",
       "type": "series",
       "title": "Maxton Hall: Un mundo entre nosotros",
