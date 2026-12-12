@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11172.srt",
       "synopsis": "Alex Fletcher, un ex cantante pop de los 80 que está en plena decadencia, se limita a actuar en las ferias de pueblo y otros lugares de diversión. Cuando, de repente, la diva Cora Corman lo invita a hacer un dueto en su nuevo disco, Alex, que no ha escrito una canción desde hace muchos años, tiene que crear un \"hit\" en pocos días. Pero su amiga Sophie Fisher le ayudará a escribir la letra. Al principio, Sophie, que acaba de salir de una mala relación amorosa, no tiene ánimo para colaborar con nadie. Pero, finalmente, tanto ella como Álex se dan cuenta de que deben enfrentarse a sus miedos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T10:12:59.000Z",
+      "updatedAt": "2026-12-12T10:15:25.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/zckjv7vhatna"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/qBFAv5Rp"
         }
       ]
     },
