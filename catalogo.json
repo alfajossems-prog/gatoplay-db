@@ -70,7 +70,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_51170.srt",
       "synopsis": "Boog se hace pasar por un oso pardo de un circo que se le parece mucho y le sustituye en una actuación. Sin embargo, cuando el circo decide volver a Rusia, Elliot y la pandilla tendrán que rescatarlo antes de que sea demasiado tarde.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T10:30:26.000Z",
+      "updatedAt": "2026-12-12T10:48:31.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -90,6 +90,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/TPWE7zHA"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239634"
         }
       ]
     },
