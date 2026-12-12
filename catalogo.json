@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_10996",
+      "type": "movie",
+      "title": "Stuart Little 2: La aventura continúa",
+      "year": "2002",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.8",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Aventura",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/z9cQ9EFjE1j8d09g3jT8v5ApcZE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iZJGLOk1I2mGXavJHnUuhzR48G4.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10996.srt",
+      "synopsis": "Stuart, un adorable ratón blanco, todavía vive feliz con su familia adoptiva los Littles, en el lado Este del Central Park de Manhattan. Más aventuras de ratones están cerca cuando Stuart Little, su hermano humano George, y su gato travieso Snowbell, se disponen a rescatar a una nueva amiga.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T12:25:08.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/2OvAaLVdJrfKgZ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_8976",
       "type": "movie",
       "title": "Muy parecido al amor",
