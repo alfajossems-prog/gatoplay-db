@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9838.srt",
       "synopsis": "Allan Quatermain, un famoso cazador, emprende un safari por el corazón de Africa. Al mismo tiempo, Elizabeth Curtis, acompañada de su hermano John, se interna en la zona más inhóspita del continente para buscar a su marido, desaparecido mientras buscaba las minas del Rey.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T01:20:21.000Z",
+      "updatedAt": "2026-12-12T01:20:24.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/D2R60vXrqATkopJ"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/kcmnu35wxggs"
         }
       ]
     },
