@@ -10,7 +10,7 @@
     {
       "id": "tmdb_250670",
       "type": "series",
-      "title": "Here Comes Flossie!",
+      "title": "Maxton Hall: Un mundo entre nosotros",
       "year": "1933",
       "quality": "1080p",
       "language": "LATINO",
@@ -19,12 +19,12 @@
       "genres": [
         "Comedia"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/3evtA2fcdmQNJOmVm8J5jVEUcu1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/rUXlYeDPbuNac3qvza3oSOEBWqP.jpg",
       "backdrop": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
       "subtitle": "",
       "synopsis": "Ruby Bell (Harriet Herbig-Matten), una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort (Damian Hardung), un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T15:18:23.000Z",
+      "updatedAt": "2026-12-12T15:22:28.552Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -70,7 +70,8 @@
             }
           ]
         }
-      ]
+      ],
+      "logo": ""
     },
     {
       "id": "tmdb_1844",
