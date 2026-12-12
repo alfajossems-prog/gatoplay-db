@@ -24,7 +24,7 @@
       "subtitle": "",
       "synopsis": "En el día más caótico de su vida, la madre soltera Joy intenta hasta lo imposible para cumplir la promesa que le hizo a su hija. Una comedia con Cameron Diaz.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T15:57:41.000Z",
+      "updatedAt": "2026-12-12T15:59:38.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -38,6 +38,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/ds4mqvhckapg"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/gVde3nh1"
         }
       ]
     },
