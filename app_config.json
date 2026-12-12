@@ -50,10 +50,10 @@
   "video_promo_min": 1,
   "video_promo_title": "Disfruta esta película sin interrupciones",
   "video_promo_sub": "Elimina todos los anuncios y activa Full HD + descargas offline.",
-  "startup_offer_image": "",
+  "startup_offer_image": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/ads/startup_1797041476203.jpg",
   "startup_offer_cta": "Aprovechar oferta",
-  "startup_offer_url": "",
+  "startup_offer_url": "https://t.me/GatoPlaySeller_bot",
   "video_promo_image": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/ads/video_1797039507453.jpg",
-  "video_promo_cta": "Quitar anuncios ahora",
-  "video_promo_url": ""
+  "video_promo_cta": "Saltat anuncio...",
+  "video_promo_url": "https://t.me/GatoPlaySeller_bot"
 }
