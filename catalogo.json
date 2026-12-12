@@ -59,7 +59,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10802.srt",
       "synopsis": "La joven y ambiciosa Nomi Malone (Elizabeth Berkley) viaja a Las Vegas con el objetivo de convertirse en una estrella del espectáculo. Empieza trabajando como bailarina de strip-tease, pero acaba consiguiendo una audición para cantar en el coro de una obra del Casino Stardust, donde trabaja la starlette Cristal (Gina Gershon). Sin embargo, Nomi no tardará en darse cuenta de que el mundo que la rodea es más duro y menos brillante de lo que pensaba.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T12:37:30.000Z",
+      "updatedAt": "2026-12-12T12:47:21.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -79,6 +79,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/9uUQLdnM"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239645"
         }
       ]
     },
