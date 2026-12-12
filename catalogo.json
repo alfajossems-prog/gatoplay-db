@@ -66,7 +66,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_391.srt",
       "synopsis": "Un forastero llega al pequeño pueblo de San Miguel. Silvanito, el posadero de la ciudad, le cuenta al forastero sobre una disputa entre dos familias que compiten por obtener el control de un pueblo de hombres muertos y mujeres viudas.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T01:17:03.000Z",
+      "updatedAt": "2026-12-12T01:50:23.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -86,6 +86,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://pixeldrain.com/u/tdUBo9CW"
+        },
+        {
+          "name": "VK Video",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://vkvideo.ru/video-243806275_456239588"
         }
       ]
     },
