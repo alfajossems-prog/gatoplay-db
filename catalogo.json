@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10996.srt",
       "synopsis": "Stuart, un adorable ratón blanco, todavía vive feliz con su familia adoptiva los Littles, en el lado Este del Central Park de Manhattan. Más aventuras de ratones están cerca cuando Stuart Little, su hermano humano George, y su gato travieso Snowbell, se disponen a rescatar a una nueva amiga.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T12:25:08.000Z",
+      "updatedAt": "2026-12-12T12:25:12.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -34,6 +34,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/2OvAaLVdJrfKgZ"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/eertamwhbeqo"
         }
       ]
     },
