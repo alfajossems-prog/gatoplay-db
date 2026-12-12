@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_5559",
+      "type": "movie",
+      "title": "Bee Movie: La historia de una abeja",
+      "year": "2007",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Familia",
+        "Animación",
+        "Aventura",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/9VaLteeXJub8VDbBNNDSW12LgcF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uRZhr7zzaxeidLq2eYL59ulh4vn.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_5559.srt",
+      "synopsis": "Se escucha un zumbido por todos lados acerca de Bee Movie, La historia de unaabeja, la extraordinaria comedia de Jerry Seinfeld su creador e icono cómico. El ambicioso y joven trabajador, Barry B. Benson se eleva al mundo junto con los polinesios en busca de néctar y aventuras. Pero cuando rompe una de las reglas más importantes del reino de las abejas hablando con los humanos, Barry desencadena una serie de eventos que comprueban que una pequeña abeja ¡hace una gran diferencia!",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T09:08:18.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/q66w3jG1GetRzK"
+        }
+      ]
+    },
+    {
       "id": "tmdb_4836",
       "type": "movie",
       "title": "No todo es lo que parece",
