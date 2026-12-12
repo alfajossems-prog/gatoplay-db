@@ -8,6 +8,37 @@
   },
   "items": [
     {
+      "id": "tmdb_9457",
+      "type": "movie",
+      "title": "Terror profundo",
+      "year": "1998",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.2",
+      "featured": false,
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Terror",
+        "Ciencia ficción"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/j5IC94xZd4KTtCbq5ZgnOS3zexn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/AhOphQppjWlWGo0EFsUmfrq1NlR.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9457.srt",
+      "synopsis": "En el Mar de China, un trasatlántico de lujo ha sido atacado por misteriosos monstruos marinos que han devorado a la mayor parte de la tripulación y los pasajeros. Unos mercenarios que abordan el barco para atracarlo tendrán que enfrentarse a las feroces criaturas junto a los pocos supervivientes que encuentran.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T11:08:51.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/lkMbak6w6Oim2l"
+        }
+      ]
+    },
+    {
       "id": "tmdb_2116",
       "type": "movie",
       "title": "Tiempo límite",
