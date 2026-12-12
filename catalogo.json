@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_133790",
+      "type": "movie",
+      "title": "Borrar Historial",
+      "year": "2013",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.1",
+      "featured": false,
+      "genres": [
+        "Comedia",
+        "Película de TV"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lFKwVLk9lj5n3pD42WgDJFL6oUh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/imDgNfzjdoCpi5dZWwqxuPehCYf.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_133790.srt",
+      "synopsis": "Tras un terrible fracaso laboral, Nathan Flomm decide mudarse a una isla y cambia de nombre, pero diez años después, su pasado estará de regreso.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T07:39:48.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/o67JO28GJ8sjlb"
+        }
+      ]
+    },
+    {
       "id": "tmdb_4970",
       "type": "movie",
       "title": "Espíritus ocultos: En compañía del miedo",
