@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_711",
+      "type": "movie",
+      "title": "Descubriendo a Forrester",
+      "year": "2000",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.1",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/e3pixypDGkiiIav9Nv4TKHLiqKE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eQnIwnhDuHQiSks3dy0zwrJydWU.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_711.srt",
+      "synopsis": "Conocido en su barrio por su condición de solitario, Forrester es un hombre cuyo misterio y excentricidad son casi míticos. Cuando Jamal, un destacado estudiante y atleta negro logra colarse en su apartamento con una cartera repleta de trabajos literarios, de manera inesperada e insólita, se establece entre ellos una relación altamente provechosa.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T09:34:22.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/j4moDAYeLmUz0XX"
+        }
+      ]
+    },
+    {
       "id": "tmdb_257444",
       "type": "movie",
       "title": "El Niño",
