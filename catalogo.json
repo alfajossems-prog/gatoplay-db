@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_154400",
+      "type": "movie",
+      "title": "La Entrega (The Drop)",
+      "year": "2014",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/15ODu72Q8Z6uFwefH8U0vjYZ75v.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tzHrelx6UVmZgbRbTkvseG7Fv8o.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_154400.srt",
+      "synopsis": "En Brooklyn, un solitario camarero rescata a un cachorro de un cubo de basura. Sus problemas empiezan cuando aparece el dueño del animal, un hombre con problemas mentales que, además, está involucrado en una conspiración criminal que se planea en el bar en el que trabaja el camarero.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T08:07:09.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/DG9M6wQrkmhkkqY"
+        }
+      ]
+    },
+    {
       "id": "tmdb_14317",
       "type": "movie",
       "title": "Los Thornberrys: la película",
