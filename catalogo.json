@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_13195",
+      "type": "movie",
+      "title": "Un plan brillante",
+      "year": "2007",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.8",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/abBWdU9i9INjYQVyIc0w8GS82CQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8nbinRJQus4ohpQf0FyD3NKJllo.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_13195.srt",
+      "synopsis": "Londres, años sesenta. Laura Quinn (Demi Moore) trabaja en la London Diamond Corporation, la principal empresa de diamantes del mundo. Es una ejecutiva volcada en su trabajo, pero siente una enorme frustración al comprobar cómo su carrera se ve obstaculizada por el machismo dominante. En esas circunstancias, decide aliarse con el señor Hobbs (Michael Caine), un veterano y modesto empleadodel servicio de limpieza que le asegura que tiene un plan perfecto para dar un golpe espectacular que no dejará rastro alguno.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T03:05:07.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/MZYOJz2Yp3tm8G2"
+        }
+      ]
+    },
+    {
       "id": "tmdb_3580",
       "type": "movie",
       "title": "El sustituto",
