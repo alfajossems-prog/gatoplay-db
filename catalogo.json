@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_819",
+      "type": "movie",
+      "title": "Los hijos de la calle",
+      "year": "1996",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "7.6",
+      "featured": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3ZMOGc7fVRh61naFIyidzahW40H.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sDhABATFQX8nfTHShTfH8HeqKY1.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_819.srt",
+      "synopsis": "Durante los años 60, la iglesia de los Santos Ángeles y su escuela eran el centro de la “Cocina del Infierno”, un barrio marginal de Nueva York. Allí podían refugiarse los niños marginados. John, Lorenzo, Michael y Tommy son cuatro amigos que tratan de sobrevivir en un barrio de inmigrantes y cuya única guía moral es el padre Robert Carillo, un tipo criado en las calles que intenta que no se desvíen del buen camino. Sin embargo, tras una fechoría colectiva en la que casi muere un hombre, los cuatro muchachos son enviados al Hogar Wilkinson.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T12:51:21.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/v90bd4XkB1fJYk"
+        }
+      ]
+    },
+    {
       "id": "tmdb_4148",
       "type": "movie",
       "title": "Sólo un sueño",
