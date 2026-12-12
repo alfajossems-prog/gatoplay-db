@@ -26,7 +26,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1451344.srt",
       "synopsis": "Un detective se une al nuevo esposo de su ex para encontrar a quienes la secuestraron. ¿Este singular dúo podrá superar sus diferencias para lograr un rescate increíble?",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T10:32:51.000Z",
+      "updatedAt": "2026-12-12T10:34:07.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -40,6 +40,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://voe.sx/e/fgnjzxyqqrpc"
+        },
+        {
+          "name": "Pixeldrain",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://pixeldrain.com/u/hqH597eK"
         }
       ]
     },
