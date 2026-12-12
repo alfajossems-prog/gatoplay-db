@@ -25,7 +25,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9792.srt",
       "synopsis": "La película gira en torno a los Carter, una familia de clase media cuyas vacaciones, acompañando a sus padres en sus bodas de plata, quedan truncadas cuando su caravana sufre un extraño accidente en el desierto de Nuevo México. Aislados del mundo, pronto se darán cuenta de que no están solos: en las colinas habita una estirpe de sanguinarios mutantes fruto de las continuas pruebas nucleares del ejército,como son Gruñidos y Slott y que no dudarán en aniquilar a los Carter de las formas más espeluznantes.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T13:31:33.000Z",
+      "updatedAt": "2026-12-12T13:31:37.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -33,6 +33,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/BQzbPlzZdkuyedD"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/fia4ki7hi3fx"
         }
       ]
     },
