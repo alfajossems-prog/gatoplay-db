@@ -8,6 +8,35 @@
   },
   "items": [
     {
+      "id": "tmdb_10361",
+      "type": "movie",
+      "title": "Feroz II",
+      "year": "2004",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.5",
+      "featured": false,
+      "genres": [
+        "Terror",
+        "Fantasía"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gA6gtBa0fWiC3KkEkyPAyhkoFlY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lhiLBuFJcRC0wkjsj04vfAfZWPm.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_10361.srt",
+      "synopsis": "Tras una sobredosis de la droga que la protege de convertirse en hombre lobo, Brigitte es encerrada en una clínica de rehabilitación para drogadictos. Sin las dosis, su transformación empieza a acelerarse. Todo empeora cuando, además, será perseguida por el fantasma de su hermana y por otro licántropo.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T07:06:51.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/4wlOWJZDrbUGpg"
+        }
+      ]
+    },
+    {
       "id": "tmdb_1817",
       "type": "movie",
       "title": "Enlace Mortal",
