@@ -27,7 +27,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_11619.srt",
       "synopsis": "Rodderick 'Roddy' St. James es un ratón doméstico convencido de que tiene la vida solucionada; vive en un barrio de Kensington en Londres siendo la mascota de Tabitha, una niña de familia pudiente. La familia sale de vacaciones quedando Roddy completamente solo jugando con sus únicos \"amigos\", es decir, varios muñecos.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-12T03:33:18.000Z",
+      "updatedAt": "2026-12-12T03:33:22.000Z",
       "updatedBy": "GatoPlay",
       "servers": [
         {
@@ -35,6 +35,12 @@
           "quality": "1080p",
           "format": "MP4",
           "url": "https://streamtape.com/e/XAAQD9213LC3jx"
+        },
+        {
+          "name": "VOE",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://voe.sx/e/y8a5hkrvucu0"
         }
       ]
     },
