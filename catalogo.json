@@ -8,6 +8,36 @@
   },
   "items": [
     {
+      "id": "tmdb_9838",
+      "type": "movie",
+      "title": "Las minas del rey Salomón",
+      "year": "1985",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "5.4",
+      "featured": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4JFTYyQubmv9k48wPXeZjzy8IA6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aVgqxRQ8M8aJnfO1eUZEmNJSTxm.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_9838.srt",
+      "synopsis": "Allan Quatermain, un famoso cazador, emprende un safari por el corazón de Africa. Al mismo tiempo, Elizabeth Curtis, acompañada de su hermano John, se interna en la zona más inhóspita del continente para buscar a su marido, desaparecido mientras buscaba las minas del Rey.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T01:20:21.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/D2R60vXrqATkopJ"
+        }
+      ]
+    },
+    {
       "id": "tmdb_391",
       "type": "movie",
       "title": "Por un puñado de dólares",
