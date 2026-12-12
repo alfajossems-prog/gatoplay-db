@@ -41,7 +41,7 @@
   "promo_campaign_id": "promo_1",
   "price_1m": 59,
   "price_3m": 149,
-  "startup_offer_enabled": false,
+  "startup_offer_enabled": true,
   "startup_offer_badge": "OFERTA LIMITADA",
   "startup_offer_cooldown_h": 12,
   "startup_offer_title": "Hazte Premium hoy",
