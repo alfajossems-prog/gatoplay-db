@@ -8,6 +8,34 @@
   },
   "items": [
     {
+      "id": "tmdb_1398050",
+      "type": "movie",
+      "title": "Licencia para robar",
+      "year": "2026",
+      "quality": "1080p",
+      "language": "LATINO",
+      "rating": "6.9",
+      "featured": false,
+      "genres": [
+        "Comedia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vw753Z5X1HYTdNwbNAJKJZY88aM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3fs6Encf71ChabAKV6VrnpQRrjV.jpg",
+      "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_1398050.srt",
+      "synopsis": "Jeremy, estudiante de último curso de instituto, no quiere cortar con su novia, Samantha, que ya está en la universidad. Cuando ella le llama borracha, él piensa que lo va a dejar y roba un coche de autoescuela con tres compañeros para ir a Chapel Hill y reconquistarla. A lo largo de 24 caóticas horas, los persiguen agentes de seguridad, delincuentes y sus propias malas decisiones.",
+      "createdBy": "GatoPlay",
+      "updatedAt": "2026-12-12T08:17:34.000Z",
+      "updatedBy": "GatoPlay",
+      "servers": [
+        {
+          "name": "Streamtape",
+          "quality": "1080p",
+          "format": "MP4",
+          "url": "https://streamtape.com/e/Xoo9ae4vJJhXeD"
+        }
+      ]
+    },
+    {
       "id": "tmdb_154400",
       "type": "movie",
       "title": "La Entrega (The Drop)",
