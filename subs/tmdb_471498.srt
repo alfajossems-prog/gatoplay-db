@@ -1,0 +1,4618 @@
+1
+00:00:08,615 --> 00:00:11,990
+<i>NETFLIX PRESENTA</i>
+
+2
+00:05:38,490 --> 00:05:41,198
+¡Auxilio!
+
+3
+00:05:45,531 --> 00:05:47,406
+¡Auxilio!
+
+4
+00:06:16,573 --> 00:06:19,823
+Falla del sistema. Nivel de oxígeno: 35%
+
+5
+00:06:20,448 --> 00:06:23,198
+¿Dónde estoy?
+
+6
+00:06:25,656 --> 00:06:29,149
+Soy tu Médico Interfaz
+y Ligazón de Operaciones,
+
+7
+00:06:29,240 --> 00:06:32,990
+MILO, programado para responder
+a tus necesidades médicas.
+
+8
+00:06:33,698 --> 00:06:35,990
+Alguien... ¿Quién...?
+
+9
+00:06:38,656 --> 00:06:41,274
+¿Qué pasó? ¿Por qué no puedo recordar?
+
+10
+00:06:41,365 --> 00:06:43,573
+Estás muy agitada.
+
+11
+00:06:44,323 --> 00:06:46,198
+- ¿Quieres un sedante?
+- No.
+
+12
+00:06:49,198 --> 00:06:52,073
+Déjame salir.
+
+13
+00:06:53,865 --> 00:06:56,490
+No puedo acceder a esa petición por ahora.
+
+14
+00:06:58,615 --> 00:06:59,865
+¿Qué pasa?
+
+15
+00:07:01,406 --> 00:07:05,774
+¿Me drogaste? ¿Alguien...? ¿Quién?
+
+16
+00:07:05,865 --> 00:07:08,149
+MILO, ¿qué está pasando?
+
+17
+00:07:08,240 --> 00:07:10,865
+- ¿Quieres un informe de situación?
+- Sí.
+
+18
+00:07:11,781 --> 00:07:12,906
+Falla detectada.
+
+19
+00:07:13,656 --> 00:07:18,365
+El calor en el procesador 3-54
+disminuyó las reservas de oxígeno.
+
+20
+00:07:18,865 --> 00:07:21,198
+Suspensión de la criogenia médica.
+
+21
+00:07:22,656 --> 00:07:24,115
+¿"Criogenia"?
+
+22
+00:07:27,573 --> 00:07:28,573
+El hospital.
+
+23
+00:07:29,406 --> 00:07:31,031
+Bien, estoy en el hospital.
+
+24
+00:07:33,115 --> 00:07:36,615
+¡Auxilio! Ayúdenme.
+
+25
+00:07:37,615 --> 00:07:40,531
+¡Estoy despierta! ¿Hay alguien ahí?
+
+26
+00:07:41,740 --> 00:07:45,531
+Por favor. ¡Estoy despierta!
+
+27
+00:07:56,073 --> 00:07:57,281
+¿Me oyen?
+
+28
+00:07:58,031 --> 00:08:01,198
+¿Hay alguien ahí?
+¿Pueden oírme? ¡Estoy despierta!
+
+29
+00:08:03,198 --> 00:08:04,490
+¡Auxilio!
+
+30
+00:08:06,615 --> 00:08:08,531
+¿Hay alguien ahí? ¿Pueden oírme?
+
+31
+00:08:10,906 --> 00:08:13,815
+¡Auxilio! Ayúdenme.
+
+32
+00:08:13,906 --> 00:08:16,024
+Nivel de oxígeno: 34%
+
+33
+00:08:16,115 --> 00:08:18,490
+ESTADO NORMAL
+EXPOSICIÓN INTERNA 27.4
+
+34
+00:08:28,156 --> 00:08:30,690
+Bien.
+
+35
+00:08:30,781 --> 00:08:34,115
+Una cápsula criogénica.
+
+36
+00:08:35,740 --> 00:08:38,857
+Estoy enferma. Debo estar enferma.
+
+37
+00:08:38,948 --> 00:08:41,365
+Estoy en fase terminal. Voy a morir.
+
+38
+00:08:47,406 --> 00:08:51,781
+Bien. Normalmente,
+las unidades médicas están monitoreadas,
+
+39
+00:08:53,406 --> 00:08:55,990
+pero aquí hay un problema.
+
+40
+00:08:58,615 --> 00:09:01,948
+Alguien vendrá.
+Si hay un problema, alguien vendrá.
+
+41
+00:09:06,406 --> 00:09:10,365
+MILO, ¿le informaste a alguien
+de la falla en mi cápsula?
+
+42
+00:09:10,948 --> 00:09:14,982
+Diagnóstico de falla
+enviado a las 04:32 GMT.
+
+43
+00:09:15,073 --> 00:09:18,024
+Recibido a las 04:33 GMT.
+
+44
+00:09:18,115 --> 00:09:19,740
+¿Alguien está viniendo?
+
+45
+00:09:20,406 --> 00:09:22,073
+Aún no hubo respuesta.
+
+46
+00:09:33,240 --> 00:09:35,940
+Todo estará bien. Saben que desperté.
+
+47
+00:09:36,031 --> 00:09:39,281
+Estoy en un hospital.
+Estoy a salvo. Todo estará bien.
+
+48
+00:09:42,823 --> 00:09:43,990
+No es una caja.
+
+49
+00:09:46,031 --> 00:09:48,149
+No es una caja.
+
+50
+00:09:48,240 --> 00:09:50,615
+Concéntrate. Concéntrate en respirar.
+
+51
+00:09:51,198 --> 00:09:52,698
+En respirar. El viento.
+
+52
+00:09:57,573 --> 00:09:59,406
+Respira. Eso es.
+
+53
+00:10:03,031 --> 00:10:04,656
+No estoy en una caja.
+
+54
+00:10:21,240 --> 00:10:22,406
+No es una caja.
+
+55
+00:10:35,698 --> 00:10:36,781
+MILO,
+
+56
+00:10:37,948 --> 00:10:38,948
+¿quién soy?
+
+57
+00:10:43,115 --> 00:10:44,406
+¿Cómo me llamo?
+
+58
+00:10:46,656 --> 00:10:48,656
+MILO, identificación del paciente.
+
+59
+00:10:50,490 --> 00:10:54,406
+Identidad del paciente: Omicron 267.
+
+60
+00:10:56,490 --> 00:10:57,490
+Especifica.
+
+61
+00:10:58,865 --> 00:11:01,740
+Eres la bioforma Omicron 267.
+
+62
+00:11:05,490 --> 00:11:08,115
+Muéstrame una imagen de la bioforma.
+
+63
+00:11:35,323 --> 00:11:39,274
+MILO, ¿con qué nombre está registrado
+el paciente Omicron 267?
+
+64
+00:11:39,365 --> 00:11:43,740
+Omicron 267 está registrado
+como Omicron 267.
+
+65
+00:11:47,656 --> 00:11:49,323
+Eso ayuda. Gracias.
+
+66
+00:11:51,073 --> 00:11:52,365
+Cierra la imagen.
+
+67
+00:12:34,156 --> 00:12:36,240
+Nivel de oxígeno: 33%
+
+68
+00:12:36,740 --> 00:12:40,865
+Sugiero reducir el consumo
+para retrasar la asfixia.
+
+69
+00:13:04,531 --> 00:13:06,448
+¿Qué tengo? ¿Por qué estoy aquí?
+
+70
+00:13:08,073 --> 00:13:11,732
+¿Quieres acceder
+al diagnóstico médico del paciente 267?
+
+71
+00:13:11,823 --> 00:13:13,906
+Sí.
+
+72
+00:13:16,156 --> 00:13:18,156
+Buscando el diagnóstico médico.
+
+73
+00:13:21,448 --> 00:13:22,656
+Vine aquí a curarme.
+
+74
+00:13:25,281 --> 00:13:27,490
+Informe médico no disponible.
+
+75
+00:13:28,490 --> 00:13:30,656
+¿Qué? ¿Por qué? Tú me lo ofreciste.
+
+76
+00:13:31,448 --> 00:13:34,781
+Reanimación criogénica incompleta.
+
+77
+00:13:36,198 --> 00:13:37,365
+¿Cuánto tomará?
+
+78
+00:13:38,490 --> 00:13:40,990
+Siete minutos y cincuenta y tres segundos.
+
+79
+00:13:47,490 --> 00:13:48,531
+MILO.
+
+80
+00:13:49,823 --> 00:13:52,232
+MILO, por favor, te lo ruego, abre.
+
+81
+00:13:52,323 --> 00:13:54,031
+Déjame salir, por favor.
+
+82
+00:13:57,906 --> 00:14:00,740
+Por favor. Déjame salir.
+
+83
+00:14:07,156 --> 00:14:10,448
+¿MILO? MILO, desbloqueo.
+
+84
+00:14:11,240 --> 00:14:14,149
+No se recomienda
+proceder a desbloquear ahora.
+
+85
+00:14:14,240 --> 00:14:15,781
+Procede a desbloquear.
+
+86
+00:14:16,490 --> 00:14:17,490
+Iniciando.
+
+87
+00:14:22,990 --> 00:14:24,823
+Código de autorización.
+
+88
+00:14:28,115 --> 00:14:30,940
+Por favor, ingresa la contraseña
+para continuar.
+
+89
+00:14:31,031 --> 00:14:33,115
+No la tengo. ¡No la tengo!
+
+90
+00:14:34,615 --> 00:14:38,198
+- Esperando el código de autorización.
+- ¡No tengo el código!
+
+91
+00:14:39,240 --> 00:14:40,906
+Procedimiento interrumpido.
+
+92
+00:14:44,156 --> 00:14:45,281
+El sistema.
+
+93
+00:14:47,656 --> 00:14:49,781
+El sistema pudo transmitir.
+
+94
+00:14:50,740 --> 00:14:53,656
+MILO, quiero llamar al exterior.
+
+95
+00:14:54,615 --> 00:14:57,815
+Las comunicaciones externas
+no están disponibles ahora.
+
+96
+00:14:57,906 --> 00:14:59,990
+¿Cómo se transmitió el diagnóstico?
+
+97
+00:15:00,490 --> 00:15:03,490
+Todos los datos se transmiten
+por la línea central.
+
+98
+00:15:04,240 --> 00:15:07,865
+¿Y puedes usar esa línea
+para enviar una transmisión de audio?
+
+99
+00:15:08,365 --> 00:15:09,774
+- Afirmativo.
+- Bien.
+
+100
+00:15:09,865 --> 00:15:14,365
+- ¿Deseas activar la transmisión ahora?
+- Sí. Llama al centro de operaciones.
+
+101
+00:15:14,865 --> 00:15:18,156
+El centro de operaciones
+no figura en los datos.
+
+102
+00:15:19,115 --> 00:15:21,065
+Llama...
+
+103
+00:15:21,156 --> 00:15:23,073
+Llama a la Policía, MILO.
+
+104
+00:15:23,990 --> 00:15:27,607
+Hay 247 números de contacto de la Policía.
+
+105
+00:15:27,698 --> 00:15:30,323
+- ¿A cuál llamo?
+- Al primero de la lista.
+
+106
+00:15:34,156 --> 00:15:36,315
+- Hola.
+- Hola. ¿Puede oírme?
+
+107
+00:15:36,406 --> 00:15:38,899
+Se comunicó
+con el Departamento de Policía.
+
+108
+00:15:38,990 --> 00:15:44,065
+Todas las llamadas quedan grabadas.
+Para denunciar o prevenir un delito...
+
+109
+00:15:44,156 --> 00:15:45,899
+- Diga.
+- ¿Hola? Hola.
+
+110
+00:15:45,990 --> 00:15:47,565
+- Señora, no...
+- ¿Me oye?
+
+111
+00:15:47,656 --> 00:15:50,073
+Bien. Estoy encerrada.
+
+112
+00:15:51,323 --> 00:15:53,940
+- ¿Hola? ¿Me oye?
+- No la oigo bien.
+
+113
+00:15:54,031 --> 00:15:57,149
+Estoy en una cápsula criogénica
+casi sin oxígeno.
+
+114
+00:15:57,240 --> 00:15:58,815
+¿Una cápsula médica?
+
+115
+00:15:58,906 --> 00:16:01,774
+Sí. Está sellada.
+No puedo salir. Deben ayudarme.
+
+116
+00:16:01,865 --> 00:16:05,482
+- Bien. ¿En qué hospital está?
+- No sé. Desperté encerrada.
+
+117
+00:16:05,573 --> 00:16:08,357
+No recuerdo nada.
+Está sellada, no puedo salir.
+
+118
+00:16:08,448 --> 00:16:09,940
+Intente avisar a alguien.
+
+119
+00:16:10,031 --> 00:16:13,399
+Lo hice. Golpeé.
+Lo intenté, pero no vino nadie.
+
+120
+00:16:13,490 --> 00:16:17,649
+- Bien. Deme su nombre y dirección.
+- No lo sé.
+
+121
+00:16:17,740 --> 00:16:22,406
+- Hacer una denuncia falsa es un delito.
+- No, debe creerme. Ayúdeme. Por favor.
+
+122
+00:16:23,698 --> 00:16:29,531
+- ¿Es en serio?
+- Sí. ¿Puede rastrear mi llamada?
+
+123
+00:16:31,365 --> 00:16:32,365
+Muy bien.
+
+124
+00:16:34,573 --> 00:16:37,573
+Intente recordar algo.
+Cualquier cosa que nos ayude.
+
+125
+00:16:39,531 --> 00:16:42,107
+- No sé...
+- Lo último que recuerda.
+
+126
+00:16:42,198 --> 00:16:43,948
+Un hospital, creo.
+
+127
+00:16:44,948 --> 00:16:46,607
+La sala de emergencias.
+
+128
+00:16:46,698 --> 00:16:48,281
+No sé, está borroso.
+
+129
+00:16:49,365 --> 00:16:51,156
+- Tengo miedo.
+- Tranquilícese.
+
+130
+00:16:51,656 --> 00:16:53,281
+Tranquila, la sacaremos.
+
+131
+00:16:56,115 --> 00:16:57,732
+La computadora...
+
+132
+00:16:57,823 --> 00:17:01,982
+La computadora tiene que saber.
+MILO, ubicación de la unidad.
+
+133
+00:17:02,073 --> 00:17:05,156
+Imposible determinar
+la ubicación de la unidad.
+
+134
+00:17:07,073 --> 00:17:09,440
+¿Ya me localizaron?
+
+135
+00:17:09,531 --> 00:17:11,899
+No. Nos cuesta localizar su transmisor.
+
+136
+00:17:11,990 --> 00:17:14,524
+- ¿Qué quiere decir?
+- Acotamos la búsqueda.
+
+137
+00:17:14,615 --> 00:17:16,899
+Tal vez estoy enterrada bajo tierra.
+
+138
+00:17:16,990 --> 00:17:20,274
+- Intente mantener la calma.
+- Quizá me enterraron viva.
+
+139
+00:17:20,365 --> 00:17:22,482
+- Cálmese.
+- ¡No me diga que me calme!
+
+140
+00:17:22,573 --> 00:17:25,774
+Escuche, dígame todo lo que pueda
+sobre la cápsula.
+
+141
+00:17:25,865 --> 00:17:28,690
+El fabricante,
+el número de serie, lo que sea.
+
+142
+00:17:28,781 --> 00:17:30,490
+- Bien.
+- Busque.
+
+143
+00:17:31,865 --> 00:17:33,315
+- ¿Sigue ahí?
+- Sí.
+
+144
+00:17:33,406 --> 00:17:34,899
+Fabricado por Cryosalide.
+
+145
+00:17:34,990 --> 00:17:41,698
+Número de serie: 7485945375 - 267.
+
+146
+00:17:42,448 --> 00:17:43,990
+¿Me localizaron?
+
+147
+00:17:44,823 --> 00:17:46,781
+Aún tenemos problemas.
+
+148
+00:17:47,365 --> 00:17:49,024
+Estoy bajo tierra, ¿no?
+
+149
+00:17:49,115 --> 00:17:51,399
+Si es así, nunca me encontrarán.
+
+150
+00:17:51,490 --> 00:17:53,732
+Escúcheme, señora. La encontraremos.
+
+151
+00:17:53,823 --> 00:17:55,815
+Debo transferirla a mi superior.
+
+152
+00:17:55,906 --> 00:17:58,190
+¿Qué? No, no puede dejarme.
+
+153
+00:17:58,281 --> 00:18:01,865
+- No la dejaré. La línea sigue abierta.
+- No, no puede irse.
+
+154
+00:18:03,156 --> 00:18:04,857
+Será sólo un minuto. No más.
+
+155
+00:18:04,948 --> 00:18:06,323
+No se vaya, por favor.
+
+156
+00:18:06,823 --> 00:18:08,365
+Transferiremos su llamada.
+
+157
+00:18:11,323 --> 00:18:13,482
+Debí haber aceptado el sedante.
+
+158
+00:18:13,573 --> 00:18:15,906
+- ¿Quieres un sedante?
+- No.
+
+159
+00:18:23,073 --> 00:18:24,781
+Falla en la conexión.
+
+160
+00:18:30,823 --> 00:18:32,031
+Concéntrate.
+
+161
+00:18:32,906 --> 00:18:34,815
+Bien.
+
+162
+00:18:34,906 --> 00:18:39,274
+Las unidades criogénicas
+son laboratorios médicos.
+
+163
+00:18:39,365 --> 00:18:43,823
+MILO, ¿puedes hacer
+un análisis de ADN de Omicron 267?
+
+164
+00:18:44,531 --> 00:18:45,531
+Afirmativo.
+
+165
+00:18:51,740 --> 00:18:53,406
+Análisis de ADN completo.
+
+166
+00:18:54,240 --> 00:18:57,781
+- Busca una coincidencia genética.
+- Coincidencia encontrada.
+
+167
+00:19:02,406 --> 00:19:05,948
+BÚSQUEDA DE ADN: OMICRON 267
+
+168
+00:19:20,531 --> 00:19:22,031
+"Elizabeth Hansen".
+
+169
+00:19:23,323 --> 00:19:24,323
+Elizabeth.
+
+170
+00:19:26,656 --> 00:19:27,656
+Elizabeth.
+
+171
+00:19:30,781 --> 00:19:31,990
+Liz.
+
+172
+00:19:33,490 --> 00:19:34,573
+Liz.
+
+173
+00:19:39,531 --> 00:19:40,531
+¿Hay alguien ahí?
+
+174
+00:19:42,198 --> 00:19:45,406
+¡Ayuda! ¿Pueden oírme? ¿Hay alguien ahí?
+
+175
+00:19:46,073 --> 00:19:47,406
+¿Me oyen?
+
+176
+00:19:47,948 --> 00:19:49,448
+¡Auxilio! ¿Me oyen?
+
+177
+00:19:50,615 --> 00:19:52,315
+- Llamada entrante.
+- ¿Hola?
+
+178
+00:19:52,406 --> 00:19:53,357
+- ¿Señora?
+- Sí.
+
+179
+00:19:53,448 --> 00:19:54,399
+¿Señora?
+
+180
+00:19:54,490 --> 00:19:55,490
+¿Me oye?
+
+181
+00:19:55,990 --> 00:19:58,774
+Me llamo Elizabeth Hansen,
+pero me dicen Liz.
+
+182
+00:19:58,865 --> 00:20:00,857
+Bien. Eso es bueno. Nos ayudará.
+
+183
+00:20:00,948 --> 00:20:04,315
+Soy el Capitán Moreau
+de Ciencia y Tecnología.
+
+184
+00:20:04,406 --> 00:20:05,573
+¿Sabe si...?
+
+185
+00:20:06,448 --> 00:20:08,274
+¿Hola? No.
+
+186
+00:20:08,365 --> 00:20:10,024
+¿Hola?
+
+187
+00:20:10,115 --> 00:20:12,274
+- Amplificación de red.
+- ¿Elizabeth?
+
+188
+00:20:12,365 --> 00:20:14,982
+- ¿Me oye?
+- Hola, ¿me oye?
+
+189
+00:20:15,073 --> 00:20:18,399
+- Sí. No vuelva a irse.
+- No, no iré a ningún lado.
+
+190
+00:20:18,490 --> 00:20:21,357
+Me quedaré con usted.
+¿Cuánto oxígeno tiene?
+
+191
+00:20:21,448 --> 00:20:23,024
+¿Por qué? ¿Me encontraron?
+
+192
+00:20:23,115 --> 00:20:27,115
+¿Liz? No, concéntrese. Es importante.
+¿Cuál es su nivel de oxígeno?
+
+193
+00:20:29,448 --> 00:20:30,698
+Estoy en 31%
+
+194
+00:20:31,281 --> 00:20:34,440
+- ¿Cuánto tiempo tenemos?
+- ¿Cuánto tiempo para qué?
+
+195
+00:20:34,531 --> 00:20:37,615
+Escúcheme, Liz.
+Necesito saber cuánto tiempo tenemos.
+
+196
+00:20:41,365 --> 00:20:43,490
+¿Elizabeth? ¿Liz? ¿Está ahí?
+
+197
+00:20:45,156 --> 00:20:48,482
+MILO, ¿cuánto tiempo queda
+hasta que se acabe el oxígeno?
+
+198
+00:20:48,573 --> 00:20:52,690
+Tiempo máximo estimado
+con consumo moderado: 72 minutos.
+
+199
+00:20:52,781 --> 00:20:54,940
+Con el nivel de consumo actual:
+
+200
+00:20:55,031 --> 00:20:56,031
+43 minutos.
+
+201
+00:20:56,448 --> 00:20:57,948
+¿Cuarenta y tres minutos?
+
+202
+00:20:58,698 --> 00:21:01,357
+Necesito que me diga todo lo que recuerda.
+
+203
+00:21:01,448 --> 00:21:05,649
+Lo que sea. Conducta sospechosa,
+alguien que podría querer hacerle daño.
+
+204
+00:21:05,740 --> 00:21:08,399
+¿Hacerme daño? No lo creo, no.
+
+205
+00:21:08,490 --> 00:21:11,565
+- Tal vez, pero no sé.
+- Necesito que piense.
+
+206
+00:21:11,656 --> 00:21:14,899
+¿Qué me oculta? ¿Qué pasa?
+
+207
+00:21:14,990 --> 00:21:18,365
+- Intente concentrarse, por favor.
+- No me dice la verdad.
+
+208
+00:21:19,115 --> 00:21:20,115
+Dígame.
+
+209
+00:21:21,906 --> 00:21:24,232
+Sabe dónde estoy y no me lo dice, ¿no?
+
+210
+00:21:24,323 --> 00:21:26,857
+No, no logramos localizarla.
+
+211
+00:21:26,948 --> 00:21:27,948
+¿Qué?
+
+212
+00:21:28,490 --> 00:21:32,365
+Según el fabricante,
+esa unidad se destruyó hace tres años.
+
+213
+00:21:36,906 --> 00:21:38,031
+¿Hace tres años?
+
+214
+00:21:39,323 --> 00:21:40,615
+Lo siento, Liz.
+
+215
+00:21:46,656 --> 00:21:50,565
+MILO, chequeo médico completo
+de Omicron 267.
+
+216
+00:21:50,656 --> 00:21:52,190
+Parámetros normales.
+
+217
+00:21:52,281 --> 00:21:54,774
+No se detectaron
+enfermedades ni anomalías.
+
+218
+00:21:54,865 --> 00:21:56,399
+- No estoy enferma.
+- Liz...
+
+219
+00:21:56,490 --> 00:21:59,732
+- Necesito que sea fuerte.
+- ¡No estoy enferma!
+
+220
+00:21:59,823 --> 00:22:03,607
+Esperanza de vida
+del paciente Omicron 267: 82 años.
+
+221
+00:22:03,698 --> 00:22:05,656
+No debería estar aquí.
+
+222
+00:22:06,323 --> 00:22:08,690
+¡Alguien me puso aquí!
+
+223
+00:22:08,781 --> 00:22:10,399
+¡No estoy enferma!
+
+224
+00:22:10,490 --> 00:22:11,490
+Atención.
+
+225
+00:22:12,323 --> 00:22:17,365
+Presión arterial: 210/130. Pulso 142 ppm.
+
+226
+00:22:19,156 --> 00:22:20,156
+Liz, ¿está ahí?
+
+227
+00:22:21,531 --> 00:22:23,031
+Quédese conmigo, ¿sí?
+
+228
+00:22:24,323 --> 00:22:26,149
+La sacaremos de ahí. Escúcheme.
+
+229
+00:22:26,240 --> 00:22:28,656
+Concéntrese en mi voz. ¿Puede hacer eso?
+
+230
+00:22:30,448 --> 00:22:34,232
+Eso es. Cálmese.
+Es difícil, pero debe mantener la calma.
+
+231
+00:22:34,323 --> 00:22:38,399
+No se agite. Liz, la encontraremos.
+Hacemos todo lo que podemos.
+
+232
+00:22:38,490 --> 00:22:40,615
+¿Sí? ¿Y qué están haciendo ahora?
+
+233
+00:22:41,115 --> 00:22:44,315
+Mis hombres
+están revisando su información personal.
+
+234
+00:22:44,406 --> 00:22:47,107
+Y un equipo irá a ver al fabricante.
+
+235
+00:22:47,198 --> 00:22:48,232
+Cryosalide.
+
+236
+00:22:48,323 --> 00:22:50,865
+Necesito los códigos para abrir la unidad.
+
+237
+00:22:52,240 --> 00:22:53,440
+- ¿Los códigos?
+- Sí.
+
+238
+00:22:53,531 --> 00:22:54,531
+Bien.
+
+239
+00:22:55,781 --> 00:22:57,357
+Intentaré conseguirlos.
+
+240
+00:22:57,448 --> 00:22:59,524
+- ¿Cuánto llevará?
+- No sé.
+
+241
+00:22:59,615 --> 00:23:03,524
+Son las 2:00 de la mañana,
+y no son muy colaboradores.
+
+242
+00:23:03,615 --> 00:23:06,274
+Necesitamos una citación. Estamos en eso.
+
+243
+00:23:06,365 --> 00:23:09,065
+Pronto le daremos los códigos.
+Pero tarda más...
+
+244
+00:23:09,156 --> 00:23:11,107
+- ¿Hola? ¡No!
+- No...
+
+245
+00:23:11,198 --> 00:23:13,698
+- Amplificación de red en curso.
+- ¡No!
+
+246
+00:23:14,323 --> 00:23:17,573
+- Amplificación de red en curso.
+- ¿Hola?
+
+247
+00:23:18,323 --> 00:23:19,531
+MILO, reconexión.
+
+248
+00:23:20,115 --> 00:23:22,490
+- Conexión perdida.
+- Inténtalo de nuevo.
+
+249
+00:23:23,073 --> 00:23:24,649
+La conexión falló.
+
+250
+00:23:24,740 --> 00:23:28,240
+Inténtalo de nuevo.
+
+251
+00:23:29,240 --> 00:23:31,774
+- ¡Inténtalo de nuevo!
+- La conexión falló.
+
+252
+00:23:31,865 --> 00:23:35,815
+- Necesito los códigos.
+- Número sin asignar. Verifique el número.
+
+253
+00:23:35,906 --> 00:23:37,274
+Inténtalo de nuevo.
+
+254
+00:23:37,365 --> 00:23:39,774
+- La conexión falló.
+- Número sin asignar.
+
+255
+00:23:39,865 --> 00:23:42,365
+- De nuevo.
+- Verifique el número.
+
+256
+00:23:57,740 --> 00:24:02,198
+Nivel de oxígeno: 29%
+Probabilidad de supervivencia: 0%
+
+257
+00:24:04,615 --> 00:24:08,274
+- ¿Qué es eso?
+- Inicio de cuidados paliativos.
+
+258
+00:24:08,365 --> 00:24:12,815
+- Protocolo de sedación obligatoria.
+- ¿Qué? Nada de cuidados paliativos.
+
+259
+00:24:12,906 --> 00:24:16,615
+Aún me quedan 40 minutos. No.
+
+260
+00:24:29,406 --> 00:24:31,899
+Atención.
+
+261
+00:24:31,990 --> 00:24:34,940
+Cualquier daño intencionado
+a una unidad Cryosalide
+
+262
+00:24:35,031 --> 00:24:38,156
+es un delito federal
+punible con diez años de prisión.
+
+263
+00:24:48,948 --> 00:24:50,024
+Atención.
+
+264
+00:24:50,115 --> 00:24:53,440
+Cualquier daño intencionado
+a una unidad Cryosalide
+
+265
+00:24:53,531 --> 00:24:56,656
+es un delito federal
+punible con diez años de prisión.
+
+266
+00:26:46,656 --> 00:26:48,698
+Nivel de oxígeno: 23%
+
+267
+00:26:51,531 --> 00:26:53,031
+¿Veintitrés? ¿Por qué?
+
+268
+00:27:02,615 --> 00:27:03,990
+Veintitrés.
+
+269
+00:27:50,865 --> 00:27:52,823
+Nivel de oxígeno: 22%
+
+270
+00:28:02,948 --> 00:28:03,948
+¿MILO?
+
+271
+00:28:04,573 --> 00:28:06,690
+¿Tiempo desde que falló la conexión?
+
+272
+00:28:06,781 --> 00:28:10,448
+- 17 minutos y 12 segundos.
+- ¿Qué? ¿17 minutos? No es posible.
+
+273
+00:28:14,073 --> 00:28:15,906
+Alguien que pueda ayudarme.
+
+274
+00:28:16,531 --> 00:28:19,732
+Alguien que me conozca.
+
+275
+00:28:19,823 --> 00:28:23,490
+MILO, busca todo lo que puedas
+sobre Elizabeth Hansen.
+
+276
+00:28:24,198 --> 00:28:29,732
+Hay 1292 artículos académicos
+que ha escrito y/o que la citan,
+
+277
+00:28:29,823 --> 00:28:33,899
+427 referencias en la prensa,
+17 perfiles de redes sociales,
+
+278
+00:28:33,990 --> 00:28:35,482
+y dos sitios web...
+
+279
+00:28:35,573 --> 00:28:38,531
+La prensa.
+Muéstrame todos los artículos de prensa.
+
+280
+00:28:45,531 --> 00:28:48,365
+CRIOGENIA, LA REVOLUCIÓN MÉDICA
+
+281
+00:29:00,031 --> 00:29:03,823
+LOS PROYECTOS POCO ÉTICOS
+DE LA BIÓLOGA GANADORA DEL PREMIO NOBEL
+
+282
+00:29:04,656 --> 00:29:05,906
+Soy doctora en criogenia.
+
+283
+00:29:08,990 --> 00:29:10,615
+Yo me hice esto.
+
+284
+00:29:28,948 --> 00:29:30,656
+Muéstrame las redes sociales.
+
+285
+00:29:44,198 --> 00:29:47,690
+CON MI ESPOSO
+EN LOS PREMIOS DE CIENCIA Y TECNOLOGÍA
+
+286
+00:29:47,781 --> 00:29:48,781
+Mi esposo.
+
+287
+00:29:51,156 --> 00:29:52,531
+¿Estoy casada?
+
+288
+00:30:04,990 --> 00:30:05,990
+Maui.
+
+289
+00:30:53,573 --> 00:30:55,906
+Léo.
+
+290
+00:31:02,031 --> 00:31:05,690
+MILO. Encuentra el número
+del Dr. Léo Ferguson.
+
+291
+00:31:05,781 --> 00:31:07,323
+Dos números encontrados.
+
+292
+00:31:09,823 --> 00:31:11,156
+Llama al primero.
+
+293
+00:31:12,823 --> 00:31:14,240
+Adelante. Conéctate...
+
+294
+00:31:15,281 --> 00:31:16,865
+Conéctate, por favor.
+
+295
+00:31:28,156 --> 00:31:29,281
+Conéctate.
+
+296
+00:31:30,365 --> 00:31:33,156
+Conéctate.
+
+297
+00:31:35,823 --> 00:31:38,156
+Número no asignado.
+
+298
+00:31:38,656 --> 00:31:42,281
+- Por favor, verifique el número.
+- Llama al segundo número.
+
+299
+00:31:49,073 --> 00:31:50,865
+- ¿Hola?
+- Hola.
+
+300
+00:31:51,406 --> 00:31:53,240
+Necesito hablar con Léo. ¿Está?
+
+301
+00:31:54,490 --> 00:31:57,031
+- No.
+- Por favor, se lo ruego, es urgente.
+
+302
+00:31:57,615 --> 00:32:01,315
+Déjeme hablar con él.
+Soy su esposa, debo hablar con él urgente.
+
+303
+00:32:01,406 --> 00:32:03,649
+Déjeme hablar con él, por favor.
+
+304
+00:32:03,740 --> 00:32:04,740
+¿Hola?
+
+305
+00:32:05,406 --> 00:32:07,698
+Llamada interrumpida en origen.
+
+306
+00:32:08,406 --> 00:32:09,656
+MILO, llama de nuevo.
+
+307
+00:32:11,115 --> 00:32:12,115
+Llama de nuevo.
+
+308
+00:32:17,781 --> 00:32:19,982
+- ¿Quién es usted?
+- Disculpe.
+
+309
+00:32:20,073 --> 00:32:22,365
+Páseme con Léo, por favor, es urgente.
+
+310
+00:32:22,865 --> 00:32:26,240
+- Por favor, necesito hablar con él.
+- No vuelva a llamar.
+
+311
+00:32:28,906 --> 00:32:30,865
+Llamada interrumpida en origen.
+
+312
+00:32:32,156 --> 00:32:33,156
+Llama de nuevo.
+
+313
+00:32:40,740 --> 00:32:44,240
+Llama de nuevo.
+
+314
+00:32:48,906 --> 00:32:49,906
+¡Mierda!
+
+315
+00:32:50,656 --> 00:32:52,490
+Mierda.
+
+316
+00:32:58,531 --> 00:32:59,823
+Mierda.
+
+317
+00:33:03,698 --> 00:33:05,823
+Nivel de oxígeno: 21%
+
+318
+00:33:52,906 --> 00:33:54,448
+Sí.
+
+319
+00:34:07,615 --> 00:34:09,281
+Bien, ¿cómo se abre esto?
+
+320
+00:34:53,573 --> 00:34:55,365
+No, no es real.
+
+321
+00:34:57,740 --> 00:34:58,906
+No hay una rata.
+
+322
+00:35:45,823 --> 00:35:47,440
+Tienes el pulso alto.
+
+323
+00:35:47,531 --> 00:35:49,315
+Se recomienda un sedante.
+
+324
+00:35:49,406 --> 00:35:50,732
+¿Quieres un sedante?
+
+325
+00:35:50,823 --> 00:35:52,281
+No.
+
+326
+00:35:57,198 --> 00:35:59,115
+Sí.
+
+327
+00:36:33,906 --> 00:36:36,448
+¡Atención! Daño detectado.
+
+328
+00:36:55,573 --> 00:37:00,315
+Atención. Cualquier daño intencionado
+a una unidad Cryosalide
+
+329
+00:37:00,406 --> 00:37:03,732
+es un delito federal
+punible con diez años de prisión.
+
+330
+00:37:03,823 --> 00:37:06,281
+Sí, el secuestro también.
+
+331
+00:37:17,365 --> 00:37:20,690
+Intento de violación
+controlado por descarga eléctrica.
+
+332
+00:37:20,781 --> 00:37:22,482
+Bioforma preservada.
+
+333
+00:37:22,573 --> 00:37:24,115
+¿Quieres un sedante?
+
+334
+00:37:31,865 --> 00:37:32,865
+Voy a morir.
+
+335
+00:37:38,073 --> 00:37:39,365
+Voy a morir.
+
+336
+00:37:43,698 --> 00:37:46,156
+RESERVA DE O2 - 20%
+
+337
+00:37:46,990 --> 00:37:48,448
+Voy a morir.
+
+338
+00:38:19,240 --> 00:38:20,240
+Llamada entrante.
+
+339
+00:38:28,115 --> 00:38:29,156
+MILO, acepta.
+
+340
+00:38:30,948 --> 00:38:33,065
+- Elizabeth, ¿está ahí?
+- Sí, hola.
+
+341
+00:38:33,156 --> 00:38:34,065
+- Sí.
+- Y usted...
+
+342
+00:38:34,156 --> 00:38:37,107
+- MILO, amplifica la red.
+- Amplificación en curso.
+
+343
+00:38:37,198 --> 00:38:38,274
+¿Me oye?
+
+344
+00:38:38,365 --> 00:38:39,190
+La tengo.
+
+345
+00:38:39,281 --> 00:38:42,649
+Liz, tenemos la citación.
+Mis hombres están en Cryosalide.
+
+346
+00:38:42,740 --> 00:38:43,899
+¿Tiene los códigos?
+
+347
+00:38:43,990 --> 00:38:45,857
+Sí, los tendremos pronto.
+
+348
+00:38:45,948 --> 00:38:47,323
+Ya casi termina, Liz.
+
+349
+00:38:48,281 --> 00:38:49,823
+- ¿Me tienen?
+- La tenemos.
+
+350
+00:38:53,740 --> 00:38:54,740
+¿Capitán Moreau?
+
+351
+00:38:56,656 --> 00:38:58,857
+- ¿Moreau?
+- Todo va a estar bien.
+
+352
+00:38:58,948 --> 00:39:00,440
+Hay un problema, ¿no?
+
+353
+00:39:00,531 --> 00:39:02,607
+Dígame qué ocurre.
+
+354
+00:39:02,698 --> 00:39:04,232
+Nivel de oxígeno: 17%
+
+355
+00:39:04,323 --> 00:39:06,565
+¿Cómo 17%? ¿17%?
+
+356
+00:39:06,656 --> 00:39:08,982
+Pero estaba al 20%
+
+357
+00:39:09,073 --> 00:39:10,982
+¿Qué pasa, Liz? Cuénteme.
+
+358
+00:39:11,073 --> 00:39:13,690
+No lo sé. Pierdo la noción del tiempo.
+
+359
+00:39:13,781 --> 00:39:15,524
+Veo imágenes. Veo cosas.
+
+360
+00:39:15,615 --> 00:39:17,982
+No, Liz. Escúcheme bien.
+
+361
+00:39:18,073 --> 00:39:21,740
+Está teniendo un episodio psicótico
+producto del aislamiento.
+
+362
+00:39:22,656 --> 00:39:25,149
+Les pasa a los prisioneros de guerra.
+
+363
+00:39:25,240 --> 00:39:27,615
+Que su número no estuviera asignado,
+
+364
+00:39:28,198 --> 00:39:29,649
+¿eso fue real o no?
+
+365
+00:39:29,740 --> 00:39:32,565
+¿Qué? No, se cortó. No me fui.
+
+366
+00:39:32,656 --> 00:39:34,524
+Intenté comunicarme con usted.
+
+367
+00:39:34,615 --> 00:39:36,399
+Liz, mantenga la calma.
+
+368
+00:39:36,490 --> 00:39:39,149
+Concéntrese en lo que sabe que es real.
+
+369
+00:39:39,240 --> 00:39:42,406
+Concéntrese en su cuerpo,
+en lo que sabe que es real.
+
+370
+00:39:46,031 --> 00:39:48,065
+Intente concentrarse en su cuerpo.
+
+371
+00:39:48,156 --> 00:39:50,073
+Bien.
+
+372
+00:39:51,156 --> 00:39:52,573
+Elizabeth, ¿está ahí?
+
+373
+00:39:56,281 --> 00:39:57,281
+¿Liz?
+
+374
+00:40:10,615 --> 00:40:13,440
+- ¿Sigue ahí?
+- Lesión detectada en la bioforma.
+
+375
+00:40:13,531 --> 00:40:15,823
+- Estado: no hay amenaza vital.
+- ¿Liz?
+
+376
+00:40:27,531 --> 00:40:28,531
+¿Liz?
+
+377
+00:40:29,156 --> 00:40:30,198
+Liz, hábleme.
+
+378
+00:40:32,531 --> 00:40:33,948
+¿Seguro quieres hacerlo?
+
+379
+00:40:35,781 --> 00:40:36,781
+Sí.
+
+380
+00:40:39,531 --> 00:40:40,531
+Hola, ¿Liz?
+
+381
+00:40:51,406 --> 00:40:53,240
+Liz, por favor.
+
+382
+00:40:53,823 --> 00:40:57,399
+Administración de antibiótico
+para prevenir una infección.
+
+383
+00:40:57,490 --> 00:41:01,740
+- ¿Un antibiótico? ¿Por qué? ¿Qué hizo?
+- Me concentré en lo que es real.
+
+384
+00:41:04,323 --> 00:41:06,115
+¿Hace cuánto desaparecí?
+
+385
+00:41:06,990 --> 00:41:09,732
+Estuvo activa
+en redes sociales hace unos días.
+
+386
+00:41:09,823 --> 00:41:11,732
+Y nadie reportó su desaparición.
+
+387
+00:41:11,823 --> 00:41:14,240
+Tengo un esposo. Léo.
+
+388
+00:41:15,573 --> 00:41:17,740
+Y creo que intentábamos tener hijos.
+
+389
+00:41:18,823 --> 00:41:20,531
+- ¿Léo?
+- Sí.
+
+390
+00:41:23,073 --> 00:41:26,232
+¿Qué? ¿Con quién habla?
+
+391
+00:41:26,323 --> 00:41:27,948
+- Nadie.
+- ¿Es sobre Léo?
+
+392
+00:41:28,448 --> 00:41:29,448
+No.
+
+393
+00:41:30,906 --> 00:41:31,940
+¿Él está bien?
+
+394
+00:41:32,031 --> 00:41:35,274
+Encuentre a Léo. Él sabrá qué pasó.
+
+395
+00:41:35,365 --> 00:41:36,190
+Escúcheme.
+
+396
+00:41:36,281 --> 00:41:39,073
+Según nuestra información,
+nunca estuvo casada.
+
+397
+00:41:39,740 --> 00:41:40,740
+¿Qué?
+
+398
+00:41:43,656 --> 00:41:46,448
+No. Estábamos intentando tener hijos.
+
+399
+00:41:47,823 --> 00:41:51,190
+MILO, busca al doctor Léo Ferguson.
+
+400
+00:41:51,281 --> 00:41:52,357
+No hay resultados.
+
+401
+00:41:52,448 --> 00:41:53,774
+¿Qué?
+
+402
+00:41:53,865 --> 00:41:55,690
+No es posible. No.
+
+403
+00:41:55,781 --> 00:41:57,857
+Estaba allí. No, eso no es posible.
+
+404
+00:41:57,948 --> 00:41:59,482
+RESULTADOS PARA "FERGUSON"
+
+405
+00:41:59,573 --> 00:42:00,690
+No es posible.
+
+406
+00:42:00,781 --> 00:42:05,490
+MILO, busca a la doctora Elizabeth Hansen
+en los premios de Ciencia y Tecnología.
+
+407
+00:42:06,323 --> 00:42:07,323
+No.
+
+408
+00:42:08,823 --> 00:42:11,024
+No.
+
+409
+00:42:11,115 --> 00:42:12,274
+- Elizabeth.
+- No.
+
+410
+00:42:12,365 --> 00:42:14,607
+Imposible. Ambos estábamos en la foto.
+
+411
+00:42:14,698 --> 00:42:17,107
+Estábamos juntos. Él estaba ahí.
+
+412
+00:42:17,198 --> 00:42:20,240
+Lo llamé. Alguien respondió.
+
+413
+00:42:20,865 --> 00:42:22,357
+Una mujer que lo conocía.
+
+414
+00:42:22,448 --> 00:42:23,982
+- ¿Qué mujer?
+- Una mujer...
+
+415
+00:42:24,073 --> 00:42:25,357
+¿Y qué le dijo?
+
+416
+00:42:25,448 --> 00:42:26,690
+Nada. Colgó.
+
+417
+00:42:26,781 --> 00:42:27,857
+Ella lo conocía.
+
+418
+00:42:27,948 --> 00:42:30,240
+Ella lo conocía. Ella conocía a Léo.
+
+419
+00:42:31,156 --> 00:42:32,698
+No, ella no era real.
+
+420
+00:42:33,990 --> 00:42:34,982
+¿Qué pasa?
+
+421
+00:42:35,073 --> 00:42:36,073
+Liz, escúcheme.
+
+422
+00:42:36,948 --> 00:42:38,823
+Léo tampoco es real.
+
+423
+00:42:40,906 --> 00:42:42,440
+- Era real.
+- Sí, lo sé.
+
+424
+00:42:42,531 --> 00:42:44,357
+Sé que está convencida.
+
+425
+00:42:44,448 --> 00:42:46,732
+Su mente la está engañando, es eso.
+
+426
+00:42:46,823 --> 00:42:50,149
+Para ayudarla a resistir.
+Confíe en mí, la sacaré de ahí.
+
+427
+00:42:50,240 --> 00:42:51,315
+Me está mintiendo.
+
+428
+00:42:51,406 --> 00:42:52,865
+Usted jugaba básquet.
+
+429
+00:42:53,365 --> 00:42:54,365
+¿Qué?
+
+430
+00:42:55,198 --> 00:42:57,198
+En la universidad. Tenía talento.
+
+431
+00:42:58,781 --> 00:43:01,774
+Pensé que le gustaría
+saber algo sobre usted,
+
+432
+00:43:01,865 --> 00:43:04,406
+cuando la investigué,
+eso llamó mi atención.
+
+433
+00:43:06,656 --> 00:43:08,690
+¿Básquet?
+
+434
+00:43:08,781 --> 00:43:09,781
+Sí.
+
+435
+00:43:10,281 --> 00:43:11,940
+No encajaba con el resto.
+
+436
+00:43:12,031 --> 00:43:15,156
+Doctora en biogenética, becas, premios...
+
+437
+00:43:16,198 --> 00:43:17,573
+Usted es impresionante.
+
+438
+00:43:19,531 --> 00:43:21,115
+¿Le suena?
+
+439
+00:43:22,656 --> 00:43:23,607
+No.
+
+440
+00:43:23,698 --> 00:43:25,115
+Nació en Estocolmo.
+
+441
+00:43:27,156 --> 00:43:29,524
+Su madre era soltera y la crió sola.
+
+442
+00:43:29,615 --> 00:43:32,156
+La trajo aquí cuando tenía seis años.
+
+443
+00:43:32,740 --> 00:43:35,357
+Alice. Se llama Alice.
+
+444
+00:43:35,448 --> 00:43:36,448
+No.
+
+445
+00:43:36,865 --> 00:43:38,982
+- ¿No se llama Alice?
+- Isabelle.
+
+446
+00:43:39,073 --> 00:43:40,323
+No, no. La veo.
+
+447
+00:43:40,906 --> 00:43:42,899
+- No, Liz.
+- La veo.
+
+448
+00:43:42,990 --> 00:43:44,615
+Liz, no importa. Escúcheme.
+
+449
+00:43:45,115 --> 00:43:47,732
+Fue a Oxford
+tras estudiar medicina en París.
+
+450
+00:43:47,823 --> 00:43:52,490
+Oxford. Recuerdo Oxford. Ahí conocí a Léo.
+
+451
+00:43:55,281 --> 00:43:57,690
+Allí lo conocí. Él existe. Sé que sí.
+
+452
+00:43:57,781 --> 00:43:58,607
+¿Elizabeth?
+
+453
+00:43:58,698 --> 00:44:00,490
+Busque a Léo. Juro que existe.
+
+454
+00:44:01,698 --> 00:44:03,607
+Nivel de oxígeno: 15%
+
+455
+00:44:03,698 --> 00:44:07,399
+- Alerta: presión arterial 210/130.
+- ¿Dónde están? Lleguen ya.
+
+456
+00:44:07,490 --> 00:44:09,281
+Sea fuerte. Unos minutos más.
+
+457
+00:44:10,031 --> 00:44:11,815
+Necesito los códigos.
+
+458
+00:44:11,906 --> 00:44:14,857
+Tengo hombres en Cryosalide
+buscando los códigos.
+
+459
+00:44:14,948 --> 00:44:17,656
+¿Pero por qué...? Tardan demasiado.
+
+460
+00:44:19,323 --> 00:44:20,448
+¿Con quién habla?
+
+461
+00:44:21,573 --> 00:44:23,440
+¿Qué? ¿Hola?
+
+462
+00:44:23,531 --> 00:44:26,399
+¿Con quién habla?
+Lo oigo hablar con alguien.
+
+463
+00:44:26,490 --> 00:44:29,065
+- Lo está imaginando.
+- Está hablando. No.
+
+464
+00:44:29,156 --> 00:44:32,149
+Liz, estamos en eso.
+Estamos cerca. Muy cerca.
+
+465
+00:44:32,240 --> 00:44:33,774
+- Miente.
+- 20 minutos más.
+
+466
+00:44:33,865 --> 00:44:35,740
+- ¿Es su culpa?
+- Ya casi.
+
+467
+00:44:36,948 --> 00:44:39,565
+Estuve en el ejército.
+Pasé meses en un pozo.
+
+468
+00:44:39,656 --> 00:44:40,940
+Es su culpa.
+
+469
+00:44:41,031 --> 00:44:44,031
+Estuve en esa situación.
+Sé por lo que está pasando.
+
+470
+00:44:45,031 --> 00:44:46,565
+- Estoy con...
+- MILO, corta.
+
+471
+00:44:46,656 --> 00:44:48,399
+- No, Liz.
+- MILO, corta.
+
+472
+00:44:48,490 --> 00:44:50,323
+- Espere.
+- Desconectado.
+
+473
+00:46:31,115 --> 00:46:32,115
+Llamada entrante.
+
+474
+00:46:36,823 --> 00:46:37,906
+Llamada entrante.
+
+475
+00:46:38,823 --> 00:46:39,823
+Recházala.
+
+476
+00:46:40,656 --> 00:46:41,823
+Llamada rechazada.
+
+477
+00:46:44,198 --> 00:46:47,615
+Reproduce los últimos 30 segundos
+de la última transmisión.
+
+478
+00:46:49,531 --> 00:46:51,440
+Necesito los códigos.
+
+479
+00:46:51,531 --> 00:46:54,399
+Tengo hombres en Cryosalide
+buscando los códigos.
+
+480
+00:46:54,490 --> 00:46:55,740
+Pero ¿por qué...?
+
+481
+00:46:58,615 --> 00:46:59,982
+¿Con quién habla?
+
+482
+00:47:00,073 --> 00:47:01,073
+Pausa.
+
+483
+00:47:02,365 --> 00:47:04,573
+Reproduce los últimos cinco segundos.
+
+484
+00:47:11,865 --> 00:47:12,865
+Pausa.
+
+485
+00:47:14,156 --> 00:47:16,615
+Sube el volumen y reprodúcelo de nuevo.
+
+486
+00:47:18,573 --> 00:47:21,573
+Dile que imagina cosas.
+Que es por el estrés.
+
+487
+00:47:24,240 --> 00:47:25,240
+De nuevo.
+
+488
+00:47:26,948 --> 00:47:29,615
+Dile que imagina cosas.
+Que es por el estrés.
+
+489
+00:47:31,281 --> 00:47:32,448
+¿Con quién habla?
+
+490
+00:47:32,990 --> 00:47:33,990
+Pausa.
+
+491
+00:47:35,073 --> 00:47:36,240
+Llamada entrante.
+
+492
+00:47:37,198 --> 00:47:38,448
+Rechazar llamada.
+
+493
+00:47:39,281 --> 00:47:40,490
+Llamada rechazada.
+
+494
+00:47:42,490 --> 00:47:44,573
+¿Pueden verme? ¿Me oyen?
+
+495
+00:47:45,823 --> 00:47:46,948
+¿Qué quieren de mí?
+
+496
+00:47:47,448 --> 00:47:48,531
+Llamada entrante.
+
+497
+00:47:50,740 --> 00:47:52,740
+¿Están jugando conmigo, imbéciles?
+
+498
+00:47:53,365 --> 00:47:54,823
+MILO, acepta la llamada.
+
+499
+00:47:55,531 --> 00:47:56,531
+¿Quiénes son?
+
+500
+00:47:57,365 --> 00:47:59,490
+¿Por qué me hacen esto?
+
+501
+00:48:00,073 --> 00:48:01,073
+¿Hola?
+
+502
+00:48:02,198 --> 00:48:03,198
+No cuelgue.
+
+503
+00:48:03,948 --> 00:48:05,490
+Respóndame, por favor.
+
+504
+00:48:06,698 --> 00:48:09,315
+Está en una unidad criogénica, ¿verdad?
+
+505
+00:48:09,406 --> 00:48:10,823
+Me llamó buscando a Léo.
+
+506
+00:48:11,406 --> 00:48:14,899
+Escuche, no tenemos mucho tiempo.
+Esto no debía ser así.
+
+507
+00:48:14,990 --> 00:48:16,615
+Algo debe haber salido mal.
+
+508
+00:48:17,115 --> 00:48:21,024
+- Quiero hablar con Léo.
+- Imposible. Escúcheme. Puedo ayudarla.
+
+509
+00:48:21,115 --> 00:48:23,565
+No escucharé hasta que hable con Léo.
+
+510
+00:48:23,656 --> 00:48:24,649
+Eso es imposible.
+
+511
+00:48:24,740 --> 00:48:29,524
+Quiero hablar con él ahora.
+Páseme con él ahora.
+
+512
+00:48:29,615 --> 00:48:30,982
+Léo está muerto.
+
+513
+00:48:31,073 --> 00:48:32,073
+¿Qué?
+
+514
+00:48:34,323 --> 00:48:35,482
+No le creo.
+
+515
+00:48:35,573 --> 00:48:37,281
+Realmente debe escucharme.
+
+516
+00:48:37,948 --> 00:48:39,649
+- Liz... No.
+- Váyase al diablo.
+
+517
+00:48:39,740 --> 00:48:42,065
+- MILO, corta la llamada.
+- ¡Espere!
+
+518
+00:48:42,156 --> 00:48:45,865
+Comunicación terminada.
+Nivel de oxígeno: 14%
+
+519
+00:48:47,240 --> 00:48:48,240
+Llamada entrante.
+
+520
+00:48:50,531 --> 00:48:51,615
+Llamada entrante.
+
+521
+00:48:55,073 --> 00:48:57,440
+MILO, acepta la llamada.
+
+522
+00:48:57,531 --> 00:48:58,531
+Escúcheme.
+
+523
+00:48:59,031 --> 00:49:00,482
+Puedo ayudarla.
+
+524
+00:49:00,573 --> 00:49:03,690
+Nadie más puede ayudarla
+a esta altura, Liz.
+
+525
+00:49:03,781 --> 00:49:06,115
+¿Cómo sabe mi nombre? No se lo dije.
+
+526
+00:49:06,656 --> 00:49:09,815
+No hizo falta.
+Supe quién era cuando oí su voz,
+
+527
+00:49:09,906 --> 00:49:11,440
+aunque no podía creerlo.
+
+528
+00:49:11,531 --> 00:49:13,024
+¿Quién es? ¿Y los demás?
+
+529
+00:49:13,115 --> 00:49:15,899
+No sé con quién habló,
+pero sé qué está pasando.
+
+530
+00:49:15,990 --> 00:49:18,031
+- MILO, corta...
+- Sé los códigos.
+
+531
+00:49:18,698 --> 00:49:19,565
+Démelos.
+
+532
+00:49:19,656 --> 00:49:22,440
+- Lo haré, pero debe escuchar...
+- Démelos.
+
+533
+00:49:22,531 --> 00:49:25,365
+No puede usarlos para abrir la unidad.
+
+534
+00:49:26,906 --> 00:49:28,656
+- MILO, corta...
+- Está bien.
+
+535
+00:49:30,656 --> 00:49:34,281
+Mayúscula N-M-347.
+
+536
+00:49:34,906 --> 00:49:38,156
+Minúscula C-D-A.
+
+537
+00:49:40,865 --> 00:49:43,649
+Transferencia de control
+del administrador.
+
+538
+00:49:43,740 --> 00:49:48,615
+Inicio de la transferencia de control.
+Ingresa la contraseña.
+
+539
+00:49:49,240 --> 00:49:54,607
+Mayúscula N-M-347, minúscula C-D-A.
+
+540
+00:49:54,698 --> 00:49:57,107
+Liz, no la abra. Por favor.
+
+541
+00:49:57,198 --> 00:50:02,906
+Transferencia de control completada.
+Permisos de administrador concedidos.
+
+542
+00:50:07,198 --> 00:50:10,031
+MILO, desbloquea.
+
+543
+00:50:11,031 --> 00:50:12,448
+Desbloqueo activado.
+
+544
+00:50:14,115 --> 00:50:15,865
+Por favor, no. Morirá.
+
+545
+00:50:16,531 --> 00:50:19,440
+Puedo probarlo. Si abre la unidad, morirá.
+
+546
+00:50:19,531 --> 00:50:22,065
+MILO, pausa. Tiene diez segundos.
+
+547
+00:50:22,156 --> 00:50:23,982
+Gracias. Déjeme explicarle.
+
+548
+00:50:24,073 --> 00:50:25,774
+- Ocho segundos.
+- ¡Está bien!
+
+549
+00:50:25,865 --> 00:50:30,232
+Vaya a "preferencias del sistema".
+Busque los controles de centrifugado.
+
+550
+00:50:30,323 --> 00:50:32,565
+- Preferencias...
+- Déjeme explicarle.
+
+551
+00:50:32,656 --> 00:50:34,323
+Controles de centrifugado.
+
+552
+00:50:35,531 --> 00:50:36,531
+Listo.
+
+553
+00:50:37,323 --> 00:50:39,482
+Está en uno. Cámbielo a...
+
+554
+00:50:39,573 --> 00:50:41,357
+¿A qué?
+
+555
+00:50:41,448 --> 00:50:43,740
+- No debería enterarse así.
+- ¿A qué?
+
+556
+00:50:44,490 --> 00:50:45,399
+MILO...
+
+557
+00:50:45,490 --> 00:50:47,281
+A cero. Cámbielo a cero.
+
+558
+00:50:48,156 --> 00:50:49,156
+Cámbialo a cero.
+
+559
+00:50:50,990 --> 00:50:53,024
+Por favor, Liz. No lo haga.
+
+560
+00:50:53,115 --> 00:50:55,524
+Micropropulsores apagados.
+
+561
+00:50:55,615 --> 00:50:58,573
+Lo siento, Liz. De verdad.
+
+562
+00:51:06,240 --> 00:51:07,190
+Atención.
+
+563
+00:51:07,281 --> 00:51:11,948
+La exposición prolongada a la ingravidez
+puede ser perjudicial para la bioforma.
+
+564
+00:51:13,323 --> 00:51:14,323
+Liz.
+
+565
+00:51:25,906 --> 00:51:26,906
+¡Liz!
+
+566
+00:51:27,406 --> 00:51:28,406
+¿Dónde estoy?
+
+567
+00:51:28,781 --> 00:51:32,482
+A unos 65.000 kilómetros de la Tierra.
+
+568
+00:51:32,573 --> 00:51:34,365
+No.
+
+569
+00:51:35,031 --> 00:51:36,198
+No.
+
+570
+00:51:38,990 --> 00:51:41,732
+MILO, ¿distancia a la Tierra?
+
+571
+00:51:41,823 --> 00:51:44,156
+68.775 kilómetros.
+
+572
+00:51:47,281 --> 00:51:48,531
+No es posible.
+
+573
+00:51:50,156 --> 00:51:52,323
+Lo siento, Liz. Tenemos poco tiempo.
+
+574
+00:51:53,281 --> 00:51:57,115
+Pronto estará fuera del alcance
+de los satélites de comunicación.
+
+575
+00:52:01,073 --> 00:52:02,399
+REINICIAR PROPULSIÓN
+
+576
+00:52:02,490 --> 00:52:05,732
+Rotación de centrifugado iniciada.
+G-1 iniciada.
+
+577
+00:52:05,823 --> 00:52:07,823
+Nivel de oxígeno: 13%
+
+578
+00:52:08,656 --> 00:52:10,149
+Liz, por favor.
+
+579
+00:52:10,240 --> 00:52:14,073
+La indujeron al hipersueño
+para que pudiera cumplir su misión.
+
+580
+00:52:14,865 --> 00:52:16,198
+Pero algo salió mal.
+
+581
+00:52:17,031 --> 00:52:18,531
+No puedo llevarla a casa.
+
+582
+00:52:19,865 --> 00:52:21,399
+Pero yo diseñé el sistema,
+
+583
+00:52:21,490 --> 00:52:24,440
+tal vez podamos devolverla
+al estado de hipersueño.
+
+584
+00:52:24,531 --> 00:52:27,281
+Le daría una oportunidad. Por favor.
+
+585
+00:52:27,823 --> 00:52:28,906
+¿Qué misión?
+
+586
+00:52:30,073 --> 00:52:34,649
+Si localizamos el daño,
+desactivamos los sistemas afectados...
+
+587
+00:52:34,740 --> 00:52:35,740
+¿Qué misión?
+
+588
+00:52:37,406 --> 00:52:41,690
+Colonizar un planeta
+que orbita alrededor de Wolf 10-61,
+
+589
+00:52:41,781 --> 00:52:43,690
+a 14 años luz de la Tierra.
+
+590
+00:52:43,781 --> 00:52:45,490
+Pero acaba de partir.
+
+591
+00:52:46,073 --> 00:52:49,990
+Su transportador HIVE
+aún no ha activado la propulsión nuclear.
+
+592
+00:52:50,948 --> 00:52:53,774
+No.
+
+593
+00:52:53,865 --> 00:52:55,815
+Liz, debemos actuar rápido.
+
+594
+00:52:55,906 --> 00:52:57,073
+Esto no es real.
+
+595
+00:53:10,656 --> 00:53:14,690
+¿Es una operación militar?
+¿Trabajo para el Ministerio de Defensa?
+
+596
+00:53:14,781 --> 00:53:17,490
+- Sí. ¿Se acuerda?
+- ¿Por qué el ejército?
+
+597
+00:53:18,573 --> 00:53:21,607
+La raza humana
+se extinguirá en dos generaciones.
+
+598
+00:53:21,698 --> 00:53:23,698
+Eso no puede hacerse público.
+
+599
+00:53:25,990 --> 00:53:27,190
+¿Él sabía?
+
+600
+00:53:27,281 --> 00:53:28,406
+¿Quién?
+
+601
+00:53:29,573 --> 00:53:31,031
+Ese tipo. Moreau.
+
+602
+00:53:32,031 --> 00:53:34,615
+Cuando pedí ayuda, fue amable.
+
+603
+00:53:35,531 --> 00:53:37,565
+- Pero me mintió, ¿no?
+- Liz.
+
+604
+00:53:37,656 --> 00:53:39,107
+No tuvo alternativa.
+
+605
+00:53:39,198 --> 00:53:42,065
+En cuanto la Policía
+buscó información suya,
+
+606
+00:53:42,156 --> 00:53:43,781
+el Ministerio se involucró.
+
+607
+00:53:44,490 --> 00:53:47,982
+Todo lo que dijeron después
+fue lo que querían que oyera.
+
+608
+00:53:48,073 --> 00:53:49,073
+Pero ¿por qué?
+
+609
+00:53:49,490 --> 00:53:53,948
+Si yo era una parte clave del proyecto,
+¿por qué no decirme la verdad?
+
+610
+00:53:54,615 --> 00:53:56,024
+La niebla de la memoria.
+
+611
+00:53:56,115 --> 00:54:00,865
+Era imposible prever su reacción
+o qué recuerdos regresarían primero.
+
+612
+00:54:01,531 --> 00:54:02,656
+Es una amenaza.
+
+613
+00:54:03,281 --> 00:54:06,357
+Si habla con la persona equivocada,
+todo se hará público.
+
+614
+00:54:06,448 --> 00:54:11,149
+Causaría pánico general, caos.
+No podían correr ese riesgo.
+
+615
+00:54:11,240 --> 00:54:15,031
+Pensé que él me estaba haciendo esto,
+que me retenía aquí.
+
+616
+00:54:17,240 --> 00:54:19,690
+Él no me dijo que Léo estaba muerto.
+
+617
+00:54:19,781 --> 00:54:23,482
+Liz, hicieron todo... Sí, todo,
+
+618
+00:54:23,573 --> 00:54:26,948
+desde el momento en que notaron
+que había despertado,
+
+619
+00:54:27,490 --> 00:54:31,240
+para evitar que recuperara la memoria.
+
+620
+00:54:33,448 --> 00:54:35,240
+Él intentaba ganar tiempo.
+
+621
+00:54:37,198 --> 00:54:38,490
+Esperaba esperando...
+
+622
+00:54:39,240 --> 00:54:40,948
+a que me quedara sin oxígeno.
+
+623
+00:54:57,448 --> 00:54:58,781
+Léo era real...
+
+624
+00:55:00,990 --> 00:55:02,073
+y está muerto.
+
+625
+00:55:02,865 --> 00:55:03,865
+Sí.
+
+626
+00:55:13,948 --> 00:55:15,857
+Doce por ciento.
+
+627
+00:55:15,948 --> 00:55:17,323
+Se nos acaba el tiempo.
+
+628
+00:55:21,031 --> 00:55:22,323
+¿Qué le pasó?
+
+629
+00:55:23,240 --> 00:55:24,190
+Estaba enfermo.
+
+630
+00:55:24,281 --> 00:55:25,649
+EMERGENCIAS
+
+631
+00:55:25,740 --> 00:55:29,740
+Léo se enfermó, como millones de otros
+que murieron por el virus.
+
+632
+00:55:36,406 --> 00:55:37,406
+¿Liz?
+
+633
+00:55:41,823 --> 00:55:43,531
+No. No tiene sentido.
+
+634
+00:55:44,323 --> 00:55:46,573
+Dijeron que desaparecí hace tres días.
+
+635
+00:55:47,156 --> 00:55:50,198
+Está en estado de hipersueño
+hace mucho más que eso.
+
+636
+00:55:53,156 --> 00:55:54,240
+¿Hace cuánto?
+
+637
+00:55:57,073 --> 00:55:58,073
+¿Hace cuánto?
+
+638
+00:55:59,490 --> 00:56:00,531
+Doce años.
+
+639
+00:56:05,490 --> 00:56:07,281
+De verdad lo siento, Liz.
+
+640
+00:56:08,490 --> 00:56:10,399
+Está perdiendo tiempo y oxígeno.
+
+641
+00:56:10,490 --> 00:56:14,857
+En diez minutos, estará fuera de alcance
+y no podremos comunicarnos.
+
+642
+00:56:14,948 --> 00:56:18,024
+Puede morir sola
+o ayudarme a solucionar el problema.
+
+643
+00:56:18,115 --> 00:56:19,857
+- Darse una oportunidad.
+- No.
+
+644
+00:56:19,948 --> 00:56:22,073
+- Sé lo que yo elegiría.
+- Está bien.
+
+645
+00:56:25,698 --> 00:56:26,990
+¿Dónde empezamos?
+
+646
+00:56:28,531 --> 00:56:31,656
+Primero debemos averiguar
+por qué despertó.
+
+647
+00:56:32,365 --> 00:56:34,531
+MILO, ¿por qué despertó la bioforma?
+
+648
+00:56:35,156 --> 00:56:39,649
+Sobrecalentamiento del procesador 3-54
+por la pérdida de reservas de oxígeno.
+
+649
+00:56:39,740 --> 00:56:41,232
+¿Qué hace ese procesador?
+
+650
+00:56:41,323 --> 00:56:45,232
+El procesador 3-54 monitorea
+y estimula la actividad cerebral
+
+651
+00:56:45,323 --> 00:56:47,149
+para evitar la atrofia celular.
+
+652
+00:56:47,240 --> 00:56:50,815
+Atrofia cerebral. ¿Oyó eso?
+Podría prescindir de eso.
+
+653
+00:56:50,906 --> 00:56:52,198
+Estoy de acuerdo.
+
+654
+00:56:52,781 --> 00:56:55,690
+Debemos desviar
+el monitoreo de actividad cerebral
+
+655
+00:56:55,781 --> 00:56:58,899
+a otro procesador
+asignado a funciones no esenciales.
+
+656
+00:56:58,990 --> 00:57:02,281
+MILO, ¿qué procesadores
+tienen funciones no esenciales?
+
+657
+00:57:03,365 --> 00:57:06,490
+Todas las funciones
+están asignadas al procesador 694.
+
+658
+00:57:07,698 --> 00:57:11,240
+¿La bioforma corre peligro
+si se desactivan esas funciones?
+
+659
+00:57:12,073 --> 00:57:16,948
+- Cero peligro para la bioforma.
+- Entonces, desactívalas.
+
+660
+00:57:17,615 --> 00:57:19,115
+Desactivación en curso.
+
+661
+00:57:28,573 --> 00:57:29,573
+MILO,
+
+662
+00:57:30,406 --> 00:57:34,899
+transfiere las funciones
+del procesador 3-54 al 694.
+
+663
+00:57:34,990 --> 00:57:37,698
+Los datos superan
+la capacidad del procesador.
+
+664
+00:57:38,365 --> 00:57:39,365
+Maldición.
+
+665
+00:57:41,240 --> 00:57:42,399
+Mierda.
+
+666
+00:57:42,490 --> 00:57:44,190
+¿Qué hacemos ahora?
+
+667
+00:57:44,281 --> 00:57:46,357
+Debemos tomar decisiones difíciles.
+
+668
+00:57:46,448 --> 00:57:49,149
+Desactivar sistemas
+que no tienen prioridad.
+
+669
+00:57:49,240 --> 00:57:51,607
+Busque... Demasiado tarde. ¡Están aquí!
+
+670
+00:57:51,698 --> 00:57:54,607
+- Busque la forma de desviar...
+- ¿Están aquí?
+
+671
+00:57:54,698 --> 00:57:56,024
+Regrese al hipersueño.
+
+672
+00:57:56,115 --> 00:58:00,857
+Pero antes de que el oxígeno llegue al 2%
+o la reanimación será imposible.
+
+673
+00:58:00,948 --> 00:58:02,940
+Pero no sé cómo hacerlo.
+
+674
+00:58:03,031 --> 00:58:05,149
+Lo sabe. Tiene todas las respuestas.
+
+675
+00:58:05,240 --> 00:58:09,857
+Descubra cómo desencadenar sus recuerdos,
+y encontrará los que necesita.
+
+676
+00:58:09,948 --> 00:58:11,948
+Usted lo diseñó. No sabré cómo.
+
+677
+00:58:12,698 --> 00:58:14,065
+¡Al suelo!
+
+678
+00:58:14,156 --> 00:58:15,899
+- ¿Hola?
+- ¡Inmediatamente!
+
+679
+00:58:15,990 --> 00:58:16,815
+- No.
+- ¿Hola?
+
+680
+00:58:16,906 --> 00:58:20,024
+- Busque qué desencadena sus recuerdos.
+- ¡Al suelo!
+
+681
+00:58:20,115 --> 00:58:22,524
+- ¡2%! Encuentre a Léo.
+- ¡Al piso!
+
+682
+00:58:22,615 --> 00:58:23,781
+Encuentre a Léo.
+
+683
+00:58:25,865 --> 00:58:26,990
+Desconexión.
+
+684
+00:58:30,281 --> 00:58:32,406
+¡Mierda! MILO, reconéctalo.
+
+685
+00:58:33,115 --> 00:58:37,024
+El número que marcó no está asignado.
+Verifique el número.
+
+686
+00:58:37,115 --> 00:58:38,740
+No me deje sola.
+
+687
+00:58:51,073 --> 00:58:52,073
+Bien.
+
+688
+00:58:52,656 --> 00:58:56,815
+Está bien. Trabajé en esto.
+
+689
+00:58:56,906 --> 00:59:01,740
+MILO, ¿quién autorizó la participación
+de Omicron 267 en esta misión?
+
+690
+00:59:02,448 --> 00:59:07,406
+Participación de Omicron 267
+autorizada por Hansen Elizabeth, doctora.
+
+691
+00:59:08,615 --> 00:59:10,073
+Sí, por supuesto.
+
+692
+00:59:10,990 --> 00:59:12,740
+Esa soy yo. Sí.
+
+693
+00:59:13,281 --> 00:59:14,315
+Soy yo.
+
+694
+00:59:14,406 --> 00:59:16,482
+Algo que sólo yo sé.
+
+695
+00:59:16,573 --> 00:59:19,732
+"Encuentre a Léo". ¿Qué significa eso?
+
+696
+00:59:19,823 --> 00:59:23,448
+¿Qué significa?
+¿Qué significa "encuentre a Léo"?
+
+697
+00:59:25,448 --> 00:59:26,656
+¿Qué significa?
+
+698
+00:59:27,656 --> 00:59:29,865
+¿Cómo lo hago?
+
+699
+00:59:30,740 --> 00:59:32,365
+Nivel de oxígeno: 11%
+
+700
+00:59:37,573 --> 00:59:39,323
+Bien. Piensa.
+
+701
+00:59:39,823 --> 00:59:42,781
+MILO, muéstrame los procesadores
+de baja prioridad.
+
+702
+00:59:45,698 --> 00:59:47,323
+Bien.
+
+703
+00:59:47,990 --> 00:59:51,823
+Bien.
+
+704
+00:59:53,573 --> 00:59:56,781
+Demasiados. Son demasiados.
+
+705
+01:00:00,115 --> 01:00:01,940
+¿Qué es la regulación cinética?
+
+706
+01:00:02,031 --> 01:00:06,857
+La regulación cinética transmite
+impulsos eléctricos débiles a los músculos
+
+707
+01:00:06,948 --> 01:00:08,440
+para prevenir la atrofia.
+
+708
+01:00:08,531 --> 01:00:10,573
+Si la desactivamos, ¿qué pasa?
+
+709
+01:00:11,073 --> 01:00:13,156
+Degeneración del tejido muscular.
+
+710
+01:00:13,781 --> 01:00:16,115
+¿Y eso se considera de baja prioridad?
+
+711
+01:00:16,615 --> 01:00:19,406
+Sí, porque la bioforma
+sobreviviría al viaje.
+
+712
+01:00:21,490 --> 01:00:23,232
+Para morir al ser reanimado.
+
+713
+01:00:23,323 --> 01:00:26,357
+La bioforma viviría
+entre tres horas y diez días.
+
+714
+01:00:26,448 --> 01:00:29,524
+MILO, muestra los procesos
+que pueden interrumpirse
+
+715
+01:00:29,615 --> 01:00:31,698
+sin reducir la esperanza de vida.
+
+716
+01:00:33,323 --> 01:00:36,149
+Ningún proceso no prioritario
+puede interrumpirse
+
+717
+01:00:36,240 --> 01:00:38,198
+sin reducir la esperanza de vida.
+
+718
+01:00:38,990 --> 01:00:40,448
+Decisiones difíciles.
+
+719
+01:00:41,115 --> 01:00:43,448
+"Busque qué desencadena sus recuerdos".
+
+720
+01:00:45,323 --> 01:00:48,198
+Vamos. Si tienes algo que decir,
+es el momento.
+
+721
+01:01:22,156 --> 01:01:23,156
+Estoy loca.
+
+722
+01:01:30,323 --> 01:01:34,690
+Atención: Cualquier daño intencionado
+a una unidad Cryosalide
+
+723
+01:01:34,781 --> 01:01:38,107
+es un delito federal
+punible con diez años de prisión.
+
+724
+01:01:38,198 --> 01:01:39,906
+Adelante, electrocútame.
+
+725
+01:02:01,365 --> 01:02:04,865
+Atención.
+
+726
+01:02:31,948 --> 01:02:33,115
+Atención.
+
+727
+01:02:39,948 --> 01:02:41,115
+Atención.
+
+728
+01:02:45,823 --> 01:02:50,990
+No te preocupes. Volveremos a vernos.
+
+729
+01:03:09,615 --> 01:03:11,615
+Ese es nuestro sistema de entrada.
+
+730
+01:03:22,865 --> 01:03:25,990
+MILO, busca a Alice Hansen en París.
+
+731
+01:03:26,490 --> 01:03:27,732
+Un resultado.
+
+732
+01:03:27,823 --> 01:03:29,065
+Llama a ese contacto.
+
+733
+01:03:29,156 --> 01:03:30,982
+No se detectó ninguna red.
+
+734
+01:03:31,073 --> 01:03:32,615
+Amplifica la transmisión.
+
+735
+01:03:34,156 --> 01:03:37,198
+Transmisión amplificada.
+Intento de conexión.
+
+736
+01:03:48,740 --> 01:03:49,740
+¿Hola?
+
+737
+01:03:54,073 --> 01:03:55,073
+¿Mamá?
+
+738
+01:03:56,406 --> 01:03:59,406
+¿Cariño? ¿Eres tú?
+
+739
+01:04:00,990 --> 01:04:02,281
+¿Pasa algo?
+
+740
+01:04:03,115 --> 01:04:04,323
+Creo que...
+
+741
+01:04:05,865 --> 01:04:09,156
+¿Qué? No puedo oírte...
+
+742
+01:04:11,323 --> 01:04:13,240
+Sólo quería oír tu voz.
+
+743
+01:04:14,615 --> 01:04:17,823
+Liz, querida, ¿qué pasa?
+
+744
+01:04:22,198 --> 01:04:23,990
+No creo que venga nadie.
+
+745
+01:04:26,865 --> 01:04:30,281
+¿Quién no vendrá? Está todo...
+
+746
+01:04:32,906 --> 01:04:35,490
+Intenté encontrarlo.
+No sé dónde más buscar.
+
+747
+01:04:36,073 --> 01:04:38,149
+Se supone que lo sé, pero no lo sé.
+
+748
+01:04:38,240 --> 01:04:41,940
+¿Por qué no viniste a verme el domingo?
+
+749
+01:04:42,031 --> 01:04:47,031
+No es bueno para ti
+estar sola en esa casa.
+
+750
+01:04:47,531 --> 01:04:52,365
+Iré a verte. No, mejor aún, ven tú aquí.
+
+751
+01:04:53,115 --> 01:04:55,198
+Pasa un rato conmigo.
+
+752
+01:04:56,198 --> 01:04:57,781
+Él no me dice qué hacer.
+
+753
+01:04:59,156 --> 01:05:03,524
+¿Estás en un auto? Apenas puedo oírte.
+
+754
+01:05:03,615 --> 01:05:06,906
+No, estoy en...
+
+755
+01:05:09,281 --> 01:05:13,281
+¿Qué? No deberías llamar
+mientras conduces.
+
+756
+01:05:17,490 --> 01:05:18,656
+Estoy en...
+
+757
+01:05:19,531 --> 01:05:22,440
+¿Estás ahí? Liz...
+
+758
+01:05:22,531 --> 01:05:23,823
+Te amo, mamá.
+
+759
+01:05:26,156 --> 01:05:29,073
+No oigo... ¿Qué dices...?
+
+760
+01:05:30,865 --> 01:05:32,281
+Dije que te amo.
+
+761
+01:05:40,990 --> 01:05:42,531
+No se detectó ninguna red.
+
+762
+01:05:47,823 --> 01:05:50,531
+Atención: Nivel de oxígeno: 6%
+
+763
+01:06:11,448 --> 01:06:16,649
+MILO, ¿cuánto tiempo vivirá Omicron 267
+cuando se acabe el oxígeno?
+
+764
+01:06:16,740 --> 01:06:20,149
+Omicron 267 vivirá
+aproximadamente tres minutos
+
+765
+01:06:20,240 --> 01:06:21,865
+cuando se acabe el oxígeno.
+
+766
+01:06:39,490 --> 01:06:44,065
+¿Y cuánto vivirá Omicron 267
+durante la descompresión en el espacio?
+
+767
+01:06:44,156 --> 01:06:46,815
+Se estima que el sujeto
+permanecerá consciente
+
+768
+01:06:46,906 --> 01:06:50,031
+entre nueve y once segundos,
+y sentirá dolor extremo.
+
+769
+01:06:59,615 --> 01:07:01,406
+Nivel de oxígeno: 5%
+
+770
+01:07:05,740 --> 01:07:06,948
+MILO, desbloquea.
+
+771
+01:07:07,781 --> 01:07:10,990
+No es aconsejable desbloquear
+en este momento.
+
+772
+01:07:11,656 --> 01:07:13,732
+Transfiere el control y desbloquea.
+
+773
+01:07:13,823 --> 01:07:16,948
+Transferencia de control iniciada.
+
+774
+01:07:17,531 --> 01:07:19,031
+Introduce el código.
+
+775
+01:07:19,906 --> 01:07:22,323
+Mayúscula N-M-347.
+
+776
+01:07:25,615 --> 01:07:27,073
+Minúscula C-D-A.
+
+777
+01:07:30,281 --> 01:07:31,448
+Hasta pronto, Léo.
+
+778
+01:07:32,281 --> 01:07:34,031
+Desbloqueo iniciado.
+
+779
+01:07:35,740 --> 01:07:37,115
+Descompresión en cinco,
+
+780
+01:07:38,865 --> 01:07:39,865
+cuatro,
+
+781
+01:07:41,323 --> 01:07:42,323
+tres,
+
+782
+01:07:43,740 --> 01:07:44,740
+dos,
+
+783
+01:07:46,031 --> 01:07:47,031
+uno.
+
+784
+01:07:47,698 --> 01:07:50,024
+- Abortar.
+- Desbloqueo abortado.
+
+785
+01:07:50,115 --> 01:07:51,448
+Encuentra a Léo.
+
+786
+01:07:51,948 --> 01:07:52,948
+MILO,
+
+787
+01:07:53,531 --> 01:07:55,524
+¿cuántas unidades Omicron hay?
+
+788
+01:07:55,615 --> 01:07:57,865
+Hay 10.000 unidades Omicron.
+
+789
+01:08:00,948 --> 01:08:02,323
+¿Y dónde están?
+
+790
+01:08:03,365 --> 01:08:06,482
+Es imposible determinar
+la ubicación de las unidades.
+
+791
+01:08:06,573 --> 01:08:08,073
+Especifica las variables.
+
+792
+01:08:09,698 --> 01:08:12,906
+En relación con Omicron 267...
+¿Puedes apagar la alarma?
+
+793
+01:08:13,406 --> 01:08:17,990
+Todas las unidades están ubicadas
+en un radio de 53 metros de Omicron 267.
+
+794
+01:08:18,490 --> 01:08:20,031
+¿Puedo obtener una imagen?
+
+795
+01:08:20,740 --> 01:08:22,607
+Imagen establecida.
+
+796
+01:08:22,698 --> 01:08:24,906
+No. Una imagen de las otras unidades.
+
+797
+01:08:25,865 --> 01:08:28,781
+Imagen de las unidades establecida.
+
+798
+01:08:29,573 --> 01:08:31,323
+MILO, no veo nada.
+
+799
+01:08:31,906 --> 01:08:34,440
+La capacidad de visión humana
+se ve afectada
+
+800
+01:08:34,531 --> 01:08:36,615
+por la filtración UV fotocromática.
+
+801
+01:08:38,115 --> 01:08:39,740
+Desactivar filtración.
+
+802
+01:10:58,615 --> 01:11:02,615
+La exposición prolongada a los rayos UV
+podría dañar la bioforma.
+
+803
+01:11:03,240 --> 01:11:04,573
+Filtración activada.
+
+804
+01:11:13,281 --> 01:11:15,615
+¿Cuántas unidades siguen funcionando?
+
+805
+01:11:16,281 --> 01:11:21,906
+9567 unidades siguen funcionando.
+Se perdieron 433.
+
+806
+01:11:22,615 --> 01:11:24,698
+¿Esta unidad se considera perdida?
+
+807
+01:11:26,073 --> 01:11:29,031
+Estado de Omicron 267: perdido.
+
+808
+01:11:34,031 --> 01:11:37,406
+- ¿Cuántos están despiertos?
+- No entiendo la pregunta.
+
+809
+01:11:37,906 --> 01:11:41,274
+¿Cuántos despertaron, basura?
+¿Cuántos esperan la muerte?
+
+810
+01:11:41,365 --> 01:11:42,865
+No entiendo la pregunta.
+
+811
+01:11:43,406 --> 01:11:45,524
+¿A cuántos atrapaste y torturaste?
+
+812
+01:11:45,615 --> 01:11:47,315
+No entiendo la pregunta.
+
+813
+01:11:47,406 --> 01:11:51,156
+MILO, ¿cuántas bioformas
+despertaron en unidades perdidas?
+
+814
+01:11:51,865 --> 01:11:54,156
+Una. Omicron 267.
+
+815
+01:11:58,448 --> 01:11:59,399
+¿Y las otras?
+
+816
+01:11:59,490 --> 01:12:03,906
+Murieron en la colisión
+con el asteroide X375.
+
+817
+01:12:06,990 --> 01:12:08,115
+¿Léo está a bordo?
+
+818
+01:12:08,990 --> 01:12:12,990
+- No entiendo el término "Léo".
+- ¿Puedo ver el interior de las unidades?
+
+819
+01:12:14,198 --> 01:12:15,698
+- Afirmativo.
+- Muéstrame.
+
+820
+01:12:26,740 --> 01:12:28,906
+Limita la búsqueda a los hombres.
+
+821
+01:12:30,198 --> 01:12:31,531
+Son demasiados.
+
+822
+01:12:35,781 --> 01:12:38,815
+Atención. Nivel de oxígeno: 4%
+
+823
+01:12:38,906 --> 01:12:40,865
+No, no tengo tiempo para esto.
+
+824
+01:12:43,531 --> 01:12:44,531
+Diecisiete.
+
+825
+01:12:46,156 --> 01:12:47,323
+Diecisiete.
+
+826
+01:12:48,615 --> 01:12:51,440
+Diecisiete.
+
+827
+01:12:51,531 --> 01:12:53,274
+17- 5
+LOTE 202 - 35
+
+828
+01:12:53,365 --> 01:12:54,573
+No es ese.
+
+829
+01:12:56,656 --> 01:12:57,948
+267.
+
+830
+01:13:02,448 --> 01:13:06,656
+MILO, ¿la unidad 42 sigue funcionando?
+
+831
+01:13:08,115 --> 01:13:10,615
+La unidad 42 está en pleno funcionamiento.
+
+832
+01:13:13,240 --> 01:13:15,031
+¿Puedes mostrarme la bioforma?
+
+833
+01:13:21,156 --> 01:13:23,031
+¿Puedes descubrir su rostro?
+
+834
+01:13:24,781 --> 01:13:27,482
+Omicron 42 está envuelto
+en un capullo orgánico
+
+835
+01:13:27,573 --> 01:13:29,281
+por razones de preservación.
+
+836
+01:13:29,781 --> 01:13:32,357
+¿Puedes quitarlo sin dañar la bioforma?
+
+837
+01:13:32,448 --> 01:13:34,740
+El capullo se autoregenera.
+
+838
+01:13:35,823 --> 01:13:39,073
+Ábrelo y muéstrame su rostro.
+
+839
+01:13:56,073 --> 01:13:57,073
+Estás vivo.
+
+840
+01:13:59,615 --> 01:14:00,615
+Estás vivo.
+
+841
+01:14:08,448 --> 01:14:11,156
+Mentirosos. Todos mentirosos.
+
+842
+01:14:19,573 --> 01:14:22,615
+¿Dónde está su cicatriz?
+¿Por qué no tiene su...?
+
+843
+01:14:24,823 --> 01:14:26,156
+¿Por qué no está?
+
+844
+01:14:26,740 --> 01:14:28,073
+Es imposible.
+
+845
+01:14:31,198 --> 01:14:32,198
+MILO.
+
+846
+01:14:34,448 --> 01:14:36,990
+MILO, busca a Elizabeth Hansen otra vez.
+
+847
+01:14:39,073 --> 01:14:42,149
+Hay 1292 artículos académicos...
+
+848
+01:14:42,240 --> 01:14:43,740
+Videos. Muéstrame videos.
+
+849
+01:14:54,031 --> 01:14:55,698
+"Transferencia de memoria".
+
+850
+01:14:57,573 --> 01:14:59,149
+Reproduce el video.
+
+851
+01:14:59,240 --> 01:15:03,065
+Se han llevado a cabo muchos intentos
+de transferencia de memoria.
+
+852
+01:15:03,156 --> 01:15:08,065
+Pero la comunidad científica
+renunció a perseguir este objetivo.
+
+853
+01:15:08,156 --> 01:15:10,274
+El consenso general
+
+854
+01:15:10,365 --> 01:15:13,357
+es que la transferencia de memoria
+es imposible.
+
+855
+01:15:13,448 --> 01:15:15,065
+Eso no me detuvo.
+
+856
+01:15:15,156 --> 01:15:19,073
+Desarrollé una transferencia
+de personalidad ofensiva en ratas.
+
+857
+01:15:20,115 --> 01:15:24,315
+Este nuevo enfoque brindó
+el marco necesario para el éxito.
+
+858
+01:15:24,406 --> 01:15:29,065
+Como las emociones son
+sobrecargas químicas en el cuerpo
+
+859
+01:15:29,156 --> 01:15:31,982
+en reacción a las experiencias,
+
+860
+01:15:32,073 --> 01:15:35,649
+se codifican en forma de memoria muscular.
+
+861
+01:15:35,740 --> 01:15:40,315
+Un poco como el agua registra
+el tamaño, la forma y la velocidad
+
+862
+01:15:40,406 --> 01:15:41,982
+de una piedra que cae
+
+863
+01:15:42,073 --> 01:15:44,440
+en la forma de las ondulaciones.
+
+864
+01:15:44,531 --> 01:15:47,274
+Al estimular los músculos originales
+
+865
+01:15:47,365 --> 01:15:49,274
+para despertar los recuerdos,
+
+866
+01:15:49,365 --> 01:15:55,232
+se registraron las ondulaciones
+con un polímero líquido y se archivaron.
+
+867
+01:15:55,323 --> 01:15:58,649
+Así transformamos los datos en experiencia
+
+868
+01:15:58,740 --> 01:16:01,740
+y logramos
+que la reproducción sea idéntica
+
+869
+01:16:02,906 --> 01:16:04,073
+al original.
+
+870
+01:16:05,240 --> 01:16:07,448
+Hasta el último recuerdo.
+
+871
+01:16:08,656 --> 01:16:13,365
+Y nuestra rata, a pesar
+de no haber explorado este laberinto,
+
+872
+01:16:14,656 --> 01:16:17,365
+- No puede ser.
+- ... conoce la salida.
+
+873
+01:16:26,573 --> 01:16:29,281
+MILO, ¿qué edad tiene Omicron 267?
+
+874
+01:16:30,156 --> 01:16:35,865
+Omicron 267 tiene 12 años,
+42 días, 17 horas y 56 minutos.
+
+875
+01:16:40,573 --> 01:16:42,490
+Reproduce la última transmisión.
+
+876
+01:16:43,740 --> 01:16:44,565
+¿Hola?
+
+877
+01:16:44,656 --> 01:16:46,399
+No.
+
+878
+01:16:46,490 --> 01:16:47,531
+Esa no.
+
+879
+01:16:48,240 --> 01:16:49,240
+La anterior.
+
+880
+01:16:50,240 --> 01:16:51,440
+Puedo ayudarla.
+
+881
+01:16:51,531 --> 01:16:54,440
+Nadie más puede ayudarla
+a esta altura, Liz.
+
+882
+01:16:54,531 --> 01:16:56,815
+¿Cómo sabe mi nombre? No se lo dije.
+
+883
+01:16:56,906 --> 01:16:59,857
+No hizo falta.
+Supe quién era cuando oí su voz,
+
+884
+01:16:59,948 --> 01:17:01,607
+aunque no podía creerlo.
+
+885
+01:17:01,698 --> 01:17:06,281
+Detenla. ¿Puedes identificar
+la voz de la persona que me llamó?
+
+886
+01:17:07,948 --> 01:17:09,781
+Reconocimiento de voz en curso.
+
+887
+01:17:10,740 --> 01:17:14,107
+Llamada realizada
+por Hansen Elizabeth, doctora,
+
+888
+01:17:14,198 --> 01:17:17,198
+nacida el 3 de enero de 2003
+en Estocolmo, Suecia.
+
+889
+01:17:24,156 --> 01:17:25,490
+Soy tú.
+
+890
+01:17:27,073 --> 01:17:28,448
+Soy tú en una caja.
+
+891
+01:17:30,031 --> 01:17:31,031
+MILO.
+
+892
+01:17:37,240 --> 01:17:39,115
+¿Qué es Omicron 267?
+
+893
+01:17:40,115 --> 01:17:43,865
+Los Omicron son reproducciones
+genéticas humanas no contaminadas
+
+894
+01:17:44,365 --> 01:17:48,073
+diseñadas para propagar
+a raza humana en Wolf-10-61c.
+
+895
+01:17:55,990 --> 01:17:56,990
+Soy un clon.
+
+896
+01:18:01,573 --> 01:18:03,281
+Soy un maldito clon.
+
+897
+01:18:03,781 --> 01:18:05,698
+¡Soy un maldito clon!
+
+898
+01:18:08,698 --> 01:18:12,698
+¡Nunca estuve afuera de esta caja!
+
+899
+01:18:13,198 --> 01:18:14,448
+¡Soy desechable!
+
+900
+01:18:15,490 --> 01:18:17,281
+¡Soy basura espacial!
+
+901
+01:18:25,781 --> 01:18:27,865
+¡No quiero morir!
+
+902
+01:18:41,406 --> 01:18:43,073
+¿Por qué me hiciste esto?
+
+903
+01:18:56,531 --> 01:18:59,024
+Nivel de oxígeno cerca del umbral crítico.
+
+904
+01:18:59,115 --> 01:19:00,906
+RESERVA DE O2 - 4%
+
+905
+01:19:04,490 --> 01:19:08,240
+MILO, graba un mensaje para Omicron 42.
+
+906
+01:19:09,698 --> 01:19:11,115
+Grabación activada.
+
+907
+01:19:12,615 --> 01:19:13,615
+Léo...
+
+908
+01:19:15,615 --> 01:19:18,448
+si recibes este mensaje,
+es que lo lograste y yo...
+
+909
+01:19:21,448 --> 01:19:22,656
+Me quedé sin tiempo.
+
+910
+01:19:25,448 --> 01:19:29,240
+Tengo recuerdos de toda una vida contigo.
+De tu risa, de tu olor...
+
+911
+01:19:32,698 --> 01:19:34,823
+Recuerdo que intentamos tener hijos.
+
+912
+01:19:37,740 --> 01:19:40,240
+Pero no los tuvimos porque no era lógico.
+
+913
+01:19:42,615 --> 01:19:46,365
+Pero es una locura porque lo siento
+como un hueco dentro de mí.
+
+914
+01:19:48,031 --> 01:19:49,115
+Es absurdo.
+
+915
+01:19:50,365 --> 01:19:52,073
+Porque no nos conocemos.
+
+916
+01:19:53,990 --> 01:19:57,240
+Nunca te toqué. Nunca...
+
+917
+01:19:58,406 --> 01:19:59,448
+te olí...
+
+918
+01:20:03,281 --> 01:20:06,198
+Sé nuestra vida de memoria,
+aunque nunca la viví.
+
+919
+01:20:08,448 --> 01:20:09,698
+Bueno, esta vida...
+
+920
+01:20:10,990 --> 01:20:12,948
+Esta vida de...
+
+921
+01:20:14,115 --> 01:20:16,482
+- ¿Cuánto llevo despierta?
+- 102 minutos.
+
+922
+01:20:16,573 --> 01:20:19,281
+Eso. Esta vida de 102 minutos...
+
+923
+01:20:24,198 --> 01:20:25,406
+Me estoy yendo...
+
+924
+01:20:27,823 --> 01:20:28,823
+Sé feliz.
+
+925
+01:20:33,448 --> 01:20:34,448
+Sólo quiero...
+
+926
+01:20:37,240 --> 01:20:38,281
+Sólo quiero...
+
+927
+01:20:40,865 --> 01:20:47,698
+Quiero vivir.
+
+928
+01:20:49,906 --> 01:20:50,940
+¡MILO!
+
+929
+01:20:51,031 --> 01:20:53,865
+Muéstrame los procesadores
+de baja prioridad.
+
+930
+01:20:55,115 --> 01:20:56,315
+Lo siento,
+
+931
+01:20:56,406 --> 01:21:00,656
+quizá esté genéticamente diseñada
+para amarte, pero no te conozco.
+
+932
+01:21:01,198 --> 01:21:02,906
+Tomaremos un trago cuando...
+
+933
+01:21:03,865 --> 01:21:05,190
+cuando pase esto.
+
+934
+01:21:05,281 --> 01:21:07,774
+Atención. Nivel de oxígeno: 3%
+
+935
+01:21:07,865 --> 01:21:09,565
+- ¿Qué pasa?
+- Interrupción.
+
+936
+01:21:09,656 --> 01:21:10,906
+¿Qué significa eso?
+
+937
+01:21:11,740 --> 01:21:12,649
+¿Qué significa?
+
+938
+01:21:12,740 --> 01:21:16,031
+Posibilidad de sobrevivir
+debajo de los parámetros aceptables.
+
+939
+01:21:16,531 --> 01:21:18,274
+PEC iniciado.
+
+940
+01:21:18,365 --> 01:21:20,982
+- Administración en un minuto.
+- ¿Qué es PEC?
+
+941
+01:21:21,073 --> 01:21:22,815
+Protocolo de Eutanasia Compasiva.
+
+942
+01:21:22,906 --> 01:21:24,274
+- ¿Qué?
+- 58.
+
+943
+01:21:24,365 --> 01:21:25,732
+- Ignóralo.
+- 57.
+
+944
+01:21:25,823 --> 01:21:28,399
+Imposible ignorar la orden del PEC.
+
+945
+01:21:28,490 --> 01:21:31,440
+54, 53, 52...
+
+946
+01:21:31,531 --> 01:21:36,440
+- ¿Qué tipo de administración es?
+- Por vía intravenosa. 49, 48...
+
+947
+01:21:36,531 --> 01:21:37,857
+¡Está desconectada!
+
+948
+01:21:37,948 --> 01:21:42,357
+Unidad secundaria funcionando. 45, 44, 43...
+
+949
+01:21:42,448 --> 01:21:46,190
+- Suelta el cinturón abdominal.
+- Orden desconocida.
+
+950
+01:21:46,281 --> 01:21:48,607
+- Suelta el arnés.
+- Orden desconocida.
+
+951
+01:21:48,698 --> 01:21:51,315
+- Suelta el cinturón.
+- Orden desconocida.
+
+952
+01:21:51,406 --> 01:21:54,274
+35, 34...
+
+953
+01:21:54,365 --> 01:21:58,656
+- Desconecta el anillo umbilical.
+- 33, 32, 31... Desconectado.
+
+954
+01:21:59,281 --> 01:22:05,232
+29, 28, 27, 26, 25...
+
+955
+01:22:05,323 --> 01:22:07,482
+- ¿Por qué continúa?
+- 23...
+
+956
+01:22:07,573 --> 01:22:11,649
+22, 21, 20,
+
+957
+01:22:11,740 --> 01:22:16,857
+19, 18, 17, 16,
+
+958
+01:22:16,948 --> 01:22:22,649
+15, 14, 13, 12, 11,
+
+959
+01:22:22,740 --> 01:22:27,024
+diez, nueve, ocho,
+
+960
+01:22:27,115 --> 01:22:31,774
+siete, seis, cinco, cuatro,
+
+961
+01:22:31,865 --> 01:22:34,531
+tres, dos, uno.
+
+962
+01:22:35,698 --> 01:22:37,073
+PEC administrado.
+
+963
+01:22:44,365 --> 01:22:45,865
+Frecuencia cardíaca alta.
+
+964
+01:22:46,615 --> 01:22:48,240
+¿Quieres un sedante?
+
+965
+01:22:51,323 --> 01:22:54,990
+¿Necesitas que autorice el sedante,
+pero no la inyección letal?
+
+966
+01:22:56,406 --> 01:22:57,899
+¿Sigues grabando?
+
+967
+01:22:57,990 --> 01:23:02,732
+Sí. Sigo grabando
+un mensaje para Omicron 42.
+
+968
+01:23:02,823 --> 01:23:05,781
+Léo, ¿oíste lo que debo soportar?
+
+969
+01:23:07,573 --> 01:23:13,948
+MILO, ¿qué procesador controla
+los protocolos de eutanasia?
+
+970
+01:23:15,448 --> 01:23:20,107
+El procesador 67-526 se encarga
+de todos los escenarios catastróficos.
+
+971
+01:23:20,198 --> 01:23:22,399
+¿Escenarios en los que debes matarme?
+
+972
+01:23:22,490 --> 01:23:24,115
+- Sí.
+- Desactívalo.
+
+973
+01:23:24,656 --> 01:23:26,899
+La desactivación de esos escenarios
+
+974
+01:23:26,990 --> 01:23:31,190
+va en contra de la orden de la ONU
+sobre la ética de la práctica médica.
+
+975
+01:23:31,281 --> 01:23:33,865
+En otras palabras, si lo desactivamos,
+
+976
+01:23:34,698 --> 01:23:37,365
+¿no podrás matarme aunque te lo suplique?
+
+977
+01:23:37,865 --> 01:23:38,990
+Afirmativo.
+
+978
+01:23:42,573 --> 01:23:44,823
+Bien. Desactívalo.
+
+979
+01:23:46,115 --> 01:23:50,031
+Y redirige todas las funciones restantes
+del procesador 3-54.
+
+980
+01:23:50,906 --> 01:23:53,406
+Desactivación de escenarios catastróficos.
+
+981
+01:23:56,906 --> 01:24:00,906
+Todas las funciones
+del procesador 3-54 se reasignarán ahora.
+
+982
+01:24:05,906 --> 01:24:10,490
+Bien. Inicia el protocolo
+de regreso al hipersueño para la bioforma.
+
+983
+01:24:12,198 --> 01:24:15,615
+Implementación imposible:
+bioforma desconectada.
+
+984
+01:24:18,115 --> 01:24:20,607
+Asistencia intravenosa desconectada.
+
+985
+01:24:20,698 --> 01:24:25,490
+Anillo umbilical desconectado.
+Actividad cerebral desconectada.
+
+986
+01:24:28,865 --> 01:24:32,365
+Bien. Piensa. Piensa qué es lo más fácil.
+
+987
+01:24:32,948 --> 01:24:36,024
+- ¿Se necesitan dos perfusiones?
+- Afirmativo.
+
+988
+01:24:36,115 --> 01:24:40,024
+P1 para los nutrientes,
+P2 para el manejo del hipersueño.
+
+989
+01:24:40,115 --> 01:24:41,656
+Nivel de oxígeno crítico.
+
+990
+01:25:05,323 --> 01:25:08,198
+Desaparecerá.
+
+991
+01:25:08,781 --> 01:25:12,448
+No es real.
+
+992
+01:25:14,781 --> 01:25:17,073
+¡No fui yo!
+
+993
+01:25:19,115 --> 01:25:20,323
+Yo no las cloné.
+
+994
+01:25:37,365 --> 01:25:39,365
+Nivel de oxígeno: 2%
+
+995
+01:26:08,990 --> 01:26:10,990
+Intravenosa P2 conectada.
+
+996
+01:26:20,615 --> 01:26:22,240
+Bien.
+
+997
+01:26:51,073 --> 01:26:53,948
+Anillo umbilical conectado.
+
+998
+01:27:14,073 --> 01:27:17,406
+Vamos.
+
+999
+01:27:29,906 --> 01:27:32,198
+Intravenosa P1 conectada.
+
+1000
+01:27:38,490 --> 01:27:40,156
+Dos electrodos inactivos.
+
+1001
+01:28:03,781 --> 01:28:06,490
+Monitor de actividad cerebral conectado.
+
+1002
+01:28:07,365 --> 01:28:09,781
+Nivel de oxígeno: 1%
+
+1003
+01:28:22,531 --> 01:28:25,607
+MILO, ¿tengo chance
+de sobrevivir a la reanimación?
+
+1004
+01:28:25,698 --> 01:28:30,115
+No. Un nivel de oxígeno del 2%
+es el mínimo estricto para la reanimación.
+
+1005
+01:28:35,698 --> 01:28:37,615
+Me imagino que la promesa
+
+1006
+01:28:38,698 --> 01:28:39,948
+era despertar juntos,
+
+1007
+01:28:40,740 --> 01:28:42,240
+pero no estaré ahí.
+
+1008
+01:28:42,823 --> 01:28:44,031
+Lo intenté todo.
+
+1009
+01:28:46,365 --> 01:28:47,698
+No soy la única...
+
+1010
+01:28:49,781 --> 01:28:51,865
+No soy la única perdida, hay otros.
+
+1011
+01:28:53,865 --> 01:28:54,865
+Hay otros.
+
+1012
+01:28:58,198 --> 01:28:59,740
+MILO, fin de la grabación.
+
+1013
+01:29:01,198 --> 01:29:02,740
+Grabación terminada.
+
+1014
+01:29:03,990 --> 01:29:05,156
+Adiós, Léo.
+
+1015
+01:29:13,448 --> 01:29:16,115
+Nivel de oxígeno: 0.6%
+
+1016
+01:29:39,031 --> 01:29:41,073
+¡Los otros!
+
+1017
+01:29:41,948 --> 01:29:46,399
+MILO, ¿cuánto oxígeno queda
+en las unidades perdidas?
+
+1018
+01:29:46,490 --> 01:29:49,315
+187 unidades perdidas están llenas.
+
+1019
+01:29:49,406 --> 01:29:52,815
+Desvía el oxígeno
+de las unidades perdidas a la unidad 267.
+
+1020
+01:29:52,906 --> 01:29:55,107
+Imposible realizar el desvío ahora.
+
+1021
+01:29:55,198 --> 01:29:59,448
+El acceso a las reservas de oxígeno
+es limitado por razones de seguridad.
+
+1022
+01:30:00,615 --> 01:30:03,940
+Requerirá, aproximadamente, 14.227 minutos
+
+1023
+01:30:04,031 --> 01:30:06,323
+ignorar la restricción de seguridad.
+
+1024
+01:30:07,906 --> 01:30:10,774
+Se recomienda regresar
+la bioforma al hipersueño
+
+1025
+01:30:10,865 --> 01:30:13,073
+para preservarla durante la maniobra.
+
+1026
+01:30:18,823 --> 01:30:20,149
+¿Puedes hacerlo, MILO?
+
+1027
+01:30:20,240 --> 01:30:23,357
+¿Quieres iniciar el protocolo
+de regreso al hipersueño
+
+1028
+01:30:23,448 --> 01:30:25,156
+mientras realizo la maniobra?
+
+1029
+01:30:29,990 --> 01:30:30,990
+Sí.
+
+1030
+01:30:32,615 --> 01:30:35,990
+Te besaría ahora. Sí.
+
+1031
+01:30:37,115 --> 01:30:39,281
+Inicia el protocolo de hipersueño.
+
+1032
+01:30:40,781 --> 01:30:43,482
+Protocolo de regreso
+al hipersueño iniciado.
+
+1033
+01:30:43,573 --> 01:30:45,323
+¿Quieres un sedante?
+
+1034
+01:30:47,990 --> 01:30:49,531
+Sí.
+
+1035
+01:30:52,531 --> 01:30:54,198
+Administración en curso.
+
+1036
+01:30:56,365 --> 01:31:00,740
+Inicio de la transfusión crioprotectora
+para la vitrificación.
+
+1037
+01:31:04,073 --> 01:31:06,656
+Desbloqueo de seguridad en curso.
+
+1038
+01:31:08,198 --> 01:31:11,990
+Temperatura corporal: 37.1 grados Celsius.
+
+1039
+01:31:15,781 --> 01:31:17,281
+Lamento haberte golpeado.
+
+1040
+01:31:19,240 --> 01:31:20,490
+Disculpa aceptada.
+
+1041
+01:31:24,365 --> 01:31:26,031
+MILO, cuéntame del planeta.
+
+1042
+01:31:27,573 --> 01:31:28,440
+¿Cómo es?
+
+1043
+01:31:28,531 --> 01:31:31,982
+Wolf 10-61c
+tiene un ciclo orbital de 18 días.
+
+1044
+01:31:32,073 --> 01:31:34,899
+Tiene cuatro veces más masa que la Tierra.
+
+1045
+01:31:34,990 --> 01:31:38,024
+Su falta de rotación
+hace imposible la vida
+
+1046
+01:31:38,115 --> 01:31:42,440
+en su cara iluminada, demasiado caliente,
+y en su cara oscura, demasiado fría.
+
+1047
+01:31:42,531 --> 01:31:46,198
+La zona habitable
+está en el límite entre el día y la noche.
+
+1048
+01:31:48,115 --> 01:31:49,406
+Cuéntame del viaje.
+
+1049
+01:31:51,115 --> 01:31:53,815
+Una vez que se active
+la propulsión nuclear,
+
+1050
+01:31:53,906 --> 01:31:57,274
+tomará 34 años recorrer los 14 años luz
+
+1051
+01:31:57,365 --> 01:32:00,190
+entre nosotros y Wolf 10-61c.
+
+1052
+01:32:00,281 --> 01:32:07,024
+Al llegar, la nave sembradora HIVE
+se abrirá para liberar a las 9568 unidades
+
+1053
+01:32:07,115 --> 01:32:10,365
+que entrarán en la atmósfera
+de Wolf 10-61c.
+
+1054
+01:32:10,865 --> 01:32:13,323
+- Gracias a su sistema de hélices...
+- MILO.
+
+1055
+01:32:14,698 --> 01:32:16,573
+Cuéntame de la playa en Maui.
+
+1056
+01:32:17,740 --> 01:32:21,399
+Kapalua es una playa
+de arena blanca en forma de luna creciente
+
+1057
+01:32:21,490 --> 01:32:23,690
+ubicada en el Noroeste de la Isla.
+
+1058
+01:32:23,781 --> 01:32:26,281
+Está protegida por dos arrecifes de coral.
+
+1059
+01:32:26,781 --> 01:32:28,815
+Las bioformas acuáticas incluyen
+
+1060
+01:32:28,906 --> 01:32:35,899
+el pez mariposa, el pez loro,
+el pez damisela, el pez cirujano azul,
+
+1061
+01:32:35,990 --> 01:32:38,948
+el ídolo moro, el cirujano encendido,
+
+1062
+01:32:39,573 --> 01:32:42,406
+lábridos, el pez cofre amarillo,
+
+1063
+01:32:43,198 --> 01:32:46,990
+el pez azul,
+el pez ballesta, el pez aleta amarilla,
+
+1064
+01:32:47,823 --> 01:32:52,531
+el pez erizo,
+el caranx hippos, el pez trompeta...
+
+1065
+01:32:53,031 --> 01:32:54,031
+MILO.
+
+1066
+01:32:55,448 --> 01:32:57,531
+Cambia el nombre de Omicron 267
+
+1067
+01:32:59,573 --> 01:33:00,573
+a Liz.
+
+1068
+01:33:01,573 --> 01:33:03,865
+Omicron 267 ahora es Liz.
+
+1069
+01:33:08,031 --> 01:33:09,031
+Gracias.
+
+1070
+01:33:28,115 --> 01:33:29,365
+Buenas noches, Liz.
+
+1071
+01:33:35,490 --> 01:33:37,198
+RESERVA DE O2 - 0%
