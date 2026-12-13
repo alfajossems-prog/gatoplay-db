@@ -55,5 +55,23 @@
     ],
     "created_at": 1797101939470,
     "devices": []
+  },
+  {
+    "email": "joseangelsanchezmendez8@gmail.com",
+    "name": "jose angel sanchez mendez",
+    "password_salt": "928d64b7b49f85e705a115066cc34423",
+    "password_hash": "fe2e999b915aa4306f20263d635cf5009cce3d5f37db7b6a4181403d6a3f2b81",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797123606717,
+    "devices": [
+      {
+        "device_id": "27e6281404b5b051",
+        "device_name": "23028RA60L",
+        "last_seen": 1797123606717
+      }
+    ]
   }
 ]
