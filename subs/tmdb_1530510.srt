@@ -1,0 +1,8218 @@
+1
+00:00:19,682 --> 00:00:23,603
+[canción tradicional mexicana
+"Cielito lindo"]
+
+2
+00:00:29,776 --> 00:00:33,087
+<i>[hombre] En 1986,
+México estaba en crisis.</i>
+
+3
+00:00:33,321 --> 00:00:37,633
+<i>Desempleo, hartazgo con los políticos
+y un montón de problemas más.</i>
+
+4
+00:00:37,867 --> 00:00:42,722
+<i>Pero, durante un mes de ese año,
+mi país fue el centro del universo.</i>
+
+5
+00:00:42,956 --> 00:00:44,624
+[música electrónica enérgica]
+
+6
+00:00:53,967 --> 00:00:56,152
+<i>[locutor 1]... la mejor jugada
+del Campeonato.</i>
+
+7
+00:00:56,386 --> 00:00:58,930
+<i>[locutor 2] Ta-ta-ta-ta-ta... ¡Gol!</i>
+
+8
+00:01:01,474 --> 00:01:02,742
+<i>[hombre] Y es que ahí se celebró</i>
+
+9
+00:01:02,976 --> 00:01:05,369
+<i>el mejor mundial
+en la historia de los mundiales.</i>
+
+10
+00:01:05,603 --> 00:01:09,457
+<i>México 86 fue un fenómeno cultural,
+una fiesta sin igual.</i>
+
+11
+00:01:09,691 --> 00:01:10,520
+<i>A partir de ahí,</i>
+
+12
+00:01:10,754 --> 00:01:12,877
+<i>el futbol se transformó
+en todo el mundo.</i>
+
+13
+00:01:13,111 --> 00:01:14,545
+<i>La afición se multiplicó,</i>
+
+14
+00:01:14,779 --> 00:01:16,213
+<i>el espectáculo explotó</i>
+
+15
+00:01:16,447 --> 00:01:18,658
+<i>y el negocio no dejó de crecer.</i>
+
+16
+00:01:19,242 --> 00:01:22,261
+<i>¿Y saben gracias a quién
+el Mundial fue lo que fue?</i>
+
+17
+00:01:22,495 --> 00:01:24,430
+<i>Sí, gracias a mí.</i>
+
+18
+00:01:24,664 --> 00:01:26,182
+<i>Pero, no me conoces, ¿no?</i>
+
+19
+00:01:26,416 --> 00:01:27,266
+[ríe]
+
+20
+00:01:27,500 --> 00:01:29,627
+<i>Es que no te han contado
+la historia bien.</i>
+
+21
+00:01:30,378 --> 00:01:31,562
+No, no me ofendas, cabrón.
+
+22
+00:01:31,796 --> 00:01:34,482
+Una cosa es que tú y yo
+intercambiemos información,
+
+23
+00:01:34,716 --> 00:01:37,944
+pero otra muy cabrona
+ya es decir que hay amaño de partidos.
+
+24
+00:01:38,178 --> 00:01:39,028
+No me chingues.
+
+25
+00:01:39,262 --> 00:01:41,030
+Para mí esto es sagrado, cabrón.
+
+26
+00:01:41,264 --> 00:01:43,908
+La cancha es sagrada.
+Once contra once, nada más.
+
+27
+00:01:44,142 --> 00:01:45,143
+Grábale.
+
+28
+00:01:45,727 --> 00:01:47,353
+Grábale, grábale.
+
+29
+00:01:49,230 --> 00:01:50,748
+Bien, el uso de los manuales.
+
+30
+00:01:50,982 --> 00:01:53,709
+Es que ahí está el...
+Ahorita seguimos con la entrevista.
+
+31
+00:01:53,943 --> 00:01:56,128
+- Ingeniero, ¿qué tal?
+- ¿Qué pasó, José Ramón?
+
+32
+00:01:56,362 --> 00:01:58,881
+Está bueno el lavadero, ¿no?
+¿Está bueno el chisme?
+
+33
+00:01:59,115 --> 00:02:00,786
+No, es que estamos en una entrevista
+
+34
+00:02:01,020 --> 00:02:02,969
+de los manuales que
+estamos implementando.
+
+35
+00:02:03,203 --> 00:02:06,889
+Te pido que por lo que te está colando,
+no le pagues más de tres pesos, ¿eh?
+
+36
+00:02:07,123 --> 00:02:10,376
+De todas formas, tu programa
+no tiene mucha lana, ¿verdad?
+
+37
+00:02:11,044 --> 00:02:13,396
+¿Me quieres hacer trabajar doble?
+¿En qué quedamos?
+
+38
+00:02:13,630 --> 00:02:16,315
+Don Gustavo, ya sabía.
+Las gráficas, ¿verdad?
+
+39
+00:02:16,549 --> 00:02:18,192
+- Sí.
+- Te lo dije, De la Torre.
+
+40
+00:02:18,426 --> 00:02:20,277
+Si pones gráficas, la gente no lo lee.
+
+41
+00:02:20,511 --> 00:02:22,071
+Es que ese es el punto, ingeniero.
+
+42
+00:02:22,305 --> 00:02:23,280
+Y si no leen el texto,
+
+43
+00:02:23,514 --> 00:02:26,033
+¿cómo van a encontrar
+los detalles de la evaluación?
+
+44
+00:02:26,267 --> 00:02:27,952
+Pues viendo las gráficas, ¿no?
+
+45
+00:02:28,186 --> 00:02:31,205
+¿Quién crees que lee
+estas mamadas, De la Torre?
+
+46
+00:02:31,439 --> 00:02:33,457
+Nadie. Es puro trámite.
+
+47
+00:02:33,691 --> 00:02:36,293
+Vuélvelo a escribir.
+Y deja de estar discutiendo.
+
+48
+00:02:36,527 --> 00:02:38,529
+[música desalentadora]
+
+49
+00:02:43,409 --> 00:02:44,494
+[De la Torre resopla]
+
+50
+00:02:56,798 --> 00:02:58,299
+Sí, diga. Buenas tardes.
+
+51
+00:02:58,967 --> 00:03:00,426
+Hola, damita.
+
+52
+00:03:01,511 --> 00:03:02,820
+¿Está su marido?
+
+53
+00:03:03,054 --> 00:03:03,888
+No.
+
+54
+00:03:04,806 --> 00:03:06,266
+Pero, ¿usted quién es?
+
+55
+00:03:08,518 --> 00:03:10,019
+Soy Hugo Sánchez.
+
+56
+00:03:13,231 --> 00:03:16,125
+Perdón, es que no lo... no lo reconocí.
+
+57
+00:03:16,359 --> 00:03:17,944
+¿Ha subido usted de peso?
+
+58
+00:03:22,991 --> 00:03:23,992
+Es que...
+
+59
+00:03:24,867 --> 00:03:27,328
+la comida madrileña me cae pesada.
+
+60
+00:03:28,579 --> 00:03:29,580
+Y...
+
+61
+00:03:31,332 --> 00:03:32,808
+[susurra] ¿Qué lo trae por aquí?
+
+62
+00:03:33,042 --> 00:03:36,228
+[susurra] Vengo...
+a meterle un golecito.
+
+63
+00:03:36,462 --> 00:03:39,299
+Pues pásele,
+que ya llegó tarde al partido.
+
+64
+00:03:40,341 --> 00:03:42,193
+[música rítmica]
+
+65
+00:03:42,427 --> 00:03:44,528
+[gimen]
+
+66
+00:03:44,762 --> 00:03:46,639
+¿Es un partido?
+
+67
+00:03:47,432 --> 00:03:50,409
+Ahorita nos ponemos a correr.
+
+68
+00:03:50,643 --> 00:03:53,662
+Corazón, ¿me vas a dejar en ceros?
+
+69
+00:03:53,896 --> 00:03:54,731
+¿Eh?
+
+70
+00:03:58,568 --> 00:03:59,902
+¡Ay! ¡No!
+
+71
+00:04:00,737 --> 00:04:02,004
+Voy a tirar esta chingadera.
+
+72
+00:04:02,238 --> 00:04:04,799
+Es la lámpara de mi abuela.
+
+73
+00:04:05,033 --> 00:04:06,550
+A ver.
+
+74
+00:04:06,784 --> 00:04:07,760
+Te amo.
+
+75
+00:04:07,994 --> 00:04:09,011
+- A ver.
+- ¡Ay!
+
+76
+00:04:09,245 --> 00:04:10,262
+[música termina]
+
+77
+00:04:10,496 --> 00:04:12,498
+- [goteo]
+- [mujer orina]
+
+78
+00:04:15,126 --> 00:04:17,045
+- [mujer] Oye.
+- ¿Eu?
+
+79
+00:04:18,921 --> 00:04:20,506
+¿Quieres ir al Club Med?
+
+80
+00:04:21,382 --> 00:04:23,676
+Cabrón, a poco te volvieron a cancelar.
+
+81
+00:04:24,260 --> 00:04:25,152
+Pues ya ves.
+
+82
+00:04:25,386 --> 00:04:28,280
+Hay gente que le vale madres
+perder su dinero.
+
+83
+00:04:28,514 --> 00:04:29,573
+[De la Torre ríe]
+
+84
+00:04:29,807 --> 00:04:32,518
+¿Cuál es? ¿El de Playa Blanca?
+
+85
+00:04:33,644 --> 00:04:34,562
+Sí.
+
+86
+00:04:35,813 --> 00:04:37,440
+Ay, sí se antoja, ¿eh?
+
+87
+00:04:38,649 --> 00:04:39,583
+¿Cuándo es?
+
+88
+00:04:39,817 --> 00:04:41,069
+En dos semanas.
+
+89
+00:04:42,278 --> 00:04:43,738
+No mames, Susana.
+
+90
+00:04:44,405 --> 00:04:46,657
+¿No que ibas a arreglar la gotera?
+
+91
+00:04:47,325 --> 00:04:49,051
+Sí. Por eso.
+
+92
+00:04:49,285 --> 00:04:50,636
+Sí me encargué.
+
+93
+00:04:50,870 --> 00:04:52,596
+¿Una cubeta? ¿En serio?
+
+94
+00:04:52,830 --> 00:04:54,598
+No contabas con mi astucia.
+
+95
+00:04:54,832 --> 00:04:55,833
+[De la Torre ríe]
+
+96
+00:04:56,626 --> 00:04:57,710
+Entonces, ¿qué?
+
+97
+00:04:58,378 --> 00:04:59,754
+¿Confirmo o no?
+
+98
+00:05:00,463 --> 00:05:02,256
+Pues sí se me antoja, ¿eh?
+
+99
+00:05:04,884 --> 00:05:06,360
+Playita.
+
+100
+00:05:06,594 --> 00:05:09,321
+- [Susana] Solecito.
+- Ay, contigo.
+
+101
+00:05:09,555 --> 00:05:11,740
+- Barra libre.
+- Mmm.
+
+102
+00:05:11,974 --> 00:05:12,950
+Mis congas.
+
+103
+00:05:13,184 --> 00:05:15,269
+Guácala tus congas.
+
+104
+00:05:15,853 --> 00:05:19,248
+Mi aceitito de coco,
+que te encanta ponerme.
+
+105
+00:05:19,482 --> 00:05:21,943
+Aceitito de coco, sí.
+
+106
+00:05:24,487 --> 00:05:25,838
+- ¿Sabes qué?
+- ¿Qué?
+
+107
+00:05:26,072 --> 00:05:27,381
+Me voy a quedar otro ratito.
+
+108
+00:05:27,615 --> 00:05:28,924
+- ¿Qué hace?
+- [asiente]
+
+109
+00:05:29,158 --> 00:05:30,176
+- Hugo.
+- ¿Qué?
+
+110
+00:05:30,410 --> 00:05:32,219
+- Sácate, ya.
+- Ándale.
+
+111
+00:05:32,453 --> 00:05:34,013
+Ya, ya acabó el partido, Hugo.
+
+112
+00:05:34,247 --> 00:05:35,097
+Órale.
+
+113
+00:05:35,331 --> 00:05:36,265
+¿Unos penales?
+
+114
+00:05:36,499 --> 00:05:38,709
+Nunca ganas en penales. Sácate.
+
+115
+00:05:40,253 --> 00:05:41,437
+- Qué cabrona.
+- Ándale.
+
+116
+00:05:41,671 --> 00:05:43,673
+[música de intriga]
+
+117
+00:06:09,240 --> 00:06:10,799
+<i>[actor] Nadie ha dicho eso, mamá.</i>
+
+118
+00:06:11,033 --> 00:06:16,347
+<i>Es más, si tú lo quieres, Paulina y yo
+podríamos vivir aquí en esta casa.</i>
+
+119
+00:06:16,581 --> 00:06:18,249
+¿Cómo ves al pinche Álvarez?
+
+120
+00:06:18,833 --> 00:06:21,977
+Me pidió que rehiciera
+los reportes trimestrales.
+
+121
+00:06:22,211 --> 00:06:22,978
+[mujer asiente]
+
+122
+00:06:23,212 --> 00:06:24,772
+Tres semanas capturando datos,
+
+123
+00:06:25,006 --> 00:06:27,900
+para que el pendejo me diga
+que le quite las gráficas.
+
+124
+00:06:28,134 --> 00:06:29,135
+[resopla]
+
+125
+00:06:29,677 --> 00:06:32,321
+Si por ese idiota fuera,
+seguiríamos en 1970.
+
+126
+00:06:32,555 --> 00:06:34,657
+¿En serio sigues con lo de las gráficas?
+
+127
+00:06:34,891 --> 00:06:36,075
+¿Qué?
+
+128
+00:06:36,309 --> 00:06:38,811
+No, hombre,
+tema de vida o muerte, ¿verdad, Martín?
+
+129
+00:06:39,312 --> 00:06:42,732
+Está muy fácil: Si a tu jefe
+no le gustan las gráficas, no las hagas.
+
+130
+00:06:43,316 --> 00:06:47,028
+Y si ya no te gusta cómo te tratan,
+pues renuncia a la pinche FEMEXFUT.
+
+131
+00:06:47,820 --> 00:06:49,546
+Nada más te estoy contando.
+
+132
+00:06:49,780 --> 00:06:51,298
+Sí, pues no me cuentes, Martín.
+
+133
+00:06:51,532 --> 00:06:53,467
+No me cuentes.
+No me interesa escucharlo.
+
+134
+00:06:53,701 --> 00:06:54,551
+Estoy muy cansada.
+
+135
+00:06:54,785 --> 00:06:57,930
+Tuve un día de la chingada,
+y no te lo estoy vomitando encima.
+
+136
+00:06:58,164 --> 00:07:01,267
+Ay, pobrecita.
+
+137
+00:07:01,501 --> 00:07:03,686
+Ha de haber estado durísimo tu día.
+
+138
+00:07:03,920 --> 00:07:07,523
+¿Cuántos pinches años
+llevo tragándome todas tus quejas?
+
+139
+00:07:07,757 --> 00:07:08,774
+Poniendo buena cara.
+
+140
+00:07:09,008 --> 00:07:11,151
+"Ay, mi trabajo. Es que es mucho".
+
+141
+00:07:11,385 --> 00:07:12,236
+[mujer] A ver.
+
+142
+00:07:12,470 --> 00:07:13,946
+Corrieron al equipo de Cuentas
+
+143
+00:07:14,180 --> 00:07:16,240
+y nos tuvimos que comer
+todo lo que hacían.
+
+144
+00:07:16,474 --> 00:07:17,491
+¡Ya lo sé, Beatriz!
+
+145
+00:07:17,725 --> 00:07:21,495
+¡Como 13.540 veces
+me he tragado la pinche cantaleta!
+
+146
+00:07:21,729 --> 00:07:23,747
+Y aquí sigo, sin hacértela de tos.
+
+147
+00:07:23,981 --> 00:07:26,984
+Me la haces de tos con el simple hecho
+de entrar por esa puerta.
+
+148
+00:07:34,575 --> 00:07:37,970
+Ay, me voy a dormir,
+que mañana tengo una junta muy temprano.
+
+149
+00:07:38,204 --> 00:07:40,623
+<i>[locutor]... resumen semanal.</i>
+
+150
+00:07:41,874 --> 00:07:45,477
+<i>[Martín] Mediocre en mi casa,
+mediocre en la chamba.</i>
+
+151
+00:07:45,711 --> 00:07:46,645
+[portazo]
+
+152
+00:07:46,879 --> 00:07:49,773
+<i>Pero, estaba a punto de pasar algo
+en Colombia</i>
+
+153
+00:07:50,007 --> 00:07:51,984
+<i>que me iba a cambiar
+la vida para siempre.</i>
+
+154
+00:07:52,218 --> 00:07:53,569
+[cortina musical]
+
+155
+00:07:53,803 --> 00:07:56,322
+<i>[reportera] La ola de violencia
+se mantiene en Bogotá.</i>
+
+156
+00:07:56,556 --> 00:07:58,032
+<i>Hoy se registraron dos atentados</i>
+
+157
+00:07:58,266 --> 00:08:01,327
+<i>a manos de los grupos criminales
+que tienen paralizado el país.</i>
+
+158
+00:08:01,561 --> 00:08:05,039
+<i>Como respuesta, el presidente
+Belisario Betancur hoy anunció...</i>
+
+159
+00:08:05,273 --> 00:08:09,543
+<i>El Mundial de Fútbol de 1986</i>
+
+160
+00:08:09,777 --> 00:08:11,795
+<i>no se hará en Colombia.</i>
+
+161
+00:08:12,029 --> 00:08:15,049
+Con la novedad
+de que se formaliza lo de Colombia,
+
+162
+00:08:15,283 --> 00:08:16,216
+sueltan el mundial.
+
+163
+00:08:16,450 --> 00:08:18,469
+Claro. Se lo dije.
+
+164
+00:08:18,703 --> 00:08:19,928
+Sí, ya sé que teníamos
+
+165
+00:08:20,162 --> 00:08:22,681
+toda la documentación
+lista para enviarla a Bogotá,
+
+166
+00:08:22,915 --> 00:08:23,891
+pero así es la vida.
+
+167
+00:08:24,125 --> 00:08:25,142
+Ni modo.
+
+168
+00:08:25,376 --> 00:08:26,377
+¿Y dónde va a ser?
+
+169
+00:08:27,169 --> 00:08:29,730
+Pues tiene que ser
+de este lado del charco, ¿no?
+
+170
+00:08:29,964 --> 00:08:31,482
+¿Qué, los gringos?
+
+171
+00:08:31,716 --> 00:08:34,693
+Ya levantaron la mano,
+pero ¿saben también quién quiere chiche?
+
+172
+00:08:34,927 --> 00:08:37,946
+- [hombre 1] ¿Quién, señor?
+- Nosotros, los mexicanos.
+
+173
+00:08:38,180 --> 00:08:42,518
+Me llamó Cañedo.
+Lo acaban de oficializar.
+
+174
+00:08:43,102 --> 00:08:46,731
+Vamos a ir a Suiza
+a buscar el Mundial del 86.
+
+175
+00:08:48,149 --> 00:08:50,109
+Pues es buena noticia, ¿no?
+
+176
+00:08:51,402 --> 00:08:56,548
+¿Sí sabes cuántos países
+han sido sede del mundial dos ocasiones?
+
+177
+00:08:56,782 --> 00:09:00,286
+- [hombre 2] Ninguno.
+- ¡Exacto! Ninguno.
+
+178
+00:09:01,370 --> 00:09:03,472
+¿Y sabes lo ridículo que es ir a la FIFA
+
+179
+00:09:03,706 --> 00:09:06,459
+a pelear por un mundial
+que no nos corresponde?
+
+180
+00:09:07,251 --> 00:09:09,395
+Esos son Cañedo y Azcárraga,
+
+181
+00:09:09,629 --> 00:09:13,565
+que creen que soltando lana a la FIFA,
+nos van a dar el mundial, ¿no?
+
+182
+00:09:13,799 --> 00:09:15,468
+Pinche pérdida de tiempo.
+
+183
+00:09:16,385 --> 00:09:19,722
+Bueno, pues... me voy a Suiza.
+
+184
+00:09:20,723 --> 00:09:21,782
+Pero, de vacaciones.
+
+185
+00:09:22,016 --> 00:09:24,602
+Ahí me van diciendo
+quién quiere chocolatitos, ¿eh?
+
+186
+00:09:25,770 --> 00:09:27,779
+<i>[locutor] El partido
+está con ritmo lento.</i>
+
+187
+00:09:28,013 --> 00:09:29,581
+<i>México ha tenido las mejores...</i>
+
+188
+00:09:29,815 --> 00:09:31,859
+[mujer] Oye, cámbiale a la novela.
+
+189
+00:09:33,027 --> 00:09:35,045
+[Martín] Chava. Cha...
+
+190
+00:09:35,279 --> 00:09:37,840
+- [suena música emotiva en TV]
+- [hombre] Va a empezar.
+
+191
+00:09:38,074 --> 00:09:39,158
+[Martín resopla]
+
+192
+00:09:39,742 --> 00:09:41,135
+Güero.
+
+193
+00:09:41,369 --> 00:09:42,370
+[Güero] ¿Qué pasó?
+
+194
+00:09:42,953 --> 00:09:44,304
+¿Cómo ves a la señora?
+
+195
+00:09:44,538 --> 00:09:48,308
+Le acaba de pedir a Chava
+que le ponga la novela, no mames.
+
+196
+00:09:48,542 --> 00:09:51,061
+Pónganle al partido.
+Va a empezar el segundo tiempo.
+
+197
+00:09:51,295 --> 00:09:53,021
+Es la hora de la novela.
+
+198
+00:09:53,255 --> 00:09:55,591
+¿Qué... ¿Qué es aquí, Güero?
+
+199
+00:09:56,425 --> 00:09:59,236
+¿Qué es aquí? Una cantina futbolera.
+
+200
+00:09:59,470 --> 00:10:02,322
+[Güero] Sí. Bueno, pero...
+
+201
+00:10:02,556 --> 00:10:03,407
+Pero, ¿qué, cabrón?
+
+202
+00:10:03,641 --> 00:10:05,993
+- Le digo yo. ¿Quieres que le diga?
+- No, no.
+
+203
+00:10:06,227 --> 00:10:07,228
+Martín.
+
+204
+00:10:08,729 --> 00:10:10,456
+Ahora le cambiamos. Espera.
+
+205
+00:10:10,690 --> 00:10:11,457
+Tranquilo.
+
+206
+00:10:11,691 --> 00:10:13,584
+"Tranquilo". No mames.
+
+207
+00:10:13,818 --> 00:10:14,944
+"Tranquilo".
+
+208
+00:10:22,785 --> 00:10:25,121
+Está jugando la selección nacional.
+
+209
+00:10:26,497 --> 00:10:27,790
+La selección.
+
+210
+00:10:31,085 --> 00:10:32,753
+Es una cantina futbolera.
+
+211
+00:10:36,006 --> 00:10:38,217
+Pues vete a verlo a tu casa.
+
+212
+00:10:39,635 --> 00:10:41,804
+[música de tensión]
+
+213
+00:10:42,471 --> 00:10:44,072
+Aquí es mi casa, señora, ¿eh?
+
+214
+00:10:44,306 --> 00:10:46,200
+Aquí es mi casa. Yo aquí hice la prepa.
+
+215
+00:10:46,434 --> 00:10:49,036
+Veinte años viniendo a esta cantina.
+Perdón, señor.
+
+216
+00:10:49,270 --> 00:10:51,330
+[mujer] No tienes por qué ver
+lo que quieres.
+
+217
+00:10:51,564 --> 00:10:52,831
+Aquí el partido nadie lo ve.
+
+218
+00:10:53,065 --> 00:10:54,416
+- ¿Quiere que...
+- Va perdiendo.
+
+219
+00:10:54,650 --> 00:10:56,585
+- Vamos a ver la novela, señor.
+- Sí.
+
+220
+00:10:56,819 --> 00:10:59,213
+Aparentemente,
+esta ya es una cantina de novelas.
+
+221
+00:10:59,447 --> 00:11:00,297
+Pinche José Ramón,
+
+222
+00:11:00,531 --> 00:11:02,799
+¿cuánta información
+te he colado, cabrón, eh?
+
+223
+00:11:03,033 --> 00:11:03,884
+Me la debes.
+
+224
+00:11:04,118 --> 00:11:05,594
+<i>Colar no es lo mismo que vender.</i>
+
+225
+00:11:05,828 --> 00:11:07,111
+<i>Si me vas a decir que México</i>
+
+226
+00:11:07,345 --> 00:11:09,223
+<i>va por el Mundial,
+ya lo tengo muy claro.</i>
+
+227
+00:11:09,457 --> 00:11:11,642
+No, esto es una primicia, cabrón.
+Es una bomba.
+
+228
+00:11:11,876 --> 00:11:13,393
+Si no, no te hablo, ¿eh?
+
+229
+00:11:13,627 --> 00:11:16,104
+Mira, nada más es
+por la pinche amistad que tenemos,
+
+230
+00:11:16,338 --> 00:11:19,107
+por el respeto que nos une, cabrón,
+que te la estoy dando.
+
+231
+00:11:19,341 --> 00:11:20,609
+Esto vale oro.
+
+232
+00:11:20,843 --> 00:11:23,612
+¿Sabes qué? Mejor ahí déjala, güey.
+
+233
+00:11:23,846 --> 00:11:26,865
+Me voy a ir con Juan Dosal.
+Me abrió un espacio el domingo, ¿eh?
+
+234
+00:11:27,099 --> 00:11:29,493
+<i>Ah, te vas con la competencia,
+hijo de la chingada.</i>
+
+235
+00:11:29,727 --> 00:11:32,371
+Pues, ¿qué hago?
+No me dejas otra, cabrón. Yo no quiero.
+
+236
+00:11:32,605 --> 00:11:33,789
+Es hasta el domingo, güey.
+
+237
+00:11:34,023 --> 00:11:35,666
+Mira cómo me estás tratando, mano.
+
+238
+00:11:35,900 --> 00:11:37,125
+Mira, ¿eh?
+
+239
+00:11:37,359 --> 00:11:39,253
+¿Nos conocemos hace cuántos años?
+
+240
+00:11:39,487 --> 00:11:41,363
+¿Cuántos pinches años?
+
+241
+00:11:42,573 --> 00:11:45,201
+<i>Está bueno. Te voy a dar cinco minutos.</i>
+
+242
+00:11:46,410 --> 00:11:47,469
+<i>Vente para acá ahorita.</i>
+
+243
+00:11:47,703 --> 00:11:48,845
+Ah, perfecto.
+
+244
+00:11:49,079 --> 00:11:50,514
+Perfecto, cabrón.
+
+245
+00:11:50,748 --> 00:11:52,750
+[suena música pop alegre en estéreo]
+
+246
+00:11:55,377 --> 00:11:56,670
+[música se interrumpe]
+
+247
+00:11:58,798 --> 00:12:00,007
+¿Qué, tú a dónde vas?
+
+248
+00:12:00,800 --> 00:12:04,136
+Me va a entrevistar
+José Ramón Fernández.
+
+249
+00:12:05,721 --> 00:12:07,223
+Sí, ándale.
+
+250
+00:12:08,224 --> 00:12:09,700
+[tintineo y golpe de llaves]
+
+251
+00:12:09,934 --> 00:12:11,994
+¿Qué, te vas a llevar el coche?
+
+252
+00:12:12,228 --> 00:12:13,229
+Tengo aeróbics.
+
+253
+00:12:16,357 --> 00:12:17,358
+[puerta se cierra]
+
+254
+00:12:18,734 --> 00:12:20,277
+[música pop se reanuda]
+
+255
+00:12:22,530 --> 00:12:24,448
+<i># Vamos a la playa #</i>
+
+256
+00:12:26,033 --> 00:12:27,868
+<i># La bomba estalló #</i>
+
+257
+00:12:29,703 --> 00:12:31,747
+<i># Las radiaciones tuestan #</i>
+
+258
+00:12:33,249 --> 00:12:35,209
+<i># y matizan de azul #</i>
+
+259
+00:12:37,461 --> 00:12:39,313
+<i>- # Vamos... #
+- [música termina]</i>
+
+260
+00:12:39,547 --> 00:12:40,814
+- Hola.
+- ¿Y ahora tú?
+
+261
+00:12:41,048 --> 00:12:42,774
+- Si hoy no es jueves.
+- No.
+
+262
+00:12:43,008 --> 00:12:45,193
+- Ah, ¿vas de salida?
+- Sí.
+
+263
+00:12:45,427 --> 00:12:46,804
+Es que te quería invi...
+
+264
+00:12:48,055 --> 00:12:50,240
+- Qué bonita está esa falda.
+- Gracias.
+
+265
+00:12:50,474 --> 00:12:53,452
+Nunca te habías puesto labial rojo.
+
+266
+00:12:53,686 --> 00:12:54,728
+Se ve bien.
+
+267
+00:12:55,938 --> 00:12:57,956
+Eh, te quería invitar a...
+
+268
+00:12:58,190 --> 00:13:01,168
+Es que me van a entrevistar
+en la televisión en dos horas.
+
+269
+00:13:01,402 --> 00:13:04,087
+- Con razón tan elegante.
+- ¿Fuiste alguna vez a un foro?
+
+270
+00:13:04,321 --> 00:13:05,339
+¿A dónde vas, eh?
+
+271
+00:13:05,573 --> 00:13:07,507
+[lluvia]
+
+272
+00:13:07,741 --> 00:13:09,702
+- Tengo una cena.
+- Mmm.
+
+273
+00:13:10,703 --> 00:13:12,804
+No es de trabajo, ¿no? Claramente.
+
+274
+00:13:13,038 --> 00:13:14,348
+¿Vas con tus amigas o...
+
+275
+00:13:14,582 --> 00:13:16,600
+¿Van a bailar después o qué? Eh...
+
+276
+00:13:16,834 --> 00:13:19,895
+A ver, Martín,
+¿me estás haciendo un berrinche?
+
+277
+00:13:20,129 --> 00:13:20,979
+No, para nada.
+
+278
+00:13:21,213 --> 00:13:23,257
+Además, hoy te toca con tu esposa, ¿no?
+
+279
+00:13:24,508 --> 00:13:25,426
+[resopla]
+
+280
+00:13:26,135 --> 00:13:28,320
+Ay. Hola.
+
+281
+00:13:28,554 --> 00:13:30,489
+Perdón por hacerte esperar.
+
+282
+00:13:30,723 --> 00:13:31,765
+Qué guapa.
+
+283
+00:13:33,017 --> 00:13:35,911
+¿Vas a ir a cenar con... con este chavo?
+
+284
+00:13:36,145 --> 00:13:37,579
+Sí, se llama Oscar.
+
+285
+00:13:37,813 --> 00:13:39,206
+- Vamos al Quetzal.
+- ¡Ah!
+
+286
+00:13:39,440 --> 00:13:41,333
+Yo voy a una entrevista.
+
+287
+00:13:41,567 --> 00:13:43,585
+Te venía contando.
+Con José Ramón Fernández.
+
+288
+00:13:43,819 --> 00:13:44,670
+[Susana] Bien, vecino.
+
+289
+00:13:44,904 --> 00:13:47,255
+José Ramón es un periodista...
+
+290
+00:13:47,489 --> 00:13:49,658
+Martín, ¿bajaste
+mis calentadores del coche?
+
+291
+00:13:50,242 --> 00:13:52,177
+- Eh, sí.
+- Te dije que no los bajaras.
+
+292
+00:13:52,411 --> 00:13:53,887
+- Buenas noches.
+- Buenas noches.
+
+293
+00:13:54,121 --> 00:13:55,122
+Ah, ¿es tu mujer?
+
+294
+00:13:55,706 --> 00:13:56,848
+Soy Susana. Soy del 6.
+
+295
+00:13:57,082 --> 00:13:59,476
+Justo tu marido aquí... ¿Martín, verdad?
+
+296
+00:13:59,710 --> 00:14:01,995
+Me estaba dando el número de su plomero
+
+297
+00:14:02,229 --> 00:14:04,690
+por el tema este de las...
+de las goteras.
+
+298
+00:14:04,924 --> 00:14:07,526
+- Ah, tú eres la de las goteras.
+- [Susana] Sí.
+
+299
+00:14:07,760 --> 00:14:09,762
+[Beatriz] Pues ese plomero es un ladrón.
+
+300
+00:14:10,387 --> 00:14:11,388
+¿Verdad?
+
+301
+00:14:11,889 --> 00:14:12,806
+Sí.
+
+302
+00:14:14,308 --> 00:14:15,158
+Ya.
+
+303
+00:14:15,392 --> 00:14:17,953
+- Bueno, pues... ¿Nos vamos?
+- Vamos.
+
+304
+00:14:18,187 --> 00:14:20,747
+[Susana] Muchas gracias, vecino.
+Mucho gusto, vecina.
+
+305
+00:14:20,981 --> 00:14:23,734
+Miguel, suerte en esa entrevista.
+
+306
+00:14:24,318 --> 00:14:26,086
+- ¿Dónde los dejaste?
+- ¿Eh?
+
+307
+00:14:26,320 --> 00:14:28,380
+Mis calentadores, Martín,
+¿dónde los dejaste?
+
+308
+00:14:28,614 --> 00:14:29,464
+En la cómoda.
+
+309
+00:14:29,698 --> 00:14:31,675
+Te dije que no agarraras
+mis cosas, Martín.
+
+310
+00:14:31,909 --> 00:14:33,118
+Voy tardísimo.
+
+311
+00:14:39,249 --> 00:14:40,542
+[Martín carraspea]
+
+312
+00:14:41,377 --> 00:14:43,379
+[cortina musical]
+
+313
+00:14:46,674 --> 00:14:49,860
+Buenas noches, señoras y señores.
+Bienvenidos al mundo del deporte.
+
+314
+00:14:50,094 --> 00:14:52,446
+Hoy traemos para ustedes una exclusiva.
+
+315
+00:14:52,680 --> 00:14:57,701
+Está con nosotros Martín de la Torre,
+uno de los hombres clave de la FEMEXFUT.
+
+316
+00:14:57,935 --> 00:14:59,703
+Martín, sabemos que México
+
+317
+00:14:59,937 --> 00:15:03,248
+anunció su deseo por la candidatura
+del Mundial del 86,
+
+318
+00:15:03,482 --> 00:15:05,584
+y que el rival más fuerte
+es Estados Unidos.
+
+319
+00:15:05,818 --> 00:15:08,628
+¿Cuál será la estrategia
+de la Federación frente a la FIFA?
+
+320
+00:15:08,862 --> 00:15:11,506
+Pues ese es el problema,
+que no tenemos una estrategia.
+
+321
+00:15:11,740 --> 00:15:14,426
+Es importante que tu público
+conozca la verdad,
+
+322
+00:15:14,660 --> 00:15:16,970
+conozca el desinterés
+con el que la FEMEXFUT
+
+323
+00:15:17,204 --> 00:15:18,751
+está afrontando el reto de traer
+
+324
+00:15:18,985 --> 00:15:21,016
+un mundial a México,
+que no es nada fácil.
+
+325
+00:15:21,250 --> 00:15:23,310
+¿A qué te refieres en específico?
+
+326
+00:15:23,544 --> 00:15:26,813
+Al desinterés, a la falta de compromiso.
+
+327
+00:15:27,047 --> 00:15:28,231
+Hay una desconfianza total
+
+328
+00:15:28,465 --> 00:15:31,860
+a las capacidades
+de un hombre como Emilio Azcárraga.
+
+329
+00:15:32,094 --> 00:15:33,487
+Hay que decirlo, José Ramón.
+
+330
+00:15:33,721 --> 00:15:35,197
+Pero, lo más grave
+
+331
+00:15:35,431 --> 00:15:38,992
+es la desconfianza
+en las capacidades de este país.
+
+332
+00:15:39,226 --> 00:15:41,411
+Pero, más allá de tu sensibilidad,
+Martín,
+
+333
+00:15:41,645 --> 00:15:44,790
+la Federación ha descuidado
+por años el fútbol mexicano.
+
+334
+00:15:45,024 --> 00:15:46,208
+No lo pudiste decir mejor.
+
+335
+00:15:46,442 --> 00:15:49,544
+Y eso... eso viene de arriba.
+De la cabeza.
+
+336
+00:15:49,778 --> 00:15:52,214
+¿Te refieres al presidente,
+Gustavo Álvarez?
+
+337
+00:15:52,448 --> 00:15:55,133
+Mira, este es un momento histórico, ¿eh?
+
+338
+00:15:55,367 --> 00:15:57,219
+La FIFA ya puso su ojo en México.
+
+339
+00:15:57,453 --> 00:16:00,889
+Pero, primero tenemos que deshacernos
+de gente como el ingeniero Álvarez
+
+340
+00:16:01,123 --> 00:16:03,558
+y todo su séquito
+de funcionarios mediocres,
+
+341
+00:16:03,792 --> 00:16:05,836
+que tienen al futbol hundido como está.
+
+342
+00:16:06,545 --> 00:16:07,729
+¿Te estás candidateando?
+
+343
+00:16:07,963 --> 00:16:09,231
+Qué buena pregunta.
+
+344
+00:16:09,465 --> 00:16:12,025
+No. No, para nada.
+¿Quién soy yo para hacer eso?
+
+345
+00:16:12,259 --> 00:16:13,860
+No, yo soy un funcionario.
+
+346
+00:16:14,094 --> 00:16:17,781
+Un funcionario dispuesto
+a dedicarle su vida al fútbol.
+
+347
+00:16:18,015 --> 00:16:21,785
+Yo quiero trabajar por este país
+y donde este país me lo demande.
+
+348
+00:16:22,019 --> 00:16:22,994
+Pues ya lo escucharon.
+
+349
+00:16:23,228 --> 00:16:27,207
+Martín de la Torre denuncia a su jefe
+en la Federación Mexicana de Fútbol.
+
+350
+00:16:27,441 --> 00:16:29,167
+Fuertes declaraciones, Martín.
+
+351
+00:16:29,401 --> 00:16:30,669
+Una pausa. Ya volvemos.
+
+352
+00:16:30,903 --> 00:16:32,754
+Te dije que renunciaras,
+
+353
+00:16:32,988 --> 00:16:35,006
+no que te inmolaras
+en televisión nacional.
+
+354
+00:16:35,240 --> 00:16:37,634
+Yo solo estoy tomando las riendas
+de mi carrera.
+
+355
+00:16:37,868 --> 00:16:39,386
+¿Cuál carrera, Martín?
+
+356
+00:16:39,620 --> 00:16:42,498
+¿Quién te pagará lo que ganabas?
+Eres un técnico contable.
+
+357
+00:16:43,791 --> 00:16:46,935
+Soy licenciado en contabilidad, ¿eh?
+Tengo una carrera.
+
+358
+00:16:47,169 --> 00:16:49,729
+Coleccionar chambas en las que te cagas
+no es tener carrera.
+
+359
+00:16:49,963 --> 00:16:51,606
+Tú tienes un problema, Susana.
+
+360
+00:16:51,840 --> 00:16:53,483
+- Muy grave.
+- ¿Susana?
+
+361
+00:16:53,717 --> 00:16:55,777
+- No crees en mí.
+- [suena teléfono]
+
+362
+00:16:56,011 --> 00:16:57,821
+A veces pienso
+qué crees que soy un pendejo.
+
+363
+00:16:58,055 --> 00:17:00,349
+Quizá porque haces
+pendejada tras pendejada.
+
+364
+00:17:04,394 --> 00:17:05,245
+Bueno.
+
+365
+00:17:05,479 --> 00:17:06,496
+[mujer inaudible]
+
+366
+00:17:06,730 --> 00:17:08,582
+Sí, aquí vive Martín de la Torre.
+
+367
+00:17:08,816 --> 00:17:11,418
+<i>Hablo por parte
+del licenciado Emilio Azcárraga...</i>
+
+368
+00:17:11,652 --> 00:17:13,879
+Eh... Perdón, ¿quién?
+
+369
+00:17:14,113 --> 00:17:15,171
+<i>La secretaria de Azcárraga.</i>
+
+370
+00:17:15,405 --> 00:17:16,865
+Sí, un segundo.
+
+371
+00:17:18,408 --> 00:17:20,802
+Te habla
+la secretaria de Emilio Azcárraga.
+
+372
+00:17:21,036 --> 00:17:23,372
+[música de tensión]
+
+373
+00:17:26,583 --> 00:17:28,585
+- ¿En serio?
+- Te dije que la cagaste.
+
+374
+00:17:37,511 --> 00:17:38,512
+Bueno.
+
+375
+00:17:55,904 --> 00:17:57,906
+[música de intriga]
+
+376
+00:17:59,700 --> 00:18:01,702
+[chirrido]
+
+377
+00:18:15,674 --> 00:18:17,009
+[mujer] Señor De la Torre.
+
+378
+00:18:17,718 --> 00:18:20,470
+- [crujido de papel]
+- [rasgueo de pluma]
+
+379
+00:18:31,523 --> 00:18:32,608
+Don Emilio.
+
+380
+00:18:33,233 --> 00:18:34,985
+Gracias por recibirme, ¿eh?
+
+381
+00:18:36,528 --> 00:18:39,589
+Me queda claro que tú
+le quieres chingar la chamba a tu jefe.
+
+382
+00:18:39,823 --> 00:18:41,149
+Pero, ahora explícame
+
+383
+00:18:41,383 --> 00:18:44,036
+por qué te tendría que
+dar el puesto a ti.
+
+384
+00:18:48,999 --> 00:18:51,084
+Habla, cabrón. ¿Qué esperas?
+
+385
+00:18:54,213 --> 00:18:58,967
+No es secreto que la FEMEXFUT
+está en plena decadencia, don Emilio.
+
+386
+00:18:59,468 --> 00:19:00,860
+Basta ver los datos, ¿no?
+
+387
+00:19:01,094 --> 00:19:03,279
+Mundial del 74, no calificamos.
+
+388
+00:19:03,513 --> 00:19:06,199
+En el 78, último lugar.
+
+389
+00:19:06,433 --> 00:19:08,076
+82, no volvemos a calificar.
+
+390
+00:19:08,310 --> 00:19:09,995
+¿Te pedí que me hicieras un reporte
+
+391
+00:19:10,229 --> 00:19:12,747
+de la situación de mierda
+en la que está la selección?
+
+392
+00:19:12,981 --> 00:19:13,873
+No, claro que no.
+
+393
+00:19:14,107 --> 00:19:16,292
+Mira, a mí me gusta
+la gente que tiene huevos,
+
+394
+00:19:16,526 --> 00:19:17,752
+y eso tú ya lo demostraste
+
+395
+00:19:17,986 --> 00:19:21,031
+yendo al programa del enano ese
+para denunciar a tu jefe.
+
+396
+00:19:22,324 --> 00:19:24,342
+Pero,
+también me gusta la gente con ideas,
+
+397
+00:19:24,576 --> 00:19:26,495
+así que te lo voy a preguntar clarito.
+
+398
+00:19:26,995 --> 00:19:28,205
+¿Cuál es tu idea?
+
+399
+00:19:32,960 --> 00:19:34,936
+Imagínese que el futbol mexicano
+es suyo.
+
+400
+00:19:35,170 --> 00:19:36,922
+¿Qué me imagine? Pero, si es mío.
+
+401
+00:19:37,714 --> 00:19:38,757
+[ríe]
+
+402
+00:19:39,424 --> 00:19:40,425
+Lealtad.
+
+403
+00:19:41,093 --> 00:19:42,761
+Eso es lo que le vengo a ofrecer.
+
+404
+00:19:44,346 --> 00:19:48,074
+Yo... yo lo he escuchado decir
+que usted es un soldado del PRI.
+
+405
+00:19:48,308 --> 00:19:50,493
+<i>Bueno, yo vengo
+a ofrecerme como su soldado.</i>
+
+406
+00:19:50,727 --> 00:19:51,578
+[Azcárraga asiente]
+
+407
+00:19:51,812 --> 00:19:54,789
+Yo me voy a partir la madre
+para traerle ese mundial a México.
+
+408
+00:19:55,023 --> 00:19:57,943
+Lealtad. Ya, esa es tu idea.
+
+409
+00:19:58,860 --> 00:19:59,836
+Puta madre.
+
+410
+00:20:00,070 --> 00:20:03,198
+La lealtad es lo mínimo indispensable.
+
+411
+00:20:03,865 --> 00:20:07,635
+Pregúntale a la gente que no me es leal
+cómo le va, ¿mmm?
+
+412
+00:20:07,869 --> 00:20:11,806
+Si lealtad es lo único que traes,
+entonces tú no eres la persona indicada.
+
+413
+00:20:12,040 --> 00:20:14,084
+Salte de aquí, por favor.
+
+414
+00:20:16,670 --> 00:20:17,921
+Salte, cabrón.
+
+415
+00:20:28,056 --> 00:20:31,659
+¿Usted sabe cuántos latinoamericanos
+han sido presidentes de la FIFA?
+
+416
+00:20:31,893 --> 00:20:34,120
+Uno. Havelange.
+
+417
+00:20:34,354 --> 00:20:35,605
+Exactamente.
+
+418
+00:20:36,231 --> 00:20:37,415
+¿Y sabe cómo llegó ahí?
+
+419
+00:20:37,649 --> 00:20:39,651
+¿Tú me estás haciendo un examen, cabrón?
+
+420
+00:20:40,235 --> 00:20:43,296
+Havelange llegó a la FIFA
+siendo un hijo de la chingada.
+
+421
+00:20:43,530 --> 00:20:44,573
+No nada más.
+
+422
+00:20:45,824 --> 00:20:48,384
+¿Sabe qué lo puso en el mapa? México 70.
+
+423
+00:20:48,618 --> 00:20:50,386
+Ser campeón del mundo con Brasil.
+
+424
+00:20:50,620 --> 00:20:53,807
+Eso lo puso en el mapa
+y lo sentó en esa silla.
+
+425
+00:20:54,041 --> 00:20:55,850
+Yo eso es lo que quiero, don Emilio.
+
+426
+00:20:56,084 --> 00:20:57,919
+Quiero ser presidente de la FIFA.
+
+427
+00:20:59,504 --> 00:21:01,106
+Usted me pone en la FEMEXFUT,
+
+428
+00:21:01,340 --> 00:21:03,983
+y yo me encargo
+de traer ese mundial a México.
+
+429
+00:21:04,217 --> 00:21:07,195
+Y con suerte los muchachos
+se inspiran porque están en casa
+
+430
+00:21:07,429 --> 00:21:08,764
+y hasta la copa nos dan.
+
+431
+00:21:09,348 --> 00:21:10,532
+No mames.
+
+432
+00:21:10,766 --> 00:21:14,744
+México nunca va a ganar un mundial,
+ni jugando once contra tres.
+
+433
+00:21:14,978 --> 00:21:17,122
+Bueno, sí.
+Igual y sí me excedí.
+
+434
+00:21:17,356 --> 00:21:20,041
+Pero, lo que sí nunca ha pasado
+
+435
+00:21:20,275 --> 00:21:23,737
+es que un país
+sea sede dos veces de un mundial.
+
+436
+00:21:24,321 --> 00:21:26,172
+Eso nos va a poner en el mapa.
+
+437
+00:21:26,406 --> 00:21:29,300
+La mejor transmisión por su satélite.
+
+438
+00:21:29,534 --> 00:21:31,594
+Eso nos va a poner en el mapa.
+
+439
+00:21:31,828 --> 00:21:35,431
+El primer mundial operado
+por la iniciativa privada.
+
+440
+00:21:35,665 --> 00:21:36,599
+[Azcárraga suspira]
+
+441
+00:21:36,833 --> 00:21:40,587
+Vamos a hacer historia, don Emilio.
+Quiero estar a su lado cuando pase eso.
+
+442
+00:21:42,255 --> 00:21:44,674
+Qué bueno que soñar es gratis, ¿no?
+
+443
+00:21:46,676 --> 00:21:50,196
+Tú quieres el puesto de Havelange
+por el aplauso, ¿eh?
+
+444
+00:21:50,430 --> 00:21:51,723
+Por la lana.
+
+445
+00:21:52,474 --> 00:21:55,227
+Para que te paren en la calle
+y te pidan una fotografía.
+
+446
+00:21:57,270 --> 00:22:00,123
+Yo vivo rodeado de gente como tú.
+
+447
+00:22:00,357 --> 00:22:03,334
+Gente a la que le urge que la quieran.
+
+448
+00:22:03,568 --> 00:22:05,336
+Que le digan que es valiosa.
+
+449
+00:22:05,570 --> 00:22:08,490
+Sí. Gente muy rentable, ¿no?
+
+450
+00:22:09,241 --> 00:22:14,554
+Digo, porque lo que tiene
+se lo debe a ellos, ¿no?
+
+451
+00:22:14,788 --> 00:22:16,164
+Con todo respeto.
+
+452
+00:22:18,458 --> 00:22:20,669
+Te digo que tienes huevos.
+
+453
+00:22:23,797 --> 00:22:28,776
+Mira, si yo te pongo
+al frente de la FEMEXFUT,
+
+454
+00:22:29,010 --> 00:22:30,278
+te mando a la FIFA,
+
+455
+00:22:30,512 --> 00:22:32,139
+y no me traes el mundial,
+
+456
+00:22:33,056 --> 00:22:34,490
+yo personalmente me encargo
+
+457
+00:22:34,724 --> 00:22:37,243
+de que en este país
+se te cierren todas las puertas.
+
+458
+00:22:37,477 --> 00:22:40,538
+A partir de ese momento,
+tu vida se convertiría en una pesadilla.
+
+459
+00:22:40,772 --> 00:22:41,773
+¿Estamos?
+
+460
+00:22:42,983 --> 00:22:45,043
+Puta, estamos. Estamos, don Emilio.
+
+461
+00:22:45,277 --> 00:22:46,945
+Órale, a trabajar.
+
+462
+00:22:50,198 --> 00:22:52,842
+No lo voy a defraudar, don Emilio, ¿eh?
+
+463
+00:22:53,076 --> 00:22:55,078
+[música electrónica vibrante]
+
+464
+00:23:07,549 --> 00:23:10,693
+Conseguiste que Azcárraga
+me corriera, ¿verdad, cabrón?
+
+465
+00:23:10,927 --> 00:23:12,554
+Felicidades.
+
+466
+00:23:13,180 --> 00:23:15,073
+Todo lo que sube tiene que bajar.
+
+467
+00:23:15,307 --> 00:23:17,033
+No, no, no.
+
+468
+00:23:17,267 --> 00:23:19,811
+Yo sí voy a trabajar, huevón.
+
+469
+00:23:23,315 --> 00:23:24,149
+El gafete.
+
+470
+00:23:26,318 --> 00:23:28,002
+Así te va a ir, cabrón.
+
+471
+00:23:28,236 --> 00:23:30,030
+[Martín] Buenas tardes.
+
+472
+00:23:31,281 --> 00:23:34,217
+Vamos a devolverle la dignidad
+a esta federación.
+
+473
+00:23:34,451 --> 00:23:35,785
+Mayrita, buenas tardes.
+
+474
+00:23:36,578 --> 00:23:38,304
+A ver, señores.
+
+475
+00:23:38,538 --> 00:23:42,600
+Así se porta el gafete, ¿eh?
+
+476
+00:23:42,834 --> 00:23:45,337
+Muy bien, Mayrita, ¿eh? Muy bien.
+
+477
+00:23:48,632 --> 00:23:49,758
+Buenas, Martín.
+
+478
+00:23:51,092 --> 00:23:54,513
+Don Guillermo Cañedo, carajo.
+
+479
+00:23:55,805 --> 00:23:58,241
+Qué... qué pena, don Guillermo.
+
+480
+00:23:58,475 --> 00:23:59,450
+Qué gusto.
+
+481
+00:23:59,684 --> 00:24:01,452
+Ya le ofrecieron un cafecito, ¿verdad?
+
+482
+00:24:01,686 --> 00:24:02,495
+Ya, gracias.
+
+483
+00:24:02,729 --> 00:24:03,730
+[Martín resopla]
+
+484
+00:24:04,564 --> 00:24:05,915
+Qué pena.
+
+485
+00:24:06,149 --> 00:24:09,778
+El ingeniero,
+que no tomó muy bien lo del cambio.
+
+486
+00:24:10,820 --> 00:24:13,615
+A ver si no se llevó
+hasta los clips el cabrón.
+
+487
+00:24:14,366 --> 00:24:16,134
+- ¿Vio que es la silla de usted?
+- Sí.
+
+488
+00:24:16,368 --> 00:24:17,911
+No la hemos cambiado, ¿eh?
+
+489
+00:24:18,578 --> 00:24:20,388
+- Siéntate, por favor.
+- Sí.
+
+490
+00:24:20,622 --> 00:24:24,726
+No sé si se acuerda.
+Nos conocimos en el brindis navideño.
+
+491
+00:24:24,960 --> 00:24:26,060
+En 1979.
+
+492
+00:24:26,294 --> 00:24:28,255
+Ahí pude estrechar su mano.
+
+493
+00:24:29,631 --> 00:24:32,008
+Emilio quiere que vaya contigo a Suiza.
+
+494
+00:24:32,592 --> 00:24:35,361
+La FIFA pide que vayamos
+esta semana a convencerlos.
+
+495
+00:24:35,595 --> 00:24:38,031
+Pues qué lujo, ¿no?
+
+496
+00:24:38,265 --> 00:24:39,724
+Viajar con usted.
+
+497
+00:24:40,684 --> 00:24:42,869
+Las que no vamos a hacer en Suiza.
+
+498
+00:24:43,103 --> 00:24:45,747
+Aquí traigo ya unas propuestas
+para la presentación.
+
+499
+00:24:45,981 --> 00:24:48,624
+- Pero, si quiere, las vemos después.
+- Sí.
+
+500
+00:24:48,858 --> 00:24:50,293
+Yo ya me la sé, Martín.
+
+501
+00:24:50,527 --> 00:24:52,362
+Ya traje un mundial a México.
+
+502
+00:24:53,113 --> 00:24:54,239
+Tú hazme caso.
+
+503
+00:24:54,864 --> 00:24:58,159
+Y el segundo,
+nos lo embolsamos sin pestañear.
+
+504
+00:24:58,743 --> 00:25:01,346
+Pues lo que usted diga.
+Yo lo sigo, ¿eh? Yo lo sigo.
+
+505
+00:25:01,580 --> 00:25:03,248
+Bien, vete preparando.
+
+506
+00:25:04,416 --> 00:25:07,769
+Como va a ser
+tu presentación en sociedad con la FIFA,
+
+507
+00:25:08,003 --> 00:25:09,062
+lleva a tu esposa, ¿eh?
+
+508
+00:25:09,296 --> 00:25:11,105
+Que vean que eres una gente decente.
+
+509
+00:25:11,339 --> 00:25:12,674
+Nos vemos pronto.
+
+510
+00:25:13,675 --> 00:25:15,677
+[música rítmica]
+
+511
+00:25:20,974 --> 00:25:22,100
+Martín.
+
+512
+00:25:23,226 --> 00:25:24,077
+¿Qué te pasa?
+
+513
+00:25:24,311 --> 00:25:25,286
+Vente conmigo a Suiza.
+
+514
+00:25:25,520 --> 00:25:27,705
+- Estoy en una llamada.
+- Es rápido.
+
+515
+00:25:27,939 --> 00:25:32,152
+Me acaban de nombrar
+presidente de la FEMEXFUT.
+
+516
+00:25:34,988 --> 00:25:38,466
+Me pidieron que fuera a Suiza
+a traerme el mundial,
+
+517
+00:25:38,700 --> 00:25:42,053
+y entonces tú vas a venir conmigo, ¿mmm?
+
+518
+00:25:42,287 --> 00:25:43,679
+- Estás cuete.
+- No.
+
+519
+00:25:43,913 --> 00:25:45,248
+Y estoy en una llamada.
+
+520
+00:25:46,416 --> 00:25:48,001
+Estoy un poquito cuete.
+
+521
+00:25:48,585 --> 00:25:50,019
+Estoy en una llamada.
+
+522
+00:25:50,253 --> 00:25:51,562
+- Es rápido.
+- ¿Me das chance?
+
+523
+00:25:51,796 --> 00:25:54,732
+Estas oportunidades no pasan
+más que una vez en la vida, ¿eh?
+
+524
+00:25:54,966 --> 00:25:56,234
+No hay que apendejarse.
+
+525
+00:25:56,468 --> 00:25:59,404
+No vamos a un pinche
+congreso de urólogos.
+
+526
+00:25:59,638 --> 00:26:03,116
+Vamos a la FIFA.
+Por el mundial, nada más.
+
+527
+00:26:03,350 --> 00:26:05,034
+¡El mundial, no mames!
+
+528
+00:26:05,268 --> 00:26:08,287
+¡México! ¡México!
+
+529
+00:26:08,521 --> 00:26:10,540
+[Susana]
+Ahorita le regreso la llamada, ¿sí?
+
+530
+00:26:10,774 --> 00:26:12,834
+Me pidieron que llevara a mi esposa.
+
+531
+00:26:13,068 --> 00:26:15,528
+- Pues llévala.
+- No puedo.
+
+532
+00:26:16,363 --> 00:26:17,280
+¿Por?
+
+533
+00:26:17,781 --> 00:26:20,383
+Vengo de pedirle el divorcio.
+
+534
+00:26:20,617 --> 00:26:22,218
+[respira agitado]
+
+535
+00:26:22,452 --> 00:26:24,579
+Ah, no.
+Me cae que sí estás pedo, cabrón.
+
+536
+00:26:25,747 --> 00:26:27,306
+Una copita me tomé.
+
+537
+00:26:27,540 --> 00:26:29,125
+Una copita, nada más.
+
+538
+00:26:30,001 --> 00:26:32,728
+Llevo toda la pinche vida
+esperando esto.
+
+539
+00:26:32,962 --> 00:26:34,422
+No me vayas a fallar.
+
+540
+00:26:35,173 --> 00:26:36,482
+Te necesito ahí.
+
+541
+00:26:36,716 --> 00:26:38,192
+Cerquita. Tú y yo solitos.
+
+542
+00:26:38,426 --> 00:26:40,403
+Claro, sí. Me quieres cerquita, ¿no?
+
+543
+00:26:40,637 --> 00:26:42,764
+¿Para asegurarte que yo
+no esté con nadie?
+
+544
+00:26:43,473 --> 00:26:44,641
+¿Cómo?
+
+545
+00:26:45,266 --> 00:26:46,976
+Le rayaste el coche a Oscar.
+
+546
+00:26:47,560 --> 00:26:49,620
+¿Oscar? ¿Cuál Oscar?
+
+547
+00:26:49,854 --> 00:26:52,081
+El de ayer. Con el que salí a bailar.
+
+548
+00:26:52,315 --> 00:26:54,584
+No. ¿El que... Ah, el niño.
+
+549
+00:26:54,818 --> 00:26:56,695
+Sí, le rayaste el coche.
+
+550
+00:26:57,862 --> 00:27:00,381
+- No, no me acuerdo.
+- ¡Martín, por Dios!
+
+551
+00:27:00,615 --> 00:27:02,742
+Yo no soy esa persona, Susana.
+
+552
+00:27:03,326 --> 00:27:04,177
+Le rayaste el coche.
+
+553
+00:27:04,411 --> 00:27:06,471
+Por mí, puedes salir
+con quien tú quieras.
+
+554
+00:27:06,705 --> 00:27:07,555
+Sí, en serio.
+
+555
+00:27:07,789 --> 00:27:09,640
+- ¿De verdad?
+- Sí, yo soy muy liberal.
+
+556
+00:27:09,874 --> 00:27:10,850
+Soy moderno.
+
+557
+00:27:11,084 --> 00:27:14,729
+- Nunca habías hecho el amor de perrito.
+- No te vuelvo a contar nada, ¿eh?
+
+558
+00:27:14,963 --> 00:27:15,813
+Es que ¿qué?
+
+559
+00:27:16,047 --> 00:27:18,524
+¿Se supone que ahora
+soy la mujer de tu vida?
+
+560
+00:27:18,758 --> 00:27:20,260
+Por Dios, escúchate.
+
+561
+00:27:25,724 --> 00:27:27,867
+Eres la mujer de mi vida, Susana.
+
+562
+00:27:28,101 --> 00:27:29,660
+[música tropical]
+
+563
+00:27:29,894 --> 00:27:32,480
+Eres la mujer de mi vida.
+
+564
+00:27:33,148 --> 00:27:36,501
+Eres la mujer de mi...
+¿Quieres que se lo diga a todo el mundo?
+
+565
+00:27:36,735 --> 00:27:39,629
+- ¡Eres la mujer de mi vida!
+- [chista] Martín.
+
+566
+00:27:39,863 --> 00:27:40,947
+¡Susana!
+
+567
+00:27:42,866 --> 00:27:46,511
+<i>[José Ramón] Hoy la delegación mexicana
+viaja a la sede de la FIFA en Zúrich.</i>
+
+568
+00:27:46,745 --> 00:27:49,305
+<i>Ahí se enfrentarán
+a la delegación estadounidense,</i>
+
+569
+00:27:49,539 --> 00:27:52,517
+<i>liderada por Jackie Ross,
+hija del billonario Steve Ross,</i>
+
+570
+00:27:52,751 --> 00:27:55,978
+<i>quien ha sumado a su comitiva
+nada más y nada menos que a Pelé</i>
+
+571
+00:27:56,212 --> 00:27:57,813
+<i>y al controversial Henry Kissinger.</i>
+
+572
+00:27:58,047 --> 00:28:00,191
+<i>Los estadounidenses van por todo,</i>
+
+573
+00:28:00,425 --> 00:28:01,817
+<i>y en tres días se definirá</i>
+
+574
+00:28:02,051 --> 00:28:06,181
+<i>cuál de estos países
+será la sede del Mundial de 1986.</i>
+
+575
+00:28:07,515 --> 00:28:10,059
+[música tropical continúa]
+
+576
+00:28:12,270 --> 00:28:13,913
+- João.
+- Guillermo.
+
+577
+00:28:14,147 --> 00:28:16,207
+- Saliendo del retiro.
+- Solo para saludarte.
+
+578
+00:28:16,441 --> 00:28:19,126
+<i>[Martín] Finalmente conocí
+a João Havelange.</i>
+
+579
+00:28:19,360 --> 00:28:21,045
+<i>Él es el dueño del mundial.</i>
+
+580
+00:28:21,279 --> 00:28:21,963
+Qué placer.
+
+581
+00:28:22,197 --> 00:28:23,364
+<i>Y luego, al Rey.</i>
+
+582
+00:28:23,948 --> 00:28:27,510
+<i>La verdad, Pelé es más chaparrito
+de lo que se ve en la tele.</i>
+
+583
+00:28:27,744 --> 00:28:30,388
+<i>Y su jefa, la gringa esta,
+luego, luego se quiso lucir.</i>
+
+584
+00:28:30,622 --> 00:28:31,472
+Amo México.
+
+585
+00:28:31,706 --> 00:28:35,059
+Estuve ahí con mi papá en el 70
+para el Mundial.
+
+586
+00:28:35,293 --> 00:28:36,769
+Qué hermosa Copa.
+
+587
+00:28:37,003 --> 00:28:39,397
+Qué pena que no clasificaran
+a ese Mundial.
+
+588
+00:28:39,631 --> 00:28:43,025
+Bueno, no clasificaron
+a ocho mundiales, ¿no?
+
+589
+00:28:43,259 --> 00:28:46,571
+[en inglés] Su país
+no jugó el mundial ocho veces.
+
+590
+00:28:46,805 --> 00:28:49,349
+Por eso estoy aquí, señor De la Torre.
+
+591
+00:28:49,849 --> 00:28:52,243
+<i>[Martín] Pues sí. Henry Kissinger.</i>
+
+592
+00:28:52,477 --> 00:28:55,871
+Al último mundial que fuimos
+fue en el 50, en Brasil.
+
+593
+00:28:56,105 --> 00:28:57,373
+Qué ironía, ¿no? Digo...
+
+594
+00:28:57,607 --> 00:29:01,002
+Es que el único gol que han metido
+en una copa del mundo
+
+595
+00:29:01,236 --> 00:29:02,753
+lo metió un haitiano.
+
+596
+00:29:02,987 --> 00:29:05,172
+1-0 contra Inglaterra.
+
+597
+00:29:05,406 --> 00:29:06,424
+Gol de Joe Gaetjens.
+
+598
+00:29:06,658 --> 00:29:08,509
+- Joe Maca.
+- Fue de Gaetjens.
+
+599
+00:29:08,743 --> 00:29:11,079
+- No, Maca.
+- Gaetjens en el minuto 38.
+
+600
+00:29:12,413 --> 00:29:13,556
+Ay, lo tengo que checar.
+
+601
+00:29:13,790 --> 00:29:14,807
+Lo tengo que checar.
+
+602
+00:29:15,041 --> 00:29:17,101
+Gusto en conocerlo, señor De la Torre.
+
+603
+00:29:17,335 --> 00:29:18,336
+Un placer.
+
+604
+00:29:19,504 --> 00:29:21,897
+"Un placer".
+Pinche vieja mamona. ¿Qué placer?
+
+605
+00:29:22,131 --> 00:29:25,818
+<i>[Martín] No nos íbamos a achicar.
+Luego, luego nos pusimos a juntar votos.</i>
+
+606
+00:29:26,052 --> 00:29:27,236
+Te felicito, Rogelio.
+
+607
+00:29:27,470 --> 00:29:29,322
+Hiciste un trabajo estupendo
+en la CONCACAF.
+
+608
+00:29:29,556 --> 00:29:30,239
+Eso sí.
+
+609
+00:29:30,473 --> 00:29:32,290
+Por eso es importante
+contar con tu apoyo
+
+610
+00:29:32,524 --> 00:29:34,160
+para que la copa se haga en México.
+
+611
+00:29:34,394 --> 00:29:37,538
+[en inglés] Egipto ha jugado
+un solo partido en la copa del mundo.
+
+612
+00:29:37,772 --> 00:29:40,291
+En México puedes jugar
+con quien quieras.
+
+613
+00:29:40,525 --> 00:29:42,467
+[en español] El Dr. Pereira
+siempre decía
+
+614
+00:29:42,701 --> 00:29:44,545
+que eso de los países tercermundistas
+
+615
+00:29:44,779 --> 00:29:46,130
+era un invento de los gringos.
+
+616
+00:29:46,364 --> 00:29:48,007
+Por eso siempre hemos sido amigos.
+
+617
+00:29:48,241 --> 00:29:50,176
+Tú sabes que yo amo a México, Guillermo.
+
+618
+00:29:50,410 --> 00:29:53,054
+Pero, también sabes
+que no solo dirijo la CONCACAF.
+
+619
+00:29:53,288 --> 00:29:55,514
+Me acaban de nombrar
+CFO de Centro y Sudamérica.
+
+620
+00:29:55,748 --> 00:29:56,974
+¿CFO de qué?
+
+621
+00:29:57,208 --> 00:29:58,434
+C... [pitido]
+
+622
+00:29:58,668 --> 00:30:00,102
+Trabajo ahí hace ocho años.
+
+623
+00:30:00,336 --> 00:30:03,230
+[en inglés] Tienen que mirar
+más allá del fútbol, caballeros.
+
+624
+00:30:03,464 --> 00:30:05,566
+Las fuerzas armadas de Libia en Sudán.
+
+625
+00:30:05,800 --> 00:30:08,361
+El presidente Mubarak
+quiere ayuda para derrotarlas.
+
+626
+00:30:08,595 --> 00:30:10,571
+[en español] ¿Sabe que el Dr. Pereira
+fue a la cárcel
+
+627
+00:30:10,805 --> 00:30:12,531
+por comercializar vacunas expiradas?
+
+628
+00:30:12,765 --> 00:30:15,785
+Vengo con órdenes directas de Atlanta
+de votar con los gringos.
+
+629
+00:30:16,019 --> 00:30:18,120
+Kissinger habló directamente con mi CEO.
+
+630
+00:30:18,354 --> 00:30:19,038
+Lo siento.
+
+631
+00:30:19,272 --> 00:30:23,125
+[en inglés] Estados Unidos puede ayudar.
+¿Ustedes qué tienen para ofrecer?
+
+632
+00:30:23,359 --> 00:30:24,877
+[en español] ¿Está en la cárcel?
+
+633
+00:30:25,111 --> 00:30:26,253
+Buena noche.
+
+634
+00:30:26,487 --> 00:30:27,755
+[en inglés] Amamos a México,
+
+635
+00:30:27,989 --> 00:30:30,675
+pero ahora le toca a otro país
+ser el anfitrión.
+
+636
+00:30:30,909 --> 00:30:33,219
+[en español] ¿Cómo van a votar
+por los gringos, carajo?
+
+637
+00:30:33,453 --> 00:30:34,303
+¿Qué no son rusos?
+
+638
+00:30:34,537 --> 00:30:35,388
+[habla en ruso]
+
+639
+00:30:35,622 --> 00:30:37,598
+No le traduzcas. Ya, chinga la madre.
+
+640
+00:30:37,832 --> 00:30:39,042
+Vámonos, don Guillermo.
+
+641
+00:30:43,463 --> 00:30:45,398
+Perfecto. Perfecto, muchas gracias.
+
+642
+00:30:45,632 --> 00:30:46,565
+Sí, aquí espero.
+
+643
+00:30:46,799 --> 00:30:48,885
+En cinco minutos me marca.
+
+644
+00:30:49,469 --> 00:30:50,637
+Qué bien.
+
+645
+00:30:52,138 --> 00:30:54,098
+- ¿Qué le vas a decir?
+- Eh...
+
+646
+00:30:57,894 --> 00:31:00,521
+"Señor Azcárraga, eh... ". No.
+
+647
+00:31:01,022 --> 00:31:02,415
+A ver, eh... [carraspea]
+
+648
+00:31:02,649 --> 00:31:04,834
+"Sr. Azcárraga,
+necesito que nos mande dinero.
+
+649
+00:31:05,068 --> 00:31:06,152
+- Es urgente".
+- No.
+
+650
+00:31:07,362 --> 00:31:08,462
+Es que "Señor Azcárraga"...
+
+651
+00:31:08,696 --> 00:31:10,907
+No le hables como si fuera tu notario.
+
+652
+00:31:12,742 --> 00:31:16,037
+A ver, haz de cuenta que yo soy...
+
+653
+00:31:16,913 --> 00:31:18,055
+que yo soy él.
+
+654
+00:31:18,289 --> 00:31:19,056
+¿Que tú eres qué?
+
+655
+00:31:19,290 --> 00:31:21,225
+¿Qué quieres? ¿Para qué quieres hablar?
+
+656
+00:31:21,459 --> 00:31:23,561
+No llevas un día allá, ¿y ya la cagaste?
+
+657
+00:31:23,795 --> 00:31:26,397
+[Martín ríe nervioso]
+Ay, no. No me chingues, Susana.
+
+658
+00:31:26,631 --> 00:31:28,174
+¿Quién chingados es Susana?
+
+659
+00:31:29,258 --> 00:31:30,802
+¿Estás con una vieja?
+
+660
+00:31:32,345 --> 00:31:33,571
+Cabrón.
+
+661
+00:31:33,805 --> 00:31:36,907
+Si yo te mandé para allá
+para que te concentraras.
+
+662
+00:31:37,141 --> 00:31:38,242
+- [Martín ríe]
+- [resopla]
+
+663
+00:31:38,476 --> 00:31:39,452
+Lo lamento mucho.
+
+664
+00:31:39,686 --> 00:31:42,037
+"Lo lamento". ¿Cuál "lo lamento"?
+
+665
+00:31:42,271 --> 00:31:45,249
+Carajo, De la Torre,
+si tú ya eres un jefe.
+
+666
+00:31:45,483 --> 00:31:49,570
+No me hables así como si...
+como si fueras mi chalán.
+
+667
+00:31:50,154 --> 00:31:51,464
+Necesito más dinero, Emilio.
+
+668
+00:31:51,698 --> 00:31:52,923
+¿Más?
+
+669
+00:31:53,157 --> 00:31:55,217
+¿Tú qué? ¿Tú quién crees que soy?
+
+670
+00:31:55,451 --> 00:31:57,803
+¿Crees que soy tu exvieja
+para andarte manteniendo?
+
+671
+00:31:58,037 --> 00:32:00,222
+No te pases. No chingues, Susana.
+
+672
+00:32:00,456 --> 00:32:02,433
+Beatriz pagó un pinche año de renta...
+
+673
+00:32:02,667 --> 00:32:03,517
+Me vale madre.
+
+674
+00:32:03,751 --> 00:32:05,753
+¿Qué chingados quieres, De la Torre?
+
+675
+00:32:07,296 --> 00:32:11,066
+Fíjese, don Emilio, que...
+No, perdón, Emilio, Emilio.
+
+676
+00:32:11,300 --> 00:32:15,196
+Necesito... que tal vez me preste...
+
+677
+00:32:15,430 --> 00:32:17,072
+[Susana] "Tal vez".
+
+678
+00:32:17,306 --> 00:32:20,059
+Pero, qué pocos huevos tienes,
+De la Torre.
+
+679
+00:32:22,979 --> 00:32:25,748
+Ay, es que ya no sé
+quién me está agarrando los huevos.
+
+680
+00:32:25,982 --> 00:32:27,708
+Si es Susana o Emilio.
+
+681
+00:32:27,942 --> 00:32:29,360
+Ya me confundí.
+
+682
+00:32:31,487 --> 00:32:34,799
+Ay, ya me quiero coger
+a Emilio Azcárraga.
+
+683
+00:32:35,033 --> 00:32:37,968
+- Sí.
+- [Martín asiente y ríe]
+
+684
+00:32:38,202 --> 00:32:39,328
+[Susana] Eso.
+
+685
+00:32:39,912 --> 00:32:41,914
+[suena teléfono]
+
+686
+00:32:43,374 --> 00:32:45,668
+- Contesta.
+- [Martín carraspea]
+
+687
+00:32:47,920 --> 00:32:48,771
+Bueno.
+
+688
+00:32:49,005 --> 00:32:51,215
+<i>[Azcárraga] Estaba en junta.
+¿Qué quieres?</i>
+
+689
+00:32:52,592 --> 00:32:56,821
+Emilio... perdón que lo moleste,
+pero necesitamos dinero.
+
+690
+00:32:57,055 --> 00:32:59,490
+Necesitamos dinero para negociar.
+Así no se puede.
+
+691
+00:32:59,724 --> 00:33:00,407
+<i>Ah, ¿sí?</i>
+
+692
+00:33:00,641 --> 00:33:03,077
+<i>¿No quieres que de paso
+te vaya a hacer un masajito?</i>
+
+693
+00:33:03,311 --> 00:33:05,287
+Los gringos ya sacaron
+toda la artillería,
+
+694
+00:33:05,521 --> 00:33:08,040
+y con las migajas que tenemos,
+no podemos competir.
+
+695
+00:33:08,274 --> 00:33:09,250
+<i>¿Cómo les fue hoy?</i>
+
+696
+00:33:09,484 --> 00:33:12,211
+<i>- Bien. Bastante bien.
+- No, no, no.</i>
+
+697
+00:33:12,445 --> 00:33:14,421
+<i>Te fue mal, o no me estarías hablando.</i>
+
+698
+00:33:14,655 --> 00:33:15,506
+<i>¿Qué hiciste?</i>
+
+699
+00:33:15,740 --> 00:33:17,299
+<i>¿Ofreciste algo que no tienes?</i>
+
+700
+00:33:17,533 --> 00:33:18,451
+No.
+
+701
+00:33:19,202 --> 00:33:21,679
+Emilio, perdón que se lo diga,
+
+702
+00:33:21,913 --> 00:33:24,723
+pero el problema es
+don Guillermo Cañedo,
+
+703
+00:33:24,957 --> 00:33:29,895
+que, pues, se anda cobrando favores
+como de la Segunda Guerra Mundial.
+
+704
+00:33:30,129 --> 00:33:33,800
+Está cabrón. Kissinger ya se dio cuenta.
+Nos están poniendo un arrastrón.
+
+705
+00:33:38,429 --> 00:33:39,446
+Don Emilio.
+
+706
+00:33:39,680 --> 00:33:41,390
+<i>Estoy pensando, cabrón.</i>
+
+707
+00:33:43,017 --> 00:33:44,451
+<i>- ¿Tienes dónde anotar?
+- Sí.</i>
+
+708
+00:33:44,685 --> 00:33:46,438
+<i>Te voy a pasar la
+dirección de mi banco.</i>
+
+709
+00:33:46,672 --> 00:33:47,329
+Sí, dígame.
+
+710
+00:33:47,563 --> 00:33:50,291
+<i>A ver, no, antes escúchame.</i>
+
+711
+00:33:50,525 --> 00:33:54,295
+<i>De aquí en adelante,
+la juegas como si estuviéramos ganando.</i>
+
+712
+00:33:54,529 --> 00:33:55,296
+<i>Siempre.</i>
+
+713
+00:33:55,530 --> 00:33:59,800
+<i>Aunque nos esté yendo de la chingada,
+hablas como si estuviéramos ganando.</i>
+
+714
+00:34:00,034 --> 00:34:02,595
+<i>- Gastas como si estuviéramos ganando.
+- Habla igual.</i>
+
+715
+00:34:02,829 --> 00:34:04,763
+<i>Y festejas como si estuviéramos ganando.</i>
+
+716
+00:34:04,997 --> 00:34:07,558
+<i>- ¿Me entiendes?
+- Completamente.</i>
+
+717
+00:34:07,792 --> 00:34:08,642
+<i>Ahora anota, cabrón.</i>
+
+718
+00:34:08,876 --> 00:34:10,878
+[música de intriga]
+
+719
+00:34:20,054 --> 00:34:21,931
+[Martín] No se achicopale, Guillermo.
+
+720
+00:34:22,849 --> 00:34:25,143
+Vamos, vamos a darle vuelta a esto.
+
+721
+00:34:28,062 --> 00:34:29,038
+Vamos.
+
+722
+00:34:29,272 --> 00:34:31,290
+Ahí está el compromiso
+de voto por México
+
+723
+00:34:31,524 --> 00:34:33,459
+que tú nos enviaste hace tres semanas.
+
+724
+00:34:33,693 --> 00:34:35,377
+Y acá está el agradecimiento
+
+725
+00:34:35,611 --> 00:34:37,713
+que nosotros te regresamos
+la semana pasada.
+
+726
+00:34:37,947 --> 00:34:39,423
+Le enseñas eso a la C... [pitido]
+
+727
+00:34:39,657 --> 00:34:42,285
+y le demuestras
+que habías comprometido tu voto.
+
+728
+00:34:43,077 --> 00:34:44,830
+¿Se le puede cambiar
+la fecha a un fax?
+
+729
+00:34:45,064 --> 00:34:46,263
+[Martín] No chingues.
+
+730
+00:34:46,497 --> 00:34:48,515
+¿Cómo le vamos
+a cambiar la fecha a un fax?
+
+731
+00:34:48,749 --> 00:34:50,059
+[música festiva]
+
+732
+00:34:50,293 --> 00:34:51,544
+[Martín en inglés] Hola.
+
+733
+00:34:52,170 --> 00:34:53,020
+Para su causa.
+
+734
+00:34:53,254 --> 00:34:54,505
+México...
+
+735
+00:34:55,840 --> 00:34:56,757
+86.
+
+736
+00:34:59,302 --> 00:35:01,904
+[en español] Ustedes pagan
+los gastos de viaje de mi selección.
+
+737
+00:35:02,138 --> 00:35:04,239
+No, no. Ahí hay suficiente dinero ya.
+
+738
+00:35:04,473 --> 00:35:07,101
+Está bien, yo los cubro.
+
+739
+00:35:09,228 --> 00:35:12,748
+Había que festejar como si estuviéramos
+ganando, ¿no, don Guillermo?
+
+740
+00:35:12,982 --> 00:35:13,958
+A trabajar.
+
+741
+00:35:14,192 --> 00:35:17,419
+<i># Mamita a mí me dijo:
+"No juegues con las nenas #</i>
+
+742
+00:35:17,653 --> 00:35:20,714
+<i># porque pierdes tu tiempo
+y no vale la pena" #</i>
+
+743
+00:35:20,948 --> 00:35:25,177
+<i># Por eso yo he pensado
+en esta Nochebuena... #</i>
+
+744
+00:35:25,411 --> 00:35:29,223
+¡México! ¡México!
+
+745
+00:35:29,457 --> 00:35:32,518
+<i># Los nenes con los nenes,
+las nenas con las nenas #</i>
+
+746
+00:35:32,752 --> 00:35:35,604
+<i># Los nenes con los nenes,
+las nenas con las nenas #</i>
+
+747
+00:35:35,838 --> 00:35:38,899
+<i># Los nenes con los nenes,
+las nenas con las nenas #</i>
+
+748
+00:35:39,133 --> 00:35:42,569
+Ya, ya.
+Mañana hay que ir a votar, cabrones.
+
+749
+00:35:42,803 --> 00:35:44,805
+[música festiva continúa]
+
+750
+00:35:48,768 --> 00:35:50,811
+[música termina]
+
+751
+00:35:51,437 --> 00:35:53,372
+"La organización del torneo se concibe
+
+752
+00:35:53,606 --> 00:35:58,919
+como un asunto de interés nacional
+y de responsabilidad internacional".
+
+753
+00:35:59,153 --> 00:36:00,170
+[llaman a la puerta]
+
+754
+00:36:00,404 --> 00:36:02,506
+- ¿Qué pasó, don Guillermo?
+- Estamos jodidos.
+
+755
+00:36:02,740 --> 00:36:06,176
+- ¿Por qué?
+- Perdimos Mozambique, Egipto y Rusia.
+
+756
+00:36:06,410 --> 00:36:09,138
+- Pásele. Que no lo vean así, hombre.
+- [ronquidos]
+
+757
+00:36:09,372 --> 00:36:11,098
+¿Qué pasó? ¿Cómo chingados fue eso?
+
+758
+00:36:11,332 --> 00:36:13,434
+Kissinger ofreció a Egipto
+misiles balísticos.
+
+759
+00:36:13,668 --> 00:36:15,853
+A Mozambique le triplicó
+nuestra donación.
+
+760
+00:36:16,087 --> 00:36:18,981
+Y Pelé se comprometió
+a cenar con Vasili Kuznetsov.
+
+761
+00:36:19,215 --> 00:36:20,941
+- ¿Con quién?
+- Con Vasili Kuz...
+
+762
+00:36:21,175 --> 00:36:23,235
+Mira, vale madres. Estamos jodidos.
+
+763
+00:36:23,469 --> 00:36:24,361
+[Susana] ¿Qué pasó?
+
+764
+00:36:24,595 --> 00:36:25,696
+Nada, mi amor. Nada.
+
+765
+00:36:25,930 --> 00:36:27,865
+Shhh. Tú duérmete. Duérmete.
+
+766
+00:36:28,099 --> 00:36:29,642
+No pasa nada, en serio.
+
+767
+00:36:30,559 --> 00:36:32,353
+Don Guillermo, tampoco, ¿eh?
+
+768
+00:36:32,937 --> 00:36:34,621
+No llegamos hasta aquí para nada.
+
+769
+00:36:34,855 --> 00:36:37,458
+Lo vamos a solucionar.
+Usted y yo lo vamos a solucionar.
+
+770
+00:36:37,692 --> 00:36:39,460
+¿A solucionar? ¿A solucionar?
+
+771
+00:36:39,694 --> 00:36:40,961
+Te diré lo que va a pasar.
+
+772
+00:36:41,195 --> 00:36:44,256
+Vas a hacer tu presentación,
+vas a decir todas tus mamadas.
+
+773
+00:36:44,490 --> 00:36:46,717
+El delegado de Egipto
+dirá que eres un pendejo.
+
+774
+00:36:46,951 --> 00:36:50,804
+El delegado de Rusia, sentado a su lado,
+también te dirá que eres un pendejo.
+
+775
+00:36:51,038 --> 00:36:53,057
+El de Mozambique
+también dirá que eres un pendejo.
+
+776
+00:36:53,291 --> 00:36:54,391
+Y así sucesivamente.
+
+777
+00:36:54,625 --> 00:36:56,351
+Todos te dirán que eres un pendejo
+
+778
+00:36:56,585 --> 00:36:59,396
+solo para no ser el pendejo
+que no te dijo pendejo.
+
+779
+00:36:59,630 --> 00:37:01,440
+[Susana ronca]
+
+780
+00:37:01,674 --> 00:37:03,317
+[música motivadora]
+
+781
+00:37:03,551 --> 00:37:04,552
+¿Sabe qué?
+
+782
+00:37:05,720 --> 00:37:07,613
+Vámonos a la FIFA usted y yo ahorita.
+
+783
+00:37:07,847 --> 00:37:11,283
+- En 45 minutos llega nuestro coche.
+- Nos vamos en taxi, don Guillermo.
+
+784
+00:37:11,517 --> 00:37:14,119
+Véngase. Póngase guapo.
+Lo veo en cinco minutos abajo.
+
+785
+00:37:14,353 --> 00:37:15,996
+Acuérdese: Que no lo vean así.
+
+786
+00:37:16,230 --> 00:37:17,790
+Nosotros vamos ganando, chingado.
+
+787
+00:37:18,024 --> 00:37:19,567
+Vamos ganando, ¿mmm?
+
+788
+00:37:20,151 --> 00:37:21,210
+- Cinco minutos.
+- Cinco.
+
+789
+00:37:21,444 --> 00:37:22,127
+Va.
+
+790
+00:37:22,361 --> 00:37:23,612
+[Cañedo] Estabas atrás.
+
+791
+00:37:24,488 --> 00:37:27,199
+[Havelange]
+Ah, llegaron temprano, Guillermo.
+
+792
+00:37:27,783 --> 00:37:28,784
+Ya nos vemos.
+
+793
+00:37:31,662 --> 00:37:36,225
+<i>[Havelange en inglés] Bienvenidos.
+Escucharemos la presentación de México.</i>
+
+794
+00:37:36,459 --> 00:37:37,309
+<i>Gracias.</i>
+
+795
+00:37:37,543 --> 00:37:39,978
+[acople de micrófono]
+
+796
+00:37:40,212 --> 00:37:43,478
+[en español]
+Señor presidente de la FIFA,
+
+797
+00:37:43,712 --> 00:37:46,652
+don João Havelange, hermano, amigo.
+
+798
+00:37:46,886 --> 00:37:50,218
+Quisiera empezar
+recordándoles que México
+
+799
+00:37:50,452 --> 00:37:53,367
+ya organizó una justa mundialista.
+
+800
+00:37:53,601 --> 00:37:56,870
+Y no cualquier mundial:
+El mejor mundial de la historia.
+
+801
+00:37:57,104 --> 00:37:59,248
+¿Dónde se consagró el Rey Pelé?
+
+802
+00:37:59,482 --> 00:38:00,582
+En México 70.
+
+803
+00:38:00,816 --> 00:38:05,504
+¿Dónde se jugó el que la misma prensa
+llamó "el partido del siglo"?
+
+804
+00:38:05,738 --> 00:38:06,713
+En mi país.
+
+805
+00:38:06,947 --> 00:38:08,173
+En México 70.
+
+806
+00:38:08,407 --> 00:38:10,926
+¿Y qué hemos estado haciendo
+en México estos 13 años?
+
+807
+00:38:11,160 --> 00:38:14,596
+Creciendo en infraestructura,
+creciendo en organización.
+
+808
+00:38:14,830 --> 00:38:16,640
+En México estamos preparados.
+
+809
+00:38:16,874 --> 00:38:19,226
+Hemos demostrado
+que tenemos las capacidades.
+
+810
+00:38:19,460 --> 00:38:21,019
+Pero, además, tenemos hambre.
+
+811
+00:38:21,253 --> 00:38:22,843
+Deben saber que hay pocas cosas
+
+812
+00:38:23,077 --> 00:38:25,232
+tan importantes en mi país
+como el futbol.
+
+813
+00:38:25,466 --> 00:38:29,820
+Así que hoy ustedes decidirán
+entre dinero y corazón.
+
+814
+00:38:30,054 --> 00:38:30,904
+Ustedes eligen
+
+815
+00:38:31,138 --> 00:38:34,908
+sí el mundial se juega en un país
+que lo que no puede comprar lo invade
+
+816
+00:38:35,142 --> 00:38:39,997
+o en uno en el que el futbol nos define
+y vive en nuestros corazones.
+
+817
+00:38:40,231 --> 00:38:41,315
+Muchas gracias.
+
+818
+00:38:45,319 --> 00:38:46,670
+[Havelange en inglés] Gracias.
+
+819
+00:38:46,904 --> 00:38:49,214
+<i>[Martín en español]
+Sí estuvo bueno el rollo priista, ¿no?</i>
+
+820
+00:38:49,448 --> 00:38:51,008
+<i>Ahora, en lo que este señor habla,</i>
+
+821
+00:38:51,242 --> 00:38:53,016
+<i>les cuento por qué le pedí a Cañedo</i>
+
+822
+00:38:53,250 --> 00:38:55,329
+<i>que llegáramos antes
+que nadie a la FIFA.</i>
+
+823
+00:38:56,997 --> 00:39:00,058
+<i>Para recuperar los votos
+que nos quitaron los gringos,</i>
+
+824
+00:39:00,292 --> 00:39:01,852
+<i>se me ocurrió una idea.</i>
+
+825
+00:39:02,086 --> 00:39:03,963
+[música electrónica vibrante]
+
+826
+00:39:04,547 --> 00:39:06,815
+<i>Senté juntos a todos los delegados</i>
+
+827
+00:39:07,049 --> 00:39:09,427
+<i>que estaba seguro
+que iban a votar por nosotros.</i>
+
+828
+00:39:10,136 --> 00:39:12,609
+<i>O sea, a todos los que
+no me iban a decir</i>
+
+829
+00:39:12,843 --> 00:39:14,265
+<i>que yo era un pendejo.</i>
+
+830
+00:39:18,352 --> 00:39:20,329
+[en inglés] Ahora pasemos a la votación.
+
+831
+00:39:20,563 --> 00:39:21,413
+[Rogelio carraspea]
+
+832
+00:39:21,647 --> 00:39:22,789
+[música de suspenso]
+
+833
+00:39:23,023 --> 00:39:24,024
+México.
+
+834
+00:39:26,777 --> 00:39:28,154
+Voto por México.
+
+835
+00:39:30,364 --> 00:39:32,090
+[en inglés] Suecia vota por México.
+
+836
+00:39:32,324 --> 00:39:35,680
+<i>[Martín] Así, cuando
+se empezó a escuchar</i>
+
+837
+00:39:35,914 --> 00:39:38,096
+<i>"México, México, México",</i>
+
+838
+00:39:38,330 --> 00:39:42,559
+<i>los otros vieron que no estaba tan claro
+que Estados Unidos lograra la mayoría.</i>
+
+839
+00:39:42,793 --> 00:39:43,644
+[delegado 1] México.
+
+840
+00:39:43,878 --> 00:39:45,062
+<i>¿Quién va a ser el pendejo</i>
+
+841
+00:39:45,296 --> 00:39:46,548
+<i>que quiere votar en contra</i>
+
+842
+00:39:46,782 --> 00:39:48,757
+<i>del que a todas luces
+parece ser ganador?</i>
+
+843
+00:39:49,675 --> 00:39:50,359
+México.
+
+844
+00:39:50,593 --> 00:39:52,277
+[música se intensifica]
+
+845
+00:39:52,511 --> 00:39:53,345
+México.
+
+846
+00:39:55,055 --> 00:39:56,140
+[delegado 2] México.
+
+847
+00:39:58,100 --> 00:39:59,326
+[en inglés] Estados Unidos.
+
+848
+00:39:59,560 --> 00:40:01,812
+[Havelange en inglés]
+Felicitaciones a México.
+
+849
+00:40:04,190 --> 00:40:06,442
+<i>[Martín] Qué goliza les metimos.</i>
+
+850
+00:40:07,109 --> 00:40:08,377
+<i>No, fue una locura.</i>
+
+851
+00:40:08,611 --> 00:40:11,213
+<i>Y lo mejor fue el regreso a México.</i>
+
+852
+00:40:11,447 --> 00:40:13,465
+[música optimista]
+
+853
+00:40:13,699 --> 00:40:16,718
+<i># Abre tus brazos fuertes a la vida... #</i>
+
+854
+00:40:16,952 --> 00:40:19,471
+¿Quién se chingó a los gringos, a ver?
+
+855
+00:40:19,705 --> 00:40:21,348
+¿Quién se chingó a los gringos?
+
+856
+00:40:21,582 --> 00:40:24,768
+<i>[Martín] A partir de ese momento,
+el Tigre se apoderó del mundial.</i>
+
+857
+00:40:25,002 --> 00:40:29,231
+<i>Desde las transmisiones satelitales
+hasta la marca de chela que se vendería,</i>
+
+858
+00:40:29,465 --> 00:40:30,315
+<i>todo pasaba por él.</i>
+
+859
+00:40:30,549 --> 00:40:32,317
+- ¿Quién tiene huevos, eh?
+- Bueno...
+
+860
+00:40:32,551 --> 00:40:33,902
+¿Quién tiene huevos?
+
+861
+00:40:34,136 --> 00:40:35,696
+<i>[Martín] Fue un negociazo.</i>
+
+862
+00:40:35,930 --> 00:40:38,782
+<i>A mí me dio un bono
+de esos que te cambian la vida.</i>
+
+863
+00:40:39,016 --> 00:40:41,910
+<i>Y finalmente tuvimos dinero
+para modernizar la FEMEXFUT.</i>
+
+864
+00:40:42,144 --> 00:40:42,995
+[aplausos]
+
+865
+00:40:43,229 --> 00:40:44,079
+[Martín] ¡Agus!
+
+866
+00:40:44,313 --> 00:40:45,831
+¡Eres un chingón, Martín!
+
+867
+00:40:46,065 --> 00:40:47,457
+[Martín ríe] Gracias.
+
+868
+00:40:47,691 --> 00:40:48,542
+Muchas gracias.
+
+869
+00:40:48,776 --> 00:40:50,528
+Gracias.
+
+870
+00:40:51,237 --> 00:40:52,321
+Gracias.
+
+871
+00:40:54,573 --> 00:40:56,300
+¡Carajo, licenciado De la Torre!
+
+872
+00:40:56,534 --> 00:40:57,509
+¡Pinche Cardozo!
+
+873
+00:40:57,743 --> 00:41:00,095
+- ¿No qué no? ¿No que no, mano?
+- Usted es todo.
+
+874
+00:41:00,329 --> 00:41:01,830
+¿Me subes esto, por favor?
+
+875
+00:41:02,748 --> 00:41:03,832
+¿Saben qué?
+
+876
+00:41:04,458 --> 00:41:07,019
+¿Saben qué?
+Este aplauso también es para Mayrita.
+
+877
+00:41:07,253 --> 00:41:09,213
+¡Venga, Mayrita!
+
+878
+00:41:10,464 --> 00:41:11,315
+¡Gracias!
+
+879
+00:41:11,549 --> 00:41:13,358
+Mayrita nos mudó a esta oficina.
+
+880
+00:41:13,592 --> 00:41:15,469
+Muchas gracias, Mayrita.
+
+881
+00:41:18,597 --> 00:41:21,325
+Sé que muchos de ustedes ya lo saben,
+
+882
+00:41:21,559 --> 00:41:25,037
+pero es importante decirlo y celebrarlo.
+
+883
+00:41:25,271 --> 00:41:27,565
+Hoy ya es oficial.
+
+884
+00:41:28,399 --> 00:41:32,945
+La Copa del Mundo de 1986
+¡se juega en México!
+
+885
+00:41:34,405 --> 00:41:37,074
+Gracias a ustedes, ¿eh? A ustedes.
+
+886
+00:41:37,741 --> 00:41:38,909
+Gracias.
+
+887
+00:41:40,869 --> 00:41:44,331
+Vamos a demostrar
+de qué somos capaces en este país.
+
+888
+00:41:46,625 --> 00:41:49,186
+No ha sido fácil. No ha sido fácil.
+
+889
+00:41:49,420 --> 00:41:53,648
+Ha requerido mucho sacrificio,
+incluso sacrificios personales.
+
+890
+00:41:53,882 --> 00:41:54,883
+Eh... [carraspea]
+
+891
+00:41:55,551 --> 00:41:57,469
+Eso espero de todos ustedes.
+
+892
+00:41:57,970 --> 00:41:58,987
+Eso espero, ¿mmm?
+
+893
+00:41:59,221 --> 00:42:01,140
+Yo no quiero gente que trabaje mucho.
+
+894
+00:42:01,849 --> 00:42:03,100
+Yo quiero soldados.
+
+895
+00:42:03,684 --> 00:42:04,910
+¡Como Agus!
+
+896
+00:42:05,144 --> 00:42:06,036
+¡Soldados!
+
+897
+00:42:06,270 --> 00:42:08,872
+¡Quiero soldados!
+¡Quiero soldados, cabrón!
+
+898
+00:42:09,106 --> 00:42:10,540
+¡Quiero que seas un soldado!
+
+899
+00:42:10,774 --> 00:42:14,961
+¡Vamos a organizar
+la mejor copa del mundo de la historia!
+
+900
+00:42:15,195 --> 00:42:17,197
+[música electrónica enérgica]
+
+901
+00:42:18,532 --> 00:42:20,550
+<i>[José Ramón] El segundo mundial mexicano</i>
+
+902
+00:42:20,784 --> 00:42:24,304
+<i>ha impulsado la fuerza
+transformadora de nuestro país.</i>
+
+903
+00:42:24,538 --> 00:42:27,682
+<i>Telecomunicaciones,
+turismo, infraestructura.</i>
+
+904
+00:42:27,916 --> 00:42:30,060
+<i>El impulso económico se vive en grande</i>
+
+905
+00:42:30,294 --> 00:42:33,839
+<i>y la proyección internacional de México
+parece imparable.</i>
+
+906
+00:42:34,423 --> 00:42:37,635
+<i>Hoy vibra de esperanza,
+de orgullo y de unidad nacional.</i>
+
+907
+00:42:38,260 --> 00:42:43,740
+<i>Los ojos del mundo voltean hacia México,
+y todo gracias a la magia del futbol.</i>
+
+908
+00:42:43,974 --> 00:42:45,534
+<i>[Martín] Estábamos en la gloria.</i>
+
+909
+00:42:45,768 --> 00:42:48,370
+<i>Ser mexicano era
+sinónimo de ser chingón.</i>
+
+910
+00:42:48,604 --> 00:42:50,455
+Como presidente de la FEMEXFUT,
+
+911
+00:42:50,689 --> 00:42:55,168
+es para mí un honor encabezar
+este fenómeno llamado México 86.
+
+912
+00:42:55,402 --> 00:42:58,130
+Si el Mundial del 70 fue importante,
+
+913
+00:42:58,364 --> 00:43:01,049
+el del 86 va a ser histórico.
+
+914
+00:43:01,283 --> 00:43:03,802
+<i>Y en medio de ese auge,
+yo era el hombre del momento.</i>
+
+915
+00:43:04,036 --> 00:43:07,597
+<i>Todos querían entrevistarme,
+conocerme, tomarse una foto conmigo.</i>
+
+916
+00:43:07,831 --> 00:43:09,349
+Me pasan cosas muy bonitas.
+
+917
+00:43:09,583 --> 00:43:11,518
+El cariño de la gente allá afuera.
+
+918
+00:43:11,752 --> 00:43:14,646
+Muestras también de cariño
+de toda la comunidad futbolera.
+
+919
+00:43:14,880 --> 00:43:20,678
+<i>La Universidad Mexicana del Deporte
+otorga doctorado honoris causa.</i>
+
+920
+00:43:21,512 --> 00:43:23,447
+Se lo había prometido a mi papá.
+
+921
+00:43:23,681 --> 00:43:26,700
+No, hombre.
+¿Henry Kissinger qué, hombre?
+
+922
+00:43:26,934 --> 00:43:29,494
+El Rey Pelé, ahí sí. Aguas.
+
+923
+00:43:29,728 --> 00:43:32,981
+No me aguantaba ya
+de pedirle el autógrafo, carajo.
+
+924
+00:43:33,482 --> 00:43:36,376
+Me imagino que Guillermo Cañedo
+tuvo un papel fundamental.
+
+925
+00:43:36,610 --> 00:43:38,753
+Fíjate que yo pensaba lo mismo, pero...
+
+926
+00:43:38,987 --> 00:43:43,633
+No quiero que se me malentienda, ¿eh?
+No podemos vivir de glorias pasadas.
+
+927
+00:43:43,867 --> 00:43:46,178
+El Mundial del 70
+ya fue hace más de una década.
+
+928
+00:43:46,412 --> 00:43:49,121
+Al final, es el
+presidente de la FEMEXFUT
+
+929
+00:43:49,355 --> 00:43:51,725
+quien tiene que imponer su visión.
+
+930
+00:43:51,959 --> 00:43:53,143
+- ¿Me entiendes?
+- Sí.
+
+931
+00:43:53,377 --> 00:43:54,436
+Sí.
+
+932
+00:43:54,670 --> 00:43:57,189
+Ni hablar, así es la vida.
+Así es la vida.
+
+933
+00:43:57,423 --> 00:43:59,967
+¿"Hay que olvidar
+los logros de los sesenta"?
+
+934
+00:44:01,802 --> 00:44:03,345
+Ya soy una institución.
+
+935
+00:44:05,097 --> 00:44:08,450
+¿Por qué no mejor declaraste
+que ya tengo que usar pañal en la noche?
+
+936
+00:44:08,684 --> 00:44:09,768
+Más rápido.
+
+937
+00:44:13,105 --> 00:44:14,690
+Ay, don Guillermo.
+
+938
+00:44:15,441 --> 00:44:17,083
+Parece nuevo, oiga.
+
+939
+00:44:17,317 --> 00:44:19,211
+Ya sabe cómo son los medios, hombre.
+
+940
+00:44:19,445 --> 00:44:21,880
+Y más esa reportera, ¿eh?
+Cuidado, no la conocía.
+
+941
+00:44:22,114 --> 00:44:23,157
+Una tal Tania.
+
+942
+00:44:23,741 --> 00:44:25,634
+Ya te echaste en contra a Kissinger.
+
+943
+00:44:25,868 --> 00:44:27,453
+A la hija de Steve Ross.
+
+944
+00:44:28,203 --> 00:44:30,038
+¿Para qué añadir nombres a la lista?
+
+945
+00:44:31,415 --> 00:44:33,876
+Tiene razón. Es una pena esto.
+
+946
+00:44:34,585 --> 00:44:37,796
+Voy a ser más cuidadoso
+para que no me saquen de contexto.
+
+947
+00:44:39,423 --> 00:44:40,357
+Ya tomé una decisión.
+
+948
+00:44:40,591 --> 00:44:42,943
+Nos vamos a ir
+con el cuerpo técnico de los Pumas.
+
+949
+00:44:43,177 --> 00:44:44,736
+El actual campeón es el América.
+
+950
+00:44:44,970 --> 00:44:46,238
+Ya lo sé.
+
+951
+00:44:46,472 --> 00:44:48,615
+Pero, queremos contento a Hugo.
+
+952
+00:44:48,849 --> 00:44:51,409
+Nos vamos por eso
+con el técnico que tuvo en México.
+
+953
+00:44:51,643 --> 00:44:53,954
+Eso hará que se encabrone
+el dueño del América,
+
+954
+00:44:54,188 --> 00:44:56,039
+que también es el dueño del Mundial.
+
+955
+00:44:56,273 --> 00:44:58,500
+Sí, y que también sabe de negocios.
+
+956
+00:44:58,734 --> 00:45:00,235
+Y Hugo es negocio.
+
+957
+00:45:01,612 --> 00:45:03,296
+Yo hablo con don Emilio, ¿eh?
+
+958
+00:45:03,530 --> 00:45:05,507
+De verdad, no se estrese, don Guillermo.
+
+959
+00:45:05,741 --> 00:45:07,743
+[música de tensión]
+
+960
+00:45:28,931 --> 00:45:32,284
+[con acento extranjero] Si yo acepto,
+voy a poner las condiciones.
+
+961
+00:45:32,518 --> 00:45:34,520
+Claro, lo que tú digas.
+
+962
+00:45:35,437 --> 00:45:38,707
+Voy a necesitar una concentración
+con todos los jugadores.
+
+963
+00:45:38,941 --> 00:45:41,209
+[asiente] Pues normal,
+como siempre, ¿no?
+
+964
+00:45:41,443 --> 00:45:42,736
+De un año.
+
+965
+00:45:43,237 --> 00:45:44,796
+¿De un año? No mames.
+
+966
+00:45:45,030 --> 00:45:49,284
+¿Có... cómo de un año, Bora?
+¿Estás hablando en serio?
+
+967
+00:45:50,619 --> 00:45:52,679
+¿Qué se supone
+que voy a hacer con la liga?
+
+968
+00:45:52,913 --> 00:45:53,885
+A ver, te vas a llevar
+
+969
+00:45:54,119 --> 00:45:55,974
+a los mejores jugadores
+de mi liga un año,
+
+970
+00:45:56,208 --> 00:45:58,435
+¿y yo qué, juego con reservas o qué?
+
+971
+00:45:58,669 --> 00:46:00,270
+Yo te dirijo la selección.
+
+972
+00:46:00,504 --> 00:46:01,672
+Tú haz tu trabajo.
+
+973
+00:46:03,382 --> 00:46:05,175
+Bien, venga. ¡Vamos!
+
+974
+00:46:07,261 --> 00:46:08,361
+¡Vamos, muchachos!
+
+975
+00:46:08,595 --> 00:46:09,696
+Se necesitan cojones
+
+976
+00:46:09,930 --> 00:46:13,116
+para pedirle a Hugo Sánchez
+que renuncie a la capitanía, ¿no cree?
+
+977
+00:46:13,350 --> 00:46:16,353
+Tú sabes que no le puedo imponer
+a Bora quién es su capitán.
+
+978
+00:46:16,854 --> 00:46:19,456
+Pero, todo el mundo sabe
+quién es nuestro referente.
+
+979
+00:46:19,690 --> 00:46:21,733
+¿Y entonces por qué no me dan ese lugar?
+
+980
+00:46:22,234 --> 00:46:24,377
+Maradona es el capitán de Argentina.
+
+981
+00:46:24,611 --> 00:46:26,338
+Platini es el capitán en Francia.
+
+982
+00:46:26,572 --> 00:46:28,506
+¿Quién tendría que ser el capitán aquí?
+
+983
+00:46:28,740 --> 00:46:30,659
+Haga las matemáticas, doctor.
+
+984
+00:46:31,535 --> 00:46:33,328
+Ahora, si no se puede, no se puede.
+
+985
+00:46:34,079 --> 00:46:36,748
+Y no hay prisa.
+Nos esperamos a Italia 90 y listo.
+
+986
+00:46:40,711 --> 00:46:41,795
+A ver, Hugo.
+
+987
+00:46:42,754 --> 00:46:46,258
+¿Tú sabes lo que yo daría
+por ser el 9 de mi selección?
+
+988
+00:46:47,092 --> 00:46:48,802
+Por tener tus goles.
+
+989
+00:46:49,928 --> 00:46:52,556
+Por tener tu palmarés, tu dinero.
+
+990
+00:46:57,185 --> 00:46:58,645
+Tú tienes un don.
+
+991
+00:47:00,272 --> 00:47:01,940
+Tú tienes magia.
+
+992
+00:47:02,524 --> 00:47:03,775
+Compártela.
+
+993
+00:47:05,110 --> 00:47:07,279
+- Haz feliz a tu país, Hugo.
+- [palmadas]
+
+994
+00:47:10,115 --> 00:47:14,453
+¿Y en serio cree que me va a convencer
+con ese discurso de galleta china?
+
+995
+00:47:16,496 --> 00:47:17,998
+Había que intentarlo.
+
+996
+00:47:21,835 --> 00:47:23,378
+Ay. [carraspea]
+
+997
+00:47:23,962 --> 00:47:25,088
+A ver, Hugo.
+
+998
+00:47:26,298 --> 00:47:27,299
+¿Qué quieres?
+
+999
+00:47:27,966 --> 00:47:28,942
+[Sánchez] No mucho.
+
+1000
+00:47:29,176 --> 00:47:30,594
+Lo normal.
+
+1001
+00:47:31,428 --> 00:47:33,847
+No me puedo casar
+con las marcas de la selección.
+
+1002
+00:47:34,514 --> 00:47:35,949
+Tengo compromisos previos.
+
+1003
+00:47:36,183 --> 00:47:37,701
+Con este ritmo de entrenamientos,
+
+1004
+00:47:37,935 --> 00:47:41,271
+con este ritmo de juegos amistosos
+que están programando,
+
+1005
+00:47:41,855 --> 00:47:43,373
+pues hay muchos inconvenientes.
+
+1006
+00:47:43,607 --> 00:47:44,608
+[Martín ríe]
+
+1007
+00:47:48,612 --> 00:47:50,630
+A ver, te voy a proponer algo.
+
+1008
+00:47:50,864 --> 00:47:52,658
+Esto queda entre nosotros, ¿eh?
+
+1009
+00:47:53,992 --> 00:47:56,803
+Tú puedes hacer
+los comerciales que quieras, Hugo.
+
+1010
+00:47:57,037 --> 00:47:59,514
+Los compromisos que quieras, ¿eh?
+
+1011
+00:47:59,748 --> 00:48:04,586
+Nada más el berrinche de la capitanía,
+pues ya lo dejamos a un lado, ¿no?
+
+1012
+00:48:05,754 --> 00:48:07,021
+[música alegre]
+
+1013
+00:48:07,255 --> 00:48:09,983
+<i>[Martín] Hugo se metió un dineral
+con sus comerciales.</i>
+
+1014
+00:48:10,217 --> 00:48:11,985
+<i>Nada tonto el Pichichi.
+Y no fue el único.</i>
+
+1015
+00:48:12,219 --> 00:48:14,946
+<i>Nada más con la remodelación
+de los estadios,</i>
+
+1016
+00:48:15,180 --> 00:48:17,907
+<i>la asignación de las licitaciones
+y los patrocinios,</i>
+
+1017
+00:48:18,141 --> 00:48:20,744
+<i>por la FEMEXFUT pasaba un dineral.</i>
+
+1018
+00:48:20,978 --> 00:48:23,747
+<i>Y ahí estaba yo, en el centro de todo.</i>
+
+1019
+00:48:23,981 --> 00:48:24,914
+<i>Azcárraga de un lado.</i>
+
+1020
+00:48:25,148 --> 00:48:28,877
+<i>Del otro, el político encargado
+de asignar el presupuesto.</i>
+
+1021
+00:48:29,111 --> 00:48:31,146
+<i>El Tigre me abrió
+las puertas de su casa,</i>
+
+1022
+00:48:31,380 --> 00:48:33,465
+<i>y yo, feliz compartiendo eso con Susana.</i>
+
+1023
+00:48:33,699 --> 00:48:35,425
+Yo de pronto estoy ahí,
+
+1024
+00:48:35,659 --> 00:48:38,762
+y se aparece el cabrón
+con su trajecito rojo y su martillo.
+
+1025
+00:48:38,996 --> 00:48:39,971
+[risas]
+
+1026
+00:48:40,205 --> 00:48:41,373
+[político] ¿De verdad?
+
+1027
+00:48:42,958 --> 00:48:44,793
+[Azcárraga] Lo quería matar.
+
+1028
+00:48:45,460 --> 00:48:47,270
+Y mírenlo ahora dónde anda.
+
+1029
+00:48:47,504 --> 00:48:49,856
+Facturando más que Pimstein.
+
+1030
+00:48:50,090 --> 00:48:50,940
+Más que Ernesto.
+
+1031
+00:48:51,174 --> 00:48:52,920
+Emilio, pues que sea el Chapulín
+
+1032
+00:48:53,154 --> 00:48:55,445
+el que se aviente en los comerciales,
+¿no?
+
+1033
+00:48:55,679 --> 00:48:59,324
+Sí, que cacaree el estadio
+y las vías de acceso a Querétaro.
+
+1034
+00:48:59,558 --> 00:49:01,367
+Ya, ya. Martín, que lo contraten.
+
+1035
+00:49:01,601 --> 00:49:04,120
+Sí, metemos su sueldo
+como parte de la licitación.
+
+1036
+00:49:04,354 --> 00:49:05,163
+Todos contentos.
+
+1037
+00:49:05,397 --> 00:49:07,749
+- [político] ¿Cómo vas con eso?
+- Bien, muy bien.
+
+1038
+00:49:07,983 --> 00:49:09,250
+Nada más falta el proveedor.
+
+1039
+00:49:09,484 --> 00:49:12,045
+Tenemos lista la licitación
+con el sello de FEMEXFUT.
+
+1040
+00:49:12,279 --> 00:49:15,256
+<i>[canción alegre continúa en radio]
+# Agárrense de las manos... #</i>
+
+1041
+00:49:15,490 --> 00:49:18,259
+Te dije. Te dije que es de los nuestros.
+
+1042
+00:49:18,493 --> 00:49:19,469
+- Memo.
+- [Cañedo] ¿Eh?
+
+1043
+00:49:19,703 --> 00:49:21,137
+Tú no me querías creer, cabrón.
+
+1044
+00:49:21,371 --> 00:49:24,098
+Tú, que no me la pusiste nada fácil
+con este muchacho.
+
+1045
+00:49:24,332 --> 00:49:26,351
+[Martín] Don Guillermo,
+no me desconozca.
+
+1046
+00:49:26,585 --> 00:49:27,644
+[Cañedo] Con cariño.
+
+1047
+00:49:27,878 --> 00:49:29,838
+Yo te conozco a ti, ¿no?
+
+1048
+00:49:32,049 --> 00:49:32,966
+Así es.
+
+1049
+00:49:33,842 --> 00:49:35,343
+¿De dónde? Recuérdame.
+
+1050
+00:49:36,678 --> 00:49:38,055
+De Acapulco.
+
+1051
+00:49:38,555 --> 00:49:40,766
+En la casa de Paco Quintanilla.
+
+1052
+00:49:41,266 --> 00:49:42,200
+¿Eres su mujer?
+
+1053
+00:49:42,434 --> 00:49:43,576
+[música de tensión]
+
+1054
+00:49:43,810 --> 00:49:44,869
+Era.
+
+1055
+00:49:45,103 --> 00:49:46,980
+Mi amor, ya sé quién eres.
+
+1056
+00:49:48,106 --> 00:49:49,079
+Si estuvo con nosotros
+
+1057
+00:49:49,313 --> 00:49:51,125
+en la fiesta de Año Nuevo
+de Los Ángeles.
+
+1058
+00:49:51,359 --> 00:49:53,920
+- Sí, ¿cómo no? Qué fiesta, Paula.
+- [Paula] ¡Claro!
+
+1059
+00:49:54,154 --> 00:49:55,463
+¿Conociste a Paco?
+
+1060
+00:49:55,697 --> 00:49:56,631
+[Martín] No.
+
+1061
+00:49:56,865 --> 00:49:58,341
+Tipazo. ¿Qué fue de él, eh?
+
+1062
+00:49:58,575 --> 00:49:59,634
+Te trataba como reina.
+
+1063
+00:49:59,868 --> 00:50:04,514
+Martín, no sabes su casa en Acapulco.
+Divina, corazón. Una vista.
+
+1064
+00:50:04,748 --> 00:50:07,559
+- Sí, lo era.
+- De revista. Caseronón.
+
+1065
+00:50:07,793 --> 00:50:09,143
+Te va a salir cara esta mujer.
+
+1066
+00:50:09,377 --> 00:50:12,105
+Ah, no. ¿Qué pasó, ingeniero?
+El que me sale caro es él.
+
+1067
+00:50:12,339 --> 00:50:13,648
+- [político] Ah, ¿sí?
+- Sí.
+
+1068
+00:50:13,882 --> 00:50:17,318
+Mi amor, ¿sí te acuerdas
+de los fiestones en esa casa?
+
+1069
+00:50:17,552 --> 00:50:18,403
+[Azcárraga] Claro.
+
+1070
+00:50:18,637 --> 00:50:20,369
+La última vez contrataron
+a este músico...
+
+1071
+00:50:20,603 --> 00:50:21,406
+Barry Manilow.
+
+1072
+00:50:21,640 --> 00:50:23,366
+[Paula] ¿Te acuerdas? Una locura.
+
+1073
+00:50:23,600 --> 00:50:26,369
+Es que los gustos de las princesas
+nunca cambian.
+
+1074
+00:50:26,603 --> 00:50:27,495
+Abusado, man.
+
+1075
+00:50:27,729 --> 00:50:31,124
+Mírame a mí, con mi Verito.
+Todo en charolita de plata.
+
+1076
+00:50:31,358 --> 00:50:33,877
+No, Vero, a mí las charolitas de plata
+me encantan.
+
+1077
+00:50:34,111 --> 00:50:35,920
+Son los patanes a los que no aguanto.
+
+1078
+00:50:36,154 --> 00:50:37,614
+[música termina]
+
+1079
+00:50:42,327 --> 00:50:44,412
+Bueno, ya. Demasiado chisme, ¿no?
+
+1080
+00:50:44,996 --> 00:50:48,458
+Me llevo a los señores a platicar.
+Con permiso, señoras. Vente.
+
+1081
+00:50:50,127 --> 00:50:51,128
+[Martín carraspea]
+
+1082
+00:50:55,173 --> 00:50:56,691
+Oye, amiga, dime una cosa.
+
+1083
+00:50:56,925 --> 00:50:58,860
+¿Quién se quedó con esa casa?
+
+1084
+00:50:59,094 --> 00:51:00,528
+Paco se quedó con la casa.
+
+1085
+00:51:00,762 --> 00:51:02,697
+No. Tengo al mejor abogado, ¿eh?
+
+1086
+00:51:02,931 --> 00:51:03,907
+Si quieres...
+
+1087
+00:51:04,141 --> 00:51:06,117
+A ver, perdón, amor.
+No me pude aguantar.
+
+1088
+00:51:06,351 --> 00:51:08,453
+Oye, no. No me tienes que pedir perdón.
+
+1089
+00:51:08,687 --> 00:51:09,787
+Ese tipo es un pendejo.
+
+1090
+00:51:10,021 --> 00:51:13,082
+- Tú no tienes idea de quién es Paco.
+- No, ni quiero saber.
+
+1091
+00:51:13,316 --> 00:51:14,500
+[Azcárraga] Gracias.
+
+1092
+00:51:14,734 --> 00:51:16,628
+¿Cómo? ¿Ustedes también ya se van?
+
+1093
+00:51:16,862 --> 00:51:18,755
+- Sí, Paula. Gracias.
+- Ay, qué gusto.
+
+1094
+00:51:18,989 --> 00:51:20,173
+[Martín] Una delicia todo.
+
+1095
+00:51:20,407 --> 00:51:22,926
+Tú no te puedes ir
+sin darme tu teléfono, amiga.
+
+1096
+00:51:23,160 --> 00:51:27,289
+<i>[Martín] Con todo y sus tropezones,
+la verdad es que todo iba de poca madre.</i>
+
+1097
+00:51:27,873 --> 00:51:30,642
+<i>Hasta que nueve meses antes del mundial,</i>
+
+1098
+00:51:30,876 --> 00:51:31,768
+<i>esto sucedió.</i>
+
+1099
+00:51:32,002 --> 00:51:32,852
+[retumbo]
+
+1100
+00:51:33,086 --> 00:51:33,937
+[música lúgubre]
+
+1101
+00:51:34,171 --> 00:51:38,024
+<i>[reportero] 19 de septiembre de 1985.</i>
+
+1102
+00:51:38,258 --> 00:51:39,540
+<i>La magnitud del sismo</i>
+
+1103
+00:51:39,774 --> 00:51:42,278
+<i>es de 8.1 grados en
+la escala de Richter.</i>
+
+1104
+00:51:42,512 --> 00:51:45,406
+<i>Ocurrió a las 7:19 de esta mañana.</i>
+
+1105
+00:51:45,640 --> 00:51:47,158
+<i>El epicentro se localiza</i>
+
+1106
+00:51:47,392 --> 00:51:51,329
+<i>en las coordenadas
+16.5 grados de latitud norte</i>
+
+1107
+00:51:51,563 --> 00:51:54,207
+<i>y 10.3 grados de longitud oeste.</i>
+
+1108
+00:51:54,441 --> 00:51:57,293
+<i>[Havelange] El dolor de México
+es el dolor de FIFA, Martín.</i>
+
+1109
+00:51:57,527 --> 00:52:00,630
+<i>Queremos que sepan
+que siempre estaremos con ustedes.</i>
+
+1110
+00:52:00,864 --> 00:52:02,548
+Muchas gracias, João.
+
+1111
+00:52:02,782 --> 00:52:05,426
+Tus palabras nos vienen
+muy bien. Gracias.
+
+1112
+00:52:05,660 --> 00:52:07,136
+<i>Y por el cariño que les tenemos,</i>
+
+1113
+00:52:07,370 --> 00:52:10,431
+<i>queremos que se enfoquen
+en lo que más importa en estos momentos.</i>
+
+1114
+00:52:10,665 --> 00:52:12,350
+En eso estamos, João.
+
+1115
+00:52:12,584 --> 00:52:14,365
+<i>Por eso queremos que todos sus recursos</i>
+
+1116
+00:52:14,599 --> 00:52:16,562
+<i>y toda su energía
+la dediquen a su gente...</i>
+
+1117
+00:52:16,796 --> 00:52:20,008
+Joao, no nos estás quitando
+el mundial, ¿verdad?
+
+1118
+00:52:21,593 --> 00:52:25,013
+Lo peor que nos puede pasar ahorita
+es que nos quiten el mundial.
+
+1119
+00:52:26,181 --> 00:52:28,491
+Amor, ahorita todo el mundo
+está aterrado.
+
+1120
+00:52:28,725 --> 00:52:30,326
+[reportero habla en TV]
+
+1121
+00:52:30,560 --> 00:52:32,453
+Deja que las cosas se acomoden y ya,
+
+1122
+00:52:32,687 --> 00:52:34,706
+después vas a poder
+retomarlo con más calma.
+
+1123
+00:52:34,940 --> 00:52:37,583
+Este país necesita
+una buena razón para levantarse.
+
+1124
+00:52:37,817 --> 00:52:39,945
+¡Y aquí está! Aquí está.
+
+1125
+00:52:41,196 --> 00:52:42,171
+[titubea]
+
+1126
+00:52:42,405 --> 00:52:45,383
+Se la tengo que plantear bien a Emilio.
+Me va a dar cinco minu...
+
+1127
+00:52:45,617 --> 00:52:47,218
+<i>[reportero en TV]
+... continúan atrapados.</i>
+
+1128
+00:52:47,452 --> 00:52:48,761
+<i>En avenida Juárez,</i>
+
+1129
+00:52:48,995 --> 00:52:51,764
+<i>numerosos escombros
+también se pueden apreciar.</i>
+
+1130
+00:52:51,998 --> 00:52:55,601
+<i>En la calle de Jalisco,
+se cayó un edificio que también...</i>
+
+1131
+00:52:55,835 --> 00:52:57,020
+Perdón, mi amor.
+
+1132
+00:52:57,254 --> 00:52:59,256
+[reportero continúa por TV]
+
+1133
+00:53:02,217 --> 00:53:03,468
+Se me van las cabras.
+
+1134
+00:53:07,222 --> 00:53:08,056
+Ven.
+
+1135
+00:53:11,893 --> 00:53:15,955
+<i>[reportero] Hay mucha gente atrapada
+que no ha podido ser rescatada</i>
+
+1136
+00:53:16,189 --> 00:53:18,082
+<i>en los techos y en las azoteas.</i>
+
+1137
+00:53:18,316 --> 00:53:21,736
+<i>Ese es el panorama,
+insisto, en el Distrito Federal...</i>
+
+1138
+00:53:23,613 --> 00:53:28,785
+Nomás le voy a marcar a Mayrita
+para que me saque una junta con Emilio.
+
+1139
+00:53:30,287 --> 00:53:31,288
+Es rápido, ¿eh?
+
+1140
+00:53:37,544 --> 00:53:38,753
+Pásame a Mayrita.
+
+1141
+00:53:39,337 --> 00:53:41,840
+El doctor De la Torre, su jefe.
+Pásamela.
+
+1142
+00:53:42,674 --> 00:53:44,718
+¿Cómo que no fue a trabajar?
+
+1143
+00:53:45,635 --> 00:53:47,195
+Todos tenemos emergencias, ¿eh?
+
+1144
+00:53:47,429 --> 00:53:50,515
+Es un terremoto, pero tampoco
+puedes dejar colgado el trabajo.
+
+1145
+00:53:51,558 --> 00:53:55,228
+Pues búscame a alguien que me comunique
+con el señor Azcárraga, por favor.
+
+1146
+00:53:56,771 --> 00:53:57,914
+¡Pues búscalo!
+
+1147
+00:53:58,148 --> 00:53:59,536
+Todavía no es oficial, pero ya
+
+1148
+00:53:59,770 --> 00:54:01,667
+están considerando
+llevárselo a Alemania.
+
+1149
+00:54:01,901 --> 00:54:05,630
+Además, los italianos y los franceses
+ya también levantaron la mano.
+
+1150
+00:54:05,864 --> 00:54:08,091
+Tenemos que acelerar
+la entrega de los peritajes
+
+1151
+00:54:08,325 --> 00:54:11,052
+para demostrar que no hubo
+daños estructurales en los estadios.
+
+1152
+00:54:11,286 --> 00:54:13,721
+Y habrá que mantener
+la inversión de reparación baja
+
+1153
+00:54:13,955 --> 00:54:14,806
+para que no se note.
+
+1154
+00:54:15,040 --> 00:54:18,209
+¡Puta madre! ¿En serio?
+¿Estás hablando de estadios?
+
+1155
+00:54:18,877 --> 00:54:21,187
+Mientras tú te tomas tu cafecito,
+
+1156
+00:54:21,421 --> 00:54:24,190
+no sé cuánta gente está
+bajo los escombros de Chapultepec.
+
+1157
+00:54:24,424 --> 00:54:25,633
+¡De mi gente!
+
+1158
+00:54:30,638 --> 00:54:31,639
+[Azcárraga resopla]
+
+1159
+00:54:39,272 --> 00:54:41,374
+Yo sé que esto
+es una tragedia, don Emilio.
+
+1160
+00:54:41,608 --> 00:54:43,042
+No me lo tiene ni que decir.
+
+1161
+00:54:43,276 --> 00:54:45,653
+Y que a la empresa y a usted
+les pegó durísimo.
+
+1162
+00:54:48,365 --> 00:54:51,843
+Sonará insensible, pero alguien
+tiene que estar pensando en mañana.
+
+1163
+00:54:52,077 --> 00:54:55,012
+El día de mañana es importante.
+Este pinche país está de luto.
+
+1164
+00:54:55,246 --> 00:54:56,848
+Va a necesitar de qué agarrarse.
+
+1165
+00:54:57,082 --> 00:55:00,059
+Yo sé que es una tontería
+el pinche futbol, ¿verdad?
+
+1166
+00:55:00,293 --> 00:55:03,380
+Veintidós pendejos
+ahí persiguiendo una pelotita.
+
+1167
+00:55:03,963 --> 00:55:07,817
+Pero, pocas cosas...
+entregan esa pinche alegría.
+
+1168
+00:55:08,051 --> 00:55:13,114
+Ese momentito de esperanza en el que
+el que está abajo cree que va a ganar.
+
+1169
+00:55:13,348 --> 00:55:16,226
+Puta madre, don Emilio. ¡Eso es oro!
+
+1170
+00:55:18,019 --> 00:55:21,231
+¿Qué le digo? Si usted se dedica a eso
+y lo hace mejor que nadie.
+
+1171
+00:55:27,529 --> 00:55:28,738
+¿Cuál es tu idea?
+
+1172
+00:55:29,697 --> 00:55:32,550
+Si don Guillermo nos puede traer
+a su compadre Havelange,
+
+1173
+00:55:32,784 --> 00:55:34,969
+yo me encargo
+de que no nos quite el mundial.
+
+1174
+00:55:35,203 --> 00:55:36,262
+Confíe en mí, por favor.
+
+1175
+00:55:36,496 --> 00:55:38,206
+¿Y sí podemos confiar en ti?
+
+1176
+00:55:40,959 --> 00:55:43,811
+Pues claro.
+Claro que pueden confiar en mí.
+
+1177
+00:55:44,045 --> 00:55:47,340
+Si viene la FIFA,
+no puedes perder la concentración.
+
+1178
+00:55:48,383 --> 00:55:51,110
+¿Por qué iba yo
+a perder la concentración?
+
+1179
+00:55:51,344 --> 00:55:54,180
+Porque hay asuntos
+que se arreglan sin señoras.
+
+1180
+00:55:55,306 --> 00:55:58,117
+[Azcárraga] Sabes cuánto nos costó
+el chistecito de tu novia
+
+1181
+00:55:58,351 --> 00:55:59,660
+con el secretario Valenzuela.
+
+1182
+00:55:59,894 --> 00:56:02,230
+Sí, les debo una disculpa
+a los dos, ¿eh?
+
+1183
+00:56:03,481 --> 00:56:07,251
+Qué pinche vergüenza.
+Además, en su casa, don Emilio.
+
+1184
+00:56:07,485 --> 00:56:08,486
+No.
+
+1185
+00:56:09,404 --> 00:56:12,632
+Salimos de ahí,
+y se acabó esa pinche relación.
+
+1186
+00:56:12,866 --> 00:56:14,926
+Ya traíamos problemas de antes, pero...
+
+1187
+00:56:15,160 --> 00:56:17,036
+No sé qué me pasó.
+
+1188
+00:56:17,829 --> 00:56:20,373
+Bueno, sí sé. Las pinches faldas.
+
+1189
+00:56:21,583 --> 00:56:22,667
+Las faldas.
+
+1190
+00:56:23,251 --> 00:56:25,795
+Pero, ya se acabó. Yo estoy concentrado.
+
+1191
+00:56:27,964 --> 00:56:30,149
+Memo, ¿tú puedes contactar a Havelange?
+
+1192
+00:56:30,383 --> 00:56:32,151
+Sí, no te preocupes. Yo me encargo.
+
+1193
+00:56:32,385 --> 00:56:34,220
+Pues no la cagues, Martín.
+
+1194
+00:56:35,430 --> 00:56:37,561
+<i>[Martín] Al hombre
+más poderoso de México</i>
+
+1195
+00:56:37,795 --> 00:56:39,659
+<i>hay que decirle lo que quiere oír.</i>
+
+1196
+00:56:39,893 --> 00:56:43,162
+<i>Además, ahorita había que enfocarse
+en Hermann Neuberger,</i>
+
+1197
+00:56:43,396 --> 00:56:46,774
+<i>el gendarme que mandó la FIFA
+para ver si nos quitaban el mundial.</i>
+
+1198
+00:56:48,067 --> 00:56:49,877
+[en inglés] Bienvenido a FEMEXFUT.
+
+1199
+00:56:50,111 --> 00:56:53,615
+- [en español] ¿Cómo le fue de vuelo?
+- [con acento extranjero] Largo.
+
+1200
+00:56:55,200 --> 00:56:57,385
+Yo creo que nos tomamos
+un cafecito, ¿no?
+
+1201
+00:56:57,619 --> 00:56:59,136
+<i>¿Quiere un cafecito? Coffee.</i>
+
+1202
+00:56:59,370 --> 00:57:02,390
+Esto es artesanía mexicana, ¿eh?
+Talavera.
+
+1203
+00:57:02,624 --> 00:57:05,935
+<i>[Neuberger] La Comisión de la FIFA
+lo evaluó con mucho cuidado.</i>
+
+1204
+00:57:06,169 --> 00:57:09,380
+Lamentamos la situación de su país.
+
+1205
+00:57:10,340 --> 00:57:13,484
+Pero, el mundial
+no se puede quedar aquí, señores.
+
+1206
+00:57:13,718 --> 00:57:17,113
+<i>[Martín] Resulta que dos días antes
+hubo una reunión en Suiza.</i>
+
+1207
+00:57:17,347 --> 00:57:19,162
+[Jackie en inglés] Es una tragedia.
+
+1208
+00:57:19,396 --> 00:57:21,575
+El torneo debe jugarse
+en un lugar seguro.
+
+1209
+00:57:21,809 --> 00:57:23,703
+Los Estados Unidos tienen los recursos.
+
+1210
+00:57:23,937 --> 00:57:26,231
+En otro país, la copa estaría en riesgo.
+
+1211
+00:57:26,898 --> 00:57:28,165
+<i>[Martín] ¿Y saben qué?</i>
+
+1212
+00:57:28,399 --> 00:57:30,960
+<i>Yo hubiera hecho lo mismo
+que la pinche gringa.</i>
+
+1213
+00:57:31,194 --> 00:57:34,948
+Ya que viniste, nos gustaría
+enseñarte un poco de la ciudad.
+
+1214
+00:57:35,907 --> 00:57:36,824
+¿Vamos?
+
+1215
+00:57:37,909 --> 00:57:39,677
+Yo sé que en todo el mundo
+
+1216
+00:57:39,911 --> 00:57:43,347
+en este momento se está hablando
+de que esta ciudad se vino abajo.
+
+1217
+00:57:43,581 --> 00:57:45,057
+Pero, hay algo
+
+1218
+00:57:45,291 --> 00:57:49,478
+que ni los periódicos ni los noticieros
+quieren que sepas, Hermann.
+
+1219
+00:57:49,712 --> 00:57:51,339
+Eso te lo queremos enseñar.
+
+1220
+00:57:53,341 --> 00:57:54,942
+Vas, vas. Mike, dale.
+
+1221
+00:57:55,176 --> 00:57:57,178
+[ajetreo]
+
+1222
+00:58:01,432 --> 00:58:02,934
+No está fácil, ¿verdad?
+
+1223
+00:58:03,601 --> 00:58:05,270
+[en inglés] No es fácil ver esto.
+
+1224
+00:58:07,105 --> 00:58:10,984
+[en español] Y... esa gente
+son ciudadanos, ¿eh?
+
+1225
+00:58:11,734 --> 00:58:15,004
+Son ciudadanos
+ayudando a otros ciudadanos.
+
+1226
+00:58:15,238 --> 00:58:17,965
+Te trajimos, Hermann,
+para que no te cuenten esto, ¿eh?
+
+1227
+00:58:18,199 --> 00:58:19,325
+Que lo veas tú.
+
+1228
+00:58:20,118 --> 00:58:22,053
+Ahora queremos invitarte al estadio.
+
+1229
+00:58:22,287 --> 00:58:24,872
+- [motor arranca]
+- Está aquí cerca. A 20 minutos.
+
+1230
+00:58:31,170 --> 00:58:32,438
+<i>[Martín] Estaba a 20 minutos</i>
+
+1231
+00:58:32,672 --> 00:58:36,359
+<i>porque le pedimos al presidente
+que nos cerraran toda la autopista.</i>
+
+1232
+00:58:36,593 --> 00:58:39,220
+<i>Y aprovechamos
+para taparle todos los baches.</i>
+
+1233
+00:58:42,682 --> 00:58:44,825
+[Martín] Muy bien. Vamos, por acá.
+
+1234
+00:58:45,059 --> 00:58:46,060
+Por favor.
+
+1235
+00:58:49,230 --> 00:58:51,248
+El estadio Neza 86.
+
+1236
+00:58:51,482 --> 00:58:53,959
+Intacto y remodelado
+para nuestro mundial. Véngase.
+
+1237
+00:58:54,193 --> 00:58:57,505
+<i>[Martín] La verdad es que solo le dimos
+una manita de gato al estadio,</i>
+
+1238
+00:58:57,739 --> 00:59:00,424
+<i>pero con 20.000 despensas
+y un chingo de diversión,</i>
+
+1239
+00:59:00,658 --> 00:59:02,635
+<i>llenamos de acarreados ese lugar.</i>
+
+1240
+00:59:02,869 --> 00:59:04,387
+[ovación]
+
+1241
+00:59:04,621 --> 00:59:05,596
+¿Cómo ves?
+
+1242
+00:59:05,830 --> 00:59:07,014
+A ver, licenciado.
+
+1243
+00:59:07,248 --> 00:59:09,250
+[público] ¡Hermann! ¡Hermann!
+
+1244
+00:59:10,209 --> 00:59:11,210
+[Martín] Hermann.
+
+1245
+00:59:12,962 --> 00:59:15,381
+Gracias por estar aquí, ¿eh? Gracias.
+
+1246
+00:59:16,633 --> 00:59:18,109
+¿No quieres hablar tú primero?
+
+1247
+00:59:18,343 --> 00:59:19,902
+- Habla.
+- [Cañedo] Por favor.
+
+1248
+00:59:20,136 --> 00:59:22,263
+[en inglés] Diles por qué
+no hay mundial en México.
+
+1249
+00:59:23,473 --> 00:59:24,974
+[en español] No, hombre.
+
+1250
+00:59:26,017 --> 00:59:27,118
+[en inglés] Es una broma.
+
+1251
+00:59:27,352 --> 00:59:28,452
+[en español] ¿Cómo crees?
+
+1252
+00:59:28,686 --> 00:59:30,855
+[en inglés] Hoy se celebra, no se habla.
+
+1253
+00:59:31,481 --> 00:59:33,733
+Relájate y disfruta. Disfruta.
+
+1254
+00:59:35,777 --> 00:59:37,779
+[acople de micrófono]
+
+1255
+00:59:39,113 --> 00:59:40,490
+[en español] Buenos días.
+
+1256
+00:59:41,282 --> 00:59:44,369
+Muchísimas gracias por acompañarnos.
+
+1257
+00:59:45,244 --> 00:59:49,390
+Quisiera empezar
+diciendo que, si hoy estoy aquí,
+
+1258
+00:59:49,624 --> 00:59:51,751
+es porque, como ustedes, tuve suerte.
+
+1259
+00:59:52,460 --> 00:59:54,921
+La suerte que mis vecinos no tuvieron.
+
+1260
+00:59:55,838 --> 00:59:58,899
+Y esas noches y esos días
+
+1261
+00:59:59,133 --> 01:00:04,321
+que, seguro como ustedes,
+pasé removiendo escombros,
+
+1262
+01:00:04,555 --> 01:00:06,490
+buscando cuerpos,
+
+1263
+01:00:06,724 --> 01:00:09,852
+yo pensé: "Tengo una responsabilidad".
+
+1264
+01:00:11,104 --> 01:00:13,622
+Este país merece la ilusión.
+
+1265
+01:00:13,856 --> 01:00:17,209
+¡La copa del mundo
+se tiene que quedar en México!
+
+1266
+01:00:17,443 --> 01:00:19,445
+[ovación]
+
+1267
+01:00:20,446 --> 01:00:22,715
+Así que, señor Neuberger,
+
+1268
+01:00:22,949 --> 01:00:26,886
+cómo puede usted ver, este estadio
+está en perfectas condiciones.
+
+1269
+01:00:27,120 --> 01:00:28,929
+Pero, ese no es el punto.
+
+1270
+01:00:29,163 --> 01:00:31,015
+El punto es esta gente.
+
+1271
+01:00:31,249 --> 01:00:35,561
+Estas personas que hoy
+se dan cita aquí de forma voluntaria
+
+1272
+01:00:35,795 --> 01:00:38,314
+para recordarnos que estamos listos
+
+1273
+01:00:38,548 --> 01:00:41,400
+para recibir al mundo entero
+y celebrar en grande.
+
+1274
+01:00:41,634 --> 01:00:43,486
+- ¿Sí o no?
+- [público] ¡Sí!
+
+1275
+01:00:43,720 --> 01:00:44,987
+Sí, señor Neuberger.
+
+1276
+01:00:45,221 --> 01:00:49,033
+El temblor nos golpeó,
+pero no nos tumbó.
+
+1277
+01:00:49,267 --> 01:00:52,077
+En este país, por eso es que merecemos
+
+1278
+01:00:52,311 --> 01:00:56,749
+recibir y celebrar
+¡la mejor copa del mundo de la historia!
+
+1279
+01:00:56,983 --> 01:00:59,001
+- [ovación]
+- ¡Bienvenido a México, Hermann!
+
+1280
+01:00:59,235 --> 01:01:01,629
+[suenan trompetas]
+
+1281
+01:01:01,863 --> 01:01:03,865
+[música mariachi]
+
+1282
+01:01:14,125 --> 01:01:15,059
+[en inglés] ¡Esto es México!
+
+1283
+01:01:15,293 --> 01:01:16,419
+[en español] Un poquito.
+
+1284
+01:01:22,091 --> 01:01:24,235
+[música mariachi continúa]
+
+1285
+01:01:24,469 --> 01:01:25,470
+Ya, ya.
+
+1286
+01:01:40,735 --> 01:01:42,195
+¡Gol, cabrón! ¡Gol!
+
+1287
+01:01:47,784 --> 01:01:49,218
+¡Que viva México!
+
+1288
+01:01:49,452 --> 01:01:51,829
+Mira, Hermann, un detallito, ¿eh?
+
+1289
+01:01:52,330 --> 01:01:53,889
+Para cuando tomes tu decisión.
+
+1290
+01:01:54,123 --> 01:01:55,349
+[en alemán] Muchas gracias.
+
+1291
+01:01:55,583 --> 01:01:57,893
+- Muchas gracias.
+- [Cañedo] Muchas gracias.
+
+1292
+01:01:58,127 --> 01:01:59,603
+[Martín en español] Este cabrón.
+
+1293
+01:01:59,837 --> 01:02:02,799
+Ya ves cómo nomás era cosa
+de que te concentraras, cabrón.
+
+1294
+01:02:03,883 --> 01:02:05,259
+Pues sí, ¿verdad?
+
+1295
+01:02:06,010 --> 01:02:09,446
+El pedo no son las mujeres, Martín.
+
+1296
+01:02:09,680 --> 01:02:10,406
+Mírame a mí.
+
+1297
+01:02:10,640 --> 01:02:13,309
+Si algo me fascina,
+son las pinches viejas.
+
+1298
+01:02:13,810 --> 01:02:17,104
+Pero, no por eso voy a permitir
+que se me suban a las barbas.
+
+1299
+01:02:17,688 --> 01:02:20,066
+Y no es tan difícil como tú crees.
+
+1300
+01:02:20,650 --> 01:02:23,836
+Mira, llegado cierto punto en la vida,
+
+1301
+01:02:24,070 --> 01:02:26,672
+el truco es nomás organizarte, ¿eh?
+
+1302
+01:02:26,906 --> 01:02:28,241
+Ya, con eso.
+
+1303
+01:02:28,825 --> 01:02:30,509
+Ahora, si tú andas muy apendejado...
+
+1304
+01:02:30,743 --> 01:02:31,719
+[Martín ríe]
+
+1305
+01:02:31,953 --> 01:02:34,638
+te podemos echar una mano, ¿eh?
+
+1306
+01:02:34,872 --> 01:02:37,196
+Ahora sí no entendí ni madres,
+don Emilio.
+
+1307
+01:02:37,430 --> 01:02:37,933
+¿Cómo?
+
+1308
+01:02:38,167 --> 01:02:40,894
+Mira, de aquí al Mundial,
+
+1309
+01:02:41,128 --> 01:02:45,007
+vas a tener mucha visibilidad,
+mucho evento, mucha cámara encima.
+
+1310
+01:02:45,675 --> 01:02:46,358
+¿Mmm?
+
+1311
+01:02:46,592 --> 01:02:49,136
+Mira nomás cómo te emocionas, cabrón.
+
+1312
+01:02:50,137 --> 01:02:53,657
+Vas a necesitar a alguien
+que te acompañe del brazo, ¿sí?
+
+1313
+01:02:53,891 --> 01:02:59,063
+Alguien de alto perfil.
+Un... una Lucía, por ejemplo.
+
+1314
+01:03:00,106 --> 01:03:02,066
+- ¿La Colorina?
+- [Azcárraga ríe]
+
+1315
+01:03:05,486 --> 01:03:06,337
+No, ni madres.
+
+1316
+01:03:06,571 --> 01:03:07,755
+- ¿Eh?
+- No, no, no.
+
+1317
+01:03:07,989 --> 01:03:08,492
+¿No?
+
+1318
+01:03:08,726 --> 01:03:10,299
+Es que yo no soy tan
+chingón como usted.
+
+1319
+01:03:10,533 --> 01:03:13,093
+No puedo hacer dos cosas a la vez.
+Ahí sí me distraigo.
+
+1320
+01:03:13,327 --> 01:03:14,928
+Tú te lo pierdes.
+
+1321
+01:03:15,162 --> 01:03:19,000
+Nada más tengamos la inauguración,
+ahí sí se la acepto, ¿eh?
+
+1322
+01:03:20,126 --> 01:03:21,752
+¿Sigues en contacto con tu ex?
+
+1323
+01:03:25,006 --> 01:03:25,856
+- No.
+- ¿No?
+
+1324
+01:03:26,090 --> 01:03:27,274
+No. ¿Por qué?
+
+1325
+01:03:27,508 --> 01:03:30,402
+No, Paula se encaprichó
+con su casa de Acapulco,
+
+1326
+01:03:30,636 --> 01:03:33,530
+la que tenía con el pinche delincuente
+de Paco Quintanilla.
+
+1327
+01:03:33,764 --> 01:03:35,641
+No, ya, ni me diga.
+
+1328
+01:03:36,225 --> 01:03:38,577
+Yo corté de tajo. A la chingada.
+
+1329
+01:03:38,811 --> 01:03:41,647
+Bueno, pues mejor así,
+porque esa vieja no te sirve, ¿eh?
+
+1330
+01:03:42,648 --> 01:03:43,649
+Salud, cabrón.
+
+1331
+01:03:44,358 --> 01:03:45,568
+Buen trabajo, ¿eh?
+
+1332
+01:03:46,527 --> 01:03:47,612
+Buen trabajo.
+
+1333
+01:03:51,949 --> 01:03:53,159
+Mi amor.
+
+1334
+01:03:53,993 --> 01:03:59,014
+¿Estás lista para ir a la inauguración
+del Mundial México 86
+
+1335
+01:03:59,248 --> 01:04:01,934
+en el palco presidencial?
+
+1336
+01:04:02,168 --> 01:04:03,544
+Lo convenciste.
+
+1337
+01:04:04,587 --> 01:04:05,771
+[Martín] Mmm.
+
+1338
+01:04:06,005 --> 01:04:07,064
+Lo hubieras visto.
+
+1339
+01:04:07,298 --> 01:04:10,051
+El pendejo ya se quería nacionalizar.
+
+1340
+01:04:11,510 --> 01:04:12,820
+Estuvo brutal.
+
+1341
+01:04:13,054 --> 01:04:14,972
+¿Y esta vez por qué no fui yo?
+
+1342
+01:04:15,473 --> 01:04:19,159
+Pues puros... puros hombres, mi amor.
+Es como cuando escogen al papa.
+
+1343
+01:04:19,393 --> 01:04:21,370
+Esas cosas... Muy aburrido.
+
+1344
+01:04:21,604 --> 01:04:23,914
+Bueno, pero a la próxima sí voy, ¿no?
+
+1345
+01:04:24,148 --> 01:04:26,901
+¿O para ese entonces
+tú y yo ya vamos a haber terminado?
+
+1346
+01:04:27,652 --> 01:04:28,585
+¿Qué?
+
+1347
+01:04:28,819 --> 01:04:30,421
+En la mañana me habló Paula Cussi
+
+1348
+01:04:30,655 --> 01:04:34,575
+a decirme que sentía muchísimo
+que tú y yo ya no estuviéramos juntos.
+
+1349
+01:04:37,495 --> 01:04:40,039
+No. No mames. ¿En serio?
+
+1350
+01:04:41,540 --> 01:04:43,183
+Pinche loca.
+
+1351
+01:04:43,417 --> 01:04:45,477
+No le vas a creer a esa señora, ¿no?
+
+1352
+01:04:45,711 --> 01:04:47,354
+Eh, sí la viste en la cena.
+
+1353
+01:04:47,588 --> 01:04:48,881
+Es un desastre.
+
+1354
+01:04:49,757 --> 01:04:51,300
+Pero, está raro, ¿no?
+
+1355
+01:04:52,093 --> 01:04:52,943
+¿Qué?
+
+1356
+01:04:53,177 --> 01:04:56,613
+Pues que Azcárraga le haya inventado
+una mentira sobre nosotros.
+
+1357
+01:04:56,847 --> 01:04:57,656
+¿Como para qué?
+
+1358
+01:04:57,890 --> 01:05:00,518
+[Martín ríe] No sé. No los conozco.
+
+1359
+01:05:01,268 --> 01:05:03,620
+Ese señor se ve
+que es medio mentiroso, ¿eh?
+
+1360
+01:05:03,854 --> 01:05:05,247
+[respira agitado]
+
+1361
+01:05:05,481 --> 01:05:06,482
+Martín.
+
+1362
+01:05:08,109 --> 01:05:09,710
+Dime la verdad.
+
+1363
+01:05:09,944 --> 01:05:12,822
+[ríe nervioso]
+Te estoy diciendo la verdad.
+
+1364
+01:05:16,909 --> 01:05:19,161
+O sea,
+¿nada de lo que estoy diciendo pasó?
+
+1365
+01:05:19,745 --> 01:05:22,248
+No tengo ni puta idea
+de lo que estás hablando.
+
+1366
+01:05:22,832 --> 01:05:24,600
+- Martín.
+- ¿Qué?
+
+1367
+01:05:24,834 --> 01:05:25,793
+A ver...
+
+1368
+01:05:26,335 --> 01:05:28,687
+Ya no es Azcárraga.
+Ya no es Paula Cussi.
+
+1369
+01:05:28,921 --> 01:05:31,007
+Es a mí a la que le estás mintiendo.
+
+1370
+01:05:32,008 --> 01:05:34,218
+¿Qué quieres que te diga, eh?
+
+1371
+01:05:35,094 --> 01:05:38,723
+Puta, me...
+me caga que no me creas, Susana.
+
+1372
+01:05:39,473 --> 01:05:41,308
+Me lastima que no me creas.
+
+1373
+01:05:41,892 --> 01:05:42,951
+Puta madre.
+
+1374
+01:05:43,185 --> 01:05:44,478
+¿En serio?
+
+1375
+01:05:45,062 --> 01:05:47,064
+¿Tú qué más quieres que yo haga, eh?
+
+1376
+01:05:48,274 --> 01:05:49,692
+¿Qué más tengo que hacer?
+
+1377
+01:05:50,735 --> 01:05:54,129
+Yo no sé qué carajos te tocó vivir
+con el Paco, el pendejo ese,
+
+1378
+01:05:54,363 --> 01:05:56,465
+pero yo no soy ese cabrón.
+
+1379
+01:05:56,699 --> 01:05:57,508
+Puta madre, Martín.
+
+1380
+01:05:57,742 --> 01:05:59,185
+Es que es impresionante
+
+1381
+01:05:59,419 --> 01:06:02,054
+cómo tú no sabes vivir
+sin decir mentiras.
+
+1382
+01:06:02,288 --> 01:06:03,388
+Y tú sin juzgar, ¿no?
+
+1383
+01:06:03,622 --> 01:06:05,224
+Muy honesta.
+
+1384
+01:06:05,458 --> 01:06:07,184
+Vamos a hablar de confianza.
+
+1385
+01:06:07,418 --> 01:06:09,962
+Ese es el tema. La confianza.
+
+1386
+01:06:11,172 --> 01:06:13,145
+Esposa de un delincuente
+hecho y derecho.
+
+1387
+01:06:13,379 --> 01:06:14,858
+Cuatro años estuviste con él.
+
+1388
+01:06:15,092 --> 01:06:18,345
+¿Cuándo me iba a enterar, mi amor, mmm?
+
+1389
+01:06:22,058 --> 01:06:23,225
+Vete, Martín.
+
+1390
+01:06:25,352 --> 01:06:27,246
+Pues sí. No, puta madre.
+
+1391
+01:06:27,480 --> 01:06:29,289
+¡Claro que me voy! ¡Claro!
+
+1392
+01:06:29,523 --> 01:06:32,318
+Hij... Qué pendejo. Qué bárbaro.
+
+1393
+01:06:33,819 --> 01:06:35,546
+Claro que me voy.
+
+1394
+01:06:35,780 --> 01:06:38,549
+Digo, para que no estés incómoda,
+me voy, no sé, a un ho...
+
+1395
+01:06:38,783 --> 01:06:41,385
+¡Tus putas llaves! ¡Aquí están!
+
+1396
+01:06:41,619 --> 01:06:42,761
+[balada desoladora]
+
+1397
+01:06:42,995 --> 01:06:43,971
+<i># Queda... #</i>
+
+1398
+01:06:44,205 --> 01:06:45,305
+[portazo]
+
+1399
+01:06:45,539 --> 01:06:47,958
+<i>#... qué poco queda #</i>
+
+1400
+01:06:48,793 --> 01:06:52,604
+<i># De nuestro amor apenas queda... #</i>
+
+1401
+01:06:52,838 --> 01:06:56,383
+<i>[Martín] Ya sé, soy un pendejo.</i>
+
+1402
+01:06:57,384 --> 01:07:00,221
+<i>Susana era lo mejor
+que me había pasado, y yo...</i>
+
+1403
+01:07:01,013 --> 01:07:03,407
+<i>yo me encargué de cagarme en todo.</i>
+
+1404
+01:07:03,641 --> 01:07:06,243
+<i>#... solo el silencio #</i>
+
+1405
+01:07:06,477 --> 01:07:11,790
+<i># que hace estallar
+la noche fría y larga #</i>
+
+1406
+01:07:12,024 --> 01:07:15,377
+<i># la noche que no acaba #</i>
+
+1407
+01:07:15,611 --> 01:07:19,740
+<i># Solo eso queda #</i>
+
+1408
+01:07:21,200 --> 01:07:26,388
+<i># Solo quedan las ganas de llorar #</i>
+
+1409
+01:07:26,622 --> 01:07:31,627
+<i># al ver que nuestro amor se aleja #</i>
+
+1410
+01:07:32,586 --> 01:07:35,355
+<i># Frente a frente, bajamos... #</i>
+
+1411
+01:07:35,589 --> 01:07:40,736
+<i>[Martín] Y así me estuve
+hasta el 31 de mayo de 1986.</i>
+
+1412
+01:07:40,970 --> 01:07:43,822
+<i>Más de 100.000 personas
+llenaron el Estadio Azteca.</i>
+
+1413
+01:07:44,056 --> 01:07:46,575
+[música trepidante]
+
+1414
+01:07:46,809 --> 01:07:47,951
+<i>¿Quién iba a decir?</i>
+
+1415
+01:07:48,185 --> 01:07:51,246
+<i>Todos esos años de trabajo, de esfuerzo.</i>
+
+1416
+01:07:51,480 --> 01:07:55,000
+<i>El Mundial arrancó muy bien,
+y a mí me estaba llevando la chingada.</i>
+
+1417
+01:07:55,234 --> 01:07:57,711
+<i>[José Ramón] Y arranca
+el primer partido de México,</i>
+
+1418
+01:07:57,945 --> 01:07:59,880
+<i>contra Bélgica.</i>
+
+1419
+01:08:00,114 --> 01:08:02,424
+<i>[locutor 1] Viene el balón
+hacia el centro... ¡Gol!</i>
+
+1420
+01:08:02,658 --> 01:08:06,136
+<i>Quirarte. Fernando Quirarte
+está anotando el primer gol.</i>
+
+1421
+01:08:06,370 --> 01:08:08,006
+<i>[locutor 2] Cobra el tiro de esquina.</i>
+
+1422
+01:08:08,240 --> 01:08:10,098
+<i>Saca la pelota al centro, Aguirre...
+¡Gol!</i>
+
+1423
+01:08:10,332 --> 01:08:12,809
+<i>[locutor 3] ¡Gol de Hugo Sánchez!</i>
+
+1424
+01:08:13,043 --> 01:08:13,894
+<i>¡Golazo!</i>
+
+1425
+01:08:14,128 --> 01:08:15,646
+<i>[José Ramón] México contra Paraguay.</i>
+
+1426
+01:08:15,880 --> 01:08:18,690
+<i>- [pitazo]
+- [José Ramón] ¡Penalti para México!</i>
+
+1427
+01:08:18,924 --> 01:08:22,110
+<i>[locutor 3] Con la responsabilidad
+de la pena máxima, Hugo Sánchez.</i>
+
+1428
+01:08:22,344 --> 01:08:24,196
+<i>¡Poste! ¡Lo falló!</i>
+
+1429
+01:08:24,430 --> 01:08:27,808
+<i>[Martín] Mucho Real Madrid,
+pero el Azteca impone.</i>
+
+1430
+01:08:28,809 --> 01:08:31,870
+<i>Igual estábamos a nada
+de pasar a la siguiente ronda,</i>
+
+1431
+01:08:32,104 --> 01:08:34,148
+<i>y todo el mundo estaba feliz.</i>
+
+1432
+01:08:34,940 --> 01:08:36,483
+<i>Todo el mundo menos yo.</i>
+
+1433
+01:08:40,321 --> 01:08:41,822
+Vengo a verla a ella. Gracias.
+
+1434
+01:08:43,616 --> 01:08:46,802
+Sí, muy bien, licenciado.
+A las 5:00 le tengo la cotización lista.
+
+1435
+01:08:47,036 --> 01:08:48,245
+Claro que sí. Gracias.
+
+1436
+01:08:48,913 --> 01:08:49,955
+[cuelga teléfono]
+
+1437
+01:08:50,456 --> 01:08:51,498
+Hola.
+
+1438
+01:08:52,374 --> 01:08:53,292
+Hola.
+
+1439
+01:08:55,002 --> 01:08:57,354
+¿Puedo? Un minuto, ¿eh?
+Vengo rapidísimo.
+
+1440
+01:08:57,588 --> 01:09:01,467
+Es que tengo una información
+que creo que te puede ser muy útil.
+
+1441
+01:09:03,677 --> 01:09:06,488
+El partido de cuartos de final de México
+
+1442
+01:09:06,722 --> 01:09:08,349
+se va a jugar en Monterrey.
+
+1443
+01:09:08,933 --> 01:09:11,435
+Digo, si seguimos cómo vamos,
+que yo creo que sí.
+
+1444
+01:09:12,228 --> 01:09:13,896
+O sea que de un día para otro,
+
+1445
+01:09:15,064 --> 01:09:17,733
+un chingo de gente
+va a querer ir a Monterrey.
+
+1446
+01:09:19,151 --> 01:09:22,196
+Digo, por los aviones, los VTP.
+
+1447
+01:09:22,780 --> 01:09:25,449
+Cuarenta y dos mil personas
+caben en el estadio.
+
+1448
+01:09:27,201 --> 01:09:28,369
+Un tip.
+
+1449
+01:09:29,203 --> 01:09:30,996
+Un pitazo de amigos, ¿no?
+
+1450
+01:09:31,580 --> 01:09:32,748
+Gracias.
+
+1451
+01:09:34,124 --> 01:09:37,419
+Gracias, Martín.
+Gracias por ese... ese dato.
+
+1452
+01:09:40,256 --> 01:09:41,465
+Bueno...
+
+1453
+01:09:42,591 --> 01:09:43,592
+Pues...
+
+1454
+01:09:44,093 --> 01:09:45,928
+- Perdón, es que tengo que...
+- Susana.
+
+1455
+01:09:47,263 --> 01:09:49,431
+Susana, necesitaba verte.
+
+1456
+01:09:53,560 --> 01:09:55,562
+Te extraño mucho.
+
+1457
+01:09:58,649 --> 01:10:00,901
+[susurra] Lo que teníamos
+estaba bien bonito.
+
+1458
+01:10:02,945 --> 01:10:06,240
+Y yo la cagué. Yo sé que yo la cagué.
+
+1459
+01:10:08,701 --> 01:10:10,343
+Se me fue de las manos.
+
+1460
+01:10:10,577 --> 01:10:12,846
+A mí me ganó el orgullo.
+
+1461
+01:10:13,080 --> 01:10:14,665
+Perdóname, Susana.
+
+1462
+01:10:15,249 --> 01:10:16,709
+Por favor, perdóname.
+
+1463
+01:10:17,710 --> 01:10:18,877
+[susurra] Gracias.
+
+1464
+01:10:21,046 --> 01:10:22,881
+Gracias por pedirme perdón.
+
+1465
+01:10:26,468 --> 01:10:28,570
+Sé que para ti eso no es nada fácil.
+
+1466
+01:10:28,804 --> 01:10:29,972
+No es fácil.
+
+1467
+01:10:31,515 --> 01:10:33,684
+No es fácil,
+pero ¿sabes por qué lo hago?
+
+1468
+01:10:35,144 --> 01:10:36,729
+Lo hago porque te amo.
+
+1469
+01:10:38,105 --> 01:10:39,481
+Por eso sigo.
+
+1470
+01:10:43,319 --> 01:10:44,320
+Gracias.
+
+1471
+01:10:45,571 --> 01:10:46,780
+Gracias por...
+
+1472
+01:10:47,823 --> 01:10:50,217
+por recibirme,
+por darme una oportunidad.
+
+1473
+01:10:50,451 --> 01:10:51,285
+Gracias.
+
+1474
+01:10:52,119 --> 01:10:54,455
+¿Quién dice que te estoy dando
+una oportunidad?
+
+1475
+01:10:58,083 --> 01:10:59,084
+No, pues...
+
+1476
+01:11:00,210 --> 01:11:01,128
+¿Cómo?
+
+1477
+01:11:03,922 --> 01:11:04,923
+[Martín carraspea]
+
+1478
+01:11:06,300 --> 01:11:07,926
+Martín, tú eres un mentiroso.
+
+1479
+01:11:09,094 --> 01:11:10,403
+Hablemos las cosas como son.
+
+1480
+01:11:10,637 --> 01:11:13,740
+Yo así te conocí,
+mintiéndole a tu esposa, y todo bien.
+
+1481
+01:11:13,974 --> 01:11:17,035
+Yo no soy blanca paloma
+ni pido que lo seas.
+
+1482
+01:11:17,269 --> 01:11:18,687
+Todos tenemos lo nuestro.
+
+1483
+01:11:20,064 --> 01:11:21,648
+Pero, en una pareja,
+
+1484
+01:11:22,358 --> 01:11:26,487
+hay reglas de juego
+que tú todavía tienes que aprender.
+
+1485
+01:11:27,071 --> 01:11:27,921
+Te felicito.
+
+1486
+01:11:28,155 --> 01:11:31,367
+El paso que diste hoy viniendo acá
+es un gran paso.
+
+1487
+01:11:32,576 --> 01:11:35,371
+Pero, todavía te queda
+mucho camino por recorrer.
+
+1488
+01:11:37,247 --> 01:11:39,500
+Y muchas gracias por el dato ese de...
+
+1489
+01:11:40,334 --> 01:11:41,543
+de Monterrey.
+
+1490
+01:11:43,670 --> 01:11:44,671
+Sí.
+
+1491
+01:11:45,798 --> 01:11:47,633
+Sí, siento que te va a ser muy útil.
+
+1492
+01:11:48,675 --> 01:11:50,652
+- Me dio mucho gusto verte.
+- A mí también.
+
+1493
+01:11:50,886 --> 01:11:54,223
+Oye, gracias por hacerme un huequito.
+
+1494
+01:11:54,807 --> 01:11:56,350
+Ya me voy. Con permiso.
+
+1495
+01:11:58,894 --> 01:12:00,620
+- Gracias, ¿eh?
+- De qué. Buen día.
+
+1496
+01:12:00,854 --> 01:12:02,481
+- Hasta luego.
+- Hasta luego.
+
+1497
+01:12:06,318 --> 01:12:09,196
+[Martín] Me estás pidiendo
+que México pierda con Irak.
+
+1498
+01:12:10,447 --> 01:12:12,090
+[Cañedo] No te estoy pidiendo.
+
+1499
+01:12:12,324 --> 01:12:15,994
+México va a perder con Irak
+y va a pasar en segundo lugar.
+
+1500
+01:12:17,454 --> 01:12:20,457
+Me parece una grandísima pendejada.
+
+1501
+01:12:21,542 --> 01:12:24,670
+A ver, si México pasa en primer lugar,
+jugaría en Monterrey.
+
+1502
+01:12:25,379 --> 01:12:27,589
+El Estadio Azteca
+es de Emilio Azcárraga.
+
+1503
+01:12:28,173 --> 01:12:31,009
+La selección mexicana
+solo juega en su estadio.
+
+1504
+01:12:31,510 --> 01:12:33,429
+¿Qué chingada parte no te quedó clara?
+
+1505
+01:12:34,638 --> 01:12:37,307
+[Martín] No quieren
+que la selección salga del Azteca.
+
+1506
+01:12:39,101 --> 01:12:40,769
+[Bora] ¿Y tú qué quieres, Martín?
+
+1507
+01:12:42,688 --> 01:12:44,497
+Yo quiero que les metas cinco.
+
+1508
+01:12:44,731 --> 01:12:46,625
+[música de intriga]
+
+1509
+01:12:46,859 --> 01:12:49,236
+Nuestra selección
+no va a perder este Mundial.
+
+1510
+01:12:52,823 --> 01:12:53,657
+Bien.
+
+1511
+01:12:55,033 --> 01:12:56,368
+Te respeto, Martín.
+
+1512
+01:12:58,537 --> 01:13:00,263
+Yo también te respeto un chingo, Bora.
+
+1513
+01:13:00,497 --> 01:13:01,331
+¿Cómo?
+
+1514
+01:13:05,377 --> 01:13:07,229
+Te habían ofrecido una casa.
+
+1515
+01:13:07,463 --> 01:13:08,672
+¿Una casa?
+
+1516
+01:13:10,424 --> 01:13:11,425
+No...
+
+1517
+01:13:12,593 --> 01:13:14,277
+No, no es cierto.
+
+1518
+01:13:14,511 --> 01:13:15,278
+No mames, güey.
+
+1519
+01:13:15,512 --> 01:13:17,181
+No te ofrecieron ni madres.
+
+1520
+01:13:18,265 --> 01:13:21,201
+Cabrón, si ganas el mundial,
+yo me caso contigo, cabrón.
+
+1521
+01:13:21,435 --> 01:13:23,286
+Te ofrezco casa, te pongo camioneta...
+
+1522
+01:13:23,520 --> 01:13:26,164
+<i>[Martín] No les metimos cinco,
+pero les metimos uno.</i>
+
+1523
+01:13:26,398 --> 01:13:29,209
+<i>Y con eso pasamos invictos
+como primer lugar de grupo.</i>
+
+1524
+01:13:29,443 --> 01:13:30,794
+<i>[José Ramón] Después de Irak,</i>
+
+1525
+01:13:31,028 --> 01:13:34,005
+<i>México juega su cuarto partido
+contra la selección de Bulgaria.</i>
+
+1526
+01:13:34,239 --> 01:13:36,466
+<i>Cruzamos el minuto 35 de este encuentro,</i>
+
+1527
+01:13:36,700 --> 01:13:38,218
+<i>y toca el esférico Rafael Amador.</i>
+
+1528
+01:13:38,452 --> 01:13:41,137
+<i>Se la coloca a Negrete,
+que pasa de inmediato a Aguirre.</i>
+
+1529
+01:13:41,371 --> 01:13:44,224
+<i>Magnífico toque de aire del Vasco.
+Se la regresa a Negrete.</i>
+
+1530
+01:13:44,458 --> 01:13:47,231
+<i>Negrete bien,
+Negrete le pega de tijera...</i>
+
+1531
+01:13:47,465 --> 01:13:49,020
+<i>¡Gol de Negrete! ¡Gol!</i>
+
+1532
+01:13:49,254 --> 01:13:50,255
+No mames.
+
+1533
+01:13:51,298 --> 01:13:52,274
+¡No mames, Manuel!
+
+1534
+01:13:52,508 --> 01:13:53,900
+<i>¡Gol de México!</i>
+
+1535
+01:13:54,134 --> 01:13:55,443
+¡No mames!
+
+1536
+01:13:55,677 --> 01:13:56,820
+¡Gol!
+
+1537
+01:13:57,054 --> 01:13:58,530
+¡Gol, cabrón! ¡Gol!
+
+1538
+01:13:58,764 --> 01:14:00,448
+¡Puta madre!
+
+1539
+01:14:00,682 --> 01:14:02,200
+<i>El mejor gol de este mundial.</i>
+
+1540
+01:14:02,434 --> 01:14:03,785
+<i>México está de fiesta.</i>
+
+1541
+01:14:04,019 --> 01:14:06,830
+<i>Por primera vez,
+la selección juega un quinto partido.</i>
+
+1542
+01:14:07,064 --> 01:14:10,333
+<i>Cuartos de final: El Tricolor
+se enfrenta a Alemania en Monterrey</i>
+
+1543
+01:14:10,567 --> 01:14:11,918
+<i>en lo que será sin duda</i>
+
+1544
+01:14:12,152 --> 01:14:15,213
+<i>el partido más importante
+en la historia del futbol mexicano.</i>
+
+1545
+01:14:15,447 --> 01:14:16,965
+<i>#... rugir del cañón #</i>
+
+1546
+01:14:17,199 --> 01:14:19,201
+[ovación]
+
+1547
+01:14:20,911 --> 01:14:21,970
+¡Vamos!
+
+1548
+01:14:22,204 --> 01:14:23,888
+[pitazo]
+
+1549
+01:14:24,122 --> 01:14:26,683
+<i>[José Ramón] Está iniciando
+este partido de cuartos de final</i>
+
+1550
+01:14:26,917 --> 01:14:29,044
+<i>aquí en Monterrey
+entre México y Alemania.</i>
+
+1551
+01:14:30,837 --> 01:14:32,605
+<i>La selección mexicana
+demostrando su nivel,</i>
+
+1552
+01:14:32,839 --> 01:14:35,525
+<i>dando un partidazo,
+dominando al subcampeón del mundo.</i>
+
+1553
+01:14:35,759 --> 01:14:36,818
+¡Vamos, México!
+
+1554
+01:14:37,052 --> 01:14:42,157
+<i>El Abuelo Cruz resuelve en el área
+de Alemania Federal, ¡y gol de México!</i>
+
+1555
+01:14:42,391 --> 01:14:44,159
+<i>- [pitazo]
+- Un segundo.</i>
+
+1556
+01:14:44,393 --> 01:14:45,201
+¿Lo anuló?
+
+1557
+01:14:45,435 --> 01:14:47,579
+<i>El árbitro marca
+una falta previa en el área,</i>
+
+1558
+01:14:47,813 --> 01:14:49,831
+<i>y México se queda sin un tanto.</i>
+
+1559
+01:14:50,065 --> 01:14:51,583
+<i>Este encuentro se pone bravísimo.</i>
+
+1560
+01:14:51,817 --> 01:14:53,501
+¡Dale!
+
+1561
+01:14:53,735 --> 01:14:55,086
+<i>Los seleccionados del Tricolor</i>
+
+1562
+01:14:55,320 --> 01:14:58,031
+<i>no se dejan intimidar
+y no paran en el ataque.</i>
+
+1563
+01:14:58,615 --> 01:15:01,092
+<i>Así finalizan los 90 minutos
+de tiempo reglamentario,</i>
+
+1564
+01:15:01,326 --> 01:15:02,469
+<i>y nos vamos sin gol.</i>
+
+1565
+01:15:02,703 --> 01:15:04,346
+[pitazos]
+
+1566
+01:15:04,580 --> 01:15:09,543
+<i>El árbitro marca el final del partido,
+¡y nos vamos a penales!</i>
+
+1567
+01:15:10,127 --> 01:15:12,145
+<i>Bora cuenta
+con dos tiradores de confianza,</i>
+
+1568
+01:15:12,379 --> 01:15:13,730
+<i>Manuel Negrete y Hugo Sánchez.</i>
+
+1569
+01:15:13,964 --> 01:15:16,524
+<i>Pero, ¡momento!
+El Pichichi no se repone.</i>
+
+1570
+01:15:16,758 --> 01:15:19,736
+<i>Lleva rato acalambrado
+y habrá que ver si puede cobrar.</i>
+
+1571
+01:15:19,970 --> 01:15:21,988
+- Se va a quedar ahí.
+- No se va a levantar.
+
+1572
+01:15:22,222 --> 01:15:24,282
+Se va a quedar ahí. Está cabrón.
+
+1573
+01:15:24,516 --> 01:15:26,727
+No se va a parar Hugo, ¿eh?
+No se va a parar.
+
+1574
+01:15:27,477 --> 01:15:28,536
+[hombre] ¡Vamos, Hugo!
+
+1575
+01:15:28,770 --> 01:15:30,413
+[público] ¡México! ¡México!
+
+1576
+01:15:30,647 --> 01:15:32,957
+- Este cabrón tiene que tirar.
+- No se va a parar.
+
+1577
+01:15:33,191 --> 01:15:35,919
+No, sí se va a parar.
+Claro que se va a parar.
+
+1578
+01:15:36,153 --> 01:15:37,379
+Espérame. Ahorita vengo.
+
+1579
+01:15:37,613 --> 01:15:39,615
+[música frenética]
+
+1580
+01:15:47,247 --> 01:15:48,973
+[inaudible]
+
+1581
+01:15:49,207 --> 01:15:50,558
+- Quítate la chamarra.
+- ¿Cómo?
+
+1582
+01:15:50,792 --> 01:15:52,628
+Quítate la chamarra ahorita, cabrón.
+
+1583
+01:15:54,379 --> 01:15:56,189
+¡Qué bien, pinche Hugo!
+
+1584
+01:15:56,423 --> 01:15:58,775
+¡Qué juego, cabrón! ¡Ahí los teníamos!
+
+1585
+01:15:59,009 --> 01:16:00,819
+Pero, es ahorita, ¿eh? Es ahorita.
+
+1586
+01:16:01,053 --> 01:16:02,862
+¿Ya escogiste qué penal vas a tirar?
+
+1587
+01:16:03,096 --> 01:16:05,698
+Qué más quisiese, doctor,
+pero no estoy en condiciones.
+
+1588
+01:16:05,932 --> 01:16:07,867
+- Hay que beneficiar al equipo.
+- Ajá.
+
+1589
+01:16:08,101 --> 01:16:09,702
+Estoy acalambrado. No puedo cobrar.
+
+1590
+01:16:09,936 --> 01:16:11,454
+¿A qué equipo quieres beneficiar?
+
+1591
+01:16:11,688 --> 01:16:14,999
+- Con el Real Madrid no te acalambras.
+- ¿Qué pedo con el Real Madrid?
+
+1592
+01:16:15,233 --> 01:16:18,002
+- No te hagas chiquito.
+- ¡No me hago chiquito, cabrón!
+
+1593
+01:16:18,236 --> 01:16:19,921
+¿Me vas a enseñar a mí en la cancha?
+
+1594
+01:16:20,155 --> 01:16:23,116
+Es la primera vez que pisas un campo,
+¿y me quieres enseñar?
+
+1595
+01:16:23,659 --> 01:16:25,952
+¿Qué vas a saber de futbol? "Chiquito".
+
+1596
+01:16:27,954 --> 01:16:30,056
+- [Martín] Bora.
+- ¿Qué haces aquí, cabrón?
+
+1597
+01:16:30,290 --> 01:16:31,766
+¿Cómo que Hugo no quiere tirar?
+
+1598
+01:16:32,000 --> 01:16:33,643
+Es que nadie quiere tirar.
+
+1599
+01:16:33,877 --> 01:16:36,688
+No tengo a Tomás, no tengo a Javier
+y ahora no tengo a Hugo.
+
+1600
+01:16:36,922 --> 01:16:37,814
+Están aterrados.
+
+1601
+01:16:38,048 --> 01:16:39,816
+Cabrón, es su trabajo, Bora.
+
+1602
+01:16:40,050 --> 01:16:42,527
+Escoge a los mejorcitos que tengas
+y oblígalos.
+
+1603
+01:16:42,761 --> 01:16:45,113
+Escúchame, yo no obligo a nadie.
+
+1604
+01:16:45,347 --> 01:16:46,698
+Si yo obligo, fallan.
+
+1605
+01:16:46,932 --> 01:16:48,141
+Necesitan querer tirar.
+
+1606
+01:16:49,559 --> 01:16:50,811
+¡Y vete de aquí!
+
+1607
+01:16:52,187 --> 01:16:53,997
+Raúl. ¿No vas a tirar?
+
+1608
+01:16:54,231 --> 01:16:55,748
+Todo eso lo decide el profe.
+
+1609
+01:16:55,982 --> 01:16:59,085
+Raúl, la gente se va a acordar de ti
+si tú decides.
+
+1610
+01:16:59,319 --> 01:17:02,213
+¿Quién metió el gol más bonito
+del mundial, Manolo? ¿Quién?
+
+1611
+01:17:02,447 --> 01:17:05,508
+¿Quién ha sido el mejor jugador
+de este pinche equipo, Fernando?
+
+1612
+01:17:05,742 --> 01:17:06,968
+Te vinieron a ver a ti.
+
+1613
+01:17:07,202 --> 01:17:08,470
+¿Eres líder o no eres líder?
+
+1614
+01:17:08,704 --> 01:17:11,181
+La gente solo se acuerda
+de los que tiran penales.
+
+1615
+01:17:11,415 --> 01:17:12,724
+No la cagues, levanta la mano.
+
+1616
+01:17:12,958 --> 01:17:14,601
+Pinche Raúl ya levantó la mano.
+
+1617
+01:17:14,835 --> 01:17:16,294
+Vas a quedar como un culero.
+
+1618
+01:17:17,379 --> 01:17:18,605
+¡Profe!
+
+1619
+01:17:18,839 --> 01:17:19,772
+Yo tiro el primero.
+
+1620
+01:17:20,006 --> 01:17:21,983
+- Voy, doctor.
+- Gracias. Y suerte.
+
+1621
+01:17:22,217 --> 01:17:24,110
+[Raúl] ¡Profe! Yo.
+
+1622
+01:17:24,344 --> 01:17:25,862
+Bien, Raúl.
+
+1623
+01:17:26,096 --> 01:17:28,907
+<i>[Martín] Pues ahí está.
+Teníamos tiradores.</i>
+
+1624
+01:17:29,141 --> 01:17:31,021
+<i>Nada más faltaba que
+Bora hiciera su magia</i>
+
+1625
+01:17:31,255 --> 01:17:32,952
+<i>para que nos chingáramos a Alemania.</i>
+
+1626
+01:17:33,186 --> 01:17:34,287
+Escúchenme bien.
+
+1627
+01:17:34,521 --> 01:17:35,872
+[música motivadora]
+
+1628
+01:17:36,106 --> 01:17:37,983
+Yo no soy como ustedes, ¿no?
+
+1629
+01:17:38,692 --> 01:17:40,668
+Yo no nací en México,
+
+1630
+01:17:40,902 --> 01:17:44,422
+pero este es el país que yo escogí.
+
+1631
+01:17:44,656 --> 01:17:46,174
+¿Y saben por qué?
+
+1632
+01:17:46,408 --> 01:17:49,719
+Porque aquí todo es posible.
+
+1633
+01:17:49,953 --> 01:17:53,681
+Y claro que aquí es posible ganar
+a Alemania y a quien chingada sea.
+
+1634
+01:17:53,915 --> 01:17:55,058
+[gritos y aplausos]
+
+1635
+01:17:55,292 --> 01:17:57,018
+¡Aquí que tiren con huevos!
+
+1636
+01:17:57,252 --> 01:17:58,311
+¡Con corazón!
+
+1637
+01:17:58,545 --> 01:18:02,482
+Nosotros somos México
+y aquí nada es imposible.
+
+1638
+01:18:02,716 --> 01:18:05,443
+¡Aquí sí se puede! ¡Sí se puede!
+
+1639
+01:18:05,677 --> 01:18:07,654
+[todos] ¡Sí se puede! ¡Sí se puede!
+
+1640
+01:18:07,888 --> 01:18:09,656
+¡Sí se puede! ¡Sí se puede!
+
+1641
+01:18:09,890 --> 01:18:11,741
+[música motivadora se intensifica]
+
+1642
+01:18:11,975 --> 01:18:13,993
+¡Sí se puede! ¡Sí se puede!
+
+1643
+01:18:14,227 --> 01:18:16,079
+¡Sí se puede! ¡Sí se puede!
+
+1644
+01:18:16,313 --> 01:18:18,164
+¡Sí se puede! ¡Sí se puede!
+
+1645
+01:18:18,398 --> 01:18:20,400
+[continúan gritando]
+
+1646
+01:18:24,905 --> 01:18:26,406
+[música se desvanece]
+
+1647
+01:18:31,286 --> 01:18:32,621
+<i>[Martín] Los alemanes...</i>
+
+1648
+01:18:33,538 --> 01:18:34,514
+[ríe]
+
+1649
+01:18:34,748 --> 01:18:36,208
+<i>Nomás no fallan.</i>
+
+1650
+01:18:37,209 --> 01:18:39,769
+[suena "Cielito lindo"]
+
+1651
+01:18:40,003 --> 01:18:42,146
+<i>[Martín] Pero, con todo y que perdimos,</i>
+
+1652
+01:18:42,380 --> 01:18:44,023
+<i>ver a tu selección jugar así</i>
+
+1653
+01:18:44,257 --> 01:18:46,985
+<i>contra uno
+de los mejores equipos del mundo</i>
+
+1654
+01:18:47,219 --> 01:18:48,470
+<i>es un pinche orgullo.</i>
+
+1655
+01:18:50,430 --> 01:18:53,908
+<i>Ese estadio se convirtió en una fiesta.</i>
+
+1656
+01:18:54,142 --> 01:18:57,036
+<i># Ay, ay, ay, ay... #</i>
+
+1657
+01:18:57,270 --> 01:18:59,523
+<i>[Martín] Es que ese Mundial
+fue una maravilla.</i>
+
+1658
+01:19:00,482 --> 01:19:02,792
+<i>Y aunque todavía no acababa el 86,</i>
+
+1659
+01:19:03,026 --> 01:19:05,878
+<i>el Tigre ya estaba pensando
+en lo que seguía.</i>
+
+1660
+01:19:06,112 --> 01:19:07,589
+Estás haciendo historia, cabrón.
+
+1661
+01:19:07,823 --> 01:19:10,466
+Estamos, don Emilio.
+Estamos haciendo historia.
+
+1662
+01:19:10,700 --> 01:19:12,468
+[Azcárraga] Si la selección sigue así,
+
+1663
+01:19:12,702 --> 01:19:14,316
+¿quién quita y en una de esas
+
+1664
+01:19:14,550 --> 01:19:16,832
+nos traemos la pinche
+copa de Italia, no?
+
+1665
+01:19:18,291 --> 01:19:21,227
+¿No que ni jugando contra tres
+ganábamos, eh?
+
+1666
+01:19:21,461 --> 01:19:23,146
+Síguele, cabrón. Síguele.
+
+1667
+01:19:23,380 --> 01:19:25,940
+Mira. ¿Te gusta esta casa?
+
+1668
+01:19:26,174 --> 01:19:27,467
+Una chulada.
+
+1669
+01:19:28,301 --> 01:19:29,928
+Pues es tuya, cabrón.
+
+1670
+01:19:32,639 --> 01:19:33,990
+Así soy yo.
+
+1671
+01:19:34,224 --> 01:19:37,619
+Sé reconocer a mi gente,
+y tú empezaste muy bien.
+
+1672
+01:19:37,853 --> 01:19:40,079
+Y te voy a renovar
+tu contrato en FEMEXFUT.
+
+1673
+01:19:40,313 --> 01:19:43,166
+Ahora, si te aburres,
+te vienes conmigo a la empresa.
+
+1674
+01:19:43,400 --> 01:19:45,569
+¿Cómo ves una vicepresidencia?
+
+1675
+01:19:48,113 --> 01:19:50,131
+Qué orgullo, don Emilio, ¿eh?
+
+1676
+01:19:50,365 --> 01:19:52,383
+Me encantaría
+estar cerquita de usted, pero...
+
+1677
+01:19:52,617 --> 01:19:53,493
+¿Qué?
+
+1678
+01:19:53,994 --> 01:19:55,928
+Ya sabe que tengo el ojo puesto
+en Suiza.
+
+1679
+01:19:56,162 --> 01:19:57,372
+No me digas.
+
+1680
+01:19:58,582 --> 01:20:00,516
+¿Y cómo le vas a hacer?
+¿Cuál es tu idea?
+
+1681
+01:20:00,750 --> 01:20:03,895
+Vienen los Olímpicos. Corea, ¿eh?
+
+1682
+01:20:04,129 --> 01:20:07,774
+Nos vamos a traer la de oro.
+Traemos un equipazo, la sub-20.
+
+1683
+01:20:08,008 --> 01:20:11,235
+De ahí va a ser el semillero
+para armarle un trabuco a Hugo Sánchez.
+
+1684
+01:20:11,469 --> 01:20:13,179
+A ver quién nos para en Italia.
+
+1685
+01:20:14,389 --> 01:20:16,600
+Suena bien.
+
+1686
+01:20:17,142 --> 01:20:18,534
+Mira, si te sale la jugada,
+
+1687
+01:20:18,768 --> 01:20:22,147
+yo te apoyo para que te quedes
+con la silla de João.
+
+1688
+01:20:22,772 --> 01:20:25,275
+Tarde o temprano,
+ese cabrón se tiene que retirar.
+
+1689
+01:20:26,484 --> 01:20:28,711
+Nomás no la cagues, ¿eh?
+
+1690
+01:20:28,945 --> 01:20:29,879
+[Martín ríe]
+
+1691
+01:20:30,113 --> 01:20:32,115
+[música electrónica vibrante]
+
+1692
+01:20:33,283 --> 01:20:36,552
+<i>[Martín] Cardozo, vamos a tener
+que echarle una manita a la sub-20.</i>
+
+1693
+01:20:36,786 --> 01:20:39,263
+<i>Ahorita donde se pare México
+tiene que partir madres.</i>
+
+1694
+01:20:39,497 --> 01:20:44,185
+<i>Le vamos a echar la mano a la sub-20
+y, si hace falta, a la sub-19, 17, 23.</i>
+
+1695
+01:20:44,419 --> 01:20:46,562
+Le vamos a poner
+dos o tres jugadorcillos ahí
+
+1696
+01:20:46,796 --> 01:20:48,022
+con más horas de vuelo.
+
+1697
+01:20:48,256 --> 01:20:49,691
+Con eso levanta, vas a ver.
+
+1698
+01:20:49,925 --> 01:20:51,651
+Dile que no se fijen en las edades.
+
+1699
+01:20:51,885 --> 01:20:53,486
+De eso nos encargamos nosotros.
+
+1700
+01:20:53,720 --> 01:20:55,013
+Que lo rasuren.
+
+1701
+01:20:55,889 --> 01:20:57,949
+Pídanle consejo a Chabelo.
+
+1702
+01:20:58,183 --> 01:20:59,242
+<i>[Martín] Les conseguimos</i>
+
+1703
+01:20:59,476 --> 01:21:01,285
+<i>sus actas de nacimiento
+a unos veteranos.</i>
+
+1704
+01:21:01,519 --> 01:21:03,371
+<i>Armamos un equipazo.</i>
+
+1705
+01:21:03,605 --> 01:21:06,483
+<i>No fue nada más mi decisión,
+pero ahí estaba mi firma.</i>
+
+1706
+01:21:07,192 --> 01:21:10,670
+<i>Para el 88, México estaba listo
+para entrar al primer mundo.</i>
+
+1707
+01:21:10,904 --> 01:21:12,338
+<i>Y la sub-20 también.</i>
+
+1708
+01:21:12,572 --> 01:21:14,674
+<i>Íbamos partiendo madres.</i>
+
+1709
+01:21:14,908 --> 01:21:16,259
+<i>El plan iba divino.</i>
+
+1710
+01:21:16,493 --> 01:21:17,260
+[ríe]
+
+1711
+01:21:17,494 --> 01:21:19,746
+<i>Pero, no todo el mundo pensaba igual.</i>
+
+1712
+01:21:20,455 --> 01:21:23,599
+[hombre] Cinco, cuatro, tres, dos...
+
+1713
+01:21:23,833 --> 01:21:26,018
+<i>[José Ramón]
+Tenemos un reporte especial.</i>
+
+1714
+01:21:26,252 --> 01:21:28,479
+<i>Esta mañana Guatemala presentó protesta</i>
+
+1715
+01:21:28,713 --> 01:21:31,232
+<i>por la presencia de cachirules
+en la sub-20.</i>
+
+1716
+01:21:31,466 --> 01:21:32,817
+<i>La CONCACAF tendrá que evaluar</i>
+
+1717
+01:21:33,051 --> 01:21:35,778
+<i>e imponer las consecuencias
+de este penoso fraude.</i>
+
+1718
+01:21:36,012 --> 01:21:36,904
+[Álvarez] Cabrón.
+
+1719
+01:21:37,138 --> 01:21:39,949
+La sub-20 está plagada de cachirules.
+¿Qué van a apelar?
+
+1720
+01:21:40,183 --> 01:21:41,075
+[Martín] Eso es calumnia.
+
+1721
+01:21:41,309 --> 01:21:43,953
+Las denuncias infundadas
+son una traición a la patria.
+
+1722
+01:21:44,187 --> 01:21:45,580
+Si tienen pruebas, preséntenlas.
+
+1723
+01:21:45,814 --> 01:21:46,706
+¿Es o no tu firma?
+
+1724
+01:21:46,940 --> 01:21:48,916
+Tú vienes a provocarme, ¿verdad, cabrón?
+
+1725
+01:21:49,150 --> 01:21:50,293
+A eso viniste.
+
+1726
+01:21:50,527 --> 01:21:53,087
+Se acabó. Fuera de aquí.
+Cardozo, que lo saquen ya.
+
+1727
+01:21:53,321 --> 01:21:56,257
+¡Pinche chaparro!
+Viniste a reventar la conferencia.
+
+1728
+01:21:56,491 --> 01:21:57,759
+- Vámonos.
+- No me toques.
+
+1729
+01:21:57,993 --> 01:22:00,303
+Nadie te está empujando, mano.
+¡Fuera de aquí!
+
+1730
+01:22:00,537 --> 01:22:03,389
+[en inglés] La corrupción
+de la Federación de Fútbol Mexicano
+
+1731
+01:22:03,623 --> 01:22:05,057
+es una desgracia para nosotros.
+
+1732
+01:22:05,291 --> 01:22:07,226
+Deberían hacer algo con De la Torre.
+
+1733
+01:22:07,460 --> 01:22:08,795
+Es un delincuente.
+
+1734
+01:22:10,005 --> 01:22:13,691
+[Havelange en español] Dime la verdad
+sobre las actas de nacimiento.
+
+1735
+01:22:13,925 --> 01:22:16,319
+¿Las falsificaron o no?
+
+1736
+01:22:16,553 --> 01:22:17,637
+Nosotros...
+
+1737
+01:22:19,097 --> 01:22:21,099
+no falsificamos ningún acta.
+
+1738
+01:22:21,766 --> 01:22:23,075
+<i>[José Ramón] El castigo a México</i>
+
+1739
+01:22:23,309 --> 01:22:26,788
+<i>es el más severo impuesto por la FIFA
+a un país en toda su historia.</i>
+
+1740
+01:22:27,022 --> 01:22:29,040
+<i>[Sánchez]
+Mira, yo te voy a decir una cosa.</i>
+
+1741
+01:22:29,274 --> 01:22:31,876
+El deterioro moral
+y la corrupción en el fútbol mexicano
+
+1742
+01:22:32,110 --> 01:22:34,754
+se lo debemos a una persona:
+Martín de la Torre.
+
+1743
+01:22:34,988 --> 01:22:35,922
+Ya está. ¿Algo más?
+
+1744
+01:22:36,156 --> 01:22:40,092
+¿Tú sabes cuánto dinero pierdo
+por no ir a Italia 90?
+
+1745
+01:22:40,326 --> 01:22:43,596
+¿Sabes cómo le afecta
+al ánimo de un país
+
+1746
+01:22:43,830 --> 01:22:45,389
+no tener un mundial?
+
+1747
+01:22:45,623 --> 01:22:48,601
+Y más cuando la selección
+está en su mejor momento.
+
+1748
+01:22:48,835 --> 01:22:50,394
+¡Hugo es bota de oro, puta madre!
+
+1749
+01:22:50,628 --> 01:22:53,147
+Si tanto le importaba,
+¿por qué no salió a defenderme?
+
+1750
+01:22:53,381 --> 01:22:55,133
+¡Seguiríamos en Italia 90!
+
+1751
+01:22:56,176 --> 01:22:59,471
+Pero, ¿tú quién chingados
+te crees que eres, cabrón?
+
+1752
+01:23:00,430 --> 01:23:01,739
+¿Yo a ti te debo algo o qué?
+
+1753
+01:23:01,973 --> 01:23:05,034
+Le puse en las manos
+el mundial más chingón de la historia.
+
+1754
+01:23:05,268 --> 01:23:06,269
+Nada más.
+
+1755
+01:23:07,228 --> 01:23:08,396
+Y la lealtad.
+
+1756
+01:23:09,314 --> 01:23:11,916
+Digo, no es poca cosa, don Emilio, ¿eh?
+
+1757
+01:23:12,150 --> 01:23:14,502
+¿A poco abrí la boca
+con alguna de sus transas?
+
+1758
+01:23:14,736 --> 01:23:15,586
+No, ¿verdad?
+
+1759
+01:23:15,820 --> 01:23:16,921
+Yo me quedé callado.
+
+1760
+01:23:17,155 --> 01:23:18,047
+Porque pude, ¿eh?
+
+1761
+01:23:18,281 --> 01:23:19,282
+Puedo.
+
+1762
+01:23:21,659 --> 01:23:23,536
+Ahora me estás amenazando.
+
+1763
+01:23:25,288 --> 01:23:28,391
+Cabrón. Pero, si yo te inventé.
+
+1764
+01:23:28,625 --> 01:23:30,935
+Tú no existes en el futbol sin mí.
+
+1765
+01:23:31,169 --> 01:23:33,254
+¡Usted es el que no sabe nada de futbol!
+
+1766
+01:23:34,464 --> 01:23:36,132
+Pero, no lo ve, ¿verdad?
+
+1767
+01:23:36,841 --> 01:23:38,025
+Si quiere, ahí la dejamos.
+
+1768
+01:23:38,259 --> 01:23:41,846
+Si no me valora, por mí
+puede ir a chingar a su puta madre.
+
+1769
+01:23:44,307 --> 01:23:46,476
+Me cae que sí tienes huevos, cabrón.
+
+1770
+01:23:48,186 --> 01:23:50,621
+Pero, ahora toca
+que se te cierren todas las puertas.
+
+1771
+01:23:50,855 --> 01:23:52,832
+Tú vas a cargar este muerto solito.
+
+1772
+01:23:53,066 --> 01:23:56,627
+Y yo me voy a encargar de pedirle
+a todo el país que te escupa en la jeta.
+
+1773
+01:23:56,861 --> 01:23:57,628
+¿Me entiendes?
+
+1774
+01:23:57,862 --> 01:23:59,755
+¿Usted cree que le tengo miedo, Emilio?
+
+1775
+01:23:59,989 --> 01:24:03,076
+Con su podercito, su pinche empresita.
+
+1776
+01:24:03,660 --> 01:24:05,511
+¡El futbol es de hombres, carajo!
+
+1777
+01:24:05,745 --> 01:24:07,430
+Vamos a agarrarnos a putazos, ¿eh?
+
+1778
+01:24:07,664 --> 01:24:09,307
+¡Usted y yo! ¡Ahorita! ¡Párese!
+
+1779
+01:24:09,541 --> 01:24:11,058
+¡A ver! ¡Ahorita que está solo!
+
+1780
+01:24:11,292 --> 01:24:13,169
+¡Párese, carajo! ¡Párese!
+
+1781
+01:24:14,212 --> 01:24:16,297
+Para eso me gustaba, ¿eh?
+
+1782
+01:24:16,881 --> 01:24:18,691
+Yo no soy una más de sus vedettes.
+
+1783
+01:24:18,925 --> 01:24:20,218
+No se confunda.
+
+1784
+01:24:20,844 --> 01:24:22,111
+Quédese con el futbol.
+
+1785
+01:24:22,345 --> 01:24:24,530
+A ver en cuánto lo hace mierda,
+como todo lo que toca.
+
+1786
+01:24:24,764 --> 01:24:26,099
+Pinche pocos huevos.
+
+1787
+01:24:30,770 --> 01:24:32,772
+[suena "Cielito lindo"]
+
+1788
+01:24:40,905 --> 01:24:43,032
+[hombre]
+Oye, ¿tú eres Martín de la Torre?
+
+1789
+01:24:44,576 --> 01:24:46,661
+¡Pues vas y chingas a tu madre!
+
+1790
+01:24:47,162 --> 01:24:54,018
+<i># De la Sierra Morena,
+cielito lindo, vienen bajando... #</i>
+
+1791
+01:24:54,252 --> 01:24:56,812
+- ¿Qué pasó, mi Güerito?
+- ¿Qué pasó, doctor?
+
+1792
+01:24:57,046 --> 01:24:59,023
+Ponme uno doble, que ya me voy.
+
+1793
+01:24:59,257 --> 01:25:00,592
+No lo va a ver, ¿verdad?
+
+1794
+01:25:01,176 --> 01:25:02,276
+Ya sabes.
+
+1795
+01:25:02,510 --> 01:25:03,511
+No, pues no.
+
+1796
+01:25:06,097 --> 01:25:08,141
+Ya no me gusta ver a la selección.
+
+1797
+01:25:09,184 --> 01:25:10,242
+Listo, doctor.
+
+1798
+01:25:10,476 --> 01:25:11,477
+Gracias.
+
+1799
+01:25:12,061 --> 01:25:13,313
+Me hace daño.
+
+1800
+01:25:15,315 --> 01:25:18,834
+Pero, desde el 86 que la selección
+ya no es lo que era, ¿eh?
+
+1801
+01:25:19,068 --> 01:25:22,447
+El público ha estado ahí,
+al pie del cañón.
+
+1802
+01:25:23,990 --> 01:25:26,534
+Es que el Mundial fue un exitazo.
+
+1803
+01:25:27,035 --> 01:25:28,928
+Televisa hizo un gran negocio.
+
+1804
+01:25:29,162 --> 01:25:30,846
+El país estaba orgulloso.
+
+1805
+01:25:31,080 --> 01:25:33,975
+Una fiesta como esas
+no ha vuelto a haber.
+
+1806
+01:25:34,209 --> 01:25:36,085
+<i>[Martín] Pero, el sistema es cabrón.</i>
+
+1807
+01:25:36,961 --> 01:25:39,589
+<i>A mí me vetaron del futbol para siempre.</i>
+
+1808
+01:25:40,256 --> 01:25:44,010
+<i>Y el país entero se compró el cuento
+de que no fuimos a Italia por mi culpa.</i>
+
+1809
+01:25:44,886 --> 01:25:47,347
+Pero, mi vida no está tan mal, ¿eh? No.
+
+1810
+01:25:48,431 --> 01:25:53,311
+La FEMEXFUT estaba llena de grillas
+y el futbol era muy desgastante.
+
+1811
+01:25:55,855 --> 01:26:01,486
+Y será el sereno,
+pero yo no me arrepiento de nada.
+
+1812
+01:26:02,820 --> 01:26:03,963
+Ya quisieran muchos
+
+1813
+01:26:04,197 --> 01:26:08,926
+haber organizado la Copa del Mundo
+que cambió la historia de los mundiales.
+
+1814
+01:26:09,160 --> 01:26:11,137
+A mí no me lo cuentan, ¿eh?
+Yo estaba ahí.
+
+1815
+01:26:11,371 --> 01:26:14,374
+Disculpe, ¿es usted Martín de la Torre?
+
+1816
+01:26:17,293 --> 01:26:20,672
+¿Por qué no va y chinga a su puta madre?
+
+1817
+01:26:24,884 --> 01:26:25,885
+Bueno.
+
+1818
+01:26:33,476 --> 01:26:34,744
+- Güero.
+- ¿Mmm?
+
+1819
+01:26:34,978 --> 01:26:37,981
+- Te pago.
+- No, mejor a fin de mes, doctor.
+
+1820
+01:26:38,940 --> 01:26:41,192
+Ya me tengo que ir. Tengo partido.
+
+1821
+01:26:42,068 --> 01:26:44,946
+Por suerte hay juegos
+de los que no te sacan tan fácil.
+
+1822
+01:26:46,030 --> 01:26:48,449
+Nada más hay que saberse las reglas.
+
+1823
+01:26:50,076 --> 01:26:52,511
+[balada apacible]
+
+1824
+01:26:52,745 --> 01:26:53,746
+[Martín suspira]
+
+1825
+01:26:55,331 --> 01:26:56,015
+[carraspea]
+
+1826
+01:26:56,249 --> 01:27:00,795
+<i># Tú estás siempre en mi mente #</i>
+
+1827
+01:27:01,713 --> 01:27:02,772
+<i># Pienso en ti... #</i>
+
+1828
+01:27:03,006 --> 01:27:03,856
+[llama a la puerta]
+
+1829
+01:27:04,090 --> 01:27:06,926
+<i>#... cada instante #</i>
+
+1830
+01:27:09,178 --> 01:27:10,613
+Buenas, damita.
+
+1831
+01:27:10,847 --> 01:27:12,140
+Hola.
+
+1832
+01:27:13,266 --> 01:27:14,642
+¿Está su marido?
+
+1833
+01:27:15,226 --> 01:27:16,060
+No.
+
+1834
+01:27:16,978 --> 01:27:18,396
+Pero, ¿usted quién es?
+
+1835
+01:27:20,315 --> 01:27:21,649
+Hugo Sánchez.
+
+1836
+01:27:22,150 --> 01:27:24,277
+- Hugo.
+- Ajá.
+
+1837
+01:27:25,069 --> 01:27:28,798
+Pero, ¿qué, no se supone que usted
+está jugando un partido contra Bulgaria?
+
+1838
+01:27:29,032 --> 01:27:29,840
+No.
+
+1839
+01:27:30,074 --> 01:27:30,925
+Es el medio tiempo.
+
+1840
+01:27:31,159 --> 01:27:33,244
+- Me di una escapadita.
+- Ah.
+
+1841
+01:27:34,120 --> 01:27:37,707
+Vengo a meterle un golecito.
+
+1842
+01:27:38,583 --> 01:27:40,851
+<i># ¿Cómo quieres tú... #</i>
+
+1843
+01:27:41,085 --> 01:27:42,228
+¿Nomás uno?
+
+1844
+01:27:42,462 --> 01:27:47,149
+<i>#... si estás tú, siempre tú, tú, tú #</i>
+
+1845
+01:27:47,383 --> 01:27:50,053
+<i># siempre en mi mente? #</i>
+
+1846
+01:27:54,015 --> 01:27:57,076
+<i># ¿Qué voy a hacer? No sé #</i>
+
+1847
+01:27:57,310 --> 01:28:00,371
+<i># No encuentro nada, nada, nada #</i>
+
+1848
+01:28:00,605 --> 01:28:05,793
+<i># La solución
+no sé cómo encontrarla, dime #</i>
+
+1849
+01:28:06,027 --> 01:28:08,379
+<i># Trato de olvidarte #</i>
+
+1850
+01:28:08,613 --> 01:28:11,632
+<i># Yo quiero olvidarte #</i>
+
+1851
+01:28:11,866 --> 01:28:17,538
+<i># y yo no sé cómo te olvido #</i>
+
+1852
+01:28:21,376 --> 01:28:24,087
+<i># Siempre en mi mente #</i>
+
+1853
+01:28:28,800 --> 01:28:33,096
+<i># Tú estás siempre en mi mente #</i>
+
+1854
+01:28:34,472 --> 01:28:40,061
+<i># ¿Cómo hiciste tú para olvidarme? #</i>
+
+1855
+01:28:41,437 --> 01:28:43,914
+<i># Ayúdame a olvidar #</i>
+
+1856
+01:28:44,148 --> 01:28:47,001
+<i># En mi mente siempre estás #</i>
+
+1857
+01:28:47,235 --> 01:28:52,532
+<i># Siempre tú, tú, tú,
+siempre en mi mente #</i>
+
+1858
+01:28:56,828 --> 01:28:59,930
+<i># ¿Qué voy a hacer? No sé #</i>
+
+1859
+01:29:00,164 --> 01:29:03,142
+<i># No encuentro nada, nada, nada #</i>
+
+1860
+01:29:03,376 --> 01:29:08,564
+<i># La solución
+no sé cómo encontrarla, dime #</i>
+
+1861
+01:29:08,798 --> 01:29:11,108
+<i># Trato de olvidarte #</i>
+
+1862
+01:29:11,342 --> 01:29:14,320
+<i># Yo quiero olvidarte #</i>
+
+1863
+01:29:14,554 --> 01:29:20,226
+<i># y yo no sé cómo te olvido #</i>
+
+1864
+01:29:24,063 --> 01:29:26,649
+<i># Siempre en mi mente #</i>
+
+1865
+01:29:30,611 --> 01:29:31,946
+<i># ¿Cómo te olvido? #</i>
+
+1866
+01:29:36,701 --> 01:29:41,747
+<i># Siempre en mi mente, vida mía #</i>
+
+1867
+01:29:43,291 --> 01:29:44,876
+<i># Siempre en mi mente #</i>
+
+1868
+01:29:49,714 --> 01:29:51,174
+<i># ¿Cómo te olvido? #</i>
+
+1869
+01:29:55,678 --> 01:30:02,685
+<i># Siempre en mi mente #</i>
+
+1870
+01:30:06,689 --> 01:30:08,691
+[fanfarria]
+
+1871
+01:30:21,078 --> 01:30:24,556
+<i># El equipo tricolor
+tiene mucho corazón #</i>
+
+1872
+01:30:24,790 --> 01:30:28,143
+<i># y en la cancha lo demostrará #</i>
+
+1873
+01:30:28,377 --> 01:30:31,730
+<i># Con estadio y afición,
+con arrojo y con valor #</i>
+
+1874
+01:30:31,964 --> 01:30:35,276
+<i># jubilosos de ser anfitrión #</i>
+
+1875
+01:30:35,510 --> 01:30:38,946
+<i># Con entrega y con fibra #</i>
+
+1876
+01:30:39,180 --> 01:30:42,449
+<i># con aplomo, con amor #</i>
+
+1877
+01:30:42,683 --> 01:30:46,120
+<i># y ante todo, por delante #</i>
+
+1878
+01:30:46,354 --> 01:30:49,748
+<i># el ambicionar el gol #</i>
+
+1879
+01:30:49,982 --> 01:30:53,335
+<i># El equipo tricolor
+tiene mucho corazón #</i>
+
+1880
+01:30:53,569 --> 01:30:56,922
+<i># y en la cancha lo demostrará #</i>
+
+1881
+01:30:57,156 --> 01:31:00,551
+<i># Con estadio y afición,
+con arrojo y con valor #</i>
+
+1882
+01:31:00,785 --> 01:31:04,221
+<i># jubilosos de ser anfitrión... #</i>
+
+1883
+01:31:04,455 --> 01:31:06,457
+[canción continúa]
