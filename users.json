@@ -7,13 +7,7 @@
     "is_premium": true,
     "expires_at": 1799624213990,
     "created_at": 1796952147021,
-    "devices": [
-      {
-        "device_id": "cb8369b6a996de78",
-        "device_name": "Infinix X6873",
-        "last_seen": 1797121819107
-      }
-    ],
+    "devices": [],
     "activated_code": "GP-XEU9-MWGV",
     "code_history": [
       {
