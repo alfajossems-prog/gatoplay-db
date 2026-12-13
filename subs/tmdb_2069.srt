@@ -1,0 +1,4715 @@
+1
+00:01:53,686 --> 00:01:54,931  X1:000 X2:719 Y1:396 Y2:431
+Necesito dinero.
+
+2
+00:01:55,043 --> 00:01:56,846  X1:000 X2:719 Y1:360 Y2:431
+Sí, es una mañana hermosa
+¿verdad?
+
+3
+00:01:56,956 --> 00:01:58,344  X1:000 X2:719 Y1:360 Y2:431
+EI sol brilla,
+los pajaritos cantan.
+
+4
+00:01:59,775 --> 00:02:01,992  X1:000 X2:719 Y1:360 Y2:431
+EI único dentista que conozco
+que no gana dinero.
+
+5
+00:02:03,184 --> 00:02:04,773  X1:000 X2:719 Y1:360 Y2:431
+¿En serio?
+¿Y el padre de ella?
+
+6
+00:02:05,689 --> 00:02:08,085  X1:000 X2:719 Y1:360 Y2:431
+Como dentista, mi esposo
+era muy exitoso.
+
+7
+00:02:09,168 --> 00:02:10,449  X1:000 X2:719 Y1:396 Y2:431
+Y era muy bueno para otra cosa.
+
+8
+00:02:10,559 --> 00:02:13,133  X1:000 X2:719 Y1:360 Y2:431
+Hay una palabra
+para esa cosa. Corrupción.
+
+9
+00:02:15,327 --> 00:02:18,352  X1:000 X2:719 Y1:360 Y2:431
+Hablando de eso...
+¿Cuánto necesitas, cariño?
+
+10
+00:02:18,909 --> 00:02:20,262  X1:000 X2:719 Y1:396 Y2:431
+¿Tal vez cinco?
+
+11
+00:02:20,371 --> 00:02:22,174  X1:000 X2:719 Y1:396 Y2:431
+¿Mil? ¿Para qué?
+
+12
+00:02:24,825 --> 00:02:26,177  X1:000 X2:719 Y1:360 Y2:431
+¿Sabes?
+Tu padre estaría orgulloso.
+
+13
+00:02:29,347 --> 00:02:30,521  X1:000 X2:719 Y1:396 Y2:431
+Veré qué puedo hacer.
+
+14
+00:02:30,635 --> 00:02:32,437  X1:000 X2:719 Y1:360 Y2:431
+Mientras tanto,
+que tengan un hermoso día.
+
+15
+00:02:34,427 --> 00:02:36,609  X1:000 X2:719 Y1:360 Y2:431
+Seguro. Si me haces el favor
+de morirte.
+
+16
+00:04:58,395 --> 00:05:00,233  X1:000 X2:719 Y1:360 Y2:431
+Perdón,
+¿me estás amenazando?
+
+17
+00:05:02,744 --> 00:05:05,484  X1:000 X2:719 Y1:360 Y2:431
+Mira, he cambiado
+de opinión. No lo haré.
+
+18
+00:05:06,745 --> 00:05:08,025  X1:000 X2:719 Y1:360 Y2:431
+Sí, sí. Te devolveré
+tu dinero...
+
+19
+00:05:08,450 --> 00:05:12,269  X1:000 X2:719 Y1:360 Y2:431
+Oui, oui, Madame Duprè,
+el martes a las tres.
+
+20
+00:05:13,356 --> 00:05:14,423  X1:000 X2:719 Y1:396 Y2:431
+Oui, adiós.
+
+21
+00:05:17,426 --> 00:05:18,363  X1:000 X2:719 Y1:396 Y2:431
+Buenos días, doctor.
+
+22
+00:05:20,627 --> 00:05:22,643  X1:000 X2:719 Y1:396 Y2:431
+Buenas noticias, Monsieur Boulez,
+
+23
+00:05:22,714 --> 00:05:24,102  X1:000 X2:719 Y1:360 Y2:431
+no hará falta
+extraer ese diente.
+
+24
+00:05:24,210 --> 00:05:25,420  X1:000 X2:719 Y1:396 Y2:431
+Sólo pasaré el torno.
+
+25
+00:05:25,532 --> 00:05:28,273  X1:000 X2:719 Y1:360 Y2:431
+-Escuche, doctor. Torno, no.
+-¿Torno, no?
+
+26
+00:05:28,385 --> 00:05:31,232  X1:000 X2:719 Y1:360 Y2:431
+Torno no. Detesto el torno.
+Use la anestesia,
+
+27
+00:05:31,342 --> 00:05:35,933  X1:000 X2:719 Y1:360 Y2:431
+saque el diente y seguiremos
+siendo amigos. ¿Eh?
+
+28
+00:05:44,077 --> 00:05:45,429  X1:000 X2:719 Y1:396 Y2:431
+Unas papas fritas solas.
+
+29
+00:05:45,642 --> 00:05:48,738  X1:000 X2:719 Y1:360 Y2:431
+Yo quiero una hamburguesa,
+sin mayonesa.
+
+30
+00:05:48,843 --> 00:05:51,999  X1:000 X2:719 Y1:360 Y2:431
+-¿Sin mayonesa?
+-Sin mayonesa. Nada, ¿eh?
+
+31
+00:05:54,688 --> 00:05:55,696  X1:000 X2:719 Y1:396 Y2:431
+Le pondrán mayonesa.
+
+32
+00:05:55,801 --> 00:05:57,082  X1:000 X2:719 Y1:396 Y2:431
+¿Te molesta si digo algo?
+
+33
+00:05:58,515 --> 00:05:59,619  X1:000 X2:719 Y1:396 Y2:431
+¡Debes abandonar a esa perra!
+
+34
+00:06:01,473 --> 00:06:04,213  X1:000 X2:719 Y1:360 Y2:431
+-¿Perdón?
+-Tu esposa. Déjala.
+
+35
+00:06:04,360 --> 00:06:06,993  X1:000 X2:719 Y1:360 Y2:431
+-Busca a otra y empieza
+de cero. -¿Jill?
+
+36
+00:06:07,108 --> 00:06:09,255  X1:000 X2:719 Y1:360 Y2:431
+Oz, mira, sé que éste
+no es asunto mío,
+
+37
+00:06:09,370 --> 00:06:12,324  X1:000 X2:719 Y1:360 Y2:431
+Sé que hace sólo tres semanas
+que trabajo para ti,
+
+38
+00:06:12,431 --> 00:06:14,305  X1:000 X2:719 Y1:360 Y2:431
+pero sólo digo
+lo que veo, señor.
+
+39
+00:06:15,458 --> 00:06:16,917  X1:000 X2:719 Y1:396 Y2:431
+Tu esposa no es una buena persona.
+
+40
+00:06:17,824 --> 00:06:21,086  X1:000 X2:719 Y1:360 Y2:431
+-¿Quieres discutir?
+-¿Por qué torturarte?
+
+41
+00:06:21,200 --> 00:06:22,136  X1:000 X2:719 Y1:396 Y2:431
+¡Divórciate y listo!
+
+42
+00:06:22,348 --> 00:06:25,088  X1:000 X2:719 Y1:360 Y2:431
+No puedo.
+Me dejará seco.
+
+43
+00:06:25,200 --> 00:06:26,659  X1:000 X2:719 Y1:360 Y2:431
+Estoy pagando
+las deudas de su padre.
+
+44
+00:06:27,044 --> 00:06:30,104  X1:000 X2:719 Y1:360 Y2:431
+Ella no se divorciará
+hasta que termine de pagarlas.
+
+45
+00:06:30,211 --> 00:06:31,527  X1:000 X2:719 Y1:396 Y2:431
+Es encantadora, ¿cierto?
+
+46
+00:06:31,637 --> 00:06:33,262  X1:000 X2:719 Y1:396 Y2:431
+Es inevitable. Su madre...
+
+47
+00:06:34,177 --> 00:06:35,707  X1:000 X2:719 Y1:396 Y2:431
+Ella es... Es...
+
+48
+00:06:36,960 --> 00:06:38,490  X1:000 X2:719 Y1:396 Y2:431
+Es el anticristo.
+
+49
+00:06:39,917 --> 00:06:43,630  X1:000 X2:719 Y1:360 Y2:431
+¿Y por qué no la mandas matar
+y le haces un favor al mundo?
+
+50
+00:06:46,320 --> 00:06:47,814  X1:000 X2:719 Y1:396 Y2:431
+¿Conoces alguien que lo haría?
+
+51
+00:06:48,650 --> 00:06:51,283  X1:000 X2:719 Y1:360 Y2:431
+-Sin mencionar a los presentes...
+-Voilà!
+
+52
+00:06:51,677 --> 00:06:54,109  X1:000 X2:719 Y1:360 Y2:431
+-Merci!
+-¿Hipotéticamente, dices? O...
+
+53
+00:06:54,217 --> 00:06:56,993  X1:000 X2:719 Y1:360 Y2:431
+-¿Quieres que te diga el precio?
+-Deberías hablar con mi esposa.
+
+54
+00:06:57,104 --> 00:07:00,129  X1:000 X2:719 Y1:360 Y2:431
+-Ganarías una fortuna.
+-¿Por qué lo dices?
+
+55
+00:07:00,236 --> 00:07:03,675  X1:000 X2:719 Y1:360 Y2:431
+EI seguro de vida. Yo valgo más
+muerto que vivo.
+
+56
+00:07:29,774 --> 00:07:33,380  X1:000 X2:719 Y1:360 Y2:431
+Esto, a la sala.
+Esa basura de plástico, allí.
+
+57
+00:07:33,531 --> 00:07:35,299  X1:000 X2:719 Y1:360 Y2:431
+¿No pueden moverse más
+lentamente, amigos?
+
+58
+00:07:37,011 --> 00:07:39,300  X1:000 X2:719 Y1:360 Y2:431
+Debes ser nuestro nuevo vecino.
+Soy Nicholas Oseransky.
+
+59
+00:07:39,411 --> 00:07:40,550  X1:000 X2:719 Y1:396 Y2:431
+Dime Oz.
+
+60
+00:07:43,273 --> 00:07:46,084  X1:000 X2:719 Y1:360 Y2:431
+Jimmy.
+Jimmy Jones.
+
+61
+00:07:47,691 --> 00:07:49,565  X1:000 X2:719 Y1:360 Y2:431
+-¿Nos conocemos?
+-No.
+
+62
+00:07:49,779 --> 00:07:51,024  X1:000 X2:719 Y1:396 Y2:431
+¿Seguro?
+
+63
+00:07:51,136 --> 00:07:53,912  X1:000 X2:719 Y1:360 Y2:431
+Sí. Te recordaría.
+Nunca olvido un rostro.
+
+64
+00:07:54,024 --> 00:07:56,312  X1:000 X2:719 Y1:360 Y2:431
+Qué extraño. Me resultas
+conocido. ¿De dónde eres?
+
+65
+00:07:56,529 --> 00:08:01,215  X1:000 X2:719 Y1:396 Y2:431
+Sr. Jones, ¿dónde pongo esto?
+
+66
+00:08:14,656 --> 00:08:16,150  X1:000 X2:719 Y1:396 Y2:431
+¡Orden! ¡Orden!
+
+67
+00:08:30,938 --> 00:08:33,226  X1:000 X2:719 Y1:360 Y2:431
+Arriba, en el cuarto.
+¿Qué decías?
+
+68
+00:08:37,270 --> 00:08:39,346  X1:000 X2:719 Y1:360 Y2:431
+-¿Te encuentras bien?
+-¡Sí!
+
+69
+00:08:39,983 --> 00:08:42,723  X1:000 X2:719 Y1:360 Y2:431
+¿Seguro? Parece que tienes
+un malestar estomacal.
+
+70
+00:08:45,446 --> 00:08:49,194  X1:000 X2:719 Y1:360 Y2:431
+-Comí una hamburguesa.
+-¿Con mayonesa?
+
+71
+00:08:49,308 --> 00:08:51,775  X1:000 X2:719 Y1:360 Y2:431
+-Sí. -¿Quieres explicarme
+por qué hacen eso?
+
+72
+00:08:53,866 --> 00:08:56,571  X1:000 X2:719 Y1:360 Y2:431
+Cualquier norteamericano te
+dirá que el condimento...
+
+73
+00:08:56,683 --> 00:09:02,104  X1:000 X2:719 Y1:360 Y2:431
+de la hamburguesa
+es el ketchup!
+
+74
+00:09:02,250 --> 00:09:05,999  X1:000 X2:719 Y1:360 Y2:431
+O quizás alguna salsa canadiense
+que, me parece, tiene también...
+
+75
+00:09:08,200 --> 00:09:09,101  X1:000 X2:719 Y1:360 Y2:431
+un poco de mayonesa.
+Juro, por Dios, que les estamparía
+
+76
+00:09:09,208 --> 00:09:11,782  X1:000 X2:719 Y1:360 Y2:431
+esa mayonesa, en la cara.
+Podría matar a alguien.
+
+77
+00:09:11,888 --> 00:09:13,833  X1:000 X2:719 Y1:360 Y2:431
+No era mi intención
+hacerte enojar...
+
+78
+00:09:14,601 --> 00:09:18,184  X1:000 X2:719 Y1:360 Y2:431
+¿Quién está enojado?
+Estábamos conversando, solamente.
+
+79
+00:09:21,560 --> 00:09:25,273  X1:000 X2:719 Y1:360 Y2:431
+-Me voy a casa.
+-Que te mejores.
+
+80
+00:09:25,387 --> 00:09:26,632  X1:000 X2:719 Y1:396 Y2:431
+Gracias.
+
+81
+00:09:29,910 --> 00:09:30,918  X1:000 X2:719 Y1:360 Y2:431
+-Oh!
+-¿Sí?
+
+82
+00:09:34,537 --> 00:09:37,562  X1:000 X2:719 Y1:360 Y2:431
+Gracias por haber venido
+a darme la bienvenida.
+
+83
+00:09:38,260 --> 00:09:39,328  X1:000 X2:719 Y1:396 Y2:431
+Todo bien.
+
+84
+00:09:53,151 --> 00:09:54,159  X1:000 X2:719 Y1:396 Y2:431
+¡Jesús!
+
+85
+00:09:58,022 --> 00:09:59,030  X1:000 X2:719 Y1:360 Y2:431
+Hablé con nuestro
+nuevo vecino...
+
+86
+00:09:59,135 --> 00:10:01,211  X1:000 X2:719 Y1:396 Y2:431
+¿Tienes idea de quién es?
+
+87
+00:10:01,327 --> 00:10:05,076  X1:000 X2:719 Y1:360 Y2:431
+-Supongo que tú me lo dirás
+-Es Jimmy " EI Tulipán" Tudeski.
+
+88
+00:10:05,188 --> 00:10:09,839  X1:000 X2:719 Y1:360 Y2:431
+-¿Y eso significa algo?
+-¡Jimmy era un asesino a sueldo...
+
+89
+00:10:11,590 --> 00:10:14,472  X1:000 X2:719 Y1:360 Y2:431
+de la banda de Gogolak! La
+mafia húngara de Chicago
+
+90
+00:10:14,582 --> 00:10:17,808  X1:000 X2:719 Y1:396 Y2:431
+y éste Jimmy que vive aquí
+
+91
+00:10:17,923 --> 00:10:19,690  X1:000 X2:719 Y1:360 Y2:431
+...era la mano derecha
+de Laszlo Gogolak!
+
+92
+00:10:30,378 --> 00:10:31,386  X1:000 X2:719 Y1:396 Y2:431
+¡Sexy!
+
+93
+00:10:32,465 --> 00:10:34,019  X1:000 X2:719 Y1:396 Y2:431
+Salvo que mató a 1 7 personas.
+
+94
+00:10:34,136 --> 00:10:37,777  X1:000 X2:719 Y1:360 Y2:431
+-¿Por qué ese estúpido nombre?
+-" EI Tulipán" ? Su flor favorita
+
+95
+00:10:37,893 --> 00:10:40,004  X1:000 X2:719 Y1:360 Y2:431
+La enviaba al funeral de
+sus víctimas.
+
+96
+00:10:41,859 --> 00:10:44,433  X1:000 X2:719 Y1:360 Y2:431
+-Me pregunto qué hará aquí.
+-Debe estar ocultándose.
+
+97
+00:10:44,538 --> 00:10:47,349  X1:000 X2:719 Y1:360 Y2:431
+Delató a Laszlo Gogolak.
+Ahora Laszlo pasará el resto...
+
+98
+00:10:47,461 --> 00:10:49,477  X1:000 X2:719 Y1:360 Y2:431
+de su vida en prisión.
+Jimmy sólo cumplió cinco años.
+
+99
+00:10:49,618 --> 00:10:52,251  X1:000 X2:719 Y1:360 Y2:431
+Parece que rechazó la
+protección para testigos.
+
+100
+00:10:53,340 --> 00:10:57,409  X1:000 X2:719 Y1:360 Y2:431
+-¿Protección? ¿Por qué?
+-Laszlo habrá puesto un...
+
+101
+00:10:57,550 --> 00:11:02,591  X1:000 X2:719 Y1:360 Y2:431
+-Tú sabes... un precio a su cabeza.
+-¿Un contrato, dices?
+
+102
+00:11:02,700 --> 00:11:04,396  X1:000 X2:719 Y1:396 Y2:431
+¿Un contrato de la mafia?
+
+103
+00:11:32,342 --> 00:11:35,331  X1:000 X2:719 Y1:360 Y2:431
+-¿Te sientes mejor?
+-Sí, gracias.
+
+104
+00:11:35,439 --> 00:11:38,665  X1:000 X2:719 Y1:360 Y2:431
+-Vayamos a dar un paseo.
+-¿Un paseo?
+
+105
+00:11:38,779 --> 00:11:44,200  X1:000 X2:719 Y1:360 Y2:431
+Un paseo. No conozco a nadie
+Tal vez tú puedas llevarme...
+
+106
+00:11:44,310 --> 00:11:49,945  X1:000 X2:719 Y1:360 Y2:431
+a dar un paseo, mostrarme
+el lugar... Eso no te matará.
+
+107
+00:11:54,852 --> 00:11:56,963  X1:000 X2:719 Y1:360 Y2:431
+-Tú no eres canadiense...
+-Sólo por matrimonio.
+
+108
+00:11:58,957 --> 00:12:03,892  X1:000 X2:719 Y1:360 Y2:431
+-¿De dónde eres?
+-Chicago. No! Chicago-Chicago!
+
+109
+00:12:04,003 --> 00:12:07,514  X1:000 X2:719 Y1:360 Y2:431
+Yo nací allí, pero...
+En realidad, yo no sé nada...
+
+110
+00:12:07,621 --> 00:12:11,440  X1:000 X2:719 Y1:360 Y2:431
+-...de Chicago.
+-Sí.
+
+111
+00:12:12,249 --> 00:12:14,846  X1:000 X2:719 Y1:360 Y2:431
+No tengo idea de las
+cosas que pasan en Chicago.
+
+112
+00:12:18,023 --> 00:12:19,826  X1:000 X2:719 Y1:360 Y2:431
+-Yo soy de Jersey.
+-¿Nueva Jersey?
+
+113
+00:12:21,328 --> 00:12:24,804  X1:000 X2:719 Y1:360 Y2:431
+Si tú dices que eres de Jersey,
+eres de Jersey.
+
+114
+00:12:24,912 --> 00:12:28,459  X1:000 X2:719 Y1:360 Y2:431
+Jersey es otro sitio
+del cual no sé nada.
+
+115
+00:12:34,793 --> 00:12:36,940  X1:000 X2:719 Y1:360 Y2:431
+-¿Siempre estás tan nervioso?
+-Sí.
+
+116
+00:12:38,029 --> 00:12:40,389  X1:000 X2:719 Y1:360 Y2:431
+Como los nervios,
+en mi vida todo está mal.
+
+117
+00:12:40,499 --> 00:12:43,760  X1:000 X2:719 Y1:360 Y2:431
+Todo comenzó con la mujercita.
+En casa, su padre y yo
+
+118
+00:12:43,874 --> 00:12:46,092  X1:000 X2:719 Y1:360 Y2:431
+teníamos un consultorio
+dental, juntos.
+
+119
+00:12:48,570 --> 00:12:50,267  X1:000 X2:719 Y1:360 Y2:431
+-¿Eres dentista?
+-Temo que sí.
+
+120
+00:12:50,379 --> 00:12:54,234  X1:000 X2:719 Y1:360 Y2:431
+-¿EI se suicidó?
+-¿Por qué lo dices?
+
+121
+00:12:55,320 --> 00:12:57,301  X1:000 X2:719 Y1:360 Y2:431
+Una vez leí que los dentistas
+son propensos al suicidio.
+
+122
+00:12:57,756 --> 00:13:01,469  X1:000 X2:719 Y1:360 Y2:431
+Jimmy, yo detesto mi vida pero
+te aseguro que no quiero morir.
+
+123
+00:13:11,603 --> 00:13:17,131  X1:000 X2:719 Y1:360 Y2:431
+Todo el mundo muere,
+tarde o temprano. ¿Un tulipán?
+
+124
+00:13:17,239 --> 00:13:18,247  X1:000 X2:719 Y1:396 Y2:431
+No!
+
+125
+00:13:20,752 --> 00:13:22,829  X1:000 X2:719 Y1:360 Y2:431
+¿Decías...
+que tu suegro...?
+
+126
+00:13:22,945 --> 00:13:27,216  X1:000 X2:719 Y1:360 Y2:431
+-Irónicamente, se suicidó
+-Las estadísticas no mienten.
+
+127
+00:13:27,329 --> 00:13:29,405  X1:000 X2:719 Y1:360 Y2:431
+Lo atraparon molestando
+a un paciente menor de edad.
+
+128
+00:13:30,146 --> 00:13:32,779  X1:000 X2:719 Y1:360 Y2:431
+-¡Oh!
+-Un paciente varón.
+
+129
+00:13:33,626 --> 00:13:36,959  X1:000 X2:719 Y1:360 Y2:431
+-¡Oh, por favor, basta!
+-Y el muchacho...
+
+130
+00:13:37,070 --> 00:13:39,146  X1:000 X2:719 Y1:360 Y2:431
+comenzó a chantajearlo.
+Fue exactamente al mismo tiempo
+
+131
+00:13:39,263 --> 00:13:42,003  X1:000 X2:719 Y1:360 Y2:431
+en que comienzan a investigar
+sus problemas impositivos.
+
+132
+00:13:42,220 --> 00:13:46,348  X1:000 X2:719 Y1:360 Y2:431
+Necesitaba dinero y rápido.
+Entonces, fue con...
+
+133
+00:13:46,464 --> 00:13:49,096  X1:000 X2:719 Y1:360 Y2:431
+un prestamista...
+y empeñó la compañía,
+
+134
+00:13:49,212 --> 00:13:51,573  X1:000 X2:719 Y1:360 Y2:431
+sin que yo supiese nada.
+Y luego comenzó a jugar.
+
+135
+00:13:51,682 --> 00:13:55,229  X1:000 X2:719 Y1:360 Y2:431
+Fue a Vegas, Atlantic City, Reno,
+perdió todo el dinero...
+
+136
+00:13:55,336 --> 00:13:57,448  X1:000 X2:719 Y1:360 Y2:431
+... y te dejó las sobras,
+¿me equivoco?
+
+137
+00:13:57,562 --> 00:14:00,160  X1:000 X2:719 Y1:360 Y2:431
+Tienes razón.
+Toda la razón.
+
+138
+00:14:01,981 --> 00:14:06,109  X1:000 X2:719 Y1:360 Y2:431
+Después del escándalo
+del juicio y la quiebra...
+
+139
+00:14:06,226 --> 00:14:08,551  X1:000 X2:719 Y1:396 Y2:431
+...mi esposa y su madre decidieron
+
+140
+00:14:08,696 --> 00:14:11,329  X1:000 X2:719 Y1:360 Y2:431
+... que lo mejor sería
+mudarnos a vivir aquí.
+
+141
+00:14:11,445 --> 00:14:16,036  X1:000 X2:719 Y1:360 Y2:431
+-¿Te agrada Canadá?
+-No, vivo aquí con mi esposa.
+
+142
+00:14:21,812 --> 00:14:24,553  X1:000 X2:719 Y1:360 Y2:431
+-¿Seguro que eres dentista?
+-Sí. ¿Por qué?
+
+143
+00:14:24,944 --> 00:14:26,640  X1:000 X2:719 Y1:360 Y2:431
+Nunca conocí
+un dentista como tú.
+
+144
+00:14:28,075 --> 00:14:30,471  X1:000 X2:719 Y1:360 Y2:431
+Trato de que las cosas
+sean lo menos dolorosas posible.
+
+145
+00:14:31,659 --> 00:14:32,904  X1:000 X2:719 Y1:396 Y2:431
+Yo también.
+
+146
+00:14:45,819 --> 00:14:50,896  X1:000 X2:719 Y1:360 Y2:431
+Fue muy bueno. Me alegro
+de que nos hayamos conocido.
+
+147
+00:14:52,881 --> 00:14:57,258  X1:000 X2:719 Y1:360 Y2:431
+-¿Sabes? Yo también.
+-Puedes irte ahora.
+
+148
+00:14:57,370 --> 00:14:58,650  X1:000 X2:719 Y1:396 Y2:431
+Sí.
+
+149
+00:15:00,431 --> 00:15:01,926  X1:000 X2:719 Y1:360 Y2:431
+-¿Oz?
+-¿Sí, cariño?
+
+150
+00:15:03,319 --> 00:15:06,308  X1:000 X2:719 Y1:360 Y2:431
+-¡Gracias a Dios has regresado!
+-¿Gracias a Dios he regresado?
+
+151
+00:15:06,415 --> 00:15:10,971  X1:000 X2:719 Y1:360 Y2:431
+Tuve una idea. Resolví
+cómo pagaremos las deudas de papá.
+
+152
+00:15:11,077 --> 00:15:13,295  X1:000 X2:719 Y1:360 Y2:431
+-¿Buscarás trabajo?
+-¡No!
+
+153
+00:15:13,409 --> 00:15:14,903  X1:000 X2:719 Y1:360 Y2:431
+-No.
+-Es que... tu vecino...
+
+154
+00:15:15,078 --> 00:15:17,190  X1:000 X2:719 Y1:360 Y2:431
+Dijiste que su cabeza
+tiene un precio.
+
+155
+00:15:17,305 --> 00:15:19,773  X1:000 X2:719 Y1:360 Y2:431
+¿Ese es tu plan?
+¿Asesinar a nuestro vecino?
+
+156
+00:15:21,723 --> 00:15:24,049  X1:000 X2:719 Y1:360 Y2:431
+Esto es lo que harás.
+Irás a Chicago,
+
+157
+00:15:24,159 --> 00:15:27,421  X1:000 X2:719 Y1:360 Y2:431
+averiguarás quién
+ofrece ese precio...
+
+158
+00:15:27,569 --> 00:15:29,550  X1:000 X2:719 Y1:360 Y2:431
+-...sobre su cabeza.
+-¿La cabeza de Jimmy Tudeski?
+
+159
+00:15:29,656 --> 00:15:32,123  X1:000 X2:719 Y1:360 Y2:431
+Y le dirás que sabes
+adónde está él...
+
+160
+00:15:32,231 --> 00:15:34,900  X1:000 X2:719 Y1:360 Y2:431
+...después de negociar
+los honorarios del entregador.
+
+161
+00:15:35,014 --> 00:15:37,196  X1:000 X2:719 Y1:360 Y2:431
+¿Los honorarios?
+¿En un contrato de muerte?
+
+162
+00:15:37,937 --> 00:15:40,606  X1:000 X2:719 Y1:360 Y2:431
+-¿Algún problema?
+-Sólo el hecho...
+
+163
+00:15:40,721 --> 00:15:43,603  X1:000 X2:719 Y1:360 Y2:431
+...de que me harás participar
+de un asesinato
+
+164
+00:15:43,712 --> 00:15:45,824  X1:000 X2:719 Y1:360 Y2:431
+Pero él es un asesino.
+Tú mismo lo has dicho.
+
+165
+00:15:45,939 --> 00:15:48,857  X1:000 X2:719 Y1:360 Y2:431
+Es otra buena razón
+para no hacer esto.
+
+166
+00:15:48,965 --> 00:15:50,804  X1:000 X2:719 Y1:360 Y2:431
+Por lo que ha hecho,
+él ha estado en prisión...
+
+167
+00:15:51,505 --> 00:15:54,459  X1:000 X2:719 Y1:360 Y2:431
+-Pagó su deuda con la sociedad.
+-¡Ahora podrá pagar la nuestra!
+
+168
+00:15:56,481 --> 00:16:00,064  X1:000 X2:719 Y1:360 Y2:431
+Sé que parecerá una locura
+pero he estado con él...
+
+169
+00:16:00,169 --> 00:16:02,743  X1:000 X2:719 Y1:396 Y2:431
+es muy buena persona.
+
+170
+00:16:02,848 --> 00:16:06,003  X1:000 X2:719 Y1:360 Y2:431
+Además, a mí,
+él no me ha hecho nada.
+
+171
+00:16:07,093 --> 00:16:09,524  X1:000 X2:719 Y1:360 Y2:431
+-¡Se propasó conmigo!
+-¡¿Cómo?!
+
+172
+00:16:09,632 --> 00:16:13,215  X1:000 X2:719 Y1:360 Y2:431
+Se propasó. Ese animal
+me faltó el respeto.
+
+173
+00:16:13,355 --> 00:16:17,839  X1:000 X2:719 Y1:360 Y2:431
+-¿Cuándo? -Esta mañana,
+de que llegaras.
+
+174
+00:16:17,982 --> 00:16:20,579  X1:000 X2:719 Y1:360 Y2:431
+-Dijo que ustedes
+no se conocen.
+
+175
+00:16:20,730 --> 00:16:23,850  X1:000 X2:719 Y1:360 Y2:431
+¿A quién le creerás? ¿A un
+asesino a sueldo o a tu esposa?
+
+176
+00:16:23,966 --> 00:16:25,698  X1:000 X2:719 Y1:360 Y2:431
+-¿Tengo que responder?
+-¡¡¡Nicholas!!!
+
+177
+00:16:25,810 --> 00:16:30,461  X1:000 X2:719 Y1:360 Y2:431
+¡Está bien!
+Digamos que se propasó.
+
+178
+00:16:30,577 --> 00:16:32,450  X1:000 X2:719 Y1:396 Y2:431
+Estuvo en prisión cinco años.
+
+179
+00:16:32,594 --> 00:16:34,646  X1:000 X2:719 Y1:360 Y2:431
+Está desesperado. Dormiría
+con una picadora de carne.
+
+180
+00:16:34,752 --> 00:16:37,290  X1:000 X2:719 Y1:396 Y2:431
+¡Cerdo! ¡Me das asco!
+
+181
+00:16:38,474 --> 00:16:41,700  X1:000 X2:719 Y1:360 Y2:431
+Un conocido asesino vive aquí
+junto, y podría matarnos
+
+182
+00:16:41,814 --> 00:16:44,352  X1:000 X2:719 Y1:360 Y2:431
+mientras dormimos. ¡Pero tú
+no moverás un dedo!
+
+183
+00:16:44,458 --> 00:16:47,792  X1:000 X2:719 Y1:360 Y2:431
+Así es. No moveré un dedo,
+porque esto es una locura.
+
+184
+00:17:01,819 --> 00:17:06,410  X1:000 X2:719 Y1:360 Y2:431
+Si lo haces por mí,
+te concederé el divorcio.
+
+185
+00:17:08,674 --> 00:17:12,778  X1:000 X2:719 Y1:360 Y2:431
+Y si no lo haces,
+juro que tu vida será...
+
+186
+00:17:12,884 --> 00:17:15,624  X1:000 X2:719 Y1:360 Y2:431
+tan miserable, que estos
+últimos años...
+
+187
+00:17:15,736 --> 00:17:17,504  X1:000 X2:719 Y1:396 Y2:431
+parecerán un crucero de placer.
+
+188
+00:17:17,963 --> 00:17:20,703  X1:000 X2:719 Y1:396 Y2:431
+Reservé tu vuelo.
+
+189
+00:17:22,173 --> 00:17:25,364  X1:000 X2:719 Y1:360 Y2:431
+Partirás mañana a las 9 am.
+¡Es mejor que empieces a empacar!
+
+190
+00:17:36,437 --> 00:17:37,446  X1:000 X2:719 Y1:396 Y2:431
+¿Cuándo regresarás?
+
+191
+00:17:37,829 --> 00:17:39,881  X1:000 X2:719 Y1:360 Y2:431
+Deberé cancelar todas
+tus citas.
+
+192
+00:17:40,369 --> 00:17:41,958  X1:000 X2:719 Y1:396 Y2:431
+No será más de un par de días.
+
+193
+00:17:42,109 --> 00:17:44,053  X1:000 X2:719 Y1:396 Y2:431
+¿lrás solo?
+
+194
+00:17:45,136 --> 00:17:47,188  X1:000 X2:719 Y1:360 Y2:431
+¿Podrás hacerme un gran
+favor mientras estés allí?
+
+195
+00:17:47,327 --> 00:17:49,581  X1:000 X2:719 Y1:396 Y2:431
+¡Acuéstate con alguien!
+
+196
+00:17:50,319 --> 00:17:51,350  X1:000 X2:719 Y1:396 Y2:431
+¡Jill!
+
+197
+00:17:51,468 --> 00:17:52,748  X1:000 X2:719 Y1:396 Y2:431
+Llámame, apenas regreses...
+
+198
+00:17:53,486 --> 00:17:55,324  X1:000 X2:719 Y1:360 Y2:431
+¡Mejor aún!
+Llámame cuando termines.
+
+199
+00:17:55,433 --> 00:17:57,830  X1:000 X2:719 Y1:360 Y2:431
+¡Llámame en ese momento!
+¡Quiero todos los detalles!
+
+200
+00:18:07,854 --> 00:18:09,930  X1:000 X2:719 Y1:360 Y2:431
+No esperes demasiado.
+No estoy siquiera seguro...
+
+201
+00:18:10,046 --> 00:18:12,407  X1:000 X2:719 Y1:360 Y2:431
+de poder hacer contacto
+con esa gente.
+
+202
+00:18:12,516 --> 00:18:15,576  X1:000 X2:719 Y1:396 Y2:431
+No tienen un número 0800.
+
+203
+00:18:15,752 --> 00:18:17,899  X1:000 X2:719 Y1:396 Y2:431
+Sé que harás todo lo posible.
+
+204
+00:18:21,771 --> 00:18:24,060  X1:000 X2:719 Y1:396 Y2:431
+¿Qué es esto?
+
+205
+00:18:24,207 --> 00:18:27,991  X1:000 X2:719 Y1:360 Y2:431
+Buena suerte, mi querido.
+Y regresa pronto.
+
+206
+00:18:31,860 --> 00:18:33,805  X1:000 X2:719 Y1:360 Y2:431
+¿Tienen bolsas para
+vomitar en el avión?
+
+207
+00:19:02,269 --> 00:19:05,009  X1:000 X2:719 Y1:360 Y2:431
+Jimmy Tudeski, ¿verdad?
+¿Jimmy " EI Tulipán" ?
+
+208
+00:19:08,288 --> 00:19:10,790  X1:000 X2:719 Y1:360 Y2:431
+No te preocupes. Tu secreto
+está a salvo conmigo, sexy.
+
+209
+00:19:11,767 --> 00:19:16,038  X1:000 X2:719 Y1:360 Y2:431
+Pero no creerás lo que
+se propone mi querido esposo.
+
+210
+00:19:31,841 --> 00:19:34,617  X1:000 X2:719 Y1:360 Y2:431
+¿Has regresado a Chicago?
+¡Fantástico! Mira.
+
+211
+00:19:34,764 --> 00:19:37,955  X1:000 X2:719 Y1:360 Y2:431
+Nos vemos en...
+¿en el bar, en 45 minutos?
+
+212
+00:19:43,809 --> 00:19:45,719  X1:000 X2:719 Y1:360 Y2:431
+Dave, te lo aseguro.
+No tienes que preocuparte.
+
+213
+00:19:45,828 --> 00:19:47,702  X1:000 X2:719 Y1:360 Y2:431
+¿Cómo no preocuparme?
+Me dices que regresaste...
+
+214
+00:19:47,880 --> 00:19:50,550  X1:000 X2:719 Y1:360 Y2:431
+para entregar a Jimmy Tudeski
+a los Gogolaks!
+
+215
+00:19:50,664 --> 00:19:53,202  X1:000 X2:719 Y1:360 Y2:431
+No lo entregaré.
+¿Me crees suicida?
+
+216
+00:19:53,309 --> 00:19:58,279  X1:000 X2:719 Y1:360 Y2:431
+-Eres dentista.
+-No tengo intenciones de...
+
+217
+00:19:58,388 --> 00:20:00,985  X1:000 X2:719 Y1:360 Y2:431
+...entregar a nadie, ¿eh?
+La única razón para venir
+
+218
+00:20:01,102 --> 00:20:03,118  X1:000 X2:719 Y1:396 Y2:431
+era quitarme de encima a Sophie.
+
+219
+00:20:03,294 --> 00:20:06,520  X1:000 X2:719 Y1:360 Y2:431
+Mira, debo irme.
+Iré a tu hotel, cuando pueda.
+
+220
+00:20:06,633 --> 00:20:08,472  X1:000 X2:719 Y1:396 Y2:431
+Pero, en tanto, prométeme...
+
+221
+00:20:08,582 --> 00:20:11,156  X1:000 X2:719 Y1:360 Y2:431
+-...que no harás estupideces.
+-¿Cómo se te ocurre?
+
+222
+00:20:11,365 --> 00:20:15,956  X1:000 X2:719 Y1:360 Y2:431
+-Te casaste con Sophie, ¿o no?
+-¿Y tengo que pagar todas?
+
+223
+00:20:32,936 --> 00:20:34,324  X1:000 X2:719 Y1:360 Y2:431
+Lo lamento. Debí
+equivocarme de habitación.
+
+224
+00:20:34,432 --> 00:20:38,216  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué habitación busca?
+-5 1 9.
+
+225
+00:20:39,999 --> 00:20:42,360  X1:000 X2:719 Y1:360 Y2:431
+Está en el lugar correcto.
+Usted es Nicholas Oseransky.
+
+226
+00:20:45,218 --> 00:20:47,543  X1:000 X2:719 Y1:360 Y2:431
+-¿Y quién es usted?
+-Sabemos que tiene información...
+
+227
+00:20:47,722 --> 00:20:49,905  X1:000 X2:719 Y1:360 Y2:431
+sobre el paradero de
+Jimmy " EI Tulipán"
+
+228
+00:20:50,018 --> 00:20:52,723  X1:000 X2:719 Y1:360 Y2:431
+-...Tudeski.
+-¿Quién se lo dijo? ¿Dave?
+
+229
+00:20:53,220 --> 00:20:55,331  X1:000 X2:719 Y1:360 Y2:431
+-¿Quién es Dave?
+-¿Qué le dijo?
+
+230
+00:20:55,446 --> 00:20:59,265  X1:000 X2:719 Y1:360 Y2:431
+Olvídese de Dave. En este
+caso, Dave no existe.
+
+231
+00:20:59,378 --> 00:21:06,056  X1:000 X2:719 Y1:360 Y2:431
+Dave no existe. Ahora,
+responda mi pregunta.
+
+232
+00:21:07,137 --> 00:21:11,443  X1:000 X2:719 Y1:360 Y2:431
+¿Usted tiene o no tiene
+información sobre el paradero
+
+233
+00:21:11,555 --> 00:21:14,745  X1:000 X2:719 Y1:360 Y2:431
+-...Jimmy "el Tulipán" ?
+-No sé de qué habla, amigo...
+
+234
+00:21:14,860 --> 00:21:17,007  X1:000 X2:719 Y1:396 Y2:431
+¿En serio?
+
+235
+00:21:20,984 --> 00:21:25,112  X1:000 X2:719 Y1:396 Y2:431
+Debe haber un error. Disculpe.
+
+236
+00:21:32,151 --> 00:21:37,537  X1:000 X2:719 Y1:360 Y2:431
+Intentemos otra vez.
+Entiendo que tiene información...
+
+237
+00:21:37,648 --> 00:21:39,202  X1:000 X2:719 Y1:396 Y2:431
+¿Y quién se lo dijo?
+
+238
+00:21:39,319 --> 00:21:43,138  X1:000 X2:719 Y1:360 Y2:431
+¿Por qué preocuparse
+por cosas sin importancia?
+
+239
+00:21:43,250 --> 00:21:46,167  X1:000 X2:719 Y1:360 Y2:431
+Lo importante es que sabemos
+que usted sabe...
+
+240
+00:21:46,277 --> 00:21:50,440  X1:000 X2:719 Y1:360 Y2:431
+-...adónde está Jimmy Tudeski.
+-Mire, yo no...
+
+241
+00:21:53,618 --> 00:21:56,086  X1:000 X2:719 Y1:360 Y2:431
+-¿No gritará pidiendo ayuda?
+-¿Serviría de algo?
+
+242
+00:21:56,193 --> 00:21:58,031  X1:000 X2:719 Y1:360 Y2:431
+-No.
+-¿Quién es usted?
+
+243
+00:21:58,141 --> 00:22:03,383  X1:000 X2:719 Y1:360 Y2:431
+Frank Lenny Figueroa.
+Frankie Figs. Trabajo para...
+
+244
+00:22:03,499 --> 00:22:06,346  X1:000 X2:719 Y1:360 Y2:431
+-...Janni Gogolak.
+-¡Dios mío!
+
+245
+00:22:07,953 --> 00:22:11,463  X1:000 X2:719 Y1:360 Y2:431
+-¿Y dónde está Jimmy?
+-Mire, le juro...
+
+246
+00:22:14,041 --> 00:22:17,481  X1:000 X2:719 Y1:360 Y2:431
+Hermano, créeme, no querrás
+bailar conmigo toda la noche.
+
+247
+00:22:17,589 --> 00:22:21,587  X1:000 X2:719 Y1:360 Y2:431
+¿Para qué sufrir por un
+gusano como Jimmy T.?
+
+248
+00:22:23,887 --> 00:22:26,983  X1:000 X2:719 Y1:360 Y2:431
+Mire, yo no tengo idea...
+NO, NO, NO! ¡Espere!
+
+249
+00:22:28,167 --> 00:22:32,615  X1:000 X2:719 Y1:360 Y2:431
+-Quizás yo sepa dónde está.
+-Muy bien, pero no me lo diga.
+
+250
+00:22:32,724 --> 00:22:34,978  X1:000 X2:719 Y1:360 Y2:431
+-Dígaselo a Janni.
+-Bien. ¿Le molestaría...
+
+251
+00:22:35,090 --> 00:22:38,245  X1:000 X2:719 Y1:360 Y2:431
+-...si primero orino un poco?
+de sangre? -¡Pero, para nada!
+
+252
+00:22:38,360 --> 00:22:39,368  X1:000 X2:719 Y1:396 Y2:431
+Gracias.
+
+253
+00:23:13,535 --> 00:23:23,962  X1:000 X2:719 Y1:360 Y2:431
+Mi padre es un gran hombre.
+Hombre de visión y carácter.
+
+254
+00:23:29,678 --> 00:23:35,551  X1:000 X2:719 Y1:360 Y2:431
+Un hombre que daba todo por
+sus muchachos. No como esa rata...
+
+255
+00:23:35,662 --> 00:23:41,712  X1:000 X2:719 Y1:396 Y2:431
+¡Podrido! ¡Mierda! Tudeski.
+
+256
+00:23:46,657 --> 00:23:53,193  X1:000 X2:719 Y1:360 Y2:431
+¿Quieres pedirle a Cynthia
+que nos acompañe, por favor?
+
+257
+00:23:58,903 --> 00:24:01,370  X1:000 X2:719 Y1:360 Y2:431
+-¿Quiere un trago?
+-No, no gracias.
+
+258
+00:24:01,478 --> 00:24:04,147  X1:000 X2:719 Y1:360 Y2:431
+-Beba.
+-Quiero whiskie y soda.
+
+259
+00:24:07,323 --> 00:24:10,763  X1:000 X2:719 Y1:360 Y2:431
+Me alegra que comprenda. Frankie
+me explicó que usted...
+
+260
+00:24:10,871 --> 00:24:12,816  X1:000 X2:719 Y1:360 Y2:431
+tiene problemas
+con su conciencia...
+
+261
+00:24:14,211 --> 00:24:15,670  X1:000 X2:719 Y1:396 Y2:431
+Sí, porque esto no fue idea mía.
+
+262
+00:24:15,777 --> 00:24:21,542  X1:000 X2:719 Y1:360 Y2:431
+¿Cree que sería mía? No, si
+fuese por mí, mi padre...
+
+263
+00:24:21,657 --> 00:24:24,575  X1:000 X2:719 Y1:360 Y2:431
+seguiría dando las órdenes
+y yo estaría en un lugar como...
+
+264
+00:24:35,365 --> 00:24:36,610  X1:000 X2:719 Y1:396 Y2:431
+Aruba.
+
+265
+00:24:37,348 --> 00:24:43,042  X1:000 X2:719 Y1:360 Y2:431
+-En realidad, Aruba no es tan
+bonito. -¿Perdón?
+
+266
+00:24:43,610 --> 00:24:47,050  X1:000 X2:719 Y1:360 Y2:431
+¡Podría gustarle! Pasé mi luna
+de miel allí. Debe ser la razón...
+
+267
+00:24:47,159 --> 00:24:48,095  X1:000 X2:719 Y1:396 Y2:431
+por la cual no me gustó.
+
+268
+00:24:50,742 --> 00:24:52,819  X1:000 X2:719 Y1:360 Y2:431
+Debe recordar que
+cuando hablamos sobre...
+
+269
+00:24:52,934 --> 00:24:56,517  X1:000 X2:719 Y1:360 Y2:431
+Jimmy Tudeski, no hablamos
+sobre un ser humano.
+
+270
+00:24:57,875 --> 00:24:59,227  X1:000 X2:719 Y1:396 Y2:431
+Hablamos de un roedor.
+
+271
+00:25:01,807 --> 00:25:02,708  X1:000 X2:719 Y1:396 Y2:431
+Hablamos de...
+
+272
+00:25:05,181 --> 00:25:06,189  X1:000 X2:719 Y1:396 Y2:431
+Gusano...
+
+273
+00:25:16,315 --> 00:25:18,082  X1:000 X2:719 Y1:360 Y2:431
+-Adónde estaba?
+-Vermen, creo. Vermen.
+
+274
+00:25:18,194 --> 00:25:21,705  X1:000 X2:719 Y1:396 Y2:431
+¡Hablamos de alguien podrido!
+
+275
+00:25:23,551 --> 00:25:27,229  X1:000 X2:719 Y1:396 Y2:431
+Que no merece respirar.
+
+276
+00:25:28,944 --> 00:25:30,118  X1:000 X2:719 Y1:396 Y2:431
+EI cabello...
+
+277
+00:25:30,962 --> 00:25:32,978  X1:000 X2:719 Y1:396 Y2:431
+Janni, ¿otra vez hablando de ti?
+
+278
+00:25:36,111 --> 00:25:39,622  X1:000 X2:719 Y1:360 Y2:431
+Sr. Oseransky,
+ella es Cynthia...
+
+279
+00:25:45,818 --> 00:25:47,763  X1:000 X2:719 Y1:396 Y2:431
+La esposa de Jimmy.
+
+280
+00:25:57,056 --> 00:25:58,823  X1:000 X2:719 Y1:396 Y2:431
+Cynthia, parece que el Sr...
+
+281
+00:25:58,935 --> 00:26:01,995  X1:000 X2:719 Y1:360 Y2:431
+-Doctor.
+-¿Perdón?
+
+282
+00:26:02,100 --> 00:26:06,963  X1:000 X2:719 Y1:360 Y2:431
+-Doctor Oseransky. Es dentista.
+-Como sea.
+
+283
+00:26:07,145 --> 00:26:12,080  X1:000 X2:719 Y1:360 Y2:431
+Parece que nuestro amigo
+el dentista sabe dónde está Jimmy.
+
+284
+00:26:13,756 --> 00:26:15,700  X1:000 X2:719 Y1:360 Y2:431
+-¿Vino a cobrar el contrato?
+-¡No!
+
+285
+00:26:15,809 --> 00:26:19,414  X1:000 X2:719 Y1:360 Y2:431
+Quiero decir algo. Como yo fui la
+persona que lo encontró...
+
+286
+00:26:19,531 --> 00:26:21,856  X1:000 X2:719 Y1:396 Y2:431
+Io quiero. EI contrato es mío.
+
+287
+00:26:21,967 --> 00:26:23,627  X1:000 X2:719 Y1:396 Y2:431
+Mientras yo esté en el negocio,
+
+288
+00:26:23,741 --> 00:26:25,294  X1:000 X2:719 Y1:396 Y2:431
+mientras yo tome las decisiones...
+
+289
+00:26:25,411 --> 00:26:28,566  X1:000 X2:719 Y1:360 Y2:431
+veré despellejado a
+ese cerdo delator.
+
+290
+00:26:31,499 --> 00:26:35,010  X1:000 X2:719 Y1:360 Y2:431
+-EI dinero no importa.
+-Oh, ¡ya lo he oído todo!
+
+291
+00:26:35,118 --> 00:26:39,115  X1:000 X2:719 Y1:360 Y2:431
+Te mataría por una moneda
+de 25 centavos.
+
+292
+00:26:42,390 --> 00:26:45,759  X1:000 X2:719 Y1:360 Y2:431
+Sr Oseransky,
+Frankie lo acompañará
+
+293
+00:26:45,869 --> 00:26:49,997  X1:000 X2:719 Y1:360 Y2:431
+de regreso a Canadá.
+Y usted lo llevará con el hombre...
+
+294
+00:26:50,113 --> 00:26:52,295  X1:000 X2:719 Y1:396 Y2:431
+...que parece ser Jimmy Tudeski.
+
+295
+00:26:52,409 --> 00:26:55,707  X1:000 X2:719 Y1:360 Y2:431
+Frankie, ¿me llamarás?
+Todo de acuerdo.
+
+296
+00:26:58,324 --> 00:27:03,639  X1:000 X2:719 Y1:360 Y2:431
+Sr. Gogolak, mi esposa
+hará que mi vida sea...
+
+297
+00:27:03,752 --> 00:27:06,077  X1:000 X2:719 Y1:360 Y2:431
+más miserable de lo
+que ya es...
+
+298
+00:27:06,187 --> 00:27:08,239  X1:000 X2:719 Y1:396 Y2:431
+si, al menos, yo no pregunto...
+
+299
+00:27:12,032 --> 00:27:14,499  X1:000 X2:719 Y1:360 Y2:431
+... si pagarán honorarios
+al entregador.
+
+300
+00:27:20,904 --> 00:27:21,734  X1:000 X2:719 Y1:396 Y2:431
+¿AI entregador?
+
+301
+00:27:40,039 --> 00:27:44,037  X1:000 X2:719 Y1:360 Y2:431
+Mira. Dile a tu esposa
+que ya se nos ocurrirá algo.
+
+302
+00:27:54,513 --> 00:27:57,086  X1:000 X2:719 Y1:360 Y2:431
+Cynthia, no te vayas.
+Quiero que hablemos.
+
+303
+00:28:04,950 --> 00:28:07,832  X1:000 X2:719 Y1:360 Y2:431
+Te llamaré en la mañana.
+Partimos a primera hora.
+
+304
+00:28:11,804 --> 00:28:15,244  X1:000 X2:719 Y1:360 Y2:431
+Y no hagas estupideces,
+como tratar de pasarme.
+
+305
+00:28:19,807 --> 00:28:21,087  X1:000 X2:719 Y1:396 Y2:431
+¿Con quién hablaste?
+
+306
+00:28:21,268 --> 00:28:24,150  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué dices?
+-¿Conoces a Frankie Figs?
+
+307
+00:28:24,259 --> 00:28:26,371  X1:000 X2:719 Y1:360 Y2:431
+Cuando regresé de almorzar,
+él estaba sentado...
+
+308
+00:28:26,486 --> 00:28:30,306  X1:000 X2:719 Y1:360 Y2:431
+-...en mi habitación...
+-¿Frankie Figs, en tu habitación?
+
+309
+00:28:30,417 --> 00:28:32,291  X1:000 X2:719 Y1:396 Y2:431
+Sí. Y él sabe que yo sé...
+
+310
+00:28:32,401 --> 00:28:33,681  X1:000 X2:719 Y1:396 Y2:431
+adónde está Jimmy " EI Tulipán"
+
+311
+00:28:34,766 --> 00:28:36,569  X1:000 X2:719 Y1:360 Y2:431
+Y bailó la conga sobre
+mis riñones...
+
+312
+00:28:36,680 --> 00:28:38,554  X1:000 X2:719 Y1:396 Y2:431
+Luego me llevó con Janni Gogolak.
+
+313
+00:28:41,273 --> 00:28:43,942  X1:000 X2:719 Y1:360 Y2:431
+-Quiero saber a quién...
+-A nadie, lo juro.
+
+314
+00:28:44,056 --> 00:28:45,064  X1:000 X2:719 Y1:396 Y2:431
+¿Y cómo...?
+
+315
+00:28:48,440 --> 00:28:50,029  X1:000 X2:719 Y1:396 Y2:431
+¿Qué será de mí?
+
+316
+00:28:51,049 --> 00:28:52,473  X1:000 X2:719 Y1:396 Y2:431
+Hablaremos luego.
+
+317
+00:29:14,673 --> 00:29:15,776  X1:000 X2:719 Y1:396 Y2:431
+Sí, soy el Doctor Oseransky
+
+318
+00:29:15,925 --> 00:29:18,772  X1:000 X2:719 Y1:360 Y2:431
+de la habitación 5 1 9. Quiero
+una botella de whiskie más grande.
+
+319
+00:29:33,217 --> 00:29:34,225  X1:000 X2:719 Y1:360 Y2:431
+-¿Sí?
+-Soy yo.
+
+320
+00:29:34,330 --> 00:29:37,913  X1:000 X2:719 Y1:360 Y2:431
+-Oz! ¿Cómo estás?
+-No sé qué hacer.
+
+321
+00:29:38,018 --> 00:29:40,900  X1:000 X2:719 Y1:360 Y2:431
+-¡Estoy en algo terrible!
+-Oh, ¿cómo es que...?
+
+322
+00:29:41,010 --> 00:29:43,548  X1:000 X2:719 Y1:360 Y2:431
+¡Debes salir de la ciudad!
+¡Salir de Canadá!
+
+323
+00:29:43,654 --> 00:29:45,706  X1:000 X2:719 Y1:360 Y2:431
+Mira... Yo estoy en...
+...Chicago...
+
+324
+00:29:45,811 --> 00:29:49,666  X1:000 X2:719 Y1:360 Y2:431
+Sí, eso me han dicho.
+¿Has visto a Janni?
+
+325
+00:29:52,978 --> 00:29:57,106  X1:000 X2:719 Y1:360 Y2:431
+-¿Cómo lo sabes?
+-Relájate. Lo sé todo.
+
+326
+00:29:57,258 --> 00:30:00,248  X1:000 X2:719 Y1:360 Y2:431
+-¿De acuerdo? ¡No te inquietes!
+-Pero...
+
+327
+00:30:00,390 --> 00:30:02,406  X1:000 X2:719 Y1:360 Y2:431
+Te lo explicaré todo
+cuando regrese, ¿sí?
+
+328
+00:30:02,512 --> 00:30:06,509  X1:000 X2:719 Y1:360 Y2:431
+Mientras tanto,
+diviértete allí.
+
+329
+00:30:06,617 --> 00:30:09,119  X1:000 X2:719 Y1:360 Y2:431
+-¡Vive la vida!
+-Pero... pero...
+
+330
+00:30:09,227 --> 00:30:12,453  X1:000 X2:719 Y1:360 Y2:431
+-A tu regreso, hablaremos.
+-Sí tu dices...
+
+331
+00:30:50,002 --> 00:30:51,282  X1:000 X2:719 Y1:396 Y2:431
+¿Me invistas a pasar o...
+
+332
+00:30:51,464 --> 00:30:53,373  X1:000 X2:719 Y1:360 Y2:431
+deberé hablar con los
+muchachos de Janni?
+
+333
+00:30:53,551 --> 00:30:57,335  X1:000 X2:719 Y1:360 Y2:431
+¿Están abajo?
+Sí, pasa.
+
+334
+00:31:05,728 --> 00:31:07,258  X1:000 X2:719 Y1:360 Y2:431
+Me encantan los
+hombres educados.
+
+335
+00:31:13,208 --> 00:31:14,976  X1:000 X2:719 Y1:360 Y2:431
+Janni quería saber
+si todo está bien contigo.
+
+336
+00:31:15,087 --> 00:31:19,678  X1:000 X2:719 Y1:360 Y2:431
+Es de los que confían.
+¿Está todo bien o no?
+
+337
+00:31:19,784 --> 00:31:25,383  X1:000 X2:719 Y1:360 Y2:431
+-¿Si yo sé o no sé...?
+-...dónde está mi travieso esposo.
+
+338
+00:31:27,542 --> 00:31:29,239  X1:000 X2:719 Y1:360 Y2:431
+-Sra. Tudeski...
+-Dime Cynthia. No seas formal
+
+339
+00:31:29,351 --> 00:31:30,810  X1:000 X2:719 Y1:396 Y2:431
+...si vas a dejarme viuda.
+
+340
+00:31:30,918 --> 00:31:32,376  X1:000 X2:719 Y1:360 Y2:431
+-Usted no comprende...
+-¿Qué no debo comprender?
+
+341
+00:31:32,483 --> 00:31:36,267  X1:000 X2:719 Y1:360 Y2:431
+Tú quieres tu parte, ¿eh?
+Mi pregunta es: ¿por qué no...
+
+342
+00:31:36,379 --> 00:31:37,909  X1:000 X2:719 Y1:396 Y2:431
+hiciste el trabajo solo?
+
+343
+00:31:38,014 --> 00:31:40,375  X1:000 X2:719 Y1:360 Y2:431
+-¿Por qué...?
+-¿Por qué no mataste a Jimmy
+
+344
+00:31:40,485 --> 00:31:43,580  X1:000 X2:719 Y1:396 Y2:431
+...para después poder cobrar?
+
+345
+00:31:43,686 --> 00:31:44,587  X1:000 X2:719 Y1:396 Y2:431
+¿Te faltó estómago?
+
+346
+00:31:46,608 --> 00:31:48,305  X1:000 X2:719 Y1:396 Y2:431
+¿O es otro problema?
+
+347
+00:31:52,975 --> 00:31:53,983  X1:000 X2:719 Y1:396 Y2:431
+¿Has vomitado?
+
+348
+00:31:54,089 --> 00:31:55,512  X1:000 X2:719 Y1:396 Y2:431
+Sí. Iba a lavarme los dientes.
+
+349
+00:31:55,619 --> 00:31:57,007  X1:000 X2:719 Y1:360 Y2:431
+-Te esperaré.
+-Bien.
+
+350
+00:31:59,586 --> 00:32:02,646  X1:000 X2:719 Y1:360 Y2:431
+Sra. Tudeski... Cynthia...
+Esta idea no fue mía.
+
+351
+00:32:02,752 --> 00:32:05,527  X1:000 X2:719 Y1:360 Y2:431
+Oh, ¿y viajaste 2000 kms
+para entregar a Jimmy
+
+352
+00:32:05,640 --> 00:32:08,001  X1:000 X2:719 Y1:360 Y2:431
+-...con Janni?
+-No. Escuche.
+
+353
+00:32:08,110 --> 00:32:10,091  X1:000 X2:719 Y1:360 Y2:431
+Esto no fue idea mía.
+Fue de mi esposa.
+
+354
+00:32:10,198 --> 00:32:12,700  X1:000 X2:719 Y1:360 Y2:431
+Quería que yo viniese a
+Chicago a entregar a Jimmy.
+
+355
+00:32:14,790 --> 00:32:17,221  X1:000 X2:719 Y1:360 Y2:431
+Mire. Lo mejor para todos,
+sería que yo...
+
+356
+00:32:17,330 --> 00:32:19,406  X1:000 X2:719 Y1:360 Y2:431
+Ie confiese a Janni
+que estoy loco,
+
+357
+00:32:19,521 --> 00:32:21,668  X1:000 X2:719 Y1:396 Y2:431
+¡que estoy de la cabeza!
+
+358
+00:32:24,183 --> 00:32:26,650  X1:000 X2:719 Y1:360 Y2:431
+Entonces, todo sería mejor,
+porque...
+
+359
+00:32:35,456 --> 00:32:37,603  X1:000 X2:719 Y1:360 Y2:431
+...si usted le cuenta
+lo que estoy haciendo ahora...
+
+360
+00:32:38,796 --> 00:32:40,290  X1:000 X2:719 Y1:396 Y2:431
+Pero tú sabes dónde está Jimmy.
+
+361
+00:32:44,467 --> 00:32:46,376  X1:000 X2:719 Y1:360 Y2:431
+Sra. Tudeski, no quiero
+que muera nadie.
+
+362
+00:32:48,120 --> 00:32:49,472  X1:000 X2:719 Y1:396 Y2:431
+Esa es mi posición.
+
+363
+00:32:54,731 --> 00:32:56,533  X1:000 X2:719 Y1:360 Y2:431
+-¿Y tú qué quieres?
+-¿Qué quiero?
+
+364
+00:33:01,167 --> 00:33:02,626  X1:000 X2:719 Y1:396 Y2:431
+Que esto termine.
+
+365
+00:33:11,222 --> 00:33:12,716  X1:000 X2:719 Y1:396 Y2:431
+Realmente, me aterra.
+
+366
+00:33:17,797 --> 00:33:19,873  X1:000 X2:719 Y1:360 Y2:431
+Oh, el servicio. Antes
+de vomitar, pedí whiskie.
+
+367
+00:33:24,651 --> 00:33:26,348  X1:000 X2:719 Y1:360 Y2:431
+-Aquí está.
+-Gracias.
+
+368
+00:33:30,566 --> 00:33:31,919  X1:000 X2:719 Y1:396 Y2:431
+¿Qué dirías un trago?
+
+369
+00:33:34,984 --> 00:33:36,823  X1:000 X2:719 Y1:360 Y2:431
+Diría: sin hielo, sin agua,
+...en una copa alta.
+
+370
+00:33:38,985 --> 00:33:41,595  X1:000 X2:719 Y1:360 Y2:431
+¿Qué puedo decir? Era joven.
+Jimmy era distinto a todos
+
+371
+00:33:41,595 --> 00:33:44,442  X1:000 X2:719 Y1:360 Y2:431
+-...los demás.
+-Es el primer asesino...
+
+372
+00:33:44,552 --> 00:33:47,743  X1:000 X2:719 Y1:360 Y2:431
+-...que conozco.
+-No había nadie como él...
+
+373
+00:33:47,858 --> 00:33:50,633  X1:000 X2:719 Y1:360 Y2:431
+en el club de campo de mi papá.
+Pero fue un esposo pésimo.
+
+374
+00:33:50,745 --> 00:33:53,662  X1:000 X2:719 Y1:360 Y2:431
+-Me engañaba todo el tiempo.
+-¿Y por qué no...?
+
+375
+00:33:53,772 --> 00:33:58,944  X1:000 X2:719 Y1:360 Y2:431
+¿Divorciarme? Jimmy no cree en
+el divorcio. Es un pecado.
+
+376
+00:34:02,713 --> 00:34:05,904  X1:000 X2:719 Y1:360 Y2:431
+-Un asesino a sueldo, con moral.
+-Y ahora que está libre...
+
+377
+00:34:06,019 --> 00:34:08,616  X1:000 X2:719 Y1:396 Y2:431
+¿volverán a vivirjuntos?
+
+378
+00:34:08,733 --> 00:34:10,951  X1:000 X2:719 Y1:360 Y2:431
+¿Si Frankie y Janni
+no lo matan primero?
+
+379
+00:34:13,743 --> 00:34:18,535  X1:000 X2:719 Y1:360 Y2:431
+No, Jimmy y yo hemos terminado.
+Aunque quisiera, pero no quiero,
+
+380
+00:34:18,648 --> 00:34:22,990  X1:000 X2:719 Y1:360 Y2:431
+siempre habrá otras cosas más
+entre nosotros dos.
+
+381
+00:34:23,101 --> 00:34:28,214  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué otras cosas?
+-EI hecho de que quiere matarme.
+
+382
+00:34:29,295 --> 00:34:34,407  X1:000 X2:719 Y1:360 Y2:431
+-¿Por qué?
+-Qué inocente. Por dinero.
+
+383
+00:34:36,253 --> 00:34:38,791  X1:000 X2:719 Y1:360 Y2:431
+-Oh, ¿eres rica?
+-EI dinero que Laszlo Gogolak...
+
+384
+00:34:38,897 --> 00:34:42,930  X1:000 X2:719 Y1:360 Y2:431
+nos dio para nuestro casamiento.
+No como regalo. Laszlo...
+
+385
+00:34:43,037 --> 00:34:45,184  X1:000 X2:719 Y1:360 Y2:431
+quería aparcarlo lejos
+de los federales.
+
+386
+00:34:46,690 --> 00:34:48,493  X1:000 X2:719 Y1:360 Y2:431
+-¿Cuánto?
+-Diez millones de dólares.
+
+387
+00:34:51,040 --> 00:34:53,151  X1:000 X2:719 Y1:396 Y2:431
+¡Mucho espacio para aparcar!
+
+388
+00:34:53,301 --> 00:34:56,848  X1:000 X2:719 Y1:360 Y2:431
+EI dinero podrá usarse sólo si
+Jimmy, Janni y yo firmamos.
+
+389
+00:34:58,833 --> 00:35:00,814  X1:000 X2:719 Y1:396 Y2:431
+Si no están las tres firmas,
+
+390
+00:35:00,920 --> 00:35:05,369  X1:000 X2:719 Y1:360 Y2:431
+serán dos y un certificado de
+defunción. O una firma y...
+
+391
+00:35:05,478 --> 00:35:09,962  X1:000 X2:719 Y1:360 Y2:431
+...dos certificados. Por eso
+quiere matarte, pues...
+
+392
+00:35:10,070 --> 00:35:11,979  X1:000 X2:719 Y1:396 Y2:431
+Y no olvides a Janni.
+
+393
+00:35:12,089 --> 00:35:13,441  X1:000 X2:719 Y1:396 Y2:431
+...y se quedará con el dinero.
+
+394
+00:35:13,550 --> 00:35:15,352  X1:000 X2:719 Y1:396 Y2:431
+Todo. 9 metros de billetes.
+
+395
+00:35:19,325 --> 00:35:21,199  X1:000 X2:719 Y1:360 Y2:431
+¿No le dijiste
+que no quieres el dinero?
+
+396
+00:35:24,997 --> 00:35:27,073  X1:000 X2:719 Y1:396 Y2:431
+Sí. No quiero un centavo.
+
+397
+00:35:27,188 --> 00:35:29,240  X1:000 X2:719 Y1:360 Y2:431
+Pero sabe que no quiero seguir
+casada con él.
+
+398
+00:35:29,345 --> 00:35:31,456  X1:000 X2:719 Y1:396 Y2:431
+Y él no cree en el divorcio.
+
+399
+00:35:31,572 --> 00:35:33,588  X1:000 X2:719 Y1:360 Y2:431
+-Pero matar está bien.
+-Es su oficio.
+
+400
+00:35:35,677 --> 00:35:37,515  X1:000 X2:719 Y1:360 Y2:431
+Para mí, diez millones
+no serían suficiente.
+
+401
+00:35:37,626 --> 00:35:39,535  X1:000 X2:719 Y1:360 Y2:431
+¿Cuánto necesitas para
+matar a tu esposa?
+
+402
+00:35:42,009 --> 00:35:43,018  X1:000 X2:719 Y1:396 Y2:431
+Hablamos de ti.
+
+403
+00:35:43,123 --> 00:35:45,305  X1:000 X2:719 Y1:360 Y2:431
+-¿Cuál sería el precio?
+-Eso quiero decir.
+
+404
+00:35:45,489 --> 00:35:49,095  X1:000 X2:719 Y1:360 Y2:431
+Eres lo más hermoso que
+he visto en mi vida
+
+405
+00:35:49,211 --> 00:35:51,809  X1:000 X2:719 Y1:360 Y2:431
+y no puedo creer que lo
+digo en voz alta.
+
+406
+00:35:51,924 --> 00:35:53,419  X1:000 X2:719 Y1:360 Y2:431
+-Es el whiskie que habla.
+-No, soy yo.
+
+407
+00:35:58,744 --> 00:36:00,855  X1:000 X2:719 Y1:360 Y2:431
+Los últimos siete años de
+mi vida los pasé sentado...
+
+408
+00:36:00,971 --> 00:36:02,952  X1:000 X2:719 Y1:396 Y2:431
+esperando que ocurriese algo.
+
+409
+00:36:03,059 --> 00:36:07,222  X1:000 X2:719 Y1:360 Y2:431
+No sabía bien qué. Hasta
+que tú entraste a esa sala...
+
+410
+00:36:07,338 --> 00:36:09,876  X1:000 X2:719 Y1:360 Y2:431
+en la casa
+de Janni Gogolak.
+
+411
+00:36:14,053 --> 00:36:16,520  X1:000 X2:719 Y1:360 Y2:431
+-Lo siento. Te avergoncé.
+-Debo irme.
+
+412
+00:36:16,662 --> 00:36:21,632  X1:000 X2:719 Y1:360 Y2:431
+-No.
+-Eres una buena persona...
+
+413
+00:36:22,646 --> 00:36:23,714  X1:000 X2:719 Y1:396 Y2:431
+pero debo irme.
+
+414
+00:36:26,055 --> 00:36:27,064  X1:000 X2:719 Y1:396 Y2:431
+Vamos.
+
+415
+00:36:39,172 --> 00:36:41,010  X1:000 X2:719 Y1:360 Y2:431
+La noche es joven.
+No hay prisa por regresar.
+
+416
+00:36:47,626 --> 00:36:48,978  X1:000 X2:719 Y1:396 Y2:431
+¿Hablabas en serio?
+
+417
+00:36:53,193 --> 00:36:56,906  X1:000 X2:719 Y1:360 Y2:431
+Tengo hasta medianoche.
+Mientras tanto...
+
+418
+00:37:08,779 --> 00:37:10,724  X1:000 X2:719 Y1:360 Y2:431
+-prométeme algo.
+-Lo que sea.
+
+419
+00:37:10,833 --> 00:37:13,893  X1:000 X2:719 Y1:360 Y2:431
+Que sea lentamente. Hace cinco
+años que no hago el amor.
+
+420
+00:37:14,034 --> 00:37:17,639  X1:000 X2:719 Y1:360 Y2:431
+Yo tampoco.
+Estuve casado.
+
+421
+00:37:33,204 --> 00:37:36,787  X1:000 X2:719 Y1:360 Y2:431
+-Ya casi es hora.
+-¿Otra vez?
+
+422
+00:37:37,796 --> 00:37:40,916  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué comiste? ¿Ostras?
+-En realidad, sí.
+
+423
+00:37:47,398 --> 00:37:50,139  X1:000 X2:719 Y1:360 Y2:431
+-Jimmy sabe que estoy aquí.
+-¿Conmigo?
+
+424
+00:37:50,251 --> 00:37:52,647  X1:000 X2:719 Y1:360 Y2:431
+Aquí en Chicago,
+hablando con Janni.
+
+425
+00:37:55,123 --> 00:37:59,322  X1:000 X2:719 Y1:360 Y2:431
+-¿Cómo lo supo?
+-Porque yo se lo dije.
+
+426
+00:37:59,436 --> 00:38:01,583  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué?
+-Ya lo sabía.
+
+427
+00:38:01,698 --> 00:38:03,951  X1:000 X2:719 Y1:360 Y2:431
+-¿Cómo? -Oh, quiero pensar
+que mi querida esposa...
+
+428
+00:38:04,098 --> 00:38:05,901  X1:000 X2:719 Y1:396 Y2:431
+¿Trata de matarte?
+
+429
+00:38:06,012 --> 00:38:08,194  X1:000 X2:719 Y1:360 Y2:431
+Aparentemente. Es lo único
+que se me ocurre.
+
+430
+00:38:08,309 --> 00:38:13,315  X1:000 X2:719 Y1:360 Y2:431
+Pero cuando hablé con Jimmy,
+no parecía preocupado.
+
+431
+00:38:13,458 --> 00:38:16,233  X1:000 X2:719 Y1:360 Y2:431
+No, él es tu mejor amigo,
+hasta que...
+
+432
+00:38:20,242 --> 00:38:23,824  X1:000 X2:719 Y1:360 Y2:431
+Me matará, ¿verdad?
+Y cuando eso termine...
+
+433
+00:38:23,930 --> 00:38:25,554  X1:000 X2:719 Y1:396 Y2:431
+Irá tras de ti.
+
+434
+00:38:25,670 --> 00:38:27,058  X1:000 X2:719 Y1:360 Y2:431
+Pues no permitiré
+que eso ocurra.
+
+435
+00:38:27,165 --> 00:38:30,605  X1:000 X2:719 Y1:360 Y2:431
+No dejaré que Jimmy te mate.
+Llevaré a Frankie a Canadá
+
+436
+00:38:30,715 --> 00:38:33,003  X1:000 X2:719 Y1:360 Y2:431
+-...y le señalaré a Jimmy.
+-¿Para que Frankie cobre?
+
+437
+00:38:33,115 --> 00:38:35,961  X1:000 X2:719 Y1:360 Y2:431
+Si hubiese otra manera...
+Pero es mejor Jimmy que tú...
+
+438
+00:38:36,107 --> 00:38:39,203  X1:000 X2:719 Y1:360 Y2:431
+Oz, ¿no entiendes?
+Estoy muerta, de todas formas.
+
+439
+00:38:40,561 --> 00:38:42,708  X1:000 X2:719 Y1:360 Y2:431
+-¿Por qué? ¿Por qué?
+-Cuando Jimmy esté muerto...
+
+440
+00:38:42,821 --> 00:38:46,427  X1:000 X2:719 Y1:360 Y2:431
+Janni... ¿para qué me querrá viva?
+Querrá matarme a mí también...
+
+441
+00:38:46,545 --> 00:38:49,118  X1:000 X2:719 Y1:360 Y2:431
+-...para poder... -...cobrar
+los diez millones de dólares.
+
+442
+00:38:53,086 --> 00:38:55,897  X1:000 X2:719 Y1:360 Y2:431
+No dejaré que eso ocurra.
+Juro...
+
+443
+00:38:56,008 --> 00:38:57,917  X1:000 X2:719 Y1:396 Y2:431
+Que no dejaré que te maten.
+
+444
+00:38:59,487 --> 00:39:02,441  X1:000 X2:719 Y1:360 Y2:431
+Bajo las circunstancias,
+tal vez sea la cosa más...
+
+445
+00:39:02,548 --> 00:39:04,874  X1:000 X2:719 Y1:360 Y2:431
+-...romántica que escuché.
+-Gracias.
+
+446
+00:39:30,243 --> 00:39:34,691  X1:000 X2:719 Y1:360 Y2:431
+¿Qué? ¿Le contaste a Jimmy?
+¿Por qué diablos?
+
+447
+00:39:34,800 --> 00:39:37,920  X1:000 X2:719 Y1:360 Y2:431
+Me sentía mal. EI me agradaba.
+Me agradaba.
+
+448
+00:39:38,036 --> 00:39:39,768  X1:000 X2:719 Y1:396 Y2:431
+¿Y ya no te agrada?
+
+449
+00:39:39,881 --> 00:39:41,268  X1:000 X2:719 Y1:360 Y2:431
+Es difícil mantener
+una amistad si alguien...
+
+450
+00:39:41,377 --> 00:39:43,879  X1:000 X2:719 Y1:360 Y2:431
+-...quiere matarte. -Si tú
+le vendes mi trasero a Janni
+
+451
+00:39:43,986 --> 00:39:46,038  X1:000 X2:719 Y1:360 Y2:431
+yo también querré
+congelar el tuyo.
+
+452
+00:39:50,144 --> 00:39:52,089  X1:000 X2:719 Y1:396 Y2:431
+Yo podría cerrar esa abertura.
+
+453
+00:39:52,197 --> 00:39:54,214  X1:000 X2:719 Y1:360 Y2:431
+-En serio?
+-Sí. Ningún problema...
+
+454
+00:39:56,372 --> 00:39:58,697  X1:000 X2:719 Y1:360 Y2:431
+¿Lo hiciste? ¿Hiciste lo
+que te dije?
+
+455
+00:39:58,807 --> 00:40:01,927  X1:000 X2:719 Y1:360 Y2:431
+-No, ¡eso no lo responderé!
+-¡Lo hiciste!
+
+456
+00:40:02,008 --> 00:40:07,844  X1:000 X2:719 Y1:360 Y2:431
+¿Quién era? ¡Vamos! Quiero
+que me cuentes todo...
+
+457
+00:40:07,958 --> 00:40:10,246  X1:000 X2:719 Y1:360 Y2:431
+Mira, debo colgar. Si me
+necesitas, tengo el localizador.
+
+458
+00:40:10,358 --> 00:40:11,638  X1:000 X2:719 Y1:396 Y2:431
+¡Blen, slgue así!
+
+459
+00:40:11,750 --> 00:40:12,580  X1:000 X2:719 Y1:396 Y2:431
+No necesitaré seguro.
+
+460
+00:40:12,689 --> 00:40:14,599  X1:000 X2:719 Y1:360 Y2:431
+Llamó la perra.
+Dlijo que ella y su mamá...
+
+461
+00:40:14,707 --> 00:40:16,759  X1:000 X2:719 Y1:360 Y2:431
+estarán un par de días
+en las cataratas del Nlágara.
+
+462
+00:40:16,899 --> 00:40:18,975  X1:000 X2:719 Y1:360 Y2:431
+Armando una coartada.
+¡Debo colgar!
+
+463
+00:40:21,457 --> 00:40:22,737  X1:000 X2:719 Y1:360 Y2:431
+¿Por qué no regresas conmigo
+al hotel?
+
+464
+00:40:22,849 --> 00:40:26,147  X1:000 X2:719 Y1:360 Y2:431
+A menos que prefieras regresar
+a la luz del día a tu casa,
+
+465
+00:40:26,258 --> 00:40:27,812  X1:000 X2:719 Y1:396 Y2:431
+junto a la casa de Jimmy...
+
+466
+00:40:29,041 --> 00:40:30,049  X1:000 X2:719 Y1:396 Y2:431
+No, iré contigo.
+
+467
+00:41:05,294 --> 00:41:10,537  X1:000 X2:719 Y1:360 Y2:431
+-Frankie Figs.
+-Jimmy T.
+
+468
+00:41:23,595 --> 00:41:28,767  X1:000 X2:719 Y1:360 Y2:431
+-¿Cómo va todo, amigo?
+-Bienvenido a Montreal, amigo!
+
+469
+00:41:28,883 --> 00:41:32,074  X1:000 X2:719 Y1:360 Y2:431
+-¡Qué bueno verte, Jimmy!
+-¡Luces bien!
+
+470
+00:41:32,188 --> 00:41:35,734  X1:000 X2:719 Y1:360 Y2:431
+Oz parece preocupado. ¿No parece
+preocupado, Frankie?
+
+471
+00:41:35,841 --> 00:41:38,024  X1:000 X2:719 Y1:360 Y2:431
+-Amigo, sí.
+-¿Por qué no te relajas, eh?
+
+472
+00:41:38,137 --> 00:41:41,886  X1:000 X2:719 Y1:360 Y2:431
+Frankie me contó que has
+sido un buen compinche.
+
+473
+00:41:44,121 --> 00:41:45,818  X1:000 X2:719 Y1:360 Y2:431
+Cámbiate los pantalones.
+Vamos a salir.
+
+474
+00:42:12,233 --> 00:42:14,250  X1:000 X2:719 Y1:360 Y2:431
+Me quedo con la Coca
+y las papas fritas.
+
+475
+00:42:14,390 --> 00:42:19,503  X1:000 X2:719 Y1:360 Y2:431
+Pero te devuelvo la hamburguesa
+y si le pones mayonesa...
+
+476
+00:42:19,609 --> 00:42:22,563  X1:000 X2:719 Y1:360 Y2:431
+iré a tu casa y te cortaré
+las piernas...
+
+477
+00:42:22,706 --> 00:42:24,580  X1:000 X2:719 Y1:360 Y2:431
+y luego incendiaré tu casa
+y me sentaré a ver...
+
+478
+00:42:24,689 --> 00:42:26,314  X1:000 X2:719 Y1:360 Y2:431
+cómo arrastras tu estómago
+sangrante para salir.
+
+479
+00:42:26,428 --> 00:42:30,391  X1:000 X2:719 Y1:360 Y2:431
+-¿De acuerdo, Pierre?
+-Yo estoy bien.
+
+480
+00:42:31,160 --> 00:42:36,403  X1:000 X2:719 Y1:360 Y2:431
+¿Bien? Te diré algo, Oz.
+Tú no estás bien.
+
+481
+00:42:36,518 --> 00:42:41,725  X1:000 X2:719 Y1:360 Y2:431
+-¿Sabes que tu esposa te quiere
+matar?' -De eso sí me di cuenta.
+
+482
+00:42:41,841 --> 00:42:44,830  X1:000 X2:719 Y1:360 Y2:431
+Creí que deberías saberlo
+porque no soy el primero
+
+483
+00:42:44,937 --> 00:42:47,749  X1:000 X2:719 Y1:360 Y2:431
+-..que ella visita.
+-¿Vio a otros asesinos?
+
+484
+00:42:47,860 --> 00:42:50,921  X1:000 X2:719 Y1:360 Y2:431
+Tal vez aparecí yo.
+Y vino a verme.
+
+485
+00:42:53,079 --> 00:42:54,846  X1:000 X2:719 Y1:396 Y2:431
+¿Qué le dijiste?
+
+486
+00:43:01,289 --> 00:43:03,306  X1:000 X2:719 Y1:360 Y2:431
+Tú dices...
+¿si acepté el contrato?
+
+487
+00:43:12,771 --> 00:43:14,752  X1:000 X2:719 Y1:360 Y2:431
+-No, no acepté el contrato.
+-¿Cuánto te ofreció?
+
+488
+00:43:14,858 --> 00:43:15,997  X1:000 X2:719 Y1:396 Y2:431
+Diez grandes.
+
+489
+00:43:20,495 --> 00:43:21,847  X1:000 X2:719 Y1:396 Y2:431
+¿Por qué la rechazaste?
+
+490
+00:43:24,183 --> 00:43:26,579  X1:000 X2:719 Y1:360 Y2:431
+¿La rechazaste aunque
+yo busqué a Janni?
+
+491
+00:43:26,757 --> 00:43:30,233  X1:000 X2:719 Y1:360 Y2:431
+Tú no buscaste a Janni. Jimmy
+me envió a buscarte a ti.
+
+492
+00:43:32,323 --> 00:43:33,913  X1:000 X2:719 Y1:360 Y2:431
+Y sé que Frankie puede
+ser muy persuasivo.
+
+493
+00:43:34,064 --> 00:43:36,946  X1:000 X2:719 Y1:360 Y2:431
+-¿Y cómo están tus riñones?
+-Oh, bien, gracias.
+
+494
+00:43:37,055 --> 00:43:39,309  X1:000 X2:719 Y1:360 Y2:431
+¿Y por qué querías
+que yo viese a Janni?
+
+495
+00:43:39,421 --> 00:43:43,170  X1:000 X2:719 Y1:360 Y2:431
+-Para decirle adónde estoy yo.
+-Para que pueda venir...
+
+496
+00:43:43,283 --> 00:43:46,474  X1:000 X2:719 Y1:360 Y2:431
+-...y entonces matarlo?
+-Exacto. A propósito,
+
+497
+00:43:46,589 --> 00:43:48,771  X1:000 X2:719 Y1:360 Y2:431
+Me encantaría
+hacerme a tu esposa.
+
+498
+00:43:48,885 --> 00:43:50,165  X1:000 X2:719 Y1:360 Y2:431
+-¿Hacerla?
+-Pasarla.
+
+499
+00:43:50,311 --> 00:43:51,106  X1:000 X2:719 Y1:396 Y2:431
+Liquidarla.
+
+500
+00:43:51,216 --> 00:43:53,814  X1:000 X2:719 Y1:396 Y2:431
+Liquidarla... Oh! Creí que...
+
+501
+00:43:54,242 --> 00:43:58,761  X1:000 X2:719 Y1:360 Y2:431
+Porque ella me dijo
+que tú te habías propasado.
+
+502
+00:44:02,175 --> 00:44:04,500  X1:000 X2:719 Y1:360 Y2:431
+Eso es gracioso.
+¿Y por qué?
+
+503
+00:44:09,064 --> 00:44:10,380  X1:000 X2:719 Y1:396 Y2:431
+No iba a decírtelo...
+
+504
+00:44:10,491 --> 00:44:13,064  X1:000 X2:719 Y1:360 Y2:431
+pero la verdad es que tu
+esposa me buscó a mí.
+
+505
+00:44:15,153 --> 00:44:18,451  X1:000 X2:719 Y1:360 Y2:431
+-¿Y?
+-Oz, somos amigos.
+
+506
+00:44:18,875 --> 00:44:22,730  X1:000 X2:719 Y1:360 Y2:431
+Los amigos no entran en sesión
+con la esposa del otro.
+
+507
+00:44:26,112 --> 00:44:29,481  X1:000 X2:719 Y1:360 Y2:431
+Y tu esposa no me parece
+tan atractiva.
+
+508
+00:44:30,008 --> 00:44:32,261  X1:000 X2:719 Y1:360 Y2:431
+-¿Acabas de salir de prisión?
+-Sí.
+
+509
+00:44:32,444 --> 00:44:34,069  X1:000 X2:719 Y1:360 Y2:431
+Estuviste cinco años en
+prisión, pero...
+
+510
+00:44:34,183 --> 00:44:37,694  X1:000 X2:719 Y1:360 Y2:431
+-¿Mi esposa no es atractiva?
+-No es buena persona.
+
+511
+00:44:41,872 --> 00:44:43,746  X1:000 X2:719 Y1:360 Y2:431
+Mataste a 1 7 personas
+y no te parece...
+
+512
+00:44:43,855 --> 00:44:46,038  X1:000 X2:719 Y1:396 Y2:431
+...que mi esposa es buena persona?
+
+513
+00:44:49,005 --> 00:44:50,844  X1:000 X2:719 Y1:360 Y2:431
+La cantidad de gente que maté
+no es lo importante.
+
+514
+00:44:50,953 --> 00:44:54,287  X1:000 X2:719 Y1:360 Y2:431
+Lo importante es cómo
+me llevo...
+
+515
+00:44:54,397 --> 00:44:56,971  X1:000 X2:719 Y1:360 Y2:431
+...con la gente
+que aún está con vida.
+
+516
+00:45:03,687 --> 00:45:05,075  X1:000 X2:719 Y1:396 Y2:431
+¿Comerás esto?
+
+517
+00:45:32,912 --> 00:45:35,165  X1:000 X2:719 Y1:360 Y2:431
+Esperamos suficiente.
+Llamemos a Janni.
+
+518
+00:45:35,347 --> 00:45:36,937  X1:000 X2:719 Y1:396 Y2:431
+Cuanto antes llegue, mejor.
+
+519
+00:45:37,052 --> 00:45:40,492  X1:000 X2:719 Y1:360 Y2:431
+¿Después de matar a Janni
+regresarás a Chicago?
+
+520
+00:45:40,601 --> 00:45:41,775  X1:000 X2:719 Y1:396 Y2:431
+No, he terminado con Chicago.
+
+521
+00:45:41,888 --> 00:45:45,435  X1:000 X2:719 Y1:360 Y2:431
+¿Y tu esposa? ¿Volverás
+con ella?
+
+522
+00:45:49,612 --> 00:45:52,209  X1:000 X2:719 Y1:360 Y2:431
+-¿La matarás también?
+-Por mucho más...
+
+523
+00:45:52,326 --> 00:45:54,544  X1:000 X2:719 Y1:360 Y2:431
+-...que 1 0 mil dólares!
+-¡No puedes hacerlo!
+
+524
+00:45:54,656 --> 00:45:56,945  X1:000 X2:719 Y1:360 Y2:431
+-¿Por qué no?
+-Porque es tu esposa.
+
+525
+00:45:57,615 --> 00:46:01,683  X1:000 X2:719 Y1:360 Y2:431
+Jimmy, tenías razón.
+Es un hombre muy sensible.
+
+526
+00:46:01,790 --> 00:46:03,936  X1:000 X2:719 Y1:396 Y2:431
+Cree en los votos nupciales.
+
+527
+00:46:04,050 --> 00:46:07,205  X1:000 X2:719 Y1:360 Y2:431
+Yo también, especialmente
+hasta que la muerte nos separe.
+
+528
+00:46:07,321 --> 00:46:09,682  X1:000 X2:719 Y1:360 Y2:431
+Mi buscador. Debo ir
+a la oficina.
+
+529
+00:46:12,087 --> 00:46:15,800  X1:000 X2:719 Y1:360 Y2:431
+Con o sin votos,
+yo vigilaría mis espaldas.
+
+530
+00:46:15,915 --> 00:46:18,726  X1:000 X2:719 Y1:360 Y2:431
+Tu esposa debe seguir
+buscando un asesino.
+
+531
+00:46:18,837 --> 00:46:20,390  X1:000 X2:719 Y1:396 Y2:431
+Buena suerte.
+
+532
+00:46:49,593 --> 00:46:51,989  X1:000 X2:719 Y1:360 Y2:431
+Lo lamento, Sr Tourette, pero
+deberemos extraer ese diente.
+
+533
+00:47:07,336 --> 00:47:09,210  X1:000 X2:719 Y1:360 Y2:431
+¡Oz! ¿Qué ocurre?
+¿Cuál es el problema?
+
+534
+00:47:13,530 --> 00:47:15,155  X1:000 X2:719 Y1:396 Y2:431
+¡Oz! ¡Oz! ¿Qué haces?
+
+535
+00:47:19,861 --> 00:47:22,531  X1:000 X2:719 Y1:360 Y2:431
+-Soy tu amiga, háblame.
+-Debería hablar con alguien...
+
+536
+00:47:25,011 --> 00:47:26,020  X1:000 X2:719 Y1:396 Y2:431
+¡Respira hondo!
+
+537
+00:47:33,778 --> 00:47:35,475  X1:000 X2:719 Y1:396 Y2:431
+Primero, mi esposa...
+
+538
+00:47:35,588 --> 00:47:38,185  X1:000 X2:719 Y1:360 Y2:431
+-trató de matarme.
+-¿Quién te lo dijo?
+
+539
+00:47:38,372 --> 00:47:40,768  X1:000 X2:719 Y1:360 Y2:431
+-Un amigo.
+-¿Lo conozco?
+
+540
+00:47:40,876 --> 00:47:44,174  X1:000 X2:719 Y1:360 Y2:431
+No, es un vecino. Y lo extraño
+es que... es asesino a sueldo.
+
+541
+00:47:44,286 --> 00:47:49,292  X1:000 X2:719 Y1:360 Y2:431
+-¿De verdad? ¿Cómo se llama?
+-Jimmy. Jimmy Tudeski.
+
+542
+00:47:50,061 --> 00:47:55,138  X1:000 X2:719 Y1:360 Y2:431
+¿Jimmy " EI tulipán" vive cerca
+de tu casa y lo conoces?
+
+543
+00:47:56,463 --> 00:48:01,504  X1:000 X2:719 Y1:360 Y2:431
+-¿Puedes presentármelo?
+-Jill, es un asesino profesional...
+
+544
+00:48:01,611 --> 00:48:03,236  X1:000 X2:719 Y1:396 Y2:431
+Oz, tú no entiendes...
+
+545
+00:48:03,352 --> 00:48:06,412  X1:000 X2:719 Y1:360 Y2:431
+Hace años que quiero
+conocerlo. ¡Por favor!
+
+546
+00:48:10,936 --> 00:48:12,111  X1:000 X2:719 Y1:396 Y2:431
+Oh, ¡vamos, pronto!
+
+547
+00:48:18,381 --> 00:48:20,291  X1:000 X2:719 Y1:360 Y2:431
+-¿Quién es, Oz?
+-No sé.
+
+548
+00:48:20,469 --> 00:48:25,060  X1:000 X2:719 Y1:360 Y2:431
+Oh, es usted. Soy una de
+sus grandes admiradoras.
+
+549
+00:48:25,166 --> 00:48:28,048  X1:000 X2:719 Y1:360 Y2:431
+He seguido su carrera
+desde que era niña.
+
+550
+00:48:28,158 --> 00:48:30,067  X1:000 X2:719 Y1:360 Y2:431
+Por usted, yo quiero
+entrar en el negocio.
+
+551
+00:48:32,229 --> 00:48:34,826  X1:000 X2:719 Y1:360 Y2:431
+-¿De qué negocio se trata?
+-¡Asesinar a sueldo!
+
+552
+00:48:34,943 --> 00:48:37,647  X1:000 X2:719 Y1:360 Y2:431
+Es lo que quiero hacer.
+Y si me permite...
+
+553
+00:48:37,796 --> 00:48:39,005  X1:000 X2:719 Y1:360 Y2:431
+uno o dos minutos
+de su tiempo...
+
+554
+00:48:39,118 --> 00:48:41,099  X1:000 X2:719 Y1:396 Y2:431
+aprenderé mucho de usted.
+
+555
+00:48:43,640 --> 00:48:44,779  X1:000 X2:719 Y1:396 Y2:431
+Adelante.
+
+556
+00:48:50,529 --> 00:48:51,882  X1:000 X2:719 Y1:396 Y2:431
+Tú también.
+
+557
+00:48:59,296 --> 00:49:00,649  X1:000 X2:719 Y1:396 Y2:431
+¿Qué es todo esto?
+
+558
+00:49:00,758 --> 00:49:03,119  X1:000 X2:719 Y1:360 Y2:431
+-¿Conoces a esta chica?
+-Es mi asistente.
+
+559
+00:49:03,228 --> 00:49:05,802  X1:000 X2:719 Y1:360 Y2:431
+-¿Sabías que es asesina?
+-En realidad, Sr. Tudeski,
+
+560
+00:49:05,907 --> 00:49:08,754  X1:000 X2:719 Y1:360 Y2:431
+soy virgen. Aún no maté
+a nadie, profesionalmente.
+
+561
+00:49:08,864 --> 00:49:11,153  X1:000 X2:719 Y1:360 Y2:431
+-Oz iba a ser el primero.
+-¿Perdón?
+
+562
+00:49:11,265 --> 00:49:13,247  X1:000 X2:719 Y1:360 Y2:431
+-Su esposa me contrató.
+-¿Eras tú?
+
+563
+00:49:13,353 --> 00:49:15,049  X1:000 X2:719 Y1:396 Y2:431
+Tenía que parecer un accidente...
+
+564
+00:49:15,162 --> 00:49:18,116  X1:000 X2:719 Y1:360 Y2:431
+y comencé a trabajar para él,
+para familiarizarme.
+
+565
+00:49:18,223 --> 00:49:19,611  X1:000 X2:719 Y1:360 Y2:431
+-Conocerlo.
+-Inteligente.
+
+566
+00:49:19,754 --> 00:49:23,194  X1:000 X2:719 Y1:360 Y2:431
+Gracias. Pero una vez que lo
+conocí, él comenzó a agradarme.
+
+567
+00:49:23,303 --> 00:49:25,805  X1:000 X2:719 Y1:360 Y2:431
+-Primer error.
+-¡Lo sé!
+
+568
+00:49:25,912 --> 00:49:31,120  X1:000 X2:719 Y1:360 Y2:431
+Cerca, pero no tan cerca.
+Oz, prepara un martini...
+
+569
+00:49:31,270 --> 00:49:33,452  X1:000 X2:719 Y1:396 Y2:431
+Son las cuatro de la tarde.
+
+570
+00:49:40,629 --> 00:49:42,326  X1:000 X2:719 Y1:396 Y2:431
+Mira, no debes culparte...
+
+571
+00:49:42,438 --> 00:49:44,277  X1:000 X2:719 Y1:360 Y2:431
+tienes toda la carrera
+por delante.
+
+572
+00:49:44,387 --> 00:49:46,961  X1:000 X2:719 Y1:360 Y2:431
+Cuando yo comencé,
+no había hecho mucho...
+
+573
+00:49:47,066 --> 00:49:49,011  X1:000 X2:719 Y1:396 Y2:431
+Sólo un par de cosas.
+
+574
+00:49:49,118 --> 00:49:50,814  X1:000 X2:719 Y1:360 Y2:431
+Algunas, por dinero.
+Otras, por diversión.
+
+575
+00:49:50,928 --> 00:49:53,360  X1:000 X2:719 Y1:360 Y2:431
+Hacía lo que me gustaba.
+Luego, me reclutó...
+
+576
+00:49:53,467 --> 00:49:57,287  X1:000 X2:719 Y1:360 Y2:431
+Laszlo Gogolak y lo primero
+que me pidió fue...
+
+577
+00:49:57,399 --> 00:50:00,068  X1:000 X2:719 Y1:396 Y2:431
+Iiquidar a un primito suyo.
+
+578
+00:50:00,182 --> 00:50:01,914  X1:000 X2:719 Y1:360 Y2:431
+Oh, ¿el caso
+Stanley Kosinski?
+
+579
+00:50:02,270 --> 00:50:06,576  X1:000 X2:719 Y1:360 Y2:431
+Sí. Y Laszlo no quería
+que pareciese un asesinato,
+
+580
+00:50:06,689 --> 00:50:11,552  X1:000 X2:719 Y1:360 Y2:431
+por eso, tuve que acercarme
+a Stanley, quien, en realidad...
+
+581
+00:50:11,663 --> 00:50:13,989  X1:000 X2:719 Y1:360 Y2:431
+era un encantador hombrecito,
+con un sentido del humor...
+
+582
+00:50:14,099 --> 00:50:15,867  X1:000 X2:719 Y1:396 Y2:431
+muy extraño, que me hacía reír.
+
+583
+00:50:18,204 --> 00:50:20,256  X1:000 X2:719 Y1:360 Y2:431
+EI me agradaba como persona,
+¿entiendes?
+
+584
+00:50:20,709 --> 00:50:22,132  X1:000 X2:719 Y1:396 Y2:431
+Te acercaste demasiado.
+
+585
+00:50:31,078 --> 00:50:32,086  X1:000 X2:719 Y1:396 Y2:431
+Sí, demasiado.
+
+586
+00:50:34,209 --> 00:50:37,886  X1:000 X2:719 Y1:360 Y2:431
+-En el momento de la verdad,
+un ahogo. -¿El?
+
+587
+00:50:38,036 --> 00:50:44,050  X1:000 X2:719 Y1:360 Y2:431
+No, yo. Me ahogué. No pude
+hacerlo. Y le conté que iba a...
+
+588
+00:50:44,228 --> 00:50:47,869  X1:000 X2:719 Y1:360 Y2:431
+...matarlo. ¿Puedes creerlo?
+Le dije: "Corre, Stanley, corre.
+
+589
+00:50:47,986 --> 00:50:50,560  X1:000 X2:719 Y1:396 Y2:431
+Vamos, corre, ¡huye, ocúltate!" .
+
+590
+00:50:50,665 --> 00:50:55,457  X1:000 X2:719 Y1:360 Y2:431
+Nos dimos la mano, como amigos,
+me di vuelta y me fui.
+
+591
+00:50:55,710 --> 00:50:59,873  X1:000 X2:719 Y1:360 Y2:431
+Y la rata me dispara en la
+espalda y la bala
+
+592
+00:50:59,989 --> 00:51:01,933  X1:000 X2:719 Y1:396 Y2:431
+...sale por aquí.
+
+593
+00:51:02,042 --> 00:51:04,438  X1:000 X2:719 Y1:396 Y2:431
+¿Y qué hiciste?
+
+594
+00:51:04,825 --> 00:51:07,186  X1:000 X2:719 Y1:360 Y2:431
+Pensé que Stanley
+ya no me agradaba.
+
+595
+00:51:08,235 --> 00:51:11,876  X1:000 X2:719 Y1:396 Y2:431
+Le llevó mucho tiempo morir.
+
+596
+00:51:14,497 --> 00:51:17,652  X1:000 X2:719 Y1:360 Y2:431
+Y la moraleja es:
+" Nunca te acerques demasiado" .
+
+597
+00:51:31,197 --> 00:51:32,205  X1:000 X2:719 Y1:396 Y2:431
+¿Perdón?
+
+598
+00:51:35,720 --> 00:51:38,947  X1:000 X2:719 Y1:360 Y2:431
+¡Perdón! No quiero interrumpir
+pero...
+
+599
+00:51:39,060 --> 00:51:40,828  X1:000 X2:719 Y1:396 Y2:431
+¿tú ibas a matarme?
+
+600
+00:51:41,287 --> 00:51:43,613  X1:000 X2:719 Y1:396 Y2:431
+¿Ese era el plan?
+
+601
+00:51:45,462 --> 00:51:46,815  X1:000 X2:719 Y1:396 Y2:431
+¿Y qué harás ahora?
+
+602
+00:51:47,132 --> 00:51:50,465  X1:000 X2:719 Y1:360 Y2:431
+-No tengo planes.
+-¿Quieres ayudarnos?
+
+603
+00:51:50,611 --> 00:51:55,653  X1:000 X2:719 Y1:360 Y2:431
+-Es decir, Frankie Figs y...
+-¿Me estás ofreciendo trabajo?
+
+604
+00:51:57,222 --> 00:52:00,662  X1:000 X2:719 Y1:360 Y2:431
+-Sólo si te interesa.
+-Sería un honor.
+
+605
+00:52:00,770 --> 00:52:03,997  X1:000 X2:719 Y1:360 Y2:431
+Sería como un sueño
+hecho realidad.
+
+606
+00:52:04,945 --> 00:52:08,006  X1:000 X2:719 Y1:360 Y2:431
+-¿Quién es la marca?
+-Janni Gogolak.
+
+607
+00:52:09,747 --> 00:52:16,035  X1:000 X2:719 Y1:360 Y2:431
+¿Janni Gogolak?
+¡Me siento mejor!
+
+608
+00:52:20,880 --> 00:52:23,062  X1:000 X2:719 Y1:360 Y2:431
+¡Me asustó el teléfono!
+¡Otra vez!
+
+609
+00:52:26,099 --> 00:52:27,795  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué te ocurre?
+-No sé.
+
+610
+00:52:34,797 --> 00:52:36,150  X1:000 X2:719 Y1:396 Y2:431
+Muy bien, nos vemos.
+
+611
+00:52:36,815 --> 00:52:40,456  X1:000 X2:719 Y1:360 Y2:431
+-¿Buenas noticias?
+-Muy buenas. Janni Gogo
+
+612
+00:52:40,572 --> 00:52:44,047  X1:000 X2:719 Y1:360 Y2:431
+viene en camino,
+junto con mi esposa.
+
+613
+00:52:44,191 --> 00:52:47,216  X1:000 X2:719 Y1:360 Y2:431
+-¿Tu esposa?
+-Oh, tiene un... ¿Por qué?
+
+614
+00:52:47,322 --> 00:52:49,374  X1:000 X2:719 Y1:360 Y2:431
+Janni supone que yo
+me encargaré de ella...
+
+615
+00:52:49,478 --> 00:52:52,076  X1:000 X2:719 Y1:360 Y2:431
+-y él se encargará de mí.
+-¿Y qué harás?
+
+616
+00:52:52,193 --> 00:52:56,120  X1:000 X2:719 Y1:360 Y2:431
+-¿Tratarás de salvarla?
+-No, yo también la quiero muerta.
+
+617
+00:52:56,228 --> 00:52:58,968  X1:000 X2:719 Y1:360 Y2:431
+-¿En serio?
+-Sí. ¿Tienes un problema?
+
+618
+00:52:59,081 --> 00:53:00,777  X1:000 X2:719 Y1:396 Y2:431
+¿Por qué? No la conozco.
+
+619
+00:53:00,891 --> 00:53:04,224  X1:000 X2:719 Y1:360 Y2:431
+¡No lo puedo creer!
+Están hablando tranquilamente...
+
+620
+00:53:04,369 --> 00:53:07,525  X1:000 X2:719 Y1:360 Y2:431
+de matar a una mujer inocente
+y bella, cuyo único crimen...
+
+621
+00:53:07,640 --> 00:53:09,966  X1:000 X2:719 Y1:396 Y2:431
+fue casarse contigo, Jimmy!
+
+622
+00:53:10,075 --> 00:53:11,772  X1:000 X2:719 Y1:396 Y2:431
+¡No quiero escuchar!
+
+623
+00:53:12,302 --> 00:53:14,212  X1:000 X2:719 Y1:396 Y2:431
+¿Saben qué haré?
+
+624
+00:53:14,807 --> 00:53:19,493  X1:000 X2:719 Y1:396 Y2:431
+Voy a... ¡Me voy!
+
+625
+00:53:24,897 --> 00:53:26,391  X1:000 X2:719 Y1:396 Y2:431
+¿Se desliza o qué?
+
+626
+00:54:02,333 --> 00:54:03,341  X1:000 X2:719 Y1:396 Y2:431
+¡Responde!
+
+627
+00:54:07,968 --> 00:54:09,950  X1:000 X2:719 Y1:396 Y2:431
+Es mi teléfono. Gracias.
+
+628
+00:54:16,945 --> 00:54:18,475  X1:000 X2:719 Y1:360 Y2:431
+-¿Quién era?
+-Colgaron.
+
+629
+00:54:18,580 --> 00:54:19,932  X1:000 X2:719 Y1:396 Y2:431
+¿Esperabas un llamado?
+
+630
+00:54:20,493 --> 00:54:22,819  X1:000 X2:719 Y1:360 Y2:431
+Explícame porqué tendría
+que interesarte.
+
+631
+00:54:23,278 --> 00:54:27,061  X1:000 X2:719 Y1:360 Y2:431
+Busca su maleta.
+Es la hora de salir.
+
+632
+00:55:06,280 --> 00:55:07,489  X1:000 X2:719 Y1:396 Y2:431
+Oh, ¡Dios mío!
+
+633
+00:55:15,325 --> 00:55:17,923  X1:000 X2:719 Y1:360 Y2:431
+-¿No te agrada la Walter?
+-Creo que debes elegir...
+
+634
+00:55:18,040 --> 00:55:20,151  X1:000 X2:719 Y1:360 Y2:431
+-...lo que resulte más cómodo.
+-Es la que usa James Bond.
+
+635
+00:55:20,266 --> 00:55:21,760  X1:000 X2:719 Y1:360 Y2:431
+-¿En serio?
+-Sí.
+
+636
+00:55:29,034 --> 00:55:32,438  X1:000 X2:719 Y1:396 Y2:431
+Hola. Yo no...
+
+637
+00:55:38,288 --> 00:55:40,790  X1:000 X2:719 Y1:360 Y2:431
+¿Puedo intentar convencerlos
+de no hacer esto?
+
+638
+00:55:41,837 --> 00:55:43,332  X1:000 X2:719 Y1:396 Y2:431
+Oz, relájate. Te prometo
+
+639
+00:55:43,438 --> 00:55:45,691  X1:000 X2:719 Y1:360 Y2:431
+que nadie sabrá
+que tú estuviste en esto.
+
+640
+00:55:45,804 --> 00:55:48,057  X1:000 X2:719 Y1:360 Y2:431
+-Pero no es el punto.
+-¿Cuál es el punto?
+
+641
+00:55:48,169 --> 00:55:51,751  X1:000 X2:719 Y1:360 Y2:431
+-¡Quieres matar a tu esposa!
+-Pues...
+
+642
+00:55:55,615 --> 00:55:58,675  X1:000 X2:719 Y1:360 Y2:431
+Sí. Tengo una buena razón
+para matar a mi esposa.
+
+643
+00:56:01,250 --> 00:56:03,788  X1:000 X2:719 Y1:360 Y2:431
+Diez millones de buenas
+razones para matarla.
+
+644
+00:56:04,730 --> 00:56:10,045  X1:000 X2:719 Y1:360 Y2:431
+¿Y si yo digo que no?
+¿Si digo que no lo permitiré?
+
+645
+00:56:16,141 --> 00:56:19,237  X1:000 X2:719 Y1:360 Y2:431
+Eres el sujeto más tembloroso
+que he visto.
+
+646
+00:56:19,343 --> 00:56:21,703  X1:000 X2:719 Y1:360 Y2:431
+-¿Ves por qué no pude matarlo?
+-Lo adoro.
+
+647
+00:56:22,474 --> 00:56:27,409  X1:000 X2:719 Y1:396 Y2:431
+Oz, vamos, relájate. Siéntate...
+
+648
+00:56:28,041 --> 00:56:33,984  X1:000 X2:719 Y1:360 Y2:431
+en tu silla favorita. Toma
+otro martini. Y escúchame.
+
+649
+00:56:34,094 --> 00:56:36,454  X1:000 X2:719 Y1:396 Y2:431
+Lo quieras o no,
+
+650
+00:56:36,564 --> 00:56:39,755  X1:000 X2:719 Y1:360 Y2:431
+-...todo ocurrirá hoy,
+y tú me ayudarás -¿Ayudar?
+
+651
+00:56:39,869 --> 00:56:43,452  X1:000 X2:719 Y1:360 Y2:431
+Sí. Irás a buscar a Janni,
+con Frankie...
+
+652
+00:56:43,557 --> 00:56:46,511  X1:000 X2:719 Y1:360 Y2:431
+al avión, porque si tú no estás
+Janni sospechará...
+
+653
+00:56:46,619 --> 00:56:49,465  X1:000 X2:719 Y1:360 Y2:431
+y tomará el avión
+de regreso a Chicago.
+
+654
+00:56:49,577 --> 00:56:51,273  X1:000 X2:719 Y1:360 Y2:431
+-..y no queremos eso.
+-¡Jimmy!
+
+655
+00:56:51,386 --> 00:56:54,612  X1:000 X2:719 Y1:360 Y2:431
+Oz, es así como tiene
+que ser, ¿eh?
+
+656
+00:56:54,760 --> 00:57:00,075  X1:000 X2:719 Y1:360 Y2:431
+Y si te digo esto,
+es como un amigo,
+
+657
+00:57:00,188 --> 00:57:03,901  X1:000 X2:719 Y1:360 Y2:431
+porque si tú nos vendes...
+Yo detestaría...
+
+658
+00:57:08,329 --> 00:57:11,555  X1:000 X2:719 Y1:360 Y2:431
+detestaría tener que matarte.
+Lo detestaría.
+
+659
+00:57:11,669 --> 00:57:14,480  X1:000 X2:719 Y1:360 Y2:431
+Más que la mayonesa.
+Tú sabes...
+
+660
+00:57:14,592 --> 00:57:16,644  X1:000 X2:719 Y1:360 Y2:431
+-cuánto detesto la mayonesa.
+-Sí.
+
+661
+00:57:16,749 --> 00:57:19,110  X1:000 X2:719 Y1:360 Y2:431
+Además, confía en mí.
+Quieres muerto a Janni Gogolak.
+
+662
+00:57:19,219 --> 00:57:22,374  X1:000 X2:719 Y1:360 Y2:431
+¡No! ¡Te equivocas!
+¡No quiero a nadie muerto!
+
+663
+00:57:24,577 --> 00:57:25,477  X1:000 X2:719 Y1:360 Y2:431
+Si no matamos a
+Janni Gogolak...
+
+664
+00:57:25,656 --> 00:57:26,830  X1:000 X2:719 Y1:396 Y2:431
+él te matará a ti.
+
+665
+00:57:26,942 --> 00:57:28,710  X1:000 X2:719 Y1:396 Y2:431
+Los Gogolaks no dejan testigos.
+
+666
+00:57:28,857 --> 00:57:30,838  X1:000 X2:719 Y1:396 Y2:431
+¡Maldición, Jimmy!
+
+667
+00:57:30,944 --> 00:57:33,482  X1:000 X2:719 Y1:360 Y2:431
+¿Por qué tuviste que mudarte
+junto a mi casa?
+
+668
+00:57:36,093 --> 00:57:38,145  X1:000 X2:719 Y1:360 Y2:431
+Oz, ¿sabes qué clase de
+suelo tienen...
+
+669
+00:57:38,251 --> 00:57:40,789  X1:000 X2:719 Y1:360 Y2:431
+en este jardín? Sólo llevo
+dos días aquí y ya tengo...
+
+670
+00:57:40,894 --> 00:57:42,626  X1:000 X2:719 Y1:360 Y2:431
+-una planta de tomates...
+-Oh ¡Dios mío!
+
+671
+00:57:53,142 --> 00:57:54,636  X1:000 X2:719 Y1:396 Y2:431
+Eh, ¿por qué te detuviste?
+
+672
+00:57:54,741 --> 00:57:57,030  X1:000 X2:719 Y1:360 Y2:431
+-¿Lo harás esta noche?
+-¿Esta noche? Vamos, ¡no pierdas...
+
+673
+00:57:57,142 --> 00:57:59,716  X1:000 X2:719 Y1:360 Y2:431
+-...el control!
+-¿Por diez mil?
+
+674
+00:57:59,821 --> 00:58:02,703  X1:000 X2:719 Y1:360 Y2:431
+¡Espera! Dijiste que
+lo haríamos por 1 5.
+
+675
+00:58:02,813 --> 00:58:05,968  X1:000 X2:719 Y1:360 Y2:431
+Cambié de idea. Pero si tú
+crees que debería buscar...
+
+676
+00:58:06,084 --> 00:58:10,639  X1:000 X2:719 Y1:360 Y2:431
+-...a otra persona..
+-No! No, no, no! Mira, ¿por qué...
+
+677
+00:58:10,885 --> 00:58:16,377  X1:000 X2:719 Y1:360 Y2:431
+-...no lo dejamos en 1 2 y medio?
+-Puedo darte 1 2,5. Mientras...
+
+678
+00:58:16,487 --> 00:58:19,820  X1:000 X2:719 Y1:360 Y2:431
+-...mi esposo no...
+-No. Te lo prometo.
+
+679
+00:58:22,367 --> 00:58:24,834  X1:000 X2:719 Y1:360 Y2:431
+-¿Tú debes ser...?
+-Jill St Clair.
+
+680
+00:58:24,941 --> 00:58:28,310  X1:000 X2:719 Y1:360 Y2:431
+Sr. Figueroa, el trabajo que
+usted hizo con Kevin Vincent,
+
+681
+00:58:28,420 --> 00:58:30,957  X1:000 X2:719 Y1:360 Y2:431
+y el golpe a Ronald
+Davidson...
+
+682
+00:58:31,342 --> 00:58:35,305  X1:000 X2:719 Y1:360 Y2:431
+-...son obras de arte.
+-Veo que has hecho tu tarea.
+
+683
+00:58:35,413 --> 00:58:38,675  X1:000 X2:719 Y1:360 Y2:431
+-Guardo los recortes.
+-¡Frankie!
+
+684
+00:58:38,788 --> 00:58:41,528  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué ocurre, hombre?
+-Quiero que busques a Oz.
+
+685
+00:58:41,641 --> 00:58:44,832  X1:000 X2:719 Y1:360 Y2:431
+Repasemos una vez más.
+Para ver si puedo hacerlo.
+
+686
+00:58:49,086 --> 00:58:51,755  X1:000 X2:719 Y1:360 Y2:431
+-Una dulzura.
+-Tiene todo el potencial.
+
+687
+00:59:01,263 --> 00:59:02,543  X1:000 X2:719 Y1:396 Y2:431
+Hora de bailar.
+
+688
+01:00:04,584 --> 01:00:06,601  X1:000 X2:719 Y1:360 Y2:431
+-Tengo el mismo automóvil.
+-¿En serio?
+
+689
+01:00:33,391 --> 01:00:34,400  X1:000 X2:719 Y1:396 Y2:431
+Que nadie se mueva.
+
+690
+01:00:38,610 --> 01:00:39,998  X1:000 X2:719 Y1:396 Y2:431
+Todos callados.
+
+691
+01:01:03,591 --> 01:01:04,979  X1:000 X2:719 Y1:396 Y2:431
+Esto me encantará.
+
+692
+01:01:06,653 --> 01:01:10,887  X1:000 X2:719 Y1:360 Y2:431
+-¿Ahora que?
+-Ahora, esperamos hasta que...
+
+693
+01:01:15,073 --> 01:01:16,081  X1:000 X2:719 Y1:396 Y2:431
+se duerma.
+
+694
+01:01:46,802 --> 01:01:50,385  X1:000 X2:719 Y1:360 Y2:431
+Dulces sueños, Jimmy.
+Comencemos.
+
+695
+01:02:14,497 --> 01:02:15,884  X1:000 X2:719 Y1:396 Y2:431
+Tenemos compañía
+
+696
+01:02:22,568 --> 01:02:23,849  X1:000 X2:719 Y1:396 Y2:431
+¿Alguien que conocemos?
+
+697
+01:02:23,960 --> 01:02:28,823  X1:000 X2:719 Y1:360 Y2:431
+-La esposa de Oz y un sujeto.
+-EI nuevo asesino, tu reemplazo.
+
+698
+01:02:33,144 --> 01:02:37,178  X1:000 X2:719 Y1:360 Y2:431
+Vigílala.
+Me encantan tus pantalones.
+
+699
+01:02:38,920 --> 01:02:41,032  X1:000 X2:719 Y1:360 Y2:431
+¿Qué es tu esposo?
+¿Un malvado?
+
+700
+01:02:41,147 --> 01:02:47,197  X1:000 X2:719 Y1:360 Y2:431
+No, todo el mundo lo quiere
+y quizás eso es...
+
+701
+01:02:47,305 --> 01:02:49,287  X1:000 X2:719 Y1:396 Y2:431
+...lo que más detesto de él.
+
+702
+01:02:49,393 --> 01:02:52,062  X1:000 X2:719 Y1:396 Y2:431
+Revisémoslo una vez más.
+
+703
+01:02:52,176 --> 01:02:55,165  X1:000 X2:719 Y1:360 Y2:431
+-¿Para qué diablos?
+-Para saber si comprendí.
+
+704
+01:02:55,273 --> 01:02:57,942  X1:000 X2:719 Y1:396 Y2:431
+¿Quieres que muera...
+
+705
+01:02:58,056 --> 01:03:00,725  X1:000 X2:719 Y1:360 Y2:431
+-...de una forma en especial?
+-¿Qué me importa? Estoy de viaje...
+
+706
+01:03:07,171 --> 01:03:08,594  X1:000 X2:719 Y1:396 Y2:431
+Dentista, trae la herramienta.
+
+707
+01:03:13,295 --> 01:03:14,303  X1:000 X2:719 Y1:396 Y2:431
+¡Hoy!
+
+708
+01:03:35,214 --> 01:03:39,971  X1:000 X2:719 Y1:360 Y2:431
+-¡No puede ser...!
+Eres casado, ¿verdad? -Sí.
+
+709
+01:03:40,084 --> 01:03:41,923  X1:000 X2:719 Y1:396 Y2:431
+¿Tu esposa tiene...?
+
+710
+01:03:43,564 --> 01:03:46,233  X1:000 X2:719 Y1:396 Y2:431
+¿Productos femeninos? Sí.
+
+711
+01:03:46,347 --> 01:03:49,372  X1:000 X2:719 Y1:360 Y2:431
+Están aquí.
+Te mostraré.
+
+712
+01:03:52,958 --> 01:03:53,966  X1:000 X2:719 Y1:396 Y2:431
+No "tetar" .
+
+713
+01:03:55,671 --> 01:03:57,474  X1:000 X2:719 Y1:360 Y2:431
+-¡No te tardes!
+-Seguro.
+
+714
+01:04:00,264 --> 01:04:03,040  X1:000 X2:719 Y1:360 Y2:431
+Haces un ruido, sale de la
+cama a ver qué ocurre
+
+715
+01:04:03,151 --> 01:04:05,891  X1:000 X2:719 Y1:396 Y2:431
+y lo matas. ¿Entendido?
+
+716
+01:04:06,108 --> 01:04:08,848  X1:000 X2:719 Y1:360 Y2:431
+-¿La parte de la muerte?
+-Luego, registras un poco...
+
+717
+01:04:08,961 --> 01:04:10,693  X1:000 X2:719 Y1:360 Y2:431
+Ia casa, para que
+parezca un robo...
+
+718
+01:04:10,806 --> 01:04:14,032  X1:000 X2:719 Y1:360 Y2:431
+apoyas el trasero en el automóvil
+y regresamos a las cataratas.
+
+719
+01:04:16,476 --> 01:04:18,729  X1:000 X2:719 Y1:360 Y2:431
+Donde me pagarás mis otros
+cinco mil dólares.
+
+720
+01:04:18,842 --> 01:04:22,483  X1:000 X2:719 Y1:360 Y2:431
+-¡Mi madre los tiene allí!
+-¡Espera! ¿Tu madre sabe...
+
+721
+01:04:22,600 --> 01:04:25,826  X1:000 X2:719 Y1:360 Y2:431
+-...sobre esto?
+-Lo desea tanto como yo.
+
+722
+01:04:25,940 --> 01:04:30,174  X1:000 X2:719 Y1:396 Y2:431
+Y yo lo deseo mucho, mucho.
+
+723
+01:04:33,176 --> 01:04:35,228  X1:000 X2:719 Y1:360 Y2:431
+-¡Te matarán!
+-¿Cómo?
+
+724
+01:04:35,333 --> 01:04:38,358  X1:000 X2:719 Y1:360 Y2:431
+Apenas termine con él,
+Janni vendrá por ti.
+
+725
+01:04:38,465 --> 01:04:40,825  X1:000 X2:719 Y1:396 Y2:431
+Vine para advertírtelo.
+
+726
+01:04:45,214 --> 01:04:46,803  X1:000 X2:719 Y1:360 Y2:431
+Janni no matará a nadie.
+Jimmy está arriba...
+
+727
+01:04:46,919 --> 01:04:48,413  X1:000 X2:719 Y1:396 Y2:431
+...esperándolo.
+
+728
+01:04:48,519 --> 01:04:49,835  X1:000 X2:719 Y1:360 Y2:431
+Jimmy y Frankie, están...
+¿Cómo se dice?
+
+729
+01:04:49,946 --> 01:04:52,128  X1:000 X2:719 Y1:360 Y2:431
+¡Emboscando!
+¿Tú emboscas con ellos?
+
+730
+01:04:52,242 --> 01:04:54,389  X1:000 X2:719 Y1:396 Y2:431
+Tengo que fingir que embosco...
+
+731
+01:04:54,504 --> 01:04:56,615  X1:000 X2:719 Y1:396 Y2:431
+Pero yo... tengo un plan.
+
+732
+01:05:01,010 --> 01:05:02,955  X1:000 X2:719 Y1:396 Y2:431
+Era hora. Quédense aquí.
+
+733
+01:05:14,857 --> 01:05:18,368  X1:000 X2:719 Y1:360 Y2:431
+-¿Los conoces?
+-No.
+
+734
+01:05:26,164 --> 01:05:28,762  X1:000 X2:719 Y1:360 Y2:431
+-¿No es Janni Gogolak?
+-¡De la banda Gogolak! Es el que...
+
+735
+01:05:28,877 --> 01:05:31,475  X1:000 X2:719 Y1:360 Y2:431
+busca a Jimmy " EI Tulipán"
+nuestro vecino.
+
+736
+01:05:31,662 --> 01:05:35,516  X1:000 X2:719 Y1:360 Y2:431
+Jimmy " EI Tulipán" ?
+¡Espera!
+
+737
+01:05:49,718 --> 01:05:54,166  X1:000 X2:719 Y1:360 Y2:431
+-¿Quién es?
+-No sé. No es correo.
+
+738
+01:06:43,923 --> 01:06:45,940  X1:000 X2:719 Y1:396 Y2:431
+Hola, ¿buscan a alguien?
+
+739
+01:06:57,771 --> 01:06:59,573  X1:000 X2:719 Y1:360 Y2:431
+Hola, Janni,
+¡cuidado con la cabeza!
+
+740
+01:07:16,107 --> 01:07:17,909  X1:000 X2:719 Y1:360 Y2:431
+Entraste a hurgar
+a la casa...
+
+741
+01:07:18,020 --> 01:07:19,609  X1:000 X2:719 Y1:396 Y2:431
+...creyendo que podías matarme.
+
+742
+01:07:22,125 --> 01:07:24,106  X1:000 X2:719 Y1:360 Y2:431
+Qué buenos son ustedes.
+¡De verdad!
+
+743
+01:07:24,213 --> 01:07:25,565  X1:000 X2:719 Y1:396 Y2:431
+¡Adiós, Janni!
+
+744
+01:07:53,368 --> 01:07:55,100  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué ocurre?
+-Oz escapó con tu esposa...
+
+745
+01:07:55,212 --> 01:07:56,837  X1:000 X2:719 Y1:360 Y2:431
+y el asesino de Sophie
+está afuera.
+
+746
+01:07:56,952 --> 01:08:00,427  X1:000 X2:719 Y1:360 Y2:431
+Yo me encargaré.
+Tú vístete.
+
+747
+01:08:00,674 --> 01:08:03,628  X1:000 X2:719 Y1:360 Y2:431
+¿Sabes?
+Mejor quédate así.
+
+748
+01:08:03,771 --> 01:08:06,238  X1:000 X2:719 Y1:360 Y2:431
+En 60 segundos, sacarás la
+cabeza por la ventana.
+
+749
+01:08:10,276 --> 01:08:12,494  X1:000 X2:719 Y1:396 Y2:431
+Eh, buen trabajo.
+
+750
+01:08:14,870 --> 01:08:17,965  X1:000 X2:719 Y1:360 Y2:431
+-Gracias, Jimmy.
+-Ya regreso.
+
+751
+01:08:20,437 --> 01:08:22,168  X1:000 X2:719 Y1:360 Y2:431
+No puedo pensar en nada
+más atractivo...
+
+752
+01:08:22,280 --> 01:08:24,498  X1:000 X2:719 Y1:360 Y2:431
+que una mujer desnuda
+y atractiva, con un arma.
+
+753
+01:08:24,680 --> 01:08:28,808  X1:000 X2:719 Y1:360 Y2:431
+-Ustedes saben cómo divertirse.
+-Ni se te ocurra.
+
+754
+01:08:31,918 --> 01:08:33,306  X1:000 X2:719 Y1:396 Y2:431
+Adiós, dulce trasero.
+
+755
+01:08:41,312 --> 01:08:42,699  X1:000 X2:719 Y1:396 Y2:431
+¿Puedo ayudarlo?
+
+756
+01:08:58,777 --> 01:09:00,888  X1:000 X2:719 Y1:360 Y2:431
+-Ya puedes vestirte.
+-Sí.
+
+757
+01:09:17,077 --> 01:09:18,773  X1:000 X2:719 Y1:360 Y2:431
+-¿Dónde lo quieres?
+-Llévalo allí.
+
+758
+01:09:28,211 --> 01:09:30,263  X1:000 X2:719 Y1:396 Y2:431
+¿Por qué Oz huyó con mi esposa?
+
+759
+01:09:30,368 --> 01:09:33,428  X1:000 X2:719 Y1:360 Y2:431
+-Puedo llamarlo al localizador.
+-Pregúntale.
+
+760
+01:09:33,534 --> 01:09:35,751  X1:000 X2:719 Y1:396 Y2:431
+¡Qué mierda!
+
+761
+01:09:40,387 --> 01:09:42,332  X1:000 X2:719 Y1:360 Y2:431
+Quizás no nos seguirá.
+Quizás nos dejará ir.
+
+762
+01:09:43,240 --> 01:09:47,309  X1:000 X2:719 Y1:360 Y2:431
+Podría hablar con él, razonar.
+Somos amigos...
+
+763
+01:09:47,415 --> 01:09:49,633  X1:000 X2:719 Y1:360 Y2:431
+Eso creyó
+Harry Laughwoods.
+
+764
+01:09:49,781 --> 01:09:54,265  X1:000 X2:719 Y1:360 Y2:431
+¿Qué le ocurrió a Laughwoods?
+No quiero saber...
+
+765
+01:09:54,374 --> 01:09:58,443  X1:000 X2:719 Y1:360 Y2:431
+qué le ocurrió...
+...a Harry Laughwoods!
+
+766
+01:10:01,854 --> 01:10:04,700  X1:000 X2:719 Y1:396 Y2:431
+Debe ser Jimmy.
+
+767
+01:10:08,603 --> 01:10:09,919  X1:000 X2:719 Y1:396 Y2:431
+Jimmy, soy yo.
+
+768
+01:10:11,596 --> 01:10:13,672  X1:000 X2:719 Y1:396 Y2:431
+Oz, ¿cómo se te ocurrió...
+
+769
+01:10:13,787 --> 01:10:15,140  X1:000 X2:719 Y1:396 Y2:431
+...escaparte con Cynthia?
+
+770
+01:10:15,249 --> 01:10:18,890  X1:000 X2:719 Y1:360 Y2:431
+Lo lamento, no puedo permitir
+que la mates.
+
+771
+01:10:19,006 --> 01:10:20,738  X1:000 X2:719 Y1:360 Y2:431
+¿Por qué dices
+que no puedes permitirlo?
+
+772
+01:10:20,851 --> 01:10:22,131  X1:000 X2:719 Y1:396 Y2:431
+¿Qué tiene que ver contigo?
+
+773
+01:10:22,242 --> 01:10:23,866  X1:000 X2:719 Y1:396 Y2:431
+Jimmy, estoy enamorado de ella.
+
+774
+01:10:31,079 --> 01:10:32,881  X1:000 X2:719 Y1:360 Y2:431
+-¿Cómo dijiste?
+-La amo.
+
+775
+01:10:37,551 --> 01:10:39,009  X1:000 X2:719 Y1:396 Y2:431
+¿Quieres escucharte?
+
+776
+01:10:39,116 --> 01:10:40,990  X1:000 X2:719 Y1:360 Y2:431
+¿Cómo que la amas?
+¡Acabas de conocerla!
+
+777
+01:10:41,099 --> 01:10:43,696  X1:000 X2:719 Y1:360 Y2:431
+-¡Dice que está enamorado de
+Cynthia! -Mierda!
+
+778
+01:10:43,813 --> 01:10:45,545  X1:000 X2:719 Y1:360 Y2:431
+-¡Es ella!
+-¿Ella qué?
+
+779
+01:10:45,657 --> 01:10:48,195  X1:000 X2:719 Y1:360 Y2:431
+-La que se ligó en Chicago.
+-¿La que ...?
+
+780
+01:10:54,842 --> 01:10:58,661  X1:000 X2:719 Y1:360 Y2:431
+-¿Te ligaste a mi mujer, Oz?
+-Yo no...
+
+781
+01:10:58,773 --> 01:11:02,486  X1:000 X2:719 Y1:360 Y2:431
+-...lo expresaría exactamente así.
+-¡Quiero aclarar esto!
+
+782
+01:11:02,601 --> 01:11:05,756  X1:000 X2:719 Y1:360 Y2:431
+Fuiste a Chicago y
+tuviste una sesión sexual
+
+783
+01:11:05,871 --> 01:11:09,453  X1:000 X2:719 Y1:360 Y2:431
+con mi esposa? ¿Es eso lo
+que quieres decirme? ¿Es eso...?
+
+784
+01:11:09,559 --> 01:11:13,521  X1:000 X2:719 Y1:360 Y2:431
+-¡Juro por Dios...!
+-Está un poco molesto.
+
+785
+01:11:13,630 --> 01:11:15,741  X1:000 X2:719 Y1:360 Y2:431
+Me las ingenié para incomodar
+a un asesino a sueldo.
+
+786
+01:11:19,614 --> 01:11:22,152  X1:000 X2:719 Y1:360 Y2:431
+¡Tú te quedas allí!
+¡Esto es una locura!
+
+787
+01:11:22,258 --> 01:11:24,547  X1:000 X2:719 Y1:360 Y2:431
+-¡Oz, un semental!
+-Un semental muerto.
+
+788
+01:11:26,085 --> 01:11:28,931  X1:000 X2:719 Y1:360 Y2:431
+Dile a Jimmy que hallé
+la forma de resolver esto.
+
+789
+01:11:29,042 --> 01:11:31,639  X1:000 X2:719 Y1:360 Y2:431
+¿Ustedes tienen un par
+de cadáveres libres?
+
+790
+01:11:31,756 --> 01:11:35,160  X1:000 X2:719 Y1:360 Y2:431
+Sí. Y escucha esto.
+Uno de ellos era policía.
+
+791
+01:11:35,478 --> 01:11:37,910  X1:000 X2:719 Y1:360 Y2:431
+¿Qué dice?
+¿Qué dice?
+
+792
+01:11:39,375 --> 01:11:40,656  X1:000 X2:719 Y1:360 Y2:431
+Dile que se quede
+allí donde está...
+
+793
+01:11:40,767 --> 01:11:42,748  X1:000 X2:719 Y1:396 Y2:431
+¡que yo voy en camino!
+
+794
+01:11:42,855 --> 01:11:47,754  X1:000 X2:719 Y1:360 Y2:431
+Se lo diré a los muchachos
+y te llamaré luego.
+
+795
+01:11:50,648 --> 01:11:53,079  X1:000 X2:719 Y1:396 Y2:431
+Jimmy, ¿quieres ir al dentista?
+
+796
+01:11:57,049 --> 01:12:00,383  X1:000 X2:719 Y1:360 Y2:431
+Lo decías en serio,
+¿verdad? Lo que dijiste.
+
+797
+01:12:00,598 --> 01:12:04,074  X1:000 X2:719 Y1:396 Y2:431
+¿Qué cosa? ¿Que te amo? ¡Seguro!
+
+798
+01:12:04,182 --> 01:12:05,712  X1:000 X2:719 Y1:396 Y2:431
+¿De qué creíste que se trataba?
+
+799
+01:12:07,835 --> 01:12:10,160  X1:000 X2:719 Y1:360 Y2:431
+Sexo. Es decir...
+Sexo a lo grande!
+
+800
+01:12:10,271 --> 01:12:13,817  X1:000 X2:719 Y1:396 Y2:431
+Fue muy bueno, sí.
+
+801
+01:12:16,185 --> 01:12:17,988  X1:000 X2:719 Y1:396 Y2:431
+Pero ¿fue sólo eso para ti?
+
+802
+01:12:20,360 --> 01:12:22,127  X1:000 X2:719 Y1:360 Y2:431
+No me malentiendas, Oz.
+Te quiero mucho.
+
+803
+01:12:22,239 --> 01:12:25,429  X1:000 X2:719 Y1:360 Y2:431
+Fantástico, porque te
+tengo noticias.
+
+804
+01:12:25,579 --> 01:12:28,912  X1:000 X2:719 Y1:360 Y2:431
+Yo no arriesgo mi vida
+sólo si me quieren.
+
+805
+01:12:34,277 --> 01:12:35,308  X1:000 X2:719 Y1:396 Y2:431
+Sí, te quiero.
+
+806
+01:12:42,209 --> 01:12:45,470  X1:000 X2:719 Y1:360 Y2:431
+Pero, quizás,
+esta sensación...
+
+807
+01:12:45,584 --> 01:12:50,234  X1:000 X2:719 Y1:360 Y2:431
+que siento en la boca
+de mi estómago es amor.
+
+808
+01:12:52,716 --> 01:12:53,582  X1:000 X2:719 Y1:396 Y2:431
+Jimmy.
+
+809
+01:12:54,108 --> 01:12:55,318  X1:000 X2:719 Y1:396 Y2:431
+Lo sé.
+
+810
+01:13:02,458 --> 01:13:05,305  X1:000 X2:719 Y1:360 Y2:431
+-Soy yo.
+-Te diré una cosa.
+
+811
+01:13:05,415 --> 01:13:07,776  X1:000 X2:719 Y1:360 Y2:431
+-Tienes agallas.
+-Sí o no.
+
+812
+01:13:08,929 --> 01:13:10,981  X1:000 X2:719 Y1:396 Y2:431
+Jill me contó tu idea.
+
+813
+01:13:15,052 --> 01:13:18,112  X1:000 X2:719 Y1:396 Y2:431
+Creo que vale la pena probar.
+
+814
+01:13:21,941 --> 01:13:24,266  X1:000 X2:719 Y1:360 Y2:431
+-Jimmy, ¡gracias!
+-Quiero decirte...
+
+815
+01:13:25,768 --> 01:13:32,126  X1:000 X2:719 Y1:360 Y2:431
+que estoy decepcionado, Oz. Estoy
+muy decepcionado contigo.
+
+816
+01:13:32,309 --> 01:13:35,334  X1:000 X2:719 Y1:360 Y2:431
+Eres la última persona
+en el mundo a quien
+
+817
+01:13:35,440 --> 01:13:40,897  X1:000 X2:719 Y1:360 Y2:431
+yo quiero decepcionar. Pero todo
+lo que hice fue por amor.
+
+818
+01:13:41,703 --> 01:13:45,771  X1:000 X2:719 Y1:360 Y2:431
+Sí. No importa...
+Te veré en tu consultorio.
+
+819
+01:13:46,574 --> 01:13:49,800  X1:000 X2:719 Y1:360 Y2:431
+Bien. Dame una hora.
+Y no olvides el cadáver.
+
+820
+01:14:01,882 --> 01:14:03,235  X1:000 X2:719 Y1:360 Y2:431
+Merci, Monsieur Boulez,
+recuerde el hilo dental.
+
+821
+01:14:03,621 --> 01:14:05,009  X1:000 X2:719 Y1:396 Y2:431
+Sí, un placer. ¡Adiós!
+
+822
+01:14:07,101 --> 01:14:09,497  X1:000 X2:719 Y1:396 Y2:431
+¡Espera en el barco! ¡Aquí!
+
+823
+01:14:09,884 --> 01:14:12,481  X1:000 X2:719 Y1:360 Y2:431
+Si no te llamo en dos horas,
+vete, desaparece.
+
+824
+01:14:12,876 --> 01:14:14,086  X1:000 X2:719 Y1:396 Y2:431
+Abandona el país.
+
+825
+01:14:16,495 --> 01:14:19,412  X1:000 X2:719 Y1:396 Y2:431
+¡Oz! ¡Ten cuidado!
+
+826
+01:14:24,496 --> 01:14:25,884  X1:000 X2:719 Y1:396 Y2:431
+¡Soy el Sr. Cuidado!
+
+827
+01:15:04,786 --> 01:15:09,020  X1:000 X2:719 Y1:360 Y2:431
+Oz, quería asegurarme que
+eras tú. Están todos adentro.
+
+828
+01:15:10,353 --> 01:15:13,235  X1:000 X2:719 Y1:360 Y2:431
+A propósito, huevos grandes,
+amigo.
+
+829
+01:15:21,729 --> 01:15:22,867  X1:000 X2:719 Y1:396 Y2:431
+EI grande y poderoso Oz.
+
+830
+01:15:27,053 --> 01:15:28,441  X1:000 X2:719 Y1:396 Y2:431
+Será mejor comenzar.
+
+831
+01:16:58,415 --> 01:16:59,695  X1:000 X2:719 Y1:396 Y2:431
+Hasta ahora, todo bien.
+
+832
+01:17:28,684 --> 01:17:31,459  X1:000 X2:719 Y1:396 Y2:431
+Sí, creo que está todo bien.
+
+833
+01:17:35,643 --> 01:17:37,232  X1:000 X2:719 Y1:360 Y2:431
+-¿Barbacoa?
+-¡Barbacoa!
+
+834
+01:17:54,012 --> 01:17:55,400  X1:000 X2:719 Y1:396 Y2:431
+Será una bonita noche.
+
+835
+01:18:02,189 --> 01:18:03,197  X1:000 X2:719 Y1:396 Y2:431
+¡En seguida regreso!
+
+836
+01:18:09,321 --> 01:18:11,053  X1:000 X2:719 Y1:360 Y2:431
+-¿Quién dice que terminamos?
+-¡Así se hace!
+
+837
+01:18:57,959 --> 01:18:59,904  X1:000 X2:719 Y1:360 Y2:431
+Doctor, estos hombres
+quieren verlo.
+
+838
+01:19:03,527 --> 01:19:05,673  X1:000 X2:719 Y1:360 Y2:431
+Disculpe...
+Caballeros, por aquí.
+
+839
+01:19:09,789 --> 01:19:13,467  X1:000 X2:719 Y1:360 Y2:431
+Dr. Oseransky, soy el Sgto.
+Buchanan y él es...
+
+840
+01:19:13,616 --> 01:19:14,896  X1:000 X2:719 Y1:396 Y2:431
+...el oficial Morrisey.
+
+841
+01:19:15,356 --> 01:19:17,159  X1:000 X2:719 Y1:360 Y2:431
+¿Qué puedo hacer
+por ustedes?
+
+842
+01:19:21,897 --> 01:19:25,575  X1:000 X2:719 Y1:360 Y2:431
+¿Usted tiene un Toyota
+Corolla con licencia número...
+
+843
+01:19:25,689 --> 01:19:29,722  X1:000 X2:719 Y1:360 Y2:431
+-...ZSJ959?
+-Sí. ¿Hay un problema?
+
+844
+01:19:29,829 --> 01:19:32,367  X1:000 X2:719 Y1:360 Y2:431
+¿Sabe dónde está su
+vehículo, señor?
+
+845
+01:19:32,473 --> 01:19:34,620  X1:000 X2:719 Y1:360 Y2:431
+Se lo presté a mi vecino.
+Salió a pescar.
+
+846
+01:19:35,187 --> 01:19:39,873  X1:000 X2:719 Y1:360 Y2:431
+-Ese vecino, ¿tiene un nombre?
+-Jimmy Jones.
+
+847
+01:19:43,467 --> 01:19:45,864  X1:000 X2:719 Y1:360 Y2:431
+¿Quiere llevarnos
+a su casa?
+
+848
+01:19:46,250 --> 01:19:49,797  X1:000 X2:719 Y1:360 Y2:431
+Su automóvil fue hallado junto
+a los silos del puerto antiguo.
+
+849
+01:19:49,939 --> 01:19:52,963  X1:000 X2:719 Y1:360 Y2:431
+Había dos cuerpos en el interior.
+Hubo un incendio.
+
+850
+01:19:54,600 --> 01:19:56,545  X1:000 X2:719 Y1:360 Y2:431
+-Oh, ¡Dios mío!
+-Las quemaduras imposibilitaron...
+
+851
+01:19:56,688 --> 01:20:00,329  X1:000 X2:719 Y1:360 Y2:431
+su identificación. Por eso,
+se tomaron impresiones dentales.
+
+852
+01:20:00,516 --> 01:20:03,885  X1:000 X2:719 Y1:360 Y2:431
+Y a partir del registro dental
+pudimos establecer...
+
+853
+01:20:03,994 --> 01:20:06,770  X1:000 X2:719 Y1:360 Y2:431
+que los cuerpos eran de
+Janni Pitor Gogolak y
+
+854
+01:20:06,883 --> 01:20:10,845  X1:000 X2:719 Y1:360 Y2:431
+-James Stephan Tudeski.
+-Eran dos mafiosos...
+
+855
+01:20:10,953 --> 01:20:14,429  X1:000 X2:719 Y1:360 Y2:431
+...del Sindicato del Crimen
+de Chicago.
+
+856
+01:20:15,754 --> 01:20:18,327  X1:000 X2:719 Y1:360 Y2:431
+-¿Y usted cree que James ?
+-Tudeski...
+
+857
+01:20:18,433 --> 01:20:19,713  X1:000 X2:719 Y1:396 Y2:431
+¿Es el Jimmy que conozco?
+
+858
+01:20:19,825 --> 01:20:22,043  X1:000 X2:719 Y1:396 Y2:431
+Es lo que queremos averiguar.
+
+859
+01:20:34,960 --> 01:20:38,399  X1:000 X2:719 Y1:360 Y2:431
+-¿No es el automóvil de Hanson?
+-Ve a ver.
+
+860
+01:20:42,266 --> 01:20:43,654  X1:000 X2:719 Y1:396 Y2:431
+¿Quién es Hanson?
+
+861
+01:20:43,761 --> 01:20:47,307  X1:000 X2:719 Y1:360 Y2:431
+Uno de nuestros hombres.
+Estaba actuando encubierto.
+
+862
+01:20:47,485 --> 01:20:50,154  X1:000 X2:719 Y1:360 Y2:431
+Pero estábamos preocupados,
+porque...
+
+863
+01:20:50,268 --> 01:20:52,000  X1:000 X2:719 Y1:396 Y2:431
+esta mañana no se reportó.
+
+864
+01:21:09,403 --> 01:21:11,835  X1:000 X2:719 Y1:360 Y2:431
+-¿Tu madre sabe sobre esto?
+-Lo desea tanto como yo.
+
+865
+01:21:11,942 --> 01:21:15,418  X1:000 X2:719 Y1:396 Y2:431
+Yyo lo deseo mucho, mucho...
+
+866
+01:21:22,972 --> 01:21:24,561  X1:000 X2:719 Y1:396 Y2:431
+Sí, es el automóvil de Hanson.
+
+867
+01:21:24,711 --> 01:21:27,000  X1:000 X2:719 Y1:360 Y2:431
+Pero no hay señales de Hanson.
+Hallé la cinta.
+
+868
+01:21:40,646 --> 01:21:43,422  X1:000 X2:719 Y1:360 Y2:431
+Dr. Oseransky, ¿puede decirnos
+dónde está su esposa?
+
+869
+01:21:43,533 --> 01:21:46,795  X1:000 X2:719 Y1:360 Y2:431
+Está en las cataratas del
+Niágara, con su madre. ¿Por qué?
+
+870
+01:21:49,344 --> 01:21:51,776  X1:000 X2:719 Y1:360 Y2:431
+Dr. Oseransky, no sé
+cómo decirle esto,
+
+871
+01:21:51,883 --> 01:21:55,323  X1:000 X2:719 Y1:360 Y2:431
+pero parece que su esposa quiso
+contratar alguien que lo mate.
+
+872
+01:21:55,433 --> 01:21:59,537  X1:000 X2:719 Y1:396 Y2:431
+¿Contratar? Oh, Dios mío...
+
+873
+01:22:08,827 --> 01:22:10,215  X1:000 X2:719 Y1:396 Y2:431
+Aquí no se fuma.
+
+874
+01:22:18,221 --> 01:22:19,609  X1:000 X2:719 Y1:396 Y2:431
+¿Adónde está él, Sra. Oseransky?
+
+875
+01:22:19,717 --> 01:22:22,114  X1:000 X2:719 Y1:360 Y2:431
+¡Las preguntas son para usted,
+y es mejor que busque respuestas!
+
+876
+01:22:22,222 --> 01:22:23,230  X1:000 X2:719 Y1:396 Y2:431
+¡Hola, mamá!
+
+877
+01:22:25,702 --> 01:22:27,849  X1:000 X2:719 Y1:360 Y2:431
+¡Puede hacerme preguntas
+hasta ponerse azul...
+
+878
+01:22:27,963 --> 01:22:29,517  X1:000 X2:719 Y1:360 Y2:431
+pero yo quiero hablar
+con mi abogado!
+
+879
+01:22:29,702 --> 01:22:31,256  X1:000 X2:719 Y1:396 Y2:431
+Usted habló con su abogado,
+
+880
+01:22:31,442 --> 01:22:33,174  X1:000 X2:719 Y1:396 Y2:431
+¡él no quiere saber de usted!
+
+881
+01:22:34,086 --> 01:22:37,206  X1:000 X2:719 Y1:360 Y2:431
+Agente Especial Hanson.
+¿Qué hizo con él?
+
+882
+01:22:37,357 --> 01:22:40,133  X1:000 X2:719 Y1:360 Y2:431
+-¡No fui yo!
+-Tenemos su voz en la cinta!
+
+883
+01:22:40,244 --> 01:22:42,818  X1:000 X2:719 Y1:360 Y2:431
+Está escrito en los informes.
+Sabemos que intentó contratarlo...
+
+884
+01:22:42,923 --> 01:22:44,832  X1:000 X2:719 Y1:360 Y2:431
+par matar a su esposo.
+¿Qué ocurrió?
+
+885
+01:22:47,028 --> 01:22:50,741  X1:000 X2:719 Y1:360 Y2:431
+¿EI trató de negarse?
+¡Entonces usted lo mató!
+
+886
+01:22:50,856 --> 01:22:53,429  X1:000 X2:719 Y1:360 Y2:431
+¡Eso no habría ocurrido
+si la chica hacía su trabajo!
+
+887
+01:22:54,891 --> 01:22:57,394  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué chica? -Jill,
+la recepcionista de mi esposo.
+
+888
+01:22:59,901 --> 01:23:01,918  X1:000 X2:719 Y1:360 Y2:431
+Oh, sí. ¿Ella también
+es asesina a sueldo?
+
+889
+01:23:02,023 --> 01:23:03,968  X1:000 X2:719 Y1:360 Y2:431
+¡Sí! ¡Yo la contraté!
+¡Es la asesina!
+
+890
+01:23:12,078 --> 01:23:13,810  X1:000 X2:719 Y1:360 Y2:431
+Sería triste,
+si no fuese tan patético.
+
+891
+01:23:13,923 --> 01:23:19,308  X1:000 X2:719 Y1:360 Y2:431
+-¿Quiere hablar con ella?
+-No, no me parece...
+
+892
+01:23:19,420 --> 01:23:21,329  X1:000 X2:719 Y1:396 Y2:431
+Hmm, no lo culpo.
+
+893
+01:23:21,472 --> 01:23:23,974  X1:000 X2:719 Y1:360 Y2:431
+¿Conocen un buen abogado
+divorcista?
+
+894
+01:23:25,647 --> 01:23:27,865  X1:000 X2:719 Y1:360 Y2:431
+¡Ella fue! ¡Ella es la asesina!
+¡Debe creerme!
+
+895
+01:23:36,781 --> 01:23:38,513  X1:000 X2:719 Y1:360 Y2:431
+¡No te preocupes! Tengo
+todos los moldes
+
+896
+01:23:38,625 --> 01:23:40,498  X1:000 X2:719 Y1:360 Y2:431
+-...y las prótesis dentales.
+-Pero Jimmy...
+
+897
+01:23:40,608 --> 01:23:44,012  X1:000 X2:719 Y1:360 Y2:431
+Yo me encargaré de Jimmy.
+No tendrás que verlo nunca más.
+
+898
+01:23:44,122 --> 01:23:46,897  X1:000 X2:719 Y1:360 Y2:431
+Mientras Jill y tú están en
+el banco, Jimmy y yo estaremos...
+
+899
+01:23:47,010 --> 01:23:49,335  X1:000 X2:719 Y1:360 Y2:431
+-...en el Museo de Bellas Artes.
+-¿Jimmy en el Museo...?
+
+900
+01:23:49,445 --> 01:23:53,300  X1:000 X2:719 Y1:360 Y2:431
+En el Museo hay gente.
+No intentará nada allí.
+
+901
+01:23:55,150 --> 01:23:56,431  X1:000 X2:719 Y1:396 Y2:431
+Bien, si tú lo dices.
+
+902
+01:24:09,346 --> 01:24:11,149  X1:000 X2:719 Y1:396 Y2:431
+¿Dónde está Cynthia?
+
+903
+01:24:12,303 --> 01:24:13,548  X1:000 X2:719 Y1:396 Y2:431
+Nos iremos tú y yo.
+
+904
+01:24:19,505 --> 01:24:21,237  X1:000 X2:719 Y1:360 Y2:431
+Llamaré luego a Cynthia, y
+ella te dirá dónde ir...
+
+905
+01:24:21,348 --> 01:24:23,330  X1:000 X2:719 Y1:360 Y2:431
+cuando te llame por
+ese teléfono.
+
+906
+01:24:23,436 --> 01:24:24,966  X1:000 X2:719 Y1:360 Y2:431
+Escúchalo, parece
+el Sr. Perfecto.
+
+907
+01:24:25,072 --> 01:24:27,610  X1:000 X2:719 Y1:360 Y2:431
+Soy cuidadoso.
+Soy dentista.
+
+908
+01:24:34,466 --> 01:24:35,925  X1:000 X2:719 Y1:396 Y2:431
+Y sin trampas, eh.
+
+909
+01:24:40,728 --> 01:24:42,222  X1:000 X2:719 Y1:396 Y2:431
+AI Museo de Bellas Artes.
+
+910
+01:24:44,903 --> 01:24:46,563  X1:000 X2:719 Y1:360 Y2:431
+¿Crees que si Cynthia
+no cumple su parte...
+
+911
+01:24:46,677 --> 01:24:48,029  X1:000 X2:719 Y1:360 Y2:431
+tú estarás a salvo
+en el Museo?
+
+912
+01:25:03,551 --> 01:25:06,885  X1:000 X2:719 Y1:396 Y2:431
+¿Hola?... Sí.
+
+913
+01:25:09,188 --> 01:25:11,690  X1:000 X2:719 Y1:360 Y2:431
+Espero que hoy no haya
+nada especial en el Museo.
+
+914
+01:25:11,797 --> 01:25:14,050  X1:000 X2:719 Y1:360 Y2:431
+-¿Por qué?
+-Porque no vamos al Museo.
+
+915
+01:25:14,163 --> 01:25:16,179  X1:000 X2:719 Y1:396 Y2:431
+Vamos al amarradero de yates.
+
+916
+01:25:17,190 --> 01:25:21,152  X1:000 X2:719 Y1:360 Y2:431
+-¿EI amarradero?
+-Renté un yate por todo el día.
+
+917
+01:25:22,060 --> 01:25:23,163  X1:000 X2:719 Y1:396 Y2:431
+¿Verdad, Frankie?
+
+918
+01:25:29,923 --> 01:25:31,833  X1:000 X2:719 Y1:396 Y2:431
+Verás, yo también soy cuidadoso.
+
+919
+01:26:16,092 --> 01:26:19,046  X1:000 X2:719 Y1:360 Y2:431
+-¿Tú eres Jill?
+-Un placer.
+
+920
+01:26:21,658 --> 01:26:24,161  X1:000 X2:719 Y1:360 Y2:431
+-¿Dónde está tu arma?
+-¿Por qué crees que tengo un arma?
+
+921
+01:26:37,941 --> 01:26:39,222  X1:000 X2:719 Y1:396 Y2:431
+Arrójala.
+
+922
+01:26:46,535 --> 01:26:47,816  X1:000 X2:719 Y1:396 Y2:431
+Tienes los certificados.
+
+923
+01:26:49,945 --> 01:26:50,953  X1:000 X2:719 Y1:396 Y2:431
+¡AI banco!
+
+924
+01:26:58,017 --> 01:26:59,641  X1:000 X2:719 Y1:360 Y2:431
+Todo parece estar en orden.
+¿Dónde enviaré
+
+925
+01:26:59,756 --> 01:27:01,452  X1:000 X2:719 Y1:360 Y2:431
+-...este dinero?
+-Quiero una transferencia...
+
+926
+01:27:01,565 --> 01:27:03,818  X1:000 X2:719 Y1:360 Y2:431
+a un banco en las Caimanes.
+La cuenta es...
+
+927
+01:27:03,965 --> 01:27:08,272  X1:000 X2:719 Y1:360 Y2:431
+-¿Nos permite hablar un minuto?
+-Seguro. Estaré allí arriba.
+
+928
+01:27:17,534 --> 01:27:22,469  X1:000 X2:719 Y1:360 Y2:431
+Podríamos irnos solas.
+Tú y yo. Y los 1 0 millones.
+
+929
+01:27:29,294 --> 01:27:30,990  X1:000 X2:719 Y1:396 Y2:431
+¿Y? ¿Qué te parece?
+
+930
+01:27:37,574 --> 01:27:40,420  X1:000 X2:719 Y1:396 Y2:431
+Creo... Sé que si lo hiciéramos...
+
+931
+01:27:40,532 --> 01:27:42,679  X1:000 X2:719 Y1:360 Y2:431
+-...Jimmy mataría a Oz.
+-¿Y qué?
+
+932
+01:27:50,830 --> 01:27:53,570  X1:000 X2:719 Y1:360 Y2:431
+-Eres afortunado, Oz.
+-¿Por qué lo dices?
+
+933
+01:27:53,753 --> 01:27:57,358  X1:000 X2:719 Y1:360 Y2:431
+Estás por descubrir si la mujer
+que amas, realmente te ama a ti.
+
+934
+01:27:59,876 --> 01:28:04,111  X1:000 X2:719 Y1:360 Y2:431
+¿Quieres una cerveza? Para mí,
+si yo estuviese en su lugar...
+
+935
+01:28:04,224 --> 01:28:06,965  X1:000 X2:719 Y1:396 Y2:431
+Tomaría el dinero y escaparía.
+
+936
+01:28:10,870 --> 01:28:11,973  X1:000 X2:719 Y1:396 Y2:431
+¿Y tú qué piensas?
+
+937
+01:28:13,375 --> 01:28:17,409  X1:000 X2:719 Y1:360 Y2:431
+Apuesto al amor. Amor para ti
+es dinero para mí.
+
+938
+01:28:18,594 --> 01:28:22,414  X1:000 X2:719 Y1:360 Y2:431
+Como dije,
+detestaría tener que matarte.
+
+939
+01:28:36,790 --> 01:28:40,337  X1:000 X2:719 Y1:360 Y2:431
+-¿Cuándo lo harás?
+-Primero veamos el dinero.
+
+940
+01:28:42,809 --> 01:28:44,718  X1:000 X2:719 Y1:396 Y2:431
+Pero vas a matarlo, ¿sí?
+
+941
+01:28:49,210 --> 01:28:52,816  X1:000 X2:719 Y1:360 Y2:431
+¿Jimmy? Mira, él vio
+cuando tú mataste a Janni
+
+942
+01:28:53,038 --> 01:28:55,743  X1:000 X2:719 Y1:360 Y2:431
+y al policía.
+Sé que él te agrada...
+
+943
+01:28:56,099 --> 01:29:00,168  X1:000 X2:719 Y1:360 Y2:431
+-Sí. -Pero debe morir.
+Si no estás preparado,
+
+944
+01:29:00,344 --> 01:29:02,491  X1:000 X2:719 Y1:396 Y2:431
+Jimmy, yo tendré que...
+
+945
+01:29:02,606 --> 01:29:07,363  X1:000 X2:719 Y1:360 Y2:431
+¡Eh! ¡Frankie! ¡Frankie!
+¡No olvides con quién hablas!
+
+946
+01:29:11,025 --> 01:29:15,224  X1:000 X2:719 Y1:360 Y2:431
+Jimmy Tudeski estará muerto,
+pero no exactamente " muerto" , ¿eh?
+
+947
+01:29:18,018 --> 01:29:20,485  X1:000 X2:719 Y1:360 Y2:431
+-Me alegra oír eso.
+-¡Tú conduce el yate!
+
+948
+01:29:26,472 --> 01:29:29,142  X1:000 X2:719 Y1:360 Y2:431
+Piénsalo, Cynthia. Hablamos
+de cinco millones,
+
+949
+01:29:29,255 --> 01:29:32,351  X1:000 X2:719 Y1:360 Y2:431
+para cada una...
+¿Oz vale eso para ti?
+
+950
+01:29:35,970 --> 01:29:42,091  X1:000 X2:719 Y1:360 Y2:431
+-EI problema es... creo que lo amo.
+-¿Crees? ¿Crees?
+
+951
+01:29:42,199 --> 01:29:45,497  X1:000 X2:719 Y1:360 Y2:431
+Cariño, por 5 millones
+debes estar muy segura.
+
+952
+01:29:49,679 --> 01:29:54,542  X1:000 X2:719 Y1:396 Y2:431
+Lo estoy. Lo siento, pero lo amo.
+
+953
+01:29:56,637 --> 01:29:59,662  X1:000 X2:719 Y1:360 Y2:431
+¿Sí?
+Es la respuesta correcta.
+
+954
+01:29:59,768 --> 01:30:01,820  X1:000 X2:719 Y1:396 Y2:431
+¡Eh! ¡Ya puede regresar!
+
+955
+01:30:22,209 --> 01:30:23,562  X1:000 X2:719 Y1:396 Y2:431
+Tenemos el dinero.
+
+956
+01:30:29,341 --> 01:30:30,350  X1:000 X2:719 Y1:396 Y2:431
+Adiós, Oz.
+
+957
+01:30:43,189 --> 01:30:46,214  X1:000 X2:719 Y1:360 Y2:431
+Lo lamento, Frankie, siempre
+te estimé mucho.
+
+958
+01:30:49,451 --> 01:30:50,839  X1:000 X2:719 Y1:396 Y2:431
+¿Por qué lo mataste?
+
+959
+01:30:51,886 --> 01:30:53,760  X1:000 X2:719 Y1:396 Y2:431
+Tenía que matar a uno de los dos.
+
+960
+01:30:56,409 --> 01:30:57,725  X1:000 X2:719 Y1:396 Y2:431
+¿Y fue una decisión correcta?
+
+961
+01:31:03,020 --> 01:31:04,752  X1:000 X2:719 Y1:396 Y2:431
+¿Por qué tenías que matarlo?
+
+962
+01:31:09,630 --> 01:31:11,433  X1:000 X2:719 Y1:396 Y2:431
+Si yo no te mataba a ti,
+
+963
+01:31:16,240 --> 01:31:19,360  X1:000 X2:719 Y1:360 Y2:431
+... Frankie habría pensado
+que me ablandé y, eventualmente,
+
+964
+01:31:19,476 --> 01:31:20,686  X1:000 X2:719 Y1:360 Y2:431
+me habría matado para tener
+el dinero.
+
+965
+01:31:27,026 --> 01:31:29,802  X1:000 X2:719 Y1:396 Y2:431
+¿Y yo qué?
+
+966
+01:31:31,967 --> 01:31:33,805  X1:000 X2:719 Y1:360 Y2:431
+Quiero que el dinero
+vaya a esta cuenta.
+
+967
+01:31:34,680 --> 01:31:37,776  X1:000 X2:719 Y1:360 Y2:431
+Y quiero un millón en
+esta cuenta a nombre...
+
+968
+01:31:37,881 --> 01:31:41,464  X1:000 X2:719 Y1:360 Y2:431
+del Doctor Nicholas
+y la Sra. Cynthia Oseransky.
+
+969
+01:31:41,569 --> 01:31:46,053  X1:000 X2:719 Y1:360 Y2:431
+-¿Cómo...? -Un regalito
+de bodas de Jimmy
+
+970
+01:31:48,945 --> 01:31:53,358  X1:000 X2:719 Y1:360 Y2:431
+¡Ese Jimmy, no...!
+¿Podemos hablar un momento más?
+
+971
+01:31:53,467 --> 01:31:56,100  X1:000 X2:719 Y1:360 Y2:431
+-Seguro.
+-Gracias.
+
+972
+01:32:02,618 --> 01:32:03,934  X1:000 X2:719 Y1:360 Y2:431
+-¿Es real esto?
+-Sí, es real...
+
+973
+01:32:04,045 --> 01:32:05,574  X1:000 X2:719 Y1:396 Y2:431
+...pero para recibir el dinero...
+
+974
+01:32:05,679 --> 01:32:08,597  X1:000 X2:719 Y1:360 Y2:431
+deberán irjuntos y mostrar
+la libreta de casamiento.
+
+975
+01:32:08,706 --> 01:32:12,941  X1:000 X2:719 Y1:360 Y2:431
+-¿Jimmy me dará el divorcio?
+-¿Tú no sabes leer?
+
+976
+01:32:13,230 --> 01:32:16,219  X1:000 X2:719 Y1:396 Y2:431
+Jimmy Tudeski ha muerto.
+
+977
+01:32:20,118 --> 01:32:23,273  X1:000 X2:719 Y1:396 Y2:431
+Oh, no sé qué decir.
+
+978
+01:32:23,667 --> 01:32:25,648  X1:000 X2:719 Y1:360 Y2:431
+Cuando llegue el momento, di:
+"Sí, quiero" .
+
+979
+01:32:29,129 --> 01:32:33,506  X1:000 X2:719 Y1:360 Y2:431
+En las viejas épocas,
+no habría dudado en matarte.
+
+980
+01:32:33,617 --> 01:32:35,146  X1:000 X2:719 Y1:360 Y2:431
+Oh, no seas tan severo
+contigo.
+
+981
+01:32:38,558 --> 01:32:43,529  X1:000 X2:719 Y1:360 Y2:431
+Oz, no sé... Quizás
+he cambiado, desde mi muerte.
+
+982
+01:32:46,212 --> 01:32:47,836  X1:000 X2:719 Y1:396 Y2:431
+No creo que sea eso.
+
+983
+01:32:47,952 --> 01:32:49,340  X1:000 X2:719 Y1:396 Y2:431
+¿Qué dices?
+
+984
+01:32:50,839 --> 01:32:52,642  X1:000 X2:719 Y1:396 Y2:431
+Tú la amas, ¿verdad?
+
+985
+01:32:52,753 --> 01:32:54,306  X1:000 X2:719 Y1:396 Y2:431
+¿Cynthia?
+
+986
+01:33:11,610 --> 01:33:14,207  X1:000 X2:719 Y1:360 Y2:431
+Hola, Oz. Cynthia te espera.
+Dijo que sabe dónde.
+
+987
+01:33:19,265 --> 01:33:22,147  X1:000 X2:719 Y1:360 Y2:431
+Mis saludos para la viuda,
+de mi parte.
+
+988
+01:33:24,135 --> 01:33:25,000  X1:000 X2:719 Y1:396 Y2:431
+Cuídate.
+
+989
+01:33:45,984 --> 01:33:46,814  X1:000 X2:719 Y1:396 Y2:431
+Cásate conmigo.
+
+990
+01:33:53,638 --> 01:33:54,848  X1:000 X2:719 Y1:396 Y2:431
+¿Jimmy te contó?
+
+991
+01:33:56,421 --> 01:34:01,736  X1:000 X2:719 Y1:360 Y2:431
+-¿Qué cosa?
+-No te contó, ¿verdad?
+
+992
+01:34:06,755 --> 01:34:11,903  X1:000 X2:719 Y1:360 Y2:431
+-¿Quieres casarte conmigo?
+-No...
+
+993
+01:34:12,426 --> 01:34:14,443  X1:000 X2:719 Y1:396 Y2:431
+No es que quiero.
+
+994
+01:34:16,253 --> 01:34:19,099  X1:000 X2:719 Y1:360 Y2:431
+Quiero casarme contigo más
+de lo que nadie ha querido
+
+995
+01:34:19,384 --> 01:34:21,981  X1:000 X2:719 Y1:360 Y2:431
+...en toda la historia
+del mundo.
+
+996
+01:34:25,647 --> 01:34:27,271  X1:000 X2:719 Y1:360 Y2:431
+Entonces, ¿no desentonará
+si te digo...
+
+997
+01:34:30,448 --> 01:34:32,073  X1:000 X2:719 Y1:396 Y2:431
+que te amo?
+
+998
+01:34:43,669 --> 01:34:44,878  X1:000 X2:719 Y1:396 Y2:431
+Respuesta: sí...
+
+999
+01:34:47,948 --> 01:34:52,182  X1:000 X2:719 Y1:360 Y2:431
+-Me encantaría casarme contigo.
+-¿No te molestará pasar...
+
+1000
+01:34:52,367 --> 01:34:55,913  X1:000 X2:719 Y1:360 Y2:431
+...el resto de tu vida
+con un pobre dentista?
+
+1001
+01:34:56,020 --> 01:34:57,229  X1:000 X2:719 Y1:360 Y2:431
+Algo me dice
+que nos arreglaremos.
