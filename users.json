@@ -61,10 +61,17 @@
     "name": "jose angel sanchez mendez",
     "password_salt": "928d64b7b49f85e705a115066cc34423",
     "password_hash": "fe2e999b915aa4306f20263d635cf5009cce3d5f37db7b6a4181403d6a3f2b81",
-    "is_premium": false,
-    "expires_at": 0,
-    "activated_code": "",
-    "code_history": [],
+    "is_premium": true,
+    "expires_at": 1828659649286,
+    "activated_code": "GP-LSEL-3Z6A",
+    "code_history": [
+      {
+        "code": "GP-LSEL-3Z6A",
+        "days": 365,
+        "note": "",
+        "used_at": 1797123649286
+      }
+    ],
     "created_at": 1797123606717,
     "devices": [
       {
