@@ -156,13 +156,16 @@
   {
     "code": "GP-LSEL-3Z6A",
     "note": "",
-    "status": "active",
+    "status": "used",
     "days": 365,
-    "device_id": "",
-    "email": "",
+    "device_id": "27e6281404b5b051",
+    "email": "joseangelsanchezmendez8@gmail.com",
     "created_by": "GatoPlay",
     "created_at": "2026-12-11T02:46:15.144Z",
-    "expires_at": "2027-12-11T02:46:15.144Z"
+    "expires_at": "2027-12-11T02:46:15.144Z",
+    "used": true,
+    "user_name": "jose angel sanchez mendez",
+    "used_at": 1797123648126
   },
   {
     "code": "GP-Q9B8-S777",
