@@ -1210,45 +1210,12 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_103540_s01e04.srt",
       "synopsis": "Percy Jackson está en una peligrosa misión. Evadiendo monstruos y superando dioses, debe cruzar el país para devolver el rayo maestro de Zeus y evitar una guerra. Con la ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo llevará a responderse cómo encajar en un mundo en el que se siente fuera de lugar y a descubrir cuál es su destino.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-14T15:12:34.444Z",
+      "updatedAt": "2026-12-14T15:13:02.569Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
           "season_number": 1,
           "episodes": [
-            {
-              "episode_number": 3,
-              "title": "Visitamos el emporio de gnomos del jardín",
-              "duration": "45 min",
-              "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_103540_s01e03.srt",
-              "url": "https://streamtape.com/e/RA60qKpMl3td41j",
-              "servers": [
-                {
-                  "name": "Streamtape",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://streamtape.com/e/RA60qKpMl3td41j"
-                },
-                {
-                  "name": "VOE",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://voe.sx/e/flc0txb9ljea"
-                },
-                {
-                  "name": "Pixeldrain",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://pixeldrain.com/u/YRLFfgBc"
-                },
-                {
-                  "name": "VK Video",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://vkvideo.ru/video-243806275_456239892"
-                }
-              ]
-            },
             {
               "episode_number": 4,
               "title": "Me aboco a mi muerte",
@@ -1356,6 +1323,43 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239890"
+                }
+              ]
+            },
+            {
+              "episode_number": 3,
+              "title": "Visitamos el emporio de gnomos del jardín",
+              "duration": "45 min",
+              "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_103540_s01e03.srt",
+              "url": "https://streamtape.com/e/RA60qKpMl3td41j",
+              "servers": [
+                {
+                  "server": "Streamtape",
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/RA60qKpMl3td41j"
+                },
+                {
+                  "server": "VOE",
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/flc0txb9ljea"
+                },
+                {
+                  "server": "Pixeldrain",
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/YRLFfgBc"
+                },
+                {
+                  "server": "VK Video",
+                  "name": "VK Video",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://vkvideo.ru/video-243806275_456239892"
                 }
               ]
             }
