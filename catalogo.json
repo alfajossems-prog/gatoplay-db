@@ -1210,45 +1210,12 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_103540_s01e04.srt",
       "synopsis": "Percy Jackson está en una peligrosa misión. Evadiendo monstruos y superando dioses, debe cruzar el país para devolver el rayo maestro de Zeus y evitar una guerra. Con la ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo llevará a responderse cómo encajar en un mundo en el que se siente fuera de lugar y a descubrir cuál es su destino.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-14T15:12:03.009Z",
+      "updatedAt": "2026-12-14T15:12:34.444Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
           "season_number": 1,
           "episodes": [
-            {
-              "episode_number": 2,
-              "title": "Me convierto en señor supremo del lavabo",
-              "duration": "45 min",
-              "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_103540_s01e02.srt",
-              "url": "https://streamtape.com/e/w6zwrMG4vZTjYQ",
-              "servers": [
-                {
-                  "name": "Streamtape",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://streamtape.com/e/w6zwrMG4vZTjYQ"
-                },
-                {
-                  "name": "VOE",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://voe.sx/e/5gewnc0yorvx"
-                },
-                {
-                  "name": "Pixeldrain",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://pixeldrain.com/u/EMYWWTLr"
-                },
-                {
-                  "name": "VK Video",
-                  "quality": "1080p",
-                  "format": "MP4",
-                  "url": "https://vkvideo.ru/video-243806275_456239890"
-                }
-              ]
-            },
             {
               "episode_number": 3,
               "title": "Visitamos el emporio de gnomos del jardín",
@@ -1352,6 +1319,43 @@
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://vkvideo.ru/video-243806275_456239884"
+                }
+              ]
+            },
+            {
+              "episode_number": 2,
+              "title": "Me convierto en señor supremo del lavabo",
+              "duration": "45 min",
+              "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_103540_s01e02.srt",
+              "url": "https://streamtape.com/e/w6zwrMG4vZTjYQ",
+              "servers": [
+                {
+                  "server": "Streamtape",
+                  "name": "Streamtape",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://streamtape.com/e/w6zwrMG4vZTjYQ"
+                },
+                {
+                  "server": "VOE",
+                  "name": "VOE",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://voe.sx/e/5gewnc0yorvx"
+                },
+                {
+                  "server": "Pixeldrain",
+                  "name": "Pixeldrain",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://pixeldrain.com/u/EMYWWTLr"
+                },
+                {
+                  "server": "VK Video",
+                  "name": "VK Video",
+                  "quality": "1080p",
+                  "format": "MP4",
+                  "url": "https://vkvideo.ru/video-243806275_456239890"
                 }
               ]
             }
