@@ -159,5 +159,23 @@
         "last_seen": 1797411136970
       }
     ]
+  },
+  {
+    "email": "rantony1108@gmail.com",
+    "name": "AntonyR08",
+    "password_salt": "131edacb715dd2695603f1b1ab6c986d",
+    "password_hash": "026e50873e719af08fd6e911edc785a3032c139bbb7fd5c1534f55be735d6673",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797427518186,
+    "devices": [
+      {
+        "device_id": "af8a00d8c4501d5d",
+        "device_name": "motorola edge 50 neo",
+        "last_seen": 1797427518186
+      }
+    ]
   }
 ]
