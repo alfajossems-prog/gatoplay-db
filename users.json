@@ -98,5 +98,23 @@
         "last_seen": 1797382968413
       }
     ]
+  },
+  {
+    "email": "anton.cor.ram@gmail.com",
+    "name": "Antonio Corona",
+    "password_salt": "aa5532235f8655a7a3179317452286ad",
+    "password_hash": "8e211e53c691f8c1003c0cbb1e66ff420bfed01a3872e566f917cbd65db9faaa",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797388891764,
+    "devices": [
+      {
+        "device_id": "8e40a4a2081e3424",
+        "device_name": "moto g84 5G",
+        "last_seen": 1797388891764
+      }
+    ]
   }
 ]
