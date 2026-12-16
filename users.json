@@ -80,5 +80,23 @@
         "last_seen": 1797123606717
       }
     ]
+  },
+  {
+    "email": "brunoromerodeboca@gmail.com",
+    "name": "Bruno",
+    "password_salt": "cbc4ff5488643b65c31cfdfb7f4b244b",
+    "password_hash": "52d2ebaedc61297941ed8dc3d50838b0eaf74a943da110dd42b8b02b269b87be",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797382968413,
+    "devices": [
+      {
+        "device_id": "689fcfae5500c887",
+        "device_name": "SM-A032M",
+        "last_seen": 1797382968413
+      }
+    ]
   }
 ]
