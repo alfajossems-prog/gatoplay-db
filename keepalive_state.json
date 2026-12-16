@@ -1,8 +1,8 @@
 {
   "__meta__": {
-    "last_batch_run": 1797416200.2695518,
+    "last_batch_run": 1797461253.963292,
     "pd_day": "2026-12-16",
-    "pd_bytes_today": 4828946547
+    "pd_bytes_today": 5094979498
   },
   "urls": {
     "https://voe.sx/e/hkgyoen6apfc": {
@@ -3025,6 +3025,332 @@
       "server": "VOE",
       "last_try": 1797416200.2626967,
       "last_ok": 1797416200.2626982,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/7B36wW16yeHA0rZ": {
+      "hits": 1,
+      "entry_id": "tmdb_392044",
+      "title": "Asesinato en el Expreso de Oriente",
+      "server": "Streamtape",
+      "last_try": 1797460312.2621975,
+      "last_ok": 1797460312.2621994,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ZVrQ6w7J4ruq6jY": {
+      "hits": 1,
+      "entry_id": "tmdb_1300116",
+      "title": "Caerás",
+      "server": "Streamtape",
+      "last_try": 1797460341.6667821,
+      "last_ok": 1797460341.6667838,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/wmfevrnv9wgf": {
+      "hits": 0,
+      "entry_id": "tmdb_9738",
+      "title": "Los 4 Fantásticos",
+      "server": "VOE",
+      "last_try": 1797460350.0013754,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/o7bqjhttm8qi": {
+      "hits": 1,
+      "entry_id": "tmdb_152532",
+      "title": "El Club de los Desahuciados",
+      "server": "VOE",
+      "last_try": 1797460378.1842442,
+      "last_ok": 1797460378.1842456,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/DJYq3Ywf": {
+      "hits": 1,
+      "entry_id": "tmdb_4824",
+      "title": "El Chacal",
+      "server": "Pixeldrain",
+      "last_try": 1797460396.7277026,
+      "last_ok": 1797460396.7277052,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/GMAw2RDM4pT116W": {
+      "hits": 1,
+      "entry_id": "tmdb_1439112",
+      "title": "En Busca De Venganza 2: Ciudad De Lobos",
+      "server": "Streamtape",
+      "last_try": 1797460448.8310602,
+      "last_ok": 1797460448.8310616,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/rlpwgZWr7mSbW32": {
+      "hits": 1,
+      "entry_id": "tmdb_11259",
+      "title": "Un horizonte lejano",
+      "server": "Streamtape",
+      "last_try": 1797460476.8215015,
+      "last_ok": 1797460476.8215024,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/8i4oxddeklk5": {
+      "hits": 0,
+      "entry_id": "tmdb_18480",
+      "title": "Brüno",
+      "server": "VOE",
+      "last_try": 1797460486.4264603,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/c7lnlhyzwj15": {
+      "hits": 1,
+      "entry_id": "tmdb_1481343",
+      "title": "Nunca debimos entrar",
+      "server": "VOE",
+      "last_try": 1797460516.5233784,
+      "last_ok": 1797460516.5233788,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/yhvosasm93ri": {
+      "hits": 1,
+      "entry_id": "tmdb_941109",
+      "title": "Juego sucio",
+      "server": "VOE",
+      "last_try": 1797460544.8785894,
+      "last_ok": 1797460544.8785915,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/1hcx5plzlbjh": {
+      "hits": 0,
+      "entry_id": "tmdb_1519780",
+      "title": "El diario de greg: La escapada de Navidad",
+      "server": "VOE",
+      "last_try": 1797460553.335436,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/oWWgjRA7e1cJJpA": {
+      "hits": 1,
+      "entry_id": "tmdb_334",
+      "title": "Magnolia",
+      "server": "Streamtape",
+      "last_try": 1797460585.1192956,
+      "last_ok": 1797460585.1192975,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/3amjrbjw2mide3A": {
+      "hits": 1,
+      "entry_id": "tmdb_862739",
+      "title": "La virgen de la tosquera",
+      "server": "Streamtape",
+      "last_try": 1797460615.6637282,
+      "last_ok": 1797460615.66373,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/PLzWL1JpOksB7K": {
+      "hits": 1,
+      "entry_id": "tmdb_300054",
+      "title": "Baki-Dou: El samurái invencible S01E11",
+      "server": "Streamtape",
+      "last_try": 1797460643.8491392,
+      "last_ok": 1797460643.849141,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/y22td9uot0hq": {
+      "hits": 1,
+      "entry_id": "tmdb_936108",
+      "title": "Pitufos",
+      "server": "VOE",
+      "last_try": 1797460672.912478,
+      "last_ok": 1797460672.9124792,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/LyqkB6LovguRp68": {
+      "hits": 1,
+      "entry_id": "tmdb_18240",
+      "title": "La propuesta",
+      "server": "Streamtape",
+      "last_try": 1797460707.105018,
+      "last_ok": 1797460707.1050193,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/3pA94a4vxoudgK3": {
+      "hits": 1,
+      "entry_id": "tmdb_1389149",
+      "title": "Acusada",
+      "server": "Streamtape",
+      "last_try": 1797460735.8303525,
+      "last_ok": 1797460735.8303535,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/eYaZ2PYVmYsY06Z": {
+      "hits": 1,
+      "entry_id": "tmdb_1340206",
+      "title": "El afinador",
+      "server": "Streamtape",
+      "last_try": 1797460766.4655516,
+      "last_ok": 1797460766.4655528,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ahwzgqolae3d": {
+      "hits": 0,
+      "entry_id": "tmdb_845",
+      "title": "Pacto siniestro",
+      "server": "VOE",
+      "last_try": 1797460776.3346117,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/xm8o29kMxACwBA": {
+      "hits": 1,
+      "entry_id": "tmdb_193612",
+      "title": "Silencio del más allá",
+      "server": "Streamtape",
+      "last_try": 1797460805.8700664,
+      "last_ok": 1797460805.870068,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/W6B8oKbwrYtb7kx": {
+      "hits": 1,
+      "entry_id": "tmdb_250670",
+      "title": "Maxton Hall: Un mundo entre nosotros S03E02",
+      "server": "Streamtape",
+      "last_try": 1797460835.2270594,
+      "last_ok": 1797460835.2270608,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/cf3yxvfuwczr": {
+      "hits": 1,
+      "entry_id": "tmdb_680493",
+      "title": "Terror en Silent Hill: Regreso al infierno",
+      "server": "VOE",
+      "last_try": 1797460865.0643556,
+      "last_ok": 1797460865.064357,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/6btyrakhdsug": {
+      "hits": 0,
+      "entry_id": "tmdb_10003",
+      "title": "El Santo",
+      "server": "VOE",
+      "last_try": 1797460876.2188904,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/ymfi4g8itl5z": {
+      "hits": 1,
+      "entry_id": "tmdb_281281",
+      "title": "GIGN: Unidad de élite S01E02",
+      "server": "VOE",
+      "last_try": 1797460906.6068392,
+      "last_ok": 1797460906.6068623,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/LXk7bXeVqGIRVM2": {
+      "hits": 1,
+      "entry_id": "tmdb_2832",
+      "title": "Identidad",
+      "server": "Streamtape",
+      "last_try": 1797460936.6299906,
+      "last_ok": 1797460936.629992,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/PXx4qlD72Mu0Zw3": {
+      "hits": 1,
+      "entry_id": "tmdb_69668",
+      "title": "Detras De Las Paredes",
+      "server": "Streamtape",
+      "last_try": 1797460964.851371,
+      "last_ok": 1797460964.8513722,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/r5mwuvdh6m1w": {
+      "hits": 0,
+      "entry_id": "tmdb_9469",
+      "title": "Una mala jugada",
+      "server": "VOE",
+      "last_try": 1797460974.5901248,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/k6kgxksks4o9": {
+      "hits": 1,
+      "entry_id": "tmdb_838876",
+      "title": "La cena perfecta",
+      "server": "VOE",
+      "last_try": 1797461007.2393856,
+      "last_ok": 1797461007.2393873,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/gimmtb3aqefe": {
+      "hits": 1,
+      "entry_id": "tmdb_10340",
+      "title": "La dama y el vagabundo",
+      "server": "VOE",
+      "last_try": 1797461036.5486064,
+      "last_ok": 1797461036.548608,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ZPkjLXeLrvUgOX": {
+      "hits": 1,
+      "entry_id": "tmdb_8367",
+      "title": "Robin Hood: El príncipe de los ladrones",
+      "server": "Streamtape",
+      "last_try": 1797461065.6736755,
+      "last_ok": 1797461065.6736772,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/XbOvbRLkrZhD7op": {
+      "hits": 1,
+      "entry_id": "tmdb_3580",
+      "title": "El sustituto",
+      "server": "Streamtape",
+      "last_try": 1797461094.1307697,
+      "last_ok": 1797461094.1307714,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/csq7isu7olex": {
+      "hits": 0,
+      "entry_id": "tmdb_12245",
+      "title": "Los crímenes de Oxford",
+      "server": "VOE",
+      "last_try": 1797461103.4862208,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/gvuc0ggww4lb": {
+      "hits": 1,
+      "entry_id": "tmdb_331979",
+      "title": "Delirio Mortal S01E04",
+      "server": "VOE",
+      "last_try": 1797461134.2407835,
+      "last_ok": 1797461134.2407851,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Mexp0kgp2rhmvp6": {
+      "hits": 1,
+      "entry_id": "tmdb_271110",
+      "title": "Capitán América: Civil War",
+      "server": "Streamtape",
+      "last_try": 1797461164.4196045,
+      "last_ok": 1797461164.4196055,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/pbGXZKAkq7Fr4yL": {
+      "hits": 1,
+      "entry_id": "tmdb_178",
+      "title": "Lluvia de fuego",
+      "server": "Streamtape",
+      "last_try": 1797461194.2949588,
+      "last_ok": 1797461194.294961,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/jfnoc545xuys": {
+      "hits": 1,
+      "entry_id": "tmdb_9408",
+      "title": "Reyes de las olas",
+      "server": "VOE",
+      "last_try": 1797461224.760477,
+      "last_ok": 1797461224.760478,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/kpAGqgdwgzcOzQV": {
+      "hits": 1,
+      "entry_id": "tmdb_369885",
+      "title": "Aliados",
+      "server": "Streamtape",
+      "last_try": 1797461253.9564154,
+      "last_ok": 1797461253.9564176,
       "last_status": "OK"
     }
   }
