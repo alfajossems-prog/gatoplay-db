@@ -123,5 +123,23 @@
         "last_seen": 1797388891764
       }
     ]
+  },
+  {
+    "email": "duenascontramaestrebriamsair@gmail.com",
+    "name": "Dark",
+    "password_salt": "0b9c6b305089ee5c8e2b11675cae6c90",
+    "password_hash": "de4bf76e87fbf681d7f59afe763064242d3c376ce13dfcaedd0e7631b0c6a65a",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797390519537,
+    "devices": [
+      {
+        "device_id": "136c9d2fddbbb206",
+        "device_name": "2412DPC0AG",
+        "last_seen": 1797390519537
+      }
+    ]
   }
 ]
