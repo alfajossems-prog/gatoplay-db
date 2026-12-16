@@ -177,5 +177,23 @@
         "last_seen": 1797427518186
       }
     ]
+  },
+  {
+    "email": "alexz2002.15@gmail.com",
+    "name": "Alex",
+    "password_salt": "150bdfb95885e433e112d437f8a9ec3c",
+    "password_hash": "0c51acf432245f23c681791ed8f15ea045c68239158af69dcab359bf17304020",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797445695591,
+    "devices": [
+      {
+        "device_id": "ed86db15aec6216a",
+        "device_name": "motorola edge 50 fusion",
+        "last_seen": 1797445695591
+      }
+    ]
   }
 ]
