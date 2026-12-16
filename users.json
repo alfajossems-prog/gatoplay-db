@@ -104,10 +104,17 @@
     "name": "Antonio Corona",
     "password_salt": "aa5532235f8655a7a3179317452286ad",
     "password_hash": "8e211e53c691f8c1003c0cbb1e66ff420bfed01a3872e566f917cbd65db9faaa",
-    "is_premium": false,
-    "expires_at": 0,
-    "activated_code": "",
-    "code_history": [],
+    "is_premium": true,
+    "expires_at": 1799980899035,
+    "activated_code": "GP-ARAS-FJBA",
+    "code_history": [
+      {
+        "code": "GP-ARAS-FJBA",
+        "days": 30,
+        "note": "VENTA_1M",
+        "used_at": 1797388899035
+      }
+    ],
     "created_at": 1797388891764,
     "devices": [
       {
