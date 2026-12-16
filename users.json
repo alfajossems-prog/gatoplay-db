@@ -141,5 +141,23 @@
         "last_seen": 1797390519537
       }
     ]
+  },
+  {
+    "email": "dubanzuluaga33@gmail.com",
+    "name": "DZ",
+    "password_salt": "9347b045157ba833a3e017f8e549605f",
+    "password_hash": "5429eaef8fb3c587baf05f997b655c8ee70ccfe34e2879c31cb00ace3c0d1713",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797411136970,
+    "devices": [
+      {
+        "device_id": "0dc8a1d2d017b16c",
+        "device_name": "23100RN82L",
+        "last_seen": 1797411136970
+      }
+    ]
   }
 ]
