@@ -1,0 +1,6001 @@
+1
+00:00:02,696 --> 00:00:03,947
+Bienvenidos a Seabrook.
+
+2
+00:00:04,406 --> 00:00:06,825
+Nuestra ciudad natal es un poco diferente a la mayoría...
+
+3
+00:00:07,117 --> 00:00:09,745
+Donde una misteriosa Piedra Lunar
+
+4
+00:00:09,828 --> 00:00:12,956
+le dio a nuestro mundo zombies, hombres lobo y extraterrestres.
+
+5
+00:00:13,832 --> 00:00:17,252
+Y ahora todos vivimos como una gran familia
+feliz, peluda y con colmillos verdes.
+
+6
+00:00:17,336 --> 00:00:19,546
+Y ahora algunos de nosotros estamos
+en Mountain College.
+
+7
+00:00:19,630 --> 00:00:23,550
+Hemos conocido gente de todas partes
+y hemos escuchado muchas historias...
+
+8
+00:00:23,634 --> 00:00:25,427
+Pero esta es nuestra favorita.
+
+9
+00:00:26,803 --> 00:00:30,140
+Cuenta la leyenda que otra Piedra Lunar
+se estrelló en el Monte Rayburn,
+
+10
+00:00:30,349 --> 00:00:33,185
+creando dos nuevos monstruos en dos mundos separados.
+
+11
+00:00:33,310 --> 00:00:34,978
+Los diurnos...
+
+12
+00:00:35,687 --> 00:00:37,189
+Y los vampiros.
+
+13
+00:00:40,442 --> 00:00:42,944
+La Piedra Lunar también creó la fruta de sangre,
+
+14
+00:00:43,028 --> 00:00:45,072
+que ambas criaturas necesitan para sobrevivir.
+
+15
+00:00:47,741 --> 00:00:50,994
+Pero con el paso de los años, comenzaron a
+pelearse por su preciada fuente de alimento,
+
+16
+00:00:51,161 --> 00:00:53,622
+y sus diferencias se convirtieron en sospecha y miedo.
+
+17
+00:00:54,664 --> 00:00:58,126
+Así que se aislaron de sus enemigos para siempre.
+
+18
+00:00:58,960 --> 00:01:00,087
+Hasta ahora.
+
+19
+00:01:14,559 --> 00:01:18,063
+Hola, soy Zed, zombie, héroe local
+
+20
+00:01:18,146 --> 00:01:21,566
+y, más recientemente, la última estrella
+del fútbol de Mountain College.
+
+21
+00:01:21,650 --> 00:01:23,193
+Sí, calienta banquillos.
+
+22
+00:01:24,194 --> 00:01:27,406
+Está bien. Aún quedan algunos detalles por pulir,
+pero nada que no pueda manejar.
+
+23
+00:01:27,489 --> 00:01:30,325
+Zed. Pasa el verano practicando lo básico,
+
+24
+00:01:30,534 --> 00:01:32,035
+en poco tiempo serás parte del equipo titular.
+
+25
+00:01:32,119 --> 00:01:34,996
+Oh... Sí, entrenador.
+
+26
+00:01:35,872 --> 00:01:38,208
+Entrenamiento en campamento intensivo de fútbol.
+
+27
+00:01:38,291 --> 00:01:40,585
+Va a ser difícil no ver a todos este verano.
+
+28
+00:01:40,669 --> 00:01:43,088
+Pero no soy el único que se intenta abrir camino.
+
+29
+00:01:47,467 --> 00:01:49,261
+Hola, soy Addison.
+
+30
+00:01:49,344 --> 00:01:50,762
+Uno pensaría que ser parte extraterrestre
+
+31
+00:01:50,846 --> 00:01:53,014
+me daría una ventaja en el equipo de animadoras de la universidad...
+
+32
+00:02:00,730 --> 00:02:02,065
+...pero este equipo es bueno.
+
+33
+00:02:02,566 --> 00:02:05,569
+Y si quiero ser capitana de porristas,
+tengo que mantenerme concentrada.
+
+34
+00:02:06,069 --> 00:02:09,239
+Por eso este verano voy a ir a un
+campamento de animadoras de clase mundial.
+
+35
+00:02:10,073 --> 00:02:12,159
+Voy a extrañar mucho a Zed y a mis amigos.
+
+36
+00:02:12,284 --> 00:02:14,995
+Pero si queremos dejar nuestra huella,
+tenemos que mantenernos concentrados.
+
+37
+00:02:19,708 --> 00:02:21,752
+Eso es trampa, Zed.
+
+38
+00:02:28,884 --> 00:02:30,761
+<i>♪ Quiero ser el mejor,
+intentando ser una estrella ♪</i>
+
+39
+00:02:30,844 --> 00:02:32,971
+<i>♪ Pensé que llegaría a la cima,
+pero estoy un poco lejos ♪</i>
+
+40
+00:02:33,054 --> 00:02:34,973
+<i>♪ El héroe zombie
+del fútbol de Seabrook ♪</i>
+
+41
+00:02:35,056 --> 00:02:37,058
+<i>♪ Tengo que hacerte sentir orgulloso,
+tengo que conseguir el trofeo ♪</i>
+
+42
+00:02:37,142 --> 00:02:38,894
+<i>♪ No es exactamente lo que esperaba ♪</i>
+
+43
+00:02:39,269 --> 00:02:41,146
+<i>♪ Mi mejor juego tiene
+que reinventarse ♪</i>
+
+44
+00:02:41,229 --> 00:02:42,355
+<i>♪ Volveré fuerte ♪</i>
+
+45
+00:02:42,439 --> 00:02:43,507
+<i>♪ Haré que mi sueño se cumpla ♪</i>
+
+46
+00:02:43,508 --> 00:02:45,648
+<i>♪ El año que viene seré la
+capitana de las animadoras ♪</i>
+
+47
+00:02:45,650 --> 00:02:47,402
+<i>♪ Da un paso adelante.
+Tengo que hacerlo mejor ♪</i>
+
+48
+00:02:47,486 --> 00:02:49,529
+<i>♪ Mantengo la cabeza en alto,
+sin ceder bajo presión ♪</i>
+
+49
+00:02:49,613 --> 00:02:51,573
+<i>♪ Voy a romper el molde.
+Alcanzaré mi objetivo ♪</i>
+
+50
+00:02:51,656 --> 00:02:54,201
+<i>♪ Y la próxima vez iré por el oro ♪</i>
+
+51
+00:02:54,284 --> 00:02:57,788
+<i>♪ No me detendré hasta estar en la cima ♪</i>
+
+52
+00:02:57,871 --> 00:02:59,664
+<i>♪ Voy a hacer que caiga el micrófono ♪</i>
+
+53
+00:02:59,748 --> 00:03:01,124
+<i>♪ Oh sí, oh sí ♪</i>
+
+54
+00:03:01,208 --> 00:03:04,002
+<i>♪ -No importa lo que cueste
+-Dejaré mi huella ♪</i>
+
+55
+00:03:04,085 --> 00:03:06,046
+<i>♪ Brillaré en la oscuridad ♪</i>
+
+56
+00:03:06,129 --> 00:03:07,631
+<i>♪ Sé la chispa más brillante ♪</i>
+
+57
+00:03:07,714 --> 00:03:09,549
+<i>♪ El futuro está para tomarlo ♪</i>
+
+58
+00:03:09,633 --> 00:03:11,551
+<i>♪ Somos las futuras leyendas ♪</i>
+
+59
+00:03:13,762 --> 00:03:14,763
+<i>♪ Quería sobresalir ♪</i>
+
+60
+00:03:14,846 --> 00:03:17,682
+<i>♪ Me complace anunciar que mi búsqueda
+científica está abriendo caminos ♪</i>
+
+61
+00:03:17,766 --> 00:03:19,559
+<i>♪ Resulta que la universidad fue
+mi sueño hecho realidad ♪</i>
+
+62
+00:03:19,643 --> 00:03:21,770
+<i>♪ No me salté un grado,
+pero sí dos ♪</i>
+
+63
+00:03:21,895 --> 00:03:23,730
+<i>♪ Es todo lo que esperaba ♪</i>
+
+64
+00:03:23,814 --> 00:03:25,857
+<i>♪ Sube a la cima con lo mejor de lo mejor ♪</i>
+
+65
+00:03:25,941 --> 00:03:27,901
+<i>♪ Voy por buen camino,
+encabezando una nueva manada ♪</i>
+
+66
+00:03:27,984 --> 00:03:30,570
+<i>♪ Y no puedo esperar a volver ♪</i>
+
+67
+00:03:30,654 --> 00:03:34,115
+<i>♪ No nos detendremos hasta
+que estemos en la cima ♪</i>
+
+68
+00:03:34,199 --> 00:03:35,951
+<i>♪ Voy a hacer que caiga el micrófono ♪</i>
+
+69
+00:03:36,243 --> 00:03:37,369
+<i>♪ Oh sí, oh sí ♪</i>
+
+70
+00:03:37,452 --> 00:03:40,288
+<i>♪ -No importa lo que cueste
+-Dejaremos nuestra huella ♪</i>
+
+71
+00:03:40,372 --> 00:03:42,207
+<i>♪ Brillaré en la oscuridad ♪</i>
+
+72
+00:03:42,290 --> 00:03:44,000
+<i>♪ Sé la chispa más brillante ♪</i>
+
+73
+00:03:44,084 --> 00:03:45,752
+<i>♪ El futuro está para tomarlo ♪</i>
+
+74
+00:03:45,835 --> 00:03:48,296
+<i>♪ Somos las futuras leyendas ♪</i>
+
+75
+00:04:13,321 --> 00:04:15,448
+<i>♪ Te extrañaré más que nunca ♪</i>
+
+76
+00:04:15,532 --> 00:04:17,534
+<i>♪ Voy a sentir que es para siempre ♪</i>
+
+77
+00:04:17,617 --> 00:04:20,996
+<i>♪ El verano sería mucho
+mejor contigo a mi lado ♪</i>
+
+78
+00:04:21,079 --> 00:04:22,789
+<i>♪ Ojalá pudiéramos ir a la playa ♪</i>
+
+79
+00:04:22,873 --> 00:04:25,000
+<i>♪ Abandonemos todos nuestros
+planes y corramos libres ♪</i>
+
+80
+00:04:25,083 --> 00:04:26,918
+<i>♪ Eso me parece un gran plan ♪</i>
+
+81
+00:04:27,002 --> 00:04:28,879
+<i>♪ No te hemos visto en la eternidad ♪</i>
+
+82
+00:04:28,962 --> 00:04:30,213
+<i>♪ -¿Deberíamos?
+-¿Podríamos? ♪</i>
+
+83
+00:04:30,297 --> 00:04:32,257
+<i>♪ -Ojalá pudiéramos
+-Eso simplemente sería... ♪</i>
+
+84
+00:04:32,340 --> 00:04:33,633
+-Hola, entrenador.
+
+85
+00:04:33,717 --> 00:04:35,510
+Hola, Zed. Tenemos que hablar de fútbol.
+
+86
+00:04:35,594 --> 00:04:39,097
+<i>♪ No nos detendremos hasta que
+estemos en la cima ♪</i>
+
+87
+00:04:39,180 --> 00:04:41,099
+<i>♪ Voy a hacer que caiga el micrófono ♪</i>
+
+88
+00:04:41,182 --> 00:04:42,350
+<i>♪ Oh sí, oh sí ♪</i>
+
+89
+00:04:42,434 --> 00:04:45,145
+<i>♪ -No importa lo que cueste
+-Dejaremos nuestra huella ♪</i>
+
+90
+00:04:45,228 --> 00:04:47,314
+<i>♪ Brillaré en la oscuridad ♪</i>
+
+91
+00:04:47,397 --> 00:04:48,940
+<i>♪ Sé la chispa más brillante ♪</i>
+
+92
+00:04:49,024 --> 00:04:50,775
+<i>♪ El futuro está para tomarlo ♪</i>
+
+93
+00:04:50,859 --> 00:04:53,153
+<i>♪ Somos las futuras leyendas ♪</i>
+
+94
+00:05:02,746 --> 00:05:03,997
+¡Oh sí!
+
+95
+00:05:07,667 --> 00:05:08,668
+¡Ayuda!
+
+96
+00:05:13,840 --> 00:05:15,592
+<i>♪ El futuro está para tomar ♪</i>
+
+97
+00:05:15,675 --> 00:05:17,761
+<i>♪ Somos las futuras leyendas ♪</i>
+
+98
+00:05:19,137 --> 00:05:22,307
+¡Viaje! ¡Viaje! ¡Viaje!
+
+99
+00:05:46,873 --> 00:05:48,541
+Muy bien. Buen trabajo a todos.
+
+100
+00:05:48,792 --> 00:05:50,710
+Recordad, pon todo tu cuerpo en ello.
+
+101
+00:05:50,794 --> 00:05:52,545
+¡Directo a los colmillos! ¡Sí!
+
+102
+00:05:52,629 --> 00:05:53,672
+¡Sí!
+
+103
+00:05:54,798 --> 00:05:56,508
+Tenemos que estar preparados, ¿vale?
+
+104
+00:05:57,008 --> 00:06:00,845
+Nuestra fruta de sangre se está muriendo
+y debemos encontrar más si queremos sobrevivir.
+
+105
+00:06:01,388 --> 00:06:03,014
+Así que, volvamos a ello.
+
+106
+00:06:04,140 --> 00:06:07,185
+¿Por qué tengo que hacer esto
+si ni siquiera me permiten ir?
+
+107
+00:06:07,268 --> 00:06:09,896
+Así podrás proteger la ciudad mientras estamos fuera.
+
+108
+00:06:10,397 --> 00:06:11,398
+Ven aquí.
+
+109
+00:06:15,443 --> 00:06:16,653
+¿Nova?
+
+110
+00:06:16,736 --> 00:06:17,946
+¡Ey!
+
+111
+00:06:18,029 --> 00:06:19,572
+Tierra llamando a Nova.
+
+112
+00:06:20,240 --> 00:06:21,241
+Nova.
+
+113
+00:06:21,324 --> 00:06:23,743
+Os pido que hagáis pasar a vuestros reclutas
+por maniobras de entrenamiento,
+
+114
+00:06:23,827 --> 00:06:26,287
+¿y qué es lo que te encuentro haciendo exactamente?
+
+115
+00:06:26,913 --> 00:06:28,665
+Un poco de autoreflexión.
+
+116
+00:06:29,040 --> 00:06:31,334
+-Vamos. Necesitamos hablar.
+-De acuerdo.
+
+117
+00:06:31,418 --> 00:06:33,128
+¡Seguid, lo estáis haciendo genial!
+
+118
+00:06:33,878 --> 00:06:36,589
+Nova, no tenemos tiempo para tus visiones.
+
+119
+00:06:36,673 --> 00:06:39,926
+Si nuestros huertos están muriendo,
+el de los vampiros también podrían estarlo.
+
+120
+00:06:40,010 --> 00:06:42,137
+Nos destruirán para conseguir ese último fruto.
+
+121
+00:06:42,220 --> 00:06:43,346
+Papá...
+
+122
+00:06:43,513 --> 00:06:45,056
+¿Cuánto tiempo más podremos vivir con miedo?
+
+123
+00:06:45,140 --> 00:06:47,142
+¿De personas que nunca hemos visto?
+
+124
+00:06:47,225 --> 00:06:49,269
+Bueno, mientras yo esté a cargo,
+
+125
+00:06:49,352 --> 00:06:51,521
+sé lo que se necesita para mantener a nuestra gente a salvo.
+
+126
+00:06:51,604 --> 00:06:54,399
+Y si algún día quieres liderar, seguirás mi liderazgo.
+
+127
+00:06:55,608 --> 00:06:57,986
+-Correcto.
+-Nova.
+
+128
+00:06:58,945 --> 00:07:00,071
+¿Puedo contar contigo?
+
+129
+00:07:00,989 --> 00:07:03,158
+Puedes. Te lo prometo.
+
+130
+00:07:03,783 --> 00:07:04,951
+Sé que puedo.
+
+131
+00:07:06,327 --> 00:07:07,912
+¡Abran paso a Ray!
+
+132
+00:07:09,873 --> 00:07:11,916
+Genial, Ray.
+
+133
+00:07:12,000 --> 00:07:14,294
+He oído que nos falta personal para recoger fruta de sangre.
+
+134
+00:07:14,377 --> 00:07:16,963
+Quería asegurarme de estar al frente, donde ocurre la acción.
+
+135
+00:07:17,046 --> 00:07:19,549
+Cuando los vampiros se metan con nosotros, estarán fritos.
+
+136
+00:07:19,632 --> 00:07:21,509
+Cortesía de Ray.
+
+137
+00:07:21,593 --> 00:07:23,887
+Ray, seguirás mis órdenes.
+
+138
+00:07:23,970 --> 00:07:26,514
+-¿Entendido?
+-Absolutamente, Comandante Bright.
+
+139
+00:07:27,223 --> 00:07:28,391
+Bien pensado.
+
+140
+00:07:29,934 --> 00:07:31,311
+¿Quieres hacer los honores?
+
+141
+00:07:34,147 --> 00:07:37,609
+Diurnos, nuestro viaje comienza.
+
+142
+00:07:57,504 --> 00:07:59,172
+Vargas, si sigues silbando,
+
+143
+00:07:59,339 --> 00:08:00,882
+te catapultaré hacia el sol.
+
+144
+00:08:00,965 --> 00:08:02,967
+Vera, silbar me hace olvidar que estoy trabajando,
+
+145
+00:08:03,051 --> 00:08:05,303
+y trabajar me hace olvidar que tengo hambre.
+
+146
+00:08:05,386 --> 00:08:06,387
+¿Dónde está Víctor?
+
+147
+00:08:06,471 --> 00:08:09,224
+Estoy harta de que él holgazanee mientras yo
+arruino mi impecable maquillaje lunar
+
+148
+00:08:09,307 --> 00:08:10,558
+haciendo su trabajo.
+
+149
+00:08:10,642 --> 00:08:12,185
+Lo siento, ¡voy a toda velocidad!
+
+150
+00:08:12,268 --> 00:08:13,686
+¡Víctor, detente!
+
+151
+00:08:14,395 --> 00:08:15,522
+¡Vaya, amigo!
+
+152
+00:08:16,189 --> 00:08:17,524
+¡Guau!
+
+153
+00:08:17,607 --> 00:08:18,817
+Uno de mis mejores aterrizajes.
+
+154
+00:08:19,692 --> 00:08:21,528
+-¡Victor!
+-A tu servicio.
+
+155
+00:08:21,611 --> 00:08:23,655
+La anciana vampira sigue preguntando por ti.
+
+156
+00:08:23,738 --> 00:08:25,323
+Pensé que eras nuestro próximo líder.
+
+157
+00:08:25,406 --> 00:08:27,033
+No puedo seguir cubriéndote.
+
+158
+00:08:27,116 --> 00:08:29,494
+Lo siento, pero te traje algo para compensarlo.
+
+159
+00:08:29,577 --> 00:08:30,578
+¡Fruta de sangre!
+
+160
+00:08:31,079 --> 00:08:35,124
+¡Ay! Me conseguiste un regalo, y de mi color favorito. Rojo sangre.
+
+161
+00:08:35,208 --> 00:08:36,501
+¿Dónde encontraste eso?
+
+162
+00:08:38,711 --> 00:08:40,547
+Lo conseguí para los tres.
+
+163
+00:08:40,630 --> 00:08:42,799
+Para celebrar que finalmente logramos salir de esta ciudad.
+
+164
+00:08:42,882 --> 00:08:45,051
+¿Celebrar? Todos están aterrorizados.
+
+165
+00:08:45,135 --> 00:08:46,636
+Nadie quiere abandonar Shadyside.
+
+166
+00:08:46,719 --> 00:08:47,762
+Bueno, yo sí.
+
+167
+00:08:47,846 --> 00:08:49,472
+Mira, me encanta Shadyside.
+
+168
+00:08:49,556 --> 00:08:52,267
+De verdad que sí. Pero hay todo un mundo ahí fuera,
+
+169
+00:08:52,350 --> 00:08:54,811
+y quiero verlo todo. Cualquier parte.
+
+170
+00:08:55,353 --> 00:08:56,479
+Puedes quedarte con el mundo.
+
+171
+00:08:56,563 --> 00:08:59,232
+Si no estoy viviendo la vida nocturna,
+no estoy viviendo la vida correcta.
+
+172
+00:08:59,774 --> 00:09:02,068
+No te preocupes, volverás y te aburrirás en poco tiempo.
+
+173
+00:09:02,819 --> 00:09:05,071
+Pero por ahora, compartamos este bebé.
+
+174
+00:09:05,155 --> 00:09:06,865
+-Sí.
+-Vale. Sabes, odio compartir.
+
+175
+00:09:09,159 --> 00:09:10,785
+-Pero estoy dentro.
+-¡Sí!
+
+176
+00:09:10,869 --> 00:09:14,539
+¡Vampiros! Es hora de salvar Shadyside.
+
+177
+00:09:14,622 --> 00:09:16,666
+La cosecha ya está aquí.
+
+178
+00:09:16,749 --> 00:09:17,917
+¡Sí!
+
+179
+00:09:22,505 --> 00:09:24,465
+Bien, entrenador. Estar tranquilo en el campo.
+
+180
+00:09:24,549 --> 00:09:26,259
+Visualiza la jugada antes de que suceda. Sí.
+
+181
+00:09:26,342 --> 00:09:27,677
+Estoy visualizando. ¡Estoy visualizando!
+
+182
+00:09:28,052 --> 00:09:31,306
+Entrenador, prometo que este verano solo pensaré en fútbol y en nada más.
+
+183
+00:09:31,431 --> 00:09:33,975
+-¿Qué tal ahora?
+-Estoy pensando en ello ahora mismo.
+
+184
+00:09:34,058 --> 00:09:36,769
+Al menos podemos tomar prestado el auto de Zed
+para nuestro viaje de campamento.
+
+185
+00:09:36,853 --> 00:09:39,314
+¿Qué, Willa? ¿Este no es el momento de calidad que esperabas?
+
+186
+00:09:39,397 --> 00:09:41,566
+-¿Qué tal ahora?
+-Me atrapaste, entrenador. Lo siento.
+
+187
+00:09:41,649 --> 00:09:43,860
+No estaba pensando en el fútbol, pero ahora sí.
+
+188
+00:09:43,943 --> 00:09:45,153
+Hola.
+
+189
+00:09:48,031 --> 00:09:49,991
+¡Guau, Willa! ¡Qué!
+
+190
+00:09:50,074 --> 00:09:51,743
+Ups. Debió haber caído en una zona muerta.
+
+191
+00:09:52,452 --> 00:09:55,622
+¡Vamos, chicos! ¿Qué tal un poco de equilibrio entre el trabajo y la vida?
+
+192
+00:09:55,705 --> 00:09:57,498
+No. Equilibrio en la cima de la pirámide de porristas
+
+193
+00:09:57,582 --> 00:09:59,417
+Es lo único en lo que puedo concentrarme ahora mismo.
+
+194
+00:09:59,500 --> 00:10:01,669
+¿En qué estaba pensando? En el fútbol, por ejemplo...
+
+195
+00:10:05,048 --> 00:10:06,424
+Zed, ¿qué pasa?
+
+196
+00:10:20,355 --> 00:10:22,398
+Zed, estás acelerando este montón de basura demasiado.
+
+197
+00:10:22,482 --> 00:10:25,526
+Sí, bueno, lo tengo controlado.
+
+198
+00:10:25,610 --> 00:10:26,611
+¡Zed!
+
+199
+00:10:27,362 --> 00:10:29,155
+Está bien, no lo tengo controlado.
+
+200
+00:10:34,702 --> 00:10:37,622
+¡Los malvaviscos! ¡Salven los malvaviscos!
+
+201
+00:10:50,760 --> 00:10:51,761
+¿Están todos bien?
+
+202
+00:10:51,844 --> 00:10:53,846
+-¿Qué fue eso?
+-No hay necesidad de entrar en pánico.
+
+203
+00:10:53,930 --> 00:10:55,139
+Los malvaviscos están bien.
+
+204
+00:11:00,270 --> 00:11:02,522
+¡Vamos! ¡Sí!
+
+205
+00:11:06,109 --> 00:11:08,528
+¡Eso fue increíble!
+
+206
+00:11:16,452 --> 00:11:18,079
+Podemos separarnos para buscar ayuda.
+
+207
+00:11:18,162 --> 00:11:19,497
+De esta manera cubriremos más terreno.
+
+208
+00:11:21,582 --> 00:11:23,918
+Percibo algo. Por allí.
+
+209
+00:11:24,002 --> 00:11:26,170
+Quizás fue eso lo que afectó la pulsera Z de Zed.
+
+210
+00:11:26,254 --> 00:11:28,298
+¿Vienes? Quizás necesite ciencia.
+
+211
+00:11:30,883 --> 00:11:32,844
+-Ya te extraño.
+-Te he extrañado todo el año.
+
+212
+00:11:32,927 --> 00:11:35,847
+Oye, ¿sabes qué? Volveremos a la carretera enseguida. Oh.
+
+213
+00:11:36,389 --> 00:11:38,683
+Bien, y luego nos vamos a nuestros campamentos.
+
+214
+00:11:42,812 --> 00:11:43,813
+Bueno.
+
+215
+00:11:44,480 --> 00:11:45,481
+Oh.
+
+216
+00:12:09,047 --> 00:12:11,883
+Vaya, esto es una verdadera diferencia entre el día y la noche.
+
+217
+00:12:14,594 --> 00:12:15,595
+Guau.
+
+218
+00:12:18,931 --> 00:12:21,225
+Quizás alguien en ese pueblo pueda decirme qué está pasando.
+
+219
+00:12:27,690 --> 00:12:32,820
+A esta hora mañana ya estaré viviendo, respirando y comiendo fútbol.
+
+220
+00:12:32,904 --> 00:12:35,073
+Me pregunto a qué sabe el fútbol.
+
+221
+00:12:36,532 --> 00:12:37,617
+¡Uhh!
+
+222
+00:12:37,700 --> 00:12:39,160
+¡Llegué a la civilización!
+
+223
+00:12:44,832 --> 00:12:47,835
+Diurnos, ya casi llegamos a los túneles.
+
+224
+00:12:47,919 --> 00:12:50,296
+Manteneros fuertes, con energía.
+
+225
+00:12:51,964 --> 00:12:53,216
+Esperar.
+
+226
+00:12:53,299 --> 00:12:55,676
+Hola. Hola, soy Zed.
+
+227
+00:12:55,843 --> 00:12:58,638
+¿Me preguntaba si hay algún mecánico que me pudiera ayudar?
+
+228
+00:13:01,099 --> 00:13:02,350
+¿Qué? ¡Vale, vaya, vaya!
+
+229
+00:13:02,433 --> 00:13:03,851
+Tranquilo. ¡Tranquilo, tranquilo, tranquilo!
+
+230
+00:13:07,730 --> 00:13:10,525
+-Está bien, vampiro. Habla.
+-¿Vampiro?
+
+231
+00:13:10,608 --> 00:13:13,820
+¿Qué? No, no. Soy Zed. Soy un zombie.
+
+232
+00:13:13,903 --> 00:13:16,197
+-¿Cómo entraste aquí?
+-No lo sé.
+
+233
+00:13:16,280 --> 00:13:18,866
+Estaba conduciendo y entonces mi pulsera Z se volvió loca.
+
+234
+00:13:18,950 --> 00:13:20,076
+Y de repente...
+
+235
+00:13:20,159 --> 00:13:22,328
+Eres el invitado de honor en la barbacoa de los diurnos.
+
+236
+00:13:23,996 --> 00:13:26,165
+-¡Guau, guau, guau!
+-¡Ray!
+
+237
+00:13:26,416 --> 00:13:27,667
+Quieto.
+
+238
+00:13:32,171 --> 00:13:33,423
+Comandante.
+
+239
+00:13:33,548 --> 00:13:35,591
+¿Cómo sabes que esto...
+
+240
+00:13:36,259 --> 00:13:37,927
+no es un vampiro espía?
+
+241
+00:13:38,010 --> 00:13:39,846
+Nova, espero que tengas una buena razón
+
+242
+00:13:39,929 --> 00:13:42,140
+para no haber destruido a este
+instruso inmediatamente.
+
+243
+00:13:42,223 --> 00:13:44,183
+¿Puedes darle una buena razón?
+
+244
+00:13:44,267 --> 00:13:45,309
+Lo siento.
+
+245
+00:13:45,393 --> 00:13:48,354
+Papá, no creo que sea un vampiro.
+
+246
+00:13:49,730 --> 00:13:51,065
+Zombie, sonríe.
+
+247
+00:13:53,401 --> 00:13:54,485
+¿Ves?
+
+248
+00:13:54,569 --> 00:13:56,237
+-Sin colmillos.
+-Sí. Sin colmillos. Sin colmillos.
+
+249
+00:13:56,320 --> 00:13:59,282
+¿No tener colmillos significa que recibiré una gran
+y cálida bienvenida y puedo dejar de sonreír?
+
+250
+00:13:59,365 --> 00:14:03,244
+Papá, siempre nos dijiste que los vampiros
+son malvados y despiadados.
+
+251
+00:14:03,703 --> 00:14:06,038
+Pero él es simplemente verde y despistado.
+
+252
+00:14:06,122 --> 00:14:07,331
+Gracias. Sí.
+
+253
+00:14:07,415 --> 00:14:09,083
+Espera. Eso es malo. Está bien.
+
+254
+00:14:09,167 --> 00:14:10,877
+Podríamos utilizar otro recluta.
+
+255
+00:14:12,670 --> 00:14:13,754
+¿Qué opinas?
+
+256
+00:14:15,464 --> 00:14:17,216
+Parece que tiene una espalda fuerte
+
+257
+00:14:17,300 --> 00:14:18,801
+que podría cosechar mucha fruta.
+
+258
+00:14:19,260 --> 00:14:22,221
+Literalmente cosecharé todo tu huerto
+
+259
+00:14:22,305 --> 00:14:24,015
+si eso significa que no me freiréis vivo.
+
+260
+00:14:25,641 --> 00:14:27,685
+-Nova, él es tu responsabilidad.
+-Está bien.
+
+261
+00:14:28,477 --> 00:14:29,770
+¡Al túnel!
+
+262
+00:14:30,438 --> 00:14:32,440
+Está bien. Por favor no me queméis.
+
+263
+00:14:48,039 --> 00:14:50,291
+Ey, ¡me alegro de veros!
+
+264
+00:14:51,792 --> 00:14:53,085
+¡Caminante diurno!
+
+265
+00:14:58,799 --> 00:15:00,718
+¿Qué está pasando?
+
+266
+00:15:04,513 --> 00:15:05,514
+¡Que alguien me ayude!
+
+267
+00:15:06,015 --> 00:15:07,016
+¡Bajarme!
+
+268
+00:15:12,939 --> 00:15:15,483
+Víctor. ¿Por qué salvas a este caminante diurno?
+
+269
+00:15:15,566 --> 00:15:17,068
+No, no soy un caminante diurno.
+
+270
+00:15:17,151 --> 00:15:18,736
+Soy Addison. Soy animadora.
+
+271
+00:15:20,738 --> 00:15:21,739
+Gracias por salvarme.
+
+272
+00:15:21,822 --> 00:15:23,115
+Sí, no hay problema.
+
+273
+00:15:23,199 --> 00:15:24,200
+Víctor.
+
+274
+00:15:25,409 --> 00:15:27,203
+¿Quién es esta criatura?
+
+275
+00:15:27,286 --> 00:15:31,624
+Hola, tía. Hoy te ves especialmente majestuosa e imponente.
+
+276
+00:15:32,166 --> 00:15:37,964
+Víctor, nuestro linaje familiar está repleto
+de líderes vigilantes y trabajadores.
+
+277
+00:15:38,089 --> 00:15:40,967
+Pero todo eso se perdió en el camino hacia tus venas.
+
+278
+00:15:43,678 --> 00:15:45,888
+-Llevarla al calabozo.
+-¡Espera!
+
+279
+00:15:45,972 --> 00:15:47,181
+¡Ah! ¡Guantelete de fuego! ¡Agáchate!
+
+280
+00:15:47,265 --> 00:15:48,891
+No, es una lente Luma.
+
+281
+00:15:50,393 --> 00:15:51,644
+Soy parte extraterrestre.
+
+282
+00:15:51,727 --> 00:15:54,188
+Veis, muchachos, ella no es una caminante diurna.
+
+283
+00:15:55,022 --> 00:15:57,650
+Ella es en parte una animadora extraterrestre.
+
+284
+00:16:00,278 --> 00:16:03,531
+De todos modos,
+¿por qué debería ella relajarse y descansar en la mazmorra
+
+285
+00:16:03,614 --> 00:16:07,368
+cuándo podía usar ese extraño y elegante guante
+
+286
+00:16:07,451 --> 00:16:08,703
+para ayudarnos a recoger fruta?
+
+287
+00:16:09,578 --> 00:16:10,913
+Bien.
+
+288
+00:16:10,997 --> 00:16:12,081
+Ella es tu prisionera.
+
+289
+00:16:13,666 --> 00:16:15,543
+Aunque si algo sale mal...
+
+290
+00:16:15,626 --> 00:16:17,962
+Luego me relajaré y descansaré en la mazmorra.
+
+291
+00:16:19,505 --> 00:16:20,715
+Felicidades.
+
+292
+00:16:21,465 --> 00:16:23,759
+Te han reclutado en el ejército de vampiros.
+
+293
+00:16:25,219 --> 00:16:26,220
+¡Hurra!
+
+294
+00:16:32,810 --> 00:16:33,811
+¿Quién es?
+
+295
+00:16:37,440 --> 00:16:38,524
+No lo sé.
+
+296
+00:16:39,817 --> 00:16:41,152
+Ella es alguien con quien sueño.
+
+297
+00:16:43,571 --> 00:16:44,905
+Pero ya basta de hablar de mí.
+
+298
+00:16:44,989 --> 00:16:46,157
+¿Nos unimos a los demás?
+
+299
+00:16:47,074 --> 00:16:48,284
+Um...
+
+300
+00:16:48,367 --> 00:16:49,827
+-Vámonos.
+-Oh, está bien.
+
+301
+00:16:52,621 --> 00:16:54,206
+¡Guau! Por la forma en la que vinieron todos por mí
+
+302
+00:16:54,332 --> 00:16:56,417
+esos vampiros os tienen asustados, ¿eh?
+
+303
+00:16:56,500 --> 00:16:57,960
+No sabes ni la mitad
+
+304
+00:17:00,004 --> 00:17:01,672
+<i>♪ Somos los diurnos ♪</i>
+
+305
+00:17:01,756 --> 00:17:03,424
+<i>♪ Tenemos el poder del sol ♪</i>
+
+306
+00:17:03,507 --> 00:17:04,842
+<i>♪ Aquí hace mucho más calor ♪</i>
+
+307
+00:17:04,925 --> 00:17:06,719
+<i>♪ No aceptaré sombra de nadie ♪</i>
+
+308
+00:17:06,802 --> 00:17:08,387
+<i>♪ ¡Mira el espectáculo! ♪</i>
+
+309
+00:17:08,471 --> 00:17:11,515
+<i>♪ Hacemos nuestro propio fuego ♪</i>
+
+310
+00:17:11,599 --> 00:17:13,392
+<i>♪ Gracias a la Piedra de Luz ♪</i>
+
+311
+00:17:13,559 --> 00:17:15,144
+<i>♪ Somos los número uno ♪</i>
+
+312
+00:17:15,227 --> 00:17:16,896
+<i>♪ Esos vampiros furtivos van a aprender ♪</i>
+
+313
+00:17:16,979 --> 00:17:18,522
+<i>♪ Intenta venir hacia nosotros ♪</i>
+
+314
+00:17:18,606 --> 00:17:20,149
+<i>♪ Te irás a casa con una quemadura ♪</i>
+
+315
+00:17:20,232 --> 00:17:21,859
+<i>♪ Somos los más malos de verdad ♪</i>
+
+316
+00:17:21,942 --> 00:17:25,071
+<i>♪ Con toda nuestra bengala alimentada por energía solar ♪</i>
+
+317
+00:17:25,154 --> 00:17:26,864
+<i>♪ Es casi injusto ♪</i>
+
+318
+00:17:26,947 --> 00:17:29,617
+<i>♪ Qué suerte tienes ♪</i>
+
+319
+00:17:29,700 --> 00:17:32,703
+<i>♪ Por tropezar con nosotros ♪</i>
+
+320
+00:17:32,787 --> 00:17:34,455
+<i>♪ Bienvenido al lado luminoso ♪</i>
+
+321
+00:17:34,538 --> 00:17:35,790
+<i>♪ Lado luminoso ♪</i>
+
+322
+00:17:35,873 --> 00:17:37,792
+<i>♪ Es mejor el lado luminoso ♪</i>
+
+323
+00:17:37,875 --> 00:17:39,502
+<i>♪ Lado luminoso ♪</i>
+
+324
+00:17:39,585 --> 00:17:42,380
+<i>♪ Sabes que somos inolvidables ♪</i>
+
+325
+00:17:42,463 --> 00:17:44,382
+<i>♪ -De lo que jamás verás
+-Whoa-oh ♪</i>
+
+326
+00:17:44,465 --> 00:17:45,591
+<i>♪ Más increíbles ♪</i>
+
+327
+00:17:45,675 --> 00:17:47,885
+<i>♪ Este es el lugar ideal ♪</i>
+
+328
+00:17:52,473 --> 00:17:54,141
+<i>♪ Este es el lugar ideal ♪</i>
+
+329
+00:17:54,225 --> 00:17:55,643
+<i>♪ Somos los vampiros ♪</i>
+
+330
+00:17:55,768 --> 00:17:57,395
+<i>♪ Salimos bajo la luna ♪</i>
+
+331
+00:17:57,478 --> 00:18:00,815
+<i>♪ Nunca te canses de lucir genial sin esfuerzo ♪</i>
+
+332
+00:18:00,898 --> 00:18:02,400
+<i>♪ Elevándose mucho más alto ♪</i>
+
+333
+00:18:02,483 --> 00:18:04,860
+<i>♪ Decirle al viento qué camino tomar ♪</i>
+
+334
+00:18:05,736 --> 00:18:07,363
+<i>♪ Gracias a la Piedra Oscura ♪</i>
+
+335
+00:18:07,446 --> 00:18:09,240
+<i>♪ Teme a los diurnos ♪</i>
+
+336
+00:18:09,323 --> 00:18:11,158
+<i>♪ Porque eso es lo que
+los vampiros siempre han hecho ♪</i>
+
+337
+00:18:11,242 --> 00:18:12,618
+<i>♪ Mentirosos y charlatanes ♪</i>
+
+338
+00:18:12,702 --> 00:18:14,286
+<i>♪ Juegan con fuego sólo por diversión ♪</i>
+
+339
+00:18:14,370 --> 00:18:16,038
+<i>♪ Oye, si se ofrecen ♪</i>
+
+340
+00:18:16,122 --> 00:18:18,999
+<i>♪ Tal vez algún día todos seremos amigos ♪</i>
+
+341
+00:18:19,083 --> 00:18:20,876
+<i>♪ Está bien, entonces no lo haremos ♪</i>
+
+342
+00:18:20,960 --> 00:18:23,671
+<i>♪ Qué suerte tienes ♪</i>
+
+343
+00:18:23,754 --> 00:18:26,757
+<i>♪ Por tropezar con nosotros ♪</i>
+
+344
+00:18:26,882 --> 00:18:28,717
+<i>♪ Bienvenido al lado nocturno,
+lado nocturno ♪</i>
+
+345
+00:18:28,717 --> 00:18:30,046
+<i>♪ Lado nocturno ♪</i>
+
+346
+00:18:30,094 --> 00:18:31,971
+<i>♪ El lado en el que tomaremos el vuelo ♪</i>
+
+347
+00:18:32,054 --> 00:18:33,347
+<i>♪ Lado del vuelo ♪</i>
+
+348
+00:18:33,472 --> 00:18:36,308
+<i>♪ Sabes que somos los más inolvidables ♪</i>
+
+349
+00:18:36,392 --> 00:18:38,310
+<i>♪ -Que alguna vez verás
+-Whoa-oh ♪</i>
+
+350
+00:18:38,394 --> 00:18:39,603
+<i>♪ Más increíble ♪</i>
+
+351
+00:18:39,687 --> 00:18:41,939
+<i>♪ Este es el lugar ideal ♪</i>
+
+352
+00:18:46,527 --> 00:18:48,738
+<i>♪ Este es el lugar ideal ♪</i>
+
+353
+00:18:53,159 --> 00:18:55,244
+<i>♪ Este es el lugar ideal ♪</i>
+
+354
+00:19:01,917 --> 00:19:05,212
+<i>♪ Por fin veré el exterior ♪</i>
+
+355
+00:19:05,296 --> 00:19:08,632
+<i>♪ Es una pena que sólo sea esta noche ♪</i>
+
+356
+00:19:08,716 --> 00:19:11,969
+<i>♪ ¿Sería tan malo cualquier cambio? ♪</i>
+
+357
+00:19:12,052 --> 00:19:14,930
+<i>♪ ¿Hay alguien qué lo entienda? ♪</i>
+
+358
+00:19:15,014 --> 00:19:18,768
+<i>♪ Hay vida más allá de los viejos miedos ♪</i>
+
+359
+00:19:18,851 --> 00:19:22,021
+<i>♪ Una canción que mi gente no escucha ♪</i>
+
+360
+00:19:22,104 --> 00:19:25,524
+<i>♪ Veo un futuro que ellos no pueden ♪</i>
+
+361
+00:19:25,608 --> 00:19:29,111
+<i>♪ ¿Hay alguien qué lo entienda? ♪</i>
+
+362
+00:19:29,195 --> 00:19:32,031
+<i>♪ ¿Hay alguien qué lo entienda? ♪</i>
+
+363
+00:19:32,114 --> 00:19:35,785
+<i>♪ -¿Hay alguien qué lo entienda?
+-¿Hay alguien qué lo entienda? ♪</i>
+
+364
+00:19:35,868 --> 00:19:37,953
+-¡Víctor, vamos!
+-¡Date prisa!
+
+365
+00:19:40,623 --> 00:19:41,832
+-¡Vamos!
+-¡Sí!
+
+366
+00:19:44,502 --> 00:19:46,378
+<i>♪ -Bienvenido al lado luminoso
+-Bienvenido al lado nocturno♪</i>
+
+367
+00:19:46,462 --> 00:19:48,088
+<i>♪ -Lado luminoso
+-Lado nocturno ♪</i>
+
+368
+00:19:48,172 --> 00:19:49,882
+<i>♪ -Es mejor el lado luminoso
+-El lado de tomar el vuelo ♪</i>
+
+369
+00:19:49,965 --> 00:19:51,133
+<i>♪ -Lado luminoso
+-Lado del vuelo ♪</i>
+
+370
+00:19:51,217 --> 00:19:54,053
+<i>♪ Sabes que somos los más inolvidables ♪</i>
+
+371
+00:19:54,136 --> 00:19:55,104
+<i>♪ que alguna vez verás ♪</i>
+
+372
+00:19:55,128 --> 00:19:56,031
+<i>♪ Whoa-oh ♪</i>
+
+373
+00:19:56,055 --> 00:19:57,306
+<i>♪ Más increíble ♪</i>
+
+374
+00:19:57,389 --> 00:19:59,683
+<i>♪ Este es el lugar ideal ♪</i>
+
+375
+00:20:04,271 --> 00:20:06,440
+<i>♪ Este es el lugar ideal ♪</i>
+
+376
+00:20:11,028 --> 00:20:12,988
+<i>♪ Este es el lugar ideal ♪</i>
+
+377
+00:20:19,620 --> 00:20:22,206
+Allí está, el viejo huerto.
+
+378
+00:20:59,493 --> 00:21:02,413
+Está bien, estamos a salvo.
+El sol no nos hace daño.
+
+379
+00:21:03,956 --> 00:21:04,957
+¡Guau!
+
+380
+00:21:05,040 --> 00:21:07,626
+Siempre pensé que el sol haría que
+los vampiros estallaran en llamas,
+
+381
+00:21:07,710 --> 00:21:10,170
+pero es más como una manta cálida y acogedora.
+
+382
+00:21:10,254 --> 00:21:11,881
+Lo sé. Es repugnante.
+
+383
+00:21:13,966 --> 00:21:15,092
+¡Diurnos!
+
+384
+00:21:15,843 --> 00:21:17,344
+Se dirigen al huerto.
+
+385
+00:21:19,388 --> 00:21:20,681
+¡Vampiros!
+
+386
+00:21:24,643 --> 00:21:25,978
+¡Muévete, muévete!
+
+387
+00:21:26,061 --> 00:21:28,022
+¡Primero tenemos que llegar a la fruta de sangre!
+
+388
+00:21:44,914 --> 00:21:46,081
+¿Cómo entramos?
+
+389
+00:21:46,415 --> 00:21:47,791
+Tenemos que encontrar una manera de salir adelante.
+
+390
+00:21:51,754 --> 00:21:52,755
+Eres tú.
+
+391
+00:21:52,838 --> 00:21:54,256
+-Eres tú.
+-¡Zed!
+
+392
+00:21:54,340 --> 00:21:55,341
+-¡Oh!
+-Zed.
+
+393
+00:21:55,799 --> 00:21:58,218
+Vampiros, explíquense.
+
+394
+00:21:59,345 --> 00:22:01,347
+¿Qué estáis haciendo en nuestro huerto?
+
+395
+00:22:01,931 --> 00:22:04,391
+Podría preguntarte lo mismo sobre nuestro huerto.
+
+396
+00:22:04,516 --> 00:22:05,851
+Ladrones diurnos.
+
+397
+00:22:05,935 --> 00:22:07,102
+¡Ladrones!
+
+398
+00:22:09,355 --> 00:22:11,148
+Oye, ¿es un mal momento?
+
+399
+00:22:14,902 --> 00:22:16,737
+Yo me encargo de esto. ¡Quítaos de mi camino!
+
+400
+00:22:16,862 --> 00:22:18,280
+Voy a volar.
+
+401
+00:22:18,906 --> 00:22:20,157
+Espera. ¡Espera!
+
+402
+00:22:20,240 --> 00:22:21,533
+Esto puede no ser seguro.
+
+403
+00:22:27,748 --> 00:22:30,125
+Hay un campo de fuerza.
+
+404
+00:22:30,209 --> 00:22:31,377
+¿Cómo obtendremos la fruta?
+
+405
+00:22:31,502 --> 00:22:32,628
+No sé.
+
+406
+00:22:32,711 --> 00:22:34,588
+Parece que se necesitan tres llaves.
+
+407
+00:22:35,297 --> 00:22:37,341
+Hay una pista debajo de la primera llave.
+
+408
+00:22:39,593 --> 00:22:41,261
+Diurnos, custodiad la puerta.
+
+409
+00:22:41,804 --> 00:22:43,472
+Vampiros, prepárense.
+
+410
+00:22:51,814 --> 00:22:52,982
+¡Esperar!
+
+411
+00:22:54,191 --> 00:22:55,734
+Tenemos una propuesta.
+
+412
+00:22:55,818 --> 00:22:57,486
+Reunir un grupo de jóvenes líderes,
+
+413
+00:22:57,569 --> 00:22:59,405
+y os ayudaremos a encontrar las llaves para abrir la puerta.
+
+414
+00:22:59,488 --> 00:23:02,199
+Sí, si aceptáis dividir la cosecha.
+
+415
+00:23:02,282 --> 00:23:04,702
+Es una gran idea y podremos quedarnos en ese viejo campamento.
+
+416
+00:23:06,704 --> 00:23:08,414
+¿Y por qué deberíamos confiar en vosotros?
+
+417
+00:23:08,497 --> 00:23:10,833
+Porque somos dos zombies, una mujer lobo y una extraterrestre.
+
+418
+00:23:10,916 --> 00:23:13,544
+Somos una prueba viviente de que todos
+los monstruos pueden trabajar juntos.
+
+419
+00:23:16,505 --> 00:23:18,465
+Seré el primero en aceptar sus términos.
+
+420
+00:23:20,092 --> 00:23:21,677
+Nova, tú estás a cargo.
+
+421
+00:23:22,720 --> 00:23:23,721
+¡Sí!
+
+422
+00:23:27,307 --> 00:23:28,350
+Bien.
+
+423
+00:23:29,601 --> 00:23:30,686
+Haremos lo mismo.
+
+424
+00:23:30,769 --> 00:23:34,398
+Víctor, muéstrales quién gobierna la montaña.
+
+425
+00:23:34,481 --> 00:23:36,442
+Muy bien. Un descanso de diez minutos.
+
+426
+00:23:40,529 --> 00:23:44,074
+Lo siento. Quiero decir, sí, ¡hagámoslo!
+
+427
+00:23:50,456 --> 00:23:51,457
+Nova.
+
+428
+00:23:52,958 --> 00:23:55,669
+En el momento en el que se abra esa puerta,
+nos llevamos toda la fruta.
+
+429
+00:23:55,753 --> 00:23:58,547
+Incluso si eso significa destruir a todos los vampiros.
+
+430
+00:24:00,049 --> 00:24:02,259
+Papá, dijimos que compartiríamos.
+
+431
+00:24:02,342 --> 00:24:03,761
+No hay suficiente fruta para compartir.
+
+432
+00:24:04,344 --> 00:24:05,804
+Somos ellos o nosotros.
+
+433
+00:24:06,930 --> 00:24:08,015
+De acuerdo, señor.
+
+434
+00:24:08,140 --> 00:24:09,975
+Cien por ciento.
+
+435
+00:24:10,893 --> 00:24:12,102
+Nova.
+
+436
+00:24:12,186 --> 00:24:14,021
+¿Puedes ser la líder que nuestro pueblo necesita?
+
+437
+00:24:15,022 --> 00:24:16,315
+Tienes mi palabra.
+
+438
+00:24:38,128 --> 00:24:41,882
+¡Demonio de la noche! Odio la noche.
+
+439
+00:24:41,965 --> 00:24:44,051
+Es tan oscura y tan aterradora.
+
+440
+00:24:44,134 --> 00:24:46,011
+y tan húmeda.
+
+441
+00:24:46,095 --> 00:24:48,388
+¡Menudo grupo de diurnos!
+
+442
+00:24:48,472 --> 00:24:50,015
+Mirad a estos vampirillos.
+
+443
+00:24:50,099 --> 00:24:51,308
+No dan miedo en absoluto.
+
+444
+00:24:51,391 --> 00:24:52,768
+Ni siquiera tienen colmillos.
+
+445
+00:24:54,686 --> 00:24:55,687
+No lo puedo creer.
+
+446
+00:24:55,771 --> 00:24:59,274
+La noche real. Es hermosa.
+
+447
+00:25:09,868 --> 00:25:11,787
+Te enseñaré a no meteros con los diurnos.
+
+448
+00:25:13,664 --> 00:25:15,332
+¿No es esto increíble?
+
+449
+00:25:15,415 --> 00:25:18,627
+¿Sabes? Me recuerda a mi antiguo campamento de verano de zombies,
+
+450
+00:25:18,710 --> 00:25:20,712
+donde siempre quise ser consejero.
+
+451
+00:25:20,796 --> 00:25:22,965
+Supongo que esta es mi oportunidad.
+
+452
+00:25:23,882 --> 00:25:25,843
+¡El consejero jefe Zed se presenta para trabajar!
+
+453
+00:25:25,926 --> 00:25:26,927
+Bueno.
+
+454
+00:25:27,010 --> 00:25:28,262
+Sí, me gusta.
+
+455
+00:25:28,345 --> 00:25:29,513
+Atrévete a soñar, grandullón.
+
+456
+00:25:29,596 --> 00:25:30,764
+Suena genial.
+
+457
+00:25:31,431 --> 00:25:33,892
+Entonces, ¿qué es este lugar?
+
+458
+00:25:33,976 --> 00:25:35,978
+Hay símbolos de diurnos en todas partes.
+
+459
+00:25:39,022 --> 00:25:40,232
+Símbolos de vampiros.
+
+460
+00:25:41,108 --> 00:25:42,651
+Este solía ser un campamento de vampiros.
+
+461
+00:25:43,485 --> 00:25:46,321
+Este lugar probablemente solía ser un campamento de diurnos,
+
+462
+00:25:46,405 --> 00:25:48,699
+y luego los vampiros lo robaron y lo arruinaron.
+
+463
+00:25:48,782 --> 00:25:51,368
+Tal como dice el Comandante Bright que hacéis con todo.
+
+464
+00:25:51,451 --> 00:25:53,745
+¿Sabes lo que dice la Anciana sobre los diurnos?
+
+465
+00:25:53,829 --> 00:25:54,830
+¿Qué?
+
+466
+00:25:56,623 --> 00:25:59,459
+¡No comemos jabón para tener un interior brillante!
+
+467
+00:25:59,543 --> 00:26:01,253
+Son brillantes por naturalidad.
+
+468
+00:26:12,139 --> 00:26:14,391
+¡Diurnos! Encontramos nuestras literas.
+
+469
+00:26:21,690 --> 00:26:25,068
+Bueno, bueno, sólo tendremos que ventilar este lugar durante mil años.
+
+470
+00:26:25,152 --> 00:26:28,405
+Voy a utilizar este rincón un poco desagradable para instalar mi sensor.
+
+471
+00:26:28,488 --> 00:26:31,116
+Intentaré obtener una lectura de ese pulso que alteró la pulsera Z de Zed.
+
+472
+00:26:31,200 --> 00:26:32,618
+Sí. Este lugar es asqueroso.
+
+473
+00:26:32,701 --> 00:26:34,828
+Lo sé, me encanta.
+
+474
+00:26:34,912 --> 00:26:36,955
+Y a este pequeño le encantó tanto,
+
+475
+00:26:37,039 --> 00:26:38,165
+que se quedó para siempre.
+
+476
+00:26:38,248 --> 00:26:40,167
+Perfecto Fang Shui.
+
+477
+00:26:41,418 --> 00:26:43,337
+¡Vampiros! ¡Encontré nuestras literas!
+
+478
+00:27:01,438 --> 00:27:03,065
+¿Todos dormís en ataúdes?
+
+479
+00:27:03,148 --> 00:27:05,776
+-¿Qué es un ataúd?
+-Sí, estas son camas.
+
+480
+00:27:06,360 --> 00:27:07,402
+¿En qué dormís vosotros?
+
+481
+00:27:08,111 --> 00:27:09,404
+No importa. De todos modos...
+
+482
+00:27:09,488 --> 00:27:12,574
+Elegir un ata..., cama y dormir un poco.
+
+483
+00:27:13,200 --> 00:27:14,576
+¿Y por qué deberíamos hacerte caso?
+
+484
+00:27:14,660 --> 00:27:16,119
+¡Sí!
+
+485
+00:27:16,203 --> 00:27:20,123
+¿Sólo usas esos colmillos con la fruta?
+
+486
+00:27:20,207 --> 00:27:22,000
+-Sí.
+-Pues yo no.
+
+487
+00:27:31,885 --> 00:27:33,178
+Buenas noches.
+
+488
+00:27:41,228 --> 00:27:42,270
+¡Guau!
+
+489
+00:27:42,354 --> 00:27:43,981
+Una pequeña advertencia la próxima vez, amigo.
+
+490
+00:27:44,064 --> 00:27:45,983
+Pero gracias. Buenas noches, sol.
+
+491
+00:27:46,066 --> 00:27:47,526
+-Hola.
+-Hola.
+
+492
+00:27:47,609 --> 00:27:49,486
+-Bienvenida.
+-Oh, vaya. Gracias.
+
+493
+00:27:49,569 --> 00:27:51,071
+Todo esto lo hice yo solo, por cierto.
+
+494
+00:27:52,906 --> 00:27:56,326
+-Es agradable estar de vacaciones contigo.
+-Sí, tú y yo...
+
+495
+00:27:56,410 --> 00:27:58,620
+-Y un millón de campistas...
+-Sí.
+
+496
+00:28:01,331 --> 00:28:02,457
+Ha sido un año difícil.
+
+497
+00:28:03,792 --> 00:28:07,254
+Y más duro aún es no verte, no volver a casa este verano.
+
+498
+00:28:08,714 --> 00:28:09,965
+Bucky ha vuelto del espacio.
+
+499
+00:28:10,632 --> 00:28:12,801
+Bonzo y Bree acaban de comenzar sus primeros trabajos de verano.
+
+500
+00:28:12,926 --> 00:28:15,595
+Willa me dijo que Wynter está enseñando meditación.
+
+501
+00:28:16,972 --> 00:28:19,224
+No lo vi venir.
+
+502
+00:28:20,517 --> 00:28:23,103
+Pero al menos tenemos esta pequeña aventura no planificada.
+
+503
+00:28:23,228 --> 00:28:24,896
+Sí. Ayudando a nuevos amigos...
+
+504
+00:28:24,980 --> 00:28:26,523
+-¿Quién nos ayudó?
+-Mmm.
+
+505
+00:28:26,857 --> 00:28:29,651
+Estoy muy agradecido de que Víctor te haya defendido.
+
+506
+00:28:30,277 --> 00:28:31,278
+Lo mismo con Nova.
+
+507
+00:28:32,487 --> 00:28:35,323
+-¿Te recuerdan a alguien que conozcamos?
+-Eh...
+
+508
+00:28:35,949 --> 00:28:38,744
+-Dos niños juntos...
+-Mmm.
+
+509
+00:28:38,827 --> 00:28:39,953
+Sus pueblos son enemigos.
+
+510
+00:28:40,037 --> 00:28:43,165
+Sí. Sí, me recuerda a dos personas que conocemos.
+
+511
+00:29:09,024 --> 00:29:10,275
+No lo puedo creer
+
+512
+00:29:11,902 --> 00:29:13,528
+Nunca creí que pudiera ser verdad.
+
+513
+00:29:14,863 --> 00:29:15,864
+-Ella es real.
+-Él es real.
+
+514
+00:29:17,783 --> 00:29:20,077
+<i>♪ Pellizcame, debo estar soñando ♪</i>
+
+515
+00:29:20,160 --> 00:29:22,537
+<i>♪ No puedo creer que seas real ♪</i>
+
+516
+00:29:22,621 --> 00:29:24,956
+<i>♪ Nunca pensé que estarías tan cerca ♪</i>
+
+517
+00:29:25,040 --> 00:29:27,084
+<i>♪ No sé cómo sentirme ♪</i>
+
+518
+00:29:27,167 --> 00:29:29,628
+<i>♪ Ahí estás, te veo claramente ♪</i>
+
+519
+00:29:29,711 --> 00:29:31,671
+<i>♪ Tuve una visión y ahora estás aquí ♪</i>
+
+520
+00:29:31,755 --> 00:29:33,673
+<i>♪ -Eres tú, sí
+-Sí, eres tú, sí ♪</i>
+
+521
+00:29:33,757 --> 00:29:36,134
+<i>♪ -Eres realmente tú
+-Eres realmente tú ♪</i>
+
+522
+00:29:58,115 --> 00:29:59,282
+¡Fuego!
+
+523
+00:30:01,535 --> 00:30:03,120
+Hola, ¿qué pasa?
+
+524
+00:30:03,203 --> 00:30:04,496
+Están tratando de quemarnos.
+
+525
+00:30:05,288 --> 00:30:08,083
+-Me encargaré de ello.
+-Gracias.
+
+526
+00:30:15,799 --> 00:30:18,218
+Y eso es todo.
+
+527
+00:30:26,017 --> 00:30:27,185
+Addison.
+
+528
+00:30:27,269 --> 00:30:29,187
+Muchas gracias por ayudarnos.
+
+529
+00:30:29,271 --> 00:30:31,106
+Oh, sí, es lo mínimo que puedo hacer.
+
+530
+00:30:31,189 --> 00:30:33,817
+Después de que salvaste a mi novio de convertirse en un Zomburger.
+
+531
+00:30:34,526 --> 00:30:36,736
+Bueno, todos ustedes están asumiendo mucho.
+
+532
+00:30:36,820 --> 00:30:40,949
+Los vampiros y los diurnos se han odiado desde siempre.
+
+533
+00:30:41,825 --> 00:30:44,703
+Muy bien, ahora podemos concentrarnos en atravesar esas puertas.
+
+534
+00:30:44,786 --> 00:30:47,706
+y salvar el día con los diurnos.
+
+535
+00:30:48,957 --> 00:30:51,710
+Quizás sería de ayuda si tú y el líder vampiro formaran equipo.
+
+536
+00:30:51,793 --> 00:30:54,921
+Víctor. Creo que lo viste afuera de la puerta.
+
+537
+00:30:55,005 --> 00:30:56,631
+Escucha, Vic, ¿puedo llamarte Vic?
+
+538
+00:30:56,715 --> 00:30:57,841
+-No, gracias.
+-Genial.
+
+539
+00:30:57,924 --> 00:31:01,469
+Básicamente, esto sólo funciona si todos damos el 100%
+
+540
+00:31:01,553 --> 00:31:03,555
+Si ambos demuestran que pueden trabajar juntos,
+
+541
+00:31:03,638 --> 00:31:05,974
+les demuestrareis que también pueden trabajar juntos.
+
+542
+00:31:06,641 --> 00:31:07,642
+Sí, eso tiene sentido.
+
+543
+00:31:08,226 --> 00:31:10,562
+Muy bien, entonces. Hagámoslo.
+
+544
+00:31:10,645 --> 00:31:11,646
+¡Sí!
+
+545
+00:31:11,730 --> 00:31:14,691
+Bien equipo,
+vamos a entusiasmarnos por encontrar esas llaves.
+
+546
+00:31:14,774 --> 00:31:18,320
+Nosotros, diurnos y vampiros, todos trabajando juntos.
+
+547
+00:31:18,403 --> 00:31:20,906
+Sí, claro. Eso no va a pasar.
+
+548
+00:31:20,989 --> 00:31:22,908
+¡Vamos, pongámonos a trabajar!
+
+549
+00:31:22,991 --> 00:31:24,492
+¿Quién va a salvar el día?
+
+550
+00:31:24,576 --> 00:31:26,494
+Vampiros y nadie más.
+
+551
+00:31:26,578 --> 00:31:28,205
+Uh, no. Vosotros y los diurnos.
+
+552
+00:31:28,288 --> 00:31:30,165
+Vais a tener que trabajar codo con codo.
+
+553
+00:31:30,248 --> 00:31:31,833
+¡Buu!
+
+554
+00:31:31,917 --> 00:31:33,376
+Vamos. ¿Dónde está vuestro espíritu de equipo?
+
+555
+00:31:33,460 --> 00:31:36,004
+Oh, vamos. Tenemos espíritu de equipo, por nuestro equipo.
+
+556
+00:31:36,087 --> 00:31:38,590
+-Diurnos.
+-¡Vampiros! ¡Vampiros!
+
+557
+00:31:38,673 --> 00:31:40,717
+¡Diurnos! ¡Diurnos!
+
+558
+00:31:40,800 --> 00:31:42,469
+¡Vampiros! ¡Vampiros!
+
+559
+00:31:43,303 --> 00:31:44,512
+<i>♪ Creo que es obvio ♪</i>
+
+560
+00:31:44,596 --> 00:31:45,847
+<i>♪ Míralos y míranos ♪</i>
+
+561
+00:31:45,931 --> 00:31:48,099
+<i>♪ Somos el equipo que va
+a descifrar este código ♪</i>
+
+562
+00:31:48,391 --> 00:31:50,018
+<i>♪ Pueden pensar que son el número uno ♪</i>
+
+563
+00:31:50,101 --> 00:31:51,603
+<i>♪ Pero estamos aprovechando el sol ♪</i>
+
+564
+00:31:51,686 --> 00:31:54,272
+<i>♪ Somos tan brillantes que
+un vampiro podría explotar ♪</i>
+
+565
+00:31:54,356 --> 00:31:56,816
+<i>♪ Es casi lindo cuando esos
+simples y brillantes brutos ♪</i>
+
+566
+00:31:56,900 --> 00:31:58,818
+<i>♪ Inflan el pecho y fingen
+que son inteligentes ♪</i>
+
+567
+00:31:58,902 --> 00:31:59,945
+<i>♪ No lo son ♪</i>
+
+568
+00:32:00,028 --> 00:32:02,280
+<i>♪ Porque la realidad morderá
+en medio de la noche ♪</i>
+
+569
+00:32:02,364 --> 00:32:04,616
+<i>♪ Todos ellos le tienen miedo a la oscuridad ♪</i>
+
+570
+00:32:04,699 --> 00:32:10,080
+<i>♪ Apuesto a que todos ustedes tienen más en
+común de lo que imaginaban ♪</i>
+
+571
+00:32:10,163 --> 00:32:15,085
+<i>♪ ¿De verdad quieren pelear entre ustedes
+sobre quién es el mejor? ♪</i>
+
+572
+00:32:15,418 --> 00:32:16,461
+<i>♪ ¡Sí! ♪</i>
+
+573
+00:32:16,544 --> 00:32:18,046
+<i>♪ Eh, hazte a un lado ♪</i>
+
+574
+00:32:18,129 --> 00:32:21,633
+<i>♪ No vas a llegar a ninguna parte ♪</i>
+
+575
+00:32:21,841 --> 00:32:23,760
+<i>♪ Eh, vamos allá ♪</i>
+
+576
+00:32:23,843 --> 00:32:26,513
+<i>♪ Si quieres bailar, empieza a moverte ♪</i>
+
+577
+00:32:27,222 --> 00:32:29,849
+<i>♪ Ten cuidado, monstruito, ♪</i>
+
+578
+00:32:29,933 --> 00:32:32,352
+<i>♪ porque te tenemos donde queremos ♪</i>
+
+579
+00:32:32,435 --> 00:32:34,187
+<i>♪ Eh, hazte a un lado ♪</i>
+
+580
+00:32:34,271 --> 00:32:36,356
+<i>♪ Vas a aprender una lección ♪</i>
+
+581
+00:32:36,439 --> 00:32:38,066
+<i>♪ Con nosotros no te puedes meter ♪</i>
+
+582
+00:32:38,149 --> 00:32:41,152
+<i>♪ No, no, no, no te puedes meter ♪</i>
+
+583
+00:32:41,236 --> 00:32:44,072
+<i>♪ No, no, no, no te puedes meter ♪</i>
+
+584
+00:32:44,155 --> 00:32:46,366
+<i>♪ No, no, no, no te puedes meter ♪</i>
+
+585
+00:32:46,449 --> 00:32:48,576
+<i>♪ No te puedes meter. Meter. ♪</i>
+
+586
+00:32:48,660 --> 00:32:49,995
+<i>♪ Ya sabes, quizá tengan razón ♪</i>
+
+587
+00:32:50,078 --> 00:32:51,204
+<i>♪ Mejor llevémonos bien ♪</i>
+
+588
+00:32:51,288 --> 00:32:52,706
+<i>♪ ¿Qué tal un día en la playa? ♪</i>
+
+589
+00:32:52,789 --> 00:32:54,124
+<i>♪ Traeré un poco de pan de ajo ♪</i>
+
+590
+00:32:54,207 --> 00:32:55,458
+<i>♪ Entonces volarás de regreso a casa ♪</i>
+
+591
+00:32:55,542 --> 00:32:57,085
+<i>♪ Con el viento a tus órdenes ♪</i>
+
+592
+00:32:57,168 --> 00:32:59,587
+<i>♪ Oh, espera, no puedes,
+pero oye, bonito bronceado ♪</i>
+
+593
+00:32:59,671 --> 00:33:02,132
+<i>♪ -Podemos hacer fuego
+-Dos palos también ♪</i>
+
+594
+00:33:02,215 --> 00:33:03,425
+<i>♪ Somos leyendas vivientes, Ray ♪</i>
+
+595
+00:33:03,508 --> 00:33:04,801
+<i>♪ Estás caminando con trucos de fiesta ♪</i>
+
+596
+00:33:04,884 --> 00:33:07,637
+<i>♪ Te serviré de plato frito con una espátula ♪</i>
+
+597
+00:33:07,721 --> 00:33:10,265
+<i>♪ -Ooh, arde
+-Ni siquiera puedes contar, Drácula ♪</i>
+
+598
+00:33:10,348 --> 00:33:12,851
+<i>♪ ¿Podemos tomar un respiro
+e intentar ver? ♪</i>
+
+599
+00:33:12,934 --> 00:33:15,770
+<i>♪ ¿El punto de vista del otro? ♪</i>
+
+600
+00:33:15,854 --> 00:33:20,608
+<i>♪ No quieres lastimar a alguien
+con toda esa rabia dentro de ti ♪</i>
+
+601
+00:33:20,692 --> 00:33:21,735
+<i>♪ Sí, lo hacemos ♪</i>
+
+602
+00:33:21,818 --> 00:33:23,737
+<i>♪ Eh, hazte a un lado ♪</i>
+
+603
+00:33:23,820 --> 00:33:26,948
+<i>♪ No vas a llegar a ninguna parte ♪</i>
+
+604
+00:33:27,032 --> 00:33:29,576
+<i>♪ Eh, vamos allá ♪</i>
+
+605
+00:33:29,659 --> 00:33:32,537
+<i>♪ Si quieres bailar, empieza a moverte ♪</i>
+
+606
+00:33:32,620 --> 00:33:34,914
+<i>♪ Ten cuidado, monstruito ♪</i>
+
+607
+00:33:34,998 --> 00:33:37,917
+<i>♪ Porque te tenemos donde queremos ♪</i>
+
+608
+00:33:38,001 --> 00:33:39,627
+<i>♪ Eh, hazte a un lado ♪</i>
+
+609
+00:33:39,711 --> 00:33:41,713
+<i>♪ Vas a aprender una lección ♪</i>
+
+610
+00:33:41,796 --> 00:33:44,507
+<i>♪ Con nosotros no te puedes meter ♪</i>
+
+611
+00:33:46,176 --> 00:33:47,927
+-Oh, hola.
+-Hola.
+
+612
+00:33:48,011 --> 00:33:49,012
+Ey.
+
+613
+00:33:49,095 --> 00:33:51,514
+<i>♪ Tengo algo un poco loco que decirte ♪</i>
+
+614
+00:33:51,598 --> 00:33:52,766
+Yo también.
+
+615
+00:33:52,849 --> 00:33:55,185
+Tú primero. Eh, no.
+
+616
+00:33:55,268 --> 00:33:57,562
+<i>♪ Está bien, aquí vamos ♪</i>
+
+617
+00:33:57,645 --> 00:33:59,689
+<i>♪ He estado teniendo visiones de ti ♪</i>
+
+618
+00:33:59,773 --> 00:34:02,275
+<i>♪ Eso es una locura porque yo también ♪</i>
+
+619
+00:34:02,359 --> 00:34:05,028
+<i>♪ ¿Qué significa? ♪</i>
+
+620
+00:34:05,111 --> 00:34:07,322
+<i>♪ Este sentimiento que siento ♪</i>
+
+621
+00:34:07,346 --> 00:34:09,446
+♪ ¿Es un sueño? ♪
+
+622
+00:34:10,200 --> 00:34:11,993
+<i>♪ ¿Eres real? ♪</i>
+
+623
+00:34:15,121 --> 00:34:17,248
+Ay, ay, eres muy real.
+
+624
+00:34:17,332 --> 00:34:20,377
+-Uf, he estado ahí.
+-Perdón, reflejos.
+
+625
+00:34:20,460 --> 00:34:23,004
+Sí, lo entiendo. Voy a darte la mano.
+
+626
+00:34:23,588 --> 00:34:26,299
+No me tires al sol. Víctor.
+
+627
+00:34:27,967 --> 00:34:30,261
+<i>♪ Eh, hazte a un lado ♪</i>
+
+628
+00:34:30,345 --> 00:34:32,680
+<i>♪ No vas a llegar a ninguna parte ♪</i>
+
+629
+00:34:33,473 --> 00:34:35,725
+<i>♪ Eh, vamos allá ♪</i>
+
+630
+00:34:35,809 --> 00:34:38,228
+<i>♪ Si quieres bailar, empieza a moverte ♪</i>
+
+631
+00:34:38,311 --> 00:34:41,731
+<i>♪ Ten cuidado, monstruito, ♪</i>
+
+632
+00:34:41,815 --> 00:34:44,317
+<i>♪ porque te tenemos donde queremos ♪</i>
+
+633
+00:34:44,401 --> 00:34:46,319
+<i>♪ Eh, hazte a un lado ♪</i>
+
+634
+00:34:46,403 --> 00:34:48,571
+<i>♪ Vas a aprender una lección ♪</i>
+
+635
+00:34:48,655 --> 00:34:50,073
+<i>♪ Con nosotros no te puedes meter ♪</i>
+
+636
+00:34:50,156 --> 00:34:53,076
+<i>♪ No, no, no, no te puedes meter ♪</i>
+
+637
+00:34:53,159 --> 00:34:55,537
+<i>♪ No, no, no, no te puedes meter ♪</i>
+
+638
+00:34:55,620 --> 00:34:58,748
+<i>♪ Con nosotros no te puedes meter. Meter. ♪</i>
+
+639
+00:34:58,832 --> 00:35:02,127
+<i>♪ No te metas con nosotros con nosotros ♪</i>
+
+640
+00:35:08,717 --> 00:35:10,051
+Ahí está.
+
+641
+00:35:10,635 --> 00:35:13,012
+Ese es el símbolo que estaba
+sobre la palabra 'reunir'
+
+642
+00:35:13,096 --> 00:35:14,264
+en la puerta.
+
+643
+00:35:14,347 --> 00:35:16,015
+Bueno, estamos reunidos.
+
+644
+00:35:27,193 --> 00:35:29,237
+Eso es. Esa es la llave.
+
+645
+00:35:33,032 --> 00:35:34,909
+Me quedo con esto.
+
+646
+00:35:36,703 --> 00:35:38,121
+Quítate del camino. Yo lo conseguiré.
+
+647
+00:35:43,710 --> 00:35:45,587
+Danos la llave, pies brillantes.
+
+648
+00:35:56,973 --> 00:35:58,641
+Es la segunda pista.
+
+649
+00:35:59,893 --> 00:36:01,269
+¿Qué significa?
+
+650
+00:36:01,352 --> 00:36:02,479
+Ni idea.
+
+651
+00:36:02,562 --> 00:36:04,105
+Ni yo.
+
+652
+00:36:04,189 --> 00:36:05,857
+Bueno, parece que volvemos al campamento.
+
+653
+00:36:05,940 --> 00:36:07,150
+¡Guau!
+
+654
+00:36:18,036 --> 00:36:20,455
+¿Entonces no usáis los colmillos
+para beber sangre?
+
+655
+00:36:20,538 --> 00:36:25,293
+Fruta de sangre.
+No bebemos sangre, a menos que la ofrezcas.
+
+656
+00:36:27,629 --> 00:36:30,840
+Es broma, es broma.
+
+657
+00:36:33,134 --> 00:36:35,220
+Campistas. Hora de descansar.
+
+658
+00:36:40,141 --> 00:36:42,143
+Buenas noches, diurnos.
+
+659
+00:36:44,354 --> 00:36:46,022
+Buenas noches, vampiros.
+
+660
+00:37:04,916 --> 00:37:06,584
+Pasándolo genial.
+
+661
+00:37:09,671 --> 00:37:11,047
+Que alguien encienda las luces.
+
+662
+00:37:11,923 --> 00:37:14,217
+Awww.
+
+663
+00:37:14,509 --> 00:37:16,845
+Sabeís, aunque terminamos como consejeros
+
+664
+00:37:16,928 --> 00:37:19,430
+-en el...
+-¿El campamento de verano más peligroso de la Tierra?
+
+665
+00:37:19,514 --> 00:37:22,559
+Sí. Es agradable.
+
+666
+00:37:23,017 --> 00:37:24,435
+Os echaba de menos a todos.
+
+667
+00:37:24,519 --> 00:37:26,771
+Sí. El primer año nos afectó a todos.
+
+668
+00:37:26,855 --> 00:37:27,981
+Bueno, especialmente a ustedes dos.
+
+669
+00:37:28,064 --> 00:37:31,067
+No bromeas.
+Pero la universidad no es para siempre, ¿verdad?
+
+670
+00:37:31,150 --> 00:37:33,945
+Sólo tenemos que concentrar todo lo que tenemos
+en nuestros objetivos en este momento.
+
+671
+00:37:34,028 --> 00:37:36,030
+Así es como dejamos nuestro legado.
+
+672
+00:37:36,531 --> 00:37:38,533
+Mmm... ¿Pero es esa la única manera?
+
+673
+00:37:38,616 --> 00:37:42,078
+Quiero decir,
+¿no hay algo más en la vida que ser capitán de animadoras o estrella del fútbol?
+
+674
+00:37:42,161 --> 00:37:44,455
+Como tener tiempo para los que te aman.
+
+675
+00:37:47,375 --> 00:37:50,628
+Creo que es hora de más malvaviscos, ¿no?
+¿Quién quiere uno?
+
+676
+00:37:50,712 --> 00:37:54,465
+¡Vamos! ¿Quién se apunta?
+¡Uno, dos, tres, cuatro malvaviscos!
+
+677
+00:37:54,549 --> 00:37:55,925
+Al estilo de Zed.
+
+678
+00:37:56,009 --> 00:37:59,345
+Solo tengo que encontar la reserva de
+malvaviscos escondida estratégicamente de Eliza.
+
+679
+00:37:59,429 --> 00:38:01,472
+-Nunca los encontrarás.
+-Ya los encontré.
+
+680
+00:38:01,556 --> 00:38:03,266
+¿Qué?
+
+681
+00:38:03,892 --> 00:38:05,643
+¿Crees que Willa tiene razón?
+
+682
+00:38:05,852 --> 00:38:09,689
+Escucha, sé que todos nos extrañamos.
+Extraño muchísimo a papá y a Zoey.
+
+683
+00:38:09,772 --> 00:38:13,651
+Pero no hice todo este duro trabajo sólo para
+ir a la universidad y sentarme en el banquillo.
+
+684
+00:38:13,735 --> 00:38:14,944
+Lo entiendo.
+
+685
+00:38:15,028 --> 00:38:17,155
+Ser el primero es algo muy importante.
+
+686
+00:38:17,238 --> 00:38:19,407
+Que yo sea capitana del equipo de
+animadoras es un gran logro.
+
+687
+00:38:19,490 --> 00:38:21,784
+Para mí, mis amigos y
+mi familia en Seabrook.
+
+688
+00:38:21,868 --> 00:38:23,828
+Ojalá tuviéramos más tiempo
+para estar con todos.
+
+689
+00:38:23,912 --> 00:38:26,247
+Lo sé, pero tendremos mucho
+tiempo para estar con ellos.
+
+690
+00:38:26,331 --> 00:38:28,458
+Por ahora lo más importante es
+que les hagamos sentir orgullosos.
+
+691
+00:38:28,541 --> 00:38:31,085
+Exactamente. Solo tenemos que ponernos las pilas y...
+
+692
+00:38:35,840 --> 00:38:37,884
+¿Zed?
+
+693
+00:38:39,552 --> 00:38:40,970
+¿Estáis todos bien?
+
+694
+00:38:42,931 --> 00:38:44,349
+A la cabina del personal ahora.
+
+695
+00:38:47,810 --> 00:38:49,771
+Zed, pensé que el pulso solo te afectaba a ti
+
+696
+00:38:49,854 --> 00:38:52,732
+porque has jugado con tu pulsera Z
+más que cualquier zombie en la historia.
+
+697
+00:38:52,815 --> 00:38:54,609
+Pero en realidad significaba que tu pulsera
+
+698
+00:38:54,692 --> 00:38:56,945
+la captó primero porque es más sensible.
+
+699
+00:38:57,028 --> 00:38:59,238
+Bueno, ¿qué significa eso?
+
+700
+00:38:59,322 --> 00:39:02,742
+Bueno, al ritmo que el pulso va
+aumentando en potencia y frecuencia,
+
+701
+00:39:02,825 --> 00:39:04,827
+será lo suficientemente fuerte para llegar a Seabrook.
+
+702
+00:39:04,911 --> 00:39:06,412
+Mi manada está en peligro.
+
+703
+00:39:06,496 --> 00:39:08,665
+-Wynter.
+-Wyatt y Bonzo.
+
+704
+00:39:08,748 --> 00:39:09,958
+Papá y Zoey.
+
+705
+00:39:11,459 --> 00:39:13,127
+Todo Zombietown.
+
+706
+00:39:33,231 --> 00:39:35,066
+¿Eso es un lápiz?
+
+707
+00:39:35,942 --> 00:39:39,195
+Soy la última persona a la que querrías acercarte sigilosamente.
+
+708
+00:39:39,278 --> 00:39:41,948
+Ah, ya lo sé.
+Todavía me duele la espalda después de esa voltereta.
+
+709
+00:39:42,031 --> 00:39:43,908
+-Lo siento.
+-No, está todo bien.
+
+710
+00:39:43,992 --> 00:39:45,618
+A mí me gusta caminar torcido.
+
+711
+00:39:45,702 --> 00:39:47,495
+Me hace parecer peligroso y guay.
+
+712
+00:39:49,956 --> 00:39:52,625
+De todas formas, ¿puedo mostrarte algo que encontré?
+
+713
+00:39:53,167 --> 00:39:54,836
+Está bien. Vamos.
+
+714
+00:40:07,849 --> 00:40:09,684
+Vamos.
+
+715
+00:40:27,410 --> 00:40:30,955
+- Vaya.
+-¿Qué es este lugar?
+
+716
+00:40:31,039 --> 00:40:32,540
+¿No es increíble?
+
+717
+00:40:32,623 --> 00:40:35,585
+Símbolos de vampiros y símbolos de diurnos.
+
+718
+00:40:35,668 --> 00:40:38,463
+Juntos por todos lados.
+
+719
+00:40:38,546 --> 00:40:41,382
+Parece que nuestros dos pueblos
+solían venir aquí juntos,
+
+720
+00:40:41,466 --> 00:40:42,925
+a propósito.
+
+721
+00:40:43,009 --> 00:40:46,095
+Es una locura, teniendo en cuenta lo mucho
+que se odian nuestros pueblos.
+
+722
+00:40:46,888 --> 00:40:49,223
+Sí, pero nosotros no nos odiamos.
+
+723
+00:40:50,391 --> 00:40:52,060
+Sí, tenemos que trabajar en eso.
+
+724
+00:40:54,729 --> 00:40:58,316
+Quiero decir ¿qué tipo de líderes somos?
+
+725
+00:40:58,399 --> 00:41:00,318
+Mira, no soy ningún líder.
+
+726
+00:41:00,401 --> 00:41:02,278
+No quiero liderar Shadyside.
+
+727
+00:41:02,361 --> 00:41:03,654
+Quiero dejarlo.
+
+728
+00:41:03,738 --> 00:41:05,114
+¿Por qué dices eso?
+
+729
+00:41:05,198 --> 00:41:08,409
+Porque hay todo un mundo asombroso ahí afuera.
+
+730
+00:41:10,328 --> 00:41:12,955
+Pero todo el mundo tiene demasiado miedo descubrirlo.
+
+731
+00:41:13,039 --> 00:41:16,709
+Se supone que los líderes deben
+inspirar a su gente a ser mejores.
+
+732
+00:41:16,793 --> 00:41:19,629
+Pensar cosas nuevas, derribar muros.
+
+733
+00:41:20,213 --> 00:41:22,381
+Suenas como el líder que necesitan.
+
+734
+00:41:23,132 --> 00:41:25,259
+Nadie ha tenido ese tipo de fe en mí.
+
+735
+00:41:26,135 --> 00:41:28,679
+Puedo entender por qué tu padre
+piensa que serás una gran líder.
+
+736
+00:41:30,348 --> 00:41:31,849
+No sé si lo hace.
+
+737
+00:41:35,394 --> 00:41:39,315
+La verdad es que mi gente está tan asustada como la tuya,
+
+738
+00:41:39,607 --> 00:41:41,234
+y lo odio.
+
+739
+00:41:41,317 --> 00:41:44,153
+Pero, cuando intento hablar con él,
+
+740
+00:41:44,237 --> 00:41:47,907
+espera que haga las cosas a su manera, o de ninguna.
+
+741
+00:41:48,366 --> 00:41:52,703
+Nova, puedo decirte que todo lo haces con el corazón.
+
+742
+00:41:53,371 --> 00:41:56,415
+Y cuando llegue el momento, sé que harás las cosas a tú manera.
+
+743
+00:41:58,000 --> 00:42:00,545
+El camino correcto. Desde tu corazón.
+
+744
+00:42:02,213 --> 00:42:06,634
+Estando aquí contigo, siento que soy la persona que debería ser.
+
+745
+00:42:07,969 --> 00:42:10,388
+Como si pudiera hacer cualquier cosa.
+
+746
+00:42:11,305 --> 00:42:13,850
+<i>♪ Igual te suena a locura, ♪</i>
+
+747
+00:42:13,933 --> 00:42:16,519
+<i>♪ pero reconocí tu sonrisa ♪</i>
+
+748
+00:42:16,602 --> 00:42:18,604
+<i>♪ Puede que los dos estemos locos, ♪</i>
+
+749
+00:42:18,688 --> 00:42:20,898
+<i>♪ porque yo siento que te conozco ♪</i>
+
+750
+00:42:20,982 --> 00:42:23,651
+<i>♪ Me alegra tenerte aquí delante ♪</i>
+
+751
+00:42:23,734 --> 00:42:25,486
+<i>♪ Tuve una visión y ahora estás aquí ♪</i>
+
+752
+00:42:25,570 --> 00:42:26,571
+<i>♪ Eres tú, sí ♪</i>
+
+753
+00:42:26,654 --> 00:42:27,822
+<i>♪ Sí, eres tú, sí ♪</i>
+
+754
+00:42:27,905 --> 00:42:29,866
+<i>♪ Tú de verdad ♪</i>
+
+755
+00:42:31,492 --> 00:42:33,661
+<i>♪ Tu sonrisa brilla todavía más ♪</i>
+
+756
+00:42:33,744 --> 00:42:36,330
+<i>♪ que en mi cabeza ♪</i>
+
+757
+00:42:36,414 --> 00:42:38,332
+<i>♪ Somos de diferentes mundos, ♪</i>
+
+758
+00:42:38,416 --> 00:42:40,835
+<i>♪ pero seguimos teniendo algo que nos une ♪</i>
+
+759
+00:42:40,918 --> 00:42:43,546
+<i>♪ Ahora por fin he visto ♪</i>
+
+760
+00:42:43,629 --> 00:42:46,048
+<i>♪ Que un campo magnético
+me mantiene a tu lado. ♪</i>
+
+761
+00:42:46,132 --> 00:42:47,800
+<i>♪ A tu lado, sí ♪</i>
+
+762
+00:42:47,884 --> 00:42:48,885
+<i>♪ Me mantiene a tu lado ♪</i>
+
+763
+00:42:48,968 --> 00:42:50,511
+<i>♪ A tu lado, sí ♪</i>
+
+764
+00:42:50,595 --> 00:42:53,848
+<i>♪ No tienes que decir más. ♪</i>
+
+765
+00:42:53,931 --> 00:42:55,266
+<i>♪ Ya te escuché ♪</i>
+
+766
+00:42:55,349 --> 00:42:56,601
+<i>♪ -Te siento
+-Te siento ♪</i>
+
+767
+00:42:56,684 --> 00:43:00,062
+<i>♪ Te escucho alto y claro ♪</i>
+
+768
+00:43:00,146 --> 00:43:02,106
+<i>♪ Sé que nos acabamos de conocer… ♪</i>
+
+769
+00:43:02,190 --> 00:43:03,317
+<i>♪ pero ya me conocías. ♪</i>
+
+770
+00:43:03,341 --> 00:43:04,877
+<i>♪ Aunque todavía no lo sabemos todo ♪</i>
+
+771
+00:43:04,901 --> 00:43:08,446
+<i>♪ Me encontraste donde estaba ♪</i>
+
+772
+00:43:08,529 --> 00:43:10,615
+<i>♪ Siempre supe que vendrías ♪</i>
+
+773
+00:43:10,698 --> 00:43:12,950
+<i>♪ Algo me lleva a ti como un imán ♪</i>
+
+774
+00:43:13,034 --> 00:43:14,493
+<i>♪ No sé qué es, ♪</i>
+
+775
+00:43:14,577 --> 00:43:15,872
+<i>♪ pero lo tenemos ♪</i>
+
+776
+00:43:15,896 --> 00:43:17,896
+<i>♪ Nunca había conocido a nadie como tú ♪</i>
+
+777
+00:43:18,456 --> 00:43:20,833
+<i>♪ Eres un sueño hecho realidad ♪</i>
+
+778
+00:43:20,917 --> 00:43:22,960
+<i>♪ -Un sueño...
+-Un sueño hecho realidad ♪</i>
+
+779
+00:43:23,044 --> 00:43:25,338
+<i>♪ Un sueño hecho realidad ♪</i>
+
+780
+00:43:25,963 --> 00:43:28,382
+<i>♪ No sé mucho sobre el fuego, ♪</i>
+
+781
+00:43:28,466 --> 00:43:30,509
+<i>♪ pero reconozco las chispas ♪</i>
+
+782
+00:43:30,593 --> 00:43:33,262
+<i>♪ Pasaste toda la vida en guardia ♪</i>
+
+783
+00:43:33,346 --> 00:43:35,181
+<i>♪ Y tú en la oscuridad ♪</i>
+
+784
+00:43:35,264 --> 00:43:37,850
+<i>♪ Sí, pero por fin veo la luz ♪</i>
+
+785
+00:43:37,934 --> 00:43:39,393
+<i>♪ No te quemaré ♪</i>
+
+786
+00:43:39,477 --> 00:43:41,145
+<i>♪ Y yo no te morderé ♪</i>
+
+787
+00:43:41,229 --> 00:43:43,439
+<i>♪ -A ti no
+-No te morderé ♪</i>
+
+788
+00:43:43,522 --> 00:43:45,107
+<i>♪ No ♪</i>
+
+789
+00:43:45,191 --> 00:43:48,152
+<i>♪ Si esto es un sueño, ♪</i>
+
+790
+00:43:48,236 --> 00:43:50,571
+<i>♪ espero que no acabe nunca ♪</i>
+
+791
+00:43:50,655 --> 00:43:52,782
+<i>♪ Sé que debo odiarte ♪</i>
+
+792
+00:43:52,865 --> 00:43:55,034
+<i>♪ Supongo que habrá que fingir ♪</i>
+
+793
+00:43:55,117 --> 00:43:58,079
+<i>♪ Sube al viento y
+nos enfrentaremos a todos ♪</i>
+
+794
+00:43:58,162 --> 00:44:01,207
+<i>♪ ¿Quién me protegerá
+si me enamoro de ti? ♪</i>
+
+795
+00:44:01,290 --> 00:44:04,752
+<i>♪ -Si me enamoro de ti
+-Si me enamoro de ti ♪</i>
+
+796
+00:44:04,835 --> 00:44:08,714
+<i>♪ No tienes que decir más ♪</i>
+
+797
+00:44:08,798 --> 00:44:09,840
+<i>♪ Ya te escuché ♪</i>
+
+798
+00:44:09,924 --> 00:44:10,925
+<i>♪ -Te siento.-
+Te siento ♪</i>
+
+799
+00:44:11,008 --> 00:44:14,762
+<i>♪ Te escucho alto y claro ♪</i>
+
+800
+00:44:14,845 --> 00:44:17,515
+<i>♪ Sé que nos acabamos de conocer…
+pero ya me conocías ♪</i>
+
+801
+00:44:17,598 --> 00:44:20,810
+<i>♪ Aunque todavía no lo sabemos todo
+me has demostrado mucho ♪</i>
+
+802
+00:44:20,893 --> 00:44:22,895
+<i>♪ Yo te elevaré si confías en mí ♪</i>
+
+803
+00:44:22,979 --> 00:44:26,440
+<i>♪ Sí, nunca pensé que sentiría
+algo tan nuevo ♪</i>
+
+804
+00:44:26,524 --> 00:44:28,484
+<i>♪ Sé que el viento me guía hacia ti ♪</i>
+
+805
+00:44:28,567 --> 00:44:30,069
+<i>♪ El viento me guía hacia ti ♪</i>
+
+806
+00:44:30,152 --> 00:44:32,530
+<i>♪ Nunca había conocido a nadie como tú ♪</i>
+
+807
+00:44:32,613 --> 00:44:35,658
+<i>♪ -Eres un sueño hecho realidad
+-Un sueño hecho realidad ♪</i>
+
+808
+00:44:35,741 --> 00:44:38,119
+<i>♪ No quiero estar en otro sitio ♪</i>
+
+809
+00:44:38,202 --> 00:44:40,079
+<i>♪ No quiero conocer otro sitio ♪</i>
+
+810
+00:44:40,162 --> 00:44:42,748
+<i>♪ -Necesitamos poco
+-Aquí me tienes ♪</i>
+
+811
+00:44:42,832 --> 00:44:44,583
+<i>♪ No quiero dejarte ir ♪</i>
+
+812
+00:44:44,667 --> 00:44:47,086
+<i>♪ No quiero dejarte ir ♪</i>
+
+813
+00:44:47,169 --> 00:44:49,380
+<i>♪ No quiero dejarte ir ♪</i>
+
+814
+00:44:52,091 --> 00:44:54,593
+<i>♪ -Sé por lo que has pasado
+-Es duro ♪</i>
+
+815
+00:44:54,677 --> 00:44:57,471
+<i>♪ -Yo cuidaré de ti
+-Si me dejas ♪</i>
+
+816
+00:44:57,555 --> 00:44:59,890
+<i>♪ -Estoy harto de quejarme
+-Harta de quejarme ♪</i>
+
+817
+00:44:59,974 --> 00:45:01,809
+<i>♪ Tú me haces sentir que vuelo ♪</i>
+
+818
+00:45:01,892 --> 00:45:03,495
+<i>♪ No siento nada más, ♪</i>
+
+819
+00:45:03,519 --> 00:45:04,454
+<i>♪ cuando estoy contigo ♪</i>
+
+820
+00:45:04,478 --> 00:45:07,481
+<i>♪ Incluso antes de conocerte
+te echaba de menos ♪</i>
+
+821
+00:45:07,565 --> 00:45:09,984
+<i>♪ Nunca había conocido a nadie como tú ♪</i>
+
+822
+00:45:10,067 --> 00:45:13,362
+<i>♪ Eres un sueño hecho realidad ♪</i>
+
+823
+00:45:15,281 --> 00:45:17,616
+<i>♪ Un sueño hecho realidad ♪</i>
+
+824
+00:45:21,329 --> 00:45:22,330
+Vamos.
+
+825
+00:45:30,588 --> 00:45:31,922
+¿Qué es esto?
+
+826
+00:45:32,131 --> 00:45:34,717
+Las fases de la luna.
+Pero no están en el orden correcto.
+
+827
+00:45:35,259 --> 00:45:37,178
+Brillante y reluciente parece ser lo tuyo.
+
+828
+00:45:37,261 --> 00:45:39,597
+Los colores del arcoíris.
+También están mal colocados.
+
+829
+00:45:40,431 --> 00:45:41,807
+Tenemos que ponerlos en orden.
+
+830
+00:46:11,045 --> 00:46:12,338
+Sí, lo hicimos.
+
+831
+00:46:14,507 --> 00:46:15,891
+Lo hicimos.
+
+832
+00:46:25,142 --> 00:46:26,936
+Vamos.
+
+833
+00:46:34,693 --> 00:46:36,737
+Supéralo.
+
+834
+00:46:46,622 --> 00:46:49,583
+Oye, Vera, mira, noche portátil.
+
+835
+00:46:53,754 --> 00:46:56,173
+-Oye, ¿puedo tomarlos prestados?
+-Sí, muchacho, los tienes.
+
+836
+00:46:56,257 --> 00:46:57,591
+Muy amable.
+
+837
+00:47:01,512 --> 00:47:03,431
+¿Vais a decirnos por qué
+nos trajisteis a todos aquí?
+
+838
+00:47:03,514 --> 00:47:04,849
+Encontramos la llave.
+
+839
+00:47:22,158 --> 00:47:23,617
+La cerradura final.
+
+840
+00:47:26,495 --> 00:47:28,956
+¡Chicos, cuidado!
+
+841
+00:47:43,512 --> 00:47:45,347
+"Sólo un equipo puede ganar".
+
+842
+00:47:47,016 --> 00:47:49,268
+Los vampiros tienen que empujar
+la pelota hasta la luna.
+
+843
+00:47:49,894 --> 00:47:51,979
+Y los diurnos, hacia el sol.
+
+844
+00:47:52,062 --> 00:47:54,273
+¿Sólo un equipo?
+
+845
+00:47:54,356 --> 00:47:56,400
+¿Siempre estuvimos destinados
+a trabajar unos contra otros?
+
+846
+00:47:56,484 --> 00:47:58,569
+-Eso no tiene sentido.
+-Tiene perfecto sentido.
+
+847
+00:47:58,652 --> 00:48:00,738
+Lucharemos para empujar
+la piedra hacia nuestro lado.
+
+848
+00:48:00,821 --> 00:48:03,365
+Y el ganador podrá abrir la
+puerta y obtendrá la cosecha.
+
+849
+00:48:03,449 --> 00:48:04,700
+Y tenemos que ser nosotros.
+
+850
+00:48:04,783 --> 00:48:06,702
+Y eso significa que uno de
+nuestros pueblos no sobrevivirá.
+
+851
+00:48:06,785 --> 00:48:08,787
+Y alerta de spoiler: no seremos nosotros.
+
+852
+00:48:08,871 --> 00:48:10,706
+¡Guau, guau, guau!
+
+853
+00:48:13,167 --> 00:48:15,544
+Espera, espera. Escuchad.
+Tiene que haber otra manera.
+
+854
+00:48:17,880 --> 00:48:20,257
+Algo anda mal.
+
+855
+00:48:26,096 --> 00:48:28,599
+¡Bueno, ya basta! ¡Basta!
+
+856
+00:48:33,687 --> 00:48:34,688
+Está empeorando.
+
+857
+00:48:36,649 --> 00:48:38,651
+-Mucho peor para mí.
+-¡Oh, Zed!
+
+858
+00:48:38,734 --> 00:48:40,694
+¡Zed!
+
+859
+00:48:46,450 --> 00:48:48,661
+Está bien.
+Llevémoslo de vuelta al campamento.
+
+860
+00:48:59,004 --> 00:49:00,965
+Espero que esté bien.
+
+861
+00:49:07,012 --> 00:49:09,765
+El pulso se ha vuelto tan fuerte
+que está friendo la pulsera Z de Zed.
+
+862
+00:49:10,266 --> 00:49:13,269
+Si no lo detenemos,
+se convertirá en un zombie para siempre.
+
+863
+00:49:13,894 --> 00:49:15,145
+Oye, estoy bien.
+
+864
+00:49:15,229 --> 00:49:17,648
+¿De acuerdo?
+Ve a ver cómo están los campistas.
+
+865
+00:49:17,731 --> 00:49:19,066
+Te necesitan.
+
+866
+00:49:21,068 --> 00:49:22,236
+Vamos.
+
+867
+00:49:31,453 --> 00:49:33,122
+¿Estará bien?
+
+868
+00:49:33,205 --> 00:49:34,206
+Mmm.
+
+869
+00:49:41,422 --> 00:49:44,008
+Eliza, por favor dime que
+tienes la ubicación de ese pulso.
+
+870
+00:49:44,216 --> 00:49:46,302
+Creo que tengo algo pero no tiene sentido.
+
+871
+00:49:46,844 --> 00:49:48,053
+Muéstranoslo.
+
+872
+00:50:08,824 --> 00:50:10,826
+¿El pulso viene de aquí?
+
+873
+00:50:10,909 --> 00:50:12,870
+Está aquí debajo.
+
+874
+00:50:14,246 --> 00:50:15,956
+No te esfuerces demasiado, Zed.
+
+875
+00:50:28,886 --> 00:50:30,346
+Oye, oye, ¿estás bien?
+
+876
+00:50:30,429 --> 00:50:31,972
+Sí, sí.
+
+877
+00:50:32,056 --> 00:50:34,224
+El pulso viene desde las
+profundidades del subsuelo.
+
+878
+00:50:34,308 --> 00:50:36,393
+No podemos arriesgarnos a
+que todos nos enfermemos. Iré yo.
+
+879
+00:50:36,477 --> 00:50:38,812
+¿Cómo?
+
+880
+00:50:40,230 --> 00:50:41,899
+Vamos a balancearnos.
+
+881
+00:50:45,611 --> 00:50:48,322
+<i>♪ Si no ves la luz, tienes que serlo tú ♪</i>
+
+882
+00:50:48,405 --> 00:50:50,949
+<i>♪ Esta noche es muy oscura,
+pero yo pienso brillar ♪</i>
+
+883
+00:50:51,033 --> 00:50:53,702
+<i>♪ Estoy entre el sol y la luna
+como un satélite ♪</i>
+
+884
+00:50:53,786 --> 00:50:56,288
+<i>♪ Es arriesgado,
+pero estoy dispuesto a sacrificarme ♪</i>
+
+885
+00:50:56,372 --> 00:50:58,457
+<i>♪ Mi gente me necesita.
+Tengo que convertirme en monstruo ♪</i>
+
+886
+00:50:58,540 --> 00:51:01,251
+<i>♪ Nadie dijo que fuera fácil
+y empiezo a ponerme nervioso ♪</i>
+
+887
+00:51:01,335 --> 00:51:04,588
+<i>♪ Lucho contra mis sentimientos,
+porque no sé si tengo fuerza ♪</i>
+
+888
+00:51:04,672 --> 00:51:07,299
+<i>♪ En mi cabeza hay una voz que dice:
+"Tú puedes, tío" ♪</i>
+
+889
+00:51:07,383 --> 00:51:09,468
+<i>♪ No vas a perder. Has venido a ganar ♪</i>
+
+890
+00:51:09,551 --> 00:51:12,304
+<i>♪ Y eso pienso hacer.
+Voy allá ♪</i>
+
+891
+00:51:12,388 --> 00:51:14,598
+<i>♪ Ahora mismo estoy
+donde nadie ha estado nunca ♪</i>
+
+892
+00:51:14,682 --> 00:51:17,643
+<i>♪ No miraré hacia arriba,
+porque sé que soy un héroe ♪</i>
+
+893
+00:51:17,726 --> 00:51:19,395
+<i>♪ Hay vidas en juego ♪</i>
+
+894
+00:51:19,478 --> 00:51:20,729
+<i>♪ Nos estamos quedando sin tiempo ♪</i>
+
+895
+00:51:20,813 --> 00:51:23,399
+<i>♪ Tenemos que hacer esto por la causa ♪</i>
+
+896
+00:51:23,482 --> 00:51:26,110
+<i>♪ Ya lo decidí, esta pelea es sólo mía ♪</i>
+
+897
+00:51:26,193 --> 00:51:28,237
+<i>♪ Arriesgaré mi vida
+contra todo pronóstico ♪</i>
+
+898
+00:51:28,320 --> 00:51:33,200
+<i>♪ Depende de mí.
+Al enemigo debo enfrentarme ♪</i>
+
+899
+00:51:33,492 --> 00:51:37,871
+<i>♪ No puedo asegurar que
+sobreviva pero lo intentaré ♪</i>
+
+900
+00:51:39,039 --> 00:51:43,919
+<i>♪ Yo pongo el calor
+y me alimento de tu energía ♪</i>
+
+901
+00:51:44,002 --> 00:51:47,381
+<i>♪ Si lo que necesitamos es fuego ♪</i>
+
+902
+00:51:48,298 --> 00:51:50,426
+<i>♪ Yo soy queroseno ♪</i>
+
+903
+00:51:52,344 --> 00:51:53,929
+¡Zed!
+
+904
+00:51:54,012 --> 00:51:56,014
+¿Qué pasa?
+
+905
+00:52:01,186 --> 00:52:02,563
+¡Zed!
+
+906
+00:52:12,072 --> 00:52:14,158
+Vamos, seguidme.
+
+907
+00:52:19,121 --> 00:52:20,247
+¡Zed!
+
+908
+00:52:20,330 --> 00:52:22,833
+No se mueve.
+
+909
+00:52:38,015 --> 00:52:40,642
+-¿Estás bien?
+-Sí, gracias.
+
+910
+00:52:42,561 --> 00:52:43,979
+¿Qué es este lugar?
+
+911
+00:52:44,605 --> 00:52:46,273
+No lo sé.
+
+912
+00:52:49,985 --> 00:52:51,737
+¿Raíces de fruta de sangre?
+
+913
+00:52:51,820 --> 00:52:54,782
+La torre rota está dañando las raíces
+y provocando el pulso.
+
+914
+00:52:59,203 --> 00:53:00,496
+Tiene razón.
+
+915
+00:53:00,579 --> 00:53:02,289
+El pulso viene de las raíces.
+
+916
+00:53:02,372 --> 00:53:04,374
+El pulso era un grito de ayuda.
+
+917
+00:53:04,458 --> 00:53:06,710
+La torre debe estar actuando
+como una antena.
+
+918
+00:53:06,794 --> 00:53:08,837
+Está magnificando la fuerza del pulso.
+
+919
+00:53:08,921 --> 00:53:11,673
+Entonces si lo quitamos, detendremos el pulso.
+
+920
+00:53:13,801 --> 00:53:16,345
+<i>♪ De pie, con la espalda
+apoyada en la pared ♪</i>
+
+921
+00:53:16,428 --> 00:53:18,847
+<i>♪ Si el deber llama hay que darlo todo ♪</i>
+
+922
+00:53:18,931 --> 00:53:20,057
+<i>♪ Mantén la distancia ♪</i>
+
+923
+00:53:20,140 --> 00:53:21,809
+<i>♪ Porque el pulso se está
+volviendo peligroso ♪</i>
+
+924
+00:53:21,892 --> 00:53:25,020
+<i>♪ Este podría ser tu último día
+a menos que yo nos salve ♪</i>
+
+925
+00:53:29,775 --> 00:53:31,735
+<i>♪ Es duro, no sé qué me espera ♪</i>
+
+926
+00:53:31,819 --> 00:53:33,403
+<i>♪ Estoy tratando de mantener
+a mis amigos a salvo ♪</i>
+
+927
+00:53:33,487 --> 00:53:35,072
+<i>♪ Mientras intentro prevenir la guerra ♪</i>
+
+928
+00:53:35,155 --> 00:53:37,074
+<i>♪ Mis rodillas están débiles
+pero sigo estando firme ♪</i>
+
+929
+00:53:37,157 --> 00:53:38,617
+<i>♪ Y cuando la duda empieza a aparecer ♪</i>
+
+930
+00:53:38,700 --> 00:53:40,327
+<i>♪ Recuerdo por qué estoy aquí ♪</i>
+
+931
+00:53:40,410 --> 00:53:41,829
+<i>♪ Si no soy yo, ¿entonces quién? ♪</i>
+
+932
+00:53:41,912 --> 00:53:45,415
+<i>♪ Soy él, soy la chispa en la oscuridad
+cuando hay poca luz ♪</i>
+
+933
+00:53:45,499 --> 00:53:48,126
+<i>♪ Pongo a mi equipo a mis espaldas,
+dejo la carga y ataco ♪</i>
+
+934
+00:53:48,210 --> 00:53:49,711
+<i>♪ Llevo atado un Z-pack ♪</i>
+
+935
+00:53:49,795 --> 00:53:51,255
+<i>♪ No me rendiré ♪</i>
+
+936
+00:53:52,047 --> 00:53:54,800
+¡Vamos, Zed! ¡Vamos, tú puedes!
+
+937
+00:53:55,259 --> 00:53:58,095
+<i>♪ Tenemos que volar
+Las manos al cielo ♪</i>
+
+938
+00:53:58,178 --> 00:53:59,513
+<i>♪ Un fénix que resurge de sus cenizas ♪</i>
+
+939
+00:53:59,596 --> 00:54:02,057
+<i>♪ Enséñame a volar.
+Enséñame cuál es el camino ♪</i>
+
+940
+00:54:02,140 --> 00:54:04,726
+<i>♪ U-N-I-D-A-D
+ Esto no va a acabar ♪</i>
+
+941
+00:54:04,810 --> 00:54:06,120
+<i>♪ Las leyendas nunca mueren ♪</i>
+
+942
+00:54:06,144 --> 00:54:07,288
+<i>♪ En mitad de la noche ♪</i>
+
+943
+00:54:07,312 --> 00:54:08,556
+<i>♪ nuestro grito vas a escuchar ♪</i>
+
+944
+00:54:08,639 --> 00:54:09,682
+<i>♪ Yo soy queroseno ♪</i>
+
+945
+00:54:10,065 --> 00:54:11,275
+Necesita ayuda.
+
+946
+00:54:11,300 --> 00:54:12,352
+Podemos hacerlo.
+
+947
+00:54:14,036 --> 00:54:15,164
+<i>♪ Yo soy queroseno ♪</i>
+
+948
+00:54:21,702 --> 00:54:24,413
+<i>♪ -El queroseno
+-Depende de mí ♪</i>
+
+949
+00:54:24,538 --> 00:54:28,375
+<i>♪ -Al enemigo debo enfrentarme
+-Al enemigo ♪</i>
+
+950
+00:54:28,458 --> 00:54:31,295
+<i>♪ No puedo asegurar que sobreviva ♪</i>
+
+951
+00:54:31,378 --> 00:54:32,462
+<i>♪ pero lo intentaré ♪</i>
+
+952
+00:54:32,546 --> 00:54:33,797
+<i>♪ No nos decepcionarás ♪</i>
+
+953
+00:54:33,881 --> 00:54:35,757
+<i>♪ -Yo pongo el calor
+-¡Calor! ♪</i>
+
+954
+00:54:35,841 --> 00:54:38,468
+<i>♪ Me alimento de tu energía ♪</i>
+
+955
+00:54:38,552 --> 00:54:41,763
+<i>♪ Si lo que necesitamos es fuego ♪</i>
+
+956
+00:54:44,099 --> 00:54:46,893
+<i>♪ Si lo que necesitamos es fuego ♪</i>
+
+957
+00:54:48,520 --> 00:54:50,314
+<i>♪ Yo soy queroseno ♪</i>
+
+958
+00:55:04,244 --> 00:55:05,245
+¡Sí!
+
+959
+00:55:06,496 --> 00:55:08,749
+-Salvamos a los monstruos.
+-Otra vez.
+
+960
+00:55:08,832 --> 00:55:11,418
+Tengo que decirlo, esto se nos da muy bien
+
+961
+00:55:11,501 --> 00:55:14,588
+Bueno, es que cuando trabajamos juntos,
+no hay nada que no podamos hacer.
+
+962
+00:55:14,671 --> 00:55:17,341
+-¡Vamos equipo!
+-¡Sí!
+
+963
+00:55:17,924 --> 00:55:21,178
+Equipo. Pero sólo un equipo puede ganar.
+
+964
+00:55:21,261 --> 00:55:23,889
+Somos nosotros. Somos todos nosotros.
+
+965
+00:55:23,972 --> 00:55:26,725
+Vamos.
+Un equipo significa precisamente eso.
+
+966
+00:55:27,017 --> 00:55:29,102
+Nosotros o ellos.
+
+967
+00:55:29,686 --> 00:55:31,938
+Y seremos nosotros. ¡Vampiros!
+
+968
+00:55:32,022 --> 00:55:33,190
+¡Vampiros!
+
+969
+00:55:33,273 --> 00:55:35,442
+-¡Diurnos!
+-¡Diurnos!
+
+970
+00:55:35,525 --> 00:55:36,943
+-¡Vampiros!
+-¡Diurnos!
+
+971
+00:55:37,027 --> 00:55:39,446
+Chicos, no
+
+972
+00:55:39,529 --> 00:55:41,657
+¡Basta!
+
+973
+00:55:46,995 --> 00:55:49,081
+Venimos de un pueblo llamado Seabrook,
+
+974
+00:55:49,164 --> 00:55:51,625
+donde todos los monstruos viven juntos en paz.
+
+975
+00:55:51,958 --> 00:55:53,585
+Pero no siempre fue así.
+
+976
+00:55:54,211 --> 00:55:56,421
+Durante un tiempo nos enseñaron a odiarnos unos a otros.
+
+977
+00:55:58,799 --> 00:56:00,676
+Y era una manera horrible de vivir.
+
+978
+00:56:01,426 --> 00:56:03,345
+Pero estamos aquí hoy como prueba.
+
+979
+00:56:03,428 --> 00:56:05,514
+Prueba de que el cambio real sólo puede ocurrir
+
+980
+00:56:05,597 --> 00:56:08,225
+si encuentras la fuerza en las diferencias de cada uno.
+
+981
+00:56:08,308 --> 00:56:10,227
+Así es como se consigue un mundo mejor.
+
+982
+00:56:10,310 --> 00:56:11,895
+Así que permanezcamos unidos.
+
+983
+00:56:11,978 --> 00:56:13,563
+Luchad por lo que creéis.
+
+984
+00:56:14,731 --> 00:56:17,901
+Porque lo que está en juego
+es el futuro de vuestros pueblos.
+
+985
+00:56:17,984 --> 00:56:19,277
+Vuestro futuro.
+
+986
+00:56:19,903 --> 00:56:21,780
+Sed el equipo que sabemos que podéis ser.
+
+987
+00:56:22,614 --> 00:56:25,575
+Porque una vez que haceis eso,
+podéis hacer cualquier cosa.
+
+988
+00:56:28,120 --> 00:56:29,538
+Así que dejadme escucharos decirlo.
+
+989
+00:56:29,621 --> 00:56:31,248
+-¿Qué somos?
+-Un equipo.
+
+990
+00:56:31,331 --> 00:56:33,709
+No, os oigo. ¿Qué somos?
+
+991
+00:56:33,792 --> 00:56:35,627
+-¡Un equipo!
+-¿Qué somos?
+
+992
+00:56:35,711 --> 00:56:37,963
+¡Un equipo! ¡Sí!
+
+993
+00:56:49,099 --> 00:56:51,226
+Nova.
+
+994
+00:56:51,309 --> 00:56:54,980
+No puedo creer que el vampiro y tú
+hayáis estado trabajando juntos en secreto.
+
+995
+00:56:55,105 --> 00:56:57,691
+Haré cualquier cosa y trabajaré con cualquiera,
+
+996
+00:56:57,774 --> 00:56:58,859
+para conseguir esa tercera llave.
+
+997
+00:56:58,942 --> 00:57:00,652
+Mientras les robemos su parte.
+
+998
+00:57:01,945 --> 00:57:05,365
+Nova, sabes lo que está en juego, ¿verdad?
+
+999
+00:57:05,449 --> 00:57:07,868
+Tu padre, tu líder, cuenta contigo.
+
+1000
+00:57:07,951 --> 00:57:10,328
+Cuenta conmigo para traicionar a los vampiros.
+
+1001
+00:57:10,412 --> 00:57:11,788
+Eso está mal, Ray.
+
+1002
+00:57:11,872 --> 00:57:13,248
+Son nuestros enemigos, Nova.
+
+1003
+00:57:13,331 --> 00:57:15,375
+Para mí no lo son. Ya no.
+
+1004
+00:57:16,418 --> 00:57:18,211
+Y todavía estoy al mando aquí.
+
+1005
+00:57:18,295 --> 00:57:20,547
+¿Qué hay en realidad entre el vampiro y tú?
+
+1006
+00:57:20,630 --> 00:57:24,468
+Nada. Pero si lo hubiera, no es asunto tuyo.
+
+1007
+00:57:27,053 --> 00:57:28,805
+Sólo recuerda, Nova.
+
+1008
+00:57:29,931 --> 00:57:31,767
+Tu gente cuenta contigo.
+
+1009
+00:57:32,350 --> 00:57:34,186
+Gracias por recordármelo.
+
+1010
+00:57:51,661 --> 00:57:53,789
+<i>♪ No sé qué pensar ♪</i>
+
+1011
+00:57:55,457 --> 00:57:59,503
+<i>♪ Todos cuentan conmigo
+para que haga lo que quieren ♪</i>
+
+1012
+00:57:59,586 --> 00:58:02,672
+<i>♪ No sé si me arrepentiré ♪</i>
+
+1013
+00:58:03,131 --> 00:58:05,759
+<i>♪ No quiero fallarle a nadie ♪</i>
+
+1014
+00:58:05,842 --> 00:58:08,178
+<i>♪ Podría obedecer pero algo me dice ♪</i>
+
+1015
+00:58:08,303 --> 00:58:10,806
+<i>♪ que no estaría orgullosa de mí ♪</i>
+
+1016
+00:58:10,889 --> 00:58:13,141
+<i>♪ si siguiera los pasos de mi padre ♪</i>
+
+1017
+00:58:13,225 --> 00:58:16,645
+<i>♪ en lugar de escuchar a mi corazón ♪</i>
+
+1018
+00:58:16,978 --> 00:58:19,815
+<i>♪ ¿Y si sigo mi propio camino? ♪</i>
+
+1019
+00:58:20,106 --> 00:58:25,195
+<i>♪ Sin miedo de las consecuencias
+que eso pueda tener ♪</i>
+
+1020
+00:58:25,529 --> 00:58:27,864
+<i>♪ Sé que no es fácil ♪</i>
+
+1021
+00:58:27,948 --> 00:58:31,493
+<i>♪ Elegir entre ser la hija perfecta ♪</i>
+
+1022
+00:58:31,618 --> 00:58:36,331
+<i>♪ Y dejar a mi corazón hablar ♪</i>
+
+1023
+00:58:36,355 --> 00:58:38,100
+<i>♪ Seguir mi propio camino ♪</i>
+
+1024
+00:58:38,124 --> 00:58:40,293
+<i>♪ No ♪</i>
+
+1025
+00:58:40,317 --> 00:58:42,230
+<i>♪ No quiero decepcionarlos ♪</i>
+
+1026
+00:58:42,254 --> 00:58:46,091
+<i>♪ Seguir mi propio camino ♪</i>
+
+1027
+00:58:46,299 --> 00:58:51,388
+<i>♪ ¿Qué hago si no puedo seguir mi camino? ♪</i>
+
+1028
+00:58:51,513 --> 00:58:55,892
+<i>♪ No quiero traicionar toda la confianza ♪</i>
+
+1029
+00:58:55,976 --> 00:58:58,228
+<i>♪ que han depositado en mí ♪</i>
+
+1030
+00:58:58,311 --> 00:59:02,440
+<i>♪ Pero, sinceramente, desearía ♪</i>
+
+1031
+00:59:02,607 --> 00:59:07,070
+<i>♪ que las cosas cambiasen ♪</i>
+
+1032
+00:59:08,280 --> 00:59:10,615
+<i>♪ ¿Y si sigo mi propio camino? ♪</i>
+
+1033
+00:59:11,491 --> 00:59:16,496
+<i>♪ Sin miedo de las consecuencias
+que eso pueda tener ♪</i>
+
+1034
+00:59:16,580 --> 00:59:18,874
+<i>♪ Sé que no es fácil ♪</i>
+
+1035
+00:59:19,541 --> 00:59:22,794
+<i>♪ Elegir entre ser la hija perfecta ♪</i>
+
+1036
+00:59:22,919 --> 00:59:27,716
+<i>♪ Y dejar a mi corazón hablar ♪</i>
+
+1037
+00:59:27,740 --> 00:59:29,277
+<i>♪ Seguir mi propio camino ♪</i>
+
+1038
+00:59:29,301 --> 00:59:31,636
+<i>♪ No ♪</i>
+
+1039
+00:59:31,660 --> 00:59:33,660
+<i>♪ No quiero decepcionarlos ♪</i>
+
+1040
+00:59:33,680 --> 00:59:37,309
+<i>♪ Seguir mi propio camino ♪</i>
+
+1041
+00:59:37,642 --> 00:59:42,272
+<i>♪ ¿Qué hago si no puedo seguir mi camino? ♪</i>
+
+1042
+00:59:46,151 --> 00:59:50,739
+<i>♪ ¿Qué hago si no puedo seguir mi camino? ♪</i>
+
+1043
+01:00:00,999 --> 01:00:02,792
+¡Oye, oye, oye, oye! Mirad esto.
+
+1044
+01:00:02,876 --> 01:00:04,336
+Es el sol y la luna juntos.
+
+1045
+01:00:04,711 --> 01:00:05,754
+Esos somos nosotros.
+
+1046
+01:00:05,837 --> 01:00:07,964
+Seguro que es ahí donde tiene
+que ir esta cosa.
+
+1047
+01:00:08,089 --> 01:00:09,799
+¡Vamos! ¡A empujar!
+
+1048
+01:00:09,883 --> 01:00:10,967
+¡Juntos!
+
+1049
+01:00:11,092 --> 01:00:12,427
+¡Como un solo equipo!
+
+1050
+01:00:15,138 --> 01:00:16,389
+¡Sí!
+
+1051
+01:00:16,598 --> 01:00:18,558
+¡Vamos! ¡Vamos!
+
+1052
+01:00:18,725 --> 01:00:21,227
+Podéis hacerlo. Vamos. Sé que es difícil.
+
+1053
+01:00:23,438 --> 01:00:25,565
+-¡Whoo! Podéis hacerlo.
+-¡Empuja! ¡Empuja! ¡Empuja!
+
+1054
+01:00:28,318 --> 01:00:29,861
+¡Buen trabajo! ¡Genial!
+
+1055
+01:00:38,411 --> 01:00:39,746
+La última llave.
+
+1056
+01:00:40,205 --> 01:00:42,874
+Diurnos, derritamos el ámbar con nuestro fuego.
+
+1057
+01:00:56,054 --> 01:00:57,097
+No es suficiente calor.
+
+1058
+01:00:57,639 --> 01:00:59,849
+Vampiros, avivemos su llama.
+
+1059
+01:01:21,746 --> 01:01:22,747
+¡Sí!
+
+1060
+01:01:22,956 --> 01:01:23,957
+¡Whoo!
+
+1061
+01:01:27,460 --> 01:01:28,920
+Tenemos la llave.
+
+1062
+01:01:29,004 --> 01:01:30,005
+Es tiempo de cosecha.
+
+1063
+01:01:30,088 --> 01:01:31,131
+¡Todos juntos!
+
+1064
+01:01:46,021 --> 01:01:47,022
+¡Sí!
+
+1065
+01:02:11,546 --> 01:02:13,965
+¡Fruta de sangre para todos! ¡Sí!
+
+1066
+01:02:25,560 --> 01:02:26,686
+¡Nova!
+
+1067
+01:02:28,229 --> 01:02:29,272
+¿Papá?
+
+1068
+01:02:30,648 --> 01:02:32,317
+Ray nos advirtió que algo andaba mal.
+
+1069
+01:02:33,026 --> 01:02:35,570
+Te envié a buscar toda la fruta de sangre
+
+1070
+01:02:35,653 --> 01:02:36,654
+a toda costa.
+
+1071
+01:02:37,113 --> 01:02:38,114
+Espera,
+
+1072
+01:02:38,948 --> 01:02:39,949
+¿toda la fruta de sangre?
+
+1073
+01:02:41,159 --> 01:02:42,535
+¿Ibas a dejarnos sin nada?
+
+1074
+01:02:42,911 --> 01:02:44,079
+¡No!
+
+1075
+01:02:44,245 --> 01:02:45,997
+Gracias por avisarme, Vera.
+
+1076
+01:02:46,706 --> 01:02:49,501
+Y Víctor, ¿trabajando con nuestros enemigos?
+
+1077
+01:02:49,584 --> 01:02:51,169
+Debería haberte quitado los colmillos.
+
+1078
+01:02:51,461 --> 01:02:53,838
+Este experimento termina ahora.
+
+1079
+01:02:56,674 --> 01:02:57,675
+¡Cuidado!
+
+1080
+01:03:01,304 --> 01:03:02,472
+¡El huerto!
+
+1081
+01:03:02,722 --> 01:03:03,723
+¡No!
+
+1082
+01:03:11,606 --> 01:03:12,706
+¡Zed!
+
+1083
+01:03:13,066 --> 01:03:14,067
+¡Que alguien lo ayude!
+
+1084
+01:03:14,859 --> 01:03:15,944
+¡Zed!
+
+1085
+01:03:20,365 --> 01:03:22,492
+Destruiste casi la mitad de la fruta de sangre.
+
+1086
+01:03:23,034 --> 01:03:24,119
+Sí.
+
+1087
+01:03:24,327 --> 01:03:25,537
+Y tú lo ayudaste.
+
+1088
+01:03:25,829 --> 01:03:27,288
+La fruta de sangre restante,
+
+1089
+01:03:27,372 --> 01:03:28,873
+¡pertenece a los vampiros!
+
+1090
+01:03:28,957 --> 01:03:31,417
+Este huerto siempre nos ha pertenecido.
+
+1091
+01:03:31,501 --> 01:03:33,795
+Si tocas una fruta de sangre,
+comenzará la guerra.
+
+1092
+01:03:34,003 --> 01:03:35,004
+¡Esto es la guerra!
+
+1093
+01:03:36,381 --> 01:03:37,507
+El campamento ha terminado.
+
+1094
+01:03:37,590 --> 01:03:39,467
+¡Recoged! ¡Nos vamos a casa!
+
+1095
+01:03:39,717 --> 01:03:41,678
+¡Tenemos que prepararnos para la batalla!
+
+1096
+01:03:47,642 --> 01:03:50,145
+Realmente pensaba que eras la líder
+que nuestro pueblo necesitaba.
+
+1097
+01:03:54,023 --> 01:03:55,066
+Nova,
+
+1098
+01:03:55,358 --> 01:03:57,694
+por favor, entiéndelo. Solo estaba intentando...
+
+1099
+01:03:57,777 --> 01:03:59,237
+Recoge tus cosas, Ray.
+
+1100
+01:04:48,036 --> 01:04:49,162
+Felicidades, Vera.
+
+1101
+01:04:49,787 --> 01:04:51,122
+Conseguiste todo lo que querías.
+
+1102
+01:04:53,166 --> 01:04:54,542
+Y tú nos pones a todos en riesgo
+
+1103
+01:04:54,626 --> 01:04:56,419
+confiando ciegamente en esa diurna.
+
+1104
+01:04:56,586 --> 01:04:58,546
+La escuché hablando con Ray.
+
+1105
+01:04:58,838 --> 01:05:00,673
+Iban a robar toda la fruta.
+
+1106
+01:05:01,341 --> 01:05:03,509
+Sólo estaba intentando hacer lo correcto.
+
+1107
+01:05:03,676 --> 01:05:05,178
+Sólo quería que estuviéramos a salvo.
+
+1108
+01:05:05,470 --> 01:05:06,471
+¿Te sientes segura?
+
+1109
+01:05:06,971 --> 01:05:07,972
+Porque yo no.
+
+1110
+01:05:08,473 --> 01:05:09,724
+El huerto está en calcinado
+
+1111
+01:05:10,016 --> 01:05:11,976
+y hemos hecho daño a
+gente que quería ayudarnos.
+
+1112
+01:05:17,690 --> 01:05:20,151
+Aunque hayamos levantado la torre de las raíces,
+
+1113
+01:05:20,235 --> 01:05:23,029
+el fuego ha hecho que el pulso vuelva
+y ahora es mucho peor que antes.
+
+1114
+01:05:23,154 --> 01:05:24,405
+-Sí.
+-¡Zed!
+
+1115
+01:05:24,530 --> 01:05:26,699
+Estoy bien. Estoy bien. Solo tengo que...
+
+1116
+01:05:26,783 --> 01:05:28,076
+recuperar el aliento.
+
+1117
+01:05:29,452 --> 01:05:30,828
+Es demasiado para él.
+
+1118
+01:05:30,912 --> 01:05:32,330
+Qué me vas a contar
+
+1119
+01:05:37,210 --> 01:05:39,128
+Pronto será demasiado fuerte para todos.
+
+1120
+01:05:39,379 --> 01:05:41,547
+Ojalá pudiera hacer algo, pero no puedo.
+
+1121
+01:05:41,631 --> 01:05:43,216
+Ninguno de nosotros puede, pero tenemos que intentarlo.
+
+1122
+01:05:43,299 --> 01:05:45,134
+Yo me ocupo.
+
+1123
+01:05:45,218 --> 01:05:47,929
+Tan pronto como recupere el aliento.
+
+1124
+01:05:48,137 --> 01:05:49,597
+Mira, sé que todos estamos sufriendo,
+
+1125
+01:05:49,806 --> 01:05:51,516
+pero tengo que volver a la cueva de la caldera.
+
+1126
+01:05:51,641 --> 01:05:54,310
+Necesito obtener una lectura clara del
+pulso que viene de las raíces.
+
+1127
+01:05:54,477 --> 01:05:55,812
+Esta podría ser nuestra última oportunidad.
+
+1128
+01:06:06,447 --> 01:06:08,992
+Oye. Si me convierto en un zombie para siempre,
+
+1129
+01:06:09,826 --> 01:06:12,120
+y hablo de comer cerebros todo el tiempo,
+
+1130
+01:06:13,288 --> 01:06:15,164
+no tienes que quedarte conmigo.
+
+1131
+01:06:15,456 --> 01:06:17,709
+¿Por qué? Siempre decías que tenía
+
+1132
+01:06:17,792 --> 01:06:18,876
+suficiente cerebro para los dos.
+
+1133
+01:06:21,296 --> 01:06:24,007
+Sí, solo... pensé que teníamos más tiempo.
+
+1134
+01:06:24,549 --> 01:06:25,675
+Yo también.
+
+1135
+01:06:25,758 --> 01:06:27,218
+Y si lo hubiera sabido,
+
+1136
+01:06:27,343 --> 01:06:30,221
+entonces habría pasado cada segundo de
+mi primer año contigo.
+
+1137
+01:06:31,347 --> 01:06:32,890
+Y contigo. Y contigo.
+
+1138
+01:06:32,974 --> 01:06:35,601
+Os quiero muchísimo. Estoy...
+
+1139
+01:06:35,810 --> 01:06:37,020
+Lo siento mucho.
+
+1140
+01:06:37,145 --> 01:06:38,646
+Está bien. Está bien.
+
+1141
+01:06:38,730 --> 01:06:39,731
+Solo respira.
+
+1142
+01:06:39,814 --> 01:06:41,899
+Zed, prométeme que no tocarás tu pulsera
+
+1143
+01:06:41,983 --> 01:06:43,109
+hasta que encontremos una cura.
+
+1144
+01:06:43,359 --> 01:06:44,360
+¿Podemos?
+
+1145
+01:06:44,444 --> 01:06:45,653
+No tiene muy buena pinta.
+
+1146
+01:06:46,362 --> 01:06:48,364
+Las raíces están sometidas a mucho estrés y dolor,
+
+1147
+01:06:48,448 --> 01:06:50,158
+y el pulso no deja de crecer.
+
+1148
+01:06:50,283 --> 01:06:52,035
+Bueno, eso es fantástico.
+
+1149
+01:06:52,201 --> 01:06:53,661
+Sigue mejorando cada vez más.
+
+1150
+01:06:53,745 --> 01:06:55,038
+Iré a ver cómo están los campistas.
+
+1151
+01:06:55,246 --> 01:06:56,456
+Espera.
+
+1152
+01:06:56,539 --> 01:06:57,540
+No, Zed.
+
+1153
+01:06:58,249 --> 01:06:59,584
+Tú no estás bien.
+
+1154
+01:07:00,168 --> 01:07:01,294
+Deberías quedarte aquí.
+
+1155
+01:07:01,836 --> 01:07:03,046
+Tenéis que cuidaros.
+
+1156
+01:07:06,632 --> 01:07:08,676
+Víctor, tienes que creerme.
+
+1157
+01:07:08,760 --> 01:07:11,220
+Jamás haría nada que puediera haceros
+daño a tí o a tú pueblo.
+
+1158
+01:07:11,929 --> 01:07:13,014
+Pero tu padre sí.
+
+1159
+01:07:14,182 --> 01:07:15,475
+Y si no he entendido mal,
+
+1160
+01:07:15,808 --> 01:07:17,935
+trabajas para él.
+
+1161
+01:07:18,311 --> 01:07:19,771
+No somos la misma persona.
+
+1162
+01:07:20,480 --> 01:07:21,606
+Tú me lo enseñaste.
+
+1163
+01:07:22,523 --> 01:07:24,025
+Estar aquí contigo,
+
+1164
+01:07:24,108 --> 01:07:25,568
+me ha abierto los ojos,
+
+1165
+01:07:26,527 --> 01:07:27,653
+y tengo claro algo.
+
+1166
+01:07:28,988 --> 01:07:31,699
+Estas visiones nos reunieron aquí
+
+1167
+01:07:31,824 --> 01:07:33,409
+y no sé cuál es esa razón,
+
+1168
+01:07:33,493 --> 01:07:35,119
+pero sé que no es para que nuestra gente
+
+1169
+01:07:35,203 --> 01:07:36,496
+pueda odiarse más.
+
+1170
+01:07:39,040 --> 01:07:40,124
+Sí.
+
+1171
+01:07:40,208 --> 01:07:41,459
+No tiene sentido.
+
+1172
+01:07:41,542 --> 01:07:42,835
+Pero lo nuestro sí.
+
+1173
+01:07:44,629 --> 01:07:45,755
+Lo sé.
+
+1174
+01:07:59,644 --> 01:08:00,770
+Oh, mirad eso.
+
+1175
+01:08:01,938 --> 01:08:04,899
+Las raíces negras son de nuestro huerto.
+
+1176
+01:08:05,108 --> 01:08:06,526
+Y las raíces blancas son del nuestro.
+
+1177
+01:08:08,528 --> 01:08:09,695
+Las dos están fatal.
+
+1178
+01:08:09,779 --> 01:08:11,322
+Como nuestros huertos.
+
+1179
+01:08:11,989 --> 01:08:13,366
+Entonces ¿por qué están así?
+
+1180
+01:08:14,033 --> 01:08:15,034
+Ni idea.
+
+1181
+01:08:15,743 --> 01:08:18,079
+¿Puede que la caldera tenga algo que ver?
+
+1182
+01:08:19,372 --> 01:08:21,916
+Nova, ¿qué te parece eso?
+
+1183
+01:08:22,875 --> 01:08:25,044
+Parecen como si estuvieran destinados a sostener una Piedra de Luz.
+
+1184
+01:08:25,128 --> 01:08:26,337
+Y una Piedra Oscura.
+
+1185
+01:08:26,421 --> 01:08:27,922
+Espera, ¿tenéis Piedras Lunares?
+
+1186
+01:08:28,005 --> 01:08:30,049
+-Les convierten en monstruos.
+-Está bien, bien visto.
+
+1187
+01:08:30,425 --> 01:08:32,385
+Así que para eso está esta cueva.
+
+1188
+01:08:32,468 --> 01:08:34,804
+Para alimentar a nuestros huertos con
+las Piedras Lunares.
+
+1189
+01:08:34,887 --> 01:08:36,264
+Nuestros pueblos, nuestros huertos,
+
+1190
+01:08:36,431 --> 01:08:38,099
+todos conectados por este sistema de raíces.
+
+1191
+01:08:38,224 --> 01:08:39,642
+Entonces, si traemos nuestras Piedras Lunares aquí
+
+1192
+01:08:39,809 --> 01:08:41,018
+y las ponemos en el caldero,
+
+1193
+01:08:41,102 --> 01:08:42,311
+los huertos revivirán.
+
+1194
+01:08:42,395 --> 01:08:43,521
+Sí.
+
+1195
+01:08:43,980 --> 01:08:45,231
+Sí.
+
+1196
+01:08:45,314 --> 01:08:48,067
+Así que todo lo que tenemos que hacer es robar lo más importante
+
+1197
+01:08:48,151 --> 01:08:50,153
+de nuestros pueblos y traerlo aquí.
+
+1198
+01:08:50,528 --> 01:08:51,571
+Bien.
+
+1199
+01:08:52,155 --> 01:08:53,406
+No lo conseguiremos.
+
+1200
+01:09:05,001 --> 01:09:06,127
+Esperad.
+
+1201
+01:09:08,171 --> 01:09:10,882
+<i>♪ Nunca digas nunca,
+porque no es demasiado tarde ♪</i>
+
+1202
+01:09:11,215 --> 01:09:13,926
+<i>♪ Hay que pensar un plan e innovar ♪</i>
+
+1203
+01:09:14,469 --> 01:09:17,305
+<i>♪ Parece que hace siglos
+que teníamos vuestra edad ♪</i>
+
+1204
+01:09:17,388 --> 01:09:22,310
+<i>♪ Os pasamos el relevo,
+así que no dudéis ♪</i>
+
+1205
+01:09:23,769 --> 01:09:26,105
+<i>♪ Podéis hacer historia ♪</i>
+
+1206
+01:09:26,189 --> 01:09:28,774
+<i>♪ Hace falta fuerza
+para romper las cadenas ♪</i>
+
+1207
+01:09:29,066 --> 01:09:31,569
+<i>♪ La noche se junta con el día ♪</i>
+
+1208
+01:09:31,652 --> 01:09:33,321
+<i>♪ Solo vosotros lo veis ♪</i>
+
+1209
+01:09:33,404 --> 01:09:37,492
+<i>♪ Vuestro destino está unido ♪</i>
+
+1210
+01:09:37,575 --> 01:09:43,706
+<i>♪ Así que preparaos,
+porque tenéis que luchar ♪</i>
+
+1211
+01:09:44,040 --> 01:09:45,041
+<i>♪ Sí ♪</i>
+
+1212
+01:09:45,124 --> 01:09:50,796
+<i>♪ Sé que lo tenéis todo en contra ♪</i>
+
+1213
+01:09:51,380 --> 01:09:56,469
+<i>♪ Confío en que encontraréis la manera ♪</i>
+
+1214
+01:09:57,470 --> 01:09:58,930
+<i>♪ Podéis hacerlo, ♪</i>
+
+1215
+01:09:59,013 --> 01:10:00,181
+<i>♪ os lo prometo ♪</i>
+
+1216
+01:10:00,306 --> 01:10:03,559
+<i>♪ Aunque parezca imposible ♪</i>
+
+1217
+01:10:03,643 --> 01:10:06,312
+<i>♪ Puedes hacerlo si queréis ♪</i>
+
+1218
+01:10:06,395 --> 01:10:12,777
+<i>♪ Lo imposible se volverá posible ♪</i>
+
+1219
+01:10:13,236 --> 01:10:16,197
+<i>♪ Si no lo intentáis, nunca lo sabréis ♪</i>
+
+1220
+01:10:18,950 --> 01:10:20,076
+<i>♪ Venid aquí, ♪</i>
+
+1221
+01:10:20,159 --> 01:10:21,577
+<i>♪ tenéis que escucharme ♪</i>
+
+1222
+01:10:21,702 --> 01:10:24,455
+<i>♪ Dadme vuestro silencio
+y yo os daré un legado ♪</i>
+
+1223
+01:10:24,539 --> 01:10:25,540
+<i>♪ Imposible ♪</i>
+
+1224
+01:10:25,623 --> 01:10:28,084
+<i>♪ Tenemos un plan
+con el que escribir una nueva historia ♪</i>
+
+1225
+01:10:28,209 --> 01:10:30,837
+<i>♪ Dejad a un lado el odio
+y abrazad vuestra unidad ♪</i>
+
+1226
+01:10:30,920 --> 01:10:32,004
+<i>♪ ¿Es posible? ♪</i>
+
+1227
+01:10:32,088 --> 01:10:33,788
+<i>♪ Podemos detener la guerra
+antes de que empiece ♪</i>
+
+1228
+01:10:33,872 --> 01:10:34,715
+<i>♪ Vamos ♪</i>
+
+1229
+01:10:34,799 --> 01:10:36,967
+<i>♪ Dejemos de hacernos mala sangre
+y de sufrir ♪</i>
+
+1230
+01:10:37,050 --> 01:10:37,385
+<i>♪ ¡Vamos! ♪</i>
+
+1231
+01:10:37,468 --> 01:10:38,594
+<i>♪ ¿Con quién estáis? ♪</i>
+
+1232
+01:10:38,678 --> 01:10:40,930
+<i>♪ -Porque nosotros haremos todo lo que podamos
+-¡Estamos listos! ♪</i>
+
+1233
+01:10:41,013 --> 01:10:42,974
+<i>♪ Vamos a solucionarlo
+por la siguiente generación ♪</i>
+
+1234
+01:10:43,099 --> 01:10:44,809
+<i>♪ Es necesario ♪</i>
+
+1235
+01:10:44,892 --> 01:10:48,938
+<i>♪ Nuestro destino está unido ♪</i>
+
+1236
+01:10:49,021 --> 01:10:54,402
+<i>♪ Nos vamos a preparar para luchar ♪</i>
+
+1237
+01:10:55,069 --> 01:10:58,437
+<i>♪ Sé que lo tenemos ♪</i>
+-Preparaos para la batalla.
+
+1238
+01:10:58,447 --> 01:11:01,284
+<i>♪ todo en contra ♪</i>
+
+1239
+01:11:01,367 --> 01:11:02,702
+<i>♪ ¡Podemos hacerlo! ♪</i>
+
+1240
+01:11:02,869 --> 01:11:06,864
+<i>♪ Confío en que encontraremos la manera ♪</i>
+
+1241
+01:11:06,973 --> 01:11:08,066
+<i>♪ ¡Vamos! ¡Vamos! ♪</i>
+
+1242
+01:11:08,749 --> 01:11:09,876
+<i>♪ Tú puedes ♪</i>
+
+1243
+01:11:10,084 --> 01:11:11,836
+<i>♪ No, nosotros podemos ♪</i>
+
+1244
+01:11:11,919 --> 01:11:14,338
+<i>♪ Nuestra voluntad es de hierro ♪</i>
+
+1245
+01:11:14,463 --> 01:11:16,090
+<i>♪ Nosotros podemos, ♪</i>
+
+1246
+01:11:16,173 --> 01:11:17,967
+<i>♪ lo prometemos ♪</i>
+
+1247
+01:11:18,050 --> 01:11:23,973
+<i>♪ Lo imposible se volverá posible ♪</i>
+
+1248
+01:11:24,432 --> 01:11:27,602
+<i>♪ Si no lo intentamos, nunca lo sabremos ♪</i>
+
+1249
+01:12:00,801 --> 01:12:02,094
+Hecho.
+
+1250
+01:12:11,646 --> 01:12:14,815
+Alejaos de la piedra y nadie saldrá herido.
+
+1251
+01:12:17,234 --> 01:12:18,653
+Hola, chicos.
+
+1252
+01:12:18,736 --> 01:12:20,613
+Solo necesito llevarme prestada la Piedra Oscura.
+
+1253
+01:12:21,322 --> 01:12:23,908
+Prometo que la traeré de vuelta muy pronto.
+
+1254
+01:12:47,765 --> 01:12:49,141
+Víctor, no hagas esto.
+
+1255
+01:12:49,266 --> 01:12:50,518
+Vera, escucha,
+
+1256
+01:12:50,601 --> 01:12:52,895
+sé que amas a los vampiros con todo tu corazón.
+
+1257
+01:12:53,437 --> 01:12:55,356
+Nos amas tanto que no cuestionas
+
+1258
+01:12:55,439 --> 01:12:56,732
+las cosas que no tienen sentido.
+
+1259
+01:12:56,816 --> 01:13:00,027
+Pero yo os amo tanto que tengo que
+cuestionar cosas que no tienen sentido.
+
+1260
+01:13:01,320 --> 01:13:02,405
+¿Tiene sentido?
+
+1261
+01:13:07,451 --> 01:13:08,828
+No puedes ganar, Víctor.
+
+1262
+01:13:09,203 --> 01:13:10,329
+Lo sé.
+
+1263
+01:13:11,080 --> 01:13:12,164
+Pero juntos sí.
+
+1264
+01:13:14,000 --> 01:13:15,001
+Vale.
+
+1265
+01:13:15,084 --> 01:13:16,293
+Yo te cubriré.
+
+1266
+01:13:16,377 --> 01:13:18,004
+-Ahora vete.
+-Gracias.
+
+1267
+01:13:30,349 --> 01:13:33,352
+<i>♪ Ha llegado el momento
+de hacerlo bien ♪</i>
+
+1268
+01:13:33,436 --> 01:13:36,230
+<i>♪ De luchar por la luz
+y por la oscuridad ♪</i>
+
+1269
+01:13:36,480 --> 01:13:39,442
+<i>♪ Lanzamos el dado
+y nos jugamos la vida ♪</i>
+
+1270
+01:13:39,525 --> 01:13:41,986
+<i>♪ Es ahora o nunca ♪</i>
+
+1271
+01:13:46,449 --> 01:13:47,908
+¡La fruta de sangre ha desaparecido!
+
+1272
+01:13:48,075 --> 01:13:49,201
+Encontradla.
+
+1273
+01:13:54,665 --> 01:13:59,128
+<i>♪ Tenemos la fuerza dentro de nosotros ♪</i>
+
+1274
+01:13:59,211 --> 01:14:04,383
+<i>♪ Debemos superar
+los días más oscuros ♪</i>
+
+1275
+01:14:07,094 --> 01:14:09,930
+<i>♪ Nosotros podemos,
+lo prometemos ♪</i>
+
+1276
+01:14:10,222 --> 01:14:13,184
+<i>♪ Lo imposible
+se volverá posible ♪</i>
+
+1277
+01:14:13,392 --> 01:14:14,393
+<i>♪ ¡Lo podemos lograr! ♪</i>
+
+1278
+01:14:14,977 --> 01:14:16,270
+<i>♪ ¡Lo podemos lograr! ♪</i>
+
+1279
+01:14:16,353 --> 01:14:17,730
+<i>♪ Siempre fue posible ♪</i>
+
+1280
+01:14:17,855 --> 01:14:19,273
+<i>♪ Juntos lo hicimos posible ♪</i>
+
+1281
+01:14:19,356 --> 01:14:22,860
+<i>♪ Sabía que juntos encontraríamos la manera ♪</i>
+
+1282
+01:14:26,113 --> 01:14:29,325
+-Están aquí.
+-Están escondiendo la fruta de sangre.
+
+1283
+01:14:32,036 --> 01:14:33,412
+Alejaos de la fruta.
+
+1284
+01:14:43,839 --> 01:14:45,549
+-¡Victor!
+-¡Nova!.
+
+1285
+01:14:45,674 --> 01:14:47,593
+-Traidor.
+-Creo que quieres decir "líder".
+
+1286
+01:14:47,843 --> 01:14:48,886
+Entrega la Piedra de Luz.
+
+1287
+01:14:50,471 --> 01:14:51,972
+Pensé que podrías liderar a mi gente,
+
+1288
+01:14:52,056 --> 01:14:53,182
+pero me equivoqué.
+
+1289
+01:14:53,265 --> 01:14:54,683
+Ellos también son mi gente.
+
+1290
+01:14:54,767 --> 01:14:56,393
+Y mi gente quiere vivir en paz.
+
+1291
+01:14:56,560 --> 01:14:57,645
+¡Atrapadlos!
+
+1292
+01:14:57,728 --> 01:15:00,231
+A ver si pueden adivinar que soy.
+
+1293
+01:15:00,314 --> 01:15:03,984
+Soy un fénix. ¿Lo entiendes?
+
+1294
+01:15:04,276 --> 01:15:05,402
+Buen trabajo, Ray.
+
+1295
+01:15:05,486 --> 01:15:07,029
+¿Qué harías sin mí?
+
+1296
+01:15:53,492 --> 01:15:54,493
+No puedo hacerlo
+
+1297
+01:15:54,910 --> 01:15:56,078
+A menos que me convierta en un zombie por completo.
+
+1298
+01:15:56,245 --> 01:15:57,413
+Zed, no, no puedes.
+
+1299
+01:15:57,496 --> 01:15:59,165
+Estarás atrapado en tu forma de monstruo para siempre.
+
+1300
+01:15:59,248 --> 01:16:00,249
+Tengo que intentarlo.
+
+1301
+01:16:01,000 --> 01:16:02,001
+Te quiero, Addison.
+
+1302
+01:16:03,377 --> 01:16:04,503
+Siempre lo he hecho.
+
+1303
+01:16:05,671 --> 01:16:07,756
+¡No!
+
+1304
+01:16:39,121 --> 01:16:41,123
+No funciona.
+
+1305
+01:16:41,373 --> 01:16:42,374
+Por favor.
+
+1306
+01:16:45,711 --> 01:16:50,841
+<i>♪ Algún día esto podrá ser algo normal ♪</i>
+
+1307
+01:16:51,133 --> 01:16:56,847
+<i>♪ Algún día podríamos
+tener algo extraordinario ♪</i>
+
+1308
+01:16:57,223 --> 01:16:59,225
+<i>♪ Tú y yo, los dos juntos ♪</i>
+
+1309
+01:16:59,850 --> 01:17:02,102
+<i>♪ A plena luz del día ♪</i>
+
+1310
+01:17:02,895 --> 01:17:05,814
+<i>♪ Si se ríen, diremos… ♪</i>
+
+1311
+01:17:15,324 --> 01:17:16,325
+¡Whoo!
+
+1312
+01:17:26,418 --> 01:17:27,962
+Nuestras dos Piedras Lunares.
+
+1313
+01:17:28,045 --> 01:17:29,421
+O una sola Piedra Lunar.
+
+1314
+01:17:59,702 --> 01:18:01,161
+¡Vamos!
+
+1315
+01:18:06,792 --> 01:18:08,127
+¡Mirad!
+
+1316
+01:18:33,235 --> 01:18:35,362
+¡Lo logramos! ¡Hemos sanado los huertos!
+
+1317
+01:18:35,571 --> 01:18:36,572
+¡Sí!
+
+1318
+01:18:36,905 --> 01:18:38,365
+Y el huerto nos curó a nosotros.
+
+1319
+01:18:40,826 --> 01:18:42,911
+Los monstruos estamos conectados
+por las Piedras Lunares.
+
+1320
+01:18:43,037 --> 01:18:44,872
+Mantuvisteis las Piedras Lunares
+separadas por mucho tiempo,
+
+1321
+01:18:44,997 --> 01:18:46,248
+Causó que sus huertos murieran.
+
+1322
+01:18:46,332 --> 01:18:48,959
+Y el pulso que se produjo nos afectó a todos.
+
+1323
+01:18:50,961 --> 01:18:51,962
+Nuestros antepasados,
+
+1324
+01:18:52,046 --> 01:18:53,630
+construyeron este lugar juntos.
+
+1325
+01:18:53,839 --> 01:18:56,175
+Para ambos pueblos. Para todos nosotros.
+
+1326
+01:18:56,258 --> 01:18:57,760
+Para celebrar lo que somos.
+
+1327
+01:18:57,926 --> 01:18:59,470
+Una vez al año vendremos al campamento
+
+1328
+01:18:59,595 --> 01:19:01,138
+y uniremos las piedras.
+
+1329
+01:19:01,221 --> 01:19:04,099
+Traeremos equilibrio a nuestros huertos
+y a nuestros mundos.
+
+1330
+01:19:21,742 --> 01:19:24,495
+El futuro de nuestro pueblo está en buenas manos.
+
+1331
+01:19:29,375 --> 01:19:31,627
+¿Victor?
+
+1332
+01:19:31,710 --> 01:19:33,337
+No siempre he puesto de mi parte,
+
+1333
+01:19:33,420 --> 01:19:34,838
+pero estoy preparado para empezar.
+
+1334
+01:19:35,381 --> 01:19:36,507
+Estoy de acuerdo.
+
+1335
+01:19:36,590 --> 01:19:37,841
+Estás preparado.
+
+1336
+01:19:40,219 --> 01:19:42,304
+Estoy muy agradecido de que
+podamos pasar más tiempo juntos.
+
+1337
+01:19:42,388 --> 01:19:43,555
+Yo también.
+
+1338
+01:19:44,723 --> 01:19:45,766
+Tú y yo, y...
+
+1339
+01:19:45,849 --> 01:19:47,434
+-Un millón de campistas.
+-Un millón de campistas
+
+1340
+01:19:50,646 --> 01:19:54,525
+<i>♪ Pensaba que un trofeo
+era símbolo de triunfo ♪</i>
+
+1341
+01:19:54,858 --> 01:19:56,318
+<i>♪ Pensaba que un premio ♪</i>
+
+1342
+01:19:56,402 --> 01:19:58,904
+<i>♪ era lo único que tenía sentido ♪</i>
+
+1343
+01:19:58,987 --> 01:20:01,657
+<i>♪ Pero cuando lees entre líneas ♪</i>
+
+1344
+01:20:01,740 --> 01:20:05,077
+<i>♪ Te das cuenta
+de que hay mucho más ♪</i>
+
+1345
+01:20:05,327 --> 01:20:07,121
+<i>♪ Hay mucho más ♪</i>
+
+1346
+01:20:07,246 --> 01:20:09,206
+<i>♪ A veces te quedas atrapado ♪</i>
+
+1347
+01:20:09,456 --> 01:20:11,125
+<i>♪ persiguiendo un objetivo ♪</i>
+
+1348
+01:20:11,291 --> 01:20:13,168
+<i>♪ Y no ves que la victoria de verdad ♪</i>
+
+1349
+01:20:13,252 --> 01:20:15,295
+<i>♪ reside en las vidas que puedes cambiar ♪</i>
+
+1350
+01:20:15,421 --> 01:20:17,798
+<i>♪ Los corazones a los que llegas ♪</i>
+
+1351
+01:20:17,923 --> 01:20:19,716
+<i>♪ Son los que de verdad te alegran ♪</i>
+
+1352
+01:20:19,800 --> 01:20:21,301
+<i>♪ Y eso es lo importante ♪</i>
+
+1353
+01:20:21,510 --> 01:20:23,387
+<i>♪ Y eso es lo importante ♪</i>
+
+1354
+01:20:24,096 --> 01:20:27,307
+<i>♪ La luna y las estrellas
+están de nuestro lado ♪</i>
+
+1355
+01:20:27,474 --> 01:20:28,851
+-¡Vamos todos!
+-¡Vamos!
+
+1356
+01:20:28,934 --> 01:20:30,894
+<i>♪ Demuéstrale al mundo quién eres ♪</i>
+
+1357
+01:20:31,061 --> 01:20:32,771
+<i>♪ y lo que puedes entregar ♪</i>
+
+1358
+01:20:32,855 --> 01:20:34,314
+<i>♪ Demuéstrale al mundo en lo que crees ♪</i>
+
+1359
+01:20:34,398 --> 01:20:36,608
+<i>♪ y deja huella en los demás ♪</i>
+
+1360
+01:20:36,692 --> 01:20:40,779
+<i>♪ Da un paso adelante,
+empieza el movimiento ♪</i>
+
+1361
+01:20:41,321 --> 01:20:43,365
+<i>♪ Usa tu voz y arriésgate ♪</i>
+
+1362
+01:20:43,449 --> 01:20:44,658
+<i>♪ Arriésgate ♪</i>
+
+1363
+01:20:44,741 --> 01:20:46,452
+<i>♪ Demuéstraselo a todos ♪</i>
+
+1364
+01:20:48,620 --> 01:20:52,332
+<i>♪ Pensaba que no podríamos
+estar aquí juntos ♪</i>
+
+1365
+01:20:52,541 --> 01:20:56,962
+<i>♪ Pero ahora tenemos
+el mismo objetivo para siempre ♪</i>
+
+1366
+01:20:57,045 --> 01:20:59,423
+<i>♪ Sé que somos como la noche y el día ♪</i>
+
+1367
+01:20:59,506 --> 01:21:01,133
+<i>♪ Pero si miras en tu interior ♪</i>
+
+1368
+01:21:01,216 --> 01:21:03,177
+<i>♪ Hay mucho más ♪</i>
+
+1369
+01:21:03,427 --> 01:21:05,220
+<i>♪ Hay mucho más ♪</i>
+
+1370
+01:21:05,304 --> 01:21:09,391
+<i>♪ Si sientes algo,
+no permitas que nadie lo arruine ♪</i>
+
+1371
+01:21:09,558 --> 01:21:11,351
+<i>♪ Tienes que ser valiente
+y no tener miedo ♪</i>
+
+1372
+01:21:11,435 --> 01:21:13,312
+<i>♪ Plántate y confía en ti ♪</i>
+
+1373
+01:21:13,395 --> 01:21:17,524
+<i>♪ Sé leal a tu corazón,
+como nosotros ♪</i>
+
+1374
+01:21:17,608 --> 01:21:19,193
+<i>♪ Eso es lo importante ♪</i>
+
+1375
+01:21:19,276 --> 01:21:21,487
+<i>♪ Es lo importante ♪</i>
+
+1376
+01:21:22,029 --> 01:21:26,033
+<i>♪ La luna y las estrellas
+están de nuestro lado ♪</i>
+
+1377
+01:21:26,116 --> 01:21:30,329
+<i>♪ Demuéstrale al mundo quién eres
+y lo que puedes entregar ♪</i>
+
+1378
+01:21:30,537 --> 01:21:34,750
+<i>♪ Demuéstrale al mundo en lo que crees
+y deja huella en los demás ♪</i>
+
+1379
+01:21:35,250 --> 01:21:39,129
+<i>♪ Da un paso adelante,
+empieza el movimiento ♪</i>
+
+1380
+01:21:39,213 --> 01:21:41,131
+<i>♪ Usa tu voz y arriésgate ♪</i>
+
+1381
+01:21:41,215 --> 01:21:42,466
+<i>♪ Arriésgate ♪</i>
+
+1382
+01:21:42,549 --> 01:21:44,051
+<i>♪ Demuéstraselo a todos ♪</i>
+
+1383
+01:21:44,134 --> 01:21:46,303
+<i>♪ Demuéstraselo a todos ♪</i>
+
+1384
+01:21:46,845 --> 01:21:49,806
+<i>♪ Demuéstraselo a todos ♪</i>
+
+1385
+01:21:50,265 --> 01:21:51,266
+<i>♪ ¡Sí! ♪</i>
+
+1386
+01:21:51,642 --> 01:21:55,562
+<i>♪ Da un paso adelante,
+empieza el movimiento ♪</i>
+
+1387
+01:21:55,812 --> 01:21:57,523
+<i>♪ Usa tu voz y arriésgate ♪</i>
+
+1388
+01:21:57,606 --> 01:21:59,107
+<i>♪ Arriésgate ♪</i>
+
+1389
+01:21:59,191 --> 01:22:00,859
+<i>♪ Demuéstraselo a todos ♪</i>
+
+1390
+01:22:02,694 --> 01:22:03,695
+¡Sí!
+
+1391
+01:22:04,613 --> 01:22:06,448
+¡Sí!
+
+1392
+01:22:13,330 --> 01:22:15,374
+Vale, tengo una idea.
+
+1393
+01:22:15,457 --> 01:22:17,918
+¿Es "olvidémonos de nuestros campamentos"?
+
+1394
+01:22:18,085 --> 01:22:19,461
+Me has leído la mente.
+
+1395
+01:22:19,586 --> 01:22:22,047
+Creo que deberíamos pasar el verano en Seabrook, ¿sabes?
+
+1396
+01:22:22,130 --> 01:22:23,173
+Sí.
+
+1397
+01:22:23,257 --> 01:22:25,926
+Nuestros amigos y familiares
+nos querran igual.
+
+1398
+01:22:26,009 --> 01:22:27,469
+Seamos titulares o no.
+
+1399
+01:22:27,553 --> 01:22:30,055
+Capitana o animadora, eso no importa.
+
+1400
+01:22:30,514 --> 01:22:32,724
+Lo que importa es que estemos con la gente que amamos.
+
+1401
+01:22:32,808 --> 01:22:33,809
+Como tú.
+
+1402
+01:22:34,268 --> 01:22:35,269
+Como tú.
+
+1403
+01:22:44,444 --> 01:22:48,532
+<i>♪ Tú y yo, juntos,
+el resto de la vida ♪</i>
+
+1404
+01:22:49,408 --> 01:22:53,745
+<i>♪ No nos alejaremos.
+No caeremos. No cambiaremos ♪</i>
+
+1405
+01:22:54,705 --> 01:22:59,084
+<i>♪ Viviremos perfectamente,
+siendo felices para siempre ♪</i>
+
+1406
+01:22:59,835 --> 01:23:04,423
+<i>♪ Confiamos el uno en el otro,
+de eso no hay duda ♪</i>
+
+1407
+01:23:25,736 --> 01:23:28,905
+<i>♪ Todo irá bien, muy bien ♪</i>
+
+1408
+01:23:28,989 --> 01:23:33,952
+<i>♪ No lo dudo.
+Todo va bien, muy bien ♪</i>
+
+1409
+01:23:34,077 --> 01:23:36,538
+<i>♪ Solo pienso ♪</i>
+
+1410
+01:23:36,663 --> 01:23:39,082
+<i>♪ en que todo irá bien ♪</i>
+
+1411
+01:23:39,166 --> 01:23:43,920
+<i>♪ No habrá ninguna complicación.
+Todo irá bien, muy bien ♪</i>
+
+1412
+01:23:44,379 --> 01:23:49,134
+<i>♪ No lo dudo.
+Todo va bien, muy bien ♪</i>
+
+1413
+01:23:49,635 --> 01:23:53,138
+<i>♪ No lo dudo ♪</i>
+
+1414
+01:24:21,208 --> 01:24:22,209
+Entonces...
+
+1415
+01:24:23,085 --> 01:24:24,252
+¿Nos veremos pronto?
+
+1416
+01:24:24,920 --> 01:24:27,021
+Sí, pronto
+
+1417
+01:24:27,071 --> 01:24:27,923
+Lo prometo.
+
+1418
+01:24:28,840 --> 01:24:30,133
+Nos vemos.
+
+1419
+01:24:37,349 --> 01:24:38,350
+¡Espera!
+
+1420
+01:24:59,204 --> 01:25:00,706
+Vaya.
+
+1421
+01:25:06,753 --> 01:25:09,423
+<i>♪ ¿Quién salvará la noche? ♪</i>
+
+1422
+01:25:09,506 --> 01:25:13,760
+<i>♪ Es hora de terminar la pelea ♪</i>
+
+1423
+01:25:13,844 --> 01:25:16,638
+<i>♪ Podemos elevarnos alto como un vampiro ♪</i>
+
+1424
+01:25:16,722 --> 01:25:19,808
+<i>♪ Ilumina el cielo porque estamos en llamas ♪</i>
+
+1425
+01:25:19,933 --> 01:25:22,894
+<i>♪ Podemos lograrlo, lograrlo ♪</i>
+
+1426
+01:25:22,978 --> 01:25:25,355
+<i>♪ Juntos como uno, juntos como uno ♪</i>
+
+1427
+01:25:25,439 --> 01:25:27,941
+<i>♪ Podemos brillar como un diurno ♪</i>
+
+1428
+01:25:28,024 --> 01:25:30,610
+<i>♪ Este es nuestro momento,
+el viento es nuestro poder ♪</i>
+
+1429
+01:25:30,736 --> 01:25:33,447
+<i>♪ Podemos lograrlo, lograrlo ♪</i>
+
+1430
+01:25:33,697 --> 01:25:36,074
+<i>♪ Juntos como uno, juntos como uno ♪</i>
