@@ -195,5 +195,23 @@
         "last_seen": 1797445695591
       }
     ]
+  },
+  {
+    "email": "aaasebastian9@gmail.com",
+    "name": "Thiago",
+    "password_salt": "a03b1804ab44afe49318dafbe6f0abbb",
+    "password_hash": "da2f351afe2f0ce09270c31d9cc00c281680dacb9f780da76b36731e8823f534",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797471111068,
+    "devices": [
+      {
+        "device_id": "05a533b0c686a145",
+        "device_name": "2312DRA50G",
+        "last_seen": 1797471111068
+      }
+    ]
   }
 ]
