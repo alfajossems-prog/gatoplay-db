@@ -237,5 +237,23 @@
         "last_seen": 1797472497948
       }
     ]
+  },
+  {
+    "email": "rgmacias1980@gmail.com",
+    "name": "Jesus",
+    "password_salt": "a3ce40ee4ee9b5e2449419c2b1ac614c",
+    "password_hash": "81c6a79f5639b4bfdb969cb3dee3f2dc6dfec3a12117f386643bb87f5f95407d",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797540080435,
+    "devices": [
+      {
+        "device_id": "7614ea82b4aebdee",
+        "device_name": "SM-S731B",
+        "last_seen": 1797540080435
+      }
+    ]
   }
 ]
