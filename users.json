@@ -213,5 +213,23 @@
         "last_seen": 1797471111068
       }
     ]
+  },
+  {
+    "email": "joseantoniorojasdelacruz@gmail.com",
+    "name": "Jose",
+    "password_salt": "f9838cfe4200d3d9e74a6cc12ea02660",
+    "password_hash": "88a7a9fdb9eaa6e8071cf41ee651e0c8f075f9fb4a0b55f59345d83242f82e18",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1797472497948,
+    "devices": [
+      {
+        "device_id": "b59906ae967cb97a",
+        "device_name": "SM-A175F",
+        "last_seen": 1797472497948
+      }
+    ]
   }
 ]
