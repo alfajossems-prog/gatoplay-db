@@ -1,0 +1,6234 @@
+1
+00:00:02,070 --> 00:00:07,070
+@@@@@
+
+2
+00:00:08,070 --> 00:00:13,070
+#####
+
+3
+00:00:28,070 --> 00:00:30,319
+Es fuerte.
+
+4
+00:00:30,320 --> 00:00:31,402
+Sí.
+
+5
+00:00:31,403 --> 00:00:33,195
+Soy un robot.
+
+6
+00:00:35,528 --> 00:00:37,777
+Y una araña.
+
+7
+00:00:37,778 --> 00:00:39,403
+Y una araña.
+
+8
+00:00:41,070 --> 00:00:42,528
+No.
+
+9
+00:00:43,820 --> 00:00:45,652
+No.
+
+10
+00:00:45,653 --> 00:00:48,444
+Bien. Cariño, detente.
+
+11
+00:00:48,445 --> 00:00:49,652
+Alto.
+
+12
+00:00:49,653 --> 00:00:52,361
+- Necesitamos bocadillos crujientes.
+- ¡Hola!
+
+13
+00:00:52,362 --> 00:00:54,611
+Ay, hola. Dios mío.
+
+14
+00:00:54,612 --> 00:00:56,444
+Sally, ¿qué haces aquí?
+
+15
+00:00:56,445 --> 00:00:58,694
+- Vine a visitar a mi mamá.
+- Ah.
+
+16
+00:00:58,695 --> 00:01:00,902
+Cariño, ella es Sally.
+
+17
+00:01:00,903 --> 00:01:04,944
+Sí, Sally tomó el puesto de tu mamá
+en la galería cuando tú naciste.
+
+18
+00:01:04,945 --> 00:01:07,486
+- Ay, es hermoso.
+- Mm-jmm.
+
+19
+00:01:07,487 --> 00:01:10,111
+¿Te gusta estar en casa
+con él todo el tiempo?
+
+20
+00:01:10,112 --> 00:01:15,111
+- Debe ser maravilloso.
+- Sí. Es decir, es... una buena pregunta.
+
+21
+00:01:15,112 --> 00:01:16,986
+Pero es complicado porque...
+
+22
+00:01:16,987 --> 00:01:20,027
+- me gustaría sentirme satisfecha.
+- Mmm.
+
+23
+00:01:20,028 --> 00:01:25,069
+Pero, en cambio, siento que estoy atascada
+
+24
+00:01:25,070 --> 00:01:28,736
+dentro de una cárcel
+de mi propia creación, donde me atormento
+
+25
+00:01:28,737 --> 00:01:31,277
+hasta que quedo comiendo
+desenfrenadamente rollitos
+
+26
+00:01:31,278 --> 00:01:33,319
+a medianoche para no llorar.
+
+27
+00:01:33,320 --> 00:01:36,361
+Las normas sociales,
+las expectativas de género
+
+28
+00:01:36,362 --> 00:01:39,861
+y la vieja y simple biología
+me han obligado a ser esta persona
+
+29
+00:01:39,862 --> 00:01:43,444
+que no reconozco,
+y estoy enojada todo el tiempo.
+
+30
+00:01:43,445 --> 00:01:45,611
+Todo el tiempo...
+
+31
+00:01:45,612 --> 00:01:48,277
+Me encantaría dirigir
+parte de mi propia obra de arte
+
+32
+00:01:48,278 --> 00:01:50,236
+hacia una crítica
+del sistema contemporáneo
+
+33
+00:01:50,237 --> 00:01:53,194
+que articula esto,
+pero mi cerebro no funciona
+
+34
+00:01:53,195 --> 00:01:56,652
+como antes de tener al bebé,
+y ahora soy tonta.
+
+35
+00:01:56,653 --> 00:02:00,236
+Y tengo el miedo profundo de no ser lista,
+
+36
+00:02:00,237 --> 00:02:04,570
+feliz o delgada nunca más en la vida.
+
+37
+00:02:05,737 --> 00:02:08,277
+¿Te gusta estar en casa
+con él todo el tiempo?
+
+38
+00:02:08,278 --> 00:02:09,652
+Debe ser maravilloso.
+
+39
+00:02:09,653 --> 00:02:12,027
+Ah, sí, me encanta.
+
+40
+00:02:12,028 --> 00:02:13,987
+Sí, amo ser mamá.
+
+41
+00:02:14,653 --> 00:02:16,569
+CANINA
+
+42
+00:02:22,862 --> 00:02:24,320
+Siete, ocho.
+
+43
+00:02:26,487 --> 00:02:27,903
+Guau.
+
+44
+00:02:29,153 --> 00:02:30,195
+Qué asco.
+
+45
+00:02:31,153 --> 00:02:33,445
+Mira... Mira la casa.
+
+46
+00:02:35,112 --> 00:02:36,986
+<i>♪ Lo hago por la alegría ♪</i>
+
+47
+00:02:36,987 --> 00:02:38,403
+Oh-oh.
+
+48
+00:02:39,862 --> 00:02:43,152
+<i>♪ Porque soy una chica alegre ♪</i>
+
+49
+00:02:43,153 --> 00:02:44,611
+Tengo hambre.
+
+50
+00:02:44,612 --> 00:02:46,861
+<i>♪ Porque el mundo no me debe ♪</i>
+
+51
+00:02:46,862 --> 00:02:48,194
+Te voy a comer.
+
+52
+00:02:48,195 --> 00:02:49,319
+<i>♪ Nada ♪</i>
+
+53
+00:02:49,320 --> 00:02:53,777
+<i>♪ Y nosotros nos debemos el mundo ♪</i>
+
+54
+00:02:53,778 --> 00:02:55,277
+<i>♪ Lo hago porque es lo menos ♪</i>
+
+55
+00:02:55,278 --> 00:02:58,027
+<i>♪ Que puedo hacer ♪</i>
+
+56
+00:02:58,028 --> 00:03:01,361
+¡Ay! Me dio miedo.
+
+57
+00:03:01,362 --> 00:03:03,902
+¡Hasta la luna!
+
+58
+00:03:03,903 --> 00:03:07,862
+<i>♪ Y lo hago porque quiero ♪</i>
+
+59
+00:03:08,570 --> 00:03:10,111
+¿Estás bien?
+
+60
+00:03:10,112 --> 00:03:11,987
+Cuatro, cinco.
+
+61
+00:03:14,987 --> 00:03:16,695
+¿Dónde está el pato?
+
+62
+00:03:18,903 --> 00:03:20,361
+¿Dónde?
+
+63
+00:03:20,362 --> 00:03:21,445
+¡No!
+
+64
+00:03:28,278 --> 00:03:32,569
+Uno, dos, tres,
+cuatro, cinco, seis, siete, ocho,
+
+65
+00:03:32,570 --> 00:03:33,903
+nueve, diez.
+
+66
+00:03:36,153 --> 00:03:38,987
+<i>Enciendes un fuego
+al principio de tu infancia.</i>
+
+67
+00:03:40,028 --> 00:03:42,069
+<i>Lo avivas y lo cuidas.</i>
+
+68
+00:03:42,070 --> 00:03:44,403
+<i>Lo proteges a toda costa.</i>
+
+69
+00:03:44,945 --> 00:03:47,527
+<i>No dejas que arda hasta convertirse
+en una montaña de luz</i>
+
+70
+00:03:47,528 --> 00:03:50,028
+<i>porque eso no sucede con una chica.</i>
+
+71
+00:03:52,153 --> 00:03:53,695
+<i>Lo mantienes en secreto.</i>
+
+72
+00:03:54,403 --> 00:03:56,112
+<i>Dejas que arda.</i>
+
+73
+00:04:01,820 --> 00:04:04,777
+<i>A partir de este punto, este fuego,</i>
+
+74
+00:04:04,778 --> 00:04:08,694
+<i>puedes crear, luchar
+y abrirte camino por el mundo.</i>
+
+75
+00:04:08,695 --> 00:04:11,778
+<i>A partir de este fuego,
+puedes dar a luz algo nuevo.</i>
+
+76
+00:04:12,737 --> 00:04:16,111
+<i>Una nueva versión de ti
+o una persona completamente nueva</i>
+
+77
+00:04:16,112 --> 00:04:19,237
+<i>que no existía antes de que
+la introdujeras a presión en el mundo.</i>
+
+78
+00:04:21,028 --> 00:04:25,945
+<i>Una persona que un día te meará
+en la cara sin parpadear.</i>
+
+79
+00:04:37,653 --> 00:04:39,736
+Vamos a ver el camión.
+
+80
+00:04:39,737 --> 00:04:41,069
+Vamos, sí.
+
+81
+00:04:41,070 --> 00:04:42,778
+¿Dónde está el...?
+
+82
+00:04:43,278 --> 00:04:45,194
+- ¿El qué?
+- El...
+
+83
+00:04:45,195 --> 00:04:46,569
+- ¿El camión?
+- Sí.
+
+84
+00:04:46,570 --> 00:04:47,945
+Está por esta calle.
+
+85
+00:04:48,445 --> 00:04:51,152
+- ¿Por esta calle?
+- Sí.
+
+86
+00:04:51,153 --> 00:04:52,777
+- ¿El camión está allí?
+- Sí.
+
+87
+00:04:52,778 --> 00:04:55,736
+Tenemos que volver a ponerlo en la calle.
+
+88
+00:04:55,737 --> 00:04:57,694
+- ¿Sí?
+- Sí.
+
+89
+00:04:57,695 --> 00:05:01,362
+Van a... junto a la calle
+con el camión verde.
+
+90
+00:05:03,653 --> 00:05:06,987
+- Está detrás de eso.
+- ¿Tú crees?
+
+91
+00:05:09,403 --> 00:05:11,902
+Se ve bastante fuerte.
+Seguro puede hacerlo.
+
+92
+00:05:11,903 --> 00:05:12,987
+No.
+
+93
+00:05:19,070 --> 00:05:20,444
+No, se fue.
+
+94
+00:05:20,445 --> 00:05:22,777
+- Más alto.
+- ¿Más alto?
+
+95
+00:05:22,778 --> 00:05:24,069
+¿Qué tan alto?
+
+96
+00:05:24,070 --> 00:05:26,527
+- Más, hasta la luna.
+- ¿Hasta la luna?
+
+97
+00:05:26,528 --> 00:05:27,861
+- Vamos a entrar.
+- ¿Este?
+
+98
+00:05:27,862 --> 00:05:29,319
+VEN A CUENTOS PARA BEBÉS
+
+99
+00:05:29,320 --> 00:05:32,111
+Sí, entraremos allí.
+Eso es lo que haremos.
+
+100
+00:05:32,112 --> 00:05:34,111
+- Sí.
+- Podemos ir.
+
+101
+00:05:34,112 --> 00:05:38,527
+- La gente no nos puede decir que no.
+- No nos pueden decir que no. Así es.
+
+102
+00:05:38,528 --> 00:05:40,444
+- Norma.
+-  En el océano también.
+
+103
+00:05:40,445 --> 00:05:44,027
+Algunos descomponedores
+incluso ayudan a limpiar el agua.
+
+104
+00:05:44,028 --> 00:05:47,777
+-  Cuentos para bebés.
+- Guau. No tenía idea.
+
+105
+00:05:47,778 --> 00:05:49,069
+Ah, mierda.
+
+106
+00:05:49,070 --> 00:05:53,777
+<i>♪ Voy a pasear en mi bicicleta favorita ♪</i>
+
+107
+00:05:53,778 --> 00:05:56,527
+<i>♪ Les diré lo que veo ♪</i>
+
+108
+00:05:56,528 --> 00:06:00,277
+<i>♪ Es un día cálido de verano
+Y yo pedaleo junto al lago ♪</i>
+
+109
+00:06:00,278 --> 00:06:02,652
+<i>♪ Enfrente de mí ♪</i>
+
+110
+00:06:02,653 --> 00:06:05,402
+<i>♪ Hay un pobre pato
+Con un pico muy grande ♪</i>
+
+111
+00:06:05,403 --> 00:06:08,152
+<i>♪ Sus ojos
+Parecen guisantes con mantequilla ♪</i>
+
+112
+00:06:08,153 --> 00:06:09,569
+<i>♪ Sus plumas son rosadas... ♪</i>
+
+113
+00:06:09,570 --> 00:06:12,569
+<i>El problema es que no disfruto
+de la compañía de otras mamás.</i>
+
+114
+00:06:12,570 --> 00:06:13,820
+<i>♪ En esquíes de agua ♪</i>
+
+115
+00:06:14,778 --> 00:06:19,195
+<i>♪ Ay, ¿qué le pasa a ese pato? ♪</i>
+
+116
+00:06:20,070 --> 00:06:23,362
+<i>♪ ¿Qué le pasa a ese pato? ♪</i>
+
+117
+00:06:24,112 --> 00:06:25,736
+<i>♪ Ay, ¿qué le pasa...? ♪</i>
+
+118
+00:06:25,737 --> 00:06:28,402
+<i>Hacerme amiga de otra mujer</i>
+
+119
+00:06:28,403 --> 00:06:30,861
+<i>solo porque somos madres es patético.</i>
+
+120
+00:06:30,862 --> 00:06:33,112
+<i>♪ ¿Qué le pasa a ese pato? ♪</i>
+
+121
+00:06:34,403 --> 00:06:37,861
+<i>♪ Voy a pasear en mi auto favorito ♪</i>
+
+122
+00:06:37,862 --> 00:06:43,111
+<i>Si de casualidad conozco
+una mujer hermosa, lista y graciosa</i>
+
+123
+00:06:43,112 --> 00:06:45,236
+<i>y nos hacemos amigas,</i>
+
+124
+00:06:45,237 --> 00:06:47,777
+<i>nos une el odio por Cuentos para bebés.</i>
+
+125
+00:06:47,778 --> 00:06:49,611
+<i>♪ Se pone patines
+Y hace ochos... ♪</i>
+
+126
+00:06:49,612 --> 00:06:51,444
+-  <i>No.</i>
+<i>- ♪ Veo que... ♪</i>
+
+127
+00:06:54,945 --> 00:06:59,487
+<i>♪ Ay, ¿qué le pasa a ese pato? ♪</i>
+
+128
+00:07:01,070 --> 00:07:03,487
+<i>♪ ¿Qué le pasa a ese pato? ♪</i>
+
+129
+00:07:04,695 --> 00:07:09,237
+<i>♪ Ay, ¿qué le pasa a ese pato? ♪</i>
+
+130
+00:07:10,362 --> 00:07:13,320
+<i>♪ ¿Qué le pasa a ese pato? ♪</i>
+
+131
+00:07:14,862 --> 00:07:18,987
+<i>♪ Es hora de despedirnos ♪</i>
+
+132
+00:07:19,945 --> 00:07:23,694
+<i>♪ De nuestros amigos
+Gracias por cantar con nosotros ♪</i>
+
+133
+00:07:23,695 --> 00:07:24,777
+<i>Gracias a Dios.</i>
+
+134
+00:07:24,778 --> 00:07:29,237
+<i>♪ Nos divertimos mucho
+Pero esta es nuestra última canción ♪</i>
+
+135
+00:07:29,903 --> 00:07:32,486
+<i>♪ Así que nos despedimos de... ♪</i>
+
+136
+00:07:32,487 --> 00:07:33,903
+Zarah Beverly.
+
+137
+00:07:34,695 --> 00:07:36,611
+<i>♪ Y nos despedimos de... ♪</i>
+
+138
+00:07:36,612 --> 00:07:38,153
+Caden.
+
+139
+00:07:39,278 --> 00:07:42,194
+<i>♪ Y nos despedimos de... ♪</i>
+
+140
+00:07:42,195 --> 00:07:44,986
+¡Mierda!
+
+141
+00:07:44,987 --> 00:07:46,403
+¡Mamá!
+
+142
+00:07:47,570 --> 00:07:49,569
+No vendré aquí...
+
+143
+00:07:51,362 --> 00:07:52,862
+Te voy a joder.
+
+144
+00:07:53,528 --> 00:07:55,445
+<i>Soy la peor mamá del mundo.</i>
+
+145
+00:08:00,237 --> 00:08:02,486
+¿Te...? Lo siento.
+
+146
+00:08:02,487 --> 00:08:04,362
+¿Te gusta pintar y beber?
+
+147
+00:08:05,362 --> 00:08:06,945
+Eres artista, ¿no?
+
+148
+00:08:07,653 --> 00:08:09,236
+¿Te lo dije?
+
+149
+00:08:09,237 --> 00:08:12,902
+Hablamos en la clase de yoga con bebés.
+Aunque fue solo un segundo. Jen.
+
+150
+00:08:12,903 --> 00:08:16,944
+- ¿Pintas o haces algo más?
+- No. Antes hacía más arte inmersivo,
+
+151
+00:08:16,945 --> 00:08:20,152
+- esculturas y materiales hallados.
+- ¿Como instalaciones?
+
+152
+00:08:20,153 --> 00:08:22,694
+Perdón por escuchar. Me encanta el arte.
+
+153
+00:08:22,695 --> 00:08:24,027
+- Ah, ¿sí?
+- Sí.
+
+154
+00:08:24,028 --> 00:08:25,570
+- Le gusta.
+- A mí también.
+
+155
+00:08:26,403 --> 00:08:30,027
+Vivía en la ciudad y en los almuerzos,
+me iba al Arte Moderno.
+
+156
+00:08:30,028 --> 00:08:32,777
+Una vez, exhibí arte mío
+en el Arte Moderno.
+
+157
+00:08:32,778 --> 00:08:35,112
+- Ay, guau.
+- Guau.
+
+158
+00:08:36,320 --> 00:08:39,069
+Fue hace mucho, así que...
+
+159
+00:08:39,070 --> 00:08:40,152
+-  Sí.
+- Bien.
+
+160
+00:08:40,153 --> 00:08:41,069
+- Totalmente.
+- Sin duda.
+
+161
+00:08:41,070 --> 00:08:42,319
+- Entendemos.
+- Sí.
+
+162
+00:08:42,320 --> 00:08:43,695
+Yo era desnudista...
+
+163
+00:08:44,278 --> 00:08:47,444
+si pueden creerlo.
+
+164
+00:08:47,445 --> 00:08:50,445
+Fue divertido, pero solo un tiempo, no...
+
+165
+00:08:51,570 --> 00:08:53,236
+Cosas de antes.
+
+166
+00:08:53,237 --> 00:08:54,569
+Sí.
+
+167
+00:08:54,570 --> 00:08:56,027
+- Dios mío.
+- Sí.
+
+168
+00:08:56,028 --> 00:08:58,277
+Tengo que llevarlo a que duerma la siesta.
+
+169
+00:08:58,278 --> 00:08:59,569
+Ah, sí. Bien.
+
+170
+00:08:59,570 --> 00:09:01,486
+Sí.
+
+171
+00:09:01,487 --> 00:09:03,694
+- Bien.
+- Nos vemos la semana que viene.
+
+172
+00:09:03,695 --> 00:09:06,694
+- Sí, está cansado.
+- Sí, por supuesto.
+
+173
+00:09:06,695 --> 00:09:08,737
+Ay... Sí.
+
+174
+00:09:09,570 --> 00:09:10,777
+- Qué belleza.
+-  Sí.
+
+175
+00:09:10,778 --> 00:09:11,862
+Lo sé.
+
+176
+00:09:12,903 --> 00:09:14,402
+- Ay, dios mío.
+- La amo.
+
+177
+00:09:14,403 --> 00:09:15,736
+- Es divertida.
+- Lo es, ¿no?
+
+178
+00:09:15,737 --> 00:09:16,819
+Sí.
+
+179
+00:09:16,820 --> 00:09:19,570
+"Buenas noches, obra en construcción.
+
+180
+00:09:20,612 --> 00:09:23,402
+En la gran obra en construcción,
+trabajan los camiones fuertes
+
+181
+00:09:23,403 --> 00:09:26,195
+- con toda su fuerza".
+- Se lavaron los pies.
+
+182
+00:09:27,362 --> 00:09:30,236
+"Estira el brazo, se estira, levanta alto,
+
+183
+00:09:30,237 --> 00:09:32,861
+balancea las vigas hacia el cielo".
+
+184
+00:09:32,862 --> 00:09:35,444
+"Basta de soplar y resoplar, equipos".
+
+185
+00:09:35,445 --> 00:09:37,402
+¿Qué es esto?
+
+186
+00:09:37,403 --> 00:09:40,737
+- Mírale los dientes enormes.
+- ¿Dónde está?
+
+187
+00:09:41,320 --> 00:09:42,319
+¿Dónde está?
+
+188
+00:09:42,320 --> 00:09:46,819
+"Uno por uno, irán a la cama para bostezar
+y descansar sus cabezas cansadas".
+
+189
+00:09:46,820 --> 00:09:49,987
+-  Ahora estoy bostezando.
+- ¿Puedo bajar?
+
+190
+00:09:50,612 --> 00:09:53,487
+- No, vamos a dormir, ¿recuerdas?
+- No.
+
+191
+00:09:54,070 --> 00:09:55,902
+- No.
+- Por favor.
+
+192
+00:09:55,903 --> 00:09:57,069
+No.
+
+193
+00:09:57,070 --> 00:09:58,736
+- No.
+- ¿No estás cansado?
+
+194
+00:09:58,737 --> 00:10:00,152
+- Todos...
+- No.
+
+195
+00:10:00,153 --> 00:10:01,986
+- Los vehículos están cansados.
+- No.
+
+196
+00:10:01,987 --> 00:10:04,194
+- Sí.
+- No.
+
+197
+00:10:04,195 --> 00:10:05,944
+¿Quién es el papá?
+
+198
+00:10:05,945 --> 00:10:07,777
+No, vamos.
+
+199
+00:10:07,778 --> 00:10:09,737
+Vamos.
+
+200
+00:10:10,487 --> 00:10:11,487
+Bien.
+
+201
+00:10:12,070 --> 00:10:13,569
+- Volvamos a dormir.
+- No.
+
+202
+00:10:13,570 --> 00:10:16,361
+Está bien. Sí, lo sé.
+
+203
+00:10:16,362 --> 00:10:18,028
+Está bien.
+
+204
+00:10:18,778 --> 00:10:21,152
+Juguemos al ratón callado.
+
+205
+00:10:21,153 --> 00:10:23,320
+¿Quieres jugar?
+
+206
+00:10:24,028 --> 00:10:25,777
+¿Puedes ser el ratón callado?
+
+207
+00:10:25,778 --> 00:10:26,861
+Dulce.
+
+208
+00:10:26,862 --> 00:10:28,902
+- Cariño.
+- No.
+
+209
+00:10:28,903 --> 00:10:30,111
+No.
+
+210
+00:10:30,112 --> 00:10:32,319
+No.
+
+211
+00:10:32,320 --> 00:10:33,986
+¡No!
+
+212
+00:10:33,987 --> 00:10:36,320
+Es mi culpa que no duerma.
+
+213
+00:10:37,112 --> 00:10:38,653
+No debería enojarme con él.
+
+214
+00:10:40,112 --> 00:10:42,236
+Me lo dijeron, pero no hice caso
+
+215
+00:10:42,237 --> 00:10:46,653
+porque me gustaba cuando dormía
+en mi pecho como una mantita calentita.
+
+216
+00:10:47,528 --> 00:10:51,569
+Debería haberlo acostado somnoliento,
+pero aún despierto como decían los libros,
+
+217
+00:10:51,570 --> 00:10:55,778
+y así tendría excelentes hábitos de sueño
+para el resto de su vida.
+
+218
+00:10:57,028 --> 00:11:00,819
+Y así yo siempre tendría la cocina limpia,
+una buena vida sexual,
+
+219
+00:11:00,820 --> 00:11:02,777
+y la vida sería maravillosa.
+
+220
+00:11:04,320 --> 00:11:06,237
+Pero ahora lo arruiné.
+
+221
+00:11:07,195 --> 00:11:08,362
+¿Ahora qué?
+
+222
+00:11:10,403 --> 00:11:13,070
+<i>Quizá no me vea si no me muevo.</i>
+
+223
+00:11:16,695 --> 00:11:21,028
+Mua.
+
+224
+00:11:25,362 --> 00:11:26,652
+Te amo.
+
+225
+00:11:26,653 --> 00:11:27,777
+Qué rico.
+
+226
+00:11:27,778 --> 00:11:29,194
+Te amo.
+
+227
+00:11:29,195 --> 00:11:31,027
+Te amo.
+
+228
+00:11:31,028 --> 00:11:33,402
+- Te amo.
+- Te amo.
+
+229
+00:11:33,403 --> 00:11:37,112
+- Te amo.
+- Ay.
+
+230
+00:11:39,487 --> 00:11:40,861
+Mamá.
+
+231
+00:11:40,862 --> 00:11:42,653
+Juguemos al caballito.
+
+232
+00:11:43,320 --> 00:11:45,195
+Bien.
+
+233
+00:11:46,695 --> 00:11:50,652
+<i>♪ Alrededor de la morera ♪</i>
+
+234
+00:11:50,653 --> 00:11:53,527
+<i>♪ Donde algo perseguía a la comadreja ♪</i>
+
+235
+00:11:53,528 --> 00:11:56,362
+<i>♪ El mono pensó que sería divertido ♪</i>
+
+236
+00:11:57,070 --> 00:12:00,277
+<i>♪ Pum hace la comadreja ♪</i>
+
+237
+00:12:00,278 --> 00:12:01,737
+¿Está bien?
+
+238
+00:12:02,570 --> 00:12:04,236
+Mamá peluda.
+
+239
+00:12:04,237 --> 00:12:06,444
+¿Qué?
+
+240
+00:12:06,445 --> 00:12:08,027
+No estoy peluda.
+
+241
+00:12:08,028 --> 00:12:09,736
+Mamá peluda.
+
+242
+00:12:09,737 --> 00:12:10,986
+¿Dónde estoy peluda?
+
+243
+00:12:10,987 --> 00:12:13,153
+- Aquí.
+- ¡Ay!
+
+244
+00:12:28,403 --> 00:12:31,653
+Ah, qué bien.
+
+245
+00:12:35,945 --> 00:12:38,362
+¿Qué nuevo infierno te espera hoy?
+
+246
+00:12:40,570 --> 00:12:42,612
+Tengo algunas canas.
+
+247
+00:12:43,278 --> 00:12:45,278
+Muchas canas y algunas...
+
+248
+00:12:46,612 --> 00:12:48,028
+arrugas nuevas.
+
+249
+00:12:56,695 --> 00:12:57,945
+Oh...
+
+250
+00:13:11,820 --> 00:13:13,278
+Ah.
+
+251
+00:13:16,153 --> 00:13:17,653
+Bien.
+
+252
+00:13:21,320 --> 00:13:22,862
+En esa estamos.
+
+253
+00:13:24,362 --> 00:13:25,362
+Bien.
+
+254
+00:13:26,445 --> 00:13:27,778
+Iré por una pinza.
+
+255
+00:13:34,695 --> 00:13:36,527
+Papá.
+
+256
+00:13:36,528 --> 00:13:37,862
+Hola, amiguito.
+
+257
+00:13:39,945 --> 00:13:42,569
+¿Qué pasó, corazón?
+
+258
+00:13:42,570 --> 00:13:46,487
+A veces, juro que es como que
+no se dan cuenta de que tengo vida.
+
+259
+00:13:47,528 --> 00:13:49,569
+Preferiría estar aquí con ustedes
+
+260
+00:13:49,570 --> 00:13:52,569
+antes que estar en una habitación de hotel
+a las 11:00 de la noche
+
+261
+00:13:52,570 --> 00:13:54,361
+escribiendo informes un jueves.
+
+262
+00:13:54,362 --> 00:13:57,027
+- Qué irritante.
+-  Lo fue realmente.
+
+263
+00:13:57,028 --> 00:14:00,194
+Nosotros tuvimos una buena semana.
+Fuimos a Cuentos para bebés, ¿no?
+
+264
+00:14:00,195 --> 00:14:01,569
+-  Bebés.
+-  ¿Eh?
+
+265
+00:14:01,570 --> 00:14:04,027
+- Pensé que odiabas Cuentos para bebés.
+- Sí.
+
+266
+00:14:04,028 --> 00:14:06,820
+¿Sigues vivo, bola de pelos?
+
+267
+00:14:07,403 --> 00:14:10,111
+Hablando de bola de pelos...
+
+268
+00:14:10,112 --> 00:14:12,652
+- ¿Qué?
+- No sé. No.
+
+269
+00:14:12,653 --> 00:14:14,444
+- ¿Qué?
+- No debí mencionarlo.
+
+270
+00:14:14,445 --> 00:14:16,320
+Bueno, no. Dime. ¿Qué?
+
+271
+00:14:17,028 --> 00:14:18,028
+Bueno, yo...
+
+272
+00:14:18,903 --> 00:14:22,569
+No lo sé. La perimenopausia está
+produciéndome efectos secundarios raros.
+
+273
+00:14:22,570 --> 00:14:24,027
+- No estoy segura.
+- Mmm.
+
+274
+00:14:24,028 --> 00:14:26,195
+Me están saliendo pelos extraños.
+
+275
+00:14:27,028 --> 00:14:28,737
+¿En los pezones?
+
+276
+00:14:29,237 --> 00:14:30,652
+No.
+
+277
+00:14:30,653 --> 00:14:32,987
+No sé. Me siento rara.
+
+278
+00:14:33,653 --> 00:14:37,111
+Siento que tengo el olfato más acentuado,
+como cuando estaba embarazada.
+
+279
+00:14:37,112 --> 00:14:38,069
+Mmm.
+
+280
+00:14:38,070 --> 00:14:40,195
+El olor del trasero del gato
+me resulta desagradable.
+
+281
+00:14:40,945 --> 00:14:43,236
+A mí también me resulta desagradable.
+
+282
+00:14:43,237 --> 00:14:44,862
+Mírame los dientes. ¿Mmm?
+
+283
+00:14:45,487 --> 00:14:49,112
+- ¿Ves lo afilados que están?
+- Sí, sin duda. Qué raro.
+
+284
+00:14:50,195 --> 00:14:53,694
+Ay, cariño, esto es real.
+No es algo que pienses tú.
+
+285
+00:14:53,695 --> 00:14:57,027
+- Basta.
+- Siempre piensas que tienes algo malo.
+
+286
+00:14:57,028 --> 00:15:01,569
+Eso es lo malo de ser hipocondríaco,
+algún día tendré razón, y lo lamentarás.
+
+287
+00:15:09,487 --> 00:15:12,152
+No recuerdo cuándo fue
+la última vez que lavé esta camisa.
+
+288
+00:15:12,153 --> 00:15:13,652
+Vives el sueño.
+
+289
+00:15:13,653 --> 00:15:16,403
+Sí, soy el ama de casa
+que nunca quise ser.
+
+290
+00:15:17,987 --> 00:15:21,319
+Lo más difícil es que siempre estoy
+vigilando a alguien que quiere suicidarse.
+
+291
+00:15:21,320 --> 00:15:24,861
+Si volteo la cabeza un segundo,
+meterá un tenedor
+
+292
+00:15:24,862 --> 00:15:27,945
+en un enchufe
+o se tirará por un acantilado.
+
+293
+00:15:29,903 --> 00:15:33,236
+Es mejor que dejarlo
+en la espantosa guardería.
+
+294
+00:15:33,237 --> 00:15:35,070
+Ah, eso fue desgarrador.
+
+295
+00:15:40,112 --> 00:15:42,944
+Si lo despiertas, te arranco la garganta.
+
+296
+00:15:42,945 --> 00:15:45,403
+Bien.
+
+297
+00:15:45,987 --> 00:15:49,402
+Mira, pensé que esto era lo que querías.
+
+298
+00:15:49,403 --> 00:15:52,277
+No quedarte hasta tarde en la galería,
+
+299
+00:15:52,278 --> 00:15:54,652
+llorando en el baño
+mientras te extraes leche.
+
+300
+00:15:54,653 --> 00:15:56,903
+Sí, eso quería y eso quiero. Solo...
+
+301
+00:15:58,237 --> 00:16:01,069
+Quizá podría tener
+un trabajo de media jornada.
+
+302
+00:16:01,070 --> 00:16:04,070
+¿Sabes? No dan las cuentas.
+
+303
+00:16:04,862 --> 00:16:08,403
+La probabilidad de que ganes más
+de lo que le pagaríamos a la niñera es...
+
+304
+00:16:09,278 --> 00:16:12,486
+Bueno, quizá cuando empiece la escuela.
+
+305
+00:16:12,487 --> 00:16:15,069
+Sí, debes esperar al jardín de infancia.
+
+306
+00:16:15,070 --> 00:16:16,153
+Sí.
+
+307
+00:16:17,945 --> 00:16:19,153
+Y luego pienso...
+
+308
+00:16:20,403 --> 00:16:22,237
+¿Qué derecho tengo a quejarme?
+
+309
+00:16:22,862 --> 00:16:26,528
+Es un regalo poder quedarme con mi bebé.
+Debería estar agradecida.
+
+310
+00:16:27,862 --> 00:16:32,528
+Mataría por estar en casa con él
+todos los días, por si sirve de algo.
+
+311
+00:16:35,737 --> 00:16:37,819
+Lo piensas,
+
+312
+00:16:37,820 --> 00:16:40,319
+pero te aseguro que no es así.
+
+313
+00:16:40,320 --> 00:16:43,486
+¡Dos, tres! ¡Yupi!
+
+314
+00:16:43,487 --> 00:16:45,986
+¡Uno, dos, tres! ¡Yupi!
+
+315
+00:16:45,987 --> 00:16:47,069
+Yupi.
+
+316
+00:16:47,070 --> 00:16:48,819
+- Uno, dos, tres.
+- Tres.
+
+317
+00:16:48,820 --> 00:16:50,028
+¡Yupi!
+
+318
+00:16:50,778 --> 00:16:52,736
+Vienen por...
+
+319
+00:16:52,737 --> 00:16:55,612
+Bien. ¿Qué sigue?
+
+320
+00:16:56,195 --> 00:16:59,277
+- Eh... Hora del baño.
+- Yo me encargo.
+
+321
+00:16:59,278 --> 00:17:02,861
+- Ah, gracias.
+-  ¿Quién quiere bañarse con papá?
+
+322
+00:17:02,862 --> 00:17:04,777
+- Yo.
+- ¡Bien!
+
+323
+00:17:04,778 --> 00:17:07,527
+- ¡Sí! Di: "Sí, ¡baño con papá!".
+- Gracias.
+
+324
+00:17:07,528 --> 00:17:10,652
+-  Baño con papá.
+- Así es.
+
+325
+00:17:10,653 --> 00:17:13,569
+-  Baño con papá.
+-  Baño con papá.
+
+326
+00:17:13,570 --> 00:17:15,278
+También me daré un baño.
+
+327
+00:17:28,653 --> 00:17:29,777
+¿Cariño?
+
+328
+00:17:29,778 --> 00:17:32,362
+¿Puedes hacerle una tostada? Tiene hambre.
+
+329
+00:17:38,445 --> 00:17:42,361
+Cariño, ¿puedes darle su tacita?
+
+330
+00:17:42,362 --> 00:17:43,862
+Tengo las manos ocupadas.
+
+331
+00:17:51,195 --> 00:17:54,903
+¿Puedes poner
+una toalla en la secadora? ¿Calentársela?
+
+332
+00:18:06,987 --> 00:18:07,987
+¿Qué?
+
+333
+00:18:08,737 --> 00:18:09,737
+Nada.
+
+334
+00:18:14,487 --> 00:18:17,445
+Es que cuando tú no estás,
+yo hago esto sola todos los días.
+
+335
+00:18:23,778 --> 00:18:26,528
+- ¿Qué pasó?
+- Yo... nada.
+
+336
+00:18:39,487 --> 00:18:41,195
+Mamá, papá.
+
+337
+00:18:42,987 --> 00:18:44,945
+Mamá, papá.
+
+338
+00:18:45,487 --> 00:18:48,403
+- Mamá y papá.
+-  ¿Mmm?
+
+339
+00:18:53,737 --> 00:18:54,945
+Oye.
+
+340
+00:18:58,612 --> 00:19:00,444
+- ¿No lo oyes?
+- ¿Qué?
+
+341
+00:19:00,445 --> 00:19:02,112
+¿Harás algo, carajo?
+
+342
+00:19:06,403 --> 00:19:10,236
+Oye, cariño. Duérmete.
+
+343
+00:19:10,237 --> 00:19:11,861
+- No.
+- ¿Está bien?
+
+344
+00:19:11,862 --> 00:19:13,653
+Duérmete.
+
+345
+00:19:19,445 --> 00:19:22,361
+¡Mamá!
+
+346
+00:19:22,362 --> 00:19:23,777
+Ma...
+
+347
+00:19:26,612 --> 00:19:27,987
+¿Ya hiciste café?
+
+348
+00:19:28,737 --> 00:19:31,278
+Aún no. ¿Puedes hacerlo?
+
+349
+00:19:35,320 --> 00:19:36,612
+Eh... Sí.
+
+350
+00:19:38,528 --> 00:19:39,862
+¿Son dos cucharadas?
+
+351
+00:19:40,778 --> 00:19:42,403
+Yo le pongo tres.
+
+352
+00:19:58,070 --> 00:19:59,070
+De acuerdo.
+
+353
+00:20:03,737 --> 00:20:07,487
+Anoche, te pusiste como una...
+
+354
+00:20:09,445 --> 00:20:10,777
+Eh...
+
+355
+00:20:10,778 --> 00:20:12,028
+¿Una fiera?
+
+356
+00:20:13,612 --> 00:20:14,778
+Bueno...
+
+357
+00:20:16,195 --> 00:20:18,236
+Tú lo dijiste, yo no.
+
+358
+00:20:18,237 --> 00:20:19,612
+Sí.
+
+359
+00:20:20,237 --> 00:20:21,487
+Canina.
+
+360
+00:20:22,362 --> 00:20:24,487
+Soy canina.
+
+361
+00:20:35,737 --> 00:20:38,611
+-  No es cierto.
+- Adiós, papá.
+
+362
+00:20:38,612 --> 00:20:41,612
+- ¿Papá volverá?
+- Sí, volverá.
+
+363
+00:20:45,028 --> 00:20:47,819
+Disfruta las cuatro noches que dormirás.
+
+364
+00:20:47,820 --> 00:20:49,320
+Ay, cariño.
+
+365
+00:20:51,403 --> 00:20:53,986
+- ¿Vas a estar bien?
+- Sí.
+
+366
+00:20:53,987 --> 00:20:58,278
+Debes dejar de preocuparte
+por los pelos raros o lo que sea.
+
+367
+00:20:58,862 --> 00:21:01,112
+Preocúpate por tu semana...
+
+368
+00:21:01,653 --> 00:21:02,987
+...la estructura.
+
+369
+00:21:03,528 --> 00:21:07,320
+Un artículo decía que la estructura
+era la clave de la salud mental.
+
+370
+00:21:07,862 --> 00:21:12,361
+Harás un plan, escribirás un horario
+y lo tratarás como si fuera tu trabajo.
+
+371
+00:21:12,362 --> 00:21:14,403
+La felicidad es una elección.
+
+372
+00:21:19,987 --> 00:21:22,695
+- La felicidad es una elección.
+- Lo intentaré.
+
+373
+00:21:23,278 --> 00:21:24,402
+- Bien.
+- Bien.
+
+374
+00:21:24,403 --> 00:21:27,736
+- Despídete de papá.
+- Adiós, papá.
+
+375
+00:21:27,737 --> 00:21:29,487
+¡Adiós!
+
+376
+00:21:30,945 --> 00:21:33,820
+Haremos una partecita y ahora...
+
+377
+00:21:34,612 --> 00:21:37,569
+hice esta parte y luego hice...
+
+378
+00:21:37,570 --> 00:21:38,777
+GENTE CON SENTIDOS ANIMALES
+
+379
+00:21:40,862 --> 00:21:42,736
+DIENTES PUNTIAGUDOS
+¿PERRO O VAMPIRO?
+
+380
+00:21:42,737 --> 00:21:45,445
+- ¡Mamá!
+- Ajá.
+
+381
+00:21:52,278 --> 00:21:55,361
+Ay, Dios mío.
+Ah, vaya. ¿De dónde salieron ustedes?
+
+382
+00:21:55,362 --> 00:21:56,569
+Hola.
+
+383
+00:21:56,570 --> 00:21:59,111
+¿Estos perros son tuyos? Ay, hola.
+
+384
+00:22:01,487 --> 00:22:02,570
+Mamá.
+
+385
+00:22:03,153 --> 00:22:06,112
+Sí, supongo que son hermosos. Sí.
+
+386
+00:22:06,653 --> 00:22:08,986
+- Hola.
+- ¿De quién son estos perros?
+
+387
+00:22:08,987 --> 00:22:11,986
+- No lo sé.
+- ¿De quién eres?
+
+388
+00:22:11,987 --> 00:22:13,777
+-  ¿Son tuyos?
+- No.
+
+389
+00:22:13,778 --> 00:22:16,152
+- ¿De alguien?
+- Hueles a fresas.
+
+390
+00:22:16,153 --> 00:22:18,611
+Hueles a fresas. Sí.
+
+391
+00:22:20,028 --> 00:22:22,444
+Iremos con ustedes. Vamos.
+
+392
+00:22:22,445 --> 00:22:24,112
+Perseguiremos a los perros.
+
+393
+00:22:24,903 --> 00:22:26,027
+¡Vamos por ellos!
+
+394
+00:22:26,028 --> 00:22:27,319
+¡Por ellos!
+
+395
+00:22:27,320 --> 00:22:29,403
+-  Perros grandes.
+-  ¡Vamos!
+
+396
+00:22:30,070 --> 00:22:32,236
+¡Espérennos!
+
+397
+00:22:32,237 --> 00:22:33,402
+¡Tú puedes!
+
+398
+00:22:33,403 --> 00:22:34,487
+¡Vamos!
+
+399
+00:22:36,653 --> 00:22:37,652
+Mira eso.
+
+400
+00:22:37,653 --> 00:22:40,152
+Están por allí. Los atraparemos.
+
+401
+00:22:40,153 --> 00:22:41,611
+- ¿Quieres que te lleve?
+- Sí.
+
+402
+00:22:41,612 --> 00:22:43,027
+Bien. Vamos.
+
+403
+00:22:44,445 --> 00:22:46,527
+¡Vamos por ellos! ¡Vamos!
+
+404
+00:22:56,820 --> 00:22:57,945
+Nos caemos.
+
+405
+00:23:01,028 --> 00:23:05,652
+<i>♪ En el dulce porvenir... ♪</i>
+
+406
+00:23:05,653 --> 00:23:08,487
+<i>Cuando me fui de casa,
+hubo un gran olvido.</i>
+
+407
+00:23:09,612 --> 00:23:12,612
+<i>Porque olvidar la niñez implicaba
+haberla sobrevivido.</i>
+
+408
+00:23:15,112 --> 00:23:19,694
+<i>♪ Cantaremos
+En esa costa hermosa... ♪</i>
+
+409
+00:23:19,695 --> 00:23:22,319
+<i>Pero ahora,
+los recuerdos se esfuerzan por volver.</i>
+
+410
+00:23:22,320 --> 00:23:29,194
+<i>♪ Las canciones melodiosas
+De los bendecidos... ♪</i>
+
+411
+00:23:29,195 --> 00:23:35,278
+<i>♪ Y nuestro espíritu
+No se angustiará más ♪</i>
+
+412
+00:23:36,278 --> 00:23:38,236
+<i>♪ Ni una señal por... ♪</i>
+
+413
+00:23:38,237 --> 00:23:39,694
+<i>Mi mamá me dijo</i>
+
+414
+00:23:39,695 --> 00:23:42,237
+<i>que casi llegó a ser
+una cantante famosa en Europa,</i>
+
+415
+00:23:43,570 --> 00:23:45,777
+<i>pero se quedó en casa para tenernos.</i>
+
+416
+00:23:45,778 --> 00:23:50,277
+<i>♪ Dulce porvenir ♪</i>
+
+417
+00:23:50,278 --> 00:23:56,861
+<i>♪ Nos encontraremos
+En esa costa hermosa... ♪</i>
+
+418
+00:23:56,862 --> 00:23:58,069
+¿Qué más vimos?
+
+419
+00:23:58,070 --> 00:23:59,861
+<i>♪ En el dulce... ♪</i>
+
+420
+00:23:59,862 --> 00:24:02,152
+Ah, hay uno. Es verde.
+
+421
+00:24:02,153 --> 00:24:03,527
+¿Qué es verde?
+
+422
+00:24:03,528 --> 00:24:06,361
+Bien. Hoy tendremos día de arte, ¿sí?
+
+423
+00:24:06,362 --> 00:24:09,194
+- ¿Por qué?
+- Será muy divertido, ¿sí?
+
+424
+00:24:09,195 --> 00:24:11,069
+Pondremos las pinturas.
+
+425
+00:24:11,070 --> 00:24:12,736
+- Con cuidado.
+- Mucha.
+
+426
+00:24:12,737 --> 00:24:13,986
+Mucha, bien.
+
+427
+00:24:13,987 --> 00:24:16,194
+- Hay... ¿Qué color es esto?
+- Naranja.
+
+428
+00:24:16,195 --> 00:24:17,777
+- Naranja. Bien.
+- Y verde.
+
+429
+00:24:17,778 --> 00:24:21,403
+Y... amarillo.
+
+430
+00:24:21,945 --> 00:24:23,903
+¿Qué vas a pintar? ¿Mmm?
+
+431
+00:24:24,987 --> 00:24:26,737
+Ahora bien, ¿qué vas a hacer?
+
+432
+00:24:27,820 --> 00:24:28,820
+Un círculo.
+
+433
+00:24:29,362 --> 00:24:32,402
+Sí, mete los dedos, siente la pintura.
+
+434
+00:24:32,403 --> 00:24:33,902
+- Está justo...
+- Sí.
+
+435
+00:24:33,903 --> 00:24:34,986
+...aquí.
+
+436
+00:24:34,987 --> 00:24:36,362
+Genial.
+
+437
+00:24:40,403 --> 00:24:42,528
+Bien. Es hermoso.
+
+438
+00:24:45,445 --> 00:24:48,070
+Oh, sí.
+
+439
+00:24:49,778 --> 00:24:51,487
+Hermoso.
+
+440
+00:24:52,778 --> 00:24:54,777
+- ¿Qué vas a hacer?
+- Te pintaré.
+
+441
+00:24:57,695 --> 00:24:59,236
+- Genial.
+- Más pintura.
+
+442
+00:24:59,237 --> 00:25:00,736
+Me encanta.
+
+443
+00:25:00,737 --> 00:25:02,694
+¡Uy! Oh, ¿estás bien?
+
+444
+00:25:02,695 --> 00:25:04,944
+- Sí.
+- ¿Estás bien, cariño?
+
+445
+00:25:04,945 --> 00:25:07,486
+- Pondré más...
+- Ay, no.
+
+446
+00:25:07,487 --> 00:25:08,862
+En la pared no.
+
+447
+00:25:10,070 --> 00:25:12,778
+Eres libre. Hoy no hay reglas.
+
+448
+00:25:13,278 --> 00:25:14,737
+Ah, eso es muy creativo.
+
+449
+00:25:20,778 --> 00:25:22,820
+Oh, te tocaré el cachete.
+
+450
+00:25:23,403 --> 00:25:26,153
+Ay, gracias. Qué hermoso. Gracias.
+
+451
+00:25:26,737 --> 00:25:27,862
+Todo.
+
+452
+00:25:28,695 --> 00:25:32,194
+Es genial. Hazlo en un papel.
+Ven a hacerlo en el papel. ¡Uy!
+
+453
+00:25:34,612 --> 00:25:37,403
+- Me la pondré en el trasero.
+- Bebé...
+
+454
+00:25:38,112 --> 00:25:40,027
+¿Puedes... no hacer eso?
+
+455
+00:25:43,820 --> 00:25:45,861
+¡No!
+
+456
+00:25:45,862 --> 00:25:48,112
+¡No!
+
+457
+00:26:05,195 --> 00:26:06,820
+¿Qué le pasa a ese pato?
+
+458
+00:26:07,695 --> 00:26:11,070
+¿Qué le pasa a ese pato?
+
+459
+00:26:12,153 --> 00:26:14,737
+¿Qué le pasa a ese pato?
+
+460
+00:26:15,403 --> 00:26:16,403
+¡Mierda!
+
+461
+00:26:28,278 --> 00:26:30,569
+<i>¿Por qué siguen regresando
+estos recuerdos</i>
+
+462
+00:26:30,570 --> 00:26:33,112
+<i>de mi madre antes de morir?
+¿Por qué ahora?</i>
+
+463
+00:26:42,237 --> 00:26:43,737
+¡Ah, mierda!
+
+464
+00:27:08,362 --> 00:27:09,445
+Ay.
+
+465
+00:28:20,653 --> 00:28:22,112
+Estoy histérica.
+
+466
+00:28:22,612 --> 00:28:24,945
+Estoy hormonal e histérica.
+
+467
+00:28:26,028 --> 00:28:27,987
+Heno...
+
+468
+00:28:29,320 --> 00:28:31,070
+ahumado, miel.
+
+469
+00:28:32,070 --> 00:28:33,694
+Almizcle fúngico. Maravilloso.
+
+470
+00:28:33,695 --> 00:28:38,278
+¿Siempre pude oler así o solo era
+que no prestaba atención? ¿O es...?
+
+471
+00:28:40,362 --> 00:28:42,652
+Las verduras son muy civilizadas.
+
+472
+00:28:42,653 --> 00:28:43,736
+Sí.
+
+473
+00:28:43,737 --> 00:28:45,819
+Los perros no comprarían verduras.
+
+474
+00:28:45,820 --> 00:28:46,903
+Mira.
+
+475
+00:28:47,612 --> 00:28:48,820
+- Ah.
+- Ah.
+
+476
+00:29:10,612 --> 00:29:14,820
+GALERÍA - OBRAS DESCONOCIDAS
+DE FEBRERO A ABRIL
+
+477
+00:29:25,820 --> 00:29:28,611
+ARTISTA DE INSTALACIÓN MUESTRA
+
+478
+00:29:28,612 --> 00:29:31,820
+UN PAISAJE AUDAZ Y VISIONARIO EN L'ARSENAL
+
+479
+00:31:12,153 --> 00:31:13,237
+¿Eh?
+
+480
+00:31:19,778 --> 00:31:21,819
+Son ustedes.
+
+481
+00:31:21,820 --> 00:31:22,903
+Hola.
+
+482
+00:31:29,237 --> 00:31:30,236
+No.
+
+483
+00:31:30,237 --> 00:31:32,819
+¡Ay!
+
+484
+00:31:32,820 --> 00:31:35,195
+Alto. ¡No!
+
+485
+00:31:46,903 --> 00:31:48,987
+Anoche, mamá tuvo un sueño raro.
+
+486
+00:31:50,778 --> 00:31:52,402
+¿Quieres comer en el porche?
+
+487
+00:31:52,403 --> 00:31:53,487
+Sí.
+
+488
+00:31:57,570 --> 00:31:59,737
+No dejes salir al gato.
+
+489
+00:32:07,528 --> 00:32:09,944
+Ay, cariño. Puaj. ¿De dónde sacaste eso?
+
+490
+00:32:09,945 --> 00:32:12,486
+No, déjalo. Déjalo. Puaj.
+
+491
+00:32:14,903 --> 00:32:16,987
+Puaj.
+
+492
+00:32:18,445 --> 00:32:20,612
+Conejito.
+
+493
+00:32:25,862 --> 00:32:27,111
+- Vamos.
+- ¿Por qué?
+
+494
+00:32:27,112 --> 00:32:28,319
+- Entremos.
+- ¿Por qué?
+
+495
+00:32:28,320 --> 00:32:29,611
+Vamos a lavarte las manos.
+
+496
+00:32:29,612 --> 00:32:32,027
+- ¿Por qué?
+- Bien. Es un asco, ¿sí?
+
+497
+00:32:32,028 --> 00:32:33,402
+- No queremos...
+- Es un asco.
+
+498
+00:32:33,403 --> 00:32:35,777
+No, no queremos tocarlos, ¿sí?
+
+499
+00:32:42,695 --> 00:32:46,236
+Podrías darme más información
+de lo que estás buscando.
+
+500
+00:32:46,237 --> 00:32:49,986
+Cualquier cosa en el ámbito de las mujeres
+que se convierten en animales,
+
+501
+00:32:49,987 --> 00:32:52,445
+transformación, metamorfosis.
+
+502
+00:32:53,945 --> 00:32:57,402
+Estoy haciendo un proyecto.
+Busco una perspectiva científica.
+
+503
+00:32:57,403 --> 00:32:59,445
+O... metafísica.
+
+504
+00:33:02,737 --> 00:33:07,569
+Bueno, hay un libro etiquetado
+como "etnología mítica",
+
+505
+00:33:07,570 --> 00:33:10,611
+pero es... en realidad,
+es bastante científico.
+
+506
+00:33:10,612 --> 00:33:12,487
+<i>Guía práctica para mujeres mágicas</i>.
+
+507
+00:33:12,987 --> 00:33:13,986
+¿Has oído hablar de este?
+
+508
+00:33:13,987 --> 00:33:16,528
+<i>GUÍA PRÁCTICA PARA MUJERES MÁGICAS</i>
+
+509
+00:33:20,028 --> 00:33:22,194
+- Gracias, Norma.
+- Mm-jmm.
+
+510
+00:33:22,195 --> 00:33:23,612
+- Nos vamos.
+- Sí.
+
+511
+00:33:25,070 --> 00:33:28,652
+<i>"Mi presentación de este tema
+surgió de forma fortuita.</i>
+
+512
+00:33:28,653 --> 00:33:30,402
+<i>Me interesaban las formas</i>
+
+513
+00:33:30,403 --> 00:33:33,653
+<i>en que la femineidad se manifiesta
+en un nivel mítico.</i>
+
+514
+00:33:34,737 --> 00:33:38,152
+<i>Las mujeres ave de Perú vivían
+en ramas altas y frondosas en el bosque,</i>
+
+515
+00:33:38,153 --> 00:33:42,361
+<i>donde construían nidos elaborados
+e impresionantes con ramas y juncos".</i>
+
+516
+00:33:42,362 --> 00:33:43,527
+LAS MUJERES AVE DE PERÚ
+
+517
+00:33:43,528 --> 00:33:46,986
+<i>"A las mujeres ave les salían
+plumas y picos a los 60,</i>
+
+518
+00:33:46,987 --> 00:33:49,778
+<i>pero solo después de tener
+hijos que habían crecido.</i>
+
+519
+00:33:56,653 --> 00:34:00,819
+<i>Pasaban la última parte de su vida
+revoloteando de árbol en árbol,</i>
+
+520
+00:34:00,820 --> 00:34:04,278
+<i>produciendo las llamadas más amorosas
+y aprendiendo a volar".</i>
+
+521
+00:34:13,570 --> 00:34:14,695
+Mamá, popó.
+
+522
+00:34:15,945 --> 00:34:17,028
+Popó.
+
+523
+00:34:17,528 --> 00:34:18,778
+Dios...
+
+524
+00:34:23,695 --> 00:34:27,112
+- Macarrones con queso.
+- Macarrones con queso, genial.
+
+525
+00:34:28,278 --> 00:34:29,653
+Uno más.
+
+526
+00:34:30,737 --> 00:34:33,237
+- Haz macarrones con...
+- Pan de carne.
+
+527
+00:34:33,945 --> 00:34:36,111
+- ¿Puedes compartir...?
+- ¿Qué dijiste?
+
+528
+00:34:36,112 --> 00:34:40,903
+- ¿Puedes compartirme macarrones?
+- Mm-jmm. Sí, compartiremos. Así es.
+
+529
+00:34:43,487 --> 00:34:44,862
+Uy.
+
+530
+00:34:47,278 --> 00:34:49,362
+Creo que estoy anémica.
+
+531
+00:34:49,987 --> 00:34:52,028
+Aquí tienes.
+
+532
+00:34:52,570 --> 00:34:53,695
+Comamos.
+
+533
+00:34:55,237 --> 00:34:57,027
+- Toma.
+- Necesito un tenedor.
+
+534
+00:34:57,028 --> 00:34:58,112
+Toma.
+
+535
+00:35:02,528 --> 00:35:04,027
+Oh-oh.
+
+536
+00:35:08,112 --> 00:35:09,778
+Ah.
+
+537
+00:35:13,195 --> 00:35:14,195
+Mmm.
+
+538
+00:35:15,195 --> 00:35:17,778
+Mmmm-jmmm...
+
+539
+00:35:25,695 --> 00:35:27,236
+Es muy bueno, ¿no?
+
+540
+00:35:49,612 --> 00:35:51,236
+Somos perros, ¿no?
+
+541
+00:36:02,112 --> 00:36:03,403
+Guau.
+
+542
+00:36:04,362 --> 00:36:06,945
+Qué divertido es tener un niño, ¿no?
+
+543
+00:36:07,528 --> 00:36:09,694
+Mi hijo y yo también jugábamos
+a ser perros.
+
+544
+00:36:09,695 --> 00:36:13,527
+Era muy divertido, a él le encantaba.
+
+545
+00:36:13,528 --> 00:36:15,945
+Ay, no sabía que tenías hijos.
+
+546
+00:36:39,862 --> 00:36:41,694
+Ah, no te vayas, Norma.
+
+547
+00:36:41,695 --> 00:36:44,736
+Cuéntame de tu hijo.
+¿Trabajabas cuando era pequeño?
+
+548
+00:36:44,737 --> 00:36:49,194
+¿Tomaste las decisiones correctas?
+¿Hay algo que hubieras hecho diferente?
+
+549
+00:36:49,195 --> 00:36:51,194
+Cuéntame los secretos.
+
+550
+00:36:59,278 --> 00:37:00,362
+Papá.
+
+551
+00:37:43,195 --> 00:37:44,570
+No tenemos leche.
+
+552
+00:37:45,237 --> 00:37:46,277
+¿No?
+
+553
+00:37:46,278 --> 00:37:49,278
+No. Tenemos nueve kilos de carne cruda,
+pero no hay leche.
+
+554
+00:37:54,487 --> 00:37:55,694
+Vamos, amiguito.
+
+555
+00:37:58,153 --> 00:37:59,778
+¿Puedes cerrar la puerta?
+
+556
+00:38:10,237 --> 00:38:12,111
+No entiendo
+cómo nos quedamos sin leche.
+
+557
+00:38:12,112 --> 00:38:15,112
+- Porque se la bebió.
+- Sí, pero ¿lo sabías?
+
+558
+00:38:15,778 --> 00:38:16,902
+¿Si lo sabía?
+
+559
+00:38:16,903 --> 00:38:19,152
+¿Sabías que no teníamos leche?
+
+560
+00:38:19,153 --> 00:38:21,527
+No lo sé.
+
+561
+00:38:21,528 --> 00:38:23,320
+¿Qué quieres decir?
+
+562
+00:38:25,028 --> 00:38:27,777
+Es la primera vez
+que me ducho en una semana.
+
+563
+00:38:27,778 --> 00:38:31,402
+Fui al supermercado tres veces,
+pero no me bañé en cuatro días.
+
+564
+00:38:31,403 --> 00:38:34,569
+No sabía que no teníamos leche,
+si no, habría comprado.
+
+565
+00:38:34,570 --> 00:38:37,777
+Pero puedes ir al supermercado
+con nuestro hijo a comprar leche.
+
+566
+00:38:37,778 --> 00:38:41,402
+Y tráeme tampones ya que vas
+porque estoy por comenzar a sangrar,
+
+567
+00:38:41,403 --> 00:38:44,027
+- y esta vez va a ser extraordinario.
+- Bien.
+
+568
+00:38:44,028 --> 00:38:46,028
+- Suficiente. Dios.
+-  Ay.
+
+569
+00:38:52,570 --> 00:38:53,777
+Ah, perfecto.
+
+570
+00:38:53,778 --> 00:38:57,069
+-  No.
+- "Obra en construcción bien arropada".
+
+571
+00:38:57,070 --> 00:38:58,777
+No.
+
+572
+00:38:58,778 --> 00:39:01,362
+"Terminó el día, apaga la luz.
+
+573
+00:39:02,278 --> 00:39:04,527
+Excelente trabajo el de hoy".
+
+574
+00:39:04,528 --> 00:39:05,902
+No.
+
+575
+00:39:07,237 --> 00:39:09,861
+¿No quieres ir a la cama? Duérmete.
+
+576
+00:39:09,862 --> 00:39:11,152
+- No.
+- Por favor.
+
+577
+00:39:11,153 --> 00:39:14,153
+No voy a dormir.
+
+578
+00:39:15,445 --> 00:39:16,528
+No.
+
+579
+00:39:18,112 --> 00:39:19,612
+Nunca voy a dormir.
+
+580
+00:39:27,820 --> 00:39:30,403
+Ah. Propulsores nitro.
+
+581
+00:39:30,903 --> 00:39:32,737
+Nos vemos luego, perdedores.
+
+582
+00:39:38,320 --> 00:39:39,403
+¿Se durmió?
+
+583
+00:39:41,612 --> 00:39:42,612
+Es tu turno.
+
+584
+00:39:43,195 --> 00:39:46,028
+No quiere conmigo.
+
+585
+00:39:47,195 --> 00:39:49,445
+No me importa si no quiere contigo.
+
+586
+00:39:50,445 --> 00:39:54,361
+Oye, lo he hecho hacer noni noni
+todas las noches
+
+587
+00:39:54,362 --> 00:39:57,527
+de todos los días durante 200 años,
+
+588
+00:39:57,528 --> 00:39:59,153
+y está matándome, carajo.
+
+589
+00:39:59,653 --> 00:40:02,402
+Tienes que hacerlo hacer noni noni.
+Es tu turno.
+
+590
+00:40:02,403 --> 00:40:03,487
+Bien.
+
+591
+00:40:04,987 --> 00:40:08,195
+Pero para que sepas,
+no me gusta el término "noni noni".
+
+592
+00:40:11,195 --> 00:40:12,487
+Bien.
+
+593
+00:40:24,612 --> 00:40:27,070
+No.
+
+594
+00:40:27,570 --> 00:40:30,277
+No.
+
+595
+00:40:30,278 --> 00:40:31,862
+Solo... Lo siento.
+
+596
+00:40:32,487 --> 00:40:33,944
+Lo siento. Solo...
+
+597
+00:40:33,945 --> 00:40:39,028
+No quiero que algo más
+me necesite o me toque.
+
+598
+00:40:42,278 --> 00:40:44,528
+-  <i>Aquí.</i>
+-  <i>¿Qué es?</i>
+
+599
+00:40:45,028 --> 00:40:47,528
+-  <i>Echa un vistazo.</i>
+-  <i>Deberíamos salir.</i>
+
+600
+00:40:48,570 --> 00:40:51,028
+-  <i>Dividámonos.</i>
+-  <i>No te vayas.</i>
+
+601
+00:40:52,403 --> 00:40:53,653
+¿Quieres...
+
+602
+00:40:55,987 --> 00:40:58,487
+ya sabes qué?
+
+603
+00:40:59,070 --> 00:41:00,153
+Dios mío, no.
+
+604
+00:41:07,570 --> 00:41:09,694
+Lo siento. No quise decirlo así...
+
+605
+00:41:09,695 --> 00:41:11,486
+Eso fue... un poco duro.
+
+606
+00:41:11,487 --> 00:41:15,152
+Bueno, me duele mucho. No tienes idea.
+
+607
+00:41:15,153 --> 00:41:18,195
+- Bien. Bueno, no lo sabía.
+- Bueno...
+
+608
+00:41:19,778 --> 00:41:23,570
+Y también, ahora tengo ocho pezones
+y temo que sientas rechazo.
+
+609
+00:41:33,695 --> 00:41:35,402
+<i>¡No!</i>
+
+610
+00:41:35,403 --> 00:41:37,986
+<i>"En la mitología hindú,
+Sarama es una perra</i>
+
+611
+00:41:37,987 --> 00:41:40,486
+<i>que sirve al dios guerrero Indra.</i>
+
+612
+00:41:40,487 --> 00:41:44,111
+<i>Es la madre
+de todas las criaturas con garras.</i>
+
+613
+00:41:44,112 --> 00:41:48,111
+<i>En la mitología griega, la quimera
+personificaba las cosas domésticas</i>
+
+614
+00:41:48,112 --> 00:41:52,111
+<i>y maternales, una cabra que lacta
+a jóvenes y cuida el frente interno</i>
+
+615
+00:41:52,112 --> 00:41:55,736
+<i>y simultáneamente posee
+las cualidades de una bestia".</i>
+
+616
+00:42:01,862 --> 00:42:02,862
+¿Mamá?
+
+617
+00:42:30,820 --> 00:42:32,361
+<i>Si mi madre siguiera viva,</i>
+
+618
+00:42:32,362 --> 00:42:34,653
+<i>tendría algunas preguntas serias
+para hacerle.</i>
+
+619
+00:42:39,487 --> 00:42:41,570
+<i>¿Cómo lidió con la ira...</i>
+
+620
+00:42:43,028 --> 00:42:45,570
+<i>el resentimiento por todo lo que no hizo?</i>
+
+621
+00:42:47,570 --> 00:42:49,819
+<i>¿Cuántas mujeres retrasaron su grandeza</i>
+
+622
+00:42:49,820 --> 00:42:52,362
+<i>mientras los hombres que las rodeaban
+no sabían qué hacer con la suya?</i>
+
+623
+00:42:55,153 --> 00:42:57,987
+<i>Le preguntaría si alguna vez
+se arrepintió de ser madre.</i>
+
+624
+00:43:01,153 --> 00:43:03,111
+¿Qué quieres ver, los mamíferos?
+
+625
+00:43:03,112 --> 00:43:05,361
+Sí.
+
+626
+00:43:05,362 --> 00:43:06,861
+¿Sí? ¿Quieres verlos?
+
+627
+00:43:06,862 --> 00:43:09,111
+No... quiero ver los mamíferos.
+
+628
+00:43:09,112 --> 00:43:11,361
+No puedo creerlo.
+
+629
+00:43:11,362 --> 00:43:13,902
+- Aquí estás.
+- Hola. Jen. Guau.
+
+630
+00:43:13,903 --> 00:43:18,152
+Es raro verte en libertad.
+Es decir, fuera de contexto.
+
+631
+00:43:18,153 --> 00:43:20,319
+- Hola. Soy Jen.
+- Hola, Jen.
+
+632
+00:43:20,320 --> 00:43:22,778
+- Encantada.
+- Encantado.
+
+633
+00:43:23,320 --> 00:43:26,402
+¿Te vemos en la clase de yoga con bebés
+o la caminata con niños?
+
+634
+00:43:26,403 --> 00:43:28,902
+- No, en otro momento.
+- Puaj.
+
+635
+00:43:28,903 --> 00:43:30,861
+- Bien. La próxima.
+- Bien.
+
+636
+00:43:30,862 --> 00:43:32,194
+Bien. Vamos, niños.
+
+637
+00:43:32,195 --> 00:43:35,236
+Vamos a ver
+más huesos de dinosaurios, ¿sí?
+
+638
+00:43:39,028 --> 00:43:40,820
+¿Quién rayos era?
+
+639
+00:43:41,903 --> 00:43:43,987
+Es una mamá de Cuentos para bebés.
+
+640
+00:43:45,028 --> 00:43:45,945
+Ah.
+
+641
+00:43:58,237 --> 00:44:00,445
+Estoy dándome cuenta
+de una cosita.
+
+642
+00:44:03,737 --> 00:44:05,112
+¿De qué?
+
+643
+00:44:12,820 --> 00:44:14,862
+Creo que ya no soy artista.
+
+644
+00:44:16,945 --> 00:44:18,195
+Ay, cariño.
+
+645
+00:44:19,945 --> 00:44:22,152
+No sé por qué me pongo molesta.
+No estoy molesta.
+
+646
+00:44:22,153 --> 00:44:25,361
+No, tú no...
+pareces estar para nada molesta.
+
+647
+00:44:29,403 --> 00:44:30,820
+Porque solo tengo...
+
+648
+00:44:31,737 --> 00:44:34,444
+una lista actualizada
+de las cosas que no hago,
+
+649
+00:44:34,445 --> 00:44:36,694
+y las formas en que estoy
+retrasándome como artista.
+
+650
+00:44:36,695 --> 00:44:39,445
+Si pudiera concentrarme
+en lo que estoy haciendo,
+
+651
+00:44:39,987 --> 00:44:42,153
+sería mucho más feliz.
+
+652
+00:44:43,653 --> 00:44:46,027
+Podría... verlo, sí.
+
+653
+00:44:46,028 --> 00:44:49,486
+Y debería concentrarme
+en ser la mejor madre que pueda
+
+654
+00:44:49,487 --> 00:44:53,403
+y disfrutar de estos momentos con él
+porque no durará para siempre.
+
+655
+00:44:55,237 --> 00:44:57,112
+Está creciendo muy rápido.
+
+656
+00:44:58,903 --> 00:45:00,070
+Vaya.
+
+657
+00:45:02,695 --> 00:45:03,695
+Y además...
+
+658
+00:45:04,737 --> 00:45:07,819
+ser artista es lo más tonto
+
+659
+00:45:07,820 --> 00:45:10,111
+y egocéntrico que puedes ser.
+
+660
+00:45:10,112 --> 00:45:12,987
+Es un trabajo vergonzoso de mencionar.
+
+661
+00:45:16,487 --> 00:45:19,236
+Es un alivio dejarlo salir todo.
+
+662
+00:45:19,237 --> 00:45:20,653
+- Bien.
+- Sí.
+
+663
+00:45:21,403 --> 00:45:24,612
+Me concentro realmente
+en estar con él en este momento.
+
+664
+00:45:30,570 --> 00:45:31,570
+Bien.
+
+665
+00:45:33,445 --> 00:45:36,945
+Es decir...
+...si eso es lo que quieres.
+
+666
+00:45:40,028 --> 00:45:41,070
+Sí.
+
+667
+00:45:43,112 --> 00:45:44,362
+Bien.
+
+668
+00:45:47,820 --> 00:45:50,777
+<i>♪ Cantaremos en esa hermosa costa ♪</i>
+
+669
+00:45:50,778 --> 00:45:52,112
+<i>Mamá.</i>
+
+670
+00:47:04,695 --> 00:47:07,486
+<i>Soy cabello, sangre y hueso.</i>
+
+671
+00:47:08,445 --> 00:47:10,152
+<i>Soy instinto e ira.</i>
+
+672
+00:47:14,320 --> 00:47:16,362
+<i>No conozco nada más
+que el aire de la noche.</i>
+
+673
+00:47:20,362 --> 00:47:21,903
+<i>Tengo un pensamiento.</i>
+
+674
+00:47:22,528 --> 00:47:24,695
+<i>Soy un animal.</i>
+
+675
+00:48:03,570 --> 00:48:05,195
+<i>Le aplastaré el cráneo.</i>
+
+676
+00:48:08,278 --> 00:48:11,112
+<i>¡Sangre!</i>
+
+677
+00:48:12,820 --> 00:48:14,195
+<i>¡Ah, sangre!</i>
+
+678
+00:48:18,737 --> 00:48:22,527
+<i>En un momento, fui chica, luego, mujer,</i>
+
+679
+00:48:22,528 --> 00:48:25,028
+<i>novia, madre,</i>
+
+680
+00:48:25,820 --> 00:48:28,278
+<i>y ahora seré esto.</i>
+
+681
+00:48:33,820 --> 00:48:34,945
+¿Adónde fuiste?
+
+682
+00:48:37,445 --> 00:48:38,820
+A correr.
+
+683
+00:48:39,778 --> 00:48:41,278
+Necesitaba aclarar la mente.
+
+684
+00:48:48,362 --> 00:48:49,945
+¿Corriste descalza?
+
+685
+00:48:55,070 --> 00:48:56,487
+Estás muy sucia.
+
+686
+00:49:00,403 --> 00:49:01,695
+¿Puedo entrar?
+
+687
+00:49:03,403 --> 00:49:04,486
+Sí.
+
+688
+00:49:16,362 --> 00:49:17,819
+<i>Soy mujer.</i>
+
+689
+00:49:17,820 --> 00:49:19,945
+<i>Soy animal.</i>
+
+690
+00:49:20,487 --> 00:49:23,403
+<i>Soy nueva y también antigua.</i>
+
+691
+00:49:25,612 --> 00:49:29,070
+<i>He tenido vergüenza,
+pero ya no la tendré más.</i>
+
+692
+00:49:30,112 --> 00:49:32,277
+- Bien. Despídete.
+-  Adiós.
+
+693
+00:49:32,278 --> 00:49:33,861
+¿Puedes decirle adiós con la mano?
+
+694
+00:49:33,862 --> 00:49:36,027
+- Adiós, papá.
+- Adiós, papá.
+
+695
+00:49:36,028 --> 00:49:37,778
+Ahí se va.
+
+696
+00:49:38,278 --> 00:49:39,736
+Dile adiós con la mano.
+
+697
+00:49:39,737 --> 00:49:41,819
+-  Adiós.
+- Sí.
+
+698
+00:49:43,112 --> 00:49:45,069
+- ¿Vamos a divertirnos?
+- ¿Qué?
+
+699
+00:49:46,695 --> 00:49:50,194
+¿Lo hacemos? ¿Nos comportamos como perros?
+
+700
+00:49:54,320 --> 00:49:57,027
+<i>♪ Deja esa motosierra
+Y escúchame a mí ♪</i>
+
+701
+00:49:57,028 --> 00:49:59,112
+<i>♪ Es hora de ir a pelear ♪</i>
+
+702
+00:49:59,903 --> 00:50:02,444
+<i>♪ De dejar que los bebés
+Se vuelvan vaqueros ♪</i>
+
+703
+00:50:02,445 --> 00:50:04,694
+<i>♪ De enfrentar a los monstruos ♪</i>
+
+704
+00:50:04,695 --> 00:50:07,611
+<i>♪ Sienta cabeza, forma una familia
+Acompaña a tu hijo ♪</i>
+
+705
+00:50:07,612 --> 00:50:10,236
+<i>♪ Compra zapatos cómodos
+Y un Chevrolet ♪</i>
+
+706
+00:50:10,237 --> 00:50:11,902
+<i>♪ Y luego vete de fiesta... ♪</i>
+
+707
+00:50:11,903 --> 00:50:16,070
+Ay, no, eso... ¡Tú!
+
+708
+00:50:16,695 --> 00:50:18,028
+<i>♪ Vamos ♪</i>
+
+709
+00:50:20,778 --> 00:50:23,861
+Ardilla. Vamos por ella.
+
+710
+00:50:23,862 --> 00:50:25,736
+Vamos.
+
+711
+00:50:25,737 --> 00:50:27,694
+<i>Quizás este sea
+el secreto de la felicidad.</i>
+
+712
+00:50:29,028 --> 00:50:31,362
+<i>Somos simplemente animales.</i>
+
+713
+00:50:33,778 --> 00:50:37,194
+<i>¿Estás escondido en un barco,
+cachorro tonto?</i>
+
+714
+00:50:37,195 --> 00:50:39,152
+- ¿Me hago orejas?
+- Sí.
+
+715
+00:50:46,653 --> 00:50:49,319
+Es para ti.
+
+716
+00:50:49,320 --> 00:50:51,444
+Mira esto.
+
+717
+00:50:53,653 --> 00:50:57,236
+¿Los perros hacen noni noni
+en su propia cama?
+
+718
+00:50:57,237 --> 00:50:59,195
+Sí.
+
+719
+00:51:00,612 --> 00:51:03,570
+¿Los perros necesitan chupete?
+
+720
+00:51:04,612 --> 00:51:06,152
+No.
+
+721
+00:51:06,153 --> 00:51:07,778
+Eso es una tontería.
+
+722
+00:51:10,612 --> 00:51:12,111
+<i>♪ Atreverte a ser tonto ♪</i>
+
+723
+00:51:15,487 --> 00:51:17,902
+-  Guau.
+- Bien.
+
+724
+00:51:17,903 --> 00:51:19,487
+Buenas noches, perrito.
+
+725
+00:51:20,070 --> 00:51:22,444
+<i>♪ Morder la mano que te da de comer ♪</i>
+
+726
+00:51:22,445 --> 00:51:24,902
+<i>♪ Morder más de lo que puedes masticar ♪</i>
+
+727
+00:51:24,903 --> 00:51:26,652
+<i>♪ ¿Qué puedes hacer? ♪</i>
+
+728
+00:51:26,653 --> 00:51:28,111
+<i>♪ Atreverte a ser tonto ♪</i>
+
+729
+00:51:28,112 --> 00:51:30,611
+<i>♪ Déjate engañar un poco ♪</i>
+
+730
+00:51:30,612 --> 00:51:33,236
+<i>♪ Busca chocolates ♪</i>
+
+731
+00:51:33,237 --> 00:51:35,694
+<i>♪ Pon a trabajar tu encanto ♪</i>
+
+732
+00:51:35,695 --> 00:51:37,194
+<i>♪ Te mostraré cómo ♪</i>
+
+733
+00:51:37,195 --> 00:51:39,277
+<i>♪ Atreverte a ser tonto ♪</i>
+
+734
+00:51:39,278 --> 00:51:41,652
+- <i>♪ La otra mejilla ♪</i>
+- <i>♪ Mejilla ♪</i>
+
+735
+00:51:41,653 --> 00:51:44,277
+<i>♪ Puedes abandonar el barco ♪</i>
+
+736
+00:51:44,278 --> 00:51:48,027
+<i>♪ Puedes comer mucho</i> sushi
+<i>Nunca dejar propina ♪</i>
+
+737
+00:51:48,028 --> 00:51:49,737
+<i>♪ Atreverte a ser tonto ♪</i>
+
+738
+00:51:50,237 --> 00:51:52,028
+- <i>♪ Atreverte a ser tonto ♪</i>
+- <i>♪ Tonto ♪</i>
+
+739
+00:51:53,195 --> 00:51:55,569
+Ahí está. Vamos.
+
+740
+00:51:55,570 --> 00:51:56,778
+Ahí.
+
+741
+00:51:59,945 --> 00:52:01,152
+Hola, Norma.
+
+742
+00:52:01,153 --> 00:52:04,527
+- Mira, es Norma.
+-  Hay que mantener el silencio.
+
+743
+00:52:04,528 --> 00:52:07,027
+Quería agradecerte
+por recomendarme el libro.
+
+744
+00:52:07,028 --> 00:52:09,444
+Era exactamente lo que estaba buscando.
+
+745
+00:52:09,445 --> 00:52:12,737
+Solo hice mi trabajo.
+
+746
+00:52:15,320 --> 00:52:17,319
+Mira lo que trajo el viento.
+
+747
+00:52:17,320 --> 00:52:19,902
+- Hola, señoras.
+- Hola.
+
+748
+00:52:19,903 --> 00:52:21,569
+- Eh... Hoy es un perro.
+- Ah.
+
+749
+00:52:21,570 --> 00:52:23,152
+- Seguro.
+- Sí.
+
+750
+00:52:23,153 --> 00:52:25,986
+- Qué hermoso.
+-  "Ruedas del autobús".
+
+751
+00:52:25,987 --> 00:52:27,694
+- Te guardé un asiento.
+- Gracias.
+
+752
+00:52:27,695 --> 00:52:32,027
+<i>♪ Las ruedas del autobús
+Giran y giran ♪</i>
+
+753
+00:52:32,028 --> 00:52:35,486
+<i>♪ Giran, giran y giran ♪</i>
+
+754
+00:52:35,487 --> 00:52:39,694
+<i>♪ Las ruedas del autobús
+Giran y giran ♪</i>
+
+755
+00:52:39,695 --> 00:52:42,486
+<i>♪ Por toda la ciudad ♪</i>
+
+756
+00:52:42,487 --> 00:52:44,361
+Ya no eres más tú.
+
+757
+00:52:44,362 --> 00:52:47,861
+Deberías acompañarnos
+a la caminata del viernes, ¿sí?
+
+758
+00:52:47,862 --> 00:52:49,277
+- Sí.
+- Sí.
+
+759
+00:52:49,278 --> 00:52:51,027
+No, en realidad, no camino.
+
+760
+00:52:51,028 --> 00:52:54,444
+Ay. [ríe] No te preocupes.
+No hacemos nada importante.
+
+761
+00:52:54,445 --> 00:52:57,402
+Solo unos kilómetros temprano
+antes de que haga mucho calor.
+
+762
+00:52:57,403 --> 00:52:58,611
+Suena horrible.
+
+763
+00:53:01,278 --> 00:53:04,819
+Eres muy graciosa. Ah.
+
+764
+00:53:04,820 --> 00:53:09,027
+-  No puedo caminar mucho.
+- Sí, ¿cómo te sientes? ¿Puedo?
+
+765
+00:53:09,028 --> 00:53:10,487
+Por supuesto.
+
+766
+00:53:14,945 --> 00:53:17,112
+Hueles a fresas.
+
+767
+00:53:19,403 --> 00:53:20,820
+Es champú de fresas.
+
+768
+00:53:21,612 --> 00:53:22,653
+¿Qué dijiste?
+
+769
+00:53:23,570 --> 00:53:26,694
+Lo siento. Mi sentido del olfato
+es muy fuerte en este momento.
+
+770
+00:53:26,695 --> 00:53:29,944
+Cuéntame al respecto.
+Vomité por el olor de la basura.
+
+771
+00:53:29,945 --> 00:53:32,194
+Eso es porque estás embarazada.
+
+772
+00:53:32,195 --> 00:53:33,862
+Ahí comienza todo.
+
+773
+00:53:34,362 --> 00:53:36,944
+Hay un cambio
+en nuestra composición genética.
+
+774
+00:53:36,945 --> 00:53:40,694
+Nadie habla del cambio celular
+que se produce cuando somos madres.
+
+775
+00:53:40,695 --> 00:53:42,361
+Sí, así es.
+
+776
+00:53:42,362 --> 00:53:45,777
+Nadie te dice que tampoco
+volverás a saltar
+
+777
+00:53:45,778 --> 00:53:48,611
+en un trampolín, ¿no?
+
+778
+00:53:48,612 --> 00:53:52,527
+El concepto de la maternidad
+que nos venden es una tontería.
+
+779
+00:53:52,528 --> 00:53:55,361
+Se espera que resuelvas todo
+
+780
+00:53:55,362 --> 00:53:59,027
+tú sola sin información.
+
+781
+00:53:59,028 --> 00:54:01,652
+No recibirás beneficios por maternidad.
+
+782
+00:54:01,653 --> 00:54:04,152
+La cultura popular se burlará de ti.
+
+783
+00:54:04,153 --> 00:54:07,319
+Y básicamente hay
+una industria multimillonaria
+
+784
+00:54:07,320 --> 00:54:10,737
+que diseña productos para que sientas
+que eres una pésima madre.
+
+785
+00:54:14,778 --> 00:54:18,778
+Pero en serio, felicidades.
+
+786
+00:54:20,862 --> 00:54:23,277
+Es decir, tienes toda la razón.
+
+787
+00:54:23,278 --> 00:54:26,777
+A mi hermana que vive en Berlín le pagaron
+dos años de licencia por maternidad.
+
+788
+00:54:26,778 --> 00:54:27,903
+Guau.
+
+789
+00:54:29,403 --> 00:54:31,862
+No puedo creer volver a pasar por esto.
+
+790
+00:54:33,028 --> 00:54:34,070
+Nacimiento.
+
+791
+00:54:36,862 --> 00:54:39,195
+Es muy intenso, carajo.
+
+792
+00:54:40,195 --> 00:54:41,945
+¿Cómo crees que le irá a Daniel?
+
+793
+00:54:42,570 --> 00:54:44,402
+Cuenta la historia de mi primer parto
+
+794
+00:54:44,403 --> 00:54:47,819
+y que el médico se dio vuelta y dijo:
+"Es hora de sacar al bebé".
+
+795
+00:54:47,820 --> 00:54:50,652
+Yo tenía una vena
+que me saltaba en la frente.
+
+796
+00:54:50,653 --> 00:54:52,903
+Parecía un animal salvaje.
+
+797
+00:54:53,862 --> 00:54:54,987
+Sí, un animal salvaje.
+
+798
+00:54:57,403 --> 00:54:59,069
+Ay, Dios mío, sí.
+
+799
+00:54:59,070 --> 00:55:00,819
+Mi esposo dijo lo mismo,
+
+800
+00:55:00,820 --> 00:55:04,528
+que el sonido que sale de mí
+era el de un animal.
+
+801
+00:55:07,278 --> 00:55:08,694
+Casi se desmaya.
+
+802
+00:55:08,695 --> 00:55:11,653
+- No es bueno con la sangre, pero...
+- Sí, así es.
+
+803
+00:55:13,820 --> 00:55:17,862
+¿Alguna vez sienten como
+que el gran secreto es que somos dioses?
+
+804
+00:55:20,695 --> 00:55:21,737
+¿Qué?
+
+805
+00:55:23,820 --> 00:55:26,527
+Creamos vida, carajo.
+
+806
+00:55:26,528 --> 00:55:29,861
+Hacemos vida.
+
+807
+00:55:29,862 --> 00:55:31,487
+Somos muy poderosas.
+
+808
+00:55:33,320 --> 00:55:36,444
+Apuesto a que los hombres
+nos tienen miedo. Es decir, mírate.
+
+809
+00:55:36,445 --> 00:55:41,653
+Eres una diosa milagrosa
+que estás haciendo crecer huesos ahora.
+
+810
+00:55:46,112 --> 00:55:47,653
+Soy bastante poderosa.
+
+811
+00:55:57,195 --> 00:55:58,069
+Ah...
+
+812
+00:55:58,070 --> 00:55:59,445
+- Vaya.
+- Sí.
+
+813
+00:56:02,195 --> 00:56:04,819
+Supongo que no entiendo mucho.
+
+814
+00:56:04,820 --> 00:56:07,612
+Es solo un juego.
+Jugamos a ser perros, y a él le encanta.
+
+815
+00:56:08,362 --> 00:56:09,570
+Mmm.
+
+816
+00:56:12,862 --> 00:56:16,569
+- ¿Y come de boles para perros?
+- A veces.
+
+817
+00:56:16,570 --> 00:56:19,194
+A veces, comemos
+de algunos perfectamente nuevos,
+
+818
+00:56:19,195 --> 00:56:21,612
+boles no usados por un perro real.
+
+819
+00:56:23,237 --> 00:56:25,569
+¿Y usa collar?
+
+820
+00:56:25,570 --> 00:56:30,153
+Bueno, quería que lo domesticaran.
+Me opuse, pero...
+
+821
+00:56:32,153 --> 00:56:35,611
+-  Bien.
+- Y duerme en una cama para perros.
+
+822
+00:56:35,612 --> 00:56:38,069
+- ¿Qué?
+- No, pero no tengo que acostarme con él
+
+823
+00:56:38,070 --> 00:56:39,777
+durante horas hasta que se duerma.
+
+824
+00:56:39,778 --> 00:56:42,277
+Solo le hago un pequeño gruñido,
+
+825
+00:56:42,278 --> 00:56:46,402
+se mete en la cama solo
+y se duerme sin su chupete.
+
+826
+00:56:46,403 --> 00:56:47,612
+Es un milagro.
+
+827
+00:56:51,487 --> 00:56:55,236
+Mira, no quiero ser crítico,
+pero ¿no crees
+
+828
+00:56:55,237 --> 00:56:57,653
+que podría ser un poco confuso para él?
+
+829
+00:56:58,778 --> 00:57:00,152
+¿Para él o para ti?
+
+830
+00:57:00,153 --> 00:57:03,027
+Vamos. Debes admitir
+que esto es un poco raro.
+
+831
+00:57:03,028 --> 00:57:05,486
+No, no le veo ningún problema.
+
+832
+00:57:05,487 --> 00:57:07,861
+Está durmiendo,
+y yo estoy durmiendo por primera vez
+
+833
+00:57:07,862 --> 00:57:10,819
+en dos malditos años,
+y estoy haciendo ejercicio.
+
+834
+00:57:10,820 --> 00:57:13,777
+Ya no me duele la espalda
+cuando me despierto.
+
+835
+00:57:13,778 --> 00:57:17,237
+Es decir, intento divertirme un poco.
+
+836
+00:57:18,362 --> 00:57:19,736
+¿Desde cuándo eres convencional?
+
+837
+00:57:21,945 --> 00:57:23,319
+- Muérdeme el cuello.
+- ¿Eh?
+
+838
+00:57:23,320 --> 00:57:25,695
+- Muérdeme el cuello.
+- Bien.
+
+839
+00:57:36,028 --> 00:57:37,612
+¿Puedes hablar?
+
+840
+00:57:38,445 --> 00:57:40,902
+- ¡Guau!
+- Ah, buen trabajo.
+
+841
+00:57:40,903 --> 00:57:44,445
+- Hago guau.
+- Ahí tienes.
+
+842
+00:57:45,903 --> 00:57:48,319
+Es un pequeño truco de fiesta
+que estamos practicando.
+
+843
+00:57:48,320 --> 00:57:50,612
+Sí, eso de ser perro.
+
+844
+00:57:51,278 --> 00:57:54,694
+- ¿Sientes que quedas fuera, cariño?
+- No.
+
+845
+00:57:54,695 --> 00:57:55,987
+Aquí tienes.
+
+846
+00:57:57,195 --> 00:57:58,569
+- Ruégame.
+- Mm-mmm.
+
+847
+00:57:58,570 --> 00:57:59,695
+Ruégame.
+
+848
+00:58:04,445 --> 00:58:05,944
+Buen chico.
+
+849
+00:58:05,945 --> 00:58:08,944
+Ay, Dios mío, cállate.
+
+850
+00:58:08,945 --> 00:58:12,527
+- Te alimentamos, animal tonto.
+- Animal tonto.
+
+851
+00:58:12,528 --> 00:58:15,319
+Ah, gatito.
+
+852
+00:58:15,320 --> 00:58:19,111
+Te tiraré en el techo y dejaré
+que te mueras de hambre allí.
+
+853
+00:58:19,112 --> 00:58:22,402
+Y quizás un gavilán pollero
+lo agarre entre sus garras
+
+854
+00:58:22,403 --> 00:58:24,902
+mientras está allí arriba,
+luego lo lleve al cielo
+
+855
+00:58:24,903 --> 00:58:28,486
+y lo deje caer desde una altura muy alta
+
+856
+00:58:28,487 --> 00:58:33,777
+a una cantera profunda
+donde un agitado equipo de minería
+
+857
+00:58:33,778 --> 00:58:37,362
+con orugas le pisará repetidamente
+su cadáver roto.
+
+858
+00:58:43,487 --> 00:58:46,569
+- ¿Dónde está el túnel?
+- Ahí. Ese es el túnel.
+
+859
+00:58:46,570 --> 00:58:47,902
+Tocará la bocina.
+
+860
+00:58:47,903 --> 00:58:50,444
+- ¡Sí!
+- Hola.
+
+861
+00:58:50,445 --> 00:58:51,902
+¡Arre!
+
+862
+00:58:53,987 --> 00:58:55,278
+Tú puedes.
+
+863
+00:58:58,028 --> 00:59:01,861
+Oye, seguí tu consejo
+e hice un plan, para programar los días.
+
+864
+00:59:01,862 --> 00:59:03,777
+- Ah, genial.
+- Sí.
+
+865
+00:59:03,778 --> 00:59:05,486
+No, ven a ver.
+
+866
+00:59:05,487 --> 00:59:07,902
+El lunes tenemos juegos de gimnasia.
+
+867
+00:59:07,903 --> 00:59:10,486
+El martes,
+Cuentos para bebés, mi favorito.
+
+868
+00:59:10,487 --> 00:59:14,194
+Miércoles, yoga de mamá y bebé.
+Jueves es día libre. ¿Ves?
+
+869
+00:59:14,195 --> 00:59:16,694
+Y el viernes tenemos
+la caminata con niños.
+
+870
+00:59:16,695 --> 00:59:17,944
+¿Ves las fotos?
+
+871
+00:59:17,945 --> 00:59:19,486
+- Vaya.
+- Sí.
+
+872
+00:59:19,487 --> 00:59:21,444
+- Bien.
+-  Si voy a hacer esto,
+
+873
+00:59:21,445 --> 00:59:24,570
+debo comprometerme realmente, ¿no?
+
+874
+00:59:25,695 --> 00:59:26,986
+- Sí.
+- Sí.
+
+875
+00:59:28,862 --> 00:59:31,527
+Recuerdas que dije
+que me encontraría con mis amigas
+
+876
+00:59:31,528 --> 00:59:33,777
+del posgrado en la ciudad esta noche, ¿no?
+
+877
+00:59:33,778 --> 00:59:36,237
+Sí, yo seré el niñero.
+
+878
+00:59:36,862 --> 00:59:39,027
+No eres el niñero si es tu hijo.
+
+879
+00:59:39,028 --> 00:59:40,944
+Como sea. Me entiendes.
+
+880
+00:59:40,945 --> 00:59:44,736
+Yo me encargaré de que duerma,
+y tú tendrás una cena de adultos.
+
+881
+00:59:44,737 --> 00:59:48,319
+A las 9:00, cuatro horas
+más tarde de lo que ceno normalmente.
+
+882
+00:59:55,362 --> 00:59:59,361
+<i>♪ Las ruedas del autobús giran y giran ♪</i>
+
+883
+00:59:59,362 --> 01:00:02,361
+<i>♪ Giran, giran y giran ♪</i>
+
+884
+01:00:10,403 --> 01:00:12,944
+Tiene como un guiño irónico.
+
+885
+01:00:12,945 --> 01:00:18,486
+No entendí. Siento que tienes que venir
+de cierto entorno para sentir esa ironía.
+
+886
+01:00:18,487 --> 01:00:19,444
+Mm-jmm.
+
+887
+01:00:19,445 --> 01:00:24,069
+El trabajo de examinar redes sociales
+como el mío es difícil.
+
+888
+01:00:24,070 --> 01:00:26,652
+- Hemos perdido la objetividad.
+- Sí.
+
+889
+01:00:26,653 --> 01:00:30,445
+Estoy trabajando en un video
+sobre el día de una mujer,
+
+890
+01:00:31,070 --> 01:00:33,736
+son 24 horas codo a codo con una actriz
+
+891
+01:00:33,737 --> 01:00:37,777
+que actúa el mismo día en ese mismo lugar.
+
+892
+01:00:37,778 --> 01:00:39,611
+Masturbándose, haciendo caca.
+
+893
+01:00:39,612 --> 01:00:42,111
+Pero ¿cómo sabrás qué mujer es la mujer?
+
+894
+01:00:42,112 --> 01:00:43,611
+Exactamente.
+
+895
+01:00:43,612 --> 01:00:46,486
+Esa es la genialidad.
+Es lo que hay que observar.
+
+896
+01:00:46,487 --> 01:00:48,069
+¿A alguien no lo observan?
+
+897
+01:00:48,070 --> 01:00:50,320
+Vaya. Suena muy interesante.
+
+898
+01:00:54,612 --> 01:00:56,569
+¿Estás trabajando en algo?
+
+899
+01:00:56,570 --> 01:00:58,402
+- ¿Yo?
+- Mm-jmm.
+
+900
+01:00:58,403 --> 01:01:00,862
+Ah, eh... No.
+
+901
+01:01:01,695 --> 01:01:04,778
+No, no estoy trabajando en nada. No.
+
+902
+01:01:07,612 --> 01:01:11,319
+Tenemos una hermosa lubina.
+Se sirve con vino blanco.
+
+903
+01:01:11,320 --> 01:01:14,986
+También tenemos <i>cavatellis</i> caseros
+con rebozuelo y brotes de helecho.
+
+904
+01:01:18,445 --> 01:01:19,487
+¿Qué es tan gracioso?
+
+905
+01:01:20,320 --> 01:01:21,652
+Ah, sí.
+
+906
+01:01:21,653 --> 01:01:25,112
+Mi hijo y yo tenemos un chiste
+sobre los brotes de helecho.
+
+907
+01:01:26,362 --> 01:01:29,570
+Los llamamos brotes de fideítos.
+
+908
+01:01:34,820 --> 01:01:37,986
+Tendrían que estar allí
+porque tiene el ceceo de dos años.
+
+909
+01:01:37,987 --> 01:01:40,445
+No puede decir fideítos.
+
+910
+01:01:45,028 --> 01:01:47,902
+¿Puedo pedir los <i>cavatellis</i>,
+pero sin rebozuelo?
+
+911
+01:01:47,903 --> 01:01:49,028
+Sí.
+
+912
+01:01:53,237 --> 01:01:55,278
+Eh... Yo quiero...
+
+913
+01:01:56,112 --> 01:01:58,028
+- ensalada de col rizada.
+- ¿Qué?
+
+914
+01:01:59,028 --> 01:02:01,153
+- Ensalada de col rizada.
+- ¿Qué?
+
+915
+01:02:01,695 --> 01:02:03,611
+Eh... Ensalada de col rizada.
+
+916
+01:02:03,612 --> 01:02:05,820
+Y otro Manhattan.
+
+917
+01:02:06,820 --> 01:02:07,820
+Sí.
+
+918
+01:02:08,570 --> 01:02:09,736
+¿Y para ti?
+
+919
+01:02:09,737 --> 01:02:12,195
+Mmm. Quiero cordero.
+
+920
+01:02:15,195 --> 01:02:16,237
+¿Naya?
+
+921
+01:02:16,820 --> 01:02:18,527
+- ¿Naya?
+- ¿Mmm?
+
+922
+01:02:18,528 --> 01:02:20,027
+¿Cómo está Liliana?
+
+923
+01:02:20,028 --> 01:02:21,986
+- ¿Ya tiene seis?
+-  Sí.
+
+924
+01:02:21,987 --> 01:02:23,944
+Está en primer grado
+en la academia de música
+
+925
+01:02:23,945 --> 01:02:28,819
+y le encanta el violonchelo
+y también el violín.
+
+926
+01:02:28,820 --> 01:02:31,652
+Es maravilloso verla crecer, ¿sabes?
+
+927
+01:02:31,653 --> 01:02:33,194
+Vaya.
+
+928
+01:02:33,195 --> 01:02:37,402
+¿Te resulta difícil equilibrar
+
+929
+01:02:37,403 --> 01:02:40,695
+- la maternidad y el arte?
+- En realidad, no.
+
+930
+01:02:41,278 --> 01:02:45,569
+No podría hacerlo sin Christie.
+Le agradezco a Dios por mi niñera.
+
+931
+01:02:45,570 --> 01:02:47,027
+Pero...
+
+932
+01:02:47,028 --> 01:02:49,652
+Supongo que soy mejor madre
+por mi trabajo.
+
+933
+01:02:49,653 --> 01:02:50,736
+Sí.
+
+934
+01:02:50,737 --> 01:02:53,862
+Y no... estoy ahogada, ¿sabes?
+
+935
+01:02:54,487 --> 01:02:56,444
+Mm-jmm.
+
+936
+01:02:56,445 --> 01:02:57,528
+Freida...
+
+937
+01:02:58,237 --> 01:03:00,402
+la solicitud para la Beca del Fundador.
+
+938
+01:03:00,403 --> 01:03:02,111
+- ¿La presentaste?
+-  Casi no.
+
+939
+01:03:02,112 --> 01:03:04,111
+- La mandé a las 2:00 a. m.
+-  ¿Qué?
+
+940
+01:03:04,112 --> 01:03:06,403
+Como una maldita idiota. ¿Tú?
+
+941
+01:03:07,112 --> 01:03:09,944
+-  Lo hice hace varias semanas.
+-  Mmm.
+
+942
+01:03:09,945 --> 01:03:12,320
+Y ahora esperamos.
+
+943
+01:03:13,903 --> 01:03:17,236
+Bueno, yo ni siquiera
+entregué mi solicitud.
+
+944
+01:03:17,237 --> 01:03:18,612
+¿Qué voy a hacer?
+
+945
+01:03:21,237 --> 01:03:24,444
+Sí, seguro todos se preguntan
+dónde está mi solicitud.
+
+946
+01:03:24,445 --> 01:03:26,694
+-  Lo siento.
+-  Acabamos de llegar.
+
+947
+01:03:26,695 --> 01:03:28,861
+Estaba preguntando
+cuánto lleva que preparen la mesa.
+
+948
+01:03:28,862 --> 01:03:30,861
+¿Qué haces? ¿Sabes?
+
+949
+01:03:30,862 --> 01:03:33,194
+- La próxima, tú eliges.
+- La ensalada.
+
+950
+01:03:33,195 --> 01:03:34,527
+Haces esto todo el tiempo.
+
+951
+01:03:34,528 --> 01:03:36,486
+- Ella...
+- Es más una meditación
+
+952
+01:03:36,487 --> 01:03:39,569
+- desde la perspectiva.
+- Llamemos las cosas por su nombre.
+
+953
+01:03:39,570 --> 01:03:41,902
+El <i>show</i> fue el evento artístico
+más importante.
+
+954
+01:03:41,903 --> 01:03:44,652
+- No lo veo así.
+-  Siempre estás en desacuerdo.
+
+955
+01:03:44,653 --> 01:03:48,611
+- Está sobrevalorado.
+-  Eres muy exagerada. Es decir...
+
+956
+01:03:48,612 --> 01:03:50,986
+...la gente era una basura.
+¿Qué era el arte?
+
+957
+01:03:50,987 --> 01:03:52,570
+Me pareció genial.
+
+958
+01:03:53,653 --> 01:03:55,570
+Soy una vaca zen.
+
+959
+01:03:57,070 --> 01:03:58,695
+Soy una vaca zen...
+
+960
+01:03:59,862 --> 01:04:01,778
+en una pastura verde...
+
+961
+01:04:02,945 --> 01:04:04,028
+y relajante.
+
+962
+01:04:08,237 --> 01:04:10,403
+¿Podrías traerme...?
+
+963
+01:04:18,820 --> 01:04:19,820
+Ah...
+
+964
+01:04:20,737 --> 01:04:23,320
+Esta col rizada.
+
+965
+01:04:24,653 --> 01:04:25,778
+Está simplemente...
+
+966
+01:04:26,570 --> 01:04:28,612
+empujando más abajo...
+
+967
+01:04:29,945 --> 01:04:31,112
+todos,
+
+968
+01:04:31,778 --> 01:04:33,694
+la ira y la desilusión.
+
+969
+01:04:33,695 --> 01:04:35,569
+Pensé que lo había digerido,
+
+970
+01:04:35,570 --> 01:04:39,237
+pero sigue ahí,
+haciéndome un agujero con su fuego.
+
+971
+01:04:41,112 --> 01:04:43,862
+Y la mujer que yo era antes...
+
+972
+01:04:45,028 --> 01:04:49,278
+talentosa...
+valiente y joven con grandes ideas,
+
+973
+01:04:49,820 --> 01:04:51,320
+también está allí abajo...
+
+974
+01:04:52,778 --> 01:04:54,528
+en mis intestinos...
+
+975
+01:04:55,278 --> 01:04:56,820
+enterrada en col rizada.
+
+976
+01:04:58,028 --> 01:04:59,695
+Está esperando su momento.
+
+977
+01:05:01,528 --> 01:05:03,070
+O quizás esté muerta.
+
+978
+01:05:03,862 --> 01:05:05,820
+Se asfixió.
+
+979
+01:05:11,362 --> 01:05:12,820
+Y aquí estoy...
+
+980
+01:05:15,820 --> 01:05:17,320
+aquí en esta...
+
+981
+01:05:18,403 --> 01:05:21,903
+hermosa iluminación
+de este hermoso y maldito restaurante,
+
+982
+01:05:23,320 --> 01:05:24,653
+solo...
+
+983
+01:05:27,445 --> 01:05:29,612
+una mamá flácida de mediana edad con...
+
+984
+01:05:30,570 --> 01:05:33,903
+nada inteligente
+que aportar a la conversación...
+
+985
+01:05:38,278 --> 01:05:39,903
+insignificante.
+
+986
+01:05:46,653 --> 01:05:50,527
+¿Vieron la instalación
+de Jermaine en el Armature?
+
+987
+01:05:50,528 --> 01:05:53,277
+Muero por ir
+a la exhibición en el Art Lucerne.
+
+988
+01:05:53,278 --> 01:05:54,986
+Deberíamos ir juntos.
+
+989
+01:05:54,987 --> 01:05:57,902
+Ambos estuvieron increíbles.
+Pero debes...
+
+990
+01:05:57,903 --> 01:06:01,027
+Sí, debes confiar en mí y tener éxito.
+
+991
+01:06:03,028 --> 01:06:05,694
+Seguro que podrá conseguir una lente...
+
+992
+01:06:05,695 --> 01:06:08,361
+quienquiera que sea
+que lo haya comprado para el <i>show</i>.
+
+993
+01:06:08,362 --> 01:06:10,027
+- El valor solo sube.
+-  Sí.
+
+994
+01:06:10,028 --> 01:06:12,028
+La col rizada no está cayéndome bien.
+
+995
+01:06:15,320 --> 01:06:16,778
+¿Qué diablos?
+
+996
+01:06:25,195 --> 01:06:26,195
+Dios mío.
+
+997
+01:06:28,445 --> 01:06:30,903
+Podría partir una nuez con mi vagina.
+
+998
+01:06:31,695 --> 01:06:34,070
+Dios... ¿Qué?
+
+999
+01:07:02,862 --> 01:07:05,569
+<i>♪ Vamos
+Siente el amor como una pecadora ♪</i>
+
+1000
+01:07:05,570 --> 01:07:08,194
+<i>♪ Grítalo más fuerte ♪</i>
+
+1001
+01:07:08,195 --> 01:07:11,569
+<i>♪ Grítalo
+Por los que no tuvieron voz ♪</i>
+
+1002
+01:07:11,570 --> 01:07:14,569
+<i>Quiero correr y nunca volver.</i>
+
+1003
+01:07:14,570 --> 01:07:17,737
+<i>No quiero volver a cepillarme el cabello.</i>
+
+1004
+01:07:18,570 --> 01:07:20,195
+<i>Quiero apestar.</i>
+
+1005
+01:07:21,737 --> 01:07:23,070
+<i>Quiero ser artista...</i>
+
+1006
+01:07:24,320 --> 01:07:25,403
+<i>mujer</i>
+
+1007
+01:07:26,320 --> 01:07:27,528
+<i>y madre.</i>
+
+1008
+01:07:28,612 --> 01:07:29,820
+<i>Es decir, un monstruo.</i>
+
+1009
+01:07:30,862 --> 01:07:33,694
+<i>Quiero ser un monstruo.</i>
+
+1010
+01:07:33,695 --> 01:07:36,111
+Ah, es desagradable.
+
+1011
+01:07:37,570 --> 01:07:40,069
+<i>♪ Grítalo más fuerte ♪</i>
+
+1012
+01:07:40,070 --> 01:07:43,319
+<i>♪ No es una pecadora, es una amante ♪</i>
+
+1013
+01:07:50,278 --> 01:07:52,402
+<i>♪ Me dieron un corazón ♪</i>
+
+1014
+01:07:55,362 --> 01:07:57,902
+<i>♪ Y una sed de placer y guerra ♪</i>
+
+1015
+01:07:57,903 --> 01:07:59,986
+<i>♪ Un hambre que guardamos dentro ♪</i>
+
+1016
+01:07:59,987 --> 01:08:02,069
+<i>♪ Caímos del cielo con gracia ♪</i>
+
+1017
+01:08:02,070 --> 01:08:04,611
+<i>♪ Y la vida nos dio un sabor más dulce ♪</i>
+
+1018
+01:08:04,612 --> 01:08:08,736
+<i>♪ Puedes beber, puedes darte un banquete ♪</i>
+
+1019
+01:08:08,737 --> 01:08:12,862
+<i>♪ Hay belleza en tu bestia ♪</i>
+
+1020
+01:08:15,612 --> 01:08:18,152
+<i>♪ Siéntete viva, amante ♪</i>
+
+1021
+01:08:18,153 --> 01:08:20,777
+<i>♪ Vamos
+Siente el amor como una pecadora ♪</i>
+
+1022
+01:08:20,778 --> 01:08:23,611
+<i>♪ Grítalo más fuerte ♪</i>
+
+1023
+01:08:23,612 --> 01:08:26,194
+<i>♪ No es una pecadora, es una amante ♪</i>
+
+1024
+01:08:48,028 --> 01:08:49,278
+Mamá.
+
+1025
+01:09:33,112 --> 01:09:34,153
+¿Cariño?
+
+1026
+01:09:36,820 --> 01:09:37,903
+Bien.
+
+1027
+01:09:39,237 --> 01:09:40,320
+Baja.
+
+1028
+01:09:40,987 --> 01:09:42,028
+Tú puedes.
+
+1029
+01:09:49,820 --> 01:09:51,028
+¿Cariño?
+
+1030
+01:09:52,153 --> 01:09:54,152
+¿Vieron a un niño?
+
+1031
+01:09:54,153 --> 01:09:55,444
+- Es rubio.
+-  No.
+
+1032
+01:09:55,445 --> 01:09:56,528
+Bien.
+
+1033
+01:09:57,362 --> 01:09:58,487
+¿Cariño?
+
+1034
+01:09:59,945 --> 01:10:02,777
+¿Cariño?
+
+1035
+01:10:06,153 --> 01:10:07,319
+- Aquí estás.
+- Hola.
+
+1036
+01:10:07,320 --> 01:10:09,861
+Hola. Ahí estás.
+
+1037
+01:10:09,862 --> 01:10:13,819
+No puedes esconderte así de mamá.
+No puedes esconderte así.
+
+1038
+01:10:13,820 --> 01:10:15,694
+Estaba contando.
+
+1039
+01:10:15,695 --> 01:10:18,195
+Estabas contando. Lo sé.
+
+1040
+01:10:19,070 --> 01:10:22,402
+El gato murió, y ni siquiera me llamaste.
+
+1041
+01:10:22,403 --> 01:10:24,277
+Fue una mañana traumática.
+
+1042
+01:10:24,278 --> 01:10:28,027
+Había sangre en los escalones,
+y tuvimos que enterrarlo.
+
+1043
+01:10:28,028 --> 01:10:30,112
+Pero... podría haber ayudado.
+
+1044
+01:10:32,570 --> 01:10:36,028
+Bueno, supongo que aprendí
+a hacer las cosas sola.
+
+1045
+01:10:37,737 --> 01:10:39,028
+Ah.
+
+1046
+01:10:39,862 --> 01:10:41,028
+Mmm.
+
+1047
+01:10:41,987 --> 01:10:44,445
+Hizo que las cosas sean bastante claras.
+
+1048
+01:10:45,028 --> 01:10:46,028
+¿Como qué?
+
+1049
+01:10:48,403 --> 01:10:50,028
+No estoy bien.
+
+1050
+01:10:53,237 --> 01:10:56,736
+Me apoyaste rápidamente
+
+1051
+01:10:56,737 --> 01:10:59,319
+cuando dije
+que quería dejar de ser artista.
+
+1052
+01:10:59,320 --> 01:11:00,777
+Dijiste que querías eso.
+
+1053
+01:11:00,778 --> 01:11:03,986
+No, lo hiciste muy rápido,
+sin siquiera protestar,
+
+1054
+01:11:03,987 --> 01:11:07,444
+y hubiera sido bueno
+que me alentaras un poco,
+
+1055
+01:11:07,445 --> 01:11:11,611
+que dijeras que soy buena en lo que hago
+y que sería una lástima dejarlo,
+
+1056
+01:11:11,612 --> 01:11:15,027
+que me dijeras que algún día volvería,
+pero solo sonreíste.
+
+1057
+01:11:15,028 --> 01:11:16,319
+No es cierto.
+
+1058
+01:11:16,320 --> 01:11:20,986
+Porque, en el fondo, sabías
+que obtendrías lo que siempre quisiste,
+
+1059
+01:11:20,987 --> 01:11:22,902
+que fuera madre y me quedara en casa...
+
+1060
+01:11:22,903 --> 01:11:26,819
+- Alto, espera.
+- ...como tu madre y la de ella.
+
+1061
+01:11:26,820 --> 01:11:29,569
+Negocio redondo para ti.
+Tú tienes tu trabajo, y yo, el mío.
+
+1062
+01:11:29,570 --> 01:11:32,402
+Solo que el mío no es remunerado
+ni tengo vacaciones,
+
+1063
+01:11:32,403 --> 01:11:35,527
+ni reconocimiento,
+e incluye lavar tus malditos calzones.
+
+1064
+01:11:35,528 --> 01:11:38,069
+Nunca dije eso. Esto me parece una trampa.
+
+1065
+01:11:38,070 --> 01:11:40,277
+¿Tú te sientes atrapado?
+
+1066
+01:11:40,278 --> 01:11:43,527
+¿Tienes idea
+de lo atrapada que me siento yo?
+
+1067
+01:11:43,528 --> 01:11:46,194
+Me he encontrado en un maldito matrimonio
+de los años 50,
+
+1068
+01:11:46,195 --> 01:11:51,153
+donde lo único que hago es ocuparme
+de nuestro hijo, de ti y del maldito gato.
+
+1069
+01:11:53,028 --> 01:11:55,569
+Tú tuviste la idea de dejar de trabajar.
+
+1070
+01:11:55,570 --> 01:11:58,111
+- No te lo sugerí yo.
+- No, yo lo acepté,
+
+1071
+01:11:58,112 --> 01:12:01,069
+pero no tenía idea
+de lo que estaba aceptando.
+
+1072
+01:12:01,070 --> 01:12:04,361
+No me di cuenta de que me sentiría
+como una madre soltera sin ayuda,
+
+1073
+01:12:04,362 --> 01:12:07,278
+que tiene que ceder sus sueños
+para ocuparse de todos.
+
+1074
+01:12:08,570 --> 01:12:10,194
+No sé qué decir.
+
+1075
+01:12:10,195 --> 01:12:12,570
+No sabía que te sentías así.
+
+1076
+01:12:29,237 --> 01:12:31,362
+¿Crees que yo quiero que sea así?
+
+1077
+01:12:33,403 --> 01:12:35,987
+¿Crees que quiero estar casado
+con mi madre?
+
+1078
+01:12:38,112 --> 01:12:41,695
+No quiero sentir tu resentimiento
+en cuanto entro a mi casa.
+
+1079
+01:12:43,070 --> 01:12:47,403
+Si eras tan infeliz,
+¿por qué no me lo dijiste?
+
+1080
+01:12:48,403 --> 01:12:50,820
+¿Esperas que te lea la mente?
+
+1081
+01:12:51,653 --> 01:12:54,194
+Mira, si me dices que todo está bien,
+
+1082
+01:12:54,195 --> 01:12:56,777
+entonces, creo que todo está bien.
+
+1083
+01:12:56,778 --> 01:12:59,486
+Si me dices que quieres...
+...dejar el trabajo,
+
+1084
+01:12:59,487 --> 01:13:02,027
+dejar de ser artista,
+quedarte en casa con nuestro hijo,
+
+1085
+01:13:02,028 --> 01:13:03,777
+y yo digo: "Bien",
+
+1086
+01:13:03,778 --> 01:13:05,861
+creo que estoy apoyándote.
+
+1087
+01:13:05,862 --> 01:13:08,611
+Esto es solo
+una tontería agresivo compulsiva.
+
+1088
+01:13:08,612 --> 01:13:11,069
+- No. Bien, pero...
+- No.
+
+1089
+01:13:11,070 --> 01:13:13,236
+Tú tampoco eres la persona
+con la que me casé.
+
+1090
+01:13:13,237 --> 01:13:17,194
+La persona con la que me casé dejaba pasar
+las cosas que no eran importantes.
+
+1091
+01:13:17,195 --> 01:13:21,361
+Era dura como la mierda. Ella... era rara
+y se emocionaba con las cosas
+
+1092
+01:13:21,362 --> 01:13:23,069
+del mundo como leer libros.
+
+1093
+01:13:23,070 --> 01:13:25,861
+Maldición,
+¡no puedo creer que me digas esto!
+
+1094
+01:13:25,862 --> 01:13:28,694
+Es una desilusión.
+Me desilusiona a mí también.
+
+1095
+01:13:28,695 --> 01:13:31,569
+No sé cómo llegamos aquí.
+Realmente no lo sé.
+
+1096
+01:13:31,570 --> 01:13:34,569
+Estás muy ocupada
+con los malditos Cuentos para bebés
+
+1097
+01:13:34,570 --> 01:13:39,402
+como para preguntarme sobre mi día laboral
+o tenerme al tanto de lo que pasa.
+
+1098
+01:13:39,403 --> 01:13:42,736
+Es decir, ¿qué pasó con la chica
+con la que me casé? ¿Eh?
+
+1099
+01:13:42,737 --> 01:13:45,819
+¿Qué pasó con la... chica que me inspiraba
+
+1100
+01:13:45,820 --> 01:13:49,569
+y hacía que desafiara este mundo
+de formas nuevas e interesantes?
+
+1101
+01:13:49,570 --> 01:13:51,653
+¿Qué le pasó a mi esposa?
+
+1102
+01:13:54,778 --> 01:13:56,820
+Murió en el parto.
+
+1103
+01:14:25,987 --> 01:14:27,362
+Mamá.
+
+1104
+01:14:45,195 --> 01:14:47,361
+<i>Creo que...</i>
+
+1105
+01:14:47,362 --> 01:14:49,737
+debemos separarnos.
+
+1106
+01:14:58,570 --> 01:15:00,570
+Estoy muy confundido.
+
+1107
+01:15:02,820 --> 01:15:08,195
+Este acuerdo que hicimos
+ya no me funciona.
+
+1108
+01:15:10,070 --> 01:15:12,195
+Yo solo... necesito espacio. Yo...
+
+1109
+01:15:15,112 --> 01:15:16,695
+No sé cómo...
+
+1110
+01:15:18,528 --> 01:15:21,069
+No...
+
+1111
+01:15:21,070 --> 01:15:23,862
+No sé cómo me siento
+ni qué necesito, pero...
+
+1112
+01:15:24,403 --> 01:15:27,194
+sé que necesito... escarbar en la oscuridad
+
+1113
+01:15:27,195 --> 01:15:29,070
+y volver a encontrarme.
+
+1114
+01:15:34,362 --> 01:15:37,278
+¿Te arrepientes... de haber tenido un hijo?
+
+1115
+01:15:42,320 --> 01:15:43,320
+No...
+
+1116
+01:15:44,612 --> 01:15:45,862
+No.
+
+1117
+01:15:50,987 --> 01:15:53,736
+Pero si pudiera volver en el tiempo,
+nos sentaría
+
+1118
+01:15:53,737 --> 01:15:56,945
+y pensaría
+en una forma más equitativa de paternidad.
+
+1119
+01:15:58,987 --> 01:16:00,653
+Habría estado abierto a eso.
+
+1120
+01:16:06,195 --> 01:16:07,403
+Lo siento.
+
+1121
+01:16:10,570 --> 01:16:12,028
+Yo también.
+
+1122
+01:16:25,487 --> 01:16:26,778
+¿Papá?
+
+1123
+01:16:29,778 --> 01:16:31,652
+¿Qué pasa, cariño?
+
+1124
+01:16:31,653 --> 01:16:35,402
+- ¿Jugamos con tu tren?
+-  Quiero a papá.
+
+1125
+01:16:35,403 --> 01:16:37,569
+Ah, chuchú.
+
+1126
+01:16:37,570 --> 01:16:39,111
+¿Dónde está el túnel?
+
+1127
+01:16:39,112 --> 01:16:41,694
+¿Pateaste el tren?
+
+1128
+01:16:41,695 --> 01:16:42,902
+¿Qué...?
+
+1129
+01:16:42,903 --> 01:16:45,278
+¿Estás enojado con el tren?
+
+1130
+01:16:47,653 --> 01:16:50,236
+¿Qué haces?
+
+1131
+01:16:50,237 --> 01:16:52,278
+Ven, cariño. Estoy contigo.
+
+1132
+01:16:52,778 --> 01:16:53,862
+Ven aquí.
+
+1133
+01:16:54,362 --> 01:16:57,445
+Ven aquí. Sí, está bien.
+
+1134
+01:16:57,945 --> 01:16:58,945
+Sí.
+
+1135
+01:17:00,153 --> 01:17:01,403
+Te amo.
+
+1136
+01:17:12,612 --> 01:17:14,112
+No quiero más este libro.
+
+1137
+01:17:15,028 --> 01:17:18,194
+Eh... Yo... No es uno de nuestros libros.
+
+1138
+01:17:18,195 --> 01:17:20,570
+- No creo.
+- ¿Qué?
+
+1139
+01:17:22,028 --> 01:17:23,361
+Me lo diste tú.
+
+1140
+01:17:23,362 --> 01:17:27,861
+Eh... Bueno, no lo creo.
+Mira, no tiene ficha de catalogación.
+
+1141
+01:17:27,862 --> 01:17:32,778
+No sé de dónde salió este libro,
+pero no podemos... aceptarlo.
+
+1142
+01:17:35,945 --> 01:17:38,986
+Recuerdo cómo era
+cuando mis niños eran pequeños.
+
+1143
+01:17:38,987 --> 01:17:42,070
+También me costaba mucho
+mantener las cosas en orden.
+
+1144
+01:17:42,820 --> 01:17:44,944
+Es decir, no duermes durante años.
+
+1145
+01:17:44,945 --> 01:17:48,902
+Los cargas con dolor de estómago,
+de muela y las pesadillas.
+
+1146
+01:17:48,903 --> 01:17:52,195
+Es suficiente
+para que cualquiera pierda el rumbo.
+
+1147
+01:17:54,237 --> 01:17:56,695
+Ah. No me parecía que fueras madre.
+
+1148
+01:17:57,403 --> 01:17:58,862
+¿No lo reconociste?
+
+1149
+01:18:00,737 --> 01:18:05,195
+Miras a otras mujeres a los ojos
+y ves un fuego destellando allí.
+
+1150
+01:18:06,862 --> 01:18:08,320
+Ay, Dios mío.
+
+1151
+01:18:08,820 --> 01:18:11,569
+Sí, el dolor, el sacrificio,
+
+1152
+01:18:11,570 --> 01:18:15,194
+ese lazo compartido
+de todo lo que has dejado de lado
+
+1153
+01:18:15,195 --> 01:18:17,112
+por la continuación de la especie.
+
+1154
+01:18:19,445 --> 01:18:22,611
+Abarca mucho más de lo que pensé.
+
+1155
+01:18:22,612 --> 01:18:24,987
+Sí, te cambia...
+
+1156
+01:18:26,362 --> 01:18:28,195
+y te conecta con algunos...
+
+1157
+01:18:29,278 --> 01:18:30,903
+impulsos primarios.
+
+1158
+01:18:34,445 --> 01:18:35,612
+Gracias.
+
+1159
+01:18:37,487 --> 01:18:39,237
+¿Qué pasó con tu esposo?
+
+1160
+01:18:41,903 --> 01:18:46,236
+Ah. Estábamos muy atascados
+en una dinámica horrible
+
+1161
+01:18:46,237 --> 01:18:49,527
+en la que yo me quedaba en casa
+para desempeñarme como madre,
+
+1162
+01:18:49,528 --> 01:18:54,152
+aunque quizá no esté preparada para eso,
+y él era el trabajador que tenía que salir
+
+1163
+01:18:54,153 --> 01:18:58,028
+e interactuar con el mundo,
+mientras yo solo debía apartarme de él.
+
+1164
+01:18:58,612 --> 01:19:00,111
+Maté al gato esta semana.
+
+1165
+01:19:00,112 --> 01:19:04,028
+Eso hizo que me diera cuenta
+de que quizá no esté bien...
+
+1166
+01:19:05,153 --> 01:19:06,362
+emocionalmente.
+
+1167
+01:19:19,695 --> 01:19:21,445
+Yo dejé que se murieran los peces.
+
+1168
+01:19:23,695 --> 01:19:24,903
+Negligencia benigna.
+
+1169
+01:19:26,612 --> 01:19:29,070
+No quería limpiar la maldita pecera.
+
+1170
+01:19:32,278 --> 01:19:35,153
+Por accidente,
+dejé que Percy se fuera volando.
+
+1171
+01:19:35,653 --> 01:19:38,027
+-  Ah.
+- Lo sé.
+
+1172
+01:19:39,153 --> 01:19:42,111
+- Espera. ¿Quién es Percy?
+- Es el periquito.
+
+1173
+01:19:42,112 --> 01:19:45,278
+Excelentes noticias. Realmente.
+
+1174
+01:19:48,362 --> 01:19:50,152
+Bien, quizá yo empaqué de más,
+
+1175
+01:19:50,153 --> 01:19:52,694
+pero debes tener
+todo lo que necesites en el bolso.
+
+1176
+01:19:52,695 --> 01:19:54,069
+- Diviértanse.
+-  Sí.
+
+1177
+01:19:54,070 --> 01:19:55,402
+Te extrañaré.
+
+1178
+01:19:59,112 --> 01:20:00,612
+Te llamo si necesito algo.
+
+1179
+01:20:02,778 --> 01:20:04,653
+Adiós.
+
+1180
+01:20:06,362 --> 01:20:07,612
+Adiós.
+
+1181
+01:20:08,403 --> 01:20:09,528
+Adiós.
+
+1182
+01:20:51,237 --> 01:20:55,070
+<i>♪ Hola, nueva amiga ♪</i>
+
+1183
+01:20:58,903 --> 01:21:02,653
+<i>♪ ¿Qué tal? ♪</i>
+
+1184
+01:21:05,903 --> 01:21:10,278
+<i>♪ ¿Adónde escapas ♪</i>
+
+1185
+01:21:11,320 --> 01:21:14,237
+<i>♪ Para librarte de las penas de verano? ♪</i>
+
+1186
+01:21:24,487 --> 01:21:27,236
+Bien, amiguito. Bien.
+
+1187
+01:21:27,237 --> 01:21:31,694
+Esta es la famosa pasta de papá
+con su famosa salsa, ¿sí?
+
+1188
+01:21:31,695 --> 01:21:33,570
+Busco eso, busco el agua...
+
+1189
+01:21:35,612 --> 01:21:37,695
+y el queso parmesano.
+
+1190
+01:21:41,153 --> 01:21:42,945
+¡Alto! ¡Ah!
+
+1191
+01:21:43,737 --> 01:21:46,069
+Ay, amiguito. ¿Estás bien? ¿Qué...?
+
+1192
+01:21:46,070 --> 01:21:48,277
+- Tengo en el brazo.
+- ¿Eh?
+
+1193
+01:21:48,278 --> 01:21:50,777
+- ¿Qué pasó?
+- Tengo en el brazo, papá.
+
+1194
+01:21:50,778 --> 01:21:53,195
+¿Qué? Tienes en el brazo. Te lo quitaré.
+
+1195
+01:21:54,570 --> 01:21:58,195
+<i>♪ Hola, nueva amiga ♪</i>
+
+1196
+01:22:00,112 --> 01:22:01,652
+- ¿Estás bien?
+- Sí.
+
+1197
+01:22:01,653 --> 01:22:03,027
+¿Qué pasó?
+
+1198
+01:22:03,028 --> 01:22:05,402
+Se cayó y luego lo rompí.
+
+1199
+01:22:05,403 --> 01:22:07,944
+Se cayó, pero ¿tú... lo rompiste?
+
+1200
+01:22:07,945 --> 01:22:10,028
+No tiene mucho sentido.
+
+1201
+01:22:12,070 --> 01:22:14,319
+<i>♪ Algunos leyeron la señal ♪</i>
+
+1202
+01:22:14,320 --> 01:22:17,112
+Eh... La cosa... déjame ordenar todo.
+
+1203
+01:22:17,945 --> 01:22:19,112
+Yo me encargo.
+
+1204
+01:22:19,862 --> 01:22:23,152
+Bien. ¿Quieres ir al sillón?
+¿Puedes sentarte ahí?
+
+1205
+01:22:23,153 --> 01:22:26,027
+<i>♪ Justo a tiempo ♪</i>
+
+1206
+01:22:26,028 --> 01:22:28,861
+Papá lo hace muy bien.
+
+1207
+01:22:28,862 --> 01:22:30,444
+Lo hace muy bien, ¿no?
+
+1208
+01:22:30,445 --> 01:22:33,570
+Hay dos debajo del sillón.
+
+1209
+01:22:34,695 --> 01:22:36,277
+<i>♪ Fantasma blanco caminante... ♪</i>
+
+1210
+01:22:36,278 --> 01:22:37,653
+Ah, sí.
+
+1211
+01:22:46,528 --> 01:22:49,070
+-  Allí.
+- Sí.
+
+1212
+01:22:49,987 --> 01:22:52,777
+Ay. ¡Ahí está mi bebé!
+
+1213
+01:22:52,778 --> 01:22:55,236
+- Ven, hola.
+-  Así.
+
+1214
+01:22:55,237 --> 01:22:56,319
+- ¿Así?
+- Sí.
+
+1215
+01:22:56,320 --> 01:22:58,444
+Ah, qué bueno verte.
+
+1216
+01:22:58,445 --> 01:22:59,777
+Estoy cansado.
+
+1217
+01:22:59,778 --> 01:23:02,777
+Oh. Lo sé.
+
+1218
+01:23:02,778 --> 01:23:04,152
+¿Cómo les fue?
+
+1219
+01:23:04,153 --> 01:23:06,611
+Eh... Bien.
+
+1220
+01:23:06,612 --> 01:23:09,194
+- ¿Sí?
+- Muy bien, ¿no, pequeñito?
+
+1221
+01:23:09,195 --> 01:23:11,444
+¿No?
+
+1222
+01:23:11,445 --> 01:23:13,694
+- Fue difícil.
+- Fue difícil.
+
+1223
+01:23:13,695 --> 01:23:16,362
+Fue muy difícil. No voy a mentirte.
+
+1224
+01:23:17,570 --> 01:23:19,069
+Sí.
+
+1225
+01:23:19,070 --> 01:23:21,403
+¿Cómo estuvo tu tiempo a solas?
+
+1226
+01:23:21,903 --> 01:23:23,028
+Eh...
+
+1227
+01:23:24,278 --> 01:23:28,945
+- En realidad, maravilloso.
+-  Ah.
+
+1228
+01:23:30,653 --> 01:23:31,861
+Sí.
+
+1229
+01:23:31,862 --> 01:23:35,569
+Eh... Tengo una idea nueva para un proyecto.
+
+1230
+01:23:35,570 --> 01:23:37,986
+Es buena. Estoy muy... concentrada ahora.
+
+1231
+01:23:37,987 --> 01:23:42,277
+Es maravilloso lo eficiente que puedo ser
+cuando no tengo tiempo.
+
+1232
+01:23:42,278 --> 01:23:43,612
+Gracias.
+
+1233
+01:23:44,112 --> 01:23:45,570
+Sí.
+
+1234
+01:23:48,320 --> 01:23:49,694
+- ¿Los corto?
+- Sí.
+
+1235
+01:23:49,695 --> 01:23:50,861
+- ¿Quieres ayudarme?
+- No.
+
+1236
+01:23:50,862 --> 01:23:54,194
+-  ¿No? Bien.
+-  No lo cortes.
+
+1237
+01:23:54,195 --> 01:23:58,319
+Eh...
+Porque tiene sirope encima.
+
+1238
+01:23:58,320 --> 01:24:00,944
+¿Quieres eso? Sí, cómetelo.
+
+1239
+01:24:00,945 --> 01:24:02,777
+¿Puedes despedirte de papá?
+
+1240
+01:24:02,778 --> 01:24:05,152
+- Adiós, papá.
+-  Adiós, amiguito.
+
+1241
+01:24:05,153 --> 01:24:07,027
+- Nos vemos pronto.
+- Adiós.
+
+1242
+01:24:07,028 --> 01:24:09,737
+- Adiós, mamá.
+-  Mamá no se va.
+
+1243
+01:24:11,653 --> 01:24:16,319
+Eh... ¿Te lo dejo el sábado en la mañana?
+
+1244
+01:24:16,320 --> 01:24:17,527
+Ah, sí, seguro.
+
+1245
+01:24:17,528 --> 01:24:22,027
+Aún... no se acostumbra a estar conmigo.
+
+1246
+01:24:22,028 --> 01:24:24,736
+Sentí que pensaba
+que lo había secuestrado.
+
+1247
+01:24:24,737 --> 01:24:26,987
+Eso cambiará.
+
+1248
+01:24:28,195 --> 01:24:32,944
+No sé. Él... decía algo como:
+"¿Quién es este tipo raro
+
+1249
+01:24:32,945 --> 01:24:37,194
+que vive en este complejo de departamentos
+triste con otros hombres tristes?".
+
+1250
+01:24:37,195 --> 01:24:39,777
+Todo el lugar está lleno
+de papás recién divorciados.
+
+1251
+01:24:39,778 --> 01:24:44,320
+Estaba lleno de niños sentados
+alrededor de la piscina, confundidos.
+
+1252
+01:24:44,987 --> 01:24:47,320
+No se veía ni una mamá.
+
+1253
+01:24:48,278 --> 01:24:50,444
+Solo puedo pensar en esos niños
+quemados por el sol
+
+1254
+01:24:50,445 --> 01:24:52,862
+porque nadie se acordó de llevar
+pantalla solar.
+
+1255
+01:24:53,570 --> 01:24:55,570
+Ni siquiera pensé en la pantalla solar.
+
+1256
+01:24:57,987 --> 01:25:01,278
+Eh... Nos vemos el sábado.
+
+1257
+01:25:01,862 --> 01:25:03,112
+Sí.
+
+1258
+01:25:06,237 --> 01:25:10,277
+<i>♪ ¿Cuántos huevos quieres comprar? ♪</i>
+
+1259
+01:25:10,278 --> 01:25:12,861
+¡Te extrañé mucho!
+
+1260
+01:25:12,862 --> 01:25:14,486
+¡Mamá!
+
+1261
+01:25:14,487 --> 01:25:16,028
+Míralo perseguir la pelota.
+
+1262
+01:25:16,737 --> 01:25:18,362
+¿No es tonto?
+
+1263
+01:25:20,778 --> 01:25:23,403
+¿Puedes sostener...? Son dos.
+
+1264
+01:25:23,945 --> 01:25:25,527
+¿Puedo tocar el perro?
+
+1265
+01:25:25,528 --> 01:25:27,319
+- Hola.
+- Saluda.
+
+1266
+01:25:27,320 --> 01:25:29,277
+¿Cuál vamos a ver? ¿Al pequeño?
+
+1267
+01:25:29,278 --> 01:25:32,027
+Vamos. Hola.
+
+1268
+01:25:32,028 --> 01:25:33,152
+Gracias.
+
+1269
+01:25:33,153 --> 01:25:35,652
+Ay, ¡hola!
+
+1270
+01:25:35,653 --> 01:25:39,444
+¡Hola! ¿Es tuyo?
+Amamos a los perros, así que...
+
+1271
+01:25:44,362 --> 01:25:49,445
+<i>♪ El buceador es mi amor ♪</i>
+
+1272
+01:25:50,445 --> 01:25:52,027
+¿Ahora estás...?
+
+1273
+01:25:52,028 --> 01:25:55,277
+<i>♪ Y yo, el suyo ♪</i>
+
+1274
+01:25:55,278 --> 01:25:58,362
+- Soy un perro.
+- No eres un perro.
+
+1275
+01:25:59,112 --> 01:26:02,194
+-  ¿Qué es esto?
+-  ¿Lo ves?
+
+1276
+01:26:02,195 --> 01:26:03,819
+¿Ves todos los colores?
+
+1277
+01:26:03,820 --> 01:26:08,236
+Rojo, amarillo, naranja, verde.
+
+1278
+01:26:08,237 --> 01:26:10,277
+- ¿Puedes contar?
+- Uno, dos...
+
+1279
+01:26:10,278 --> 01:26:14,236
+- Tres, cuatro...
+- ¡Dos, tres, cuatro, cinco!
+
+1280
+01:26:14,237 --> 01:26:16,194
+¿Hay cinco personas en ese tren?
+
+1281
+01:26:16,195 --> 01:26:18,028
+- Sí.
+- Son muchos.
+
+1282
+01:26:18,820 --> 01:26:21,111
+- ¿Puedo decirte algo?
+- Sí.
+
+1283
+01:26:21,112 --> 01:26:23,903
+Amo ser tu mamá.
+
+1284
+01:26:24,612 --> 01:26:26,861
+Ay, te amo. Amo los chuchús.
+
+1285
+01:26:26,862 --> 01:26:29,153
+- Amo...
+- Amo los... todos esos chuchús.
+
+1286
+01:26:30,195 --> 01:26:31,570
+Sí.
+
+1287
+01:26:32,862 --> 01:26:33,986
+<i>¿Mamá?</i>
+
+1288
+01:26:33,987 --> 01:26:36,278
+No quería que tuvieras miedo.
+
+1289
+01:26:37,487 --> 01:26:39,528
+Quería que supieras que llegué a casa.
+
+1290
+01:26:41,445 --> 01:26:42,778
+¿Adónde fuiste?
+
+1291
+01:26:45,237 --> 01:26:48,652
+Necesitaba un poco de espacio,
+
+1292
+01:26:48,653 --> 01:26:53,028
+así que fui a caminar por el bosque.
+
+1293
+01:26:54,320 --> 01:26:56,362
+Pensé que no regresarías.
+
+1294
+01:26:58,195 --> 01:27:00,278
+Siempre regresaré.
+
+1295
+01:27:03,362 --> 01:27:07,362
+Seré tu mamá para siempre
+
+1296
+01:27:08,403 --> 01:27:11,070
+y siempre regresaré.
+
+1297
+01:27:15,278 --> 01:27:19,570
+<i>♪ Pero fui tu último amor ♪</i>
+
+1298
+01:27:21,945 --> 01:27:25,320
+<i>♪ Recuerdo tu promesa ♪</i>
+
+1299
+01:27:28,403 --> 01:27:32,486
+<i>♪ De abrirte paso ♪</i>
+
+1300
+01:27:32,487 --> 01:27:37,777
+<i>♪ A través de las profundidades
+De este árido mundo ♪</i>
+
+1301
+01:27:37,778 --> 01:27:41,361
+<i>Quiero regresar,
+tomarte de los hombros y gritarte.</i>
+
+1302
+01:27:41,362 --> 01:27:44,820
+<i>Insiste en tu alegría. El tiempo es corto.</i>
+
+1303
+01:27:47,195 --> 01:27:48,903
+<i>No lo hagas solo por ti.</i>
+
+1304
+01:27:50,445 --> 01:27:51,737
+<i>Hazlo también por mí.</i>
+
+1305
+01:27:52,820 --> 01:27:56,778
+<i>♪ Hay una mujer viva ♪</i>
+
+1306
+01:27:59,487 --> 01:28:04,527
+<i>♪ Hay una mujer viva ♪</i>
+
+1307
+01:28:04,528 --> 01:28:08,112
+<i>Pensé que la maternidad
+era una especie de estado débil del ser,</i>
+
+1308
+01:28:09,403 --> 01:28:14,527
+<i>pero la maternidad es algo
+mucho más primario y activo que eso.</i>
+
+1309
+01:28:14,528 --> 01:28:19,611
+<i>Quizá sea la experiencia más violenta
+que se pueda tener además de la muerte.</i>
+
+1310
+01:28:19,612 --> 01:28:21,027
+Gracias.
+
+1311
+01:28:21,028 --> 01:28:25,277
+<i>El primer acto de un niño es la violencia
+contra la mujer que lo creó.</i>
+
+1312
+01:28:25,278 --> 01:28:28,319
+<i>Sin embargo, la madre ama al niño</i>
+
+1313
+01:28:28,320 --> 01:28:31,403
+<i>con el amor más fuerte
+que se conozca en el universo.</i>
+
+1314
+01:28:32,695 --> 01:28:34,611
+<i>Esto se arranca de nuestro camino.</i>
+
+1315
+01:28:34,612 --> 01:28:36,569
+<i>Literalmente nos parte en dos</i>
+
+1316
+01:28:36,570 --> 01:28:39,737
+<i>con una capa de sangre, mierda y pis,</i>
+
+1317
+01:28:40,695 --> 01:28:43,611
+<i>o se nos corta con un cuchillo.</i>
+
+1318
+01:28:43,612 --> 01:28:47,402
+<i>Nos quitan los órganos y luego
+nos los vuelven a poner y nos cosen.</i>
+
+1319
+01:28:47,403 --> 01:28:52,444
+<i>Así que no, la maternidad
+no es sol, talco de bebé,</i>
+
+1320
+01:28:52,445 --> 01:28:55,195
+<i>pastillitas de menta y vestido de encaje.</i>
+
+1321
+01:28:56,778 --> 01:28:58,403
+<i>La maternidad es brutal.</i>
+
+1322
+01:28:59,070 --> 01:29:02,527
+<i>♪ Dime por qué ♪</i>
+
+1323
+01:29:02,528 --> 01:29:05,528
+<i>♪ El dolor del parto ♪</i>
+
+1324
+01:29:06,862 --> 01:29:13,195
+<i>♪ Se soporta mucho más
+Que el dolor de la muerte ♪</i>
+
+1325
+01:29:14,153 --> 01:29:18,902
+<i>♪ No digo que seas ♪</i>
+
+1326
+01:29:18,903 --> 01:29:20,987
+<i>♪ Mi primer amor ♪</i>
+
+1327
+01:29:22,695 --> 01:29:27,695
+<i>♪ Pero te amé como a nadie más ♪</i>
+
+1328
+01:29:41,070 --> 01:29:44,237
+Lo sé, solo...
+
+1329
+01:29:48,278 --> 01:29:49,778
+Lo eres.
+
+1330
+01:29:51,278 --> 01:29:53,237
+Y el pájaro muerto no estaba ahí.
+
+1331
+01:30:01,778 --> 01:30:03,903
+- Gracias.
+- Muchas gracias.
+
+1332
+01:30:06,070 --> 01:30:09,069
+- Hola.
+- Ay, ¡Dios mío!
+
+1333
+01:30:09,070 --> 01:30:10,486
+¡Gracias por venir!
+
+1334
+01:30:10,487 --> 01:30:12,945
+- Gracias.
+- Ay, Dios mío.
+
+1335
+01:30:13,445 --> 01:30:15,527
+Me impresionaste mucho.
+
+1336
+01:30:15,528 --> 01:30:19,569
+- Es un honor ser parte de esto.
+- Gracias, chicas.
+
+1337
+01:30:19,570 --> 01:30:22,069
+- Gracias.
+- Bien.
+
+1338
+01:30:22,070 --> 01:30:23,361
+-  Hola.
+- Hola.
+
+1339
+01:30:23,362 --> 01:30:25,902
+- Hola. Gracias por venir.
+- Dios mío.
+
+1340
+01:30:25,903 --> 01:30:29,986
+Esto es genial,
+pero en especial, para los suburbios.
+
+1341
+01:30:29,987 --> 01:30:31,777
+Me encanta este <i>show</i>.
+
+1342
+01:30:31,778 --> 01:30:34,319
+Es muy provocativo, muy de tu estilo.
+
+1343
+01:30:34,320 --> 01:30:35,402
+Gracias.
+
+1344
+01:30:35,403 --> 01:30:39,736
+Me recuerda al trabajo de Charlotte Ghibli
+del año pasado, en el buen sentido.
+
+1345
+01:30:39,737 --> 01:30:44,194
+No es poco original,
+como si estuviera en una conversación.
+
+1346
+01:30:44,195 --> 01:30:46,653
+Sí. Disculpen.
+
+1347
+01:30:50,403 --> 01:30:52,862
+- Ah.
+- Ay, ¡viniste!
+
+1348
+01:30:55,362 --> 01:30:57,486
+Lo lograste.
+
+1349
+01:30:57,487 --> 01:30:59,987
+Llamaron, y contestaste.
+
+1350
+01:31:13,987 --> 01:31:15,403
+¿Viste a Naya?
+
+1351
+01:31:17,278 --> 01:31:20,528
+No puedo creer
+haberla sacado de la ciudad.
+
+1352
+01:31:26,862 --> 01:31:27,987
+¿Estás bien?
+
+1353
+01:31:31,237 --> 01:31:32,320
+En realidad, no.
+
+1354
+01:31:36,445 --> 01:31:37,445
+No entendí.
+
+1355
+01:31:39,903 --> 01:31:42,862
+- ¿No entendiste? ¿Qué cosa?
+- No lo vi.
+
+1356
+01:31:43,445 --> 01:31:47,653
+Es decir, no... vi todo lo que estabas
+resignando al quedarte en casa.
+
+1357
+01:31:49,987 --> 01:31:51,903
+Ah, bien.
+
+1358
+01:31:53,195 --> 01:31:55,195
+Mira lo que hiciste, carajo.
+
+1359
+01:31:56,528 --> 01:32:00,152
+Es como que siento que me metieron
+en todo este universo
+
+1360
+01:32:00,153 --> 01:32:02,194
+que no podía ver,
+
+1361
+01:32:02,195 --> 01:32:06,112
+todas las cosas que no pudiste decir.
+
+1362
+01:32:07,737 --> 01:32:08,737
+Sí.
+
+1363
+01:32:11,070 --> 01:32:12,403
+Estoy asombrado.
+
+1364
+01:32:13,820 --> 01:32:15,820
+Me asombras tú.
+
+1365
+01:32:17,487 --> 01:32:20,695
+Y debí haberte dicho que no dejaras esto.
+
+1366
+01:32:21,362 --> 01:32:22,653
+Metí la pata.
+
+1367
+01:32:23,903 --> 01:32:27,320
+La metí y lo siento.
+
+1368
+01:32:42,778 --> 01:32:44,153
+Eres muy rara...
+
+1369
+01:32:46,612 --> 01:32:47,820
+y te amo.
+
+1370
+01:32:50,445 --> 01:32:51,653
+Te amo.
+
+1371
+01:33:05,862 --> 01:33:06,987
+Bien.
+
+1372
+01:33:07,612 --> 01:33:10,444
+Debo ir a sustituir a la niñera.
+
+1373
+01:33:10,445 --> 01:33:12,902
+Iré contigo.
+
+1374
+01:33:12,903 --> 01:33:15,277
+No, por favor.
+
+1375
+01:33:15,278 --> 01:33:18,069
+Debes ir a reunirte
+con las mamás de Cuentos para bebés.
+
+1376
+01:33:18,070 --> 01:33:19,986
+Están en el bar.
+
+1377
+01:33:19,987 --> 01:33:21,278
+¿Seguro?
+
+1378
+01:33:22,320 --> 01:33:24,362
+Sí, es tu noche.
+
+1379
+01:33:31,653 --> 01:33:33,487
+¿Qué sonido hace el oso?
+
+1380
+01:33:37,237 --> 01:33:41,737
+<i>A veces, miro a mi hijo y no sé
+dónde comienza él y dónde termino yo.</i>
+
+1381
+01:33:42,403 --> 01:33:45,070
+<i>Es una gran parte de mí.</i>
+
+1382
+01:33:45,903 --> 01:33:47,570
+<i>Uno es parte del otro.</i>
+
+1383
+01:33:48,153 --> 01:33:51,986
+Tú eres un oso.
+
+1384
+01:33:51,987 --> 01:33:55,819
+- Tú eres un oso. Yo seré un oso.
+- Bien. ¿Quién es el primero?
+
+1385
+01:33:55,820 --> 01:33:57,194
+Tú.
+
+1386
+01:34:06,320 --> 01:34:08,862
+<i>Así debe ser ser un animal.</i>
+
+1387
+01:34:11,570 --> 01:34:15,069
+<i>Debajo de la luna, nos amontonamos
+dentro de nuestra cálida cueva</i>
+
+1388
+01:34:15,070 --> 01:34:18,195
+<i>y nos convertimos en una criatura
+para salvar nuestra calidez.</i>
+
+1389
+01:34:20,070 --> 01:34:21,069
+¿Te vas a dormir?
+
+1390
+01:34:21,070 --> 01:34:24,820
+<i>Así es como ha sido siempre
+y como seguirá siendo.</i>
+
+1391
+01:34:27,653 --> 01:34:30,528
+Quería volver a dormir.
+
+1392
+01:34:43,153 --> 01:34:45,945
+Hora de dormir.
+
+1393
+01:34:59,653 --> 01:35:01,403
+Bien.
+
+1394
+01:35:06,528 --> 01:35:08,236
+- No puedo.
+- Escúchame.
+
+1395
+01:35:08,237 --> 01:35:10,569
+- Sí.
+- Tú puedes. Tu madre hizo esto.
+
+1396
+01:35:10,570 --> 01:35:12,236
+Su madre hizo esto.
+
+1397
+01:35:12,237 --> 01:35:14,486
+Así que es momento de que ahondes.
+
+1398
+01:35:14,487 --> 01:35:16,028
+Busca la fuerza.
+
+1399
+01:35:16,862 --> 01:35:19,319
+Porque es hora de conocer a tu hija.
+
+1400
+01:35:19,320 --> 01:35:20,445
+¡Ahora!
+
+1401
+01:35:20,945 --> 01:35:23,694
+Vamos.
+
+1402
+01:35:23,695 --> 01:35:25,194
+La tengo.
+
+1403
+01:35:29,987 --> 01:35:32,486
+<i>♪ ...mación ♪</i>
+
+1404
+01:35:33,612 --> 01:35:37,612
+<i>♪ Y se siente bien ♪</i>
+
+1405
+01:35:38,237 --> 01:35:41,945
+<i>♪ Lanzar los dados ♪</i>
+
+1406
+01:35:43,070 --> 01:35:44,737
+<i>♪ Una o dos veces ♪</i>
+
+1407
+01:35:48,153 --> 01:35:52,237
+<i>♪ Fleez y yo comiendo nueces
+En las hojas ♪</i>
+
+1408
+01:35:52,903 --> 01:35:56,737
+<i>♪ Y bailando canciones de ESG ♪</i>
+
+1409
+01:35:57,487 --> 01:36:01,403
+<i>♪ Fleez y yo comiendo nueces
+En las hojas ♪</i>
+
+1410
+01:36:02,153 --> 01:36:05,902
+<i>♪ Y bailando canciones de ESG ♪</i>
+
+1411
+01:36:05,903 --> 01:36:07,320
+<i>♪ Así ♪</i>
+
+1412
+01:36:24,362 --> 01:36:27,528
+<i>♪ Muy temperamental, sí ♪</i>
+
+1413
+01:36:29,112 --> 01:36:32,278
+<i>♪ Muy temperamental, sí ♪</i>
+
+1414
+01:36:33,487 --> 01:36:37,069
+<i>♪ Muy arriba y abajo ♪</i>
+
+1415
+01:36:37,070 --> 01:36:39,445
+<i>♪ Y por todos lados, cariño ♪</i>
+
+1416
+01:36:42,653 --> 01:36:46,070
+<i>♪ Muy temperamental, sí ♪</i>
+
+1417
+01:36:47,528 --> 01:36:50,820
+<i>♪ Muy temperamental, sí ♪</i>
+
+1418
+01:36:52,153 --> 01:36:55,362
+<i>♪ Muy temperamental, sí ♪</i>
+
+1419
+01:36:56,653 --> 01:37:01,445
+<i>♪ Muy temperamental, sí ♪</i>
+
+1420
+01:37:49,445 --> 01:37:53,487
+<i>♪ Hola, nueva amiga ♪</i>
+
+1421
+01:37:57,028 --> 01:38:00,570
+<i>♪ ¿Qué tal? ♪</i>
+
+1422
+01:38:03,903 --> 01:38:08,528
+<i>♪ ¿Adónde escapas ♪</i>
+
+1423
+01:38:09,695 --> 01:38:13,153
+<i>♪ Para librarte de las penas de verano? ♪</i>
+
+1424
+01:38:16,070 --> 01:38:19,320
+<i>♪ Ardiente de fe ♪</i>
+
+1425
+01:38:20,570 --> 01:38:25,362
+<i>♪ Es una guía increíble ♪</i>
+
+1426
+01:38:26,362 --> 01:38:31,278
+<i>♪ Tus sentimientos no despertarán ♪</i>
+
+1427
+01:38:31,903 --> 01:38:38,612
+<i>♪ Con la luna a tu lado ♪</i>
+
+1428
+01:38:41,528 --> 01:38:48,487
+<i>♪ Creo que me estoy alterando ♪</i>
+
+1429
+01:38:53,778 --> 01:39:00,737
+<i>♪ Encontré una nueva actitud ♪</i>
+
+1430
+01:39:05,945 --> 01:39:12,487
+<i>♪ Escúchame cobrar vida ♪</i>
+
+1431
+01:39:18,112 --> 01:39:24,611
+<i>♪ Encontré una forma de sobrevivir ♪</i>
