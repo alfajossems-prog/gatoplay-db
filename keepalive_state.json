@@ -1,8 +1,8 @@
 {
   "__meta__": {
-    "last_batch_run": 1797506320.675344,
-    "pd_day": "2026-12-17",
-    "pd_bytes_today": 4880062316
+    "last_batch_run": 1797554749.476803,
+    "pd_day": "2026-12-18",
+    "pd_bytes_today": 4901021153
   },
   "urls": {
     "https://voe.sx/e/hkgyoen6apfc": {
@@ -3878,6 +3878,466 @@
       "server": "Streamtape",
       "last_try": 1797506320.644477,
       "last_ok": 1797506320.6444788,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/ioHpXB7B": {
+      "hits": 1,
+      "entry_id": "tmdb_865",
+      "title": "La Carrera Mortal: El sobreviviente",
+      "server": "Pixeldrain",
+      "last_try": 1797549556.435919,
+      "last_ok": 1797549556.4359217,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/Pd5qtx1Y": {
+      "hits": 1,
+      "entry_id": "tmdb_1071585",
+      "title": "M3GAN 2.0",
+      "server": "Pixeldrain",
+      "last_try": 1797549612.6774156,
+      "last_ok": 1797549612.6774182,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/h16GNna4": {
+      "hits": 1,
+      "entry_id": "tmdb_546554",
+      "title": "Entre Navajas y Secretos",
+      "server": "Pixeldrain",
+      "last_try": 1797549787.5930176,
+      "last_ok": 1797549787.5930207,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/P9QlZ9pp7li0OQ0": {
+      "hits": 1,
+      "entry_id": "tmdb_338562",
+      "title": "La ley de Alicia S01E03",
+      "server": "Streamtape",
+      "last_try": 1797549847.3971655,
+      "last_ok": 1797549847.3971667,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/VrvQmgBKkmtKrgJ": {
+      "hits": 1,
+      "entry_id": "tmdb_840464",
+      "title": "El día del fin del mundo: Migración",
+      "server": "Streamtape",
+      "last_try": 1797549875.405925,
+      "last_ok": 1797549875.4059265,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/yoAjJrVxXDF147m": {
+      "hits": 1,
+      "entry_id": "tmdb_281281",
+      "title": "GIGN: Unidad de élite S01E06",
+      "server": "Streamtape",
+      "last_try": 1797549905.0449765,
+      "last_ok": 1797549905.0449789,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/4qj4txmhppyf": {
+      "hits": 0,
+      "entry_id": "tmdb_19901",
+      "title": "La hermandad",
+      "server": "VOE",
+      "last_try": 1797549914.047363,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/uVHRuCes": {
+      "hits": 1,
+      "entry_id": "tmdb_9618",
+      "title": "Tango y Cash",
+      "server": "Pixeldrain",
+      "last_try": 1797549937.763468,
+      "last_ok": 1797549937.7634702,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/0fwvysgrxzsn": {
+      "hits": 1,
+      "entry_id": "tmdb_1100782",
+      "title": "Sonríe 2",
+      "server": "VOE",
+      "last_try": 1797549999.1826415,
+      "last_ok": 1797549999.1826427,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Xkgl1OMam2FD9oA": {
+      "hits": 1,
+      "entry_id": "tmdb_55721",
+      "title": "Damas en Guerra",
+      "server": "Streamtape",
+      "last_try": 1797550027.3066642,
+      "last_ok": 1797550027.306666,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ad2nrpdfwepq": {
+      "hits": 0,
+      "entry_id": "tmdb_4538",
+      "title": "Viaje a Darjeeling",
+      "server": "VOE",
+      "last_try": 1797550036.9445658,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/2q4RwKW4yPfZMka": {
+      "hits": 0,
+      "entry_id": "tmdb_1198984",
+      "title": "Enterramos a los Muertos",
+      "server": "Streamtape",
+      "last_try": 1797550046.4713144,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/isgxixkzk7hu": {
+      "hits": 0,
+      "entry_id": "tmdb_10909",
+      "title": "Kalifornia",
+      "server": "VOE",
+      "last_try": 1797550054.99359,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/CTAbAdXp": {
+      "hits": 1,
+      "entry_id": "tmdb_591",
+      "title": "El Código Da Vinci",
+      "server": "Pixeldrain",
+      "last_try": 1797550385.5654192,
+      "last_ok": 1797550385.5654218,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/lPbRjMrw30u7Qpg": {
+      "hits": 1,
+      "entry_id": "tmdb_10546",
+      "title": "El Cuervo 2: Ciudad de ángeles",
+      "server": "Streamtape",
+      "last_try": 1797550448.915277,
+      "last_ok": 1797550448.9152792,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/UVZh6M8g": {
+      "hits": 1,
+      "entry_id": "tmdb_5994",
+      "title": "Hombre de familia",
+      "server": "Pixeldrain",
+      "last_try": 1797550682.743242,
+      "last_ok": 1797550682.7432454,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/hLnHcBaZ": {
+      "hits": 1,
+      "entry_id": "tmdb_1251",
+      "title": "Cartas desde Iwo Jima",
+      "server": "Pixeldrain",
+      "last_try": 1797550984.7159088,
+      "last_ok": 1797550984.7159119,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/2ncmypjly5ef": {
+      "hits": 1,
+      "entry_id": "tmdb_152760",
+      "title": "Operación monumento",
+      "server": "VOE",
+      "last_try": 1797551048.4815881,
+      "last_ok": 1797551048.4815896,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/Q1CexKGL": {
+      "hits": 1,
+      "entry_id": "tmdb_10657",
+      "title": "La tienda",
+      "server": "Pixeldrain",
+      "last_try": 1797551387.395534,
+      "last_ok": 1797551387.395535,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/1MJgKX23": {
+      "hits": 1,
+      "entry_id": "tmdb_312359",
+      "title": "Dragon Ball Super: Beerus S01E02",
+      "server": "Pixeldrain",
+      "last_try": 1797551588.53769,
+      "last_ok": 1797551588.5376928,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/j215lochqzrv": {
+      "hits": 1,
+      "entry_id": "tmdb_814889",
+      "title": "No te sueltes",
+      "server": "VOE",
+      "last_try": 1797551651.3590314,
+      "last_ok": 1797551651.3590329,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/8AqqN2mj": {
+      "hits": 1,
+      "entry_id": "tmdb_6950",
+      "title": "Epidemia",
+      "server": "Pixeldrain",
+      "last_try": 1797551999.189365,
+      "last_ok": 1797551999.189367,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/57sp8Lxb": {
+      "hits": 1,
+      "entry_id": "tmdb_288672",
+      "title": "Orgullo y prejuicio S01E03",
+      "server": "Pixeldrain",
+      "last_try": 1797552175.2072194,
+      "last_ok": 1797552175.2169764,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/gV7dW1Q2KYiqQ26": {
+      "hits": 1,
+      "entry_id": "tmdb_467905",
+      "title": "Jugada Maestra",
+      "server": "Streamtape",
+      "last_try": 1797552230.6814911,
+      "last_ok": 1797552230.6814926,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/3tCegbMp": {
+      "hits": 1,
+      "entry_id": "tmdb_11812",
+      "title": "La cosa más dulce",
+      "server": "Pixeldrain",
+      "last_try": 1797552526.2976367,
+      "last_ok": 1797552526.2976415,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/iX5xhfn9": {
+      "hits": 1,
+      "entry_id": "tmdb_4836",
+      "title": "No todo es lo que parece",
+      "server": "Pixeldrain",
+      "last_try": 1797552797.2812502,
+      "last_ok": 1797552797.2812536,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/EGwQ3StE": {
+      "hits": 1,
+      "entry_id": "tmdb_10539",
+      "title": "Jim y el durazno gigante",
+      "server": "Pixeldrain",
+      "last_try": 1797553224.6364126,
+      "last_ok": 1797553224.6364155,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/KZzQjGgMvpC0Xy9": {
+      "hits": 1,
+      "entry_id": "tmdb_1375646",
+      "title": "Zona cero",
+      "server": "Streamtape",
+      "last_try": 1797553280.978014,
+      "last_ok": 1797553280.9780152,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/GedjVYJPKDI1kzx": {
+      "hits": 1,
+      "entry_id": "tmdb_88",
+      "title": "Baile caliente (Dirty Dancing)",
+      "server": "Streamtape",
+      "last_try": 1797553309.2121067,
+      "last_ok": 1797553309.2121077,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/owdzYuyc": {
+      "hits": 1,
+      "entry_id": "tmdb_41294",
+      "title": "Por mis pistolas",
+      "server": "Pixeldrain",
+      "last_try": 1797553777.3372982,
+      "last_ok": 1797553777.3373005,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/W9Q0V411yOIbP7Z": {
+      "hits": 1,
+      "entry_id": "tmdb_1151334",
+      "title": "Velocidad salvaje",
+      "server": "Streamtape",
+      "last_try": 1797553831.3695998,
+      "last_ok": 1797553831.3696008,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/gYRlwABQQQuq24R": {
+      "hits": 1,
+      "entry_id": "tmdb_179826",
+      "title": "Odd Thomas: Cazador de fantasmas",
+      "server": "Streamtape",
+      "last_try": 1797553859.8512325,
+      "last_ok": 1797553859.851235,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/muiHerzB": {
+      "hits": 1,
+      "entry_id": "tmdb_290250",
+      "title": "Dos Tipos Peligrosos",
+      "server": "Pixeldrain",
+      "last_try": 1797554245.4257336,
+      "last_ok": 1797554245.4257352,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/idhjfqlkungk": {
+      "hits": 1,
+      "entry_id": "tmdb_1516698",
+      "title": "Sunrise: El último amanecer",
+      "server": "VOE",
+      "last_try": 1797554297.6772034,
+      "last_ok": 1797554297.677205,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/gdz9gjbevav5": {
+      "hits": 1,
+      "entry_id": "tmdb_11259",
+      "title": "Un horizonte lejano",
+      "server": "VOE",
+      "last_try": 1797554326.0893078,
+      "last_ok": 1797554326.0893097,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/74RG6yxk3MHA9BB": {
+      "hits": 1,
+      "entry_id": "tmdb_4858",
+      "title": "Invasores",
+      "server": "Streamtape",
+      "last_try": 1797554354.2997854,
+      "last_ok": 1797554354.2997868,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/XjZQ9lYdpDSDM7J": {
+      "hits": 1,
+      "entry_id": "tmdb_339877",
+      "title": "Cartas de Van Gogh",
+      "server": "Streamtape",
+      "last_try": 1797554384.355127,
+      "last_ok": 1797554384.3551283,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/wyvboan2phyd": {
+      "hits": 1,
+      "entry_id": "tmdb_257444",
+      "title": "El Niño",
+      "server": "VOE",
+      "last_try": 1797554414.2830093,
+      "last_ok": 1797554414.2830107,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/hec2shvjiz92": {
+      "hits": 1,
+      "entry_id": "tmdb_11812",
+      "title": "La cosa más dulce",
+      "server": "VOE",
+      "last_try": 1797554444.235701,
+      "last_ok": 1797554444.2357028,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/9yblcg0piyqw": {
+      "hits": 0,
+      "entry_id": "tmdb_1027618",
+      "title": "De sombra y silencio",
+      "server": "VOE",
+      "last_try": 1797554452.8703403,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/0clzxromvbzm": {
+      "hits": 1,
+      "entry_id": "tmdb_1119878",
+      "title": "Riesgo bajo cero: Venganza",
+      "server": "VOE",
+      "last_try": 1797554482.9124708,
+      "last_ok": 1797554482.9124725,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ex4guv3wjhw1": {
+      "hits": 0,
+      "entry_id": "tmdb_1287536",
+      "title": "Dora y la Búsqueda del Sol Dorado",
+      "server": "VOE",
+      "last_try": 1797554492.5601358,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/VGdZRZrV6bcKA4O": {
+      "hits": 1,
+      "entry_id": "tmdb_11001",
+      "title": "De ladrón a policía",
+      "server": "Streamtape",
+      "last_try": 1797554522.4274852,
+      "last_ok": 1797554522.4274864,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/84b6rJoxzvClz3": {
+      "hits": 1,
+      "entry_id": "tmdb_13576",
+      "title": "Michael Jackson: Esto es todo",
+      "server": "Streamtape",
+      "last_try": 1797554550.3863132,
+      "last_ok": 1797554550.3863144,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/kgosgbx5niw8": {
+      "hits": 1,
+      "entry_id": "tmdb_51170",
+      "title": "Open Season 3: Más salvajes que nunca",
+      "server": "VOE",
+      "last_try": 1797554581.2194934,
+      "last_ok": 1797554581.2194946,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/D0WRleBP32uAxD": {
+      "hits": 0,
+      "entry_id": "tmdb_1314481",
+      "title": "El diablo viste a la moda 2",
+      "server": "Streamtape",
+      "last_try": 1797554590.467525,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/kszcqkqdwkwu": {
+      "hits": 0,
+      "entry_id": "tmdb_803796",
+      "title": "Las guerreras k-pop",
+      "server": "VOE",
+      "last_try": 1797554600.1249661,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/7kVAP4xGk9iAryW": {
+      "hits": 1,
+      "entry_id": "tmdb_10990",
+      "title": "Abuso de poder",
+      "server": "Streamtape",
+      "last_try": 1797554630.0845006,
+      "last_ok": 1797554630.0845022,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/2koxOqqmLBtZgBv": {
+      "hits": 1,
+      "entry_id": "tmdb_1811785",
+      "title": "Family Guy: The Simpsons Guy",
+      "server": "Streamtape",
+      "last_try": 1797554658.4031332,
+      "last_ok": 1797554658.4031355,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ZVGkbBoBZVfo1q": {
+      "hits": 1,
+      "entry_id": "tmdb_2898",
+      "title": "Mejor... Imposible",
+      "server": "Streamtape",
+      "last_try": 1797554688.2066169,
+      "last_ok": 1797554688.206618,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Qaw1o1bKMjS0mkL": {
+      "hits": 1,
+      "entry_id": "tmdb_33602",
+      "title": "Temple Grandin",
+      "server": "Streamtape",
+      "last_try": 1797554717.6189597,
+      "last_ok": 1797554717.6189613,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/rvpkkxv7uu01": {
+      "hits": 1,
+      "entry_id": "tmdb_241554",
+      "title": "Una noche para sobrevivir",
+      "server": "VOE",
+      "last_try": 1797554745.7327588,
+      "last_ok": 1797554745.73276,
       "last_status": "OK"
     }
   }
