@@ -1,8 +1,8 @@
 {
   "__meta__": {
-    "last_batch_run": 1797554749.476803,
+    "last_batch_run": 1797598932.5940454,
     "pd_day": "2026-12-18",
-    "pd_bytes_today": 4901021153
+    "pd_bytes_today": 5138264138
   },
   "urls": {
     "https://voe.sx/e/hkgyoen6apfc": {
@@ -4339,6 +4339,323 @@
       "last_try": 1797554745.7327588,
       "last_ok": 1797554745.73276,
       "last_status": "OK"
+    },
+    "https://voe.sx/e/gfq0wfya8vyw": {
+      "hits": 1,
+      "entry_id": "tmdb_69645",
+      "title": "Un Quijote sin mancha",
+      "server": "VOE",
+      "last_try": 1797597982.9917674,
+      "last_ok": 1797597982.991769,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/YOq8L4YYA0Tv8xY": {
+      "hits": 1,
+      "entry_id": "tmdb_1446943",
+      "title": "Lo mejor del mundo",
+      "server": "Streamtape",
+      "last_try": 1797598012.2301922,
+      "last_ok": 1797598012.230194,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/APj12kPgR1UX78d": {
+      "hits": 1,
+      "entry_id": "tmdb_41300",
+      "title": "Si yo fuera diputado",
+      "server": "Streamtape",
+      "last_try": 1797598042.6409702,
+      "last_ok": 1797598042.6409717,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/7a5fSQXB": {
+      "hits": 1,
+      "entry_id": "tmdb_103663",
+      "title": "La caza",
+      "server": "Pixeldrain",
+      "last_try": 1797598058.8973145,
+      "last_ok": 1797598058.8973174,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/wdRVGVwGKzSWdX": {
+      "hits": 1,
+      "entry_id": "tmdb_1047373",
+      "title": "La hora del silencio",
+      "server": "Streamtape",
+      "last_try": 1797598115.6562073,
+      "last_ok": 1797598115.656209,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/P6eOlwK0KXs0dDw": {
+      "hits": 1,
+      "entry_id": "tmdb_246569",
+      "title": "Jinxed: Cuestión de Suerte",
+      "server": "Streamtape",
+      "last_try": 1797598145.103036,
+      "last_ok": 1797598145.1030369,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/zckjv7vhatna": {
+      "hits": 0,
+      "entry_id": "tmdb_11172",
+      "title": "Letra y música",
+      "server": "VOE",
+      "last_try": 1797598154.930764,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/YWYVQ1qalKHLO7": {
+      "hits": 1,
+      "entry_id": "tmdb_1160018",
+      "title": "Kill: Masacre en el tren",
+      "server": "Streamtape",
+      "last_try": 1797598184.1163535,
+      "last_ok": 1797598184.1163554,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ut3sn6a2w8mv": {
+      "hits": 1,
+      "entry_id": "tmdb_522627",
+      "title": "Los Caballeros",
+      "server": "VOE",
+      "last_try": 1797598212.4611974,
+      "last_ok": 1797598212.4611988,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/8XjDwy7JyLFoxja": {
+      "hits": 1,
+      "entry_id": "tmdb_1451344",
+      "title": "Maridos en acción",
+      "server": "Streamtape",
+      "last_try": 1797598242.766775,
+      "last_ok": 1797598242.766776,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/b1D4mwG4g9hPz71": {
+      "hits": 1,
+      "entry_id": "tmdb_18585",
+      "title": "Recetas del alma",
+      "server": "Streamtape",
+      "last_try": 1797598272.7471073,
+      "last_ok": 1797598272.7471085,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/XWoXj6xjRGcDV48": {
+      "hits": 1,
+      "entry_id": "tmdb_299536",
+      "title": "Avengers: Infinity War",
+      "server": "Streamtape",
+      "last_try": 1797598304.6473894,
+      "last_ok": 1797598304.6473906,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Xw8o6Dq1eXcDDAQ": {
+      "hits": 1,
+      "entry_id": "tmdb_508947",
+      "title": "Red",
+      "server": "Streamtape",
+      "last_try": 1797598334.1446073,
+      "last_ok": 1797598334.1446085,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/xeRbARJeAXTke98": {
+      "hits": 1,
+      "entry_id": "tmdb_37707",
+      "title": "Splice: Experimento Mortal",
+      "server": "Streamtape",
+      "last_try": 1797598363.6586685,
+      "last_ok": 1797598363.6586697,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ZJ4Yw31ey9tq0Gp": {
+      "hits": 1,
+      "entry_id": "tmdb_1191605",
+      "title": "Una muerte silenciosa",
+      "server": "Streamtape",
+      "last_try": 1797598393.2670338,
+      "last_ok": 1797598393.267036,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/jvq4BkLjWjuzZAb": {
+      "hits": 1,
+      "entry_id": "tmdb_287620",
+      "title": "Stuart no logra salvar el Universo S01E01",
+      "server": "Streamtape",
+      "last_try": 1797598423.6511204,
+      "last_ok": 1797598423.6511219,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/BY7wXyOqqrhydl8": {
+      "hits": 1,
+      "entry_id": "tmdb_102899",
+      "title": "Ant-Man: El hombre Hormiga",
+      "server": "Streamtape",
+      "last_try": 1797598452.6647568,
+      "last_ok": 1797598452.6647592,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/MjDwOWbGbztmVq6": {
+      "hits": 1,
+      "entry_id": "tmdb_9535",
+      "title": "Analízame",
+      "server": "Streamtape",
+      "last_try": 1797598482.6465132,
+      "last_ok": 1797598482.6465142,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/1rreeopvawch": {
+      "hits": 0,
+      "entry_id": "tmdb_7214",
+      "title": "Juego de Honor",
+      "server": "VOE",
+      "last_try": 1797598493.2868302,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/oj8ukl9aclng": {
+      "hits": 0,
+      "entry_id": "tmdb_40996",
+      "title": "El bombero atómico",
+      "server": "VOE",
+      "last_try": 1797598503.5623648,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/J04pmZ9Pq0CjDdw": {
+      "hits": 1,
+      "entry_id": "tmdb_25405",
+      "title": "Regresando a Casa",
+      "server": "Streamtape",
+      "last_try": 1797598535.0582223,
+      "last_ok": 1797598535.0582247,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/nwgdks0hodfv": {
+      "hits": 0,
+      "entry_id": "tmdb_250670",
+      "title": "Maxton Hall: Un mundo entre nosotros S03E04",
+      "server": "VOE",
+      "last_try": 1797598545.5542774,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/28aWVjDVQzfZwdk": {
+      "hits": 1,
+      "entry_id": "tmdb_9366",
+      "title": "Brasco",
+      "server": "Streamtape",
+      "last_try": 1797598573.392837,
+      "last_ok": 1797598573.3928392,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/W3Lz3ZgMGJCbxg8": {
+      "hits": 1,
+      "entry_id": "tmdb_1236470",
+      "title": "A través del fuego",
+      "server": "Streamtape",
+      "last_try": 1797598602.3796763,
+      "last_ok": 1797598602.380019,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/9eezZRXMPjiagb0": {
+      "hits": 1,
+      "entry_id": "tmdb_281281",
+      "title": "GIGN: Unidad de élite S01E01",
+      "server": "Streamtape",
+      "last_try": 1797598635.0746987,
+      "last_ok": 1797598635.0747,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/4PLRbmeqw6SKg7w": {
+      "hits": 1,
+      "entry_id": "tmdb_42684",
+      "title": "Skyline: La invasión",
+      "server": "Streamtape",
+      "last_try": 1797598667.829588,
+      "last_ok": 1797598667.8295896,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/0ro6q8jBWBhbqDe": {
+      "hits": 1,
+      "entry_id": "tmdb_309924",
+      "title": "Una cenicienta de moda",
+      "server": "Streamtape",
+      "last_try": 1797598707.614996,
+      "last_ok": 1797598707.6149988,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/1bu7q413ajqi": {
+      "hits": 0,
+      "entry_id": "tmdb_39254",
+      "title": "Gigantes de Acero",
+      "server": "VOE",
+      "last_try": 1797598720.0566428,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/l3e6dvpzpk3z": {
+      "hits": 1,
+      "entry_id": "tmdb_553839",
+      "title": "Saga of Tanya the Evil: The Movie",
+      "server": "VOE",
+      "last_try": 1797598752.95697,
+      "last_ok": 1797598752.9569736,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/79qYjvwwyOTAqm7": {
+      "hits": 1,
+      "entry_id": "tmdb_277",
+      "title": "Inframundo",
+      "server": "Streamtape",
+      "last_try": 1797598781.2233686,
+      "last_ok": 1797598781.2233694,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ywwwvRpL16cowV": {
+      "hits": 1,
+      "entry_id": "tmdb_9489",
+      "title": "Tienes Un E-mail",
+      "server": "Streamtape",
+      "last_try": 1797598810.2113173,
+      "last_ok": 1797598810.211319,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/P3Oz00jdQMs07w1": {
+      "hits": 1,
+      "entry_id": "tmdb_1216780",
+      "title": "Tonterías de amor",
+      "server": "Streamtape",
+      "last_try": 1797598845.1114545,
+      "last_ok": 1797598845.1114564,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/eufldsbav85o": {
+      "hits": 0,
+      "entry_id": "tmdb_83533",
+      "title": "Avatar: Fuego y ceniza",
+      "server": "VOE",
+      "last_try": 1797598858.6035624,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/ffzqo3ih3xxx": {
+      "hits": 1,
+      "entry_id": "tmdb_331979",
+      "title": "Delirio Mortal S01E03",
+      "server": "VOE",
+      "last_try": 1797598892.1680684,
+      "last_ok": 1797598892.16807,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/mzebzvvnyai0": {
+      "hits": 1,
+      "entry_id": "tmdb_8326",
+      "title": "El misterio de los excavadores",
+      "server": "VOE",
+      "last_try": 1797598922.641323,
+      "last_ok": 1797598922.6413257,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/xp6acowkyjn0": {
+      "hits": 0,
+      "entry_id": "tmdb_287620",
+      "title": "Stuart no logra salvar el Universo S01E02",
+      "server": "VOE",
+      "last_try": 1797598932.5793169,
+      "last_status": "NOT_FOUND"
     }
   }
 }
