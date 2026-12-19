@@ -1,0 +1,3972 @@
+1
+00:00:25,450 --> 00:00:26,850
+<i>I was totin' my pack</i>
+
+2
+00:00:26,950 --> 00:00:29,050
+<i>Along the dusty Winnemucca road</i>
+
+3
+00:00:30,350 --> 00:00:32,150
+<i>When along came a semi</i>
+
+4
+00:00:32,150 --> 00:00:34,250
+<i>With a high and canvas covered load</i>
+
+5
+00:00:35,250 --> 00:00:36,950
+<i>"If you're going to Winnemucca, Mack</i>
+
+6
+00:00:37,150 --> 00:00:39,150
+<i>With me you can ride."</i>
+
+7
+00:00:39,750 --> 00:00:41,650
+<i>So I climbed into the cab</i>
+
+8
+00:00:41,650 --> 00:00:44,050
+<i>And then I settled down inside</i>
+
+9
+00:00:45,450 --> 00:00:47,450
+<i>He  asked me if I'd seen a road</i>
+
+10
+00:00:47,450 --> 00:00:49,350
+<i>With so much dust and sand</i>
+
+11
+00:00:49,550 --> 00:00:50,050
+<i>And I said,</i>
+
+12
+00:00:50,550 --> 00:00:54,650
+<i>"Listen, I've traveled every road in
+this here land."</i>
+
+13
+00:00:55,350 --> 00:00:57,050
+<i>I've been everywhere, man</i>
+
+14
+00:00:57,350 --> 00:00:58,950
+<i>I've been everywhere, man</i>
+
+15
+00:00:59,350 --> 00:01:01,150
+<i>'Cross the deserts bare, man</i>
+
+16
+00:01:01,350 --> 00:01:03,450
+<i>I've  breathed the mountain air, man</i>
+<b>"EL VUELO DEL FÉNIX"</b>
+
+17
+00:01:03,450 --> 00:01:05,450
+<i>Of travel, I've had my share, man</i>
+<b>"EL VUELO DEL FÉNIX"</b>
+
+18
+00:01:05,750 --> 00:01:07,750
+<i>I've been everywhere.</i>
+
+19
+00:01:08,950 --> 00:01:11,150
+<i>I've been to  Reno, Chicago, Fargo, Minnesota,</i>
+
+20
+00:01:11,150 --> 00:01:13,350
+<i>Buffalo, Toronto, Winslow, Sarasota,</i>
+
+21
+00:01:13,350 --> 00:01:15,450
+<i>Wichita, Tulsa, Ottawa, Oklahoma,</i>
+
+22
+00:01:15,450 --> 00:01:17,650
+<i>Tampa, Panama, Mattawa, La Paloma,</i>
+
+23
+00:01:17,650 --> 00:01:19,850
+<i>Bangor, Baltimore, Salvador, Amarillo,</i>
+
+24
+00:01:19,850 --> 00:01:21,950
+<i>Tocopilla, Barranquilla, and Padilla, I'm a killer.</i>
+
+25
+00:01:22,150 --> 00:01:23,650
+<i>I've been everywhere, man</i>
+
+26
+00:01:23,950 --> 00:01:25,750
+<i>I've been everywhere, man</i>
+
+27
+00:01:26,050 --> 00:01:27,950
+<i>'Cross the deserts bare, man</i>
+
+28
+00:01:28,150 --> 00:01:29,950
+<i>I've  breathed the mountain air, man</i>
+
+29
+00:01:30,250 --> 00:01:32,150
+<i>Of travel, I've had my share, man</i>
+
+30
+00:01:32,450 --> 00:01:34,950
+<i>I've been everywhere.</i>
+
+31
+00:01:36,750 --> 00:01:39,050
+<i>I've been to Boston, Charleston,
+Dayton, Louisiana,</i>
+
+32
+00:01:39,050 --> 00:01:41,250
+<i>Washington, Houston, Kingston, Texarkana,</i>
+
+33
+00:01:41,250 --> 00:01:43,350
+<i>Monterey, Ferriday, Santa Fe, Tallapoosa</i>
+
+34
+00:01:43,350 --> 00:01:45,650
+<i>Glen Rock, Black Rock, Little Rock, Oskaloosa,</i>
+
+35
+00:01:45,650 --> 00:01:47,550
+<i>Tennessee, Hennessey, Chicopee, Spirit Lake,</i>
+
+36
+00:01:47,550 --> 00:01:50,050
+<i>Grand Lake, Devil's Lake, Crater Lake,
+for Pete's sake...</i>
+
+37
+00:01:50,050 --> 00:01:51,550
+<i>I've been everywhere, man</i>
+
+38
+00:01:51,850 --> 00:01:53,650
+<i>I've been everywhere, man</i>
+
+39
+00:01:53,950 --> 00:01:55,850
+<i>'Cross the deserts bare, man</i>
+
+40
+00:01:56,150 --> 00:01:57,950
+<i>I've  breathed the mountain air, man</i>
+
+41
+00:01:58,250 --> 00:02:00,150
+<i>Of travel, I've had my share, man</i>
+
+42
+00:02:00,350 --> 00:02:02,850
+<i>I've been everywhere.</i>
+
+43
+00:02:04,450 --> 00:02:07,150
+<i>I've been to Louisville, Nashville,
+Knoxville, Ombabika,</i>
+
+44
+00:02:07,150 --> 00:02:09,050
+<i>Shefferville, Jacksonville, Waterville, Costa Rica,</i>
+
+45
+00:02:09,050 --> 00:02:11,250
+<i>Pittsfield, Springfield, Bakersfield, Shreveport,</i>
+
+46
+00:02:11,250 --> 00:02:13,250
+<i>Hackensack, Cadillac, Fond-Du-Lac, Davenport,</i>
+
+47
+00:02:13,250 --> 00:02:15,350
+<i>Idaho, Jellicoe, Argentina, Diamontina,</i>
+
+48
+00:02:15,350 --> 00:02:17,750
+<i>Pasadena, Catalina, see what I mean...</i>
+
+49
+00:02:17,750 --> 00:02:19,650
+<i>I've been everywhere, man</i>
+
+50
+00:02:19,650 --> 00:02:21,750
+<i>I've been everywhere, man</i>
+
+51
+00:02:21,750 --> 00:02:23,850
+<i>'Cross the deserts bare, man</i>
+
+52
+00:02:23,850 --> 00:02:25,950
+<i>I've breathed the mountain air, man</i>
+
+53
+00:02:25,950 --> 00:02:28,050
+<i>Of travel, I've had my share, man</i>
+
+54
+00:02:28,050 --> 00:02:30,150
+<i>I've been everywhere.</i>
+
+55
+00:02:32,150 --> 00:02:34,650
+<i>I've been to Pittsburgh, Parkersburg,
+Gravellburg, Colorado,</i>
+
+56
+00:02:34,650 --> 00:02:36,750
+<i>Ellensburg, Rexburg, Vicksburg, Eldorado,</i>
+
+57
+00:02:36,750 --> 00:02:38,950
+<i>Larrimore, Atmore, Haverstraw, Chattanika,</i>
+
+58
+00:02:38,950 --> 00:02:40,950
+<i>Chaska, Nebraska, Alaska, Opelika,</i>
+
+59
+00:02:40,950 --> 00:02:43,250
+<i>Baraboo, Waterloo, Kalamazoo, Kansas City,</i>
+
+60
+00:02:43,250 --> 00:02:45,650
+<i>Sioux City, Cedar City, Dodge City,
+what a pity...</i>
+
+61
+00:02:45,650 --> 00:02:47,050
+<i>I've been everywhere, man</i>
+
+62
+00:02:47,250 --> 00:02:49,150
+<i>I've been everywhere, man</i>
+
+63
+00:02:49,650 --> 00:02:51,450
+<i>'Cross the deserts bare, man</i>
+
+64
+00:02:51,650 --> 00:02:53,550
+<i>I've  breathed the mountain air, man</i>
+
+65
+00:02:53,750 --> 00:02:55,250
+<i>Of travel, I've had my share, man</i>
+
+66
+00:02:55,750 --> 00:02:57,250
+<i>I've been everywhere</i>
+
+67
+00:03:01,150 --> 00:03:03,150
+<i>I've been everywhere</i>
+
+68
+00:03:03,450 --> 00:03:07,250
+¿Oigan chicos, qué
+creen de esos payasos?
+
+69
+00:03:07,750 --> 00:03:10,950
+No lo sé, pero no estoy
+esperando una sorpresa.
+
+70
+00:03:11,250 --> 00:03:14,050
+¿Oye Rod, a donde vas?
+
+71
+00:03:14,450 --> 00:03:18,550
+- A empacar.
+- Ya hemos terminado.
+
+72
+00:03:22,250 --> 00:03:24,950
+Pozo de Prueba Amacore #19
+Cuenca del Tangsang, Mongolia.
+
+73
+00:03:39,250 --> 00:03:45,150
+- Esto es una mierda, tu sabías de esto.
+- Kelly, ¿en qué te puedo ayudar?
+
+74
+00:03:45,450 --> 00:03:46,850
+Me estás cerrando.
+
+75
+00:03:47,050 --> 00:03:49,550
+Yo no te estoy cerrando, es Atlanta.
+
+76
+00:03:49,850 --> 00:03:54,450
+- Pero dijiste que me apoyarías.
+- Y tu dijiste que encontrarías petróleo.
+
+77
+00:04:19,550 --> 00:04:21,450
+¿Frank Towns?
+
+78
+00:04:22,350 --> 00:04:24,550
+Hola, soy Kelly Johnson.
+
+79
+00:04:24,650 --> 00:04:27,350
+- Hola Kelly.
+- Esta es mi plataforma.
+
+80
+00:04:27,450 --> 00:04:33,250
+-¿Cuanto tenemos?
+- Lo que demore cerrar el pozo y motar a la gente.
+
+81
+00:04:35,850 --> 00:04:41,450
+Esto es una mierda, no puedes
+llegar así no más y cerrarnos.
+
+82
+00:04:43,650 --> 00:04:45,350
+Pues sólo observa.
+
+83
+00:04:45,850 --> 00:04:50,250
+Si ya he oído tu reputación,
+Towns-ciérralo-todo.
+
+84
+00:04:50,550 --> 00:04:52,550
+Pensé que era broma.
+
+85
+00:04:52,950 --> 00:04:57,350
+Sabes, si metes la pata,
+pagas el precio de hacerlo.
+
+86
+00:04:58,050 --> 00:05:00,250
+Aquí nadie metió la pata.
+
+87
+00:05:01,650 --> 00:05:05,550
+Bueno, alguien en algún lugar
+piensa que si metiste la pata.
+
+88
+00:05:07,450 --> 00:05:10,650
+Me debes 10, es una pelirroja.
+
+89
+00:05:15,050 --> 00:05:18,450
+De veras que disfrutas
+tu trabajo, ¿no es así?
+
+90
+00:05:18,750 --> 00:05:21,250
+Te llamas Kelly, ¿cierto?
+
+91
+00:05:22,350 --> 00:05:26,850
+Hay algunas cosas que disfruto, y que
+me rompan las pelotas en lo que trabajo,
+
+92
+00:05:26,850 --> 00:05:31,850
+no es una de ellas. Empaca tus mierdas,
+recoge a tu tropa, y suban al avión.
+
+93
+00:05:31,850 --> 00:05:36,250
+Por cierto, cuando lleguemos
+a Beijing, todo terminará.
+
+94
+00:05:36,250 --> 00:05:39,150
+- Que tengas un buen día.
+- Muchas gracias.
+
+95
+00:05:39,250 --> 00:05:40,650
+- A.J....
+- Si.
+
+96
+00:05:40,650 --> 00:05:43,150
+Saquemos esta basura de aquí.
+
+97
+00:05:56,550 --> 00:06:03,750
+Estas plataformas, arrastran a
+los tipos más tristes del mundo.
+
+98
+00:06:03,750 --> 00:06:05,650
+¿Necesitan un poco de ayuda?
+
+99
+00:06:05,750 --> 00:06:08,150
+Y diremos gracias.
+
+100
+00:06:10,150 --> 00:06:12,550
+Vamos a subir esta mierda.
+
+101
+00:06:12,850 --> 00:06:14,450
+Vamos ayúdame...
+
+102
+00:06:16,350 --> 00:06:18,750
+Qué clase de equipo.
+
+103
+00:06:28,750 --> 00:06:30,550
+Oye vamos...
+
+104
+00:06:30,950 --> 00:06:33,650
+Espera, tu sabes que yo siempre
+hago esto cuando subo a un avión.
+
+105
+00:06:33,650 --> 00:06:36,450
+Es para la buena suerte,
+nunca me he estrellado.
+
+106
+00:06:36,450 --> 00:06:39,150
+Si sigues hablando así, nos embarcarás.
+
+107
+00:06:42,150 --> 00:06:44,050
+Oye calma todo el mundo.
+
+108
+00:06:44,350 --> 00:06:47,450
+- Chicas relájense.
+- ¿Quieres intentar sentarme a empujones?
+
+109
+00:06:47,450 --> 00:06:49,850
+Tu debes ser Rodney.
+
+110
+00:06:50,350 --> 00:06:53,950
+Conocí a un tipo que
+trabajó contigo en Kuwait.
+
+111
+00:06:54,050 --> 00:06:57,650
+¿No cerraron esa plataforma también?
+
+112
+00:06:57,650 --> 00:07:01,750
+¿Cual es tu problema? Somos nosotros los
+que estamos perdiendo nuestro trabajo.
+
+113
+00:07:01,850 --> 00:07:07,150
+Pues nosotros somos los que tenemos que volar
+a este fin del mundo, para recoger la basura.
+
+114
+00:07:07,250 --> 00:07:08,350
+Ya dejen eso...
+
+115
+00:07:08,450 --> 00:07:12,050
+Que tengan un viaje seguro, chicas.
+
+116
+00:07:19,550 --> 00:07:26,050
+Quizás estés más cómodos
+con ellos, allá atrás.
+
+117
+00:07:32,850 --> 00:07:37,450
+- Ya estás tarde.
+- No te encariñes con el reloj, lo quiero de vuelta.
+
+118
+00:07:37,950 --> 00:07:40,950
+- ¿Ya estamos listos?
+- Parece que queda uno más.
+
+119
+00:07:40,950 --> 00:07:42,550
+No puede ser.
+
+120
+00:07:42,550 --> 00:07:44,450
+Todos están aquí.
+
+121
+00:07:47,450 --> 00:07:50,950
+Parece que necesito un
+aventón hasta Beijing.
+
+122
+00:07:51,050 --> 00:07:54,950
+En este vuelo no.
+
+123
+00:07:55,650 --> 00:07:58,350
+¿Alguien conoce a este tipo?
+
+124
+00:07:58,450 --> 00:08:01,350
+Es una larga historia.
+
+125
+00:08:07,450 --> 00:08:11,450
+Sube a bordo. A.J.
+comienza el procedimiento.
+
+126
+00:08:11,450 --> 00:08:14,150
+Por supuesto Frank.
+
+127
+00:08:23,950 --> 00:08:31,750
+Todos liso señor Presidente, creo
+que es hora de hacer el chequeo.
+
+128
+00:08:32,150 --> 00:08:35,050
+Bueno, está bien amigo, adelante.
+
+129
+00:08:35,050 --> 00:08:38,050
+Permíteme coger mi boletín.
+
+130
+00:08:38,050 --> 00:08:42,850
+- ¿Cinturón de seguridad?
+- Siempre me gusta estar amarrado.
+
+131
+00:08:45,650 --> 00:08:53,250
+- ¿Ventanas y salidas al exterior?
+- Cerradas y seguras, para que nadie moleste.
+
+132
+00:09:02,050 --> 00:09:07,350
+- Retro-inyección. -
+Eso dijo ella, listo.
+
+133
+00:09:07,450 --> 00:09:13,450
+- Mandos.
+- Listos y sueltos, como los tuyos.
+
+134
+00:09:13,550 --> 00:09:19,050
+- Y último los alerones.
+- Ya estamos en camino a casa.
+
+135
+00:09:19,150 --> 00:09:22,550
+Ya estamos listos para el despegue.
+¿Vas a besar a tu hombre de suerte?
+
+136
+00:09:22,650 --> 00:09:24,150
+Ya lo estoy haciendo.
+
+137
+00:09:24,150 --> 00:09:26,550
+Esta despejado por acá.
+
+138
+00:09:26,550 --> 00:09:28,150
+Aquí vamos.
+
+139
+00:10:08,350 --> 00:10:12,250
+Mi esposa estaba en cinta
+cando me fui, aún no lo conozco.
+
+140
+00:10:12,350 --> 00:10:16,050
+Es muy lindo, debes estar
+ansioso por volver a casa.
+
+141
+00:10:16,050 --> 00:10:18,050
+No tienes idea.
+
+142
+00:10:19,950 --> 00:10:22,550
+¿Quieres ver a mi familia?
+
+143
+00:10:22,550 --> 00:10:24,950
+Mira esto, es mi vida entera.
+
+144
+00:10:24,950 --> 00:10:28,450
+Cuando vuelva a casa,
+voy a abrir u restaurante.
+
+145
+00:10:28,450 --> 00:10:33,050
+Si, La Tienda del
+Salchichón de Sammy y Sandra.
+
+146
+00:10:33,150 --> 00:10:35,250
+Me parece conocida.
+
+147
+00:10:35,350 --> 00:10:39,650
+- De qué hablas, no la conoces.
+- Si, si la conozco.
+
+148
+00:10:39,650 --> 00:10:44,150
+Si ahora si sé quien es.
+
+149
+00:11:02,550 --> 00:11:04,650
+Esta es grande Frank.
+
+150
+00:11:05,050 --> 00:11:06,250
+¿Qué quieres hacer?
+
+151
+00:11:06,650 --> 00:11:09,950
+- Vuelve a besar al tipo ese de suerte.
+- Frank!
+
+152
+00:11:10,150 --> 00:11:14,950
+Si volvemos tendremos que rellenar el
+tanque, quien sabe cuanto demore eso.
+
+153
+00:11:15,250 --> 00:11:21,050
+Nunca he vito una tan alta, tendremos
+que subir a unos 700 pies por minuto.
+
+154
+00:11:21,550 --> 00:11:23,350
+Tu eres el jefe Frank.
+
+155
+00:11:40,250 --> 00:11:42,050
+Por Dios.
+
+156
+00:11:43,350 --> 00:11:45,350
+¿Qué demonios fue eso?
+
+157
+00:11:45,350 --> 00:11:47,050
+Fue la antena.
+
+158
+00:11:47,150 --> 00:11:50,750
+- Genial.
+- Iré atrás a calmar los ánimos.
+
+159
+00:11:50,850 --> 00:11:52,350
+Entendido.
+
+160
+00:11:54,750 --> 00:11:57,250
+Una ves más saludos chicas.
+
+161
+00:11:57,250 --> 00:12:00,450
+Como un viajero frecuente,
+les digo que tenemos
+
+162
+00:12:00,450 --> 00:12:05,750
+turbulencia esta mañana, les
+pido que permanezcan sentados,
+
+163
+00:12:05,750 --> 00:12:10,050
+y que no se caguen los
+pantalones, y ensucien mi avión.
+
+164
+00:12:10,050 --> 00:12:11,750
+¿Qué fue ese sonido?
+
+165
+00:12:11,850 --> 00:12:13,350
+Todo está bien.
+
+166
+00:12:13,350 --> 00:12:16,350
+El viento se llevó la antena,
+pero seguiremos adelante.
+
+167
+00:12:16,350 --> 00:12:20,450
+- ¿La antena para la radio?
+- No, la del TV satelital.
+
+168
+00:12:21,350 --> 00:12:22,150
+Entonces viremos.
+
+169
+00:12:22,550 --> 00:12:23,650
+Muchas gracias.
+
+170
+00:12:56,050 --> 00:12:58,150
+¡Permiso, permiso!
+
+171
+00:12:58,250 --> 00:13:02,850
+- ¿Intentan sobre volar la tormenta?
+- Cierra la puerta y vuelve a tu puesto.
+
+172
+00:13:02,850 --> 00:13:06,350
+- Creo que estamos muy pesados.
+- Quieres encargarte.
+
+173
+00:13:06,350 --> 00:13:11,850
+- Parece que se está elevando.
+- Le daremos la vuelta.
+
+174
+00:13:11,850 --> 00:13:19,050
+- Rumbo 180 al sur. Con 200 millas será suficiente.
+- Entendido, 180.
+
+175
+00:13:24,150 --> 00:13:28,450
+No lo lograremos, el
+avión está pasado de peso.
+
+176
+00:13:40,150 --> 00:13:43,650
+Bien, le daremos la vuelta.
+
+177
+00:13:47,950 --> 00:13:50,950
+OH Dios.
+
+178
+00:13:52,250 --> 00:13:53,250
+¡Vamos!
+
+179
+00:13:57,650 --> 00:14:01,150
+Estamos en problema A.J. Revisa el mapa.
+
+180
+00:14:01,250 --> 00:14:04,150
+Busca el lugar más
+cercano para aterrizar.
+
+181
+00:14:04,150 --> 00:14:08,050
+Lo mejor que hay está a
+300 millas de la cuenca.
+
+182
+00:14:08,150 --> 00:14:10,950
+Quizás podamos pasarle.
+
+183
+00:14:17,150 --> 00:14:21,450
+Este es el Amacore
+Transporte 873, cambio.
+
+184
+00:14:26,650 --> 00:14:29,750
+Repito estamos a 40 grados
+y 9 minutos latitud norte.
+
+185
+00:14:29,750 --> 00:14:33,450
+84 grados y 42 minutos,
+al este de la longitud.
+
+186
+00:14:33,450 --> 00:14:34,850
+Aquí vamos.
+
+187
+00:14:34,850 --> 00:14:39,050
+- ¿Vas a bajar el tren de aterrizaje?
+- Si no es ahora, no podremos bajarla luego.
+
+188
+00:14:39,050 --> 00:14:42,650
+¡Auxilio, auxilio!
+
+189
+00:14:42,650 --> 00:14:45,250
+¿Alguna estación me copia?
+
+190
+00:14:45,250 --> 00:14:48,250
+A.J. prepara a los pasajeros.
+
+191
+00:14:52,550 --> 00:14:55,050
+Escuchen, tenemos problemas.
+
+192
+00:14:56,050 --> 00:15:00,050
+Parece que tenemos que
+hacer un aterrizaje forzoso.
+
+193
+00:15:00,050 --> 00:15:05,950
+Asegúrense que están bien amarrados.
+Y si creen en Dios, pídanle.
+
+194
+00:15:16,850 --> 00:15:19,250
+¡OH Dios!
+
+195
+00:15:19,250 --> 00:15:20,750
+¡A.J!
+
+196
+00:15:26,950 --> 00:15:29,950
+¡Vamos nena, vamos!
+
+197
+00:15:33,050 --> 00:15:38,250
+¡Mierda!
+
+198
+00:17:34,450 --> 00:17:38,750
+¿Están todos bien?
+
+199
+00:17:42,150 --> 00:17:44,650
+¿Están todos bien?
+
+200
+00:17:44,750 --> 00:17:46,650
+¡A.J!
+
+201
+00:17:50,850 --> 00:17:52,250
+¡A.J!
+
+202
+00:17:54,050 --> 00:17:55,350
+Estoy bien.
+
+203
+00:17:55,950 --> 00:17:57,350
+¿Estás bien?
+
+204
+00:17:57,850 --> 00:18:00,050
+¿Estas herida?
+
+205
+00:18:00,150 --> 00:18:03,150
+- El Dr. Gerber está a bordo.
+- ¿Donde está?
+
+206
+00:18:04,850 --> 00:18:06,450
+Está aquí.
+
+207
+00:18:09,450 --> 00:18:12,050
+¡Fuego!
+
+208
+00:18:18,750 --> 00:18:22,350
+- ¿A donde crees que vas?
+- No me puedo quedar aquí.
+
+209
+00:18:22,650 --> 00:18:28,650
+La tormenta está soplando a 100
+millas por horas, te arrancará la piel.
+
+210
+00:18:28,750 --> 00:18:30,450
+¡Siéntate!
+
+211
+00:18:30,550 --> 00:18:33,450
+¡Todos a sus puestos!
+
+212
+00:18:38,050 --> 00:18:41,850
+¿Pudiste mandar un SOS antes de caer?
+
+213
+00:18:41,850 --> 00:18:43,550
+No tuvimos respuesta.
+
+214
+00:18:43,650 --> 00:18:46,850
+- La radio no sirve.
+- ¿Pero alguien vendrá por nosotros, cierto?
+
+215
+00:18:46,850 --> 00:18:48,950
+¿Cierto?
+
+216
+00:18:48,950 --> 00:18:51,450
+En cuanto la tormenta termine.
+
+217
+00:18:51,550 --> 00:18:56,450
+- ¿Saben donde buscar?
+- No tenemos un dispositivo de rastreo.
+
+218
+00:18:57,750 --> 00:19:01,050
+Y es un gran desierto.
+
+219
+00:19:04,750 --> 00:19:09,250
+En estos momento debíamos estar
+rellenado el tanque en Langu.
+
+220
+00:19:09,350 --> 00:19:12,450
+Les tomará un par de
+horas para extrañarse.
+
+221
+00:19:12,450 --> 00:19:15,450
+Por ahora, todos se
+quedan en sus puestos.
+
+222
+00:19:15,450 --> 00:19:18,850
+Conserven el oxígeno.
+
+223
+00:19:20,250 --> 00:19:24,750
+Capitán, no crea que
+no sabemos lo que hizo.
+
+224
+00:19:25,450 --> 00:19:30,150
+No son muchos los pilotos que
+pudieran haber hecho algo así.
+
+225
+00:19:30,550 --> 00:19:31,750
+Gracias.
+
+226
+00:19:32,450 --> 00:19:36,550
+Si, gracias Capitán.
+
+227
+00:19:54,250 --> 00:19:57,250
+Es como estar dentro de un pozo.
+
+228
+00:20:02,250 --> 00:20:06,150
+Aunque yo fuera el cocinero,
+sabría que no funciona aquí.
+
+229
+00:20:06,150 --> 00:20:08,350
+No hay nada de malo intentar.
+
+230
+00:20:09,150 --> 00:20:10,450
+Uno nunca sabe.
+
+231
+00:20:13,450 --> 00:20:16,350
+El tipo de la compañía
+se está volviendo loco.
+
+232
+00:20:16,950 --> 00:20:19,950
+¿De qué coño te ríes?
+Es todo culpa tuya.
+
+233
+00:20:20,050 --> 00:20:24,950
+- ¿Porqué?
+- No se puede estar hablando de accidentes antes de despegar.
+
+234
+00:20:25,850 --> 00:20:28,950
+- Fuiste tu quien nos maldijo.
+- ¡Cállate!
+
+235
+00:20:31,250 --> 00:20:32,650
+Qué te dije,
+
+236
+00:20:32,650 --> 00:20:36,850
+son todos unos infelices.
+
+237
+00:21:43,150 --> 00:21:47,050
+¿No hay que decir algo?
+
+238
+00:21:49,350 --> 00:21:52,450
+Capitán.
+
+239
+00:22:03,250 --> 00:22:06,450
+No creo ser yo la persona idónea.
+
+240
+00:22:23,950 --> 00:22:26,750
+¿Qué demonios creen que iba a decir?
+
+241
+00:22:26,750 --> 00:22:28,950
+Ni los conozco.
+
+242
+00:22:29,050 --> 00:22:34,350
+Quizás podrías decir que lo sientes.
+
+243
+00:22:42,750 --> 00:22:45,450
+¿Quieres unirte a esos dos?
+
+244
+00:22:45,550 --> 00:22:48,550
+Mantente así.
+
+245
+00:23:18,450 --> 00:23:20,650
+¿Qué pasa con él?
+
+246
+00:23:20,650 --> 00:23:23,050
+- ¿Quien? El.
+- Si.
+
+247
+00:23:23,150 --> 00:23:26,350
+Sólo llegó un día.
+
+248
+00:23:26,350 --> 00:23:31,050
+- Llegó al medio del desierto mogol.
+- Dice que se tomó un año para descansar,
+
+249
+00:23:31,150 --> 00:23:36,650
+se debió ir hace unas
+semanas, pero no entró nada.
+
+250
+00:23:36,650 --> 00:23:40,250
+Ha estado con nosotros desde entonces.
+
+251
+00:23:51,250 --> 00:23:53,550
+No está mal.
+
+252
+00:23:55,750 --> 00:23:57,550
+Este es el último.
+
+253
+00:23:58,450 --> 00:24:00,950
+Tenemos una buena cantidad de agua.
+
+254
+00:24:00,950 --> 00:24:05,850
+Si tomamos medio litro de agua
+diario, tendremos para 30 días.
+
+255
+00:24:05,850 --> 00:24:10,250
+- No podemos excedernos.
+- No creo que sea una preocupación.
+
+256
+00:24:10,250 --> 00:24:13,250
+Ya estás sudando.
+
+257
+00:24:15,450 --> 00:24:17,550
+Oye Chef.
+
+258
+00:24:17,650 --> 00:24:20,950
+¿Cómo nos va con la comida?
+
+259
+00:24:21,050 --> 00:24:27,050
+Lo buena noticia es que, además del huevo en
+polvo, la comida está enlatada con agua o jugo.
+
+260
+00:24:27,150 --> 00:24:32,150
+Lo malo es que sólo son
+melocotones, y frutas.
+
+261
+00:24:34,050 --> 00:24:37,050
+Bueno por lo menos
+son unos cuantos días.
+
+262
+00:24:37,050 --> 00:24:39,250
+Eso es genial.
+
+263
+00:24:52,650 --> 00:24:58,250
+¿Cuan jodidos estamos?
+
+264
+00:24:58,350 --> 00:25:00,350
+- Bastante.
+- ¿Donde estamos?
+
+265
+00:25:00,350 --> 00:25:05,350
+En alguna parte por acá. En el valle.
+200 millas al este de nuestro rumbo.
+
+266
+00:25:05,350 --> 00:25:07,950
+¿Todavía estamos en Mongolia?
+
+267
+00:25:07,950 --> 00:25:13,850
+Creo que estamos en
+China. Sobre la frontera.
+
+268
+00:25:13,950 --> 00:25:18,550
+No creo que hayan hoteles por acá.
+
+269
+00:25:19,950 --> 00:25:26,950
+Langu está a unas 100 millas
+de aquí. Muy lejos para caminar.
+
+270
+00:25:29,750 --> 00:25:34,150
+Yo puedo llegar. Puedo
+caminar hasta Langu.
+
+271
+00:25:34,250 --> 00:25:39,350
+- He corrido tres maratones.
+- Uno detrás del otro, ¿no?
+
+272
+00:25:40,050 --> 00:25:43,550
+¿Has caminado en el desierto alguna vez?
+
+273
+00:25:43,550 --> 00:25:47,050
+Estuve en el Mohabi con mi novia.
+
+274
+00:25:47,150 --> 00:25:54,950
+Este no es el Mohabi. Te advierto que
+julio es el mes más caliente en Mongolia.
+
+275
+00:25:54,950 --> 00:25:59,050
+Tomarás medio litro
+de agua, y sudarás 10.
+
+276
+00:26:02,550 --> 00:26:04,050
+Iré de noche.
+
+277
+00:26:04,150 --> 00:26:08,450
+Tendrías que hacerlo, pero
+¿cómo mantendrás el rumbo?
+
+278
+00:26:08,450 --> 00:26:10,750
+Una brújula.
+
+279
+00:26:10,750 --> 00:26:14,550
+Al borde de este desierto,
+nos rodea las montañas.
+
+280
+00:26:14,550 --> 00:26:17,950
+Y son casi todas rocas magnéticas.
+
+281
+00:26:17,950 --> 00:26:24,150
+¿Alguna vez has visto
+a una brújula bailar?
+
+282
+00:26:26,050 --> 00:26:29,250
+¿Y este mapa? Me lo llevo.
+
+283
+00:26:29,250 --> 00:26:31,550
+¿De cuando es ese mapa Capitán?
+
+284
+00:26:31,550 --> 00:26:34,950
+Muy viejo, la arena cambia el terreno.
+
+285
+00:26:34,950 --> 00:26:39,050
+Y los cálculos del Capitán pueden
+tener un margen de error del 20 %.
+
+286
+00:26:39,050 --> 00:26:41,450
+Si ofender. No digo
+que estén equivocados.
+
+287
+00:26:41,450 --> 00:26:45,750
+- No hay problemas.
+- Pero aunque el Capitán esté errado en 1%,
+
+288
+00:26:45,850 --> 00:26:48,650
+y marchas 300 millas con las estrellas,
+
+289
+00:26:48,750 --> 00:26:52,750
+le pasarían por el lado a
+Langu, y ni siquiera lo sabrían.
+
+290
+00:26:52,850 --> 00:26:54,650
+Caminaría en un círculo.
+
+291
+00:26:54,650 --> 00:26:56,450
+- ¿Eres derecho?
+- Si.
+
+292
+00:26:56,550 --> 00:26:59,050
+Eso quiere decir que tu pierna derecha
+está más desarrollada por tanto,
+
+293
+00:26:59,150 --> 00:27:02,550
+das un paso más largo
+que con la izquierda,
+
+294
+00:27:02,650 --> 00:27:04,150
+caminarías en un círculo a tu izquierda.
+
+295
+00:27:04,250 --> 00:27:06,850
+Está bien, olvídenlo. Ganaron.
+
+296
+00:27:06,850 --> 00:27:11,350
+No se trata de ganar o
+perder, se trata de sobrevivir.
+
+297
+00:27:27,850 --> 00:27:31,250
+¿Estás despierto?
+
+298
+00:27:35,850 --> 00:27:42,450
+No crees que el de la compañía
+tenía razón. Que nos hechizaron.
+
+299
+00:27:44,250 --> 00:27:46,350
+No te preocupes.
+
+300
+00:27:49,050 --> 00:27:52,850
+Intenta dormir un poco.
+
+301
+00:28:38,950 --> 00:28:41,450
+Quizás deba guardar esto.
+
+302
+00:29:02,250 --> 00:29:05,450
+¡Hola!
+
+303
+00:29:16,450 --> 00:29:19,850
+¡Auxilio!
+
+304
+00:29:46,950 --> 00:29:50,650
+Kelly, ¿has visto a Davis?
+
+305
+00:29:50,650 --> 00:29:53,350
+No, debe estar durmiendo.
+
+306
+00:29:53,350 --> 00:29:54,850
+Despiértalo.
+
+307
+00:29:54,850 --> 00:29:57,650
+Davis, de pie.
+
+308
+00:29:59,850 --> 00:30:01,850
+¡Davis!
+
+309
+00:30:02,550 --> 00:30:04,650
+- Levántate.
+- ¿Davis?
+
+310
+00:30:10,250 --> 00:30:12,150
+¿Bueno?
+
+311
+00:30:13,050 --> 00:30:17,550
+- Sus cosas están aquí.
+- ¿Alguien ha visto a Davis?
+
+312
+00:30:17,550 --> 00:30:19,350
+No está.
+
+313
+00:30:22,450 --> 00:30:24,650
+¡Davis!
+
+314
+00:30:24,650 --> 00:30:28,750
+Por tu culpa, por
+decirle que era su culpa.
+
+315
+00:30:28,750 --> 00:30:30,950
+¡Davis!
+
+316
+00:30:37,650 --> 00:30:40,050
+¿Cómo demonios se puede perder? ¡Davis!
+
+317
+00:30:40,150 --> 00:30:41,350
+¡John!
+
+318
+00:30:41,350 --> 00:30:45,250
+- Alguien debió vigilarlo.
+- Ni una más de ti. ¿Me escuchas?
+
+319
+00:30:57,450 --> 00:30:59,450
+Ahí viene.
+
+320
+00:31:06,250 --> 00:31:09,350
+Tenemos que encontrarlo.
+
+321
+00:31:09,450 --> 00:31:12,350
+¡Oye, vuelve acá!
+
+322
+00:31:12,350 --> 00:31:15,250
+No lo voy a dejar.
+
+323
+00:31:17,650 --> 00:31:19,250
+¡Nadie más muere!
+
+324
+00:31:25,350 --> 00:31:30,250
+Tiene razón. No puedes ayudarle.
+
+325
+00:32:11,450 --> 00:32:15,250
+¿Qué posibilidades hay
+de que nos encuentren?
+
+326
+00:32:16,750 --> 00:32:18,950
+Un 5 %.
+
+327
+00:32:20,650 --> 00:32:25,850
+Basado en ese por ciento, te vas a sentar
+sobre tus nalgas y no vas a hacer nada.
+
+328
+00:32:28,550 --> 00:32:30,950
+¿Y sino qué hacer?
+
+329
+00:32:30,950 --> 00:32:37,750
+- Intentar descubrir la manera de salir de aquí.
+- Estamos en el medio de un desierto.
+
+330
+00:32:37,750 --> 00:32:41,350
+Sin radio, con poca agua, menos
+comida, si nos vamos caminado,
+
+331
+00:32:41,450 --> 00:32:44,050
+duraremos 2 días.
+
+332
+00:32:44,050 --> 00:32:47,450
+Las posibilidades de que se estrelle
+un avión son menores del 5 por ciento,
+
+333
+00:32:47,550 --> 00:32:49,650
+así que me considero optimista.
+
+334
+00:32:49,650 --> 00:32:53,150
+Quizás seas un cretino.
+
+335
+00:33:00,750 --> 00:33:08,550
+Está bien, escúchame. Dado que Davis
+desapareció, están muy asustados.
+
+336
+00:33:08,550 --> 00:33:11,550
+- Lo deben estar.
+- Te miran a ti.
+
+337
+00:33:11,550 --> 00:33:17,050
+- Señora, esto no es un pijamada de niñas,
+ellos son hombres y se pueden cuidar bien.
+
+338
+00:33:18,850 --> 00:33:19,850
+Muchas gracias.
+
+339
+00:33:20,950 --> 00:33:22,050
+De nada.
+
+340
+00:33:34,350 --> 00:33:39,550
+Kelly, ven y siéntate conmigo.
+
+341
+00:33:39,550 --> 00:33:43,050
+Sólo tengo una curiosidad,
+los tubos de perforación,
+
+342
+00:33:43,050 --> 00:33:46,950
+- ¿cuanto valen?
+- No mucho, están gastados.
+
+343
+00:33:48,150 --> 00:33:51,850
+Igual que las herramientas. ¿Por qué?
+
+344
+00:33:54,550 --> 00:34:01,150
+Espera un minuto. ¿No
+crees que venga alguien?
+
+345
+00:34:01,150 --> 00:34:03,650
+¿Cierto? Si o no.
+
+346
+00:34:03,650 --> 00:34:06,350
+No lo sé, Alex.
+
+347
+00:34:07,450 --> 00:34:12,650
+No seas patético. Te digo que ya vienen.
+
+348
+00:34:12,650 --> 00:34:14,550
+Lo sé.
+
+349
+00:34:14,550 --> 00:34:15,750
+¿Por quien?
+
+350
+00:34:15,750 --> 00:34:18,950
+- ¿Vienen por ti?
+- Si, por mi, y por ti.
+
+351
+00:34:18,950 --> 00:34:22,550
+Tienen una responsabilidad
+corporativa por todos nosotros.
+
+352
+00:34:22,550 --> 00:34:25,650
+Deben estar buscando en estos momentos.
+
+353
+00:34:25,650 --> 00:34:27,050
+Sólo es cuestión de tiempo.
+
+354
+00:34:27,050 --> 00:34:32,350
+¿Ian, hiciste una análisis de costo-
+beneficio antes de cerrarnos, no es así?
+
+355
+00:34:32,450 --> 00:34:34,750
+- Si.
+- ¿No crees que harían lo mismo antes
+
+356
+00:34:34,850 --> 00:34:38,750
+de montar un equipo de rescate?
+
+357
+00:34:38,850 --> 00:34:41,850
+Súmalo.
+
+358
+00:34:43,150 --> 00:34:51,450
+No te engañes Ian, estás con
+la basura. No es lo contrario.
+
+359
+00:35:00,850 --> 00:35:03,350
+Me voy de aquí.
+
+360
+00:35:04,850 --> 00:35:08,050
+Voy contigo. Me llevo un poco de agua.
+
+361
+00:35:08,050 --> 00:35:09,750
+¡Nadie toca el agua!
+
+362
+00:35:10,750 --> 00:35:14,050
+¿Espera qué sucede?
+
+363
+00:35:14,050 --> 00:35:15,750
+Qué te parece.
+
+364
+00:35:15,750 --> 00:35:16,550
+¡Oye!
+
+365
+00:35:16,550 --> 00:35:18,450
+¡Vuelve!
+
+366
+00:35:20,650 --> 00:35:22,550
+Dejen eso.
+
+367
+00:35:37,350 --> 00:35:39,050
+Tengo una idea.
+
+368
+00:35:41,350 --> 00:35:43,750
+Puedo lograr que todos salgamos de aquí.
+
+369
+00:35:49,450 --> 00:35:51,850
+He estado examinando el avión.
+
+370
+00:35:51,850 --> 00:35:54,750
+El C-119, es un diseño doble.
+
+371
+00:35:55,850 --> 00:35:59,550
+Y uno de los laterales no está dañado.
+
+372
+00:36:00,150 --> 00:36:07,050
+Por que es genial, dado que si se mantiene en su
+lugar ese motor, en la parte delantera de ese lateral,
+
+373
+00:36:07,150 --> 00:36:10,350
+ese lateral, se convierte
+en el cuerpo del avión.
+
+374
+00:36:10,350 --> 00:36:13,450
+O sea, se convierte en un avión.
+
+375
+00:36:13,550 --> 00:36:15,950
+¿Entienden lo que digo?
+
+376
+00:36:16,050 --> 00:36:22,050
+En lo que esta parte
+de la cola está intacta,
+
+377
+00:36:22,150 --> 00:36:25,750
+tendremos que rediseñar
+la sección de la cola.
+
+378
+00:36:25,850 --> 00:36:27,550
+¿De qué demonios habla él?
+
+379
+00:36:27,550 --> 00:36:29,750
+Lo que dice es que hay
+que construir un avión.
+
+380
+00:36:29,750 --> 00:36:31,350
+Del viejo.
+
+381
+00:36:31,350 --> 00:36:35,250
+Si Capitán. Y volar lejos todos de aquí.
+
+382
+00:36:35,250 --> 00:36:38,250
+¿Por qué yo no pensé en eso?
+
+383
+00:36:39,050 --> 00:36:42,050
+¿Y por qué no construimos una piscina?
+
+384
+00:36:42,050 --> 00:36:45,150
+Eso es gracioso.
+
+385
+00:36:46,650 --> 00:36:52,450
+No hay problema con las partes que
+nos hagan falta, tenemos herramientas,
+
+386
+00:36:52,550 --> 00:36:55,150
+les aseguro que se puede hacer.
+
+387
+00:36:55,250 --> 00:36:58,150
+- Es imposible.
+- A primera vista parece ser así,
+
+388
+00:36:58,150 --> 00:37:01,450
+pero si puede volar.
+
+389
+00:37:01,550 --> 00:37:08,250
+- No se te ocurre otra cosa cabezón hueco.
+- ¿Qué sabes tu de aviones?
+
+390
+00:37:08,250 --> 00:37:13,250
+Los diseño Sr. Towns. Eso es lo que sé.
+
+391
+00:37:16,350 --> 00:37:21,050
+Pudiste haber dado esa
+pequeña información antes.
+
+392
+00:37:24,550 --> 00:37:28,050
+¿Para quien trabajas? ¿Qué compañía?
+
+393
+00:37:28,050 --> 00:37:31,050
+<i>Sizemore and Prime</i>. Están en Long Beach,
+
+394
+00:37:31,050 --> 00:37:34,750
+hacen mayoritariamente
+aviones experimentales.
+
+395
+00:37:34,850 --> 00:37:39,050
+¿Y entiendes que ese motor tiene
+un motor de 2000 libras de empuje?
+
+396
+00:37:39,050 --> 00:37:43,950
+- Si y qué.
+- Cuando se arranque, te va a destrozar el avioncito.
+
+397
+00:37:44,050 --> 00:37:48,150
+Sólo tienes que tener cuidado
+esta vez. El diseño está perfecto,
+
+398
+00:37:48,150 --> 00:37:53,950
+la única debilidad es que hay
+que  contar contigo para volarlo.
+
+399
+00:37:56,850 --> 00:37:59,750
+Yo digo que construyamos el avión.
+
+400
+00:37:59,750 --> 00:38:02,950
+- ¿Por qué no?
+- Es mejor hacerlo de noche.
+
+401
+00:38:02,950 --> 00:38:09,250
+- Vale la pena intentar.
+- Si claro, si tuviéramos unos meses,
+
+402
+00:38:09,350 --> 00:38:16,150
+y agua suficiente, el cual no
+tenemos. Y si intentan no sobrevivirán
+
+403
+00:38:16,250 --> 00:38:19,150
+para terminarlo. Ninguno de ustedes.
+
+404
+00:38:19,150 --> 00:38:22,450
+¿Qué crees que debemos hacer?
+
+405
+00:38:24,050 --> 00:38:25,450
+Nada.
+
+406
+00:38:25,450 --> 00:38:26,950
+¿Qué?
+
+407
+00:38:27,050 --> 00:38:31,750
+Mientras más esperemos, mejores
+posibilidades tenemos de que nos vean.
+
+408
+00:38:45,950 --> 00:38:48,550
+¿Donde está Liddle?
+
+409
+00:38:52,850 --> 00:38:53,950
+¡Mierda!
+
+410
+00:38:54,750 --> 00:38:57,450
+¿Alguien lo ha visto?
+
+411
+00:38:57,550 --> 00:39:00,250
+No está aquí dentro.
+
+412
+00:39:00,250 --> 00:39:03,650
+Dios, perdimos a otro.
+
+413
+00:39:06,850 --> 00:39:09,450
+Nunca llegará.
+
+414
+00:39:10,650 --> 00:39:11,650
+Mierda.
+
+415
+00:39:15,850 --> 00:39:21,450
+- Quizás eso de sentarse a esperar no sirve.
+- No irás detrás de él.
+
+416
+00:39:22,250 --> 00:39:26,250
+Nadie más muere, ¿recuerdas?
+
+417
+00:39:31,550 --> 00:39:34,250
+Yo iré.
+
+418
+00:39:34,350 --> 00:39:37,750
+Lo traeré de vuelta.
+
+419
+00:39:37,850 --> 00:39:42,750
+A.J. dame esa cantina.
+
+420
+00:39:46,750 --> 00:39:49,850
+Buena surte.
+
+421
+00:39:52,750 --> 00:39:56,050
+Capitán, el nombre de Liddle es James.
+
+422
+00:39:57,450 --> 00:39:59,650
+Jimbo.
+
+423
+00:41:49,750 --> 00:41:52,150
+¡OH no!
+
+424
+00:42:26,750 --> 00:42:29,550
+Alguien ya estuvo aquí.
+
+425
+00:42:29,550 --> 00:42:33,350
+El muerto es Kyle,
+tenía un Seiko muy lindo.
+
+426
+00:42:33,450 --> 00:42:37,750
+Lo sé porque lo ganó de
+mi en un juego de póquer.
+
+427
+00:42:40,450 --> 00:42:43,050
+Alguien vino y se lo llevó.
+
+428
+00:42:43,050 --> 00:42:47,050
+Nómadas, deben ser contrabandistas.
+
+429
+00:42:47,050 --> 00:42:49,850
+Lo único que no necesitamos.
+
+430
+00:42:51,950 --> 00:42:54,250
+¿Estás bien?
+
+431
+00:42:55,150 --> 00:42:57,450
+No volveré.
+
+432
+00:42:58,050 --> 00:43:00,150
+Estoy descansando.
+
+433
+00:43:00,950 --> 00:43:05,350
+Parece que te hace falta agua.
+
+434
+00:43:16,950 --> 00:43:20,650
+Esto es entre nosotros dos:
+
+435
+00:43:22,550 --> 00:43:28,050
+no me mientas, ¿crees
+que nos van a encontrar?
+
+436
+00:43:30,550 --> 00:43:33,650
+Es una posibilidad lejana.
+
+437
+00:43:35,950 --> 00:43:39,950
+¿Por qué no intentar construir el avión?
+
+438
+00:43:39,950 --> 00:43:42,350
+¿Por qué dar esperanzas falsas?
+
+439
+00:43:42,350 --> 00:43:49,550
+La mayoría de las personas viven a base de
+esperanzas y sueños que nunca se cumplen.
+
+440
+00:43:51,650 --> 00:43:55,450
+¿Por qué darse por vencido
+ahora,  cuando más hace falta?
+
+441
+00:43:55,450 --> 00:43:59,450
+¿Asumes que soy uno de esos
+con esperanzas y sueños?
+
+442
+00:44:01,750 --> 00:44:06,550
+Es difícil de creer que un tipo que
+aprender a volar, no tenga un sueño.
+
+443
+00:44:10,850 --> 00:44:15,950
+¿Cómo voy a permitir que construyan
+un avión si sé que no va a funcionar?
+
+444
+00:44:15,950 --> 00:44:22,250
+Cada día que pase construyendo,
+se acercará la hora de morir.
+
+445
+00:44:25,150 --> 00:44:27,850
+El hombre sólo necesita
+una cosa en la vida,
+
+446
+00:44:27,850 --> 00:44:31,450
+necesita alguien para amar.
+
+447
+00:44:31,450 --> 00:44:35,550
+Si no puedes con eso, dales esperanza.
+
+448
+00:44:35,550 --> 00:44:42,550
+Si no puedes darle eso, al
+menos dale algo que puedan hacer.
+
+449
+00:44:56,050 --> 00:45:00,550
+James, no sobrevivirás.
+
+450
+00:45:02,550 --> 00:45:06,650
+Entonces moriré intentándolo.
+
+451
+00:45:07,850 --> 00:45:12,250
+Hay gente que cuenta conmigo.
+
+452
+00:45:15,350 --> 00:45:18,050
+OK, OK, OK...
+
+453
+00:45:22,250 --> 00:45:24,750
+Lo construiremos.
+
+454
+00:45:24,750 --> 00:45:28,550
+Sólo vuelve conmigo.
+
+455
+00:45:30,150 --> 00:45:34,850
+¿Cómo sé que no me estás engañando?
+
+456
+00:45:42,650 --> 00:45:44,750
+Toma.
+
+457
+00:45:48,550 --> 00:45:53,150
+Me lo devuelves cuando volvamos a casa.
+
+458
+00:46:16,650 --> 00:46:21,550
+- ¿Qué?
+- Nada, sólo estoy sorprendido.
+
+459
+00:46:21,550 --> 00:46:23,650
+¿Por qué?
+
+460
+00:46:23,650 --> 00:46:29,050
+En estos momentos difíciles,
+le das gracias a Dios.
+
+461
+00:46:29,050 --> 00:46:32,050
+Estamos vivos todavía.
+
+462
+00:46:33,150 --> 00:46:35,550
+Déjame contarte una historia.
+
+463
+00:46:36,050 --> 00:46:39,250
+Un Sacerdote Judío y uno
+Cristiano, van a una pelea de boxeo.
+
+464
+00:46:39,250 --> 00:46:42,850
+Ven como los boxeadores
+entran al cuadrilátero.
+
+465
+00:46:42,850 --> 00:46:47,250
+El sacerdote judío ve como un
+boxeador hace la crucifixión.
+
+466
+00:46:47,250 --> 00:46:52,350
+Así que se vuelve al otro sacerdote
+y le pregunta: ¿qué significa eso?
+
+467
+00:46:53,150 --> 00:47:00,750
+Y le responde nada si
+un hombre no sabe luchar.
+
+468
+00:47:06,250 --> 00:47:07,950
+¡Santa Mierda!
+
+469
+00:47:08,050 --> 00:47:09,450
+¡Liddle!
+
+470
+00:47:09,550 --> 00:47:11,650
+Lo lograron.
+
+471
+00:47:11,650 --> 00:47:13,550
+Volvieron.
+
+472
+00:47:27,550 --> 00:47:29,650
+Aquí tienes.
+
+473
+00:47:34,350 --> 00:47:37,950
+Liddle y yo estuvimos hablando.
+
+474
+00:47:37,950 --> 00:47:41,950
+Creo que debemos construir el avión.
+
+475
+00:47:42,950 --> 00:47:48,050
+¿Elliott, de veras que
+puedes diseñarlo como dices?
+
+476
+00:47:48,050 --> 00:47:49,350
+Nada de mentiras.
+
+477
+00:47:49,450 --> 00:47:51,750
+Si puedo.
+
+478
+00:47:53,050 --> 00:47:57,050
+O estamos todos en
+esto, o no lo está nadie.
+
+479
+00:47:57,150 --> 00:48:00,350
+Ningún compromiso.
+
+480
+00:48:03,050 --> 00:48:04,650
+Yo lo haré.
+
+481
+00:48:04,750 --> 00:48:06,350
+Si.
+
+482
+00:48:07,550 --> 00:48:09,250
+Yo también.
+
+483
+00:48:09,350 --> 00:48:11,350
+Yo si.
+
+484
+00:48:12,250 --> 00:48:13,550
+OK.
+
+485
+00:48:15,750 --> 00:48:20,250
+Descansen, comenzamos esta noche.
+
+486
+00:48:20,250 --> 00:48:23,450
+Entremos adentro, está más fresco.
+
+487
+00:48:31,350 --> 00:48:35,350
+Si hacemos esto, estaremos
+cortando nuestras vidas a la mitad.
+
+488
+00:48:35,350 --> 00:48:37,650
+Tomaremos el doble de agua.
+
+489
+00:48:37,650 --> 00:48:41,550
+- No hay otra opción.
+- ¿El qué?
+
+490
+00:48:42,650 --> 00:48:45,950
+Es muy temprano para darse por vencido.
+
+491
+00:48:46,050 --> 00:48:49,350
+muy tarde para hacer
+cualquier otra cosa.
+
+492
+00:48:49,450 --> 00:48:53,550
+Me alegra que al fin haya
+visto la luz, Sr. Towns.
+
+493
+00:48:57,850 --> 00:49:02,350
+Oye, vamos a estar claros.
+
+494
+00:49:02,350 --> 00:49:05,650
+No voy a tomar ordenes de ti.
+
+495
+00:49:08,250 --> 00:49:10,250
+Descansa.
+
+496
+00:49:17,250 --> 00:49:20,350
+Oye Towns.
+
+497
+00:49:21,250 --> 00:49:23,150
+Gracias.
+
+498
+00:49:23,250 --> 00:49:25,350
+Bromeas.
+
+499
+00:49:25,450 --> 00:49:30,050
+Haría cualquier cosa por evitar
+otro sermón de esperanzas y sueños.
+
+500
+00:49:37,150 --> 00:49:41,750
+Señores lo primero es
+separar el ala por aquí.
+
+501
+00:49:41,850 --> 00:49:45,650
+Para unirla con el cuerpo
+principal. ¿Entienden?
+
+502
+00:50:25,850 --> 00:50:29,050
+Asegúrate que estén firmes.
+
+503
+00:50:45,850 --> 00:50:47,850
+Oye no hay descansos.
+
+504
+00:50:47,850 --> 00:50:50,650
+Eso es para ti también.
+
+505
+00:50:50,750 --> 00:50:54,650
+Me gustabas mucho más
+cuando sólo murmurabas.
+
+506
+00:51:07,050 --> 00:51:08,450
+Espera.
+
+507
+00:51:09,050 --> 00:51:10,850
+Contamos hasta tres.
+
+508
+00:51:10,950 --> 00:51:12,850
+Uno, dos...tres.
+
+509
+00:51:14,050 --> 00:51:17,050
+De nuevo....uno, dos...tres.
+
+510
+00:51:17,450 --> 00:51:19,350
+¡Más duro!
+
+511
+00:51:19,350 --> 00:51:23,050
+Uno, dos...tres.
+
+512
+00:51:31,850 --> 00:51:37,250
+- Que me parta un rayo.
+- Es el comienzo Frank.
+
+513
+00:51:44,150 --> 00:51:47,050
+Por favor, apaguen las luces.
+
+514
+00:51:47,050 --> 00:51:49,750
+¿Cuanta agua hemos tomado?
+
+515
+00:51:49,750 --> 00:51:51,750
+Demasiado.
+
+516
+00:51:51,850 --> 00:51:55,350
+Y eso es sólo una noche.
+
+517
+00:52:13,750 --> 00:52:15,650
+¿Frank?
+
+518
+00:52:15,750 --> 00:52:17,350
+¿Estás bien?
+
+519
+00:52:17,450 --> 00:52:21,650
+Cuando estaba allá afuera,
+cuando buscaba a Liddle.
+
+520
+00:52:21,750 --> 00:52:24,450
+Vi algo muy extraño.
+
+521
+00:52:24,550 --> 00:52:29,550
+- ¿Qué?
+- ¿Recuerda el pobre que se cayó del avión?
+
+522
+00:52:30,850 --> 00:52:34,850
+Encontré casquillos de
+balas alrededor de su cuerpo.
+
+523
+00:52:34,950 --> 00:52:39,950
+Parece que alguien lo usó
+para practicar puntería.
+
+524
+00:52:43,950 --> 00:52:46,550
+Mantenlo para ti solamente.
+
+525
+00:52:46,650 --> 00:52:49,950
+No quiero que se preocupen más.
+
+526
+00:52:59,950 --> 00:53:02,650
+Eso si es un fuego...
+
+527
+00:53:04,150 --> 00:53:09,250
+¿Qué tal un frapuchino
+doble menta bien frío?
+
+528
+00:53:09,550 --> 00:53:12,250
+Al diablo. Yo quiero
+un Bacardi con Cola.
+
+529
+00:53:12,950 --> 00:53:16,350
+- Con mucho hielo.
+- Y una de esas sombrillitas.
+
+530
+00:53:17,550 --> 00:53:20,150
+¿Y una hamburguesa con mucho queso?
+
+531
+00:53:20,350 --> 00:53:24,450
+Bueno, hamburguesa sí, pero el
+queso... tengo que cuidar mi figura.
+
+532
+00:53:29,650 --> 00:53:32,150
+- Un día.
+- Sí, un día pronto.
+
+533
+00:53:37,450 --> 00:53:41,250
+<i>Peligro. Inflamable.</i>
+
+534
+00:53:50,350 --> 00:53:51,650
+¿Cómo va?
+
+535
+00:54:03,150 --> 00:54:05,550
+¡¿Todos están bien?!
+
+536
+00:54:07,850 --> 00:54:08,950
+¡Jesús!
+
+537
+00:54:09,750 --> 00:54:11,150
+Oh dios.
+
+538
+00:54:12,850 --> 00:54:14,350
+¿Todos están aquí?
+
+539
+00:54:14,850 --> 00:54:18,150
+- Maldición.
+- Oh no.
+
+540
+00:54:18,450 --> 00:54:20,850
+Dime que ese no fue todo el combustible.
+
+541
+00:54:35,250 --> 00:54:38,150
+Necesitaremos el combustible
+que quede para el avión.
+
+542
+00:54:39,550 --> 00:54:42,850
+- Tendremos que trabajar por el día.
+- ¿Qué?
+
+543
+00:54:45,450 --> 00:54:48,050
+¿Cómo crees que soportaremos el sol?
+
+544
+00:54:48,750 --> 00:54:51,750
+Estaremos muertos antes de
+terminar el maldito avión.
+
+545
+00:54:54,150 --> 00:54:58,650
+No necesariamente. El trabajo
+de noche siempre es difícil...
+
+546
+00:54:58,750 --> 00:55:01,350
+si consideramos que
+podremos ver lo que hacemos,
+
+547
+00:55:01,850 --> 00:55:06,350
+estimo que la productividad
+por trabajador crecerá.
+
+548
+00:55:07,750 --> 00:55:10,550
+Tomamos más agua y
+terminamos más pronto.
+
+549
+00:55:19,550 --> 00:55:24,150
+Ven con el oro bebé, dijeron.
+Grandes perspectivas, dijeron.
+
+550
+00:55:24,950 --> 00:55:30,850
+- Sol, arena, petróleo.
+- No están mal por separado.
+
+551
+00:55:42,250 --> 00:55:45,050
+- ¿Cómo va?
+- ¿Qué?
+
+552
+00:55:45,050 --> 00:55:47,150
+- ¿Cómo va?
+- Bien.
+
+553
+00:55:47,350 --> 00:55:49,650
+Bien, pero no se tomen todo el día.
+
+554
+00:55:52,250 --> 00:55:56,750
+Y ustedes dos ocúpense de
+lo suyo también. Muévanse.
+
+555
+00:56:14,450 --> 00:56:16,850
+- Bueno, espéralo.
+- Aquí estoy.
+
+556
+00:56:18,750 --> 00:56:21,850
+Suave Towns, por dios, es una cirugía.
+
+557
+00:56:32,550 --> 00:56:34,450
+¡Sí!
+
+558
+00:56:37,250 --> 00:56:38,750
+Dame los cinco.
+
+559
+00:56:39,150 --> 00:56:42,650
+- ¿Cómo luce, A.J.?
+- Muy bien, hombre.
+
+560
+00:56:43,150 --> 00:56:52,350
+Bueno caballeros... y dama. Nuestra
+tarea hoy es integrar esa ala al avión.
+
+561
+00:56:57,750 --> 00:56:59,550
+Para eso, Sammi, te necesitamos a ti.
+
+562
+00:57:06,450 --> 00:57:10,150
+- ¿Seguro que sabes qué hacer?
+- Sí, eso creo.
+
+563
+00:57:11,350 --> 00:57:15,150
+Sammi, tienes que unir las alas.
+Sólo tenemos una oportunidad,
+
+564
+00:57:15,550 --> 00:57:17,150
+si no funciona, no volaremos.
+
+565
+00:57:18,550 --> 00:57:22,250
+- Y todos moriremos horriblemente.
+- No tengo ninguna presión, ¿no?
+
+566
+00:57:22,850 --> 00:57:28,550
+Sólo un poquito. Estarás bien seguro.
+Haznos sentir orgullosos de ti.
+
+567
+00:57:34,750 --> 00:57:37,150
+¿Qué estoy haciendo? Soy un cheff.
+
+568
+00:57:40,050 --> 00:57:46,850
+Lentamente... recto,
+suavemente. Mantenlas en línea.
+
+569
+00:57:53,250 --> 00:57:56,050
+- ¿Está recto?
+- Sí.
+
+570
+00:57:59,050 --> 00:58:01,650
+¡No la suelten! ¡No la suelten!
+
+571
+00:58:02,350 --> 00:58:06,050
+- ¡Vete de ahí Sammi, vete!
+- ¡Lo tengo!
+
+572
+00:58:07,850 --> 00:58:10,050
+- ¡No!
+- ¡Sal de ahí!
+
+573
+00:58:15,650 --> 00:58:17,450
+Sammi...
+
+574
+00:58:31,950 --> 00:58:34,750
+¿Ven? Facilísimo.
+
+575
+00:58:34,950 --> 00:58:40,250
+- ¡Maldito bastardo mexicano loco!
+- ¿En qué estabas pensando?
+
+576
+00:58:43,250 --> 00:58:45,350
+¿Alguien puede cambiarme
+la ropa interior?
+
+577
+00:58:45,850 --> 00:58:49,050
+Siempre le puedes pedir la de Rady,
+aunque no sé que tan limpia esté.
+
+578
+00:58:49,050 --> 00:58:50,750
+Estoy muy orgulloso Sammi.
+
+579
+00:58:56,250 --> 00:58:58,550
+Sí, esto es lo que es.
+
+580
+00:58:59,550 --> 00:59:02,850
+- No, no, ¿qué haces?
+- ¿Qué pasa? Eso es mío.
+
+581
+00:59:02,850 --> 00:59:06,150
+Escucha, tus derechos
+de DJ han sido revocados.
+
+582
+00:59:14,550 --> 00:59:16,250
+Iba a poner esa después, socio.
+
+583
+01:00:03,250 --> 01:00:06,750
+<i>Libre. Ocupado.</i>
+
+584
+01:00:14,650 --> 01:00:16,050
+Una probada.
+
+585
+01:00:19,450 --> 01:00:21,250
+Esas cosas te matarán.
+
+586
+01:00:38,350 --> 01:00:40,850
+<i>Ocupado. Libre.</i>
+
+587
+01:00:50,550 --> 01:00:55,150
+- ¿Qué haces, Ian?
+- Le envío un email a un viejo amigo.
+
+588
+01:00:55,750 --> 01:00:56,950
+¿De veras?
+
+589
+01:01:01,850 --> 01:01:04,250
+Eres un hijo de perra gracioso.
+
+590
+01:01:11,550 --> 01:01:15,150
+No, no, no tenemos tiempo
+para rodamientos y engranajes,
+
+591
+01:01:15,450 --> 01:01:18,150
+como sabes tenemos un servicio
+de despegue bastante largo,
+
+592
+01:01:18,450 --> 01:01:20,350
+de hecho, demasiado
+grande para la carga.
+
+593
+01:01:20,550 --> 01:01:23,150
+Necesitaremos un ángulo
+grande para controlarlo,
+
+594
+01:01:23,350 --> 01:01:27,850
+y todo eso implica un cambio, así que
+tenemos que aplicar lo que hablamos...
+
+595
+01:01:28,550 --> 01:01:30,650
+¿Me estás escuchando?
+
+596
+01:01:32,450 --> 01:01:34,050
+Tal vez lloverá.
+
+597
+01:01:54,550 --> 01:01:56,250
+Está lloviendo.
+
+598
+01:02:01,150 --> 01:02:04,750
+- Es eléctrica.
+- Tenemos que salir de aquí.
+
+599
+01:02:04,950 --> 01:02:07,850
+- ¿Por qué, qué significa?
+- ¡Vamos! ¡Es eléctrica!
+
+600
+01:02:08,750 --> 01:02:12,350
+La tormenta es eléctrica, el
+punto más alto será el avión.
+
+601
+01:02:12,350 --> 01:02:14,350
+- ¿Y qué?
+- ¡El avión no tiene tierra!
+
+602
+01:02:14,350 --> 01:02:15,250
+No entiendo tu problema.
+
+603
+01:02:16,250 --> 01:02:19,850
+¿No entiendes? El ala
+está llena de combustible.
+
+604
+01:02:21,850 --> 01:02:24,150
+Oh dios, luce mal.
+
+605
+01:02:24,250 --> 01:02:27,650
+Vamos, vamos tenemos que alejarnos.
+
+606
+01:02:27,850 --> 01:02:29,950
+¡Salgan de ahí!
+
+607
+01:02:31,650 --> 01:02:33,050
+¡Elliott!
+
+608
+01:02:39,850 --> 01:02:41,550
+Vamos, ayúdenme aquí.
+
+609
+01:02:49,850 --> 01:02:52,550
+¡Llévense eso tan lejos como puedan!
+
+610
+01:03:07,950 --> 01:03:10,650
+¡Ahora entiérrenlo y aléjense de ahí!
+
+611
+01:03:16,550 --> 01:03:19,150
+- ¡Elliott!
+- ¡Por Dios Santo!
+
+612
+01:03:31,350 --> 01:03:32,650
+¡Frank!
+
+613
+01:03:42,850 --> 01:03:44,450
+Gracias.
+
+614
+01:03:52,550 --> 01:03:55,450
+- Frank, ¿estás bien?
+- Sí.
+
+615
+01:03:58,950 --> 01:04:02,050
+¿Crees que alguien que
+diseña aviones para vivir,
+
+616
+01:04:02,150 --> 01:04:05,250
+no sabría que tienen
+que ponerse a tierra?
+
+617
+01:04:19,950 --> 01:04:25,250
+Fe... fénix. ¿Eres
+de ahí por casualidad?
+
+618
+01:04:26,350 --> 01:04:32,850
+No, no es la ciudad. El Fénix era un
+ave de desierto de la mitología egipcia.
+
+619
+01:04:33,550 --> 01:04:38,450
+Se consumía en su propio fuego,
+y luego renacía de las cenizas.
+
+620
+01:04:38,550 --> 01:04:42,150
+- Solución final.
+- Respuesta final.
+
+621
+01:04:42,450 --> 01:04:45,750
+Muy bien Sr. Towns y Sr. Liddle.
+
+622
+01:04:46,550 --> 01:04:49,950
+Sí, se aprende mucha basura en
+lo que esperas por el despegue.
+
+623
+01:04:51,450 --> 01:04:56,750
+- Pensé que no eras religioso, Rady.
+- La espiritualidad no es religión.
+
+624
+01:04:57,450 --> 01:05:01,750
+La religión divide a la
+gente, creer en algo, une.
+
+625
+01:05:05,350 --> 01:05:06,650
+Luce bien.
+
+626
+01:05:11,750 --> 01:05:13,550
+Aunque está torcido.
+
+627
+01:05:18,150 --> 01:05:27,250
+...58, 59, 60, 61... 64.
+
+628
+01:05:42,550 --> 01:05:44,550
+Tendremos que rezar.
+
+629
+01:05:59,850 --> 01:06:04,650
+¿Puedes alcanzarme el...? Gracias.
+
+630
+01:06:15,850 --> 01:06:19,450
+Necesito a todos aquí,
+ahora mismo. ¡Ahora!
+
+631
+01:06:22,050 --> 01:06:23,750
+- ¿Qué es lo que...?
+- Oh dios.
+
+632
+01:06:24,750 --> 01:06:26,650
+Alguien está robando agua.
+
+633
+01:06:29,350 --> 01:06:34,350
+Tenía sospechas hace días, así
+que he comprobado los niveles.
+
+634
+01:06:38,050 --> 01:06:39,650
+No necesitamos el arma.
+
+635
+01:06:40,250 --> 01:06:41,150
+A.J.
+
+636
+01:06:44,550 --> 01:06:46,850
+¿Planeas dispararle a alguien, A.J.?
+
+637
+01:06:50,250 --> 01:06:54,750
+Mientras todos dormían,
+yo he estado trabajando.
+
+638
+01:06:56,650 --> 01:06:58,950
+Y por eso, requiero de más agua.
+
+639
+01:06:58,950 --> 01:07:01,950
+- ¿Estás bromeando?
+- ¿Por qué simplemente no la pediste?
+
+640
+01:07:03,250 --> 01:07:06,150
+Porque yo estoy a cargo
+de construir mi avión,
+
+641
+01:07:06,350 --> 01:07:09,350
+y no tengo que pedirle nada a nadie.
+
+642
+01:07:09,650 --> 01:07:12,150
+¡Podríamos morir todos de sed!
+
+643
+01:07:13,050 --> 01:07:17,150
+Me necesitan, Towns. No olvides eso.
+
+644
+01:07:17,450 --> 01:07:19,250
+Me necesitan.
+
+645
+01:07:20,550 --> 01:07:23,050
+Todos aquí son excluibles menos yo.
+
+646
+01:08:34,350 --> 01:08:37,250
+- Son nómadas.
+- ¿Cómo lo sabes?
+
+647
+01:08:37,650 --> 01:08:39,750
+No hay mujeres ni niños.
+
+648
+01:08:45,950 --> 01:08:49,750
+Ladrones o traficantes, lo
+que sea no son buenas noticias.
+
+649
+01:08:49,850 --> 01:08:50,750
+Pero podrían ayudarnos.
+
+650
+01:08:51,050 --> 01:08:53,350
+Podrían tener agua,
+podríamos negociar con ellos.
+
+651
+01:08:54,650 --> 01:08:58,350
+¿Qué crees? ¿Vamos
+allí y lo averiguamos?
+
+652
+01:08:58,550 --> 01:09:02,750
+- Lo que quieras hacer, Frank.
+- ¿Qué hacen? No puedes ir ahí.
+
+653
+01:09:03,150 --> 01:09:05,850
+No podemos arriesgarnos
+a perder al piloto.
+
+654
+01:09:05,850 --> 01:09:09,250
+Entonces iré yo, cúbreme tú.
+
+655
+01:09:09,850 --> 01:09:13,050
+- ¿Oíste lo que acabo de decir?
+- Esto está cubierto, Elliott.
+
+656
+01:09:13,250 --> 01:09:15,150
+Ian, ¿no crees que tú
+también debieras ir?
+
+657
+01:09:15,250 --> 01:09:17,650
+- ¿Por qué yo?
+- Porque tú eres el que más conoce,
+
+658
+01:09:17,850 --> 01:09:19,450
+de los dialectos locales.
+
+659
+01:09:19,550 --> 01:09:20,550
+- ¿Ah sí?
+- Espera.
+
+660
+01:09:20,750 --> 01:09:25,450
+Ha estado haciendo negociaciones
+con las tribus locales.
+
+661
+01:09:25,550 --> 01:09:28,550
+Todo va a estar bien. Te tengo cubierto.
+
+662
+01:09:28,550 --> 01:09:30,750
+¿Y quién te va a cuidar a ti?
+
+663
+01:09:35,950 --> 01:09:37,750
+Vamos allá.
+
+664
+01:09:39,350 --> 01:09:41,250
+- Buena suerte Frank.
+- Buena suerte.
+
+665
+01:10:37,750 --> 01:10:44,850
+Sabes, Alex, quería decirte que
+cuando te moví al fondo del avión,
+
+666
+01:10:45,250 --> 01:10:48,250
+fue estúpido y estuvo
+mal y lo siento de verdad.
+
+667
+01:10:50,650 --> 01:10:53,750
+Ese no fue el mejor tema
+de conversación ahora.
+
+668
+01:11:11,150 --> 01:11:14,150
+Aquí. Es hora de hablar.
+
+669
+01:11:25,150 --> 01:11:26,050
+Qué demonios.
+
+670
+01:11:29,750 --> 01:11:31,150
+Al diablo esto.
+
+671
+01:11:39,750 --> 01:11:42,350
+- Avión...
+- Intenta con "avión".
+
+672
+01:11:43,650 --> 01:11:45,050
+Avión.
+
+673
+01:12:01,150 --> 01:12:02,950
+¿Qué me está diciendo?
+
+674
+01:12:03,150 --> 01:12:05,550
+Creo que está ofreciendo
+intercambiar agua.
+
+675
+01:12:20,450 --> 01:12:23,450
+- ¿Qué estás diciendo?
+- Quieren saber dónde está el avión.
+
+676
+01:12:23,850 --> 01:12:26,650
+- No le digas nada más.
+- Está bien, nos van a ayudar, estaremos bien.
+
+677
+01:12:26,850 --> 01:12:29,750
+Ian, no le digas dónde
+está el maldito avión.
+
+678
+01:12:37,150 --> 01:12:40,350
+- ¿Qué diablos estás haciendo?
+- ¿Qué está pasando?
+
+679
+01:12:42,050 --> 01:12:45,150
+No estoy seguro, todo luce bien.
+
+680
+01:12:49,450 --> 01:12:51,050
+¡Ese es mi reloj!
+
+681
+01:13:06,450 --> 01:13:07,650
+¡Mierda!
+
+682
+01:13:11,650 --> 01:13:12,850
+¡Mierda!
+
+683
+01:13:21,350 --> 01:13:25,550
+¡Alex, Alex, mírame!
+
+684
+01:13:26,950 --> 01:13:30,350
+Mírame, Alex... Vamos.
+
+685
+01:13:30,650 --> 01:13:32,850
+Vamos hombre, quédate conmigo.
+
+686
+01:13:39,850 --> 01:13:41,050
+Alex, estoy aquí.
+
+687
+01:13:41,050 --> 01:13:42,150
+¡Frank!
+
+688
+01:13:51,350 --> 01:13:52,750
+¡Alex, mírame!
+
+689
+01:13:54,050 --> 01:13:55,750
+¡Socorro!
+
+690
+01:13:59,550 --> 01:14:06,150
+- No lo dejes caer.
+- Se va a poner bien.
+
+691
+01:14:07,850 --> 01:14:09,450
+Tráiganlo para acá.
+
+692
+01:14:20,750 --> 01:14:22,350
+¡Oh Dios!
+
+693
+01:14:24,050 --> 01:14:26,250
+No sé que hacer aquí en realidad.
+
+694
+01:14:27,150 --> 01:14:29,450
+¿No hay nada que se pueda hacer?
+
+695
+01:14:30,850 --> 01:14:34,350
+Podríamos limpiar la
+herida, necesitamos agua.
+
+696
+01:14:34,350 --> 01:14:37,150
+- ¿Cuánta agua?
+- ¡Tanto como necesite!
+
+697
+01:15:06,550 --> 01:15:09,650
+Va a estar bien, se pondrá bien.
+
+698
+01:15:15,850 --> 01:15:17,350
+¿Qué te dijo?
+
+699
+01:16:15,450 --> 01:16:18,550
+Vi mi reloj y...
+
+700
+01:16:22,150 --> 01:16:26,450
+Si no hubieras hecho lo que
+hiciste, todos estaríamos muertos.
+
+701
+01:16:30,750 --> 01:16:32,250
+Está bien.
+
+702
+01:16:41,850 --> 01:16:45,050
+- ¿Encontraste agua?
+- Sí, un poquito.
+
+703
+01:16:51,750 --> 01:16:54,750
+Ayúdenme, está vivo.
+
+704
+01:16:56,550 --> 01:16:59,050
+- ¿Por qué lo están ayudando?
+- ¿Están bien?
+
+705
+01:16:59,250 --> 01:17:00,750
+¡Cielo santo!
+
+706
+01:17:04,750 --> 01:17:06,250
+Al diablo esta mierda...
+
+707
+01:17:09,650 --> 01:17:10,650
+¿Qué está diciendo?
+
+708
+01:17:11,250 --> 01:17:14,350
+Ian. ¿Qué está diciendo?
+
+709
+01:17:16,150 --> 01:17:17,850
+No sabíamos que más hacer.
+
+710
+01:17:17,850 --> 01:17:20,850
+- No podíamos dejarlo morir.
+- ¿Y por qué no?
+
+711
+01:17:21,150 --> 01:17:23,450
+Estos bastardos mataron a Rodney.
+
+712
+01:17:24,450 --> 01:17:27,950
+No hay suficiente agua para
+nadie más. No le vamos a dar nada.
+
+713
+01:17:28,050 --> 01:17:30,250
+Tal vez podamos darle
+de la parte de Rodney.
+
+714
+01:17:30,250 --> 01:17:33,450
+Oh sí, ¿por qué no le ofreces
+la mía también, cretino?
+
+715
+01:17:33,450 --> 01:17:34,850
+¡Es un ser humano!
+
+716
+01:17:34,850 --> 01:17:38,550
+Debimos dejarlos, ni hablarles,
+probablemente ni nos hubieran visto.
+
+717
+01:17:38,850 --> 01:17:40,350
+No seas estúpido, nos
+hubieran matado a todos...
+
+718
+01:17:40,550 --> 01:17:43,150
+- si hubieran tenido la oportunidad.
+- Eso no lo sabes.
+
+719
+01:17:43,450 --> 01:17:45,250
+¡Sé que no dijo nada
+cuando mató a Rodney!
+
+720
+01:17:45,250 --> 01:17:49,050
+- ¿Qué estaban pensando?
+- No puede quedarse por aquí.
+
+721
+01:17:49,050 --> 01:17:50,850
+¿Ah sí? ¿Y adónde vamos a llevarlo?
+
+722
+01:17:51,250 --> 01:17:54,250
+Recoge su trasero y arrástralo
+hasta donde lo encontraste.
+
+723
+01:17:55,050 --> 01:17:56,150
+¡Mierda!
+
+724
+01:18:00,450 --> 01:18:02,850
+Eso lo resuelve todo.
+
+725
+01:18:07,450 --> 01:18:10,050
+¿Qué demonios es lo que te pasa?
+
+726
+01:18:10,550 --> 01:18:16,850
+Oh por favor. Hubiera sobrevivido un
+par de días tomándose toda nuestra agua.
+
+727
+01:18:17,550 --> 01:18:19,450
+Nos hice un favor a todos.
+
+728
+01:18:22,250 --> 01:18:24,450
+¡Lo asesinaste, idiota!
+
+729
+01:18:29,250 --> 01:18:34,450
+No, no. El gran Capitán
+Towns lo asesinó.
+
+730
+01:18:35,950 --> 01:18:42,450
+En su infinita sabiduría, los dejó ir
+allá, y yo les advertí que no lo hicieran.
+
+731
+01:18:43,650 --> 01:18:51,650
+Y ahora nos falta un hombre. Esas son 12
+horas de trabajo perdidas de un hombre,
+
+732
+01:18:51,850 --> 01:18:56,850
+sólo anoche, perdimos 84 horas/hombre porque
+ninguno de ustedes trabajo en lo absoluto.
+
+733
+01:18:58,050 --> 01:19:02,250
+¡Tú tomaste la decisión equivocada!
+¡Pudiste matarnos a todos, de nuevo!
+
+734
+01:19:02,450 --> 01:19:05,750
+¡Sabías que íbamos con sobrepeso,
+yo te lo dije y no escuchaste!
+
+735
+01:19:05,950 --> 01:19:08,050
+¡Tuve que tomar otro pasajero!
+
+736
+01:19:08,350 --> 01:19:12,750
+- ¿¡Recuerdas?!
+- ¡Eres tan arrogante, estúpido...!
+
+737
+01:19:15,750 --> 01:19:17,350
+¡Levántate!
+
+738
+01:19:55,750 --> 01:19:58,150
+Alguien va a tener
+que ir a hablar con él.
+
+739
+01:19:58,150 --> 01:20:03,250
+Ni en sus sueños más dulces,
+cariño. No cuentes conmigo.
+
+740
+01:20:08,750 --> 01:20:10,550
+Yo iré contigo.
+
+741
+01:20:11,450 --> 01:20:13,550
+Que cansado estoy de este tipo.
+
+742
+01:20:14,950 --> 01:20:19,050
+Sí, pero lo necesitamos.
+
+743
+01:20:31,550 --> 01:20:33,050
+Elliott.
+
+744
+01:20:39,650 --> 01:20:42,750
+Aún podemos terminar el Fénix.
+
+745
+01:20:46,050 --> 01:20:49,250
+Vamos Elliott, tú eres el único
+que puede sacarnos de aquí.
+
+746
+01:20:51,950 --> 01:20:54,950
+Para decirles la verdad,
+ya no me interesa.
+
+747
+01:20:55,550 --> 01:20:58,050
+Ya hemos desperdiciado demasiado tiempo.
+
+748
+01:21:00,650 --> 01:21:06,350
+Si tuviera la fuerza de 10
+hombres, ya tendría eso terminado.
+
+749
+01:21:07,150 --> 01:21:11,950
+Pero todo lo que tengo es a ti,
+y a tu gente que no es confiable.
+
+750
+01:21:21,550 --> 01:21:23,850
+Ahora estamos listos
+para ser confiables.
+
+751
+01:21:24,950 --> 01:21:29,450
+Ah, ¿Ya están listos
+para ser confiables?
+
+752
+01:21:34,450 --> 01:21:36,550
+Di 'por favor'.
+
+753
+01:21:38,750 --> 01:21:40,450
+Debes estar bromeando.
+
+754
+01:21:41,750 --> 01:21:43,150
+Di 'por favor'.
+
+755
+01:21:48,550 --> 01:21:49,750
+Por favor.
+
+756
+01:21:50,750 --> 01:21:51,550
+¿Qué?
+
+757
+01:21:52,550 --> 01:21:53,550
+Por favor.
+
+758
+01:21:54,850 --> 01:21:56,450
+Dilo de nuevo, pero más alto.
+
+759
+01:21:57,950 --> 01:21:59,750
+Por favor.
+
+760
+01:22:02,750 --> 01:22:04,050
+Jeremy...
+
+761
+01:22:06,850 --> 01:22:08,150
+Por favor.
+
+762
+01:22:09,150 --> 01:22:10,250
+¿Por favor qué?
+
+763
+01:22:14,350 --> 01:22:18,950
+Por favor... ¿Podemos terminar
+el avión? Señor, por favor
+
+764
+01:22:20,050 --> 01:22:20,850
+Ian.
+
+765
+01:22:22,750 --> 01:22:28,550
+- Por favor, terminémoslo.
+- Eso es agradable.
+
+766
+01:22:39,150 --> 01:22:45,650
+Señor Towns... ¿Quién
+es el jefe de todos?
+
+767
+01:22:46,350 --> 01:22:48,950
+Vamos, por favor.
+
+768
+01:22:56,750 --> 01:23:01,950
+Eres tú Elliott. Tú
+eres el jefe de todos.
+
+769
+01:23:03,850 --> 01:23:07,550
+¿Pudieras por favor terminar el avión?
+
+770
+01:23:09,350 --> 01:23:11,150
+¿Por favor?
+
+771
+01:23:30,050 --> 01:23:31,350
+Ten cuidado.
+
+772
+01:23:41,750 --> 01:23:45,250
+Si sacara la arena del motor, pudiéramos
+hacer una prueba de vuelo Sr. Towns.
+
+773
+01:23:45,950 --> 01:23:48,850
+- Lo hice tres veces.
+- Pues hágalo de nuevo.
+
+774
+01:24:13,150 --> 01:24:14,750
+¿Qué diablos están esperando?
+
+775
+01:24:17,350 --> 01:24:20,350
+Están esperando que estemos
+listos para responder la pelea.
+
+776
+01:24:49,350 --> 01:24:50,850
+Ya está listo.
+
+777
+01:24:58,250 --> 01:25:03,650
+¿Sabes lo que parece? Parece un
+avión. Incluso con las ruedas.
+
+778
+01:25:06,350 --> 01:25:07,850
+¿Volará?
+
+779
+01:25:09,150 --> 01:25:11,050
+Me doy un tiro si no vuela.
+
+780
+01:25:16,450 --> 01:25:17,850
+Por supuesto que volará.
+
+781
+01:25:21,050 --> 01:25:22,450
+Más le vale.
+
+782
+01:25:46,950 --> 01:25:48,150
+¿Cómo estás?
+
+783
+01:25:50,050 --> 01:25:51,550
+Sediento, hambriento y cansado.
+
+784
+01:25:52,750 --> 01:25:56,450
+Pero si logro hacer que esa cosa
+vuele me sentiré mucho mejor. ¿Y tú?
+
+785
+01:25:59,150 --> 01:26:03,550
+Bien, todo lo que tengo que hacer
+es sentarme a ver si funciona.
+
+786
+01:26:06,250 --> 01:26:09,050
+Nos vas a sacar de aquí, ¿no es verdad?
+
+787
+01:26:16,650 --> 01:26:18,150
+¿Puedo preguntarte algo?
+
+788
+01:26:18,950 --> 01:26:24,750
+- ¿Qué hizo que Elliott te hablara así?
+- El accidente.
+
+789
+01:26:30,850 --> 01:26:33,550
+Lleven sólo algo para
+cubrirse, nada más.
+
+790
+01:26:33,950 --> 01:26:37,650
+¿Dónde está el mapa?
+Quiero pegarlo al suelo.
+
+791
+01:26:38,450 --> 01:26:40,350
+Está en mi mochila, allá atrás.
+
+792
+01:26:49,850 --> 01:26:51,750
+Necesito que revises
+estos cables una vez más.
+
+793
+01:26:57,650 --> 01:26:59,450
+¿Es en esto en lo que trabajas?
+
+794
+01:27:07,250 --> 01:27:10,450
+- Este catálogo...
+- Sí...
+
+795
+01:27:19,050 --> 01:27:24,550
+Bueno, pues estos son modelos.
+¿Dónde están los aviones reales?
+
+796
+01:27:28,650 --> 01:27:36,050
+Pues... bueno... uno que
+diseñé hace unos años.
+
+797
+01:27:38,850 --> 01:27:43,750
+Creo que está aun por construir. Se
+llamará Albatros. Es un nombre horrible.
+
+798
+01:27:45,250 --> 01:27:53,550
+Le cambiaron algunas cosas y
+el proveedor me robó el diseño.
+
+799
+01:27:54,250 --> 01:27:56,350
+Entonces has diseñado también
+aviones de verdad, ¿no es así?
+
+800
+01:27:56,750 --> 01:28:00,650
+Aviones que llevan personas...
+aviones como este, ¿no es así?
+
+801
+01:28:04,050 --> 01:28:08,450
+No, en verdad además de ese avión que les
+dije, sólo he construido modelos de aviones.
+
+802
+01:28:10,150 --> 01:28:13,450
+Pero... entonces esto
+es todo lo que diseñas.
+
+803
+01:28:14,050 --> 01:28:16,250
+Sí, y soy el jefe de diseño.
+
+804
+01:28:18,850 --> 01:28:21,150
+¿Entonces construyes aviones de juguete?
+
+805
+01:28:21,750 --> 01:28:25,350
+No, en lo absoluto.
+
+806
+01:28:27,750 --> 01:28:30,250
+Un avión de juguete es
+una de esas creaciones...
+
+807
+01:28:30,450 --> 01:28:33,250
+que corren sobre una banda
+de goma. Esos no son juguetes.
+
+808
+01:28:33,450 --> 01:28:36,450
+- Son juguetes.
+- ¡Esos nos son juguetes!
+
+809
+01:28:36,550 --> 01:28:39,550
+¡Tampoco son aviones
+de tamaño real, Elliott!
+
+810
+01:28:39,550 --> 01:28:41,150
+¿Ves esta mierda?
+
+811
+01:28:41,350 --> 01:28:46,850
+Creo que el Sr. Towns debería
+apreciar dos cosas muy importantes:
+
+812
+01:28:46,950 --> 01:28:49,650
+Primero, los principios de
+nuestra dinámica están basados...
+
+813
+01:28:49,950 --> 01:28:52,750
+en los aviones de tamaño
+natural y los pequeños.
+
+814
+01:28:52,950 --> 01:28:56,950
+- ¿Qué está diciendo?
+- Debimos esperar, aún teníamos agua.
+
+815
+01:28:56,950 --> 01:29:00,050
+Superficies de cobertura aérea,
+coeficientes de despegue/aterrizaje,
+
+816
+01:29:00,250 --> 01:29:03,850
+todos los patrones son
+similares entre ambos.
+
+817
+01:29:03,850 --> 01:29:05,250
+No puedo creer que voy a morir aquí.
+
+818
+01:29:05,450 --> 01:29:09,050
+Lo segundo que debías notar es que un avión
+de simulación tiene que volar él mismo,
+
+819
+01:29:09,350 --> 01:29:13,050
+no tiene piloto, el diseño tiene
+que ser incluso más eficiente...
+
+820
+01:29:13,250 --> 01:29:14,950
+que el de un avión de tamaño normal.
+
+821
+01:29:14,950 --> 01:29:19,950
+Bueno he estado buscando... en
+tu catálogo y no he visto nada...
+
+822
+01:29:20,150 --> 01:29:23,350
+¡acerca de un despegue
+con personas abordo!
+
+823
+01:29:23,850 --> 01:29:28,050
+¡Son aviones de juguete!
+¡Qué basura es esa!
+
+824
+01:29:28,550 --> 01:29:30,450
+Mi avión volará.
+
+825
+01:29:30,450 --> 01:29:33,950
+¡Sabías que construías
+un avión de juguete!
+
+826
+01:29:41,650 --> 01:29:45,550
+<i>¡Ian! ¡¿Ian, qué haces?!</i>
+
+827
+01:29:45,650 --> 01:29:48,450
+Hubiéramos tenido dos semanas
+más si no fuera por ti.
+
+828
+01:29:50,250 --> 01:29:51,950
+Pudieron habernos encontrado.
+
+829
+01:29:52,250 --> 01:29:54,050
+¡El avión volará!
+
+830
+01:29:54,150 --> 01:29:55,650
+<i>¡Ian, no seas estúpido!</i>
+
+831
+01:29:55,650 --> 01:29:57,650
+Debimos escuchar a
+Towns desde el principio.
+
+832
+01:29:59,250 --> 01:30:02,750
+Siéntense tranquilos,
+ahorren agua, nos encontrarán.
+
+833
+01:30:02,750 --> 01:30:03,550
+¡¿Qué estás haciendo?!
+
+834
+01:30:03,750 --> 01:30:06,850
+Pero no, tú tenías
+que construir tu avión.
+
+835
+01:30:06,950 --> 01:30:09,150
+<i>¡Corre! ¡Corre!</i>
+
+836
+01:30:09,250 --> 01:30:11,150
+Ni siquiera eres uno de nosotros.
+
+837
+01:30:11,250 --> 01:30:13,650
+¡Ian, baja esa arma!
+
+838
+01:30:13,750 --> 01:30:17,250
+¡Nadie le va a disparar a nadie!
+¡No vamos a actuar como salvajes!
+
+839
+01:30:17,450 --> 01:30:20,150
+- ¡El avión volará!
+- ¡Ian, dame el arma!
+
+840
+01:30:20,350 --> 01:30:24,050
+No, sólo decía... Soy una
+persona muy importante para ellos,
+
+841
+01:30:24,350 --> 01:30:27,750
+estarían buscándome. Todo lo
+que necesitaba era más tiempo.
+
+842
+01:30:29,050 --> 01:30:31,950
+¡Sólo necesitábamos más tiempo!
+
+843
+01:30:32,750 --> 01:30:34,650
+¡Ian, espera, dame el arma!
+
+844
+01:30:34,850 --> 01:30:38,250
+- ¡Dame el arma lentamente!
+- ¡El avión volará!
+
+845
+01:30:47,050 --> 01:30:49,350
+¡Todos miren, miren!
+
+846
+01:30:57,350 --> 01:31:00,150
+¡Santo cielo!
+
+847
+01:31:08,250 --> 01:31:13,450
+Se los dije... se los dije.
+
+848
+01:31:15,150 --> 01:31:17,050
+¡Tenemos que montarnos!
+
+849
+01:31:20,150 --> 01:31:23,150
+¡Adentro, todos al avión!
+
+850
+01:31:34,850 --> 01:31:37,250
+¡Vamos, recto hacia el Fénix!
+
+851
+01:32:02,950 --> 01:32:11,550
+No puedo creerlo. Construimos el avión,
+y ni siquiera podemos sacarlo de aquí.
+
+852
+01:32:13,750 --> 01:32:17,450
+Tal vez ni siquiera iba a arrancar.
+
+853
+01:32:18,550 --> 01:32:20,450
+Arrancará.
+
+854
+01:32:29,550 --> 01:32:38,250
+Escuchen. Construimos este
+avión. Con nuestras propias manos.
+
+855
+01:32:39,450 --> 01:32:42,250
+Seguro que podremos sacarlo de ahí.
+
+856
+01:32:49,450 --> 01:32:51,450
+¿Oyeron lo que dije?
+
+857
+01:32:53,450 --> 01:32:55,250
+¡Nosotros lo construimos!
+
+858
+01:32:59,050 --> 01:33:09,050
+No somos basura. Somos personas.
+Con familias... y vidas que vivir.
+
+859
+01:33:14,150 --> 01:33:15,650
+Todos nosotros.
+
+860
+01:33:21,150 --> 01:33:23,150
+No quiero morir así.
+
+861
+01:33:27,150 --> 01:33:31,450
+Vamos, salgamos de aquí.
+
+862
+01:33:34,650 --> 01:33:36,250
+Vamos a casa.
+
+863
+01:34:13,450 --> 01:34:16,250
+¡Vamos! ¡De pie!
+
+864
+01:34:19,450 --> 01:34:21,450
+¡Vamos, vamos!
+
+865
+01:34:37,650 --> 01:34:39,950
+Bien, ya es suficientemente lejos.
+
+866
+01:34:59,150 --> 01:35:04,050
+- Es hasta bonito, ¿no?
+- Tal vez quieras quedarte.
+
+867
+01:35:05,450 --> 01:35:07,350
+Contigo no.
+
+868
+01:35:11,750 --> 01:35:18,050
+Pase lo que pase... hemos
+hecho algo bastante grande.
+
+869
+01:35:19,150 --> 01:35:20,850
+Sí lo hicimos.
+
+870
+01:35:29,450 --> 01:35:31,450
+Capitán Towns.
+
+871
+01:35:35,050 --> 01:35:43,750
+Sólo tienes 5 oportunidades
+de arrancar esto. Buena suerte.
+
+872
+01:36:03,150 --> 01:36:04,450
+Bien.
+
+873
+01:36:13,850 --> 01:36:20,850
+Oye Frank, quiero que lleves esto.
+Siempre me ha dado buena suerte.
+
+874
+01:36:23,450 --> 01:36:25,450
+¿Quién necesita suerte?
+
+875
+01:37:36,750 --> 01:37:38,050
+Listo.
+
+876
+01:38:03,750 --> 01:38:06,050
+Vamos, vamos.
+
+877
+01:38:36,050 --> 01:38:38,250
+Vamos.
+
+878
+01:38:40,350 --> 01:38:41,850
+¡Sí!
+
+879
+01:38:49,450 --> 01:38:51,150
+Mierda.
+
+880
+01:39:05,150 --> 01:39:08,250
+Voy a arrancar el siguiente
+cartucho con el motor apagado,
+
+881
+01:39:08,650 --> 01:39:10,450
+para limpiar los cilindros.
+
+882
+01:39:12,550 --> 01:39:18,350
+- Pero Capitán Towns, sólo quedan dos.
+- Lo sé.
+
+883
+01:39:42,750 --> 01:39:46,150
+- ¡Mierda!
+- ¡Jesús!
+
+884
+01:39:54,750 --> 01:39:56,250
+Está bien.
+
+885
+01:40:07,550 --> 01:40:08,850
+Vamos nena.
+
+886
+01:40:12,150 --> 01:40:16,050
+¡Vamos! ¡Vamos!
+
+887
+01:40:17,850 --> 01:40:21,350
+- ¡No consumas el combustible!
+- Vamos nena.
+
+888
+01:40:23,250 --> 01:40:24,850
+¡Vamos!
+
+889
+01:40:26,950 --> 01:40:28,350
+¡Sí!
+
+890
+01:40:31,850 --> 01:40:35,450
+¡Vamos a volar! ¡Sí!
+
+891
+01:40:41,050 --> 01:40:45,350
+- ¡Sí, hicimos nuestra propia suerte!
+- ¡Vamos!
+
+892
+01:40:53,350 --> 01:40:59,050
+¡Todos arriba, vámonos a casa! ¡Vamos!
+
+893
+01:41:16,350 --> 01:41:18,050
+Un beso para el hombre afortunado.
+
+894
+01:41:23,850 --> 01:41:25,550
+Gracias.
+
+895
+01:41:49,450 --> 01:41:51,150
+¡Sr. Towns!
+
+896
+01:41:56,650 --> 01:41:58,550
+¡Aguántense!
+
+897
+01:42:28,250 --> 01:42:32,050
+- ¡Tenemos un problema!
+- Elliott, ¡¿dónde está mi timón?!
+
+898
+01:42:32,250 --> 01:42:36,850
+- ¡Es lo que trato de decirte!
+- ¡Pues deja de hablar y haz algo!
+
+899
+01:43:22,450 --> 01:43:25,350
+- ¡Sácanos de aquí!
+- ¡Nos aproximamos al precipicio!
+
+900
+01:43:40,450 --> 01:43:42,350
+¡Aquí vamos!
+
+901
+01:44:20,450 --> 01:44:22,950
+¡Sí!
+
+902
+01:44:42,850 --> 01:44:46,350
+<i>¡Voy a casa nena, voy a casa!</i>
