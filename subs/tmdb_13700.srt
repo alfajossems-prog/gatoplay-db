@@ -1,0 +1,5416 @@
+1
+00:00:10,655 --> 00:00:11,781
+<i># Fuera en la tierra #</i>
+
+2
+00:00:11,823 --> 00:00:14,348
+<i># Donde los hombres
+son duros como cactus #</i>
+
+3
+00:00:14,392 --> 00:00:16,917
+<i># Fuera en la tierra donde
+el salvaje oeste ganó #</i>
+
+4
+00:00:18,763 --> 00:00:20,628
+<i># Fuera en la tierra
+de los forajidos #</i>
+
+5
+00:00:20,665 --> 00:00:22,530
+<i># Si eres blando
+te dejarán golpeado #</i>
+
+6
+00:00:22,567 --> 00:00:24,535
+<i># Serás guacamol, hijo #</i>
+
+7
+00:00:24,569 --> 00:00:26,799
+<i># Oh, hogar, es lo
+que no tengo, amigo #</i>
+
+8
+00:00:26,838 --> 00:00:28,567
+<i># Hogar, hogar,
+hogar en la pradera #</i>
+
+9
+00:00:28,607 --> 00:00:30,598
+<i># Hogar, hogar,
+mejor ve por él, amigo #</i>
+
+10
+00:00:30,642 --> 00:00:33,110
+<i># No tienes
+hogar en la pradera #</i>
+
+11
+00:00:33,145 --> 00:00:35,978
+<i># Fuera en tierra donde
+al débil tiran al blanco #</i>
+
+12
+00:00:36,014 --> 00:00:37,982
+<i># Fuera en tierra donde
+disparan al blando y manso #</i>
+
+13
+00:00:40,318 --> 00:00:42,616
+<i># Fuera donde el malo
+es completamente malo #</i>
+
+14
+00:00:42,654 --> 00:00:44,622
+<i># Si eres del tipo
+vejiga nerviosa #</i>
+
+15
+00:00:44,656 --> 00:00:47,955
+<i># Tu montura
+va a apestar #</i>
+
+16
+00:00:47,993 --> 00:00:50,461
+<i># Porque si no tienes
+hogar en la pradera #</i>
+
+17
+00:00:50,495 --> 00:00:52,827
+<i># Vaquero, estás en
+verdaderos problemas #</i>
+
+18
+00:00:52,864 --> 00:00:54,661
+<i># Hogar, hogar,
+hogar en la pradera #</i>
+
+19
+00:00:54,699 --> 00:00:56,633
+<i># Hogar, hogar,
+hogar en la pradera #</i>
+
+20
+00:00:56,668 --> 00:00:58,397
+<i># Hogar, hogar,
+hogar en la pradera #</i>
+
+21
+00:00:58,436 --> 00:01:00,461
+<i>¡Hola, alguacil!</i>
+
+22
+00:01:03,310 --> 00:01:04,310
+<i>BUSCADO</i>
+
+23
+00:01:04,311 --> 00:01:06,311
+<i>RECOMPENSA de 760 dólares por
+la captura de Alameda Slim</i>
+
+24
+00:01:09,347 --> 00:01:11,838
+<i> Hogar en la pradera.</i>
+
+25
+00:01:11,883 --> 00:01:15,910
+<i>Una vez, yo tenía
+un hogar en la pradera.</i>
+
+26
+00:01:15,954 --> 00:01:18,752
+<i>Pero ya no.</i>
+
+27
+00:01:18,790 --> 00:01:22,590
+<i>Bueno, de nada sirve
+llorar sobre la leche derramada.</i>
+
+28
+00:01:22,627 --> 00:01:25,095
+<i>Hablando de leche, esa soy yo.</i>
+
+29
+00:01:25,130 --> 00:01:26,529
+<i>Soy la vaca.</i>
+
+30
+00:01:27,732 --> 00:01:29,199
+<i>Sí, son naturales.</i>
+
+31
+00:01:29,234 --> 00:01:31,225
+<i>Dejen de mirarme así.</i>
+
+32
+00:01:31,269 --> 00:01:33,669
+<i>Ahora estoy en medio de una mudanza.</i>
+
+33
+00:01:33,705 --> 00:01:35,502
+<i>Perdí mi viejo hogar...</i>
+
+34
+00:01:35,540 --> 00:01:39,374
+<i>...gracias a la más miserable banda
+de cuatreros que hay en el Oeste...</i>
+
+35
+00:01:39,411 --> 00:01:43,177
+<i>Alameda Slim y la
+pandilla de los hermanos Willie.</i>
+
+36
+00:01:49,321 --> 00:01:51,881
+<i>De algún modo, robaron
+el ganado completo...</i>
+
+37
+00:01:51,923 --> 00:01:53,481
+<i>...bajo nuestras propias narices...</i>
+
+38
+00:01:53,525 --> 00:01:57,291
+<i>...y luego desaparecieron
+sin dejar rastro.</i>
+
+39
+00:02:01,266 --> 00:02:03,234
+<i>Luego de eso...</i>
+
+40
+00:02:03,268 --> 00:02:06,965
+<i>el pobre viejo Abner no pudo
+conservar el lugar...</i>
+
+41
+00:02:07,005 --> 00:02:09,599
+<i>...y en realidad, tampoco a mí.</i>
+
+42
+00:02:13,712 --> 00:02:16,374
+<i>Bueno, no importa
+cuán malas se pongan las cosas...</i>
+
+43
+00:02:16,414 --> 00:02:19,178
+<i>...probablemente hay alguien
+a quien le va peor.</i>
+
+44
+00:02:22,454 --> 00:02:24,319
+<i>Ese sujeto, por ejemplo.</i>
+
+45
+00:02:24,356 --> 00:02:25,880
+<i>Oye, Maggie.</i>
+
+46
+00:02:25,924 --> 00:02:27,892
+Echa un vistazo a tu nuevo hogar.
+
+47
+00:02:27,926 --> 00:02:31,191
+<i>¡Oye!
+¿Una granja lechera?</i>
+
+48
+00:02:31,229 --> 00:02:33,561
+<i>¡Ahora estamos hablando!</i>
+
+49
+00:02:33,598 --> 00:02:36,431
+<i>Espero no sea uno de esos
+sitios de bajas calorías.</i>
+
+50
+00:02:39,004 --> 00:02:41,063
+<i># Conozco un lugar #</i>
+
+51
+00:02:41,106 --> 00:02:43,666
+<i># Lindo en verdad #</i>
+
+52
+00:02:43,708 --> 00:02:48,174
+<i># Donde el río y
+el cielo se van a juntar #</i>
+
+53
+00:02:48,213 --> 00:02:53,150
+<i># Está por Nebraska...
+Rincón celestial #</i>
+
+54
+00:02:53,184 --> 00:02:57,314
+<i># Al oeste el Paraíso encontrarás #</i>
+
+55
+00:02:57,355 --> 00:02:59,550
+<i># Siempre está verde #</i>
+
+56
+00:02:59,591 --> 00:03:01,889
+<i># No sé a dónde irás #</i>
+
+57
+00:03:01,926 --> 00:03:06,592
+<i># Que no hay lugar que
+se compare con lo que harás #</i>
+
+58
+00:03:06,631 --> 00:03:09,099
+<i># Es simple y sencillo #</i>
+
+59
+00:03:09,134 --> 00:03:11,159
+<i># Y solo y en paz #</i>
+
+60
+00:03:11,202 --> 00:03:16,435
+<i># Al oeste el Paraíso encontrarás #</i>
+
+61
+00:03:16,474 --> 00:03:18,635
+<i># Vuelan abejas #</i>
+
+62
+00:03:18,677 --> 00:03:21,373
+<i># zumbando tranquilas #</i>
+
+63
+00:03:21,413 --> 00:03:25,710
+<i># Flores perfuman la vida acá #</i>
+
+64
+00:03:25,950 --> 00:03:28,180
+<i># Los animales que viven aquí #</i>
+
+65
+00:03:28,219 --> 00:03:30,153
+<i># Caminan junto a ti #</i>
+
+66
+00:03:30,188 --> 00:03:33,680
+<i># Sólo en una hectárea
+del Paraíso estás #</i>
+
+67
+00:03:33,725 --> 00:03:36,216
+<i># Va a suceder #</i>
+
+68
+00:03:36,261 --> 00:03:38,661
+<i># Lo vas a ver #</i>
+
+69
+00:03:38,697 --> 00:03:43,364
+<i># Este paisaje en verdad
+te va a sorprender #</i>
+
+70
+00:03:43,401 --> 00:03:46,063
+<i># Ya tan sólo falta #</i>
+
+71
+00:03:46,104 --> 00:03:48,402
+<i># Que quieras venir #</i>
+
+72
+00:03:48,440 --> 00:03:52,809
+<i># A este Paraíso a vivir #</i>
+
+73
+00:03:52,844 --> 00:03:55,574
+<i># Ven a visitarme #</i>
+
+74
+00:03:55,613 --> 00:03:59,913
+<i># Te invito, es tu hogar #</i>
+
+75
+00:03:59,951 --> 00:04:09,951
+<i># Al oeste el Paraíso encontrarás #</i>
+
+76
+00:04:18,370 --> 00:04:19,769
+Ese es mi muchacho.
+
+77
+00:04:19,804 --> 00:04:21,362
+<i>¡Nuestra lata, cochino!
+¡Nuestra lata, cochino!</i>
+
+78
+00:04:21,406 --> 00:04:23,033
+No me griten.
+
+79
+00:04:23,074 --> 00:04:24,905
+La llamada del deber.
+
+80
+00:04:24,943 --> 00:04:27,002
+¿Por qué no te encargas
+de esto, Grace?
+
+81
+00:04:27,045 --> 00:04:30,412
+Es tiempo de darte más
+responsabilidades en la granja.
+
+82
+00:04:30,448 --> 00:04:32,609
+¿De veras?
+
+83
+00:04:32,650 --> 00:04:35,448
+Gracias, Sra. C.
+Haré que se sienta orgullosa.
+
+84
+00:04:35,487 --> 00:04:36,613
+¡Nuestra lata, cochino!
+¡Nuestra lata, cochino!
+
+85
+00:04:36,654 --> 00:04:38,212
+¡Fuera de mi corral,
+pequeñas salchichas!
+
+86
+00:04:38,256 --> 00:04:39,416
+<i>¡Vaya, vaya!</i>
+
+87
+00:04:39,457 --> 00:04:42,221
+Percibo mucha
+energía negativa aquí.
+
+88
+00:04:42,260 --> 00:04:44,558
+Esa es nuestra lata, y Jeb la tomó.
+
+89
+00:04:44,596 --> 00:04:46,894
+Y ahora dice que es su lata.
+
+90
+00:04:46,931 --> 00:04:49,593
+Oigan, no vamos a jugar
+a policías y ladrones.
+
+91
+00:04:49,634 --> 00:04:54,298
+Este es un problema orgánico
+y existe una solución holística.
+
+92
+00:04:54,339 --> 00:04:59,367
+No entiendes del todo el concepto
+de granja, ¿no es así, hermana?
+
+93
+00:04:59,411 --> 00:05:00,639
+¡Maten la cabra!
+
+94
+00:05:04,416 --> 00:05:07,112
+- ¡Entrégala!
+- ¡Atrapen la lata!
+
+95
+00:05:07,152 --> 00:05:10,781
+Lo sentimos, Sra. Caloway.
+
+96
+00:05:10,822 --> 00:05:13,848
+Cerditos, ¿por qué
+no dejan a Jeb en paz?
+
+97
+00:05:13,892 --> 00:05:15,120
+¡Sí! ¿Por qué no pueden?
+
+98
+00:05:15,160 --> 00:05:17,958
+La pobre vieja cabra
+necesita paz y tranquilidad.
+
+99
+00:05:17,996 --> 00:05:19,395
+¡Es cierto! ¡La necesito!
+
+100
+00:05:19,431 --> 00:05:22,161
+Así que aléjense,
+y lleven su lata con ustedes.
+
+101
+00:05:22,200 --> 00:05:23,724
+Sí, tomen la lata y...
+
+102
+00:05:23,768 --> 00:05:25,429
+¡Oigan! Regresen aquí,
+pequeños trozos de tocino!
+
+103
+00:05:25,470 --> 00:05:29,236
+Jeb, ¿no tienes
+suficientes latas para ti?
+
+104
+00:05:29,274 --> 00:05:31,902
+No, en verdad no.
+
+105
+00:05:31,943 --> 00:05:34,776
+Estaré feliz de aceptarla, Abner.
+
+106
+00:05:34,813 --> 00:05:37,646
+Siempre hay lugar para una más.
+
+107
+00:05:37,682 --> 00:05:39,149
+Bueno, gracias, Pearl.
+
+108
+00:05:39,184 --> 00:05:40,845
+Sin embargo, debo advertirte.
+
+109
+00:05:40,885 --> 00:05:43,513
+Ella es...
+ella es un poco cabeza dura.
+
+110
+00:05:43,555 --> 00:05:45,614
+No te preocupes, Abner.
+
+111
+00:05:45,657 --> 00:05:47,921
+Estoy segura que se adaptará.
+
+112
+00:05:47,959 --> 00:05:50,587
+Hasta luego, Pearl.
+Cuídate.
+
+113
+00:05:50,628 --> 00:05:54,257
+¡Sra. Caloway! ¡Sra. Caloway!
+Sra. Calo--
+
+114
+00:05:54,299 --> 00:05:59,168
+Sra. Caloway, hay una
+recién llegada en la entrada.
+
+115
+00:05:59,204 --> 00:06:01,331
+- Ahora no, Audrey.
+- Pero es una gran y enorme...
+
+116
+00:06:01,372 --> 00:06:04,170
+¡Oigan todos! Esta es Maggie.
+
+117
+00:06:09,514 --> 00:06:12,506
+<i>Tres veces ganadora
+del Premio Ubre de Oro...</i>
+
+118
+00:06:12,550 --> 00:06:16,042
+<i>...y la original Srta.
+Vaquillona Simpatía.</i>
+
+119
+00:06:16,087 --> 00:06:18,180
+¿Una vaca modelo?
+
+120
+00:06:18,223 --> 00:06:19,884
+¿En Paraíso?
+
+121
+00:06:33,238 --> 00:06:36,207
+<i>Ahora, quiero que todos
+la hagan sentir como en casa.</i>
+
+122
+00:06:36,241 --> 00:06:38,038
+¿Me escucharon?
+
+123
+00:06:38,076 --> 00:06:40,203
+¡Hola!
+¡Gracias a todos!
+
+124
+00:06:40,245 --> 00:06:43,373
+Es grandioso estar aquí,
+en Paraíso.
+
+125
+00:06:43,414 --> 00:06:45,541
+No hablen todos a la vez.
+
+126
+00:06:45,583 --> 00:06:47,744
+<i>¿Qué es esto?
+¿La sección de comida congelada?</i>
+
+127
+00:06:49,554 --> 00:06:50,885
+¿Está encendido?
+
+128
+00:06:52,090 --> 00:06:55,025
+Buenos días... Margaret.
+
+129
+00:06:55,059 --> 00:06:56,526
+Qué maravillosa sorpresa...
+
+130
+00:06:56,561 --> 00:06:59,052
+...encontrar una colega bovina
+de calidad uniéndose al grupo.
+
+131
+00:06:59,097 --> 00:07:00,325
+Falsa.
+
+132
+00:07:01,533 --> 00:07:03,330
+- Soy la Sra. Caloway.
+- Hola.
+
+133
+00:07:03,368 --> 00:07:06,098
+- Y ella es Grace.
+- Hola.
+
+134
+00:07:06,137 --> 00:07:09,106
+Me temo que aquí
+no hay aplausos ni trofeos.
+
+135
+00:07:09,140 --> 00:07:11,768
+Sólo los frutos de nuestra,
+buena y honesta labor.
+
+136
+00:07:11,809 --> 00:07:12,935
+Hola.
+
+137
+00:07:12,977 --> 00:07:15,275
+Son de la clase trabajadora ¿no?
+
+138
+00:07:15,313 --> 00:07:17,440
+Vaya, recuerdo esos días.
+
+139
+00:07:17,482 --> 00:07:21,680
+¡Vaya! Eres la vaca más
+grande que he visto.
+
+140
+00:07:21,719 --> 00:07:24,449
+Bueno, si estás aquí a cargo,
+lo tomaré como un cumplido.
+
+141
+00:07:24,489 --> 00:07:25,615
+Y si no lo eres...
+
+142
+00:07:25,657 --> 00:07:27,181
+..supongo que tendré
+que sentarme sobre ti.
+
+143
+00:07:27,225 --> 00:07:29,022
+¡Mamá!
+
+144
+00:07:29,060 --> 00:07:30,823
+¡Sólo estoy bromeando!
+
+145
+00:07:30,862 --> 00:07:34,764
+Oye, ¿qué es eso que tienes
+atorado en la oreja?
+
+146
+00:07:34,799 --> 00:07:36,198
+¡Vaya!
+
+147
+00:07:36,234 --> 00:07:38,794
+Ten, come una manzana, hijo.
+
+148
+00:07:38,836 --> 00:07:40,770
+Pero aléjate de los
+banquetes hawaianos.
+
+149
+00:07:40,805 --> 00:07:42,636
+Esperen un minuto.
+
+150
+00:07:42,674 --> 00:07:44,904
+Yo también tengo algo
+atorado en mi oreja.
+
+151
+00:07:46,444 --> 00:07:48,412
+Este es para mí.
+
+152
+00:07:49,747 --> 00:07:51,647
+Qué delicia.
+
+153
+00:07:51,683 --> 00:07:53,116
+¡Fantástico!
+
+154
+00:07:53,151 --> 00:07:55,119
+¡Hazlo de nuevo!
+¡Hazlo de nuevo!
+
+155
+00:07:55,153 --> 00:07:58,384
+¡Vamos, vamos!
+¡Hazlo de nuevo!
+
+156
+00:07:58,423 --> 00:08:00,789
+<i>¡Es estupendo!</i>
+
+157
+00:08:00,825 --> 00:08:02,986
+Maggie es divertida,
+¿no es cierto?
+
+158
+00:08:03,027 --> 00:08:05,461
+Les enseña a los cerditos
+a lanzar la comida.
+
+159
+00:08:05,496 --> 00:08:07,487
+<i>Como si no fueran ya
+lo suficientemente cochinos.</i>
+
+160
+00:08:07,532 --> 00:08:10,228
+¡Un pase largo!
+
+161
+00:08:27,218 --> 00:08:29,948
+¡Demonios, Buck! ¡Más despacio!
+
+162
+00:08:29,988 --> 00:08:33,788
+¡Muy bien! ¿Quién está listo
+para jugar toque con la lata?
+
+163
+00:08:33,825 --> 00:08:35,417
+¡Oye!
+Esa lata es una reliquia familiar.
+
+164
+00:08:35,460 --> 00:08:39,294
+El ganador se lleva gratis una
+vacuna antitetánica ¿Listos?
+
+165
+00:08:39,330 --> 00:08:40,490
+¡Abran paso a una súper estrella!
+
+166
+00:08:42,133 --> 00:08:43,293
+¡Increíble!
+
+167
+00:08:43,334 --> 00:08:47,202
+- Nada de autógrafos, por favor.
+- ¡Ya tengo tu autógrafo, amigo!
+
+168
+00:08:47,238 --> 00:08:48,637
+¿Quién es el galán?
+
+169
+00:08:48,673 --> 00:08:51,665
+- Es Buck.
+- Un presuntuoso de la ciudad.
+
+170
+00:08:51,709 --> 00:08:54,974
+¡Tranquilo, Buck!
+¡Con calma!
+
+171
+00:08:55,013 --> 00:08:57,880
+Tranquilo.
+Esto no es un rodeo.
+
+172
+00:08:57,915 --> 00:09:00,509
+Buenos días, Sam.
+
+173
+00:09:00,551 --> 00:09:03,111
+¿Tu terco caballo se te
+salió otra vez de control?
+
+174
+00:09:03,154 --> 00:09:05,054
+¿Cómo estás, Pearl?
+
+175
+00:09:05,089 --> 00:09:08,115
+Vine a entregarte otra
+notificación del banco.
+
+176
+00:09:08,159 --> 00:09:09,558
+Esta será la última.
+
+177
+00:09:09,594 --> 00:09:11,653
+¿Sabes? Cada vez que
+tengo una cosecha mala...
+
+178
+00:09:11,696 --> 00:09:13,561
+...me mandan una de
+estas notificaciones.
+
+179
+00:09:13,598 --> 00:09:15,225
+Tendrán su dinero pronto.
+
+180
+00:09:15,266 --> 00:09:18,633
+<i>Ahora es un juego
+totalmente diferente, Pearl.</i>
+
+181
+00:09:18,670 --> 00:09:20,695
+<i>El banco está cobrando
+las deudas de todos.</i>
+
+182
+00:09:20,738 --> 00:09:22,899
+Están perdiendo dinero
+ferozmente...
+
+183
+00:09:22,940 --> 00:09:24,737
+<i>...con todos los ganaderos
+en bancarrota.</i>
+
+184
+00:09:24,776 --> 00:09:26,835
+Te lo aseguro.  Si no reciben
+el dinero en tres días...
+
+185
+00:09:26,878 --> 00:09:29,005
+...subastarán Paraíso.
+
+186
+00:09:29,047 --> 00:09:30,912
+¿Qué?
+
+187
+00:09:30,948 --> 00:09:32,506
+No.
+
+188
+00:09:32,550 --> 00:09:35,110
+Pero, no pueden quedarse
+con mi propiedad.
+
+189
+00:09:35,153 --> 00:09:38,350
+Yo he pasado aquí
+tornados, ventiscas...
+
+190
+00:09:38,389 --> 00:09:40,152
+Sam...
+
+191
+00:09:40,191 --> 00:09:43,319
+Sam, este es mi hogar.
+
+192
+00:09:44,862 --> 00:09:48,662
+Lo siento, Pearl.
+De veras lo siento.
+
+193
+00:09:48,700 --> 00:09:52,067
+Sí, bueno...
+
+194
+00:09:52,103 --> 00:09:55,698
+Tus condolencias
+no salvarán a mi granja.
+
+195
+00:09:59,577 --> 00:10:02,637
+Bueno, Buck, espero
+que estés orgulloso de ti.
+
+196
+00:10:02,680 --> 00:10:05,376
+De hecho, lo estoy.
+Gracias por preocuparte.
+
+197
+00:10:08,052 --> 00:10:12,580
+Escucha, Pearl...
+Esto no tiene por qué ser así.
+
+198
+00:10:12,623 --> 00:10:15,387
+<i>Tienes el mejor ganado
+que hay en el condado.</i>
+
+199
+00:10:15,426 --> 00:10:16,791
+Lo único que
+tienes que hacer es...
+
+200
+00:10:16,828 --> 00:10:19,058
+...vender unas pocas reses...
+
+201
+00:10:19,097 --> 00:10:20,564
+Detente ahí mismo, Sam.
+
+202
+00:10:20,598 --> 00:10:23,567
+Son de la familia.
+La familia no se vende.
+
+203
+00:10:23,601 --> 00:10:24,898
+Serénate, Pearl.
+
+204
+00:10:24,936 --> 00:10:27,063
+Ahora vete, antes de que
+empiece a usar palabras...
+
+205
+00:10:27,105 --> 00:10:29,437
+...que ninguna mujer
+decente debería usar.
+
+206
+00:10:29,474 --> 00:10:32,136
+- ¡No te desboques así, mujer!
+- ¡Largo de aquí, Sam!
+
+207
+00:10:32,176 --> 00:10:35,304
+¡Esta aún es mi propiedad!
+¡Ahora vete!
+
+208
+00:10:35,346 --> 00:10:37,041
+¡Dije que te fueras!
+
+209
+00:10:37,081 --> 00:10:39,606
+¡Sólo trataba de ayudar!
+
+210
+00:10:48,459 --> 00:10:52,225
+Todo esto logró quitarme el ánimo.
+
+211
+00:11:01,939 --> 00:11:03,600
+<i>Lo siento, chicas.</i>
+
+212
+00:11:03,641 --> 00:11:07,873
+Se me agotaron las ideas.
+
+213
+00:11:18,322 --> 00:11:21,785
+Bueno, creo que todos sabemos
+lo que ocurrirá ahora.
+
+214
+00:11:21,826 --> 00:11:24,420
+- Jeb, no empieces.
+- Ahora nos comerán a todos.
+
+215
+00:11:24,462 --> 00:11:25,929
+- ¿Jeb?
+- ¿Qué? ¿Qué?
+
+216
+00:11:25,963 --> 00:11:28,158
+¿Crees que la gente del pueblo
+no come animales?
+
+217
+00:11:28,199 --> 00:11:30,827
+¿Pero quién comería una gallina?
+
+218
+00:11:30,868 --> 00:11:33,632
+Vamos, muchachos.
+Debe haber algo que podamos hacer.
+
+219
+00:11:33,671 --> 00:11:35,662
+¿Qué? ¿Qué podemos hacer?
+
+220
+00:11:37,575 --> 00:11:40,772
+- Nos venderán en la feria.
+- ¡Feria!
+
+221
+00:11:40,812 --> 00:11:42,780
+¡Bien pensado, Curly!
+
+222
+00:11:42,814 --> 00:11:44,179
+- Ollie.
+- Ollie.
+
+223
+00:11:44,215 --> 00:11:46,149
+¿Qué es?
+
+224
+00:11:46,184 --> 00:11:48,675
+Escuchen. ¿Que dicen si les digo...
+
+225
+00:11:48,719 --> 00:11:51,483
+...que pueden ganar mucho dinero...
+
+226
+00:11:51,522 --> 00:11:54,286
+...y ver el hermoso centro Chugwater...
+
+227
+00:11:54,325 --> 00:11:56,555
+...si van a la Feria del Condado?
+
+228
+00:11:58,095 --> 00:11:59,858
+Gracias por tu contribución, pero...
+
+229
+00:11:59,897 --> 00:12:02,127
+¡Vamos! ¡Deja hablar a la vaca nueva!
+
+230
+00:12:02,166 --> 00:12:04,862
+¡Vaca nueva! ¡Vaca nueva!
+¡Vaca nueva!
+
+231
+00:12:04,902 --> 00:12:09,202
+Vamos, Sra. C. Tienes a una
+muy linda pandilla aquí.
+
+232
+00:12:09,240 --> 00:12:10,969
+<i>Veo un verdadero potencial.</i>
+
+233
+00:12:11,008 --> 00:12:12,498
+Ay, no sigas.
+
+234
+00:12:12,543 --> 00:12:14,511
+Ahora, la feria será
+dentro de dos semanas.
+
+235
+00:12:14,545 --> 00:12:17,378
+Yo digo que vayamos al pueblo,
+adulemos al caballo del alguacil...
+
+236
+00:12:17,415 --> 00:12:19,542
+...y hagamos que él nos
+de más tiempo.
+
+237
+00:12:19,584 --> 00:12:21,814
+¿Qué estamos esperando, Maggie?
+Vayamos.
+
+238
+00:12:21,853 --> 00:12:24,321
+Es cierto.
+¿Qué dices, Caloway?
+
+239
+00:12:24,355 --> 00:12:27,347
+Absolutamente no.
+
+240
+00:12:27,391 --> 00:12:29,723
+No abandonaré a Pearl
+en un momento de necesidad...
+
+241
+00:12:29,760 --> 00:12:31,091
+<i>...por un plan tan ridículo.</i>
+
+242
+00:12:31,128 --> 00:12:34,256
+Quedará devastará si
+descubre que no estamos.
+
+243
+00:12:34,298 --> 00:12:36,562
+En cuanto a mi concierne,
+esa no es una opción.
+
+244
+00:12:36,601 --> 00:12:39,570
+Muy bien. Como quieras.
+
+245
+00:12:39,604 --> 00:12:43,165
+Vámonos, Grace.
+Tenemos una granja que salvar.
+
+246
+00:12:45,776 --> 00:12:49,041
+Debes disculparla.
+Ella está un poco tensa.
+
+247
+00:12:49,080 --> 00:12:52,777
+Tensa... ¿Cuál es su
+especialidad? ¿Crema ácida?
+
+248
+00:12:54,652 --> 00:12:56,643
+Ir al pueblo...
+
+249
+00:12:56,687 --> 00:12:59,178
+De todas las imprudencias, yo--
+
+250
+00:13:02,727 --> 00:13:05,628
+Vamos, no me miren con enfado.
+
+251
+00:13:05,663 --> 00:13:07,096
+Sé lo que van a decir...
+
+252
+00:13:07,131 --> 00:13:09,122
+<i>que Maggie y Grace
+necesitarán alguien...</i>
+
+253
+00:13:09,166 --> 00:13:10,565
+<i>con mis ojos detallistas...</i>
+
+254
+00:13:10,601 --> 00:13:14,560
+<i>para mantenerlas por el buen camino.</i>
+
+255
+00:13:14,605 --> 00:13:17,540
+No se diga más. Iré.
+
+256
+00:13:17,575 --> 00:13:20,442
+Bueno, ya. Nada de sensibles
+despedidas, mis pequeños.
+
+257
+00:13:20,478 --> 00:13:24,141
+Ya saben lo que pienso sobre las
+manifestaciones demasiado emocionales.
+
+258
+00:13:24,181 --> 00:13:25,978
+<i>¿Señoritas?</i>
+
+259
+00:13:27,151 --> 00:13:28,482
+<i>Sra. C.</i>
+
+260
+00:13:28,519 --> 00:13:32,751
+Bueno, ¿Qué hizo que
+cambiaras de opinión?
+
+261
+00:13:32,790 --> 00:13:35,554
+- Prefiero no hablar de eso.
+- Tiene que ver con pollitos.
+
+262
+00:13:38,763 --> 00:13:40,253
+<i>¡Buena suerte, chicas!</i>
+
+263
+00:13:40,298 --> 00:13:42,266
+- ¡Nos vemos!
+- ¡Adiós!
+
+264
+00:13:42,300 --> 00:13:46,031
+- Son carne de guisado.
+- ¡Vuelvan pronto!
+
+265
+00:13:59,083 --> 00:14:01,677
+<i># Ella volverá
+rodeando la montaña #</i>
+
+266
+00:14:01,719 --> 00:14:03,744
+<i># Ella volverá
+rodeando la montaña #</i>
+
+267
+00:14:03,788 --> 00:14:05,653
+<i><# Ella volverá
+rodeando...</i>
+
+268
+00:14:05,690 --> 00:14:07,453
+Será mejor que rodee
+pronto de esa montaña...
+
+269
+00:14:07,491 --> 00:14:09,254
+...porque no puedo soportar
+esto mucho tiempo más
+
+270
+00:14:09,293 --> 00:14:11,659
+Maggie, ¿Puedo serte franca?
+
+271
+00:14:11,696 --> 00:14:14,597
+Sólo si me dejas usar tu sombrero.
+
+272
+00:14:14,632 --> 00:14:18,625
+Los comentarios obtusos
+quizás te sirvan a ti...
+
+273
+00:14:18,669 --> 00:14:21,832
+...pero nosotras preferimos
+el acercamiento gentil.
+
+274
+00:14:21,872 --> 00:14:24,340
+Bueno, será mejor que se
+ponga un bozal pronto.
+
+275
+00:14:24,375 --> 00:14:27,276
+Los buitres están
+comenzando a rondar.
+
+276
+00:14:28,646 --> 00:14:30,807
+¡Oye, no se está muriendo!
+
+277
+00:14:30,848 --> 00:14:34,045
+¿Estás segura? ¡Podemos
+esperar hasta entonces!
+
+278
+00:14:34,085 --> 00:14:36,883
+<i>#... no, nada,
+cuando ella ve a la abuela #</i>
+
+279
+00:14:36,921 --> 00:14:38,821
+<i># Nada más bueno para ella #</i>
+
+280
+00:14:38,856 --> 00:14:40,653
+¡Los mantendremos al tanto!
+
+281
+00:14:40,691 --> 00:14:41,919
+¡Falsa alarma, Clem!
+
+282
+00:14:41,959 --> 00:14:43,790
+¡Entendido, rápido como el viento!
+
+283
+00:14:43,828 --> 00:14:46,661
+¿Maggie, Sra. C?
+¿Cómo encontraremos...
+
+284
+00:14:46,697 --> 00:14:48,631
+...la oficina del alguacil cuando
+lleguemos al pueblo?
+
+285
+00:14:48,666 --> 00:14:50,293
+Elemental, mi querida Grace.
+
+286
+00:14:50,334 --> 00:14:52,461
+Si encontramos a Buck,
+encontramos al alguacil.
+
+287
+00:14:52,503 --> 00:14:55,597
+Ese caballo es una leyenda
+en su propia mente.
+
+288
+00:15:12,590 --> 00:15:14,990
+Conque piensan que estoy
+en desventaja...
+
+289
+00:15:15,026 --> 00:15:16,323
+Bueno, piénsenlo otra vez.
+
+290
+00:15:35,312 --> 00:15:38,611
+¡Eso es campeón!
+¡Dame un besito!
+
+291
+00:15:38,649 --> 00:15:42,380
+<i>Buck... Tierra llamando a Buck.
+¡Buck!</i>
+
+292
+00:15:42,420 --> 00:15:44,820
+Es tu turno.
+
+293
+00:15:51,462 --> 00:15:53,293
+Grandioso.
+
+294
+00:15:54,932 --> 00:15:57,799
+Estabas peleando dormido otra vez.
+Casi te arrojo una herradura.
+
+295
+00:15:57,835 --> 00:15:59,359
+Lo siento.
+
+296
+00:15:59,403 --> 00:16:02,463
+Es sólo que... pareciera
+que los demás caballos...
+
+297
+00:16:02,506 --> 00:16:05,066
+...están allí afuera peleando contra
+los chicos malos, ¡y haciéndolos huir!
+
+298
+00:16:07,311 --> 00:16:09,575
+¿Quién puso esto aquí?
+
+299
+00:16:09,613 --> 00:16:11,843
+Ay, Buck. Esto no será Dodge City...
+
+300
+00:16:11,882 --> 00:16:14,077
+...pero tenemos nuestra
+cuota de emoción.
+
+301
+00:16:14,118 --> 00:16:15,642
+<i>¡Oiga, alguacil!</i>
+
+302
+00:16:15,686 --> 00:16:18,951
+<i>¡Estuve esperando mucho
+tiempo para darle esto!</i>
+
+303
+00:16:18,989 --> 00:16:20,149
+¡Telegrama!
+
+304
+00:16:20,191 --> 00:16:23,251
+¿Cómo estás, Morse?
+¿Qué tienes allí?
+
+305
+00:16:23,294 --> 00:16:25,626
+<i>"Tengo a 'Ojo Maldito' Joe". Punto.</i>
+
+306
+00:16:25,663 --> 00:16:27,893
+"Lo llevaré hoy". Punto.
+
+307
+00:16:27,932 --> 00:16:30,696
+"Tenga listo el dinero. Firmado, Rico."
+
+308
+00:16:32,203 --> 00:16:35,969
+¡Sí señor! Rico ya atrapó a otro.
+
+309
+00:16:36,006 --> 00:16:38,304
+Debería darle las
+llaves de mi caja fuerte.
+
+310
+00:16:38,342 --> 00:16:40,469
+¿Oíste eso Rusty?
+Rico viene.
+
+311
+00:16:40,511 --> 00:16:43,241
+Sí, Rico.
+Soy viejo, no sordo.
+
+312
+00:16:43,280 --> 00:16:44,804
+Vaya, ¿No sería eso una buena  vida?
+
+313
+00:16:44,849 --> 00:16:47,215
+Cabalgando con Rico.
+Limpiando el oeste.
+
+314
+00:16:47,251 --> 00:16:50,118
+¡Dándoles a los chicos
+malos su merecido!
+
+315
+00:16:50,154 --> 00:16:53,385
+¡Cuidado, imbécil!
+
+316
+00:16:59,330 --> 00:17:01,924
+Muy bien, chicas.
+Vamos a entrar.
+
+317
+00:17:01,966 --> 00:17:06,232
+¡Miren! No hay cercas.
+
+318
+00:17:06,270 --> 00:17:08,261
+¿Qué impide que la gente dispersarse?
+
+319
+00:17:08,305 --> 00:17:10,136
+<i>Parecen estar domesticados.</i>
+
+320
+00:17:10,174 --> 00:17:12,301
+No se siente para nada peligroso.
+
+321
+00:17:12,343 --> 00:17:15,972
+Es totalmente seguro.
+Tranquilo como una granja lechera.
+
+322
+00:17:16,013 --> 00:17:17,537
+¿Qué fue eso?
+
+323
+00:17:17,581 --> 00:17:19,014
+¡Es un tiroteo!
+
+324
+00:17:24,755 --> 00:17:27,656
+- ¡Al suelo!
+- ¿Qué vida es ésta?
+
+325
+00:17:27,691 --> 00:17:29,352
+¿Qué hacemos? ¿Qué hacemos?
+
+326
+00:17:29,393 --> 00:17:30,951
+¡Miren! ¡Hay una estrella
+en aquella puerta!
+
+327
+00:17:30,995 --> 00:17:32,826
+Debe ser la oficina del alguacil.
+
+328
+00:17:32,863 --> 00:17:34,990
+<i>¡Muévanse, señoritas! ¡Muévanse!</i>
+
+329
+00:17:35,032 --> 00:17:37,933
+<i># Voltea las caderas
+Hazlas rechinar #</i>
+
+330
+00:17:37,968 --> 00:17:40,835
+<i># Menea, sacude
+y deja que tus problemas... #</i>
+
+331
+00:17:45,643 --> 00:17:49,010
+¡Quiten esas vacas del escenario!
+
+332
+00:17:50,381 --> 00:17:52,042
+Quizás vinimos en un mal momento.
+
+333
+00:17:52,082 --> 00:17:54,243
+¡A la carga!
+
+334
+00:18:01,025 --> 00:18:05,325
+¿Cómo te atreves?
+
+335
+00:18:10,134 --> 00:18:11,761
+- ¿Papi?
+- ¡Hijo!
+
+336
+00:18:18,309 --> 00:18:20,800
+Yo digo que...
+
+337
+00:18:20,844 --> 00:18:23,244
+¿Qué hice?
+
+338
+00:18:27,785 --> 00:18:29,412
+¡Se acabó!
+
+339
+00:18:29,453 --> 00:18:31,421
+<i>¡Quiten sus pesuñas de aquí, damas!</i>
+
+340
+00:18:31,455 --> 00:18:33,923
+- ¡Váyanse!
+- ¡Regresen!
+
+341
+00:18:33,958 --> 00:18:36,290
+¡Fue la mejor función
+que hemos tenido!
+
+342
+00:18:36,327 --> 00:18:39,057
+Has pasado mucho tiempo
+en el desierto, anciano.
+
+343
+00:18:39,096 --> 00:18:42,088
+¿Qué clase de oficina
+de alguacil es esa?
+
+344
+00:18:42,132 --> 00:18:44,032
+Mujeres bailando, apuestas...
+
+345
+00:18:44,068 --> 00:18:46,059
+¿Cómo hará para
+cumplir con sus tareas?
+
+346
+00:18:46,103 --> 00:18:50,563
+Si esa es la oficina del alguacil,
+este pueblo es increíble.
+
+347
+00:18:51,775 --> 00:18:55,006
+Vaya, pero si son las
+tres criadas de la lechería.
+
+348
+00:18:55,045 --> 00:18:58,811
+Oigan chicas, están un poco
+lejos de su casa, ¿no?
+
+349
+00:18:58,849 --> 00:19:01,147
+Vaya, el cartero farsante expreso.
+
+350
+00:19:01,185 --> 00:19:04,052
+Queremos hablar de esto contigo.
+
+351
+00:19:05,689 --> 00:19:07,486
+- ¿Qué es eso?
+- ¿Qué es eso?
+
+352
+00:19:07,524 --> 00:19:10,550
+Creo que tú dejaste esto
+en nuestra granja.
+
+353
+00:19:10,594 --> 00:19:13,119
+Esperen un minuto.
+
+354
+00:19:13,163 --> 00:19:17,293
+El lugar entró en bancarrota.
+Su granja es historia.
+
+355
+00:19:17,334 --> 00:19:19,234
+¿Las vacas no entienden?
+
+356
+00:19:19,270 --> 00:19:20,965
+¡Alto ahí, Uds. dos!
+
+357
+00:19:21,005 --> 00:19:22,165
+Dénos dos semanas más...
+
+358
+00:19:22,206 --> 00:19:24,606
+...y tendremos por lo menos
+sesenta dólares para--
+
+359
+00:19:24,642 --> 00:19:27,304
+Tienen tres días para
+pagar o se van.
+
+360
+00:19:27,344 --> 00:19:29,471
+Y sesenta dólares no son suficientes.
+
+361
+00:19:29,513 --> 00:19:31,777
+Parece que necesitan...
+
+362
+00:19:31,815 --> 00:19:34,181
+Yo diría...
+
+363
+00:19:34,218 --> 00:19:36,812
+Setecientos cincuenta dólares.
+
+364
+00:19:36,854 --> 00:19:39,288
+Pero, Maggie, ¿dónde
+conseguiremos todo ese dinero?
+
+365
+00:19:39,323 --> 00:19:43,225
+Bueno, quizás Maggie puede
+sacarlo de su oreja.
+
+366
+00:19:43,260 --> 00:19:44,818
+Cuidado, Caloway.
+
+367
+00:19:51,235 --> 00:19:53,203
+- Rico.
+- Rico.
+
+368
+00:19:54,672 --> 00:19:55,798
+- Rico.
+- Rico.
+
+369
+00:20:13,490 --> 00:20:15,458
+¿Quién es ese?
+
+370
+00:20:16,827 --> 00:20:19,295
+Perdón.
+
+371
+00:20:22,199 --> 00:20:25,965
+¿No reconoces a un
+héroe cuando lo ves?
+
+372
+00:20:26,003 --> 00:20:27,300
+Es Rico...
+
+373
+00:20:27,338 --> 00:20:30,398
+...el mejor caza recompensas
+de este lado del Pecos.
+
+374
+00:20:30,441 --> 00:20:32,841
+Podría adivinar de aquí
+hasta mañana...
+
+375
+00:20:32,876 --> 00:20:34,901
+...pero no sé como
+lo haces, Rico.
+
+376
+00:20:34,945 --> 00:20:37,413
+¿Dónde está mi dinero?
+
+377
+00:20:37,448 --> 00:20:40,884
+Bueno, lo tengo justo aquí para ti.
+
+378
+00:20:40,918 --> 00:20:43,284
+¡Oigan! ¡Están
+regalando dinero gratis!
+
+379
+00:20:43,320 --> 00:20:44,548
+¡Maggie!
+
+380
+00:20:44,588 --> 00:20:46,647
+¿Quién más está suelto?
+
+381
+00:20:46,690 --> 00:20:47,816
+El único forajido que falta...
+
+382
+00:20:47,858 --> 00:20:51,157
+...es ese bueno para nada
+de Alameda Slim.
+
+383
+00:20:51,195 --> 00:20:52,890
+¡Cuatrero!
+
+384
+00:20:52,930 --> 00:20:56,388
+- ¿Cuál es la recompensa?
+- Setecientos cincuenta dólares.
+
+385
+00:20:56,433 --> 00:20:59,061
+¡Lo tengo!
+
+386
+00:20:59,103 --> 00:21:01,663
+¿Por qué no atrapamos
+a Alameda Slim...
+
+387
+00:21:01,705 --> 00:21:04,230
+...y usamos la el dinero de la
+recompensa para salvar la granja?
+
+388
+00:21:04,274 --> 00:21:07,004
+Esa sí que es una idea sensata.
+
+389
+00:21:07,044 --> 00:21:09,012
+¡Sabía que les encantaría!
+
+390
+00:21:09,046 --> 00:21:12,709
+¿No existe el sarcasmo
+de donde vienes?
+
+391
+00:21:12,750 --> 00:21:16,186
+¡Despierta y huele la
+alfalfa! ¡Es perfecta!
+
+392
+00:21:16,220 --> 00:21:17,778
+Necesitaré un caballo descansado.
+
+393
+00:21:18,989 --> 00:21:22,925
+Un caballo, un caballo.
+
+394
+00:21:22,960 --> 00:21:24,188
+Déjame pensar.
+
+395
+00:21:24,228 --> 00:21:27,686
+Supongo que querrás uno
+rápido, uno bien rápido, ¿no?
+
+396
+00:21:27,731 --> 00:21:29,995
+Por supuesto deberá
+ser capaz de resistir...
+
+397
+00:21:30,033 --> 00:21:33,525
+<i>...durante días sin agua ni comida,...</i>
+
+398
+00:21:33,570 --> 00:21:37,506
+<i>...cauteloso, que sea estable
+en cualquier terreno...</i>
+
+399
+00:21:37,541 --> 00:21:39,099
+<i>Bueno...</i>
+
+400
+00:21:39,143 --> 00:21:41,703
+- ¡Mírame!
+- ¿Qué te parece aquel caballo?
+
+401
+00:21:41,745 --> 00:21:44,407
+Qué, ¿te refieres a Buck?
+
+402
+00:21:44,448 --> 00:21:46,109
+- No lo sé.
+
+403
+00:21:46,150 --> 00:21:49,745
+Es rápido, eso sí, pero
+es algo difícil.
+
+404
+00:21:49,787 --> 00:21:53,553
+- Lo hará.
+- Bueno, todo tuyo.
+
+405
+00:21:53,590 --> 00:21:55,785
+¡Oye, Rusty!
+
+406
+00:21:55,826 --> 00:21:58,488
+¡La silla de Rico!
+¡Llevo puesta la silla de Rico!
+
+407
+00:21:58,529 --> 00:22:00,156
+¡Llevo puesta la silla de Rico!
+
+408
+00:22:00,197 --> 00:22:02,563
+Grandioso. Los dejo solos.
+
+409
+00:22:02,599 --> 00:22:04,464
+No, no, no...
+
+410
+00:22:04,501 --> 00:22:06,492
+No existe oportunidad alguna,
+ni en el cielo ni en la tierra,...
+
+411
+00:22:06,537 --> 00:22:08,266
+de que unas vacas puedan
+capturar a un bandido.
+
+412
+00:22:08,305 --> 00:22:10,068
+Escuchen, todo lo
+que tenemos que hacer...
+
+413
+00:22:10,107 --> 00:22:13,565
+...es seguir esta carreta
+hasta un arreo de ganado.
+
+414
+00:22:13,610 --> 00:22:16,135
+Y luego...
+
+415
+00:22:16,180 --> 00:22:18,080
+...sólo dejamos que los chicos
+malos vengan a nosotras.
+
+416
+00:22:18,115 --> 00:22:20,675
+No tenemos razones
+para creer que...
+
+417
+00:22:20,717 --> 00:22:23,584
+...esta carreta se dirige
+hacia un arreo de ganado.
+
+418
+00:22:23,620 --> 00:22:26,589
+¡Oye, Tommy! ¡Qué te
+diviertas en ese arreo de ganado!
+
+419
+00:22:26,623 --> 00:22:28,648
+De acuerdo.
+
+420
+00:22:28,692 --> 00:22:31,718
+Creo que sí se dirige
+hacia un arreo de ganado--
+
+421
+00:22:31,762 --> 00:22:35,789
+No seguiremos a esta carreta,
+y se acabó.
+
+422
+00:22:35,833 --> 00:22:39,200
+Vamos, Caloway.
+¡Será divertido!
+
+423
+00:22:39,236 --> 00:22:42,000
+- ¿Me golpeaste?
+- Algo así.
+
+424
+00:22:42,039 --> 00:22:44,337
+- Bueno, detente.
+- ¿Por qué?
+
+425
+00:22:44,374 --> 00:22:45,636
+Porque no me gusta.
+
+426
+00:22:56,687 --> 00:22:58,712
+No... el sombrero no.
+
+427
+00:22:58,755 --> 00:23:00,052
+¿Qué? ¿Qué ocurre con el--
+
+428
+00:23:06,930 --> 00:23:08,090
+Bueno, bueno...
+
+429
+00:23:08,131 --> 00:23:10,827
+...la violencia no resolverá nada.
+
+430
+00:23:10,868 --> 00:23:14,065
+¿Por qué no tomamos un
+profundo y purificador respiro...
+
+431
+00:23:18,008 --> 00:23:20,704
+¡De lujo! ¡Lucha en el barro!
+
+432
+00:23:20,744 --> 00:23:23,042
+¡Cuidado con la silla!
+
+433
+00:23:27,518 --> 00:23:29,986
+¿Qué diablos ocurre?
+
+434
+00:23:30,020 --> 00:23:31,487
+Maggie, por última vez...
+
+435
+00:23:31,522 --> 00:23:34,423
+No seré atada a esta idea.
+
+436
+00:23:34,458 --> 00:23:37,894
+¡Vamos, locas vaquillonas!
+
+437
+00:23:37,928 --> 00:23:39,862
+¡Vengan acá! ¡Demonios!
+
+438
+00:23:39,897 --> 00:23:43,060
+¡Oye, compañero!
+Cuida a tu ganado.
+
+439
+00:23:43,100 --> 00:23:44,624
+<i>¡Este es un pueblo limpio!</i>
+
+440
+00:23:44,668 --> 00:23:46,932
+¡Vacas gratis! ¡Qué país!
+
+441
+00:23:46,970 --> 00:23:48,028
+¡Arre!
+
+442
+00:23:49,239 --> 00:23:52,402
+No es exactamente lo que
+tenía en mente, pero funcionará.
+
+443
+00:23:52,442 --> 00:23:54,910
+¡Bueno, no funciona para mí!
+
+444
+00:23:54,945 --> 00:23:58,108
+Adiós, Buck. Cuida bien de Rico.
+
+445
+00:24:00,083 --> 00:24:03,280
+¡Hasta la vista, vaquillonas!
+
+446
+00:24:07,391 --> 00:24:07,758
+<i># Dame un hogar #</i>
+
+447
+00:24:07,758 --> 00:24:10,420
+<i># Dame un hogar #</i>
+
+448
+00:24:10,460 --> 00:24:13,486
+<i># Donde el búfalo transite #</i>
+
+449
+00:24:13,530 --> 00:24:19,867
+<i># Y el ciervo...
+y el antílope juegue #</i>
+
+450
+00:24:19,903 --> 00:24:22,667
+<i># Donde rara vez se escuchen #</i>
+
+451
+00:24:22,706 --> 00:24:26,233
+<i># Palabras de desaliento #</i>
+
+452
+00:24:26,276 --> 00:24:29,768
+<i># Y los cielos no estén
+nublados todo el día #</i>
+
+453
+00:24:29,813 --> 00:24:31,440
+No hay dudas de porqué
+fueron gratis.
+
+454
+00:24:33,784 --> 00:24:36,412
+<i># Un hogar, un hogar en la pradera #</i>
+
+455
+00:24:36,453 --> 00:24:38,546
+- ¡Vendida!
+- ¿Qué fue eso?
+
+456
+00:24:38,589 --> 00:24:41,217
+Es la subasta de una
+granja, señoritas.
+
+457
+00:24:41,258 --> 00:24:42,953
+<i>Y ese fue el último mueble.</i>
+
+458
+00:24:42,993 --> 00:24:44,324
+<i>Lo último para subastar...</i>
+
+459
+00:24:44,361 --> 00:24:45,988
+<i>...es esta bella propiedad...</i>
+
+460
+00:24:46,029 --> 00:24:49,328
+<i>...conocida hasta aquí
+como la granja Dixon.</i>
+
+461
+00:24:49,366 --> 00:24:52,893
+<i>¿Escucho 425? ¡425!
+¿Escucho 450? ¿450?</i>
+
+462
+00:24:52,936 --> 00:24:55,928
+¿Qué sucederá con la
+vaca que vivía ahí?
+
+463
+00:24:55,973 --> 00:24:57,099
+Estará bien.
+
+464
+00:24:57,140 --> 00:24:59,836
+- ¿Cómo lo sabes?
+- La estás viendo.
+
+465
+00:24:59,876 --> 00:25:03,277
+¿Esta era tu granja?
+
+466
+00:25:03,313 --> 00:25:07,113
+También teníamos algo
+así como una familia, ¿sabes?
+
+467
+00:25:07,150 --> 00:25:10,586
+- ¿Qué pasó?
+- Alameda Slim es lo que pasó.
+
+468
+00:25:17,728 --> 00:25:20,788
+¡Vendido al Sr. Yancy O'Del!
+
+469
+00:25:20,831 --> 00:25:22,856
+Es un placer hacer negocios con Ud.
+
+470
+00:25:28,080 --> 00:25:33,050
+<i>VENDIDA al Sr. Y. ODEL</i>
+
+471
+00:25:38,248 --> 00:25:40,079
+<i>El ganado. Se los dije.</i>
+
+472
+00:25:40,117 --> 00:25:41,516
+<i>Las dos me deben un dólar.</i>
+
+473
+00:25:41,551 --> 00:25:42,813
+Con cuidado, chicas.
+
+474
+00:25:42,853 --> 00:25:45,947
+Los machos de esta especie pueden
+ser extremadamente hostiles.
+
+475
+00:25:45,989 --> 00:25:47,650
+Cálmate, Caloway.
+
+476
+00:25:47,691 --> 00:25:50,057
+Tampoco es que nunca
+hayan visto una vaca antes.
+
+477
+00:25:52,462 --> 00:25:54,657
+Oye, Barry.
+
+478
+00:25:54,698 --> 00:25:57,428
+- ¿Qué?
+- Mira eso.
+
+479
+00:25:57,467 --> 00:26:00,231
+¡Vacas lecheras!
+
+480
+00:26:01,838 --> 00:26:03,567
+Hola, ¿cómo están?
+
+481
+00:26:03,607 --> 00:26:07,566
+<i>Hola. Déjame adivinar.
+Eres de Tauro.</i>
+
+482
+00:26:07,611 --> 00:26:11,012
+Escuchen, solo sigan caminando
+y eviten el contacto visual.
+
+483
+00:26:12,916 --> 00:26:16,249
+Perdonen, ¿qué hacen tres
+adorables señoritas como Uds....
+
+484
+00:26:16,286 --> 00:26:18,686
+...entre un ganado como este?
+
+485
+00:26:18,722 --> 00:26:21,316
+Sólo ignórenlos, y tal vez se alejen.
+
+486
+00:26:21,358 --> 00:26:24,589
+Parecen buenos chicos.
+Quizás nos puedan ayudar.
+
+487
+00:26:24,628 --> 00:26:26,562
+Claro que las podemos ayudar.
+
+488
+00:26:26,596 --> 00:26:28,928
+Quizás podamos ayudarnos mutuamente.
+
+489
+00:26:31,068 --> 00:26:34,902
+Mira, toro enamorado. Estamos aquí
+estrictamente por negocios.
+
+490
+00:26:34,938 --> 00:26:38,499
+Suena muy interesante.
+¿Qué tipo de negocios?
+
+491
+00:26:38,542 --> 00:26:42,069
+Buscamos a un cuatrero
+llamado Alameda Slim.
+
+492
+00:26:42,112 --> 00:26:43,238
+- ¡Grace!
+- ¡Grace!
+
+493
+00:26:43,280 --> 00:26:44,907
+¡Qué! Preguntar no hace daño.
+
+494
+00:26:44,948 --> 00:26:46,677
+¿Slim?
+
+495
+00:26:46,717 --> 00:26:49,618
+Slim sólo es un cuento
+de miedo...
+
+496
+00:26:49,653 --> 00:26:51,416
+<i>...para hacer que
+los becerros se comporten.</i>
+
+497
+00:26:56,660 --> 00:26:57,752
+¿Qué fue eso?
+
+498
+00:26:57,794 --> 00:26:59,421
+Deben ser Slim y los Willies.
+
+499
+00:26:59,463 --> 00:27:00,953
+¿Slim y los Willies?
+
+500
+00:27:00,997 --> 00:27:03,761
+No te preocupes, dulzura.
+Yo te protegeré.
+
+501
+00:27:03,800 --> 00:27:06,792
+Tienes exactamente dos
+segundos para mover tu pezuña...
+
+502
+00:27:06,837 --> 00:27:08,634
+...o sino te la pongo en un cuerno.
+
+503
+00:27:08,672 --> 00:27:11,573
+Lo siento, señora.
+Pensé que era la rubia.
+
+504
+00:27:16,480 --> 00:27:18,710
+Andando, chicas.
+Es hora de soltar estas cuerdas.
+
+505
+00:27:18,749 --> 00:27:21,650
+<i>¿A dónde van?</i>
+
+506
+00:27:21,685 --> 00:27:24,415
+- Maggie, estoy atorada.
+- ¡Cuidado!
+
+507
+00:27:32,195 --> 00:27:34,595
+Es hora de la revancha.
+
+508
+00:27:34,631 --> 00:27:36,622
+- ¿Cúbranme!
+- ¿Con qué?
+
+509
+00:27:36,666 --> 00:27:37,826
+- Cómo estás, Slim.
+- Cómo estás, Slim.
+
+510
+00:27:37,868 --> 00:27:40,564
+Silencio, tontos..
+Tenemos trabajo que hacer.
+
+511
+00:27:40,604 --> 00:27:42,504
+<i>Ahora presten atención.</i>
+
+512
+00:27:42,539 --> 00:27:44,564
+<i># Hay villanos de a montón #</i>
+
+513
+00:27:44,608 --> 00:27:47,076
+<i># Que se creen de lo mejor #</i>
+
+514
+00:27:47,110 --> 00:27:49,738
+<i># Dicen ser de lo mejor
+en cuestión de robos #</i>
+
+515
+00:27:50,981 --> 00:27:52,710
+<i># Y muy buenos pueden ser #</i>
+
+516
+00:27:52,749 --> 00:27:54,580
+<i># Pero aquí yo soy el rey #</i>
+
+517
+00:27:54,618 --> 00:27:58,076
+<i># Y apenas tengo que
+mover los codos #</i>
+
+518
+00:27:58,121 --> 00:28:00,715
+<i># Malvado yo #</i>
+
+519
+00:28:00,757 --> 00:28:02,384
+<i># De muy mala intención #</i>
+
+520
+00:28:02,425 --> 00:28:04,916
+<i># No han visto aún #</i>
+
+521
+00:28:04,961 --> 00:28:06,588
+<i># Lo cruel que puedo ser #</i>
+
+522
+00:28:07,964 --> 00:28:12,765
+<i># Con sólo a la tirolesa cantar #</i>
+
+523
+00:28:12,803 --> 00:28:16,261
+<i># Yo robo de una forma original #</i>
+
+524
+00:28:16,306 --> 00:28:20,640
+<i># Y con sólo a la tirolesa cantar #</i>
+
+525
+00:28:20,677 --> 00:28:24,704
+<i># A muchas vacas puedo hipnotizar #</i>
+
+526
+00:28:24,748 --> 00:28:28,275
+<i># Sin gritar, sin gritar
+a las vacas llevará #</i>
+
+527
+00:28:28,318 --> 00:28:32,782
+<i># No es sencillo si tu
+pantalón está por reventar #</i>
+
+528
+00:28:32,823 --> 00:28:35,986
+<i># Si desde el lado de un
+Bovino te ponen a mirar #</i>
+
+529
+00:28:36,026 --> 00:28:38,790
+<i># Yo puedo a la tirolesa cantar #</i>
+
+530
+00:28:38,829 --> 00:28:40,888
+<i># A la tirolesa cantar #</i>
+
+531
+00:28:40,931 --> 00:28:45,493
+<i># A la tirolesa cantar #</i>
+
+532
+00:28:45,535 --> 00:28:50,973
+¡Aquí vamos, chicos!
+¡5,000 vacas en el bolsillo!
+
+533
+00:29:18,068 --> 00:29:22,095
+¡Maggie! ¡Sra. Caloway!
+¡Despierten!
+
+534
+00:29:22,138 --> 00:29:25,733
+<i># Un sonido que al
+ganado va a encantar #</i>
+
+535
+00:29:25,775 --> 00:29:27,367
+<i># Yo puedo a la tirolesa cantar #</i>
+
+536
+00:29:27,410 --> 00:29:29,935
+<i># A la tirolesa cantar #</i>
+
+537
+00:29:29,980 --> 00:29:33,541
+<i># Si no te gusta puedes protestar #</i>
+
+538
+00:29:33,583 --> 00:29:36,108
+<i># Se cayó al cruzar #</i>
+
+539
+00:29:36,152 --> 00:29:38,052
+<i># Pues en trance ellas están #</i>
+
+540
+00:29:38,088 --> 00:29:41,580
+<i># Es un gran artista con
+calzones grandes de verdad #</i>
+
+541
+00:29:41,625 --> 00:29:45,288
+<i># Soy el verdadero amo de
+quienes se dedican a pastar #</i>
+
+542
+00:29:45,328 --> 00:29:48,126
+<i># Pues yo a la tirolesa sé cantar #</i>
+
+543
+00:29:48,164 --> 00:29:50,428
+<i># A la tirolesa sé cantar #</i>
+
+544
+00:29:50,467 --> 00:29:53,300
+<i># ¡Tengo el ganado en mi mano
+y no dejo de alegría gritar! #</i>
+
+545
+00:29:53,336 --> 00:29:57,705
+<i># Pues a la tirolesa yo sé cantar #</i>
+
+546
+00:30:05,181 --> 00:30:06,614
+Cielos.
+
+547
+00:30:18,762 --> 00:30:21,196
+Rico, si hubieras estado
+aquí un segundo antes...
+
+548
+00:30:21,231 --> 00:30:23,165
+...ya tendrías a ese
+cuatrero en su lugar.
+
+549
+00:30:23,199 --> 00:30:26,134
+¿Vieron algo antes de
+que yo llegara?
+
+550
+00:30:26,169 --> 00:30:27,659
+Claro que sí, Rico.
+
+551
+00:30:27,704 --> 00:30:29,331
+Estábamos preparándonos
+para la cena...
+
+552
+00:30:29,372 --> 00:30:33,138
+...cuando de repente todas
+las luces se apagaron.
+
+553
+00:30:33,176 --> 00:30:37,237
+Muy bien, ¿qué parte de
+"cúbranme" no entendieron?
+
+554
+00:30:37,280 --> 00:30:39,271
+- ¿Están bien, chicas??
+- No lo sé.
+
+555
+00:30:39,316 --> 00:30:41,011
+Sentí que estaba soñando.
+
+556
+00:30:41,051 --> 00:30:43,349
+Sí, Slim empezó su canto...
+
+557
+00:30:43,386 --> 00:30:45,980
+...y repentinamente perdí
+la noción de todo.
+
+558
+00:30:46,022 --> 00:30:48,718
+¿Canto? Eso no sonaba
+como un canto para mí.
+
+559
+00:30:48,758 --> 00:30:50,783
+Y ya saben que yo
+tengo una perfecta afinación..
+
+560
+00:30:50,827 --> 00:30:53,990
+Sí. Grace, con respecto
+a tu perfecta afinación...
+
+561
+00:30:54,030 --> 00:30:56,692
+- Ahora no, Maggie.
+- ¡Muy bien, se acabó el espectáculo!
+
+562
+00:30:56,733 --> 00:30:58,360
+No.
+
+563
+00:30:58,401 --> 00:31:01,131
+¡Están interfiriendo con
+una operación oficial policíaca!
+
+564
+00:31:01,171 --> 00:31:03,662
+Ahora estoy contigo, muchachote.
+
+565
+00:31:03,707 --> 00:31:06,972
+Buck está en el caso.
+¿Qué tal?
+
+566
+00:31:07,010 --> 00:31:10,639
+No me avergüencen frente
+a mi socio. ¡Por favor!
+
+567
+00:31:10,680 --> 00:31:13,114
+¿Tú y él son socios??
+
+568
+00:31:13,149 --> 00:31:16,414
+¿Y cómo funciona esa
+sociedad exactamente?
+
+569
+00:31:16,453 --> 00:31:19,388
+Quiero decir, ¿tiene que cabalgar
+sobre él en los días pares o impares?
+
+570
+00:31:19,422 --> 00:31:21,617
+¡Oye! Él me escogió específicamente...
+
+571
+00:31:21,658 --> 00:31:23,819
+...porque tengo habilidades
+que son esenciales...
+
+572
+00:31:23,860 --> 00:31:25,794
+...para capturar a nuestras presas.
+
+573
+00:31:38,041 --> 00:31:40,032
+Muchachos, ¿uds. están
+por regresar al pueblo?
+
+574
+00:31:40,076 --> 00:31:42,943
+Sí, Sr. Tenemos que llenar
+un reporte con el alguacil.
+
+575
+00:31:42,979 --> 00:31:44,378
+Devuélvanle su caballo.
+
+576
+00:31:44,414 --> 00:31:47,247
+Este asusta mucho a las vacas.
+
+577
+00:31:47,283 --> 00:31:50,980
+Y eso, chicas, es lo
+que nos hace a mí y a Rico...
+
+578
+00:31:51,021 --> 00:31:55,321
+<i>...ser partes iguales de una
+gran ruda y combativa...</i>
+
+579
+00:31:59,195 --> 00:32:01,095
+...¿maquinaria?
+
+580
+00:32:02,799 --> 00:32:05,791
+Bueno, ahí tienes entonces.
+
+581
+00:32:05,835 --> 00:32:09,828
+Vaya, vaya, vaya, semental.
+
+582
+00:32:09,873 --> 00:32:11,067
+Ahora, no soy una profesional...
+
+583
+00:32:11,107 --> 00:32:15,066
+...pero yo diría que el único
+mano a mano que tendrás...
+
+584
+00:32:15,111 --> 00:32:16,669
+...está en tus sueños.
+
+585
+00:32:16,713 --> 00:32:18,305
+¡Cuidado, Buck!
+
+586
+00:32:18,348 --> 00:32:21,249
+¡Se está moviendo en
+tu flanco izquierdo!
+
+587
+00:32:21,284 --> 00:32:24,048
+¡Maggie! ¡Grace!
+Dejen en paz a ese pobre animal.
+
+588
+00:32:25,822 --> 00:32:29,383
+Buck, imagino que
+debes estar molesto...
+
+589
+00:32:29,426 --> 00:32:31,291
+<i>...pero si quieres unirte al grupo...</i>
+
+590
+00:32:31,327 --> 00:32:34,854
+<i>...y nos ayuda a atrapar a Slim,
+estaremos felices de tenerte.</i>
+
+591
+00:32:34,898 --> 00:32:37,389
+Sin embargo, hay algunos...
+
+592
+00:32:37,434 --> 00:32:40,767
+...asuntos de control de furia
+que debemos discutir.
+
+593
+00:32:40,804 --> 00:32:43,170
+Yo no las ayudaría,
+bovinas mandonas,...
+
+594
+00:32:43,206 --> 00:32:45,140
+...¡ni aunque mi vida
+dependiera de ello!
+
+595
+00:32:45,175 --> 00:32:47,234
+¿Ves? Eso es justo
+de lo que estoy hablando.
+
+596
+00:32:47,277 --> 00:32:49,905
+- ¡Grace!
+- Adiós.
+
+597
+00:32:49,946 --> 00:32:51,004
+<i>¡Vamos, chicas!</i>
+
+598
+00:32:51,047 --> 00:32:52,480
+<i>¡Atrapemos a Slim!</i>
+
+599
+00:32:52,515 --> 00:32:55,075
+"¡Rápido, chicas!
+¡Atrapemos a Slim!"
+
+600
+00:32:55,118 --> 00:32:57,109
+Vaquillonas rumiantes.
+
+601
+00:32:57,153 --> 00:33:00,645
+Yo puedo atrapar a ese Slim con
+una pata atada en mi espalda.
+
+602
+00:33:00,690 --> 00:33:03,955
+Un minuto...
+¿Por qué no?
+
+603
+00:33:03,993 --> 00:33:07,895
+¡Sí! ¡Socio o no socio
+eso es lo que haré!
+
+604
+00:33:09,766 --> 00:33:11,825
+<i>¡Agarren al caballo ahora!</i>
+
+605
+00:33:14,204 --> 00:33:15,933
+<i>Olvídenlo.</i>
+
+606
+00:33:15,972 --> 00:33:17,803
+Definitivamente es bipolar.
+
+607
+00:33:17,841 --> 00:33:20,173
+¡Muévete, hermana!
+¡Héroe pasando por la izquierda!
+
+608
+00:33:20,210 --> 00:33:23,179
+- Oye, cuidado.
+- ¿Adónde vas, piernas locas?
+
+609
+00:33:23,213 --> 00:33:24,407
+Voy a ir a capturar a ese cuatrero...
+
+610
+00:33:24,447 --> 00:33:26,915
+...y le demostraré a Rico
+que yo tengo lo que se necesita...
+
+611
+00:33:26,950 --> 00:33:30,477
+...así que díganle adiós a su
+granja, chicas, porque Slim es mío.
+
+612
+00:33:30,520 --> 00:33:32,078
+¡Es la hora del héroe!
+
+613
+00:33:32,122 --> 00:33:34,283
+¡Cuídense ahora!
+¡Retrocedan!
+
+614
+00:33:34,324 --> 00:33:36,258
+¡Eso es campeón!
+¡Dame un besito!
+
+615
+00:33:37,460 --> 00:33:39,928
+Esto es lo único que nos faltaba.
+
+616
+00:33:39,963 --> 00:33:42,022
+¿Cómo podemos competir contra eso?
+
+617
+00:33:42,065 --> 00:33:43,657
+Mire el lado positivo, Sra. C.
+
+618
+00:33:43,700 --> 00:33:46,692
+No olvide nuestra arma secreta.
+
+619
+00:33:46,736 --> 00:33:48,169
+¿Arma secreta?
+
+620
+00:33:48,204 --> 00:33:50,798
+¿Quién mejor que una vaca para
+atrapar a un ladrón de vacas?
+
+621
+00:33:50,840 --> 00:33:54,537
+Sí, ni siquiera tú
+puedes discutir esa lógica.
+
+622
+00:33:54,577 --> 00:33:56,272
+De acuerdo, tal vez puedas.
+
+623
+00:33:56,312 --> 00:33:57,438
+<i>¿Sabes Grace?</i>
+
+624
+00:33:57,480 --> 00:34:00,506
+<i>A Maggie le fascina cómo cantas.</i>
+
+625
+00:34:00,550 --> 00:34:01,676
+<i>¿Qué tal una canción?</i>
+
+626
+00:34:01,718 --> 00:34:03,345
+<i>Pagarás esto.</i>
+
+627
+00:34:08,791 --> 00:34:12,454
+¡Cinco mil cabezas
+de ganado de Texas!
+
+628
+00:34:12,495 --> 00:34:15,157
+No está mal para ser
+trabajo de una sola noche.
+
+629
+00:34:15,198 --> 00:34:17,223
+<i>Elige un color.</i>
+
+630
+00:34:17,267 --> 00:34:20,327
+<i>He dicho que no está mal para ser
+trabajo de una sola noche.</i>
+
+631
+00:34:20,370 --> 00:34:22,395
+- ¿Qué?
+- Gracias.
+
+632
+00:34:22,438 --> 00:34:25,339
+Y a juzgar por las marcas
+en las orejas...
+
+633
+00:34:25,375 --> 00:34:29,471
+...diría que se trata del último
+ganado del Gran Mike Donald.
+
+634
+00:34:29,512 --> 00:34:31,537
+¿El Gran Mike Donald
+tenía una granja...?
+
+635
+00:34:35,084 --> 00:34:38,713
+Así es. Él tenía una granja.
+
+636
+00:34:38,755 --> 00:34:40,484
+Ahora que todo su
+ganado ha desaparecido...
+
+637
+00:34:40,523 --> 00:34:42,616
+<i>...ese pobre tonto
+va a quedar en bancarrota.</i>
+
+638
+00:34:42,659 --> 00:34:45,423
+<i>El momento perfecto para
+que cierto terrateniente honesto...</i>
+
+639
+00:34:45,461 --> 00:34:47,793
+...vaya y tome sus tierras.
+
+640
+00:34:48,110 --> 00:34:49,388
+¿Quién es Ud.?
+
+641
+00:34:49,432 --> 00:34:51,696
+¿Qué ha hecho con el tío Slim?
+
+642
+00:34:51,734 --> 00:34:54,703
+Arriba las rodillas,
+Sr. pantalones elegantes.
+
+643
+00:34:56,039 --> 00:34:57,870
+Soy yo. ¿Hola?
+
+644
+00:34:57,907 --> 00:34:59,807
+Este es el disfraz que uso...
+
+645
+00:34:59,842 --> 00:35:01,605
+...para escabullirme en
+las subastas...
+
+646
+00:35:01,644 --> 00:35:05,080
+...y comprar todas las tierras,
+estúpidos monos descerebrados.
+
+647
+00:35:05,114 --> 00:35:09,107
+¡Rayos! Debe ser el
+terrateniente más rico del oeste.
+
+648
+00:35:09,152 --> 00:35:12,246
+Sí, pero la parte que en verdad
+le da calidez a mi corazón...
+
+649
+00:35:12,288 --> 00:35:14,848
+...es ver a todos esos
+propietarios sufrir.
+
+650
+00:35:17,460 --> 00:35:18,722
+Hubo un día en que trabajé...
+
+651
+00:35:18,761 --> 00:35:21,559
+...en los más lujosos ranchos
+que jamás hayan visto...
+
+652
+00:35:21,598 --> 00:35:25,932
+...pero aquellos presuntuosos capataces
+no podían apreciar mis talentos.
+
+653
+00:35:25,969 --> 00:35:28,233
+Quizás no les gustaba como canta.
+
+654
+00:35:28,271 --> 00:35:31,263
+¿Cómo canto?
+
+655
+00:35:33,142 --> 00:35:36,134
+Los pájaros cantan.
+
+656
+00:35:36,179 --> 00:35:38,306
+<i>Las coristas de cantina cantan.</i>
+
+657
+00:35:38,348 --> 00:35:42,284
+Los mocosos y odiosos
+niños cantan.
+
+658
+00:35:42,318 --> 00:35:44,377
+¡Yo canto tirolés!
+
+659
+00:35:44,420 --> 00:35:46,650
+¡Y cantar a la tirolesa es un arte!
+
+660
+00:35:46,689 --> 00:35:49,749
+Bueno, quizás no les gustaba
+como canta tirolés.
+
+661
+00:35:52,762 --> 00:35:55,162
+No lo dijo en serio, tío Slim.
+
+662
+00:35:55,198 --> 00:35:56,722
+<i>Todos adoran el canto tirolés.</i>
+
+663
+00:35:58,635 --> 00:36:04,369
+Porque es uno de los más divertidos,
+ridículos, tontos y estúpidos sonidos...
+
+664
+00:36:04,407 --> 00:36:05,806
+...en todo el oeste.
+
+665
+00:36:08,679 --> 00:36:09,709
+PARAISO.
+
+666
+00:36:12,048 --> 00:36:14,380
+¿Gil?
+
+667
+00:36:14,417 --> 00:36:17,477
+¿Acaso es correcto suponer
+que cada vez...
+
+668
+00:36:17,520 --> 00:36:20,387
+...que traemos una manada
+a esta guarida secreta...
+
+669
+00:36:20,423 --> 00:36:23,881
+...te las has arreglado para sentarte
+exactamente en el mismo sitio...
+
+670
+00:36:23,926 --> 00:36:27,828
+...obstruyendo ese excelente pedazo
+de propiedad de mi vista?!
+
+671
+00:36:27,864 --> 00:36:31,664
+Este lugar es muy cómodo.
+
+672
+00:36:31,701 --> 00:36:34,670
+¿Qué?
+
+673
+00:36:34,704 --> 00:36:36,763
+<i>Se llama Paraíso, tío Slim. </i>
+
+674
+00:36:36,806 --> 00:36:39,434
+Sale a remate el
+jueves por la mañana.
+
+675
+00:36:39,475 --> 00:36:41,375
+Perfecto. Anótalo.
+
+676
+00:36:41,411 --> 00:36:44,574
+Jueves a la mañana... justo después
+de vender esta manada.
+
+677
+00:36:44,614 --> 00:36:47,276
+Pero sólo es una granja
+vieja, pequeña y sucia.
+
+678
+00:36:47,317 --> 00:36:48,716
+¿Cuál es la diferencia?
+
+679
+00:36:48,751 --> 00:36:55,520
+Cuando se trata de venganza,
+hasta el último acre cuenta.
+
+680
+00:36:56,926 --> 00:36:58,157
+<i>JUEVES, 24 DE SEPTIEMBRE</i>
+
+681
+00:36:58,166 --> 00:36:59,466
+<i>TODA LA TIERRA, LA PROPIEDAD
+Y LOS ANIMALES</i>
+
+682
+00:36:59,467 --> 00:37:00,658
+<i>SUBASTA PÚBLICA</i>
+
+683
+00:37:11,574 --> 00:37:12,802
+No lo entiendo.
+
+684
+00:37:12,842 --> 00:37:14,969
+¿No se suponía que las
+vacas regresaran?
+
+685
+00:37:15,011 --> 00:37:17,741
+Papi, ¿que pasará
+si ellas no regresan?
+
+686
+00:37:17,780 --> 00:37:20,340
+Ellas están regresando.
+
+687
+00:37:20,383 --> 00:37:23,477
+¡Tonterías! Todos sabemos
+que nunca regresarán.
+
+688
+00:37:23,519 --> 00:37:25,043
+¿Qué?
+
+689
+00:37:25,088 --> 00:37:29,024
+Tú no sabes eso, Jeb.
+
+690
+00:37:29,058 --> 00:37:31,026
+Todos saben que los bovinos...
+
+691
+00:37:31,060 --> 00:37:34,723
+...son los animales más
+inteligentes y hábiles del oeste.
+
+692
+00:37:34,764 --> 00:37:36,391
+Sí. Él tiene razón.
+
+693
+00:37:36,432 --> 00:37:39,128
+No se necesita ser una
+vaca para adivinar...
+
+694
+00:37:39,168 --> 00:37:40,999
+...que ellas se dieron
+cuenta de todo...
+
+695
+00:37:41,037 --> 00:37:43,096
+...y abandonaron el barco
+cuando aún estaban a tiempo.
+
+696
+00:37:43,139 --> 00:37:44,197
+¿Qué?
+
+697
+00:37:44,240 --> 00:37:47,266
+¡No!
+¡Nos engañaron y nos abandonaron!
+
+698
+00:37:47,310 --> 00:37:48,937
+No, no... Audrey.
+
+699
+00:37:50,246 --> 00:37:52,840
+Disculpen...
+¡Disculpen!
+
+700
+00:37:52,882 --> 00:37:56,113
+¡¡Disculpen!!
+
+701
+00:37:58,755 --> 00:38:02,987
+No olvidemos de
+quién estamos hablando.
+
+702
+00:38:03,025 --> 00:38:06,051
+Audrey, ¿recuerdas cuando
+Grace te ayudó a averiguar...
+
+703
+00:38:06,095 --> 00:38:08,461
+...por qué cruzaste el camino?
+
+704
+00:38:08,498 --> 00:38:12,093
+Y, Jeb, la señorita Caloway
+supo exactamente qué hacer...
+
+705
+00:38:12,135 --> 00:38:14,262
+...cuando tu cabeza se atascó
+en esa escupidera.
+
+706
+00:38:14,303 --> 00:38:15,429
+¡Basta de criticarme!
+
+707
+00:38:15,471 --> 00:38:18,463
+Y Maggie quiso convertirnos
+a todos en ganadores.
+
+708
+00:38:18,508 --> 00:38:21,306
+Realmente creo que no hay nada...
+
+709
+00:38:21,344 --> 00:38:23,744
+...que esas tres vacas no puedan hacer.
+
+710
+00:38:29,351 --> 00:38:30,778
+COMPRE UNO
+LLEVE TRES GRATIS
+
+711
+00:38:32,321 --> 00:38:36,223
+Bueno, lo que sea que hagan,
+mejor que lo hagan pronto.
+
+712
+00:38:36,259 --> 00:38:40,457
+De verdad lo lamento, Pearl.
+
+713
+00:38:40,496 --> 00:38:43,954
+Es realmente una pena.
+Lo es.
+
+714
+00:38:50,440 --> 00:38:52,431
+Ollie, no sé que es peor...
+
+715
+00:38:52,475 --> 00:38:55,308
+...perder mi granja
+con el mejor postor.
+
+716
+00:38:55,344 --> 00:39:00,873
+...o saber que... que mis chicas
+están perdidas y solas por ahí.
+
+717
+00:39:05,910 --> 00:39:07,255
+Vamos, chicas.
+
+718
+00:39:07,290 --> 00:39:09,656
+O estoy volviéndome buena en esto...
+
+719
+00:39:09,692 --> 00:39:11,182
+...o su olor está volviéndose
+más fuerte.
+
+720
+00:39:11,227 --> 00:39:13,821
+Atrápalo, Maggie.
+¡Ten cuidado, Slim!
+
+721
+00:39:13,863 --> 00:39:17,264
+- No. No puede ser.
+- ¡Estamos tras tu pista!
+
+722
+00:39:39,822 --> 00:39:42,052
+Todo esto tiene escrito
+el nombre de Buck.
+
+723
+00:39:42,091 --> 00:39:44,924
+No vamos a permitir que este
+tonto y viejo truco nos detenga.
+
+724
+00:39:44,961 --> 00:39:48,829
+Tarde o temprano, todos estos
+caminos se juntarán, y entonces--
+
+725
+00:39:50,266 --> 00:39:52,826
+¡No, las huellas!
+
+726
+00:39:52,869 --> 00:39:54,564
+Apúrense, chicas.
+No pierdan la pista.
+
+727
+00:39:54,604 --> 00:39:57,630
+¿Que pista?
+No veo ninguna.
+
+728
+00:39:59,208 --> 00:40:01,073
+¡Cuidado!
+
+729
+00:40:02,945 --> 00:40:05,675
+¡Inundación!
+
+730
+00:40:05,715 --> 00:40:07,740
+¡Vamos a tierras altas!
+
+731
+00:40:12,098 --> 00:40:13,478
+¡Maggie!
+
+732
+00:40:45,288 --> 00:40:46,448
+¡Maggie!
+
+733
+00:41:01,876 --> 00:41:05,033
+¡No! ¡Vamos, chicas,
+no podemos rendirnos!
+
+734
+00:41:05,074 --> 00:41:08,566
+Maggie, esto es suficiente.
+En el minuto en que esto pare...
+
+735
+00:41:08,611 --> 00:41:11,637
+...iremos directo a casa,
+hacia Paraíso.
+
+736
+00:41:11,681 --> 00:41:14,582
+¿Pero que hay acerca de atrapar a
+Slim y buscar la recompensa?
+
+737
+00:41:14,617 --> 00:41:15,982
+Nunca tuvimos oportunidad...
+
+738
+00:41:16,018 --> 00:41:17,417
+...de atrapar a Slim, en primer lugar.
+
+739
+00:41:17,453 --> 00:41:19,080
+<i>Todo este ridículo plan...</i>
+
+740
+00:41:19,121 --> 00:41:23,285
+...es sólo para que tú puedas
+vengarte de esos cuatreros.
+
+741
+00:41:23,326 --> 00:41:26,591
+¡Oye!
+Para tu información, duquesa,...
+
+742
+00:41:26,629 --> 00:41:29,928
+...todo este ridículo plan es para
+poder salvar nuestra granja.
+
+743
+00:41:29,966 --> 00:41:32,434
+Nuestra granja pudo haber tenido
+una oportunidad de pelear...
+
+744
+00:41:32,468 --> 00:41:33,730
+...hasta que tú llegaste.
+
+745
+00:41:33,769 --> 00:41:35,464
+¿Qué se supone que significa eso?
+
+746
+00:41:35,504 --> 00:41:38,962
+Contorneándote por ahí con tu vulgar
+estilo de vaca de pasarela.
+
+747
+00:41:39,008 --> 00:41:40,202
+Mira, sólo estaba teniendo--
+
+748
+00:41:40,242 --> 00:41:42,836
+<i>Perdiendo nuestro tiempo
+con tus tontos planes.</i>
+
+749
+00:41:42,878 --> 00:41:44,641
+A través de los años, Paraíso...
+
+750
+00:41:44,680 --> 00:41:47,308
+...a sobrevivido cada embate
+que la naturaleza puede enviar.
+
+751
+00:41:47,350 --> 00:41:48,476
+Pero tú, Maggie...
+
+752
+00:41:48,517 --> 00:41:52,385
+...eres la mayor catástrofe que
+jamás haya azotado nuestra granja.
+
+753
+00:41:52,421 --> 00:41:54,480
+Bueno, si ésta es la manera
+en que lo ves...
+
+754
+00:41:54,523 --> 00:41:56,821
+...quizás deberíamos seguir
+por caminos separados.
+
+755
+00:41:56,859 --> 00:41:58,952
+Vaya, esa es la primera
+buena idea que has tenido.
+
+756
+00:41:58,995 --> 00:42:00,189
+- ¡Bien!
+- ¡Bien!
+
+757
+00:42:00,229 --> 00:42:02,424
+- ¡Bien!
+- ¡Bien!
+
+758
+00:42:10,906 --> 00:42:14,535
+Si. Muy bien.
+
+759
+00:42:14,577 --> 00:42:16,340
+Tu granja...
+
+760
+00:42:16,379 --> 00:42:19,348
+...nunca iba a ser un hogar
+para mí, de todas maneras.
+
+761
+00:42:36,365 --> 00:42:37,992
+<i># Llueve sin parar #</i>
+
+762
+00:42:38,034 --> 00:42:41,128
+<i># Y el cielo es oscuro #</i>
+
+763
+00:42:41,170 --> 00:42:47,200
+<i># Y las negras nubes
+no se dejan de mover #</i>
+
+764
+00:42:47,243 --> 00:42:52,510
+<i># Cómo continuar
+si no hay nada seguro #</i>
+
+765
+00:42:52,548 --> 00:42:57,645
+<i># ¿Brillará el Sol otra vez? #</i>
+
+766
+00:42:57,687 --> 00:43:02,954
+<i># Hace mucho tiempo
+que hay rayos y truenos #</i>
+
+767
+00:43:02,992 --> 00:43:08,487
+<i># Y las negras nubes
+no quieren ceder #</i>
+
+768
+00:43:08,531 --> 00:43:14,561
+<i># Cómo continuar
+cuando todo es incierto #</i>
+
+769
+00:43:14,603 --> 00:43:19,370
+<i># ¿Brillará el Sol otra vez? #</i>
+
+770
+00:43:19,408 --> 00:43:24,573
+<i># ¿Y si la lluvia sigue? #</i>
+
+771
+00:43:24,613 --> 00:43:30,017
+<i># ¿Y si el cielo es gris? #</i>
+
+772
+00:43:30,052 --> 00:43:36,287
+<i># ¿Si el viento nos persigue? #</i>
+
+773
+00:43:36,325 --> 00:43:41,285
+<i># ¿Y nada cambia aquí? #</i>
+
+774
+00:43:41,330 --> 00:43:46,358
+<i># Tal vez la tormenta
+muy pronto se canse #</i>
+
+775
+00:43:46,402 --> 00:43:51,738
+<i># Tal vez pronto
+todo termina por fin #</i>
+
+776
+00:43:51,774 --> 00:43:57,576
+<i># ¿Cómo continuar
+si ya nada me dice? # </i>
+
+777
+00:43:57,613 --> 00:44:01,242
+<i># ¿Si el Sol brillará? #</i>
+
+778
+00:44:01,283 --> 00:44:02,750
+<i># Quisiera yo #</i>
+
+779
+00:44:04,120 --> 00:44:06,554
+<i># Una señal #</i>
+
+780
+00:44:06,589 --> 00:44:09,387
+<i># Rayo de Sol #</i>
+
+781
+00:44:09,425 --> 00:44:12,087
+<i># Y si me escuchas #</i>
+
+782
+00:44:12,128 --> 00:44:16,792
+<i># ¿Habrá solución? #</i>
+
+783
+00:44:18,400 --> 00:44:21,961
+<i># ¿Brillará el Sol? #</i>
+
+784
+00:44:22,004 --> 00:44:28,739
+<i># ¿Otra vez? #</i>
+
+785
+00:44:57,206 --> 00:45:00,607
+Maggie. Maggie. Maggie.
+
+786
+00:45:00,643 --> 00:45:02,634
+- Despierta.
+- ¡La cuenta, por favor!!
+
+787
+00:45:12,655 --> 00:45:14,816
+Durante mi sueño sabía mejor.
+
+788
+00:45:14,857 --> 00:45:17,985
+Bueno, supongo que
+ahora te marcharás.
+
+789
+00:45:18,027 --> 00:45:20,825
+¿Dónde irás?
+
+790
+00:45:20,863 --> 00:45:23,423
+Probablemente iré a ver
+el Gran Cañón.
+
+791
+00:45:23,465 --> 00:45:25,399
+Conocer Utah antes de morir.
+
+792
+00:45:25,434 --> 00:45:27,629
+Espera un minuto.
+¿Dónde está Grace?
+
+793
+00:45:27,670 --> 00:45:30,468
+¡Hola! Me alegra que estén
+despiertas, chicas.
+
+794
+00:45:30,506 --> 00:45:32,269
+Oigan, vengan a ver esto.
+
+795
+00:45:32,308 --> 00:45:35,334
+¿Qué es esto?
+¿De dónde vino todo esto?
+
+796
+00:45:35,377 --> 00:45:39,575
+Oye, es verde, frondoso,
+y es gratis. Cállate y come.
+
+797
+00:45:39,615 --> 00:45:41,242
+Buenos días, señoritas.
+
+798
+00:45:41,283 --> 00:45:42,910
+Veo que ya se han
+servido la entrada.
+
+799
+00:45:42,952 --> 00:45:45,216
+Nunca conocí una hermosa dama
+que no tuviera buen apetito.
+
+800
+00:45:45,254 --> 00:45:47,245
+Ahora escuche, rufián--
+
+801
+00:45:47,289 --> 00:45:49,689
+Él no es un rufián, señora Caloway.
+
+802
+00:45:49,725 --> 00:45:54,219
+Es un genuino chamán del desierto.
+Nuestro propio hombre sabio.
+
+803
+00:45:54,263 --> 00:45:56,754
+Chamán, jefe de cocina
+y lava vajillas.
+
+804
+00:45:56,799 --> 00:45:59,666
+Soy el conejo multiusos Jack,
+y estoy a su servicio.
+
+805
+00:45:59,702 --> 00:46:02,193
+La gente de por aquí me llama
+Jack "el afortunado".
+
+806
+00:46:02,238 --> 00:46:04,798
+Sí, antes solían venir
+desde muy lejos...
+
+807
+00:46:04,840 --> 00:46:07,536
+...sólo para tocar mi
+pata de conejo de la suerte.
+
+808
+00:46:07,576 --> 00:46:09,544
+¡Demonios!
+
+809
+00:46:13,482 --> 00:46:16,076
+Esto pasa todo el tiempo.
+Ahora, ¿en qué estaba?
+
+810
+00:46:17,460 --> 00:46:18,609
+¡He aquí!
+
+811
+00:46:18,654 --> 00:46:20,679
+<i>Ahora, sólo déjenme
+poner esto en el fuego...</i>
+
+812
+00:46:20,723 --> 00:46:23,021
+...y estará listo de inmediato.
+
+813
+00:46:25,761 --> 00:46:27,661
+Mire, no comemos carne.
+
+814
+00:46:27,696 --> 00:46:29,755
+Es algo así como cortesía profesional.
+
+815
+00:46:29,798 --> 00:46:32,062
+Quizás cenemos con usted
+alguna otra vez.
+
+816
+00:46:32,101 --> 00:46:34,569
+Verá, Grace y yo estamos
+regresando a nuestra granja...
+
+817
+00:46:34,603 --> 00:46:36,537
+...para darle el último adiós.
+
+818
+00:46:36,572 --> 00:46:39,439
+Sí. Necesitamos darle un final a esto.
+
+819
+00:46:39,475 --> 00:46:41,602
+Bueno, puedo compartir su dolor,
+hermana. Realmente puedo.
+
+820
+00:46:41,644 --> 00:46:43,874
+Hasta hace poco,
+yo también tenía un hogar.
+
+821
+00:46:43,913 --> 00:46:45,608
+Mina del Eco, le decían.
+
+822
+00:46:45,648 --> 00:46:50,142
+Las liebres americanas hemos vivido
+aquí generación tras generación.
+
+823
+00:46:50,185 --> 00:46:54,019
+Hasta que un bandido
+ladrón de tierras vino a vivir...
+
+824
+00:46:54,056 --> 00:46:58,049
+...y nos barrió de allí,
+como el aluvión de ayer.
+
+825
+00:46:58,093 --> 00:47:02,393
+Disculpe, mi buen amigo,
+debemos seguir nuestro camino.
+
+826
+00:47:02,431 --> 00:47:04,296
+¡Esperen! ¡Allí está!
+
+827
+00:47:05,033 --> 00:47:06,467
+SE BUSCA
+RECOMPENSA
+
+828
+00:47:10,439 --> 00:47:13,567
+¡Slim! ¿Quieres decir que este
+inservible e indeseable,...
+
+829
+00:47:13,609 --> 00:47:16,442
+...está escondido en
+Mina del Eco ahora mismo?
+
+830
+00:47:16,478 --> 00:47:19,242
+- Sin duda alguna.
+- Maggie, ¿qué estás pensando?
+
+831
+00:47:19,281 --> 00:47:23,047
+Mira, tengo unos puntos que arreglar
+con ese gordo mal vestido...
+
+832
+00:47:23,085 --> 00:47:24,279
+...y no tengo nada que perder.
+
+833
+00:47:24,320 --> 00:47:27,187
+Pero será peligroso que
+vayas tras Slim tú sola.
+
+834
+00:47:27,222 --> 00:47:29,816
+Oye, tengo al conejo.
+
+835
+00:47:29,858 --> 00:47:33,794
+Eso no es todo lo que tienes, Maggie.
+Nos tienes a nosotras.
+
+836
+00:47:33,829 --> 00:47:36,320
+No. No, no, no.
+No.
+
+837
+00:47:36,365 --> 00:47:38,959
+Vamos a aferrarnos a nuestro plan
+e iremos a casa.
+
+838
+00:47:39,001 --> 00:47:41,162
+Esperen, ustedes dos.
+
+839
+00:47:41,203 --> 00:47:45,606
+Por más extraño que esto suene,
+lo que dice Grace tiene mucho sentido.
+
+840
+00:47:45,641 --> 00:47:47,836
+- Gracias.
+- Ustedes quieren el dinero...
+
+841
+00:47:47,876 --> 00:47:49,776
+...y yo quiero vengarme de Slim.
+
+842
+00:47:49,812 --> 00:47:51,939
+Iremos las tres juntas,
+y nos aseguraremos de atraparlo.
+
+843
+00:47:51,981 --> 00:47:55,781
+Cuando cobren la recompensa,
+yo me iré de sus vidas...
+
+844
+00:47:55,818 --> 00:47:59,151
+...y me alejaré para siempre.
+¿Trato hecho?
+
+845
+00:48:00,522 --> 00:48:05,482
+Tus poderes de persuasión
+son extraños. Trato hecho.
+
+846
+00:48:05,527 --> 00:48:09,054
+¡Bovinos caza recompensas!
+Ahora he visto todo.
+
+847
+00:48:09,064 --> 00:48:10,961
+<i>Vamos a movernos, señoritas.</i>
+
+848
+00:48:11,000 --> 00:48:13,761
+Es hora de un sacudón subterráneo.
+
+849
+00:48:16,505 --> 00:48:20,373
+<i># En la pradera los
+héroes se confrontan #</i>
+
+850
+00:48:20,409 --> 00:48:24,368
+<i># Ni tu salud ni
+tu fuerza ayudarán #</i>
+
+851
+00:48:24,413 --> 00:48:26,210
+<i># Hasta el valiente se atrinchera #</i>
+
+852
+00:48:26,248 --> 00:48:28,648
+<i># Pues la justicia
+con ubres llega #</i>
+
+853
+00:48:28,684 --> 00:48:30,948
+<i># Las vacas llegarán #</i>
+
+854
+00:48:30,986 --> 00:48:32,613
+<i># Esta es nuestra casa #</i>
+
+855
+00:48:32,654 --> 00:48:34,417
+<i># Este es nuestro hogar #</i>
+
+856
+00:48:34,456 --> 00:48:36,651
+<i># Y es en la pradera #</i>
+
+857
+00:48:36,692 --> 00:48:39,456
+<i># Este es nuestro hogar #</i>
+
+858
+00:48:39,528 --> 00:48:43,658
+<i>De acuerdo, muchachos, vamos
+a revisarlo una última vez.</i>
+
+859
+00:48:43,699 --> 00:48:46,190
+- ¿Quién soy yo?
+- ¿Tío Slim?
+
+860
+00:48:46,235 --> 00:48:48,203
+¡Correcto!
+
+861
+00:48:48,237 --> 00:48:50,762
+Ahora, me pongo mi sombrero...
+
+862
+00:48:50,806 --> 00:48:53,741
+...luego me pongo mis anteojos.
+
+863
+00:48:53,776 --> 00:48:56,836
+- ¡Oye! ¿Quién eres tú?
+- ¿Dónde está el tío Slim?
+
+864
+00:48:56,879 --> 00:49:00,178
+¡Todavía soy yo!
+
+865
+00:49:00,215 --> 00:49:03,105
+¿Pueden entenderlo de una vez,
+manojo de estúpidos?
+
+866
+00:49:03,552 --> 00:49:06,385
+El siempre puntual señor Weaseley.
+
+867
+00:49:06,422 --> 00:49:09,323
+<i>Está bien, todos abran paso...</i>
+
+868
+00:49:09,358 --> 00:49:11,952
+<i>...al hombre más grande
+del mercado negro de ganado.</i>
+
+869
+00:49:21,470 --> 00:49:23,028
+¡Oye! ¿Quién eres tú?
+
+870
+00:49:23,072 --> 00:49:25,006
+<i>¡De acuerdo, vamos!</i>
+
+871
+00:49:25,040 --> 00:49:27,474
+<i>Muévete Bessie, o curtiré
+tu cuero justo aquí.</i>
+
+872
+00:49:27,509 --> 00:49:30,376
+¡Oye, oye, oye!
+¡Cuidado el traje! ¡Cuidado el traje!
+
+873
+00:49:30,412 --> 00:49:31,640
+Deleite sus ojos.
+
+874
+00:49:31,680 --> 00:49:36,049
+<i>Cinco mil vacas en el "Cabeza de Tambor"
+como lo prometí, señor Weaseley.</i>
+
+875
+00:49:36,085 --> 00:49:38,110
+El apellido es Wesley.
+
+876
+00:49:38,153 --> 00:49:40,246
+Oye, Slim, ¿que dices si
+nos movemos...
+
+877
+00:49:40,289 --> 00:49:43,156
+...y cargamos todas estas vacas
+en del tren inmediatamente?
+
+878
+00:49:43,192 --> 00:49:44,318
+Andando.
+
+879
+00:49:44,359 --> 00:49:49,228
+Sí, sí, por supuesto. Tan pronto
+como termine de contarlo.
+
+880
+00:49:49,368 --> 00:49:51,068
+MINA DEL ECO.
+MANTENGASE ALEJADO.
+
+881
+00:49:54,369 --> 00:49:56,735
+<i>¡Afortunado Jack, lo lograste!
+¡Aquí estamos!</i>
+
+882
+00:49:56,772 --> 00:49:59,240
+<i>Bueno, me quito el
+sombrero ante ti, Jack.</i>
+
+883
+00:49:59,274 --> 00:50:00,935
+Nos has traído aquí
+en una sola pieza.
+
+884
+00:50:00,976 --> 00:50:02,637
+Bueno, ver para creer.
+
+885
+00:50:02,678 --> 00:50:04,737
+Y yo no puedo cree lo que veo.
+
+886
+00:50:04,780 --> 00:50:06,008
+<i>¡Es Buck!</i>
+
+887
+00:50:06,048 --> 00:50:08,016
+<i>El semental retrasado.</i>
+
+888
+00:50:08,050 --> 00:50:09,483
+Se supone que debo estar
+aquí en caso...
+
+889
+00:50:09,518 --> 00:50:10,746
+...de que necesitaran
+un caballo de refresco.
+
+890
+00:50:10,786 --> 00:50:12,014
+Solamente vacas.
+
+891
+00:50:12,054 --> 00:50:14,784
+Mira, amigo, tú no
+entiendes mi situación.
+
+892
+00:50:14,823 --> 00:50:17,986
+No, tú no entiendes...
+
+893
+00:50:18,026 --> 00:50:20,119
+<i>...así que voy a repetirlo.</i>
+
+894
+00:50:20,162 --> 00:50:23,598
+<i>Los únicos animales que
+puedo dejar entrar son vacas.</i>
+
+895
+00:50:23,632 --> 00:50:26,032
+<i>Solamente vacas.</i>
+
+896
+00:50:26,068 --> 00:50:29,196
+¡Vamos!
+Haz una excepción conmigo.
+
+897
+00:50:29,238 --> 00:50:30,466
+¿Ahora qué?
+
+898
+00:50:30,506 --> 00:50:32,474
+¿Qué hacen ustedes aquí?
+
+899
+00:50:32,508 --> 00:50:35,636
+Disculpe la tardanza, es que
+nos separamos de la manada..
+
+900
+00:50:35,677 --> 00:50:37,645
+Por aquí, señorita.
+
+901
+00:50:37,679 --> 00:50:39,340
+Dígales que Junior las envía.
+
+902
+00:50:41,116 --> 00:50:42,344
+¡Cómo estás, compañero!
+
+903
+00:50:42,384 --> 00:50:45,842
+- Bonito sombrero, señora.
+- Muchacho atrevido.
+
+904
+00:50:45,888 --> 00:50:49,016
+Disculpa, rechazado.
+Voy a entrar.
+
+905
+00:50:49,057 --> 00:50:51,685
+¡Oye! ¿qué pasa?
+
+906
+00:50:51,727 --> 00:50:53,388
+¿Cómo es que ellas
+consiguieron pasar?
+
+907
+00:50:53,428 --> 00:50:54,986
+Son vacas.
+
+908
+00:50:55,030 --> 00:50:56,964
+¡¿Qué?!
+¿Qué hay del conejo?
+
+909
+00:50:56,999 --> 00:50:59,866
+Bueno, obviamente,
+él estaba con las vacas.
+
+910
+00:50:59,902 --> 00:51:02,132
+¡Yo también estoy con las vacas!
+
+911
+00:51:02,171 --> 00:51:05,368
+¡Sí! ¡Oigan!
+¡Oigan vacas!¡Esperen!
+
+912
+00:51:05,407 --> 00:51:07,432
+¡Tienen que decirle a este
+tipo que me conocen!
+
+913
+00:51:07,476 --> 00:51:08,875
+¿Ves Junior?
+¡Somos viejos amigos!
+
+914
+00:51:08,911 --> 00:51:13,041
+¡Vamos, Margie! ¡Gretchen!
+Señorita... ¡La del sombrero!
+
+915
+00:51:13,081 --> 00:51:15,709
+Vamos,
+soy su viejo amigo Buck, ¿ven?
+
+916
+00:51:15,751 --> 00:51:17,719
+Buck... Buck...
+
+917
+00:51:17,753 --> 00:51:19,880
+¡Buck!
+
+918
+00:51:19,922 --> 00:51:21,389
+No, no lo conozco.
+
+919
+00:51:21,423 --> 00:51:24,085
+No, no, no, ¡esperen!
+¡Oigan, regresen! ¡No!
+
+920
+00:51:24,126 --> 00:51:26,788
+Aguarda... aguarda un segundo.
+
+921
+00:51:26,828 --> 00:51:28,887
+Solo están bromeando.
+Mira, si tú pudieras--
+
+922
+00:51:28,931 --> 00:51:32,662
+¡Oye! ¡Oye!
+¡Oigan, vacas! ¡Vacas!
+
+923
+00:51:32,701 --> 00:51:34,692
+No hagas que te lastime.
+
+924
+00:51:38,473 --> 00:51:41,271
+Rico.
+
+925
+00:51:41,310 --> 00:51:45,246
+Tengo que irme, pero ya vamos
+a encontrarnos alguna otra vez.
+
+926
+00:51:45,280 --> 00:51:46,280
+Cuídate.
+
+927
+00:51:46,281 --> 00:51:49,682
+Hora de ser héroe.
+
+928
+00:51:51,086 --> 00:51:52,644
+<i>¿Entonces, cuál es el plan?</i>
+
+929
+00:51:52,688 --> 00:51:54,553
+Bueno, veamos...
+
+930
+00:51:54,590 --> 00:51:56,922
+Uds. dos llamen su atención mientras
+yo me escabullo por detrás de él...
+
+931
+00:51:56,959 --> 00:51:58,551
+...y entonces lo empujo
+dentro de este carrito.
+
+932
+00:51:58,594 --> 00:52:01,085
+¡Luego lo atamos y lo
+llevamos ante la justicia!
+
+933
+00:52:01,129 --> 00:52:02,596
+Y como medida extra...
+
+934
+00:52:02,631 --> 00:52:05,122
+...¿qué tal si lo golpeamos
+en la cabeza con esto?
+
+935
+00:52:05,167 --> 00:52:07,397
+¡Así es, vaquera!
+Eso es usar el viejo sombrero.
+
+936
+00:52:07,436 --> 00:52:09,996
+Un momento, un momento.
+Ya me perdí, señorita.
+
+937
+00:52:10,038 --> 00:52:11,972
+Mira Jack, es simple.
+
+938
+00:52:12,007 --> 00:52:15,773
+Carreta, golpe, soga, enrollar,
+justicia. Vamos Jack, concéntrate.
+
+939
+00:52:15,811 --> 00:52:19,269
+<i>Ahora no hay tiempo para divagar
+ni para irresponsabilidades.</i>
+
+940
+00:52:24,586 --> 00:52:26,952
+Bien. Aún estoy a tiempo.
+
+941
+00:52:26,989 --> 00:52:29,219
+Disculpa.
+¿Aún vigilando tú cantera?
+
+942
+00:52:29,258 --> 00:52:30,725
+Si, un poco. ¿Por qué?
+
+943
+00:52:30,759 --> 00:52:34,718
+Escucha, vengo a advertirte, de
+un equino a otro, acerca de Rico.
+
+944
+00:52:34,763 --> 00:52:36,424
+Tan pronto como él atrape
+a ese cuatrero...
+
+945
+00:52:36,465 --> 00:52:38,433
+...estará muy apurado por
+cobrar esa recompensa.
+
+946
+00:52:38,467 --> 00:52:39,991
+- ¿Entonces?
+- ¡¿Entonces?!
+
+947
+00:52:40,035 --> 00:52:42,970
+Una vez que tenga su hombre, será
+entonces cuando aparezca el látigo...
+
+948
+00:52:43,005 --> 00:52:44,597
+...¡y no tendrá miedo de usarlo!
+
+949
+00:52:44,640 --> 00:52:46,107
+- ¿Látigo?
+- ¡Látigo!
+
+950
+00:52:46,141 --> 00:52:48,302
+Y no solamente vas a
+cargar a Rico...
+
+951
+00:52:48,343 --> 00:52:49,640
+...sino que a ese cuatrero también.
+
+952
+00:52:49,678 --> 00:52:51,270
+¿Haz visto a ese tipo?
+¡Es enorme!
+
+953
+00:52:51,313 --> 00:52:52,439
+¿Qué debería hacer?
+
+954
+00:52:52,481 --> 00:52:53,675
+- ¡Corre!
+- De acuerdo.
+
+955
+00:52:53,715 --> 00:52:55,444
+Sí, corre como el viento,
+compañero, y sálvate a tí mismo.
+
+956
+00:52:55,484 --> 00:52:56,610
+¡Me estoy yendo!
+
+957
+00:52:56,652 --> 00:52:59,348
+¡Vete, despega! ¡Desaparece!
+¡Viaja con el ocaso!
+
+958
+00:52:59,388 --> 00:53:01,720
+- ¡Está bien, me estoy yendo de aquí!
+- ¡Lárgate!
+
+959
+00:53:01,757 --> 00:53:03,452
+<i>¡Está bien, gracias, amigo!
+¡Te debo una!</i>
+
+960
+00:53:03,492 --> 00:53:05,084
+¡Buena suerte, amigo mío!
+
+961
+00:53:05,127 --> 00:53:07,186
+¡Hasta la vista, tonto!
+
+962
+00:53:07,229 --> 00:53:10,255
+Debe estar tomando lecciones
+de ese estúpido búfalo.
+
+963
+00:53:12,367 --> 00:53:15,427
+<i> - 1.420...
+- 4.334...</i>
+
+964
+00:53:15,470 --> 00:53:17,597
+1.440...
+
+965
+00:53:17,639 --> 00:53:21,166
+- 4.335...
+- 1.435...
+
+966
+00:53:21,209 --> 00:53:24,337
+- 1...
+- 4.336...
+
+967
+00:53:24,379 --> 00:53:26,779
+4.337...
+
+968
+00:53:26,815 --> 00:53:28,680
+¡¿No pueden contar
+en voz baja, retrasados?!
+
+969
+00:53:28,717 --> 00:53:29,843
+Rápido.
+
+970
+00:53:29,885 --> 00:53:31,352
+¡Tengo que empezar todo de nuevo!
+
+971
+00:53:31,386 --> 00:53:33,854
+<i>- Ahí está.
+- ¡Adelante, vamos!</i>
+
+972
+00:53:33,889 --> 00:53:35,254
+¡Aguarden!
+
+973
+00:53:35,290 --> 00:53:37,986
+Las dos están olvidando
+el control hipnótico de Slim...
+
+974
+00:53:38,026 --> 00:53:40,085
+...sobre aquellos que no tienen
+un oído perfectamente afinado.
+
+975
+00:53:40,128 --> 00:53:41,652
+Jack, espero que puedas perdonarme.
+
+976
+00:53:41,697 --> 00:53:43,995
+- ¿Por qué, señorita?
+- Por eso.
+
+977
+00:53:44,032 --> 00:53:45,090
+¡Con cuidado, cariño!
+
+978
+00:53:46,835 --> 00:53:49,360
+¡Grace! ¡Qué practico!
+
+979
+00:53:49,404 --> 00:53:51,065
+¡Terminamos el conteo!
+
+980
+00:53:51,106 --> 00:53:54,803
+- ¿Qué tenemos?
+- 4.997.
+
+981
+00:53:54,843 --> 00:53:57,073
+- ¿Qué?
+- Espera, espera, ¿qué?
+
+982
+00:53:57,112 --> 00:53:58,977
+Pensé que habías dicho
+que eran 5.000 justos.
+
+983
+00:53:59,014 --> 00:54:02,245
+Por supuesto que lo hice. Gil debe
+haber contado mal, eso es todo.
+
+984
+00:54:03,518 --> 00:54:06,043
+<i>¡Allí arriba hay una!</i>
+
+985
+00:54:06,088 --> 00:54:08,147
+Las otras no pueden estar muy lejos.
+
+986
+00:54:08,190 --> 00:54:09,851
+<i>Sólo vigila.</i>
+
+987
+00:54:09,891 --> 00:54:13,349
+Esto le va a gustar.
+Cantar tirolés es un arte.
+
+988
+00:54:31,546 --> 00:54:35,073
+¿Qué ocurre, Slimbo?
+
+989
+00:54:35,117 --> 00:54:37,711
+Quizás ella no era una
+amante del arte.
+
+990
+00:54:37,753 --> 00:54:38,879
+¡Filistea!
+
+991
+00:54:38,920 --> 00:54:41,445
+¡Cállense, inexpertos!
+
+992
+00:54:41,490 --> 00:54:44,948
+No ha nacido el bovino que
+pueda resistirse a mis encantos.
+
+993
+00:54:55,170 --> 00:54:57,229
+¡Cuidado atrás, tío Slim!
+
+994
+00:54:57,272 --> 00:55:01,299
+¡Te atrapé!
+¿A dónde crees que vas?
+
+995
+00:55:04,846 --> 00:55:06,438
+- ¡Ahora, Jack!
+- ¡De acuerdo!
+
+996
+00:55:06,481 --> 00:55:09,109
+¿Qué demonios está ocurriendo aquí?
+
+997
+00:55:12,087 --> 00:55:14,385
+¡Tío Slim! ¡Tío Slim!
+
+998
+00:55:14,423 --> 00:55:16,584
+¡Salgamos de aquí!
+
+999
+00:55:17,592 --> 00:55:19,321
+¡Vuelve aquí, comida para perro!
+
+1000
+00:55:19,361 --> 00:55:21,056
+- ¡Bingo!
+- ¡Ya lo tenemos!
+
+1001
+00:55:21,096 --> 00:55:22,961
+- ¡Bien hecho!
+- ¡Cuidado!
+
+1002
+00:55:22,998 --> 00:55:25,330
+¡Es Buck!
+
+1003
+00:55:25,367 --> 00:55:26,834
+Oye, Casey Jones...
+
+1004
+00:55:26,868 --> 00:55:29,132
+...¡toma los billetes y
+enciende el escape expreso!
+
+1005
+00:55:33,842 --> 00:55:35,571
+¡Tío Slim! ¡Tío Slim!
+
+1006
+00:55:35,610 --> 00:55:38,010
+¿Dejé la escuela
+de payasos por esto?
+
+1007
+00:55:38,046 --> 00:55:40,276
+¡Mamá!
+
+1008
+00:55:41,817 --> 00:55:45,218
+¡Es Slim! ¡Tengo a Slim!
+¡Rico va a estar tan orgulloso de mí!
+
+1009
+00:55:46,431 --> 00:55:47,915
+¡Gracias!
+
+1010
+00:55:49,210 --> 00:55:51,100
+¡Déjenme tranquilo!
+
+1011
+00:56:01,536 --> 00:56:04,334
+- Lo siento.
+- ¡Tío Slim! ¡Tío Slim!
+
+1012
+00:56:04,372 --> 00:56:06,932
+Rápido chicas, por aquí.
+
+1013
+00:56:16,485 --> 00:56:18,612
+¡Ese era Rico!
+
+1014
+00:56:20,889 --> 00:56:23,119
+¿Qué, por todo el cielo...?
+
+1015
+00:56:28,697 --> 00:56:30,756
+Te golpearé hasta
+el próximo martes.
+
+1016
+00:56:30,799 --> 00:56:32,460
+<i>¡Vuelve aquí!</i>
+
+1017
+00:56:32,501 --> 00:56:34,162
+¡Te atraparé!
+
+1018
+00:56:34,202 --> 00:56:35,829
+¡Junior! ¡Junior!
+
+1019
+00:56:35,871 --> 00:56:38,396
+¡Junior!
+
+1020
+00:56:38,440 --> 00:56:40,806
+¡Junior!
+
+1021
+00:56:40,842 --> 00:56:44,243
+- ¡Quítame esto de encima!
+- ¡Tío Slim! ¡Tío Slim!
+
+1022
+00:56:45,814 --> 00:56:49,250
+¡La silla de Rico!
+¡Estoy usando la silla de Rico!
+
+1023
+00:56:57,893 --> 00:57:00,521
+¡Tío Slim!
+
+1024
+00:57:00,562 --> 00:57:01,824
+¡Sorpresa!
+
+1025
+00:57:27,556 --> 00:57:29,854
+Lo logramos chicas! ¡Lo logramos!
+¡Lo logramos!
+
+1026
+00:57:29,891 --> 00:57:32,519
+<i>- ¡Tres hurras!
+- ¡Hurra!</i>
+
+1027
+00:57:32,561 --> 00:57:34,392
+¡Damas, tenemos compañía!
+
+1028
+00:57:41,102 --> 00:57:43,730
+¡Detente! ¡Detente!
+¡Pisa el freno!
+
+1029
+00:57:43,772 --> 00:57:45,569
+¡Cuidado!
+
+1030
+00:58:02,704 --> 00:58:04,221
+¡Demonios!
+
+1031
+00:58:04,259 --> 00:58:08,389
+¡Supongo que tengo que hacer
+todo yo mismo en este lugar!
+
+1032
+00:58:12,534 --> 00:58:16,766
+Llámenme loco, pero creo que
+éstas vacas están aquí por mí.
+
+1033
+00:58:16,805 --> 00:58:19,137
+Tal vez no les gusta como cantas.
+
+1034
+00:58:19,174 --> 00:58:21,005
+¡Cállate!
+
+1035
+00:58:21,042 --> 00:58:24,569
+Sr. Weaseley, mi dinero
+si es tan amable
+
+1036
+00:58:24,613 --> 00:58:27,411
+Sólo te lo cuidaba, Slim.
+
+1037
+00:58:27,449 --> 00:58:28,575
+Seguro.
+
+1038
+00:58:28,617 --> 00:58:32,144
+<i>Proteger mis inversiones
+es por lo que le pago a este chico.</i>
+
+1039
+00:58:32,187 --> 00:58:33,984
+Sr. Weasley, déjeme presentarle a...
+
+1040
+00:58:34,022 --> 00:58:37,321
+..al más traicionero,
+doble cara y hábil pistolero...
+
+1041
+00:58:37,359 --> 00:58:41,659
+<i>...a quién más placer he tenido
+de llamar socio... Rico.</i>
+
+1042
+00:58:41,696 --> 00:58:44,062
+Es muy amable, jefe.
+
+1043
+00:58:44,099 --> 00:58:45,999
+No, no puede ser.
+
+1044
+00:58:46,034 --> 00:58:49,128
+Su reputación como generoso caza
+recompensas es muy reconocida...
+
+1045
+00:58:49,170 --> 00:58:52,003
+...pero últimamente
+ha estado muy ocupado...
+
+1046
+00:58:52,040 --> 00:58:53,905
+...cubriendo mis evidencias.
+
+1047
+00:58:53,942 --> 00:58:56,570
+Rico lo verá en la frontera...
+
+1048
+00:58:56,611 --> 00:59:00,206
+...para que así ya nada salga mal
+
+1049
+00:59:02,350 --> 00:59:04,978
+Ahora, si todos me disculpan...
+
+1050
+00:59:05,020 --> 00:59:07,250
+...hay un pequeño Paraíso...
+
+1051
+00:59:07,288 --> 00:59:09,279
+...en la subasta de esta mañana.
+
+1052
+00:59:09,324 --> 00:59:12,953
+¡Va a comprar nuestra granja!
+
+1053
+00:59:12,994 --> 00:59:16,657
+¡Adiós!
+
+1054
+00:59:16,698 --> 00:59:19,258
+No sé como llegaste aquí,
+caprichoso...
+
+1055
+00:59:19,300 --> 00:59:21,393
+...pero quédate conmigo,
+y hasta te puede llegar a gustar...
+
+1056
+00:59:21,436 --> 00:59:23,700
+...el otro lado de la ley.
+
+1057
+00:59:23,738 --> 00:59:26,070
+¡Vamos! ¡Arre!
+
+1058
+00:59:26,107 --> 00:59:27,631
+<i>Bueno, vamos.
+¡Vamos!</i>
+
+1059
+00:59:27,676 --> 00:59:29,974
+<i>¡Muévete, Bessie!
+¡Métete ahí!</i>
+
+1060
+00:59:30,011 --> 00:59:31,876
+¡Apúrate!
+¡No querrás llegar tarde a...
+
+1061
+00:59:31,913 --> 00:59:33,312
+...tu primera cita
+con el congelador!
+
+1062
+00:59:41,690 --> 00:59:45,558
+¡Métanse!
+¡Suban, vacas estúpidas!
+
+1063
+00:59:45,593 --> 00:59:46,821
+¡Vamos!
+
+1064
+00:59:49,564 --> 00:59:51,725
+<i>Excelente.
+Ahora prendan el motor...</i>
+
+1065
+00:59:51,766 --> 00:59:53,165
+<i>...y andando a toda máquina.</i>
+
+1066
+00:59:56,638 --> 00:59:59,163
+<i>No se queden ahí paradas, chicas.
+¡Corran!</i>
+
+1067
+01:00:00,745 --> 01:00:01,732
+¡Caprichoso! ¡Quieto!
+
+1068
+01:00:01,776 --> 01:00:03,869
+¡Buck! ¡¿te has vuelto loco?!
+
+1069
+01:00:03,912 --> 01:00:06,938
+¡Eso es completamente posible!
+
+1070
+01:00:06,981 --> 01:00:11,418
+¡O tal vez me acabo de dar cuenta
+quiénes son los verdaderos héroes!
+
+1071
+01:00:11,453 --> 01:00:14,081
+¡Esperen!
+¿Qué tal si esto es un truco?
+
+1072
+01:00:16,624 --> 01:00:20,788
+¡No es un truco!
+¡Es un milagro! ¡Vamos!
+
+1073
+01:00:22,330 --> 01:00:24,730
+Así que uds. piensan que
+tienen ventaja sobre mí,...
+
+1074
+01:00:24,766 --> 01:00:26,734
+...bueno, piensen otra vez.
+
+1075
+01:00:36,311 --> 01:00:37,676
+Esto es inútil.
+
+1076
+01:00:37,712 --> 01:00:41,239
+Pensemos todas juntas.
+Más cerebro y menos músculos.
+
+1077
+01:00:41,282 --> 01:00:42,772
+¡De acuerdo!
+
+1078
+01:00:50,210 --> 01:00:52,822
+Muy bien, Caloway.
+¡Ve por él!
+
+1079
+01:01:09,377 --> 01:01:11,504
+¡Tiro con suerte!
+
+1080
+01:01:11,546 --> 01:01:14,242
+Madre de la misericordia.
+¿Es este el final de Rico?
+
+1081
+01:01:18,119 --> 01:01:20,713
+¡Bravo!
+
+1082
+01:01:20,755 --> 01:01:22,985
+¡Bravo! ¡dejaron a Rico helado!
+
+1083
+01:01:23,024 --> 01:01:25,356
+No fue nada.
+
+1084
+01:01:25,393 --> 01:01:27,793
+Para el bien que nos ha hecho.
+
+1085
+01:01:27,829 --> 01:01:30,957
+Alameda Slim ya se fue
+hacia la subasta.
+
+1086
+01:01:30,999 --> 01:01:32,261
+Tiene razón.
+
+1087
+01:01:32,300 --> 01:01:35,827
+A menos que tuviéramos alas,
+jamás llegaremos a tiempo.
+
+1088
+01:01:35,870 --> 01:01:37,633
+No puedo creer lo que escucho.
+
+1089
+01:01:37,672 --> 01:01:40,869
+Este tren justo
+al lado de Paraíso.
+
+1090
+01:01:40,909 --> 01:01:43,207
+¿Qué había en el pasto
+que masticabas?
+
+1091
+01:01:43,244 --> 01:01:46,042
+¿Cómo se supone que
+vamos a manejar esa cosa?
+
+1092
+01:01:46,080 --> 01:01:49,675
+¿Cómo? ¿Cómo?
+¡Yo te diré cómo!
+
+1093
+01:01:49,717 --> 01:01:53,050
+De la misma forma en que salimos
+de la granja hacia lo desconocido.
+
+1094
+01:01:53,087 --> 01:01:56,682
+De la misma forma en que peleamos
+con esas burdas bailarinas.
+
+1095
+01:01:56,724 --> 01:02:00,751
+Y de la misma forma que
+enfrentamos al salvaje oeste...
+
+1096
+01:02:00,795 --> 01:02:03,730
+..sin el beneficio de la
+comida o el agua.
+
+1097
+01:02:03,765 --> 01:02:08,759
+Atrapamos a Slim una vez,
+y lo volveremos a hacer.
+
+1098
+01:02:08,803 --> 01:02:10,202
+¿Quién está conmigo?
+
+1099
+01:02:12,407 --> 01:02:16,707
+¡Salgan de ahí toros!
+¡Corran a las colinas!
+
+1100
+01:02:26,754 --> 01:02:29,018
+- ¡Vámonos!
+- ¡Las vacas mandan!
+
+1101
+01:02:29,057 --> 01:02:31,355
+<i>¿Cómo estás, dulzura?
+¡Aquí abajo!</i>
+
+1102
+01:02:31,392 --> 01:02:34,418
+¡Miren! ¡Aquí abajo!
+¡Hola!
+
+1103
+01:02:34,462 --> 01:02:35,588
+¡No!
+
+1104
+01:02:35,630 --> 01:02:40,067
+Tengo dos palabras para
+ustedes chicos... ¡Ducha helada!
+
+1105
+01:02:40,101 --> 01:02:42,160
+¡No tenemos tiempo
+para estas tonterías!
+
+1106
+01:02:42,203 --> 01:02:43,602
+¡Tenemos una granja que salvar!
+
+1107
+01:02:43,638 --> 01:02:46,937
+- Bueno, tal vez podemos ayudarlas.
+- Tal vez podamos ayudarnos--
+
+1108
+01:02:46,975 --> 01:02:49,739
+Otra...
+
+1109
+01:02:49,777 --> 01:02:52,143
+¡Adiós!
+¡Vengan a vernos un día de estos!
+
+1110
+01:02:52,180 --> 01:02:53,340
+¡Grace!
+
+1111
+01:03:02,957 --> 01:03:06,449
+¡No!
+¡Es el expreso matutino!
+
+1112
+01:03:06,494 --> 01:03:07,961
+¡Allí delante hay un cambio!
+
+1113
+01:03:07,996 --> 01:03:10,590
+¡Justo adelante!
+¡Súbete!
+
+1114
+01:03:10,632 --> 01:03:13,760
+- ¡Vamos, mula!
+- ¡A correr!
+
+1115
+01:03:35,757 --> 01:03:37,748
+¡Imbéciles!
+
+1116
+01:03:40,328 --> 01:03:42,455
+¡Nos vemos en la granja, chicas!
+
+1117
+01:03:42,497 --> 01:03:43,794
+<i>¡Buena suerte!</i>
+
+1118
+01:03:43,831 --> 01:03:45,799
+Esto me pasa todo el tiempo.
+
+1119
+01:03:45,833 --> 01:03:49,097
+¡Vendido!
+El ganado y la propiedad...
+
+1120
+01:03:49,137 --> 01:03:51,765
+...hasta ahora
+conocida como Paraíso...
+
+1121
+01:03:51,806 --> 01:03:55,867
+...se ha vendido al Sr. Yancy O'Del.
+
+1122
+01:03:55,910 --> 01:03:59,539
+Un placer hacer negocios con Ud.
+
+1123
+01:03:59,580 --> 01:04:02,947
+O'Del es el nombre,
+y comprar es el juego.
+
+1124
+01:04:02,984 --> 01:04:05,748
+Bueno, ya que Ud. viene de lejos...
+
+1125
+01:04:05,787 --> 01:04:10,190
+...solo firme esta escritura,
+y la propiedad es toda tuya.
+
+1126
+01:04:10,224 --> 01:04:11,782
+<i>Muy amable, alguacil.</i>
+
+1127
+01:04:18,266 --> 01:04:21,326
+- ¡Allí está!
+- ¡Nuestro hogar!
+
+1128
+01:04:21,369 --> 01:04:24,634
+¡Y una santa curva cerrada!
+
+1129
+01:04:24,672 --> 01:04:26,640
+- ¡Rápido, los frenos!
+- ¡No hay tiempo para eso!
+
+1130
+01:04:26,674 --> 01:04:29,643
+- Pero, ¿no saldremos de las vías?
+- ¡Haremos nuestras propias vías!
+
+1131
+01:04:29,677 --> 01:04:31,110
+¡Esto va a ser un desastre!
+
+1132
+01:04:38,431 --> 01:04:42,956
+Todo el territorio me pertenece.
+
+1133
+01:04:42,991 --> 01:04:44,686
+Cinco centavos por estos pollos.
+
+1134
+01:04:44,726 --> 01:04:47,695
+Anímense.
+¿Escucho dos centavos?
+
+1135
+01:04:47,729 --> 01:04:48,991
+- ¡Detrás de Ud.!
+- ¡Detrás de Ud.!
+
+1136
+01:04:49,030 --> 01:04:52,329
+¡Vamos! ¡Cálmense!
+
+1137
+01:04:52,367 --> 01:04:54,335
+¡Corran por sus vidas!
+
+1138
+01:04:57,739 --> 01:04:59,366
+¡Tenga cuidado!
+
+1139
+01:05:03,911 --> 01:05:07,813
+¡¿Cuál es la idea de estrellar
+su tren contra propiedad?!
+
+1140
+01:05:07,849 --> 01:05:09,339
+¿Qué?
+
+1141
+01:05:10,260 --> 01:05:11,409
+¡No puede ser!
+
+1142
+01:05:26,334 --> 01:05:28,859
+¡Deténganse ahí mismo!
+
+1143
+01:05:28,903 --> 01:05:32,100
+¡Cerditos! ¡Es hora de
+abrir una lata y patearla!
+
+1144
+01:05:32,140 --> 01:05:34,617
+¿Quién...?
+
+1145
+01:05:38,146 --> 01:05:40,842
+¡Lárguense!
+
+1146
+01:05:45,553 --> 01:05:49,353
+¡Vamos!
+
+1147
+01:05:49,390 --> 01:05:53,087
+¿Quieres ser rudo?
+¡Esto es ser rudo!
+
+1148
+01:06:06,741 --> 01:06:08,436
+¡Es Alameda Slim!
+
+1149
+01:06:08,476 --> 01:06:10,535
+¿Creen que han ganado?
+
+1150
+01:06:10,578 --> 01:06:13,672
+¡Esto no se acaba hasta
+que el hombre gordo cante!
+
+1151
+01:06:28,596 --> 01:06:31,724
+Alameda Slim,
+estás bajo arresto.
+
+1152
+01:06:33,134 --> 01:06:36,297
+¡Nadie se mete
+con las chicas de Pearl!
+
+1153
+01:06:36,337 --> 01:06:38,669
+- Hola chicas, ¿tienen leche?
+- ¡Buck!
+
+1154
+01:06:38,706 --> 01:06:39,832
+Estoy bromeando.
+
+1155
+01:06:41,042 --> 01:06:45,342
+¡Llévenselo muchachos!
+Espero que te gusten las rayas.
+
+1156
+01:06:45,379 --> 01:06:49,179
+Pearl, tus vacas no pueden hacer
+mucho con la recompensa de Slim.
+
+1157
+01:06:49,217 --> 01:06:50,980
+<i>¿Crees que puedas
+Encontrarle algún uso?</i>
+
+1158
+01:06:52,030 --> 01:06:53,987
+¡Mi granja está salvada!
+
+1159
+01:07:02,663 --> 01:07:04,358
+¿Dónde está Maggie?
+
+1160
+01:07:13,774 --> 01:07:16,766
+No puedo creer que se haya ido.
+
+1161
+01:07:16,811 --> 01:07:19,041
+La voy a extrañar.
+
+1162
+01:07:19,080 --> 01:07:20,672
+Yo también, Grace.
+
+1163
+01:07:20,715 --> 01:07:23,377
+Sus rudos modales, su loca rebeldía...
+
+1164
+01:07:23,417 --> 01:07:27,786
+Arriesgó su vida por nosotras,
+Y no éramos más que unas extrañas.
+
+1165
+01:07:27,822 --> 01:07:32,316
+Fuimos privilegiadas al conocerla.
+¡Era una vaca que no tenia igual!
+
+1166
+01:07:32,360 --> 01:07:36,126
+Así como sus espantosas
+erupciones corporales.
+
+1167
+01:07:37,331 --> 01:07:39,822
+- ¡Qué delicia!
+- ¡Maggie!
+
+1168
+01:07:39,867 --> 01:07:42,233
+Estaba tomando
+algo para el camino...
+
+1169
+01:07:42,270 --> 01:07:44,067
+...cuando escuché
+todas esas cosas lindas...
+
+1170
+01:07:44,105 --> 01:07:46,073
+...que decían sobre mí.
+
+1171
+01:07:46,107 --> 01:07:48,803
+Quizás podría quedarme algún tiempo.
+
+1172
+01:07:48,843 --> 01:07:50,811
+¿Qué tal para siempre?
+
+1173
+01:07:50,845 --> 01:07:53,939
+Bueno, tú decides, Caloway.
+
+1174
+01:07:53,981 --> 01:07:56,848
+¿Es este corral lo suficientemente
+grande para ambas?
+
+1175
+01:07:56,884 --> 01:08:00,149
+Sólo si dejas que yo
+quien lleve el sombrero.
+
+1176
+01:08:02,223 --> 01:08:04,418
+Vamos, muevan sus cueros, chicas.
+
+1177
+01:08:04,458 --> 01:08:07,052
+¡La última en llegar
+al establo duerme de pie!
+
+1178
+01:08:09,430 --> 01:08:12,514
+Muy bien todos,
+¡sonrisas bien grandes!
+
+1179
+01:08:12,833 --> 01:08:14,994
+<i>"Y así fue que Alameda Slim,...</i>
+
+1180
+01:08:15,036 --> 01:08:17,596
+<i>...el más notorio
+y temido cuatrero...</i>
+
+1181
+01:08:17,638 --> 01:08:22,337
+<i>fue aprehendido y desenmascarado
+por tres inusuales vacas lecheras."</i>
+
+1182
+01:08:22,376 --> 01:08:23,536
+¡Demonios, Jeb!
+
+1183
+01:08:23,578 --> 01:08:25,705
+¿Cuántas veces tengo que decirte
+que esperes tu turno?
+
+1184
+01:08:25,746 --> 01:08:27,509
+¿Cuántas veces tengo que decirte...
+
+1185
+01:08:27,548 --> 01:08:29,038
+...que salgas de mi barril...
+
+1186
+01:08:29,083 --> 01:08:30,710
+¡Maldición, viejo gruñón!
+¡Voy a...!
+
+1187
+01:08:30,751 --> 01:08:35,552
+Es tan lindo que Jeb finalmente
+haya encontrado un amigo.
+
+1188
+01:08:35,590 --> 01:08:37,057
+¡Oigan todos! ¡Aquí vienen!
+
+1189
+01:08:48,469 --> 01:08:50,869
+¡Bien hecho!
+
+1190
+01:08:50,905 --> 01:08:53,373
+¡Hola, chicas!
+
+1191
+01:08:53,407 --> 01:08:57,275
+Oye, Barry...
+¿Tres reinas...? ¿Dos reyes...?
+
+1192
+01:08:57,311 --> 01:08:58,938
+Eso es un full.
+
+1193
+01:08:58,980 --> 01:09:02,143
+Y el comodín es salvaje.
+
+1194
+01:09:02,183 --> 01:09:04,117
+Sí señor.
+
+1195
+01:09:08,022 --> 01:09:10,320
+<i># Va a suceder #</i>
+
+1196
+01:09:10,358 --> 01:09:12,622
+<i># Lo vas a ver #</i>
+
+1197
+01:09:12,660 --> 01:09:16,090
+<i># Que este paisaje en
+verdad te va a sorprender #</i>
+
+1198
+01:09:17,765 --> 01:09:19,790
+<i># Tan solo falta #</i>
+
+1199
+01:09:19,834 --> 01:09:22,564
+<i># Que quieras venir #</i>
+
+1200
+01:09:22,603 --> 01:09:26,505
+<i># A este Paraíso a vivir #</i>
+
+1201
+01:09:26,540 --> 01:09:29,202
+<i># Ven a visitarme #</i>
+
+1202
+01:09:29,243 --> 01:09:32,770
+<i># Y un dulce hogar #</i>
+
+1203
+01:09:34,315 --> 01:09:44,315
+<i># En este paraíso encontrarás #</i>
