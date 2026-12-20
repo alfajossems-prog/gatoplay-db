@@ -1,0 +1,4822 @@
+1
+00:01:30,791 --> 00:01:33,333
+SONDA ECO 203
+
+2
+00:01:36,208 --> 00:01:38,874
+MADRE 9001
+DESPERTANDO
+
+3
+00:01:41,458 --> 00:01:43,374
+FECHA ACTUAL: 9 FEB 2142
+UBICACIÓN: SISTEMA RETICULI ZETA 2
+
+4
+00:01:43,458 --> 00:01:45,666
+OBJETIVO DE LA MISIÓN
+EN RANGO
+
+5
+00:02:14,583 --> 00:02:17,791
+INTERCEPCIÓN EN 00:41:44
+
+6
+00:02:47,999 --> 00:02:49,333
+OBJETIVO ASEGURADO
+
+7
+00:02:49,330 --> 00:02:50,780
+PROTOCOLO DE REGRESO INICIADO
+
+8
+00:05:18,380 --> 00:05:22,000
+Atención trabajadores.
+Atención todos.
+
+9
+00:05:22,020 --> 00:05:25,240
+Granjeros repórtense
+en el comedor de inmediato.
+
+10
+00:05:25,300 --> 00:05:28,400
+Granjeros repórtense
+en el comedor de inmediato.
+
+11
+00:05:28,620 --> 00:05:32,320
+Si padecen de algún síntoma,
+como fiebre, tos,
+
+12
+00:05:32,320 --> 00:05:34,220
+vómito o dificultad para respirar,
+
+13
+00:05:34,220 --> 00:05:36,820
+acudan a la bahía médica
+para ser evaluados.
+
+14
+00:05:38,030 --> 00:05:40,480
+La seguridad y bienestar
+de nuestra colonia
+
+15
+00:05:40,480 --> 00:05:44,000
+es la máxima prioridad
+de Weyland-Yutani.
+
+16
+00:05:44,020 --> 00:05:45,700
+Atención trabajadores...
+
+17
+00:05:45,740 --> 00:05:49,100
+¿Viste lo del astronauta claustrofóbico?
+
+18
+00:05:49,240 --> 00:05:52,560
+- Necesitaba espacio.
+- Te lo suplico, tienes que parar.
+
+19
+00:05:52,700 --> 00:05:56,380
+Hace años fui a un manicomio
+a visitar a un amigo.
+
+20
+00:05:56,380 --> 00:05:58,020
+Estuvo de locos.
+
+21
+00:05:58,020 --> 00:05:59,580
+¿Te vas a comer todo?
+
+22
+00:06:01,440 --> 00:06:04,740
+Pues sí, es la dieta de Débora.
+
+23
+00:06:04,760 --> 00:06:07,320
+Hace que devore lo que veo.
+
+24
+00:06:08,020 --> 00:06:09,440
+Pésimo chiste.
+
+25
+00:06:09,540 --> 00:06:12,840
+- Siempre te reías con ese
+- Sí, a los 12 años.
+
+26
+00:06:17,220 --> 00:06:19,080
+Seguro es el Sr. Finch.
+
+27
+00:06:19,700 --> 00:06:21,780
+Ya le debemos tres meses.
+
+28
+00:06:22,660 --> 00:06:24,640
+Va a insistir.
+
+29
+00:06:25,660 --> 00:06:26,760
+Bueno,
+
+30
+00:06:27,500 --> 00:06:29,500
+tal vez no estemos aquí
+cuando lo haga.
+
+31
+00:06:36,580 --> 00:06:39,030
+Andy, no te separes de mi.
+
+32
+00:06:41,030 --> 00:06:44,010
+¡Despierten!
+¡Abran los ojos!
+
+33
+00:06:44,200 --> 00:06:47,000
+Solo somos esclavos
+en Weyland-Yutani.
+
+34
+00:06:47,030 --> 00:06:50,300
+La compañía nos paga
+por alimento y refugio,
+
+35
+00:06:50,300 --> 00:06:52,440
+y a cambio toman nuestras vidas.
+
+36
+00:06:52,720 --> 00:06:55,000
+¡No crean sus mentiras!
+
+37
+00:06:55,030 --> 00:06:57,040
+¡Ustedes les pertenecen!
+
+38
+00:06:57,700 --> 00:07:01,200
+Andy, Andy. Oye, oye,
+Ven, camina, no vayas ahí.
+
+39
+00:07:02,760 --> 00:07:04,000
+¿Qué hice yo?
+
+40
+00:07:04,020 --> 00:07:05,060
+Es una estafa,
+
+41
+00:07:05,060 --> 00:07:08,000
+la pelota nunca está  bajo
+el vaso que eliges, es un truco.
+
+42
+00:07:08,260 --> 00:07:10,280
+Pero el dinero, ¿de dónde
+lo voy a sacar?
+
+43
+00:07:10,280 --> 00:07:11,640
+¿Para qué lo quieres?
+
+44
+00:07:11,640 --> 00:07:15,010
+Para comprar el caballo
+cuando lleguemos a Yvaga.
+
+45
+00:07:15,540 --> 00:07:17,220
+¿Comprarás un caballo?
+
+46
+00:07:17,400 --> 00:07:19,980
+Quiero llamarlo Raindy.
+
+47
+00:07:21,720 --> 00:07:24,240
+¿Entiendes? Raindy.
+
+48
+00:07:24,240 --> 00:07:26,640
+Sí, entendí, sí, me gusta.
+
+49
+00:07:28,030 --> 00:07:30,960
+Bien, tú mejor espera por allá
+
+50
+00:07:30,960 --> 00:07:32,960
+- Esto llevará tiempo.
+OFICINA DE ASUNTOS DE LA COLONIA
+
+51
+00:07:34,020 --> 00:07:36,040
+No te metas en problemas,
+¿de acuerdo?
+
+52
+00:07:38,700 --> 00:07:39,940
+¡Buena suerte!
+
+53
+00:07:42,280 --> 00:07:43,630
+El siguiente.
+
+54
+00:07:43,960 --> 00:07:45,720
+Nombre completo
+y ocupación, por favor.
+
+55
+00:07:45,760 --> 00:07:47,880
+Marie Raines Carradine es mi nombre.
+
+56
+00:07:48,640 --> 00:07:50,780
+Cultivos.
+Para mi papeles de viaje.
+
+57
+00:07:51,480 --> 00:07:54,360
+CUOTA ALCANZADA:
+CON DERECHO A TRANSFERENCIA
+Ya alcancé mi cuota
+y creo que ya puedo irme.
+
+58
+00:07:54,620 --> 00:07:55,460
+¿No?
+
+59
+00:07:55,460 --> 00:07:58,040
+- ¿Ir a dónde?
+- A Yvaga.
+
+60
+00:07:59,020 --> 00:08:02,340
+Es un sistema independiente,
+pero está completamente terraformado.
+
+61
+00:08:03,100 --> 00:08:05,000
+Dicen que allá sí se ve el sol y...
+
+62
+00:08:05,140 --> 00:08:06,700
+¿Dónde están tus padres?
+
+63
+00:08:08,020 --> 00:08:10,420
+Fallecieron, hace unos tres ciclos.
+
+64
+00:08:11,040 --> 00:08:13,010
+De los pulmones, por las minas.
+
+65
+00:08:13,720 --> 00:08:15,600
+Ahora solo somos mi hermano y yo.
+
+66
+00:08:16,020 --> 00:08:19,010
+Nos venden esperanza
+para esclavizarnos
+
+67
+00:08:19,640 --> 00:08:23,240
+Nos venden esperanza
+para esclavizarnos
+
+68
+00:08:36,780 --> 00:08:39,580
+Qué pena, pero tu contrato
+todavía está vigente,
+
+69
+00:08:39,680 --> 00:08:42,400
+Por falta de personal
+serás trasladada a las minas.
+
+70
+00:08:42,500 --> 00:08:43,730
+¿Cómo? ¿Qué?
+
+71
+00:08:44,160 --> 00:08:47,840
+No, no, ya alcancé las horas requeridas.
+Tienen que dejarme ir.
+
+72
+00:08:47,920 --> 00:08:50,740
+Por desgracia la cuota
+se aumentó a 24.000 horas,
+
+73
+00:08:50,760 --> 00:08:54,000
+así que tu contrato
+terminará en unos 5 o 6 años.
+
+74
+00:08:54,020 --> 00:08:57,000
+Gracias, y recuerda que la compañía
+está muy agradecida por tus servicios.
+
+75
+00:08:57,660 --> 00:08:59,040
+¡Rain!
+
+76
+00:08:59,200 --> 00:09:01,980
+¡Oigan! ¡Oigan, déjenlo,
+déjenlo en paz!
+
+77
+00:09:01,980 --> 00:09:03,440
+¡Imbéciles!
+
+78
+00:09:05,030 --> 00:09:08,020
+¿Andy?, aquí estoy, aquí estoy,
+estás sangrando.
+
+79
+00:09:14,320 --> 00:09:15,640
+Estarás bien,
+
+80
+00:09:15,850 --> 00:09:18,200
+te voy a reiniciar,
+ya, tranquilo.
+
+81
+00:09:21,020 --> 00:09:23,700
+Ya estás bien.
+No debí dejarte solo.
+
+82
+00:09:29,020 --> 00:09:32,600
+Nos venden esperanza
+para esclavizarnos.
+
+83
+00:09:32,740 --> 00:09:35,900
+Dénse cuenta.
+Los controlan.
+
+84
+00:09:38,020 --> 00:09:41,000
+Hola Rain, perdón por
+llamarte todo el día,
+
+85
+00:09:41,020 --> 00:09:43,180
+pero acaba de surgir algo, y...
+
+86
+00:09:43,560 --> 00:09:45,940
+creo que deberías saberlo,
+así que ven a los remolques
+
+87
+00:09:45,940 --> 00:09:47,340
+con Andy.
+
+88
+00:10:08,860 --> 00:10:10,600
+...son dos empleados
+muertos este mes...
+
+89
+00:10:10,600 --> 00:10:12,600
+Caemos como moscas,
+es una puta locura.
+
+90
+00:10:17,160 --> 00:10:18,380
+Hola.
+
+91
+00:10:19,460 --> 00:10:21,660
+- Maldición.
+- Ya perdiste, amigo.
+
+92
+00:10:22,320 --> 00:10:25,000
+Hola Rain.
+¿Cuánto tiempo sin verte?
+
+93
+00:10:25,180 --> 00:10:26,800
+Te dije que vendría.
+
+94
+00:10:27,540 --> 00:10:29,220
+Me debes cinco dólares.
+
+95
+00:10:29,780 --> 00:10:31,220
+¡Andy!
+
+96
+00:10:34,020 --> 00:10:36,340
+¿Por qué no dejaban
+que el minero se jubilara?
+
+97
+00:10:36,680 --> 00:10:37,960
+¿Por qué?
+
+98
+00:10:39,200 --> 00:10:41,040
+Porque era una mina de oro.
+
+99
+00:10:42,020 --> 00:10:43,620
+Por favor, no le des alas.
+
+100
+00:10:44,060 --> 00:10:46,030
+Bueno, ya entren,
+bajo en un segundo.
+
+101
+00:10:52,020 --> 00:10:53,260
+- Kay
+.- Rain.
+
+102
+00:10:53,260 --> 00:10:55,260
+- Hola.
+- Hola, hola.
+
+103
+00:10:56,580 --> 00:10:57,800
+Te extrañé.
+
+104
+00:10:58,360 --> 00:11:00,480
+Y sé que mi hermano
+también te extrañó.
+
+105
+00:11:05,120 --> 00:11:07,220
+Me da gusto que hayas venido.
+
+106
+00:11:08,140 --> 00:11:10,080
+Supe lo de su papá.
+
+107
+00:11:10,740 --> 00:11:12,220
+De verdad lo siento.
+
+108
+00:11:12,420 --> 00:11:15,880
+Entre las granizadas y las
+enfermedades nuevas cada ciclo...
+
+109
+00:11:15,900 --> 00:11:19,100
+Todos están muriendo, ¿no?.
+Hay que enseñárselo.
+
+110
+00:11:19,600 --> 00:11:21,000
+¿Enseñarme qué?
+
+111
+00:11:21,780 --> 00:11:23,130
+De acuerdo, a ver,
+
+112
+00:11:23,360 --> 00:11:26,010
+anoche cargábamos
+el último Tesotek.
+
+113
+00:11:26,030 --> 00:11:28,820
+Como a 300 kms. del suelo,
+cuando de repente...
+
+114
+00:11:30,320 --> 00:11:33,400
+el carguero recibió una señal,
+así que Navarro la rastreó
+
+115
+00:11:33,400 --> 00:11:37,180
+y resulta que había una nave
+de Weyland-Yutani flotando sobre nosotros.
+
+116
+00:11:37,400 --> 00:11:40,050
+- Flotando.
+- Desmantelada, abandonada.
+
+117
+00:11:40,050 --> 00:11:42,420
+Una vieja reliquia,
+dañada o es obsoleta.
+
+118
+00:11:42,420 --> 00:11:44,540
+- Como esa lata de allá.
+- Bjorn...
+
+119
+00:11:45,860 --> 00:11:48,000
+De acuerdo, solo... dile.
+
+120
+00:11:48,200 --> 00:11:51,440
+¿Qué hacemos todos aquí,
+esperando permisos
+
+121
+00:11:51,440 --> 00:11:53,660
+que la compañía
+jamás nos va a dar?
+
+122
+00:11:53,660 --> 00:11:56,140
+El carguero tiene la capacidad
+de llevarnos a Yvaga.
+
+123
+00:11:56,140 --> 00:11:58,940
+Porque lleva nueve años
+llegar a Yvaga,
+
+124
+00:11:58,940 --> 00:12:01,320
+y no puedes hacer ese viaje
+sin entrar en criosueño.
+
+125
+00:12:01,460 --> 00:12:04,040
+Las naves abandonadas suelen
+tener mucho equipo funcional.
+
+126
+00:12:04,040 --> 00:12:07,560
+Y el hiperenlace revela que la nave
+aún tiene varias criocápsulas.
+
+127
+00:12:11,780 --> 00:12:14,900
+¿Quieren infiltrarse
+en una nave de Weyland-Yutani
+
+128
+00:12:14,900 --> 00:12:17,300
+y robar valioso equipo
+de categoría superior?
+
+129
+00:12:17,320 --> 00:12:19,080
+Sí, antes de que
+alguien más lo haga.
+
+130
+00:12:20,340 --> 00:12:21,900
+En serio están locos.
+
+131
+00:12:21,900 --> 00:12:23,960
+Sabías que estamos locos.
+
+132
+00:12:24,220 --> 00:12:25,960
+¿Vas a ayudarnos?
+
+133
+00:12:28,040 --> 00:12:30,060
+Perdón,
+¿para qué me necesitan?
+
+134
+00:12:31,740 --> 00:12:32,560
+Andy.
+
+135
+00:12:33,320 --> 00:12:35,360
+- Necesitamos a Andy.
+- ¿Andy?
+
+136
+00:12:36,040 --> 00:12:39,020
+Es un sintético de Weyland-Yutani,
+puede hablar con Madre.
+
+137
+00:12:39,040 --> 00:12:42,340
+Si accesa a la terminal entraremos
+y saldremos sin problemas.
+
+138
+00:12:42,340 --> 00:12:43,640
+Es la única forma de entrar.
+
+139
+00:12:43,640 --> 00:12:45,930
+Bien, pero,
+¿y sin alguien nos descubre
+
+140
+00:12:45,930 --> 00:12:48,680
+y jamás conseguimos
+nuestros permisos de viaje?
+
+141
+00:12:48,680 --> 00:12:50,200
+De acuerdo, Rain no viene.
+
+142
+00:12:51,080 --> 00:12:53,060
+Por lo menos préstanos a Andy.
+
+143
+00:12:53,220 --> 00:12:56,260
+No voy a enviar a mi hermano
+ahí arriba solo.
+
+144
+00:12:56,460 --> 00:12:59,240
+- Ni siquiera es tu hermano.
+- Bjorn, cierra el puto hocico.
+
+145
+00:12:59,240 --> 00:13:02,900
+Es la verdad. Solo es un equipo dañado
+de Wey-Yu que tu papa encontró en la basura.
+
+146
+00:13:02,900 --> 00:13:04,740
+Tienes que reconocerlo, Rain.
+
+147
+00:13:05,840 --> 00:13:07,180
+Vamos, Rain.
+
+148
+00:13:08,260 --> 00:13:09,560
+Rain, ven.
+
+149
+00:13:10,640 --> 00:13:12,960
+Perdóname, yo sé que
+a veces mi primo es un idiota,
+
+150
+00:13:12,960 --> 00:13:14,960
+pero en una cosa tiene razón.
+
+151
+00:13:15,500 --> 00:13:18,880
+Tienes que despertar,
+esta compañía no va a darnos nada,
+
+152
+00:13:18,880 --> 00:13:21,600
+lo sabes tan bien como yo.
+Hay que hacerlo, piénsalo.
+
+153
+00:13:25,050 --> 00:13:26,360
+Rain, yo solo...
+
+154
+00:13:26,920 --> 00:13:29,020
+no quiero terminar
+como nuestros padres.
+
+155
+00:13:29,440 --> 00:13:30,640
+¿Tú sí?
+
+156
+00:13:36,040 --> 00:13:39,360
+¿En serio este plan
+es tan fácil como dices, Tyler?
+
+157
+00:13:40,050 --> 00:13:42,500
+Ni siquiera tiene
+que salir del Corbelan.
+
+158
+00:13:42,740 --> 00:13:44,720
+Eso sí te lo prometo,
+¿de acuerdo?
+
+159
+00:13:48,380 --> 00:13:50,360
+¿Y, qué te parece la idea?
+
+160
+00:14:14,050 --> 00:14:15,880
+Bjorn, ¡vámonos ya!
+
+161
+00:14:20,040 --> 00:14:22,960
+De acuerdo. Inicio el proceso
+Baterías instaladas.
+
+162
+00:14:25,050 --> 00:14:26,050
+Súper.
+
+163
+00:14:28,050 --> 00:14:29,730
+¿Me dan hidro, por favor?
+
+164
+00:14:30,440 --> 00:14:32,100
+Consola de comunicación.
+
+165
+00:14:33,520 --> 00:14:36,040
+- Reductores neumáticos.
+- Activados.
+
+166
+00:14:37,040 --> 00:14:38,980
+- ¿Primera vez en el espacio?
+- Sí.
+
+167
+00:14:40,080 --> 00:14:41,480
+¿Tú también?
+
+168
+00:14:42,780 --> 00:14:44,080
+Combustible.
+
+169
+00:14:44,720 --> 00:14:46,300
+Aquí hay dos vírgenes espaciales.
+
+170
+00:14:46,400 --> 00:14:48,320
+Ahora todos asómense
+por la ventana,
+
+171
+00:14:48,560 --> 00:14:51,040
+porque todo indica
+que jamás vamos a volver.
+
+172
+00:15:04,040 --> 00:15:05,760
+- ¿Estás bien?
+- Estoy bien.
+
+173
+00:15:07,200 --> 00:15:09,050
+Sí, no te preocupes.
+
+174
+00:15:27,060 --> 00:15:30,100
+- ¿Sigues pensando que es una buena idea?
+- Sí, papá.
+
+175
+00:15:35,540 --> 00:15:37,400
+Allí viene el tirón.
+
+176
+00:15:56,040 --> 00:15:58,060
+Observa y aprende, imbécil.
+
+177
+00:16:53,860 --> 00:16:55,240
+¿Ese es...?
+
+178
+00:16:56,420 --> 00:16:57,600
+Sí,
+
+179
+00:16:58,100 --> 00:16:59,540
+es nuestro sol.
+
+180
+00:17:11,660 --> 00:17:14,660
+Dicen que Yvaga tiene
+los más increíbles atardeceres.
+
+181
+00:17:14,720 --> 00:17:15,980
+Los he visto.
+
+182
+00:17:18,880 --> 00:17:20,410
+En mis sueños, obvio.
+
+183
+00:17:20,820 --> 00:17:23,060
+Me muero por verlos contigo.
+
+184
+00:17:30,660 --> 00:17:32,960
+Dicen que el criosueño
+hace que los años parezcan
+
+185
+00:17:32,960 --> 00:17:34,500
+como si despertaras
+de una fiesta.
+
+186
+00:17:34,500 --> 00:17:36,700
+Cuando despertemos
+en Yvaga mañana,
+
+187
+00:17:37,340 --> 00:17:39,160
+despertaremos con resaca.
+
+188
+00:17:48,260 --> 00:17:49,410
+Ahí está.
+
+189
+00:17:51,700 --> 00:17:53,400
+Esa no es una nave.
+
+190
+00:17:53,480 --> 00:17:54,680
+No.
+
+191
+00:17:55,700 --> 00:17:57,460
+Es enorme, ¿qué es eso?
+
+192
+00:17:57,460 --> 00:17:59,660
+Un viejo puesto
+de avanzada, no lo sé.
+
+193
+00:17:59,660 --> 00:18:01,410
+Tal vez atraído
+por nuestra órbita.
+
+194
+00:18:01,410 --> 00:18:03,280
+Navarro, acércate por favor.
+
+195
+00:18:03,280 --> 00:18:05,760
+De acuerdo,
+voy a cortar a su velocidad.
+
+196
+00:18:21,420 --> 00:18:24,360
+Peligro. Alerta de proximidad.
+
+197
+00:18:25,680 --> 00:18:26,620
+¿Qué pasa?
+
+198
+00:18:26,720 --> 00:18:29,840
+Es que el cinturón está
+más cerca de lo que pensé.
+
+199
+00:18:31,100 --> 00:18:32,320
+¿Cuánto?
+
+200
+00:18:33,660 --> 00:18:35,700
+Unas 36 horas más o menos.
+
+201
+00:18:35,780 --> 00:18:36,720
+¿Para qué?
+
+202
+00:18:36,800 --> 00:18:39,390
+Para que la estación
+choque contra los anillos.
+
+203
+00:18:39,660 --> 00:18:40,680
+¿Cómo? ¿Qué?
+
+204
+00:18:41,620 --> 00:18:42,920
+¿Qué fue lo que dijiste?
+
+205
+00:18:42,920 --> 00:18:45,360
+- Pésima noticia, ¿no?
+- 36 horas.
+
+206
+00:18:45,440 --> 00:18:47,480
+Saldremos de ahí en 30 minutos.
+
+207
+00:18:49,420 --> 00:18:51,390
+- Andy.
+- Sí, máximo.
+
+208
+00:18:52,000 --> 00:18:54,410
+¿Seguro de que quieres
+hacer esto?
+
+209
+00:18:55,420 --> 00:18:57,740
+Solo tengo una directiva.
+
+210
+00:18:58,300 --> 00:19:00,360
+Hacer lo que sea
+mejor para Rain.
+
+211
+00:19:01,280 --> 00:19:03,520
+Tu papá lo escribió.
+
+212
+00:19:03,600 --> 00:19:04,420
+Sí.
+
+213
+00:19:05,660 --> 00:19:07,780
+Eso y muchos chistes malos.
+
+214
+00:19:07,780 --> 00:19:09,180
+Me complace...
+
+215
+00:19:09,680 --> 00:19:11,140
+ayudar un poco.
+
+216
+00:19:15,960 --> 00:19:17,880
+Por favor, ten cuidado, ¿sí?
+
+217
+00:19:33,740 --> 00:19:35,430
+Rápido, llegamos en dos minutos.
+
+218
+00:19:38,260 --> 00:19:40,400
+- ¿Listo?
+- ¿Por qué tengo que ponerme esto?
+
+219
+00:19:40,420 --> 00:19:42,160
+Si no se me congelan las pelotas.
+
+220
+00:19:42,160 --> 00:19:44,780
+Estás obsesionado con mis pelotas,
+eso no es sano.
+
+221
+00:19:44,860 --> 00:19:48,360
+- Sigue hablando y me las corto.
+- No, ¿para tenerlas de recuerdo?
+
+222
+00:19:48,460 --> 00:19:50,900
+- Pues cuando quieras te las muestro.
+- Ya cállate, Bjorn.
+
+223
+00:19:50,900 --> 00:19:52,300
+Ponte estos guantes.
+
+224
+00:19:52,920 --> 00:19:57,420
+- Hey, no, no toques nada, ven aquí.
+- Ya déjalo en paz, carajo.
+
+225
+00:19:58,720 --> 00:20:00,120
+Andy, no le hagas caso.
+
+226
+00:20:00,140 --> 00:20:02,260
+Pero no me eches
+la culpa si rompe algo.
+
+227
+00:20:10,200 --> 00:20:13,820
+- Hay un acceso adelante, voy a acoplar.
+- Enterado, solo hazlo, despacio.
+
+228
+00:20:40,600 --> 00:20:42,460
+¡Qué puto frío hace ahí!
+
+229
+00:20:43,430 --> 00:20:45,720
+- ¿Qué es eso?
+- Lector de temperatura.
+
+230
+00:20:46,640 --> 00:20:48,240
+Nos llevará a las cápsulas.
+
+231
+00:20:50,520 --> 00:20:52,780
+Podré ir, la presión
+es aceptable.
+
+232
+00:20:52,780 --> 00:20:54,740
+No hay suficiente oxígeno.
+
+233
+00:20:54,940 --> 00:20:57,140
+Andy, tu turno.
+
+234
+00:20:57,480 --> 00:20:59,140
+Llegó tu hora de brillar.
+
+235
+00:21:04,430 --> 00:21:09,200
+....Hermoso trabajo, aquí.
+
+236
+00:21:11,040 --> 00:21:12,940
+Felicidades,
+ya no eres virgen.
+
+237
+00:21:25,200 --> 00:21:26,860
+Vamos, sigamos.
+
+238
+00:21:59,420 --> 00:22:02,390
+¡Mierda, parece que estamos
+en gravedad cero!
+
+239
+00:22:02,420 --> 00:22:04,430
+Lo siento en el estómago.
+
+240
+00:22:09,900 --> 00:22:12,260
+- ¿Qué es eso?
+- Generadores de gravedad.
+
+241
+00:22:12,420 --> 00:22:15,060
+Se purgan ocasionalmente
+aunque no estén en línea.
+
+242
+00:22:15,200 --> 00:22:17,500
+Impide que todo el lugar explote.
+
+243
+00:22:21,480 --> 00:22:23,780
+Carajo, ahí está
+mi estómago otra vez.
+
+244
+00:22:24,080 --> 00:22:25,620
+De acuerdo, derecho.
+
+245
+00:23:02,410 --> 00:23:05,520
+A ver, según esto,
+las cápsulas deben estar aquí.
+
+246
+00:23:34,060 --> 00:23:35,300
+¡Carajo!
+
+247
+00:23:35,500 --> 00:23:37,640
+- Andy, ¿todo bien?
+- Sí.
+
+248
+00:23:44,000 --> 00:23:46,680
+Buenas noticias,
+ya vi las cápsulas.
+
+249
+00:23:55,760 --> 00:23:57,140
+Bjorn, ¿todo bien?
+
+250
+00:23:57,660 --> 00:23:58,740
+¡Mierda!
+
+251
+00:23:59,220 --> 00:24:01,620
+¡Creo que me fracturé el culo!
+
+252
+00:24:06,200 --> 00:24:09,100
+Esta purga
+gravitacional está fuerte, ¿eh?
+
+253
+00:24:14,490 --> 00:24:15,990
+INICIAR SISTEMA
+
+254
+00:24:16,410 --> 00:24:18,410
+MADRE 9000
+
+255
+00:24:24,410 --> 00:24:26,760
+- Qué bueno que esta reliquia aún tiene energía.
+REACTIVANDO SUMINISTRO DE ENERGÍA
+
+256
+00:24:28,220 --> 00:24:29,600
+RESTAURACIÓN DE OXÍGENO
+
+257
+00:24:42,720 --> 00:24:44,800
+Cuidado que ahí viene la gravedad.
+
+258
+00:24:46,540 --> 00:24:48,000
+¡Ay, carajo!
+
+259
+00:24:55,220 --> 00:24:56,520
+Aquí vamos,.
+
+260
+00:24:56,720 --> 00:24:58,280
+Bien, ¿qué hay aquí?
+
+261
+00:24:59,040 --> 00:25:00,160
+Bien.
+
+262
+00:25:01,580 --> 00:25:04,860
+AÑOS 3.20
+
+263
+00:25:05,000 --> 00:25:07,020
+- Mierda.
+- ¿Cuál es el problema?
+
+264
+00:25:07,620 --> 00:25:09,100
+No alcanza la energía.
+
+265
+00:25:09,300 --> 00:25:12,220
+- ¿A qué te refieres?
+- Solo durarán 3 años en estasis.
+
+266
+00:25:12,420 --> 00:25:16,390
+- Pero Yvaga está a 9 años, ¿no?.
+- Sí, ya sé, estoy conciente de eso.
+
+267
+00:25:16,410 --> 00:25:18,720
+Qué lindas noticias, ¡lo sabía!
+
+268
+00:25:18,840 --> 00:25:20,500
+- ¡Lo sabía, carajo!
+- ¿Te calmas?
+
+269
+00:25:20,520 --> 00:25:23,400
+- Tal vez deberían volver.
+- No, no nos vamos a rendir ahora.
+
+270
+00:25:25,100 --> 00:25:27,620
+Yvaga es el sistema más cercano.
+¿Qué vamos a hacer?
+
+271
+00:25:29,060 --> 00:25:30,940
+- ¿Qué vamos a hacer?
+- ¡Cállate!
+
+272
+00:25:31,300 --> 00:25:32,640
+Aquí marca algo.
+
+273
+00:25:32,640 --> 00:25:35,660
+Creo que cerca hay un almacén criogénico
+que tiene más combustible.
+
+274
+00:25:36,180 --> 00:25:39,020
+Navarro,
+voy a eyectar una unidad.
+
+275
+00:25:39,540 --> 00:25:42,900
+Rápido Andy, recíbela mientras
+buscamos el criocombustible.
+
+276
+00:26:02,700 --> 00:26:03,800
+Alto.
+
+277
+00:26:05,040 --> 00:26:06,980
+360 metros adelante.
+
+278
+00:26:08,420 --> 00:26:09,940
+¿Para qué esa mierda militar?
+
+279
+00:26:09,940 --> 00:26:10,680
+¿Qué?
+
+280
+00:26:10,680 --> 00:26:12,880
+- ¿Que para qué te pones eso?
+- Es efectivo.
+
+281
+00:26:12,920 --> 00:26:14,000
+¿En serio?
+
+282
+00:26:14,420 --> 00:26:17,000
+- Y genial.
+- No, nada genial, pareces un payaso.
+
+283
+00:26:17,600 --> 00:26:19,260
+- Perdona.
+Tranquilo.
+
+284
+00:26:19,260 --> 00:26:21,380
+- No se detengan.
+- Si lo puedes asear
+
+285
+00:26:21,400 --> 00:26:22,600
+Bjorn, déjalo en paz.
+
+286
+00:26:22,780 --> 00:26:24,560
+Solo dile que no se meta conmigo.
+
+287
+00:26:24,640 --> 00:26:27,140
+¿Por qué siempre
+Bjorn lo trata tan mal?
+
+288
+00:26:27,140 --> 00:26:29,420
+Por lo que le pasó a su mamá.
+
+289
+00:26:29,940 --> 00:26:31,020
+¿De qué hablas?
+
+290
+00:26:31,020 --> 00:26:33,480
+El ciclo pasado hubo
+una fuga de gas en las minas
+
+291
+00:26:33,480 --> 00:26:35,590
+y un sintético tomó
+la decisión de sellarla
+
+292
+00:26:35,590 --> 00:26:37,390
+con la mamá de Bjorn
+atrapada adentro.
+
+293
+00:26:37,410 --> 00:26:38,540
+¿Qué?
+
+294
+00:26:38,540 --> 00:26:40,580
+Los sintéticos
+no lastiman humanos.
+
+295
+00:26:40,860 --> 00:26:43,740
+Sacrificó a tres mineros
+para salvar a una docena.
+
+296
+00:26:45,500 --> 00:26:46,980
+Eso sí lo hacen.
+
+297
+00:26:52,200 --> 00:26:53,520
+Qué horrible.
+
+298
+00:27:21,249 --> 00:27:22,958
+EYECCIÓN DE UNIDAD ACTIVADA
+ATENCIÓN: EYECCIÓN
+
+299
+00:27:38,320 --> 00:27:40,180
+Te tengo, ven acá.
+
+300
+00:27:42,180 --> 00:27:44,300
+Bien, ven, ven, ven...
+
+301
+00:27:44,300 --> 00:27:45,600
+BAHÍA DE CARGA
+
+302
+00:27:45,680 --> 00:27:47,920
+Eso, desciende, desciende.
+
+303
+00:27:52,320 --> 00:27:53,600
+Buen trabajo.
+
+304
+00:27:58,560 --> 00:27:59,600
+¿Kay?
+
+305
+00:28:00,260 --> 00:28:01,320
+¿Kay?
+
+306
+00:28:03,780 --> 00:28:05,760
+Estoy aquí, estoy aquí,
+ya, tranquila.
+
+307
+00:28:05,760 --> 00:28:07,440
+Voy a revisar las cápsulas.
+
+308
+00:28:25,580 --> 00:28:27,680
+No, no, tranquila.
+
+309
+00:28:28,240 --> 00:28:29,800
+No estoy enferma.
+
+310
+00:28:30,100 --> 00:28:31,720
+¿Entonces que tienes?
+
+311
+00:28:32,760 --> 00:28:34,580
+Todo está bien.
+
+312
+00:28:37,660 --> 00:28:39,180
+Ay Kay...
+
+313
+00:28:41,940 --> 00:28:43,480
+¿Quién es el padre?
+
+314
+00:28:43,620 --> 00:28:45,680
+Un patán idiota.
+
+315
+00:28:47,660 --> 00:28:50,720
+Solo no le digas a mi hermano,
+¿de acuerdo?
+
+316
+00:28:52,080 --> 00:28:55,040
+- Él tiene suficientes problemas.
+No voy a decir nada.
+
+317
+00:28:55,880 --> 00:28:58,920
+Me ilusiona saber que este
+bebé podrá ver el sol.
+
+318
+00:29:12,666 --> 00:29:15,791
+WEYLAND-YUTANI
+CONSTRUYENDO MUNDOS MEJORES
+
+319
+00:29:21,420 --> 00:29:23,020
+Creo que estamos cerca.
+
+320
+00:29:27,660 --> 00:29:30,030
+Navarro, la escotilla 5-B
+será nuestra salida
+
+321
+00:29:30,030 --> 00:29:31,840
+cuando tengamos
+el criocombustible.
+
+322
+00:29:31,960 --> 00:29:32,980
+Voy para allá.
+
+323
+00:29:32,980 --> 00:29:35,900
+Bienvenidos a la Estación
+Espacial Renacimiento.
+
+324
+00:29:35,940 --> 00:29:39,400
+El Centro de Investigación
+y Desarrollo de Weyland-Yutani.
+
+325
+00:29:39,820 --> 00:29:42,900
+- La estación se divide en dos mitades.
+HERMANOS GEMELOS,
+
+326
+00:29:43,120 --> 00:29:45,360
+- Rómulus y Remus.
+HIJOS DEL DIOS DE LA GUERRA
+
+327
+00:29:45,800 --> 00:29:48,880
+Ambas dedicadas a nuestro
+objetivo de impulsar
+
+328
+00:29:48,880 --> 00:29:52,040
+el papel de la humanidad
+en el espacio exterior.
+
+329
+00:29:53,940 --> 00:29:56,160
+Este lugar da miedo.
+
+330
+00:29:57,260 --> 00:30:00,720
+¿Sabes cuál es el hombre
+que piensa más profundo?
+
+331
+00:30:01,720 --> 00:30:04,720
+El minero. ¿Entendiste?
+Él piensa profundo.
+
+332
+00:30:04,720 --> 00:30:06,420
+Tu botón de apagado,
+¿dónde está?
+
+333
+00:30:07,420 --> 00:30:10,500
+Tú dijiste que estabas
+nervioso y yo trataba de...
+
+334
+00:30:10,500 --> 00:30:13,460
+Me muero de ganas
+de entrar a una cápsula,
+
+335
+00:30:13,460 --> 00:30:15,460
+para jamás volverte a ver.
+
+336
+00:30:17,080 --> 00:30:18,920
+Me vas a ver en Yvaga.
+
+337
+00:30:19,340 --> 00:30:21,980
+- No, tú no vas a ir a Yvaga.
+- ¡Bjorn, cállate!
+
+338
+00:30:22,280 --> 00:30:23,300
+¿Ah no?
+
+339
+00:30:23,580 --> 00:30:26,220
+- Suficiente.
+- ¿Qué, no te lo dijo?
+
+340
+00:30:26,780 --> 00:30:29,800
+Es un sistema independiente
+de Weyland-Yu, así que...
+
+341
+00:30:31,060 --> 00:30:33,100
+No permiten personas falsas.
+
+342
+00:30:34,420 --> 00:30:37,220
+Prefiero "persona artificial",
+por favor.
+
+343
+00:30:39,420 --> 00:30:40,860
+Andy, escucha.
+
+344
+00:30:41,410 --> 00:30:43,940
+Rain podría terminar
+en prisión si vas con ella.
+
+345
+00:30:44,420 --> 00:30:45,820
+Y si te quedas en Jackson,
+
+346
+00:30:45,820 --> 00:30:48,430
+tarde o temprano, la compañía
+te volverá a desmantelar.
+
+347
+00:30:49,220 --> 00:30:50,560
+¿Lo entiendes?
+
+348
+00:30:51,300 --> 00:30:53,740
+Necesito que monitorees
+las cápsulas.
+
+349
+00:30:53,960 --> 00:30:55,860
+Pero cuando lleguemos allá...
+
+350
+00:30:56,500 --> 00:30:59,580
+Desmantelado.
+Adiós al robot.
+
+351
+00:31:00,960 --> 00:31:03,260
+- ¿Algo más?
+- Solo digo la verdad.
+
+352
+00:31:07,040 --> 00:31:08,940
+Que así sea.
+
+353
+00:31:09,300 --> 00:31:11,880
+Si es lo mejor para Rain es  lo...
+
+354
+00:31:11,880 --> 00:31:13,380
+mejor para mí.
+
+355
+00:31:16,540 --> 00:31:18,200
+Esa es la actitud, Andy.
+
+356
+00:31:19,520 --> 00:31:21,160
+Te vamos a extrañar.
+
+357
+00:31:26,820 --> 00:31:28,200
+¿Así que él no lo sabía?
+
+358
+00:31:29,410 --> 00:31:32,280
+No tuve el corazón
+para decírselo.
+
+359
+00:31:33,860 --> 00:31:35,200
+No es tu culpa.
+
+360
+00:31:37,980 --> 00:31:39,000
+Ya lo sé.
+
+361
+00:31:39,000 --> 00:31:41,860
+No vas a echar toda tu vida
+por la borda solo por Andy.
+
+362
+00:31:44,040 --> 00:31:46,540
+Le da igual.
+A él no le importa.
+
+363
+00:31:48,560 --> 00:31:50,100
+Bien, él no es...
+
+364
+00:31:51,040 --> 00:31:52,840
+ya sabes, real.
+
+365
+00:32:16,440 --> 00:32:18,320
+La señal proviene de aquí.
+
+366
+00:32:28,210 --> 00:32:30,280
+Dijiste que este lugar
+fue desmantelado.
+
+367
+00:32:30,540 --> 00:32:31,560
+Sí.
+
+368
+00:32:32,460 --> 00:32:34,580
+A mí no me parece
+desmantelado.
+
+369
+00:32:34,580 --> 00:32:37,800
+No, no parece,
+pero definitivamente no hay nadie.
+
+370
+00:32:38,200 --> 00:32:39,920
+Andy, Andy, mira esto.
+
+371
+00:32:41,000 --> 00:32:43,920
+Seguro podría herir
+a un sintético con esto.
+
+372
+00:32:44,040 --> 00:32:45,820
+Si solo aumento la energía.
+
+373
+00:32:49,210 --> 00:32:51,640
+- Sí, ¿saben qué?, la voy a llevar.
+- Ya basta.
+
+374
+00:32:51,640 --> 00:32:54,020
+En caso de que se te ocurra
+una puta brillante idea.
+
+375
+00:32:55,740 --> 00:32:57,060
+Estoy jugando.
+
+376
+00:32:57,560 --> 00:32:59,180
+Estoy jugando,
+¿qué carajos?
+
+377
+00:32:59,700 --> 00:33:01,220
+Con cuidado.
+
+378
+00:33:11,210 --> 00:33:12,280
+¡Carajo!
+
+379
+00:33:17,480 --> 00:33:19,220
+Solo es un sintético.
+
+380
+00:33:20,180 --> 00:33:21,380
+Muy bien,
+
+381
+00:33:22,180 --> 00:33:24,440
+por un momento pensé
+que era una persona real.
+
+382
+00:33:24,540 --> 00:33:25,860
+¿Qué fue lo que pasó?
+
+383
+00:33:25,940 --> 00:33:28,120
+No sé,
+tal vez un derrame químico.
+
+384
+00:33:28,900 --> 00:33:32,210
+Vamos para el combustible
+y salgamos de este puto lugar.
+
+385
+00:33:35,950 --> 00:33:37,700
+CRIOCÁMARA
+
+386
+00:33:37,700 --> 00:33:39,120
+Bien, ¿Andy?
+
+387
+00:33:53,540 --> 00:33:55,280
+Bjorn, luz por favor.
+
+388
+00:33:55,280 --> 00:33:58,140
+CRIOCOMBUSTIBLE
+PELIGRO
+
+389
+00:33:59,960 --> 00:34:01,940
+No creo que aquí haya cápsulas.
+
+390
+00:34:02,080 --> 00:34:05,240
+Es equipo de enfriamiento,
+pero usa el mismo combustible.
+
+391
+00:34:11,380 --> 00:34:12,480
+Sí.
+
+392
+00:34:14,400 --> 00:34:17,960
+45 kilos. Más que suficiente
+para llevarnos a Yvaga.
+
+393
+00:34:18,780 --> 00:34:21,200
+A ver, ayúdame
+con esto Bjorn.
+
+394
+00:34:30,620 --> 00:34:32,400
+Cuando diga tres, sácalo, ¿bien?
+
+395
+00:34:32,400 --> 00:34:33,220
+¿Listo?
+
+396
+00:34:33,700 --> 00:34:36,600
+Uno, dos, tres.
+
+397
+00:34:38,600 --> 00:34:39,980
+¡Mis dedos!
+
+398
+00:34:41,520 --> 00:34:42,840
+¡No siento los dedos!
+
+399
+00:34:50,480 --> 00:34:52,420
+¡Oye, me congeló las manos!
+
+400
+00:34:52,940 --> 00:34:54,220
+¿Qué está pasando?
+
+401
+00:34:54,220 --> 00:34:56,160
+No sé, parece
+un cierre de emergencia.
+
+402
+00:34:56,600 --> 00:34:57,940
+¡Andy, la puerta!
+
+403
+00:35:00,370 --> 00:35:01,980
+CONTACTE A UN OFICIAL CIENTÍFICO
+
+404
+00:35:01,980 --> 00:35:04,160
+- No tiene autorización.
+- ¿Qué significa?
+
+405
+00:35:04,160 --> 00:35:05,780
+¡Que no puede abrir la puerta!
+
+406
+00:35:06,210 --> 00:35:08,840
+¿Me estás diciendo que puede
+reiniciar la nave entera
+
+407
+00:35:08,840 --> 00:35:11,240
+pero no puede abrir
+una puta puerta o una cámara?
+
+408
+00:35:11,260 --> 00:35:13,660
+Es obvio que no es
+cualquier cámara.
+
+409
+00:35:16,800 --> 00:35:18,520
+¡Vamos, ábrete!
+
+410
+00:35:37,760 --> 00:35:39,680
+Tranquila, los sacaremos de ahí.
+
+411
+00:35:43,210 --> 00:35:44,930
+Si Andy no puede
+abrir la puerta,
+
+412
+00:35:44,930 --> 00:35:46,600
+dudo mucho
+que nosotros podamos.
+
+413
+00:35:47,620 --> 00:35:49,580
+Él es un sintético
+de Weyland-Yutani.
+
+414
+00:35:49,600 --> 00:35:51,280
+Nosotros nos infiltramos.
+
+415
+00:35:52,210 --> 00:35:53,680
+¿Se te ocurre alguna idea?
+
+416
+00:35:54,620 --> 00:35:55,680
+Aún no.
+
+417
+00:35:58,400 --> 00:35:59,920
+Creo que es aquí.
+
+418
+00:36:03,340 --> 00:36:04,340
+¿Bjorn?
+
+419
+00:36:06,320 --> 00:36:07,400
+¿Tyler?
+
+420
+00:36:11,760 --> 00:36:13,000
+Están adentro.
+
+421
+00:36:17,360 --> 00:36:18,760
+¿Qué estás haciendo?
+
+422
+00:36:18,880 --> 00:36:20,520
+Si el módulo aún funciona,
+
+423
+00:36:20,520 --> 00:36:22,580
+puedo transferir
+sus códigos a Andy.
+
+424
+00:36:22,800 --> 00:36:25,100
+Un acceso más alto
+debe abrir la puerta.
+
+425
+00:36:26,700 --> 00:36:29,240
+ESPECÍMENES COMPLETADOS: 36
+IMPRESIÓN EN PAUSA
+
+426
+00:37:00,080 --> 00:37:01,920
+¡Mierda!, se atoró.
+
+427
+00:37:04,460 --> 00:37:06,080
+Aquí hace mucho calor.
+
+428
+00:37:23,749 --> 00:37:26,208
+LINTERNA DE RAYOS X
+PRESIONE CONTRA EL CUERPO
+
+429
+00:37:34,320 --> 00:37:36,840
+- ¡Qué loco!
+- Sería mejor que no tocaras nada de aquí.
+
+430
+00:37:36,840 --> 00:37:37,940
+¡Sí, mamá!
+
+431
+00:37:41,940 --> 00:37:43,800
+¡Anímate! ¡Ayuda!
+
+432
+00:37:43,960 --> 00:37:45,740
+- ¿Qué hago?
+- ¡El módulo!
+
+433
+00:37:45,740 --> 00:37:46,940
+¡Quítaselo!
+
+434
+00:37:51,760 --> 00:37:53,060
+¿Estás bien?
+
+435
+00:37:54,320 --> 00:37:55,940
+¿Qué putas fue eso, Navarro?
+
+436
+00:37:56,340 --> 00:37:57,140
+Ten.
+
+437
+00:37:57,160 --> 00:37:58,320
+Déjame ver.
+
+438
+00:38:00,300 --> 00:38:01,780
+Sí. De acuerdo.
+
+439
+00:38:02,460 --> 00:38:04,000
+Bien, listo.
+
+440
+00:38:05,200 --> 00:38:06,220
+¡Rain!
+
+441
+00:38:07,560 --> 00:38:09,360
+Esto es de un sintético.
+
+442
+00:38:10,200 --> 00:38:12,220
+Pónganlo en el módulo de Andy.
+
+443
+00:38:16,620 --> 00:38:18,260
+Rain, perdóname.
+
+444
+00:38:18,520 --> 00:38:20,180
+Solo salgan de ahí.
+
+445
+00:38:21,480 --> 00:38:22,540
+Andy...
+
+446
+00:38:25,210 --> 00:38:26,580
+Muy bien, a ver.
+
+447
+00:38:35,640 --> 00:38:36,760
+¡Mierda!
+
+448
+00:38:36,760 --> 00:38:38,960
+¿Lo hice mal Rain?
+Se quedó pasmado.
+
+449
+00:38:39,020 --> 00:38:41,900
+Está reiniciándose,
+le llevará un par de minutos.
+
+450
+00:39:05,200 --> 00:39:07,220
+Buscaré algo para tus dedos.
+
+451
+00:39:14,860 --> 00:39:16,260
+¿Y eso qué mierda fue?
+
+452
+00:39:19,300 --> 00:39:20,920
+A ver, tú quédate ahí.
+
+453
+00:39:25,200 --> 00:39:26,220
+¿Tyler?
+
+454
+00:39:30,600 --> 00:39:32,300
+Oigan,
+¿qué están haciendo?
+
+455
+00:39:41,800 --> 00:39:42,900
+¿Bjorn?
+
+456
+00:39:43,120 --> 00:39:44,780
+¡Deja de estar jugando,
+ven acá Bjorn!
+
+457
+00:39:44,840 --> 00:39:46,240
+¡No estoy jugando,
+hay algo en el agua!
+
+458
+00:39:46,420 --> 00:39:48,900
+- ¿De qué hablas, qué es?
+- ¡No lo sé, no sé qué es!
+
+459
+00:39:48,900 --> 00:39:50,460
+Pero hay algo en el agua.
+
+460
+00:39:54,800 --> 00:39:55,920
+¡Bjorn!
+
+461
+00:40:00,440 --> 00:40:02,080
+¿Qué mierda fue eso?
+
+462
+00:40:07,060 --> 00:40:08,200
+¡Andy!
+
+463
+00:40:17,900 --> 00:40:19,720
+¡Bjorn, ayúdalo, haz algo!
+
+464
+00:40:25,480 --> 00:40:26,460
+¡Tyler!
+
+465
+00:40:26,460 --> 00:40:27,640
+Perdón, perdón.
+
+466
+00:40:29,460 --> 00:40:31,220
+¡Ven acá, rápido!
+
+467
+00:40:31,220 --> 00:40:32,560
+- ¿Qué haces?
+- ¡Ayúdame!
+
+468
+00:40:32,560 --> 00:40:33,740
+¡No, no!
+
+469
+00:40:33,920 --> 00:40:35,800
+¡Navarro, ciérralo!
+
+470
+00:40:35,800 --> 00:40:37,220
+Van a salir, van a salir.
+
+471
+00:41:09,210 --> 00:41:10,680
+¡Andy, vamos!
+
+472
+00:41:12,880 --> 00:41:15,040
+¡Corran! ¡Bjorn!
+¡Andy, la puerta!
+
+473
+00:41:16,200 --> 00:41:19,680
+- ¡Bjorn!
+- ¡Vamos, vamos, vamos, vamos!
+
+474
+00:41:21,080 --> 00:41:22,640
+¡Salgan de ahí!
+¡Rápido, rápido, ya!
+
+475
+00:41:22,640 --> 00:41:23,760
+¡Rápido, rápido!
+
+476
+00:41:24,820 --> 00:41:26,460
+¡Salgan de ahí!
+¡Salgan de ahí!
+
+477
+00:41:31,780 --> 00:41:33,120
+¡Bjorn, ya!
+
+478
+00:41:33,300 --> 00:41:34,320
+¡Bjorn!
+
+479
+00:41:36,940 --> 00:41:37,800
+¡Bjorn!
+
+480
+00:41:37,800 --> 00:41:39,440
+¡Cierra la puerta, ciérrala!
+
+481
+00:41:39,440 --> 00:41:40,840
+¡Cierra la puerta!
+
+482
+00:41:48,020 --> 00:41:50,600
+- ¡Sujétala!
+- Eso hago.
+
+483
+00:41:50,600 --> 00:41:52,440
+....
+
+484
+00:41:54,340 --> 00:41:55,740
+Está ahorcándola.
+
+485
+00:41:55,920 --> 00:41:57,820
+¡Está ahorcándola, paren!
+
+486
+00:41:57,820 --> 00:41:59,040
+¡Está ahorcándola!
+
+487
+00:41:59,340 --> 00:42:01,760
+¡Para, Bjorn, Bjorn, para!
+
+488
+00:42:01,760 --> 00:42:03,020
+¡Por favor, para!
+
+489
+00:42:03,340 --> 00:42:05,020
+¿Qué haces?
+¡Está matándola!
+
+490
+00:42:05,210 --> 00:42:07,460
+No creo que la criatura
+esté haciendo eso.
+
+491
+00:42:07,780 --> 00:42:08,820
+No.
+
+492
+00:42:09,260 --> 00:42:10,480
+¿Andy?
+
+493
+00:42:11,840 --> 00:42:14,220
+Basado en la dilatación
+de las vejigas
+
+494
+00:42:14,220 --> 00:42:16,540
+y su sincronización
+con su patrón de respiración,
+
+495
+00:42:16,540 --> 00:42:19,420
+parece que está dándole
+oxígeno para mantenerla viva,
+
+496
+00:42:19,580 --> 00:42:21,420
+su objetivo, lo desconozco.
+
+497
+00:42:23,160 --> 00:42:24,900
+¿Quién carajos eres tú?
+
+498
+00:42:26,900 --> 00:42:29,720
+Un sintético ND-255 de Weyland,
+
+499
+00:42:29,720 --> 00:42:32,540
+originalmente diseñado
+para minería y seguridad.
+
+500
+00:42:33,080 --> 00:42:35,760
+- Ustedes me dicen "Andy".
+- Es el módulo.
+
+501
+00:42:37,460 --> 00:42:38,320
+Sí.
+
+502
+00:42:39,900 --> 00:42:42,500
+El nuevo módulo
+no solo me subió de nivel,
+
+503
+00:42:42,500 --> 00:42:44,980
+actualizó mi Inteligencia
+Artificial y está...
+
+504
+00:42:45,020 --> 00:42:47,280
+mejorando todos
+mis sistemas motrices.
+
+505
+00:42:48,210 --> 00:42:50,180
+Ya era tiempo
+de una actualización.
+
+506
+00:42:50,210 --> 00:42:52,240
+- ¡Al carajo, voy a freírlo!
+- Oye no.
+- ¡No!
+
+507
+00:42:52,240 --> 00:42:53,300
+¿Por qué no?
+
+508
+00:42:53,300 --> 00:42:55,120
+La corriente hará
+que contraiga con fuerza
+
+509
+00:42:55,120 --> 00:42:56,840
+los flexores de la cola
+y le romperá el cuello.
+
+510
+00:42:56,840 --> 00:42:58,060
+¿Tienes una mejor idea?
+
+511
+00:42:58,060 --> 00:43:00,400
+- ¿Qué carajo debo hacer entonces?
+- ¡Hey, hey, basta ya!
+
+512
+00:43:01,210 --> 00:43:03,560
+¿Andy, sabes cómo liberarla?
+
+513
+00:43:04,020 --> 00:43:06,860
+Temo que mi base de datos
+en realidad sigue igual.
+
+514
+00:43:06,860 --> 00:43:09,940
+Desconozco esta criatura
+y cómo retirarla de forma segura.
+
+515
+00:43:12,680 --> 00:43:14,800
+Pero tal vez hay alguien
+que sí sepa.
+
+516
+00:43:42,830 --> 00:43:44,950
+OFICIAL CIENTÍFICO EN LÍNEA: ROOK
+
+517
+00:43:45,260 --> 00:43:47,640
+...asegurar el compuesto Z01,
+
+518
+00:43:47,640 --> 00:43:49,940
+prioridad uno,
+todo lo demás no importa
+
+519
+00:43:50,020 --> 00:43:51,660
+debo cumplir la misión.
+
+520
+00:43:51,660 --> 00:43:54,620
+Lo siento,
+pero tu misión fracasó.
+
+521
+00:43:54,700 --> 00:43:57,000
+¿Qué? No, yo...
+
+522
+00:44:01,820 --> 00:44:04,220
+Dinos qué podemos
+hacer para ayudarla.
+
+523
+00:44:05,540 --> 00:44:07,780
+No pueden ayudarla,
+deben correr.
+
+524
+00:44:08,620 --> 00:44:11,260
+Salgan de aquí, como quiera
+que sea que hayan entrado.
+
+525
+00:44:11,260 --> 00:44:12,540
+No, no, no, espera, no.
+
+526
+00:44:12,540 --> 00:44:14,540
+No, no vamos a dejarla aquí,
+¿entiendes?
+
+527
+00:44:14,540 --> 00:44:17,120
+Entonces tengan piedad
+y quítenle la vida ahora.
+
+528
+00:44:17,200 --> 00:44:20,280
+Si no, morirán ustedes.
+
+529
+00:44:21,960 --> 00:44:23,780
+¿Cómo?
+¿Qué carajos quiere decir?
+
+530
+00:44:23,900 --> 00:44:25,360
+¿Qué está haciéndole?
+
+531
+00:44:25,360 --> 00:44:28,380
+El parasitoide está implantando
+el "flagiarius praipotens".
+
+532
+00:44:28,380 --> 00:44:29,540
+¿Podrías explicarlo?
+
+533
+00:44:29,540 --> 00:44:32,240
+Una semilla que
+se amalgamará con su ADN
+
+534
+00:44:32,240 --> 00:44:33,780
+y lo expulsará
+en cuestión de horas.
+
+535
+00:44:33,800 --> 00:44:35,300
+¿Qué es lo que va a expulsar?
+
+536
+00:44:46,880 --> 00:44:50,280
+El Xenomorfo XX-121.
+
+537
+00:44:50,540 --> 00:44:52,867
+Una de nuestras
+naves entró en contacto
+
+538
+00:44:52,867 --> 00:44:55,020
+con este especimen
+hace dos décadas.
+
+539
+00:44:55,340 --> 00:44:57,840
+De los siete tripulantes
+a bordo de la nave Nostromo,
+
+540
+00:44:57,840 --> 00:44:59,200
+solo una sobrevivió.
+
+541
+00:44:59,200 --> 00:45:01,200
+La criatura fue expulsada de la nave.
+
+542
+00:45:01,600 --> 00:45:03,920
+Desde entonces,
+la buscábamos.
+
+543
+00:45:04,540 --> 00:45:07,530
+Hace 170 días,
+al fin la encontramos.
+
+544
+00:45:07,840 --> 00:45:10,340
+Y subimos a bordo el cuerpo
+del xenomorfo,
+
+545
+00:45:10,440 --> 00:45:12,020
+al parecer muerto,
+
+546
+00:45:12,200 --> 00:45:13,620
+Pero claro,
+
+547
+00:45:13,660 --> 00:45:17,100
+la falta de oxígeno y alimento
+no es de verdadera relevancia
+
+548
+00:45:17,100 --> 00:45:19,340
+para este organismo perfecto.
+
+549
+00:45:19,400 --> 00:45:21,400
+Aunque en realidad
+nada es inmortal.
+
+550
+00:45:22,920 --> 00:45:24,200
+Claramente.
+
+551
+00:45:24,540 --> 00:45:27,820
+Y causó caos en esta estación,
+
+552
+00:45:27,820 --> 00:45:30,660
+hasta que los efectivos de seguridad
+que quedaron, lo mataron.
+
+553
+00:45:30,660 --> 00:45:33,530
+Solo para dejarnos
+un último recuerdo.
+
+554
+00:45:34,300 --> 00:45:37,380
+- ¿Ácido en vez de sangre?
+- Sulfúrico, tal vez fluorhídrico.
+
+555
+00:45:37,460 --> 00:45:40,320
+- Aislé la estación, pero ya era tarde.
+- ¡Ya cállate!
+
+556
+00:45:40,540 --> 00:45:43,530
+- ¡A nadie le importa tu puta nave!
+- Bien, bien, de acuerdo.
+
+557
+00:45:44,160 --> 00:45:48,380
+¿Y si usamos el criocombustible
+para congelar la base de la cola?
+
+558
+00:45:49,000 --> 00:45:52,180
+Tal vez si está congelada
+no la ahorque.
+
+559
+00:45:53,120 --> 00:45:54,560
+Podría funcionar.
+
+560
+00:46:23,060 --> 00:46:24,540
+¡Quítenselo, rápido!
+
+561
+00:46:44,140 --> 00:46:46,360
+¡Quítenmelo, quítenmelo.
+
+562
+00:46:46,940 --> 00:46:48,360
+¡Ya no está!
+
+563
+00:46:48,440 --> 00:46:50,080
+¡Ya pasó, ya pasó, estás bien!
+
+564
+00:46:50,240 --> 00:46:53,060
+- .... tranquila!
+- ¡Estás bien, estás bien!
+
+565
+00:46:53,240 --> 00:46:54,760
+Yo no estaría tan seguro.
+
+566
+00:47:00,220 --> 00:47:03,920
+- ¿Probabilidades?
+- 60-40, en contra de tu amiga.
+
+567
+00:47:04,000 --> 00:47:05,320
+¿Probabilidad de qué?
+
+568
+00:47:06,700 --> 00:47:08,860
+De que la criatura
+terminó su trabajo.
+
+569
+00:47:10,120 --> 00:47:12,200
+¿Qué dice?
+¿De qué habla?
+
+570
+00:47:13,540 --> 00:47:14,840
+Escúchame.
+
+571
+00:47:15,720 --> 00:47:19,200
+Los humanos pasan
+por muchas fases emocionales,
+
+572
+00:47:19,200 --> 00:47:22,740
+antes de aceptar el frío aunque
+racional y a veces difícil camino.
+
+573
+00:47:22,740 --> 00:47:26,140
+Debes encaminarlos,
+debes ayudarlos.
+
+574
+00:47:30,960 --> 00:47:32,020
+¿Andy?
+
+575
+00:47:33,000 --> 00:47:33,840
+¿Qué pasa?
+
+576
+00:47:33,840 --> 00:47:35,920
+Perdón, pero no podemos
+dejar que vuelva a la nave.
+
+577
+00:47:36,100 --> 00:47:37,780
+- ¿En serio, no me digas?
+- ¿Qué estás haciendo?
+
+578
+00:47:37,780 --> 00:47:40,800
+- Deben...
+- ¡Ahí está, ahí está tu puta brillante idea!
+
+579
+00:47:42,460 --> 00:47:43,840
+¡A dormir, maldito!
+
+580
+00:47:44,550 --> 00:47:45,880
+¡Andy, Andy!
+
+581
+00:47:45,880 --> 00:47:47,480
+¡Nos vamos de aquí!
+
+582
+00:47:47,700 --> 00:47:49,200
+¡Tyler, hay que irnos!
+
+583
+00:47:51,550 --> 00:47:53,040
+- ¡Tyler, muévete, vamonos!.
+
+584
+00:47:53,040 --> 00:47:55,300
+No, no nos vamos a ir sin ellos.
+
+585
+00:47:55,680 --> 00:47:57,020
+¡Aquí estoy!
+
+586
+00:47:59,440 --> 00:48:02,760
+Mejor ponme atención,
+Ve a encender la nave, ¿de acuerdo?.
+
+587
+00:48:03,000 --> 00:48:04,940
+- Perdóname.
+- No puede ser.
+
+588
+00:48:04,940 --> 00:48:07,480
+He sido una pesada carga para tí.
+
+589
+00:48:07,660 --> 00:48:10,460
+Hoy te ayudaré finalmente,
+
+590
+00:48:10,460 --> 00:48:13,180
+y dejarás de verme
+como a un niño.
+
+591
+00:48:16,860 --> 00:48:18,020
+¿Andy?
+
+592
+00:48:18,020 --> 00:48:20,020
+LABORATORIO GENÉTICO
+LABORATORIO CRIOGÉNICO
+
+593
+00:48:53,920 --> 00:48:56,400
+¡Desacopla, Navarro,
+desacopla la nave!
+
+594
+00:48:57,790 --> 00:48:58,790
+DESACOPLE
+
+595
+00:48:59,060 --> 00:49:01,320
+Desacoplamiento iniciado.
+
+596
+00:49:01,580 --> 00:49:04,120
+Favor de despejar la cámara
+de descompresión.
+
+597
+00:49:16,060 --> 00:49:18,640
+- ¿Qué demonios están haciendo?
+- ¡No pueden irse sin nosotros!
+
+598
+00:49:18,640 --> 00:49:20,840
+Creo que Andy quiere
+matar a Navarro.
+
+599
+00:49:22,040 --> 00:49:23,060
+¿Qué?
+
+600
+00:49:24,380 --> 00:49:26,160
+¿Eso... eso quiere?
+
+601
+00:49:29,420 --> 00:49:30,640
+No lo sé.
+
+602
+00:49:35,180 --> 00:49:36,380
+¡Andy!
+
+603
+00:49:36,900 --> 00:49:38,400
+¡Abre la puerta!
+
+604
+00:49:44,340 --> 00:49:45,660
+Perdonen,
+
+605
+00:49:45,780 --> 00:49:47,530
+no pude detenerlos.
+
+606
+00:49:48,320 --> 00:49:49,460
+¿Bjorn?
+
+607
+00:49:49,460 --> 00:49:50,840
+Bjorn, ¿qué haces?
+
+608
+00:49:50,840 --> 00:49:52,800
+No puedes dejarnos aquí,
+¡regresa ahora!
+
+609
+00:49:52,800 --> 00:49:55,500
+No puedo hacer eso hasta
+que ella apague a ese sicópata.
+
+610
+00:49:57,540 --> 00:49:58,660
+¿Qué pasó?
+
+611
+00:49:58,920 --> 00:50:00,160
+Andy...
+
+612
+00:50:01,580 --> 00:50:04,220
+Andy tiene, tiene un...
+
+613
+00:50:04,520 --> 00:50:07,160
+Necesito alejarme de la cámara
+de descompresión y...
+
+614
+00:50:09,340 --> 00:50:11,560
+Navarro, ¿te sientes bien?
+
+615
+00:50:12,100 --> 00:50:13,320
+¿Qué tienes?
+
+616
+00:50:13,320 --> 00:50:14,700
+¿Qué necesitas?
+
+617
+00:50:20,240 --> 00:50:21,360
+¿Navarro?
+
+618
+00:50:31,320 --> 00:50:33,220
+Dios mío, ¿qué es eso?
+
+619
+00:50:36,160 --> 00:50:37,980
+¡Navarro, ...!
+
+620
+00:50:37,980 --> 00:50:39,860
+¡Navarro! ¡Ay, no, no!
+
+621
+00:50:40,360 --> 00:50:42,600
+¡No sé qué hacer, Navarro!
+
+622
+00:50:43,540 --> 00:50:45,060
+¡No sé qué hacer!
+
+623
+00:50:48,540 --> 00:50:50,240
+¡Kay, dime algo, Kay!
+
+624
+00:50:50,240 --> 00:50:52,420
+¡Bjorn, Navarro pierde contacto!
+
+625
+00:51:07,220 --> 00:51:09,600
+Navarro, ¿qué está pasando?
+
+626
+00:51:11,960 --> 00:51:14,080
+No me dejes morir.
+
+627
+00:51:14,660 --> 00:51:16,740
+ADVERTENCIA
+COMBUSTIBLE
+
+628
+00:52:19,541 --> 00:52:21,999
+HANGAR ROMULUS 2
+
+629
+00:53:03,500 --> 00:53:04,460
+¿Bjorn?
+
+630
+00:53:04,740 --> 00:53:06,040
+¿Kay?
+
+631
+00:53:06,040 --> 00:53:07,540
+Tenemos que ir por ellos.
+
+632
+00:53:07,620 --> 00:53:10,640
+En 47 minutos
+
+633
+00:53:10,640 --> 00:53:13,400
+ocurrirá el impacto.
+
+634
+00:53:14,540 --> 00:53:17,840
+- ¿Cómo que el impacto?
+- ¿No dijiste que teníamos horas?
+
+635
+00:53:17,840 --> 00:53:21,060
+La explosión desvió el eje
+de la estación unos cuantos grados.
+
+636
+00:53:21,080 --> 00:53:23,520
+Provocará chocar antes
+con los asteroides.
+
+637
+00:53:23,780 --> 00:53:25,100
+¿Dónde fue?
+
+638
+00:53:25,540 --> 00:53:28,000
+En la bahía del Romulus,
+al otro lado de la estación.
+
+639
+00:53:28,000 --> 00:53:29,460
+- De acuerdo.
+- Vamos.
+
+640
+00:53:37,360 --> 00:53:43,060
+En 45 minutos ocurrirá el impacto.
+
+641
+00:53:46,290 --> 00:53:47,830
+INGRESE CÓDIGO DE ACCESO
+- Madre,
+
+642
+00:53:47,840 --> 00:53:50,400
+¿cuál es la integridad
+del compuesto Z-01?
+
+643
+00:53:53,040 --> 00:53:56,080
+INICIALIZANDO INTEGRIDAD
+DE ALMACENAMIENTO:
+
+644
+00:53:56,540 --> 00:53:58,020
+Aún hay esperanza.
+
+645
+00:54:06,540 --> 00:54:09,260
+Hay que buscar la forma
+de llegar al módulo.
+
+646
+00:54:18,300 --> 00:54:21,200
+- No, no, no, no...
+- Debieron salir del laboratorio.
+
+647
+00:54:24,660 --> 00:54:27,300
+- No veo otra forma.
+- Andy, ¿eres...
+
+648
+00:54:31,060 --> 00:54:34,020
+Escuché tu voz en mi cabeza,
+llamando.
+
+649
+00:54:34,540 --> 00:54:37,520
+MD, persona artificial 255.
+
+650
+00:54:37,760 --> 00:54:41,160
+Tu modelo alguna vez fue el pilar
+de nuestros esfuerzos de colonización.
+
+651
+00:54:41,160 --> 00:54:43,300
+Y es un honor
+estar en tu presencia.
+
+652
+00:54:43,380 --> 00:54:45,420
+Por favor,
+permíteme presentarme.
+
+653
+00:54:45,820 --> 00:54:48,140
+Soy el Oficial Científico Rook,
+
+654
+00:54:48,140 --> 00:54:50,480
+y humildemente
+solicito tus servicios.
+
+655
+00:54:51,540 --> 00:54:54,060
+Temo que solo tengo una directiva.
+
+656
+00:54:54,060 --> 00:54:55,840
+Hacer lo mejor...
+
+657
+00:54:56,600 --> 00:54:57,840
+para...
+
+658
+00:54:58,640 --> 00:55:01,200
+Tu módulo nuevo
+tiene tiene otra directiva.
+
+659
+00:55:01,280 --> 00:55:03,200
+Que invalida la anterior.
+
+660
+00:55:03,640 --> 00:55:04,940
+Entiendo.
+
+661
+00:55:05,860 --> 00:55:07,840
+¿Qué requiere de mi,
+
+662
+00:55:08,020 --> 00:55:09,140
+señor?
+
+663
+00:55:09,280 --> 00:55:11,060
+Terminar nuestra misión.
+
+664
+00:55:18,780 --> 00:55:20,520
+- ¡Andy!
+- ¿Andy?
+
+665
+00:55:21,290 --> 00:55:22,270
+Andy.
+
+666
+00:55:22,560 --> 00:55:23,800
+Discúlpenme.
+
+667
+00:55:24,120 --> 00:55:26,860
+Consultaba con mi amigo
+sobre nuestra situación.
+
+668
+00:55:27,100 --> 00:55:28,100
+Síganme.
+
+669
+00:55:28,860 --> 00:55:31,540
+¿Nuestra situación?
+¿Qué dem... Andy?
+
+670
+00:55:40,820 --> 00:55:42,980
+Los parasitoides no tienen ojos.
+
+671
+00:55:42,980 --> 00:55:45,240
+Los rastrean con el sonido,
+pero básicamente
+
+672
+00:55:45,240 --> 00:55:46,700
+por el calor que emiten.
+
+673
+00:55:46,820 --> 00:55:47,820
+¿Qué?
+
+674
+00:55:48,420 --> 00:55:49,820
+Su temperatura corporal.
+
+675
+00:55:49,920 --> 00:55:50,860
+Bien.
+
+676
+00:55:50,860 --> 00:55:54,020
+¿Si igualamos la temperatura
+en la cámara a la de nuestros cuerpos
+
+677
+00:55:54,020 --> 00:55:56,020
+para ellos seríamos invisibles?
+
+678
+00:55:56,290 --> 00:55:57,940
+¿Si no hacemos ruido?
+
+679
+00:55:58,440 --> 00:56:00,300
+Hay una forma de averiguarlo.
+
+680
+00:56:07,820 --> 00:56:08,880
+Oye.
+
+681
+00:56:11,600 --> 00:56:13,260
+Todo es mi culpa.
+
+682
+00:56:16,040 --> 00:56:17,300
+Sí, lo es.
+
+683
+00:56:19,290 --> 00:56:21,820
+Tuya, mía y de todos los demás.
+
+684
+00:56:24,480 --> 00:56:26,880
+Todos decidimos
+hacer esto juntos.
+
+685
+00:56:31,000 --> 00:56:32,420
+Los sacaremos.
+
+686
+00:56:35,290 --> 00:56:40,100
+En 40 minutos ocurrirá el impacto.
+
+687
+00:56:59,083 --> 00:57:01,749
+CRÍTICO
+
+688
+00:57:11,760 --> 00:57:14,620
+La temperatura del corredor
+es igual a la de sus cuerpos.
+
+689
+00:57:14,620 --> 00:57:16,460
+Las criaturas no van a detectarnos,
+
+690
+00:57:16,460 --> 00:57:19,280
+Pero el  estrés, el miedo
+y el pánico
+
+691
+00:57:19,280 --> 00:57:21,920
+aumentarán su temperatura de inmediato
+y quedarán expuestos.
+
+692
+00:57:21,940 --> 00:57:23,960
+El sudor y la piel de gallina
+
+693
+00:57:23,960 --> 00:57:26,180
+es su piel tratando
+de enfriar su cuerpo.
+
+694
+00:57:26,180 --> 00:57:27,600
+Cuidado con eso.
+
+695
+00:57:28,290 --> 00:57:31,290
+Ahora, conserven la calma
+y no hagan ruido.
+
+696
+01:00:26,290 --> 01:00:28,680
+¡Muere, muérete!
+
+697
+01:00:30,280 --> 01:00:31,880
+¡Muérete!
+
+698
+01:00:41,480 --> 01:00:42,860
+Bien, de acuerdo.
+
+699
+01:00:42,860 --> 01:00:45,120
+Bjorn, vámonos, vámonos.
+
+700
+01:00:58,960 --> 01:01:01,290
+¡No, no, no, no, no me dejes!
+
+701
+01:01:01,540 --> 01:01:03,520
+¡No, mi ojo!
+
+702
+01:01:58,020 --> 01:01:59,200
+¿Kay?
+
+703
+01:02:00,680 --> 01:02:02,380
+¡Fue horrible, Tyler!
+
+704
+01:02:02,680 --> 01:02:04,840
+Aquí estoy, Kay.
+Aquí estoy.
+
+705
+01:02:04,940 --> 01:02:07,140
+Por favor Tyler, ayúdame.
+
+706
+01:02:07,140 --> 01:02:09,840
+Todos están muertos
+y no puedo abrir esta puerta.
+
+707
+01:02:16,480 --> 01:02:18,300
+La palanca del botón rojo,
+
+708
+01:02:18,300 --> 01:02:20,160
+hay una llave a la derecha.
+
+709
+01:02:21,460 --> 01:02:22,680
+¡No!
+
+710
+01:02:22,900 --> 01:02:25,860
+No hay una llave, no la encuentro,
+no hay ninguna Tyler.
+
+711
+01:02:28,140 --> 01:02:29,720
+Ahí está, tiene que estar ahí.
+
+712
+01:02:29,720 --> 01:02:31,460
+Bien, lo haré, de acuerdo.
+
+713
+01:02:50,290 --> 01:02:52,460
+¡Rápido!
+¡La encontré, tengo la llave!
+
+714
+01:02:57,520 --> 01:02:58,740
+¡Oh Dios!
+
+715
+01:03:20,290 --> 01:03:21,300
+Corran.
+
+716
+01:03:22,290 --> 01:03:23,700
+¡Corran! ¡Corran!
+
+717
+01:03:48,980 --> 01:03:50,220
+¡Espera!
+
+718
+01:03:50,240 --> 01:03:52,000
+- ¡Rain!
+- ¡Rápido!
+
+719
+01:04:01,640 --> 01:04:03,800
+¡Casi nos dejas ahí atrapados!
+
+720
+01:04:03,800 --> 01:04:06,240
+Sí, pero no lo hice.
+
+721
+01:04:06,800 --> 01:04:09,900
+Calculé el momento exacto
+con más éxito que la última vez.
+
+722
+01:04:10,660 --> 01:04:11,900
+¿Están de acuerdo?
+
+723
+01:04:12,780 --> 01:04:14,340
+Ya estamos cerca.
+
+724
+01:04:14,620 --> 01:04:16,140
+Así que sigamos.
+
+725
+01:04:17,290 --> 01:04:22,290
+HANGAR ROMULUS
+- En 30 minutos ocurrirá el impacto.
+
+726
+01:06:49,000 --> 01:06:50,740
+Acceso denegado.
+
+727
+01:06:59,920 --> 01:07:01,740
+- Tranquila, aquí estamos, tranquila.
+- ¡Abre la puerta!
+
+728
+01:07:01,740 --> 01:07:03,100
+Andy, abre la puerta.
+
+729
+01:07:03,180 --> 01:07:04,600
+- ¡Abre la puerta!
+- Tranquila.
+
+730
+01:07:05,860 --> 01:07:07,600
+Te vamos a sacar de ahí.
+
+731
+01:07:07,700 --> 01:07:10,420
+Tyler, abre la puerta.
+¡Ábrela rápido!
+
+732
+01:07:10,480 --> 01:07:11,480
+¡Mierda!
+
+733
+01:07:12,040 --> 01:07:13,440
+¡Rápido, aquí viene!
+
+734
+01:07:13,440 --> 01:07:16,040
+- Tayler, abre la puerta.
+- Kay, mírame, mírame.
+
+735
+01:07:16,140 --> 01:07:17,000
+Te vamos a sacar,
+
+736
+01:07:17,000 --> 01:07:18,980
+- Andy, deja de jugar y abre la puerta.
+- ¿Qué es eso?
+
+737
+01:07:19,520 --> 01:07:21,460
+Por favor, no voltees.
+¡Andy!
+
+738
+01:07:21,540 --> 01:07:22,580
+¡Antes que vuelva!
+
+739
+01:07:22,580 --> 01:07:24,800
+Andy, abre esa puerta
+en este momento.
+
+740
+01:07:24,800 --> 01:07:26,900
+Eso es justo lo que la criatura
+quiere que hagamos.
+
+741
+01:07:27,520 --> 01:07:29,340
+¡Abran por favor!
+
+742
+01:07:30,660 --> 01:07:32,900
+- ¡Andy, abre la puerta!
+- ¡Escúchame, está embarazada!
+
+743
+01:07:32,900 --> 01:07:35,680
+¡No, no, abran la puerta, rápido!
+
+744
+01:07:35,680 --> 01:07:37,280
+Va a tener un bebé,
+¿de acuerdo?
+
+745
+01:07:37,420 --> 01:07:38,900
+¿Escuchaste lo que dije?
+
+746
+01:07:38,900 --> 01:07:40,920
+La puerta tarda
+dos segundos para abrirse,
+
+747
+01:07:40,920 --> 01:07:43,500
+¿Qué están haciendo?
+¿Díganme qué hacen?
+
+748
+01:07:43,500 --> 01:07:45,200
+¡Abran la puerta de una vez!
+
+749
+01:07:45,200 --> 01:07:47,020
+Hay tiempo para que
+la criatura entre aquí.
+
+750
+01:07:47,020 --> 01:07:47,620
+Andy.
+
+751
+01:07:47,620 --> 01:07:50,220
+¡Por favor, por favor,
+por favor, abran la puerta!
+
+752
+01:07:50,220 --> 01:07:51,480
+¿Por qué no la abren?
+
+753
+01:07:51,600 --> 01:07:52,440
+¡Escúchame!
+
+754
+01:07:52,440 --> 01:07:54,960
+¡Ayúdenme por favor,
+se lo suplico!
+
+755
+01:07:55,040 --> 01:07:58,060
+¡Escucha, te ordeno que abras
+la puta puerta, Andy!
+
+756
+01:07:58,100 --> 01:07:59,380
+¡Andy, ya!
+
+757
+01:07:59,380 --> 01:08:01,780
+¡Tienes que correr ahora!
+¡Tienes que correr!
+
+758
+01:08:02,060 --> 01:08:03,900
+¡Abre la puta puerta...
+
+759
+01:08:34,900 --> 01:08:36,560
+Andy, abre la puerta,
+por favor.
+
+760
+01:08:37,080 --> 01:08:38,100
+Andy,
+
+761
+01:08:38,260 --> 01:08:40,100
+tengo que ir a buscarla.
+
+762
+01:08:40,760 --> 01:08:42,360
+En verdad lo siento.
+
+763
+01:08:42,600 --> 01:08:44,380
+No podía hacer nada
+para salvarla.
+
+764
+01:08:44,380 --> 01:08:46,380
+¡Cubriste la puta puerta!
+
+765
+01:08:47,080 --> 01:08:48,860
+Todos estaríamos muertos.
+
+766
+01:08:50,920 --> 01:08:53,540
+Tenemos que movernos antes
+de que entre a esta cámara.
+
+767
+01:08:53,620 --> 01:08:54,620
+Andy...
+
+768
+01:08:57,000 --> 01:08:59,060
+¿Cuál es tu principal directiva?
+
+769
+01:09:00,540 --> 01:09:02,660
+Tengo una nueva directiva.
+
+770
+01:09:03,180 --> 01:09:04,760
+Hacer lo mejor...
+
+771
+01:09:05,040 --> 01:09:06,420
+para la compañía.
+
+772
+01:09:07,640 --> 01:09:10,280
+Tengo que eliminar ese módulo.
+
+773
+01:09:10,620 --> 01:09:13,140
+Temo que eso
+no le conviene a la compañía.
+
+774
+01:09:20,290 --> 01:09:21,520
+Hay que movernos.
+
+775
+01:09:21,980 --> 01:09:23,080
+Ahora.
+
+776
+01:09:33,140 --> 01:09:34,800
+¿Cómo pudiste hacer eso?
+
+777
+01:09:35,880 --> 01:09:37,200
+¿Dejar...
+
+778
+01:09:37,540 --> 01:09:39,280
+a alguien abandonado?
+
+779
+01:09:43,680 --> 01:09:45,160
+¿Y ahora a dónde?
+
+780
+01:09:47,500 --> 01:09:49,980
+A hacer una tarea
+que Rook me encomendó.
+
+781
+01:09:50,500 --> 01:09:51,780
+Cuando la complete,
+
+782
+01:09:51,780 --> 01:09:53,460
+autorizará la salida del Corbelan
+
+783
+01:09:53,460 --> 01:09:55,160
+y abrirá las compuertas.
+
+784
+01:09:55,500 --> 01:09:57,860
+Podrán continuar
+hacia Yvaga juntos,
+
+785
+01:09:57,860 --> 01:09:59,500
+y yo volveré a Jackson.
+
+786
+01:09:59,780 --> 01:10:01,500
+Y de allí no saldré.
+
+787
+01:10:05,060 --> 01:10:07,510
+Eso si logramos
+salir vivos de aquí.
+
+788
+01:10:13,791 --> 01:10:18,666
+LABORATORIO ROMULUS
+
+789
+01:10:18,920 --> 01:10:20,140
+Es aquí.
+
+790
+01:10:44,680 --> 01:10:47,320
+Laboratorio Romulus Beta.
+
+791
+01:10:47,510 --> 01:10:52,160
+Todo el personal requiere
+de un acceso de seguridad A-1.
+
+792
+01:10:54,380 --> 01:10:55,840
+¿Y dónde es eso?
+
+793
+01:10:55,840 --> 01:10:58,620
+Seguramente es una arma
+biológica de mierda.
+
+794
+01:10:58,900 --> 01:11:00,800
+En realidad, es lo contrario.
+
+795
+01:11:02,500 --> 01:11:03,740
+Andy, diles,
+
+796
+01:11:04,160 --> 01:11:05,700
+diles lo que yo te dije.
+
+797
+01:11:06,000 --> 01:11:09,300
+Nuestras colonias mueren,
+temperaturas insoportables.
+
+798
+01:11:09,300 --> 01:11:11,460
+nuevos virus cada ciclo.
+
+799
+01:11:11,500 --> 01:11:13,200
+vapores tóxicos de las minas.
+
+800
+01:11:13,200 --> 01:11:16,100
+Todo es una inesperada
+tragedia tras otra.
+
+801
+01:11:16,180 --> 01:11:19,580
+La humanidad jamás fue apta
+para la colonización espacial,
+
+802
+01:11:19,620 --> 01:11:22,080
+simplemente
+es demasiado frágil.
+
+803
+01:11:23,260 --> 01:11:24,500
+Muy débil.
+
+804
+01:11:26,280 --> 01:11:28,700
+El objetivo de esta estación
+era cambiar eso.
+
+805
+01:11:28,820 --> 01:11:32,780
+"El organismo perfecto",
+así deberíamos ver a los seres humanos.
+
+806
+01:11:33,700 --> 01:11:36,480
+Así que,
+corregí la situación.
+
+807
+01:11:37,200 --> 01:11:39,020
+Tomé su regalo
+
+808
+01:11:39,220 --> 01:11:40,860
+para la humanidad.
+
+809
+01:11:42,680 --> 01:11:43,860
+Dentro...
+
+810
+01:11:44,120 --> 01:11:47,620
+de los parasitoides que creé
+con bioingeniería del ADN de los xenomorfos
+
+811
+01:11:47,620 --> 01:11:50,140
+descubrí un fluido
+no-Newtoniano único.
+
+812
+01:11:50,340 --> 01:11:51,500
+Vida.
+
+813
+01:11:52,320 --> 01:11:54,140
+En su forma más primitiva.
+
+814
+01:11:54,140 --> 01:11:55,960
+Una forma no adulterada.
+
+815
+01:11:56,080 --> 01:11:58,200
+Este microorganismo
+podría ser el patógeno
+
+816
+01:11:58,200 --> 01:12:00,060
+más dañino nunca antes visto.
+
+817
+01:12:00,680 --> 01:12:03,460
+Pero sintetizado
+en acetilo en el laboratorio
+
+818
+01:12:03,640 --> 01:12:06,620
+lo convertí en el milagro
+que el Sr. Weyland buscó
+
+819
+01:12:06,640 --> 01:12:08,020
+hasta la muerte.
+
+820
+01:12:08,720 --> 01:12:10,440
+El fuego de Prometeo.
+
+821
+01:12:11,240 --> 01:12:12,900
+El regalo divino
+
+822
+01:12:12,900 --> 01:12:14,240
+para la humanidad.
+
+823
+01:12:15,900 --> 01:12:18,640
+El Z-01 contiene
+el genoma responsable
+
+824
+01:12:18,640 --> 01:12:20,780
+la capacidad
+del xenomorfo para acelerar
+
+825
+01:12:20,780 --> 01:12:23,100
+y ralentizar su metabolismo
+a voluntad.
+
+826
+01:12:23,490 --> 01:12:26,820
+Su adaptabilidad simbiótica
+modifica fácilmente
+
+827
+01:12:26,820 --> 01:12:28,980
+el ADN del huésped
+a través de su sangre.
+
+828
+01:12:28,980 --> 01:12:31,220
+AUTOINYECTOR 100/1.0 ml
+
+829
+01:12:31,490 --> 01:12:33,820
+Esta mejora para la humanidad
+
+830
+01:12:33,820 --> 01:12:35,510
+debió hacerse hace mucho.
+
+831
+01:12:36,360 --> 01:12:39,780
+Simplemente no podemos
+esperar a una evolución.
+
+832
+01:12:40,000 --> 01:12:42,080
+Qué bueno,
+¿ya podemos salir de aquí?
+
+833
+01:12:42,740 --> 01:12:45,900
+Mi misión es llevar esto
+para investigación y desarrollo.
+
+834
+01:12:46,490 --> 01:12:48,240
+Rook localiza el compuesto.
+
+835
+01:12:48,720 --> 01:12:50,970
+Cuando lo encuentre
+abrirá las compuertas
+
+836
+01:12:50,970 --> 01:12:54,080
+y enviará el carguero
+en piloto automático a la colonia.
+
+837
+01:12:54,980 --> 01:12:56,060
+Alto.
+
+838
+01:12:58,640 --> 01:13:00,020
+¿Estás viéndolo?
+
+839
+01:13:04,660 --> 01:13:05,760
+Ahí.
+
+840
+01:13:06,080 --> 01:13:08,020
+Esa cosa está cazándonos.
+
+841
+01:13:08,780 --> 01:13:09,840
+Sí.
+
+842
+01:13:10,120 --> 01:13:11,500
+Nuevo plan.
+
+843
+01:13:11,500 --> 01:13:13,240
+ABRIR
+- ¿Sabes usar un arma?
+
+844
+01:13:14,720 --> 01:13:16,560
+Sí, por supuesto que sí.
+
+845
+01:13:22,500 --> 01:13:24,780
+Este es un rifle  F-44-PA
+
+846
+01:13:24,780 --> 01:13:26,940
+con culata rotatoria
+y pulsos electrónicos.
+
+847
+01:13:28,500 --> 01:13:30,540
+"PA" por Puntería Asistida.
+
+848
+01:13:30,620 --> 01:13:32,420
+Ahora ponlo bajo tu brazo.
+
+849
+01:13:34,980 --> 01:13:36,740
+Eso es.
+Esta mano aquí.
+
+850
+01:13:40,000 --> 01:13:43,220
+Ahora apunta a Andy
+y acciona el gatillo.
+
+851
+01:13:44,000 --> 01:13:45,420
+Tiene puesto el seguro.
+
+852
+01:13:49,960 --> 01:13:51,040
+¿Ves?
+
+853
+01:13:51,600 --> 01:13:53,120
+Puntería Asistida.
+
+854
+01:13:53,200 --> 01:13:54,360
+Si esa cosa te ataca,
+
+855
+01:13:54,360 --> 01:13:57,080
+apunta en su posición
+aproximada y no fallarás.
+
+856
+01:13:57,320 --> 01:13:58,660
+¿Quién te enseñó esto?
+
+857
+01:14:00,490 --> 01:14:01,960
+Juegos y revistas.
+
+858
+01:14:02,780 --> 01:14:06,180
+Solo tienes un cargador
+y hay 450 balas.
+
+859
+01:14:06,680 --> 01:14:08,740
+Y no puedes disparar una sola.
+
+860
+01:14:09,900 --> 01:14:12,720
+Ácido en vez de sangre,
+¿recuerdas?
+
+861
+01:14:13,490 --> 01:14:15,380
+Es el piso inferior de la estación.
+
+862
+01:14:15,580 --> 01:14:18,780
+Abajo está el vacío del espacio,
+si le disparas a la criatura
+
+863
+01:14:18,840 --> 01:14:21,060
+habrá una instantánea
+descompresión,
+
+864
+01:14:21,760 --> 01:14:23,000
+y todos mueren.
+
+865
+01:14:23,040 --> 01:14:24,480
+¿Por qué nos das
+las armas Andy?
+
+866
+01:14:24,480 --> 01:14:26,380
+Porque podría verlas
+como una amenaza.
+
+867
+01:14:26,480 --> 01:14:28,820
+Y tal vez,
+no nos ataque de frente.
+
+868
+01:14:29,280 --> 01:14:30,600
+Tal vez.
+
+869
+01:14:30,780 --> 01:14:32,300
+Enfático tal vez.
+
+870
+01:14:32,940 --> 01:14:34,780
+Sé llegar
+a la banda transportadora.
+
+871
+01:14:35,260 --> 01:14:36,460
+Por aquí.
+
+872
+01:14:40,060 --> 01:14:41,260
+Andy...
+
+873
+01:14:42,740 --> 01:14:44,240
+¿Estás ahí?
+
+874
+01:15:16,160 --> 01:15:22,020
+En 20 minutos ocurrirá el impacto.
+
+875
+01:15:32,980 --> 01:15:35,020
+Hay un ascensor
+al final del corredor,
+
+876
+01:15:35,020 --> 01:15:37,020
+nos llevará directo
+a nuestra nave.
+
+877
+01:15:49,840 --> 01:15:51,680
+Hay más de esas cosas.
+
+878
+01:15:51,680 --> 01:15:53,120
+Sí, así es.
+
+879
+01:15:53,500 --> 01:15:55,980
+Parece que llevan aquí
+un buen tiempo.
+
+880
+01:16:03,340 --> 01:16:04,510
+¿Andy?
+
+881
+01:16:23,780 --> 01:16:25,510
+¿Qué carajos?
+
+882
+01:16:30,500 --> 01:16:32,510
+Criaturas atareadas.
+
+883
+01:16:44,880 --> 01:16:47,360
+Lo mejor será volver
+y buscar otra ruta.
+
+884
+01:16:47,360 --> 01:16:49,000
+Tal vez sea una buena idea.
+
+885
+01:16:51,240 --> 01:16:53,200
+Andy, trata de abrir esta rejilla.
+
+886
+01:16:53,500 --> 01:16:54,520
+Alto.
+
+887
+01:16:56,700 --> 01:16:57,780
+¿Qué?
+
+888
+01:17:07,520 --> 01:17:09,700
+Tyler.
+
+889
+01:17:10,040 --> 01:17:11,240
+¡Kay!
+
+890
+01:17:13,340 --> 01:17:14,580
+¡Tyler!
+
+891
+01:17:15,360 --> 01:17:16,500
+¡Tyler!
+
+892
+01:17:16,500 --> 01:17:17,510
+¡Kay!
+
+893
+01:17:20,380 --> 01:17:21,510
+¿Kay?
+
+894
+01:17:40,500 --> 01:17:41,280
+¡Kay!
+
+895
+01:17:42,500 --> 01:17:43,920
+¡La tengo, la tengo!
+
+896
+01:17:46,960 --> 01:17:49,120
+Tranquila Kay,
+aquí estoy, aquí estoy.
+
+897
+01:17:49,120 --> 01:17:50,420
+Kay, está viva.
+
+898
+01:17:50,560 --> 01:17:52,900
+Ya, ya, ya, Kay,
+vas a estar bien.
+
+899
+01:17:57,460 --> 01:17:58,820
+Bien, te tengo.
+
+900
+01:18:05,510 --> 01:18:07,780
+Ya estoy contigo,
+respira, respira.
+
+901
+01:18:07,780 --> 01:18:09,600
+Está perdiendo
+mucha sangre, Tyler.
+
+902
+01:18:09,600 --> 01:18:11,960
+Tal vez por eso
+no la han impregnado.
+
+903
+01:18:12,680 --> 01:18:14,040
+¿Cómo lo sabes?
+
+904
+01:18:14,040 --> 01:18:16,500
+No hay un parasitoide
+muerto a sus pies.
+
+905
+01:18:16,660 --> 01:18:19,180
+Esto fue tu culpa, así que más
+te vale hacer algo rápido.
+
+906
+01:18:19,580 --> 01:18:21,180
+¡Por favor, Andy!
+
+907
+01:18:21,180 --> 01:18:22,260
+Oye...
+
+908
+01:18:22,260 --> 01:18:24,260
+- Tranquila.
+- Respira.
+
+909
+01:18:26,040 --> 01:18:28,880
+El 25% del genoma humano
+se usó en ratas,
+
+910
+01:18:29,500 --> 01:18:31,100
+y funcionó en ellas.
+
+911
+01:18:35,500 --> 01:18:36,660
+Respira, Kay.
+
+912
+01:18:39,960 --> 01:18:41,120
+¡No!
+
+913
+01:18:41,440 --> 01:18:42,700
+¿Qué más puedo hacer?
+
+914
+01:18:42,720 --> 01:18:43,680
+Bien.
+
+915
+01:18:43,680 --> 01:18:46,420
+La llevaremos al carguero
+y la meteremos en una criocápsula.
+
+916
+01:18:46,500 --> 01:18:48,450
+Así la mantendremos
+viva para que después
+
+917
+01:18:48,450 --> 01:18:50,240
+reciba tratamiento
+en la colonia.
+
+918
+01:18:50,240 --> 01:18:51,780
+No confío en esto.
+
+919
+01:18:51,780 --> 01:18:53,260
+Andy, ¿va a sobrevivir?
+
+920
+01:18:53,260 --> 01:18:54,860
+Solo si corremos.
+
+921
+01:19:13,860 --> 01:19:15,420
+¡Corran, corran!
+
+922
+01:19:21,500 --> 01:19:23,680
+Ya llegamos, Kay.
+
+923
+01:19:23,680 --> 01:19:25,680
+La tengo, la tengo.
+
+924
+01:19:33,180 --> 01:19:36,500
+Oye, escucha, ya estamos cerca,
+estamos cerca.
+
+925
+01:19:43,500 --> 01:19:44,500
+¡Cuidado!
+
+926
+01:19:50,540 --> 01:19:51,500
+¿Tyler?
+
+927
+01:19:52,240 --> 01:19:53,300
+¡Tyler!
+
+928
+01:20:23,000 --> 01:20:25,510
+¿Es todo lo que tienes?
+
+929
+01:20:31,500 --> 01:20:32,780
+¡Andy!
+
+930
+01:20:40,860 --> 01:20:42,520
+¡No, Tyler!
+
+931
+01:21:52,140 --> 01:21:55,420
+Kay, Kay, escúchame,
+¿está bien?
+
+932
+01:21:55,440 --> 01:21:57,680
+Esto va directo a nuestra nave.
+
+933
+01:21:57,680 --> 01:21:59,300
+Necesito que tomes esto
+
+934
+01:21:59,500 --> 01:22:01,520
+y enciendas la criocápsula,
+¿entendido?
+
+935
+01:22:01,520 --> 01:22:03,660
+El piloto automático
+te llevará a nuestra colonia.
+
+936
+01:22:04,680 --> 01:22:06,140
+¿Crees que puedas?
+
+937
+01:22:09,340 --> 01:22:10,340
+¿Sí?
+
+938
+01:22:10,440 --> 01:22:12,040
+¿Qué pasará contigo?
+
+939
+01:22:12,860 --> 01:22:14,480
+Buscaré cómo volver.
+
+940
+01:22:27,874 --> 01:22:29,083
+ARRIBA
+
+941
+01:24:09,000 --> 01:24:10,800
+Déjame sacártelo.
+
+942
+01:24:11,580 --> 01:24:13,200
+Eso te va a arreglar.
+
+943
+01:24:18,760 --> 01:24:19,980
+Escúchame.
+
+944
+01:24:20,520 --> 01:24:22,180
+Morirás aquí,
+
+945
+01:24:22,620 --> 01:24:25,300
+y eso no le conviene
+a la compañía.
+
+946
+01:24:25,480 --> 01:24:26,660
+Ni a mi.
+
+947
+01:24:58,560 --> 01:25:01,160
+No te quedes ahí.
+No, Andy.
+
+948
+01:25:01,160 --> 01:25:03,160
+Reacciona.
+
+949
+01:25:03,380 --> 01:25:09,720
+El impacto ocurrirá en 10 minutos.
+
+950
+01:25:10,660 --> 01:25:11,620
+¿Rain?
+
+951
+01:25:16,280 --> 01:25:17,520
+Andy...
+
+952
+01:25:19,060 --> 01:25:22,800
+- De verdad lo siento mucho.
+- No, no, no.
+
+953
+01:25:24,120 --> 01:25:25,480
+Yo lo siento.
+
+954
+01:25:44,500 --> 01:25:46,440
+No los detendrá mucho tiempo.
+
+955
+01:26:13,000 --> 01:26:14,880
+Ábrete mierda...
+
+956
+01:26:15,000 --> 01:26:17,120
+- Pierdes el tiempo.
+- ¡Oye, oye!
+
+957
+01:26:17,200 --> 01:26:18,980
+LABORATORIO REMUS
+- ¡Oye, ayúdanos!
+
+958
+01:26:20,440 --> 01:26:21,880
+¡Abre la puerta!
+
+959
+01:26:22,260 --> 01:26:24,220
+Temo que debo
+negar tu petición.
+
+960
+01:26:24,220 --> 01:26:27,060
+No puedo arriesgarme
+a comprometer el compuesto.
+
+961
+01:26:27,100 --> 01:26:28,820
+Pero sepan que
+estoy muy agradecido
+
+962
+01:26:28,820 --> 01:26:31,160
+por la invaluable ayuda
+que le brindaron a la compañía.
+
+963
+01:26:33,340 --> 01:26:34,800
+¡Hijo de puta!
+
+964
+01:26:40,660 --> 01:26:42,180
+- Andy, ábrela.
+- Sí.
+
+965
+01:26:42,180 --> 01:26:43,280
+¡Ábre!
+
+966
+01:26:43,580 --> 01:26:46,000
+- No funciona.
+- ¡Mierda, maldita sea!
+
+967
+01:26:52,460 --> 01:26:54,420
+No les daré falsas esperanzas.
+
+968
+01:26:55,060 --> 01:26:56,880
+Pero tienen toda mi empatía.
+
+969
+01:27:13,870 --> 01:27:15,990
+REMOTO
+
+970
+01:27:16,460 --> 01:27:17,680
+Oprímelo.
+
+971
+01:27:17,680 --> 01:27:20,460
+Para cederme el control de la nave
+y pueda sacarte de aquí.
+
+972
+01:27:22,640 --> 01:27:25,540
+- ¿Quién, quién eres tú?
+- Soy un amigo.
+
+973
+01:27:27,800 --> 01:27:30,600
+Tus compañeros morirán,
+para que tú puedas vivir.
+
+974
+01:27:30,600 --> 01:27:32,340
+Presiona el botón, Kay.
+
+975
+01:27:32,340 --> 01:27:34,500
+Y déjame honrar su sacrificio.
+
+976
+01:27:43,460 --> 01:27:46,840
+Andy, ¿qué tal si me cuentas
+uno de tus chistes?
+
+977
+01:27:48,160 --> 01:27:51,000
+Los monstruos
+no comen payasos.
+
+978
+01:27:52,990 --> 01:27:54,990
+- Porque saben chistoso.
+- Porque saben chistoso.
+
+979
+01:27:55,440 --> 01:27:57,460
+Se contagian y mueren de risa.
+
+980
+01:27:58,220 --> 01:27:59,920
+Que en paz espanten.
+
+981
+01:28:01,000 --> 01:28:03,970
+¿Por qué un astronauta se lleva
+sus problemas a la luna?
+
+982
+01:28:04,280 --> 01:28:06,480
+Porque ahí tienen
+menos gravedad.
+
+983
+01:28:09,340 --> 01:28:10,340
+¿Rain?
+
+984
+01:28:10,940 --> 01:28:12,020
+¿Rain?
+
+985
+01:28:12,560 --> 01:28:13,940
+Rain, ¿qué haces?
+
+986
+01:28:14,800 --> 01:28:17,020
+Apagando el generador
+de gravedad.
+
+987
+01:28:17,020 --> 01:28:19,000
+GRAVEDAD: ENCENDIDO
+- Diez,
+
+988
+01:28:19,020 --> 01:28:21,740
+nueve, ocho, siete,
+
+989
+01:28:22,140 --> 01:28:25,380
+seis, cinco, cuatro,
+
+990
+01:28:25,660 --> 01:28:28,620
+tres, dos, uno.
+
+991
+01:28:35,180 --> 01:28:37,060
+Rain, ¿estás segura de esto?
+
+992
+01:28:37,740 --> 01:28:39,720
+Solo hay una forma
+de averiguarlo.
+
+993
+01:28:46,180 --> 01:28:47,740
+Funciona.
+
+994
+01:29:05,840 --> 01:29:08,300
+Rain, tienes 40%.
+
+995
+01:29:19,200 --> 01:29:20,600
+¡20%!
+
+996
+01:29:33,000 --> 01:29:34,000
+¡Rain!
+
+997
+01:29:44,900 --> 01:29:45,990
+Mierda.
+
+998
+01:29:53,700 --> 01:29:55,280
+¡Quédate detrás de mi!
+
+999
+01:30:00,990 --> 01:30:02,420
+Andy, cuidado.
+
+1000
+01:30:27,680 --> 01:30:28,940
+¡Rain!
+
+1001
+01:30:45,680 --> 01:30:47,300
+Andy, ¿estás bien?
+
+1002
+01:30:53,520 --> 01:30:55,400
+Hay que llegar al ascensor.
+
+1003
+01:30:55,420 --> 01:31:00,160
+PRÓXIMA PURGA GRAVITACIONAL EN:
+CONTEO REGRESIVO DEL SISTEMA
+
+1004
+01:31:09,400 --> 01:31:11,900
+El ascensor no funciona
+sin gravedad.
+
+1005
+01:31:29,000 --> 01:31:30,010
+¿Listo?
+
+1006
+01:31:39,840 --> 01:31:41,010
+¡Rain!
+
+1007
+01:32:09,840 --> 01:32:11,010
+¡No!
+
+1008
+01:32:21,500 --> 01:32:23,340
+¡Purga gravitacional!
+
+1009
+01:32:33,760 --> 01:32:34,760
+¡Andy!
+
+1010
+01:32:35,060 --> 01:32:36,280
+Ven acá.
+
+1011
+01:33:57,220 --> 01:33:58,480
+¡Andy!
+
+1012
+01:34:29,260 --> 01:34:31,000
+No vuelvas a acercarte a ella.
+
+1013
+01:34:36,380 --> 01:34:38,120
+Maldito.
+
+1014
+01:34:54,320 --> 01:34:59,800
+El impacto ocurrirá en diez, nueve
+
+1015
+01:35:00,140 --> 01:35:05,990
+ocho, siete, seis, cinco, cuatro,
+
+1016
+01:35:06,010 --> 01:35:09,820
+- Ahí está, bien.
+- tres, dos, uno.
+
+1017
+01:35:15,580 --> 01:35:16,740
+¡Kay!
+
+1018
+01:35:21,000 --> 01:35:22,620
+¿Por qué tardaron tanto?
+
+1019
+01:35:22,880 --> 01:35:24,440
+Te sacaremos de aquí.
+
+1020
+01:35:25,480 --> 01:35:27,420
+MADRE SOLICITA CONTROL MANUAL REMOTO
+-Me alegra ver que escaparon.
+
+1021
+01:35:32,499 --> 01:35:33,999
+MADRE TOMANDO EL CONTROL
+
+1022
+01:36:25,980 --> 01:36:27,960
+Te tengo,
+cuidado con la cabeza.
+
+1023
+01:36:29,010 --> 01:36:30,220
+Gracias.
+
+1024
+01:36:30,220 --> 01:36:31,820
+Vas a estar muy bien.
+
+1025
+01:36:32,140 --> 01:36:33,600
+Ustedes dos.
+
+1026
+01:36:42,780 --> 01:36:44,900
+La compañía no puede
+estar más orgullosa
+
+1027
+01:36:44,900 --> 01:36:46,380
+de lo que hoy se logró aquí.
+
+1028
+01:36:47,000 --> 01:36:48,980
+Envié un mensaje al cuartel general.
+
+1029
+01:36:49,140 --> 01:36:50,618
+Cuando lo reciban en seis meses,
+
+1030
+01:36:50,618 --> 01:36:52,769
+viajarán a Jackson
+para llevarse el compuesto
+
+1031
+01:36:52,769 --> 01:36:53,990
+y continuar su desarrollo.
+
+1032
+01:36:54,541 --> 01:36:55,958
+DESACTIVAR PILOTO AUTOMÁTICO
+
+1033
+01:37:00,520 --> 01:37:01,990
+¿Qué estás haciendo?
+
+1034
+01:37:01,990 --> 01:37:02,708
+MADRE DESCONECTADA
+
+1035
+01:37:02,900 --> 01:37:04,280
+Cambio de planes.
+
+1036
+01:37:06,280 --> 01:37:07,480
+Andy,
+
+1037
+01:37:07,640 --> 01:37:08,940
+detenla.
+
+1038
+01:37:08,940 --> 01:37:10,700
+Reconéctanos ahora.
+
+1039
+01:37:13,000 --> 01:37:14,960
+¡No, no, no!
+No pueden hacer esto.
+
+1040
+01:37:14,960 --> 01:37:16,960
+¡El compuesto debe
+entregarse a la compañía!
+
+1041
+01:37:17,180 --> 01:37:19,500
+Temo que debo
+negar tu petición.
+
+1042
+01:37:19,660 --> 01:37:21,010
+Que tengas un buen día.
+
+1043
+01:37:21,660 --> 01:37:24,080
+Más vale que ustedes
+dos me escuchen.
+
+1044
+01:37:24,260 --> 01:37:26,120
+Ustedes son insignificantes
+
+1045
+01:37:26,120 --> 01:37:27,840
+en el gran panorama
+del futuro.
+
+1046
+01:37:27,840 --> 01:37:30,360
+PURGA
+
+1047
+01:37:34,320 --> 01:37:35,380
+¡No!
+
+1048
+01:37:50,460 --> 01:37:53,500
+Mantendrá tus sistemas en línea
+hasta que lleguemos a Yvaga.
+
+1049
+01:37:55,000 --> 01:37:58,860
+- Pero creí que...
+- No me importa, tú vienes conmigo, ¿sí?
+
+1050
+01:38:00,540 --> 01:38:02,520
+Si es lo mejor para Rain.
+
+1051
+01:38:05,000 --> 01:38:07,440
+Andy, te tengo
+una nueva directiva.
+
+1052
+01:38:08,620 --> 01:38:10,840
+Haz lo mejor para nosotros.
+
+1053
+01:38:14,000 --> 01:38:15,060
+Hecho.
+
+1054
+01:38:16,260 --> 01:38:17,400
+Bien.
+
+1055
+01:38:34,374 --> 01:38:36,458
+NIVELES VITALES CRÍTICOS
+ESTASIS SUSPENDIDA
+
+1056
+01:38:42,280 --> 01:38:43,520
+¡Oh, Kay!
+
+1057
+01:38:45,220 --> 01:38:47,240
+¿Qué tienes?
+¿Qué?
+
+1058
+01:38:48,320 --> 01:38:49,440
+Oh no...
+
+1059
+01:39:18,840 --> 01:39:20,950
+Quita esa cosa de mí.
+
+1060
+01:40:09,916 --> 01:40:11,499
+INTEGRIDAD DEL CARGAMENTO EN RIESGO
+
+1061
+01:40:11,958 --> 01:40:13,333
+PILOTO AUTOMÁTICO DESCONECTADO
+
+1062
+01:40:13,458 --> 01:40:14,916
+CONTROL MANUAL
+PILOTO AUTOMÁTICO
+
+1063
+01:40:36,791 --> 01:40:39,583
+LIBERACIÓN DE CAMA DE CARGA
+FUERA DE LÍNEA
+
+1064
+01:43:09,800 --> 01:43:10,860
+Kay.
+
+1065
+01:43:51,420 --> 01:43:52,680
+Andy...
+
+1066
+01:43:55,060 --> 01:43:56,720
+¡No, no, no, no!
+
+1067
+01:43:56,820 --> 01:43:58,840
+Rain, Rain, ayúdala.
+
+1068
+01:44:55,680 --> 01:44:57,400
+Andy, ¡rápido!
+
+1069
+01:44:59,920 --> 01:45:01,240
+¡Levántate!
+
+1070
+01:45:21,916 --> 01:45:25,208
+TEMPERATURA AMBIENTAL
+EN ESTADO CRÍTICO
+
+1071
+01:46:16,416 --> 01:46:19,833
+LIBERACIÓN DE CAMA DE CARGA EN LÍNEA
+
+1072
+01:46:40,240 --> 01:46:41,760
+"Liberación Manual de Carga"
+
+1073
+01:46:41,760 --> 01:46:44,200
+"Accione las Palancas",
+de acuerdo, sí.
+
+1074
+01:46:44,200 --> 01:46:46,200
+Las palancas...
+
+1075
+01:46:54,520 --> 01:46:55,960
+¡Uno!
+
+1076
+01:46:57,320 --> 01:46:58,420
+Dos.
+
+1077
+01:47:21,280 --> 01:47:22,540
+¡Tres!
+
+1078
+01:47:40,333 --> 01:47:42,374
+ACCIONAR TODAS LAS PALANCAS
+PARA LIBERAR
+
+1079
+01:47:50,180 --> 01:47:51,950
+Ascender, ascender.
+
+1080
+01:49:29,840 --> 01:49:31,820
+¡Muere, hijo de puta!
+
+1081
+01:50:12,333 --> 01:50:13,541
+MANUAL
+PILOTO AUTOMÁTICO
+
+1082
+01:50:26,874 --> 01:50:31,124
+DESTINO DEL PILOTO AUTOMÁTICO
+YVAGA III
+
+1083
+01:50:51,760 --> 01:50:53,320
+Yo te arreglaré.
+
+1084
+01:51:09,100 --> 01:51:12,540
+Esta es la criobitácora
+del carguero minero Corbelan.
+
+1085
+01:51:13,950 --> 01:51:16,220
+Fijé el rumbo al sistema Yvaga.
+
+1086
+01:51:16,220 --> 01:51:18,300
+Sin saber si llegaré algún día,
+
+1087
+01:51:18,300 --> 01:51:20,380
+o qué me deparará el destino.
+
+1088
+01:51:21,180 --> 01:51:23,380
+Pero, no importa lo que surja,
+
+1089
+01:51:23,380 --> 01:51:24,640
+lo enfrentaré
+
+1090
+01:51:25,950 --> 01:51:27,340
+Soy Rain Carradine,
+
+1091
+01:51:27,340 --> 01:51:29,520
+la única sobreviviente del Corbelan.
+
+1092
+01:51:29,680 --> 01:51:30,960
+Cambio y fuera.
+
+1093
+01:51:38,583 --> 01:51:48,374
+ALIEN: ROMULUS
+Transcripción: DanyMoony
