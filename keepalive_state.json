@@ -1,6 +1,6 @@
 {
   "__meta__": {
-    "last_batch_run": 1797734445.272926,
+    "last_batch_run": 1797778674.4302323,
     "pd_day": "2026-12-20",
     "pd_bytes_today": 5107713738
   },
@@ -5982,6 +5982,391 @@
       "server": "Streamtape",
       "last_try": 1797734440.7039595,
       "last_ok": 1797734440.703961,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/latu4id4ue6v": {
+      "hits": 1,
+      "entry_id": "tmdb_224775",
+      "title": "Inframundo",
+      "server": "VOE",
+      "last_try": 1797777674.3061123,
+      "last_ok": 1797777674.3061132,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Zw3rABZlyefyke": {
+      "hits": 1,
+      "entry_id": "tmdb_2252",
+      "title": "Promesas peligrosas",
+      "server": "Streamtape",
+      "last_try": 1797777702.8513534,
+      "last_ok": 1797777702.8513548,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/1j7XZBrJoJfLd9": {
+      "hits": 0,
+      "entry_id": "tmdb_281281",
+      "title": "GIGN: Unidad de élite S01E02",
+      "server": "Streamtape",
+      "last_try": 1797777712.462185,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/y9ybpaksqsaq": {
+      "hits": 1,
+      "entry_id": "tmdb_1051896",
+      "title": "Después del apocalipsis",
+      "server": "VOE",
+      "last_try": 1797777741.9643826,
+      "last_ok": 1797777741.9643843,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/aqxn7wcpmxja": {
+      "hits": 0,
+      "entry_id": "tmdb_166424",
+      "title": "Los 4 Fantásticos",
+      "server": "VOE",
+      "last_try": 1797777751.7312133,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/d8Y1JDyv8gcQYG": {
+      "hits": 1,
+      "entry_id": "tmdb_1145725",
+      "title": "Duplicidad de Tyler Perry",
+      "server": "Streamtape",
+      "last_try": 1797777779.122002,
+      "last_ok": 1797777779.1220038,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/kmyxlphdybkk": {
+      "hits": 1,
+      "entry_id": "tmdb_338562",
+      "title": "La ley de Alicia S01E20",
+      "server": "VOE",
+      "last_try": 1797777806.2497716,
+      "last_ok": 1797777806.2497728,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/herv6sjfk3np": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S38E17",
+      "server": "VOE",
+      "last_try": 1797777835.6116269,
+      "last_ok": 1797777835.6116285,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/yizdr8ffnkiy": {
+      "hits": 0,
+      "entry_id": "tmdb_227200",
+      "title": "Barbie Y Sus Hermanas En Una Historia De Ponis",
+      "server": "VOE",
+      "last_try": 1797777845.8264081,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/8ZK7B4jvbMsoVJb": {
+      "hits": 1,
+      "entry_id": "tmdb_843416",
+      "title": "Papi",
+      "server": "Streamtape",
+      "last_try": 1797777874.59234,
+      "last_ok": 1797777874.5923405,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/tiiqcjntswqg": {
+      "hits": 0,
+      "entry_id": "tmdb_337167",
+      "title": "Cincuenta sombras liberadas",
+      "server": "VOE",
+      "last_try": 1797777884.2275162,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/wd4skxoybp41": {
+      "hits": 1,
+      "entry_id": "tmdb_9481",
+      "title": "El Coleccionista de Huesos",
+      "server": "VOE",
+      "last_try": 1797777912.577495,
+      "last_ok": 1797777912.5774965,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/nqhctgsn15h4": {
+      "hits": 0,
+      "entry_id": "tmdb_1290287",
+      "title": "Un muñeco de nieve para derretirse",
+      "server": "VOE",
+      "last_try": 1797777921.1200604,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/gl5kmr7lqktu": {
+      "hits": 0,
+      "entry_id": "tmdb_410876",
+      "title": "Visiones de la muerte",
+      "server": "VOE",
+      "last_try": 1797777930.4575124,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/olagVl7g2rTJkOl": {
+      "hits": 1,
+      "entry_id": "tmdb_10679",
+      "title": "Llegamos en son de paz",
+      "server": "Streamtape",
+      "last_try": 1797777959.972234,
+      "last_ok": 1797777959.9722426,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/puezovhk5guo": {
+      "hits": 0,
+      "entry_id": "tmdb_300054",
+      "title": "Baki-Dou: El samurái invencible S01E04",
+      "server": "VOE",
+      "last_try": 1797777970.1473308,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/rbGjW7Q1kmsbbA7": {
+      "hits": 1,
+      "entry_id": "tmdb_1153222",
+      "title": "LEGO Disney Princesa: Aventura en el castillo",
+      "server": "Streamtape",
+      "last_try": 1797777996.8597612,
+      "last_ok": 1797777996.8597627,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/oeive4mjkhwk": {
+      "hits": 0,
+      "entry_id": "tmdb_136795",
+      "title": "Chicas Armadas y Peligrosas",
+      "server": "VOE",
+      "last_try": 1797778006.9932852,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/yg9p0hjzib1n": {
+      "hits": 0,
+      "entry_id": "tmdb_10588",
+      "title": "El gato",
+      "server": "VOE",
+      "last_try": 1797778015.6760259,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/vDqG1amaPytbpz": {
+      "hits": 1,
+      "entry_id": "tmdb_1185528",
+      "title": "Leyendas de los héroes Cóndor: Los valientes",
+      "server": "Streamtape",
+      "last_try": 1797778044.922179,
+      "last_ok": 1797778044.922181,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/QWxLoRGJJaC0OWj": {
+      "hits": 1,
+      "entry_id": "tmdb_1371730",
+      "title": "Love Language",
+      "server": "Streamtape",
+      "last_try": 1797778071.8304436,
+      "last_ok": 1797778071.8304458,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/1zbz44QG6vIeg29": {
+      "hits": 1,
+      "entry_id": "tmdb_9036",
+      "title": "Rescate en la Antártida",
+      "server": "Streamtape",
+      "last_try": 1797778098.459691,
+      "last_ok": 1797778098.4596927,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/LX0QDxwGQaFRqQr": {
+      "hits": 1,
+      "entry_id": "tmdb_1061699",
+      "title": "Seis Triple Ocho",
+      "server": "Streamtape",
+      "last_try": 1797778126.015008,
+      "last_ok": 1797778126.01501,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/3pbl9bn6eybj": {
+      "hits": 1,
+      "entry_id": "tmdb_860",
+      "title": "Juegos de guerra",
+      "server": "VOE",
+      "last_try": 1797778155.7814407,
+      "last_ok": 1797778155.7814426,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/mlVv1y4O3OCbrrR": {
+      "hits": 1,
+      "entry_id": "tmdb_2087",
+      "title": "La Huida",
+      "server": "Streamtape",
+      "last_try": 1797778182.6946485,
+      "last_ok": 1797778182.6946502,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/KQvKLdG4o8tjeQ": {
+      "hits": 1,
+      "entry_id": "tmdb_133805",
+      "title": "Carrie",
+      "server": "Streamtape",
+      "last_try": 1797778210.4784963,
+      "last_ok": 1797778210.4784975,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Xrr241vzvAHDVex": {
+      "hits": 1,
+      "entry_id": "tmdb_1480665",
+      "title": "Quasimodo, el alma de París",
+      "server": "Streamtape",
+      "last_try": 1797778238.02541,
+      "last_ok": 1797778238.0254116,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/j6rgnswbfery": {
+      "hits": 0,
+      "entry_id": "tmdb_1247019",
+      "title": "Thi Yot 2 - Susurros Mortales 2",
+      "server": "VOE",
+      "last_try": 1797778245.216637,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/x2p3qpfrpfzf": {
+      "hits": 1,
+      "entry_id": "tmdb_281281",
+      "title": "GIGN: Unidad de élite S01E01",
+      "server": "VOE",
+      "last_try": 1797778272.475455,
+      "last_ok": 1797778272.4754562,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/bngy0s5rrqow": {
+      "hits": 1,
+      "entry_id": "tmdb_250670",
+      "title": "Maxton Hall: Un mundo entre nosotros S03E03",
+      "server": "VOE",
+      "last_try": 1797778301.2934158,
+      "last_ok": 1797778301.293417,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/krpvssdwbzbu": {
+      "hits": 1,
+      "entry_id": "tmdb_574",
+      "title": "El Hombre Que Sabía Demasiado",
+      "server": "VOE",
+      "last_try": 1797778329.0538645,
+      "last_ok": 1797778329.053866,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/KwyKG1eKz4F003x": {
+      "hits": 1,
+      "entry_id": "tmdb_214756",
+      "title": "Ted 2",
+      "server": "Streamtape",
+      "last_try": 1797778356.3819547,
+      "last_ok": 1797778356.381956,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/RwPvbPYBa8TdRoz": {
+      "hits": 1,
+      "entry_id": "tmdb_760497",
+      "title": "La partida de go",
+      "server": "Streamtape",
+      "last_try": 1797778385.0920708,
+      "last_ok": 1797778385.0920718,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/7naf5o3jblul": {
+      "hits": 1,
+      "entry_id": "tmdb_281281",
+      "title": "GIGN: Unidad de élite S01E04",
+      "server": "VOE",
+      "last_try": 1797778413.208062,
+      "last_ok": 1797778413.2080631,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/xZ4ZMxve32skBv1": {
+      "hits": 1,
+      "entry_id": "tmdb_1294203",
+      "title": "Culpa Mía: Londres",
+      "server": "Streamtape",
+      "last_try": 1797778442.1735616,
+      "last_ok": 1797778442.1735628,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/fkpyt7agu9yg": {
+      "hits": 1,
+      "entry_id": "tmdb_1361774",
+      "title": "The Dink: Pasión por el pickleball",
+      "server": "VOE",
+      "last_try": 1797778469.6631787,
+      "last_ok": 1797778469.6631808,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/llyuhu3ceunw": {
+      "hits": 0,
+      "entry_id": "tmdb_1032372",
+      "title": "Sangre fría",
+      "server": "VOE",
+      "last_try": 1797778477.8734064,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/gamaehp6jkkn": {
+      "hits": 1,
+      "entry_id": "tmdb_397",
+      "title": "Beso Francés",
+      "server": "VOE",
+      "last_try": 1797778507.7824397,
+      "last_ok": 1797778507.7824407,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/kPGylex368iOXoO": {
+      "hits": 1,
+      "entry_id": "tmdb_338562",
+      "title": "La ley de Alicia S01E05",
+      "server": "Streamtape",
+      "last_try": 1797778534.703476,
+      "last_ok": 1797778534.7034771,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/867WoGqG1afokOL": {
+      "hits": 1,
+      "entry_id": "tmdb_3597",
+      "title": "Sé lo que hicieron el verano pasado",
+      "server": "Streamtape",
+      "last_try": 1797778562.922363,
+      "last_ok": 1797778562.9223645,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/mcybbx0vx4af": {
+      "hits": 1,
+      "entry_id": "tmdb_4442",
+      "title": "Los Hermanos Grimm",
+      "server": "VOE",
+      "last_try": 1797778591.6037917,
+      "last_ok": 1797778591.6037931,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/GGMPlAlJdPU11ey": {
+      "hits": 1,
+      "entry_id": "tmdb_1487317",
+      "title": "Lo dejamos acá",
+      "server": "Streamtape",
+      "last_try": 1797778619.6666036,
+      "last_ok": 1797778619.6666048,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/llq4rZPxlbs78RK": {
+      "hits": 1,
+      "entry_id": "tmdb_507244",
+      "title": "Cazadores Del Fin Del Mundo",
+      "server": "Streamtape",
+      "last_try": 1797778647.0261478,
+      "last_ok": 1797778647.0261497,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/g0rAD4gDrmH3Am": {
+      "hits": 1,
+      "entry_id": "tmdb_19908",
+      "title": "Tierra de zombies",
+      "server": "Streamtape",
+      "last_try": 1797778674.4204004,
+      "last_ok": 1797778674.4204023,
       "last_status": "OK"
     }
   }
