@@ -1,0 +1,6771 @@
+1
+00:00:09,040 --> 00:00:11,899
+[avión]
+
+2
+00:00:12,000 --> 00:00:14,240
+[música apacible]
+
+3
+00:00:54,880 --> 00:00:55,881
+[puerta abierta]
+
+4
+00:00:57,720 --> 00:00:58,721
+[puerta cerrada]
+
+5
+00:01:22,920 --> 00:01:27,320
+[conversaciones indistintas
+de estudiantes]
+
+6
+00:01:28,720 --> 00:01:30,280
+[sirena de barco]
+
+7
+00:01:35,520 --> 00:01:40,400
+<i># Hace ya algún tiempo que vivo sin ti #</i>
+
+8
+00:01:41,360 --> 00:01:46,040
+<i># Y aún no me acostumbro,
+¿por qué voy a mentir? #</i>
+
+9
+00:01:47,280 --> 00:01:52,440
+<i># Juntos acordamos mejor separarnos #</i>
+
+10
+00:01:52,960 --> 00:01:57,360
+<i># Hoy sé que no puedo seguir así #</i>
+
+11
+00:01:59,600 --> 00:02:04,299
+<i># Intenté olvidarte y no lo conseguí #</i>
+
+12
+00:02:04,400 --> 00:02:06,499
+- ¿Raquel Mendoza?
+- Sí.
+
+13
+00:02:06,600 --> 00:02:07,579
+- Ten.
+- Gracias.
+
+14
+00:02:07,680 --> 00:02:08,920
+De nada. Hasta luego.
+
+15
+00:02:11,200 --> 00:02:16,339
+<i># La casa vacía, ni luz ni alegría #</i>
+
+16
+00:02:16,440 --> 00:02:21,560
+<i>[canta al unísono] # Estoy muerto en vida
+si no estás aquí #</i>
+
+17
+00:02:24,520 --> 00:02:31,520
+<i># Dime que sientes lo mismo que yo #</i>
+
+18
+00:02:32,960 --> 00:02:37,000
+<i>[Ares y Raquel al unísono]
+# Dime que me quieres, dímelo #</i>
+
+19
+00:02:39,760 --> 00:02:42,560
+<i>[Raquel canta al unísono]
+# Cuando zarpa el amor #</i>
+
+20
+00:02:43,080 --> 00:02:47,800
+<i># Navega a ciegas,
+es quien lleva el timón #</i>
+
+21
+00:02:48,680 --> 00:02:52,699
+<i># Y cuando sube la marea al corazón, #</i>
+
+22
+00:02:52,800 --> 00:02:57,499
+<i># sabe que el viento sopla a su... #</i>
+
+23
+00:02:57,600 --> 00:02:58,619
+[Ares] ¿Me escuchas?
+
+24
+00:02:58,720 --> 00:03:00,059
+[Profesora ininteligible]
+
+25
+00:03:00,160 --> 00:03:02,019
+[Ares] Si quieres, estudiamos juntos.
+
+26
+00:03:02,120 --> 00:03:05,320
+<i>#...por cambiar el rumbo que marcó #</i>
+
+27
+00:03:06,000 --> 00:03:08,459
+<i>[Raquel canta bajo al unísono]
+# Para los dos... #</i>
+
+28
+00:03:08,560 --> 00:03:10,579
+[voz distorsionada de la Profesora]
+
+29
+00:03:10,680 --> 00:03:13,059
+<i># Cuando zarpa el amor #</i>
+
+30
+00:03:13,160 --> 00:03:14,161
+[ríe]
+
+31
+00:03:15,120 --> 00:03:17,480
+[Ares] El resto vas a tener
+que imaginártelo tú.
+
+32
+00:03:18,080 --> 00:03:19,120
+Cierra los ojos.
+
+33
+00:03:20,360 --> 00:03:21,560
+Imagina que estoy ahí.
+
+34
+00:03:22,760 --> 00:03:24,520
+Y entro por la puerta de tu clase.
+
+35
+00:03:26,600 --> 00:03:28,419
+Y que estoy ahí, pero nadie nos ve.
+
+36
+00:03:28,520 --> 00:03:31,019
+<i>#...brilla la ilusión otra vez #</i>
+
+37
+00:03:31,120 --> 00:03:36,419
+<i># Siento escalofríos
+cuando estoy contigo #</i>
+
+38
+00:03:36,520 --> 00:03:40,720
+<i># Acerca tus manos y acaríciame #</i>
+
+39
+00:03:44,080 --> 00:03:48,819
+<i>[Ares canta] # Dime que sientes #</i>
+
+40
+00:03:48,920 --> 00:03:51,320
+<i># lo mismo que yo #</i>
+
+41
+00:03:52,320 --> 00:03:55,400
+<i>[Ares y Raquel al unísono]
+# Dime que me quieres, dímelo #</i>
+
+42
+00:03:59,400 --> 00:04:01,939
+<i># Cuando zarpa el amor, #</i>
+
+43
+00:04:02,040 --> 00:04:07,240
+<i># navega a ciegas,
+es quien lleva el timón #</i>
+
+44
+00:04:08,080 --> 00:04:11,819
+<i># Y cuando sube la marea al corazón, #</i>
+
+45
+00:04:11,920 --> 00:04:17,520
+<i># sabe que el viento sopla a su favor #</i>
+
+46
+00:04:18,320 --> 00:04:20,979
+<i># No podemos hacer nada #</i>
+
+47
+00:04:21,080 --> 00:04:24,360
+<i># por cambiar el rumbo que marcó #</i>
+
+48
+00:04:25,160 --> 00:04:27,640
+<i># para los dos #</i>
+
+49
+00:04:28,360 --> 00:04:30,659
+[Raquel entrecortada] ¿Ares? ¿Me escuchas?
+
+50
+00:04:30,760 --> 00:04:32,939
+<i># Cuando zarpa el amor #</i>
+
+51
+00:04:33,040 --> 00:04:34,041
+[Raquel] ¿Ares?
+
+52
+00:04:36,840 --> 00:04:37,841
+[pitido de conexión]
+
+53
+00:04:41,880 --> 00:04:42,881
+[suspira]
+
+54
+00:04:46,960 --> 00:04:48,240
+[suspira]
+
+55
+00:05:01,440 --> 00:05:03,960
+[música nostálgica]
+
+56
+00:05:07,480 --> 00:05:08,579
+[móvil en vibración]
+
+57
+00:05:08,680 --> 00:05:11,880
+[Profesora] Algunos autores
+consideran Cervantes un antisistema,
+
+58
+00:05:13,000 --> 00:05:16,200
+y, atención, porque es que tienen
+motivos para hacerlo.
+
+59
+00:05:17,280 --> 00:05:18,760
+Carga contra los políticos,
+
+60
+00:05:19,840 --> 00:05:21,819
+carga contra la empresa privada,
+
+61
+00:05:21,920 --> 00:05:25,939
+e incluso se atreve a poner
+en boca de un personaje femenino
+
+62
+00:05:26,040 --> 00:05:27,080
+que nació libre.
+
+63
+00:05:29,000 --> 00:05:34,200
+Para ser del siglo XVI, podríamos decir
+que estaba bastante avanzado.
+
+64
+00:05:36,960 --> 00:05:38,160
+Señorita Mendoza,
+
+65
+00:05:38,800 --> 00:05:41,139
+a no ser que esté usted
+hablando con Cervantes...
+
+66
+00:05:41,240 --> 00:05:43,499
+- [ríen]
+- le aconsejo que guarde el móvil.
+
+67
+00:05:43,600 --> 00:05:47,979
+[en inglés] Hay que poner una mano aquí
+y la otra aquí, y hacer presión.
+
+68
+00:05:48,080 --> 00:05:51,880
+¿Alguien sabe cuántas repeticiones
+se hacen antes de hacer el boca a boca?
+
+69
+00:05:52,720 --> 00:05:53,721
+¿Ares?
+
+70
+00:05:55,480 --> 00:05:57,240
+¿Sabes la respuesta?
+
+71
+00:05:58,000 --> 00:06:00,920
+[Ares] Es fácil dejarse llevar
+cuando todo va bien.
+
+72
+00:06:01,400 --> 00:06:02,499
+[chica en inglés] Son...
+
+73
+00:06:02,600 --> 00:06:04,579
+[Ares] Pero cuando las cosas se tuercen...
+
+74
+00:06:04,680 --> 00:06:05,619
+Excelente. Gracias.
+
+75
+00:06:05,720 --> 00:06:07,960
+Empiezas a cuestionarte... todo.
+
+76
+00:06:08,840 --> 00:06:11,659
+[Profesor continúa hablando de fondo]
+
+77
+00:06:11,760 --> 00:06:13,499
+[Ares] ¿Estoy donde quiero estar?
+
+78
+00:06:13,600 --> 00:06:14,720
+¿Soy quien quiero ser?
+
+79
+00:06:15,960 --> 00:06:17,059
+¿Valgo para serlo?
+
+80
+00:06:17,160 --> 00:06:18,161
+<i>SUSPENSO</i>
+
+81
+00:06:18,640 --> 00:06:21,259
+[conversaciones ininteligibles]
+
+82
+00:06:21,360 --> 00:06:22,920
+¿Quién decidió que estudiara Medicina?
+
+83
+00:06:24,800 --> 00:06:26,800
+[graznidos de gaviotas]
+
+84
+00:06:28,120 --> 00:06:28,939
+¿Fui yo
+
+85
+00:06:29,040 --> 00:06:31,499
+o fue aquel Ares
+que me gustaría haber sido?
+
+86
+00:06:31,600 --> 00:06:35,019
+[voces animadas de estudiantes en inglés]
+
+87
+00:06:35,120 --> 00:06:37,480
+<i>RECIENTES</i>
+
+88
+00:06:39,720 --> 00:06:42,280
+[brindan jubilosos]
+
+89
+00:06:43,480 --> 00:06:48,040
+[conversaciones animadas y risas]
+
+90
+00:06:48,920 --> 00:06:50,480
+[vibración de móvil]
+
+91
+00:06:53,280 --> 00:06:54,179
+[chica] ¡Ey, Ares!
+
+92
+00:06:54,280 --> 00:06:57,120
+[conversaciones ininteligibles]
+
+93
+00:07:07,760 --> 00:07:10,280
+- [rechinar de llaves]
+- [ladrido lejano]
+
+94
+00:07:10,880 --> 00:07:12,920
+[continúa música nostálgica]
+
+95
+00:07:20,240 --> 00:07:21,960
+[móvil en vibración]
+
+96
+00:07:32,800 --> 00:07:34,160
+[suspira]
+
+97
+00:07:37,000 --> 00:07:39,219
+[Ares] Y lo único que me viene a la cabeza
+
+98
+00:07:39,320 --> 00:07:41,360
+es la distancia que hay entre nosotros.
+
+99
+00:07:42,400 --> 00:07:44,379
+[conversación ininteligible]
+
+100
+00:07:44,480 --> 00:07:45,520
+[móvil en vibración]
+
+101
+00:07:47,160 --> 00:07:49,160
+[hablan en inglés]
+
+102
+00:07:50,400 --> 00:07:53,120
+[Ares] Los 2.000 kilómetros
+que me separan de Barcelona.
+
+103
+00:07:54,840 --> 00:07:56,099
+Que me separan de ti.
+
+104
+00:07:56,200 --> 00:07:59,400
+- [barullo lejano]
+- [continúa música nostálgica]
+
+105
+00:08:00,320 --> 00:08:02,440
+[Ares] Y no puedo parar de preguntarme si...
+
+106
+00:08:03,440 --> 00:08:06,760
+si seguir con esto es la opción correcta
+o sólo ha sido la inercia.
+
+107
+00:08:08,040 --> 00:08:09,041
+No lo sé.
+
+108
+00:08:11,440 --> 00:08:13,360
+No sé qué hago aquí, ni por qué vine...
+
+109
+00:08:14,160 --> 00:08:15,680
+ni si puedo continuar.
+
+110
+00:08:16,560 --> 00:08:18,480
+Lo que sí sé es que necesito verte.
+
+111
+00:08:26,600 --> 00:08:27,699
+[fin de la música]
+
+112
+00:08:27,800 --> 00:08:32,200
+- [chica tararea]
+- [agua corriendo]
+
+113
+00:08:34,960 --> 00:08:36,139
+[Ares suspira]
+
+114
+00:08:36,240 --> 00:08:39,859
+La literatura es siempre
+una expedición a la verdad,
+
+115
+00:08:39,960 --> 00:08:42,939
+y la verdad es agotadora.
+
+116
+00:08:43,040 --> 00:08:46,099
+- [ríen]
+- Ay, por eso os merecéis las vacaciones.
+
+117
+00:08:46,200 --> 00:08:47,459
+[vitorean y aplauden]
+
+118
+00:08:47,560 --> 00:08:51,240
+[Profesora] Pero hacedme un favor
+y no lo olvidéis todo durante el verano.
+
+119
+00:08:52,200 --> 00:08:55,059
+Raquel Mendoza.
+¿Puedo hablar un momento contigo?
+
+120
+00:08:55,160 --> 00:08:56,019
+Sí.
+
+121
+00:08:56,120 --> 00:08:58,419
+[conversaciones animadas y risas]
+
+122
+00:08:58,520 --> 00:09:02,560
+Es una pena que te hayas pasado el curso
+mirando el móvil en clase.
+
+123
+00:09:04,440 --> 00:09:05,979
+- Lo siento.
+- Es una pena
+
+124
+00:09:06,080 --> 00:09:08,539
+porque, así, en general,
+
+125
+00:09:08,640 --> 00:09:12,280
+me gustaría que mis mejores alumnos
+fueran los que escribieran mejor,
+
+126
+00:09:13,000 --> 00:09:14,720
+y me temo que no es así.
+
+127
+00:09:19,160 --> 00:09:20,161
+[suspira]
+
+128
+00:09:20,880 --> 00:09:23,240
+Tu texto, A través de mi ventana,
+
+129
+00:09:25,160 --> 00:09:26,161
+está muy bien.
+
+130
+00:09:26,640 --> 00:09:28,240
+Me jode, pero está muy bien.
+
+131
+00:09:33,800 --> 00:09:38,440
+Mira, es el mail de una amiga editora.
+Envíale el texto cuando llegues a casa.
+
+132
+00:09:39,360 --> 00:09:40,361
+¿Eh?
+
+133
+00:09:41,080 --> 00:09:43,939
+Y cuando te convoque a una reunión,
+
+134
+00:09:44,040 --> 00:09:45,880
+haz el favor de apagar el móvil.
+
+135
+00:09:46,480 --> 00:09:47,481
+[suspira] Ay...
+
+136
+00:09:51,720 --> 00:09:54,360
+[conversaciones indistintas]
+
+137
+00:09:55,480 --> 00:09:56,560
+[suspira]
+
+138
+00:09:57,160 --> 00:09:59,019
+[Raquel] Sabes que eso no cuela, ¿no?
+
+139
+00:09:59,120 --> 00:10:01,259
+Sí, lo sospeché
+cuando me echaron de clase.
+
+140
+00:10:01,360 --> 00:10:02,899
+Me ha pasado una cosa muy guay.
+
+141
+00:10:03,000 --> 00:10:06,259
+Le dijiste a Ares que quieres
+una relación abierta, lo sabía.
+
+142
+00:10:06,360 --> 00:10:07,459
+No quiero eso.
+
+143
+00:10:07,560 --> 00:10:11,139
+Si en la hoguera de San Juan
+quemo los apuntes sobre Dante,
+
+144
+00:10:11,240 --> 00:10:12,680
+¿a qué círculo del infierno iría?
+
+145
+00:10:13,480 --> 00:10:16,219
+No lo sé, dímelo tú.
+Tú eres el alumno de matrícula.
+
+146
+00:10:16,320 --> 00:10:19,160
+Pero no el que mejor escribe.
+¿Qué haces por San Juan?
+
+147
+00:10:20,080 --> 00:10:21,081
+Me quedo en casa.
+
+148
+00:10:21,520 --> 00:10:23,720
+Vaya. Directa al último círculo.
+
+149
+00:10:25,200 --> 00:10:27,899
+Le había prometido a mi madre
+que me quedaría con ella,
+
+150
+00:10:28,000 --> 00:10:29,480
+así que me quedo con ella.
+
+151
+00:10:30,120 --> 00:10:31,280
+Ya.
+
+152
+00:10:32,360 --> 00:10:36,160
+Pues avísame
+si cambias de opinión, o de excusa.
+
+153
+00:10:38,400 --> 00:10:40,080
+[chico] Nos vemos en el infierno.
+
+154
+00:10:41,920 --> 00:10:44,800
+¿Me vas a contar,
+o no me voy a enterar nunca?
+
+155
+00:10:45,880 --> 00:10:47,859
+No tengo nada que contarte, Dani.
+
+156
+00:10:47,960 --> 00:10:50,659
+Eso ha sido como ver
+porno para bibliotecarios, Raquel.
+
+157
+00:10:50,760 --> 00:10:52,800
+- Estaban tonteando.
+- No.
+
+158
+00:10:53,640 --> 00:10:55,299
+[burlona] Te estás poniendo roja.
+
+159
+00:10:55,400 --> 00:10:58,619
+Daniela, es un compañero de clase
+y ya está.
+
+160
+00:10:58,720 --> 00:11:02,019
+Te ha invitado a una noche de San Juan,
+no te ha pedido matrimonio.
+
+161
+00:11:02,120 --> 00:11:03,059
+Pero no quiero.
+
+162
+00:11:03,160 --> 00:11:06,899
+¿No quieres tú o la Raquel del pasado,
+enamorada del pijo de su vecino?
+
+163
+00:11:07,000 --> 00:11:09,000
+- Daniela...
+- No sé lo que le ves a Ares.
+
+164
+00:11:09,640 --> 00:11:10,899
+A saber qué hace por ahí.
+
+165
+00:11:11,000 --> 00:11:14,739
+La que no quiere soy yo, ¿vale?
+Esta Raquel. Yo.
+
+166
+00:11:14,840 --> 00:11:15,841
+Lo que tú digas.
+
+167
+00:11:16,440 --> 00:11:19,339
+Pero a mí lo de encontrar
+el hombre de tu vida a la primera
+
+168
+00:11:19,440 --> 00:11:23,320
+y morirme sólo habiendo estado con él,
+perdóname, pero me suena a mala opción.
+
+169
+00:11:24,840 --> 00:11:27,139
+Llevas meses enganchada al móvil, Raquel.
+
+170
+00:11:27,240 --> 00:11:29,800
+Una noche de San Juan
+no le hará daño a nadie.
+
+171
+00:11:32,040 --> 00:11:33,160
+[suspira]
+
+172
+00:11:42,400 --> 00:11:44,520
+[música suave expectante]
+
+173
+00:11:45,000 --> 00:11:46,001
+[exhala nerviosa]
+
+174
+00:11:49,680 --> 00:11:52,760
+[mujer] Bueno, Gregory,
+disfruta de las vacaciones. Cuídate.
+
+175
+00:12:05,760 --> 00:12:08,819
+- ¿No vas a decirme hola?
+- [chica grita y ríe]
+
+176
+00:12:08,920 --> 00:12:10,040
+[sobresaltada] Eh...
+
+177
+00:12:16,640 --> 00:12:17,641
+[ríe]
+
+178
+00:12:23,560 --> 00:12:25,560
+[música emotiva]
+
+179
+00:12:29,400 --> 00:12:32,240
+[suena "Eclipse total" de Aries]
+
+180
+00:13:05,400 --> 00:13:06,299
+[Daniela] ¡Yoshua!
+
+181
+00:13:06,400 --> 00:13:08,579
+¡Corre, es urgente! Te lo juro.
+
+182
+00:13:08,680 --> 00:13:10,360
+Llevo media hora buscándote.
+
+183
+00:13:11,240 --> 00:13:12,979
+- ¿Dónde está tu móvil?
+- ¿Qué pasa?
+
+184
+00:13:13,080 --> 00:13:15,779
+- Adivina quién ha vuelto.
+- No sé, ¿las Spice Girls?
+
+185
+00:13:15,880 --> 00:13:16,881
+Ares Hidalgo.
+
+186
+00:13:18,040 --> 00:13:19,041
+¿Qué vamos a hacer?
+
+187
+00:13:21,200 --> 00:13:23,200
+[conversación ininteligible]
+
+188
+00:13:25,160 --> 00:13:26,520
+Lo que hemos hecho siempre.
+
+189
+00:13:27,680 --> 00:13:28,819
+- Estar ahí.
+- ¿Dónde?
+
+190
+00:13:28,920 --> 00:13:31,120
+Daniela, donde sea. Al lado de Raquel.
+
+191
+00:13:34,440 --> 00:13:35,419
+[Yoshi jadea]
+
+192
+00:13:35,520 --> 00:13:37,579
+Puedo saber dónde. Tengo contactos.
+
+193
+00:13:37,680 --> 00:13:38,699
+- Vamos.
+- No.
+
+194
+00:13:38,800 --> 00:13:40,339
+- Súbete, por favor.
+- Vale.
+
+195
+00:13:40,440 --> 00:13:42,360
+- ¿No tenías tanta prisa?
+- Vale, vale.
+
+196
+00:13:43,400 --> 00:13:45,200
+Si me rompo una uña, la pagas tú.
+
+197
+00:13:46,040 --> 00:13:48,379
+Me estoy clavando el manillar en el coño.
+
+198
+00:13:48,480 --> 00:13:50,480
+¿Lo dices como algo positivo o negativo?
+
+199
+00:13:50,960 --> 00:13:52,880
+Dame 100 metros para decidirme.
+
+200
+00:13:54,720 --> 00:13:55,721
+[Daniela ríe]
+
+201
+00:13:56,320 --> 00:13:59,339
+<i># Tengo un abrigo de piel... #</i>
+
+202
+00:13:59,440 --> 00:14:01,880
+- [Raquel] ¿Adónde vamos?
+- [Ares] De vacaciones.
+
+203
+00:14:02,440 --> 00:14:05,939
+- [Raquel] Si el lunes trabajo.
+- [Ares] Yo tengo intensivo de verano.
+
+204
+00:14:06,040 --> 00:14:07,320
+[Raquel] Vale, ¿entonces?
+
+205
+00:14:08,200 --> 00:14:09,240
+Necesitaba verte.
+
+206
+00:14:10,000 --> 00:14:11,339
+Aunque sólo sea un poco.
+
+207
+00:14:11,440 --> 00:14:13,019
+[la canción suena por la radio]
+
+208
+00:14:13,120 --> 00:14:15,219
+He pasado por tu casa y te he cogido ropa.
+
+209
+00:14:15,320 --> 00:14:16,520
+Ah, ¿estaba mi madre?
+
+210
+00:14:17,000 --> 00:14:18,001
+Mm... No.
+
+211
+00:14:18,720 --> 00:14:19,721
+¿Y cómo has entrado?
+
+212
+00:14:21,960 --> 00:14:23,880
+Bueno, me conozco bien las ventanas.
+
+213
+00:14:25,000 --> 00:14:26,001
+[ríen suavemente]
+
+214
+00:14:27,080 --> 00:14:28,899
+<i>#...por volverte a ver #</i>
+
+215
+00:14:29,000 --> 00:14:33,219
+<i># Y no sé por qué me acuerdo de noche #</i>
+
+216
+00:14:33,320 --> 00:14:37,539
+<i># Y no sé
+por qué te busco en los postres #</i>
+
+217
+00:14:37,640 --> 00:14:41,600
+<i># No sé por qué #</i>
+
+218
+00:14:49,280 --> 00:14:50,560
+[graznidos de gaviotas]
+
+219
+00:14:51,480 --> 00:14:52,960
+[llave en cerradura]
+
+220
+00:14:58,200 --> 00:15:01,560
+Vale. Déjalo todo por aquí, ¿vale?
+Yo voy abriendo abajo.
+
+221
+00:15:03,240 --> 00:15:04,241
+[Ares susurra] Vale.
+
+222
+00:15:19,440 --> 00:15:20,840
+[puerta abierta]
+
+223
+00:15:22,400 --> 00:15:23,800
+[ruido de cajones]
+
+224
+00:15:30,320 --> 00:15:31,419
+[puerta cerrada]
+
+225
+00:15:31,520 --> 00:15:33,859
+[Raquel] ¿Y esta niña? ¿Quién es?
+
+226
+00:15:33,960 --> 00:15:37,419
+[Ares] Claudia. Su madre trabajaba
+para nosotros y siempre estábamos juntos.
+
+227
+00:15:37,520 --> 00:15:38,659
+[Raquel] ¿Es pelirroja?
+
+228
+00:15:38,760 --> 00:15:40,139
+[puerta corredera abierta]
+
+229
+00:15:40,240 --> 00:15:41,280
+¿Vienes?
+
+230
+00:15:45,160 --> 00:15:47,040
+[graznidos de gaviotas]
+
+231
+00:15:57,240 --> 00:15:58,680
+El pueblo queda aquí al lado
+
+232
+00:15:59,160 --> 00:16:01,640
+y el domingo es la fiesta de San Juan.
+Podemos ir.
+
+233
+00:16:02,120 --> 00:16:04,200
+¿Me has traído aquí para impresionarme?
+
+234
+00:16:04,960 --> 00:16:07,120
+No, no era mi intención.
+
+235
+00:16:10,120 --> 00:16:11,121
+[Raquel carraspea]
+
+236
+00:16:20,400 --> 00:16:21,840
+¿Tienes la clave del wifi?
+
+237
+00:16:26,560 --> 00:16:28,800
+¿Y si...? [susurra ininteligible]
+
+238
+00:16:29,840 --> 00:16:31,320
+Tengo que mandar un mail.
+
+239
+00:16:36,560 --> 00:16:37,561
+Vale.
+
+240
+00:16:38,080 --> 00:16:40,859
+- ¿Sí?
+- Pues, muy bien.
+
+241
+00:16:40,960 --> 00:16:42,859
+[música emotiva]
+
+242
+00:16:42,960 --> 00:16:44,760
+[portazo]
+
+243
+00:16:46,080 --> 00:16:47,600
+- [Ares] ¿Hola?
+- [ruidos]
+
+244
+00:16:49,080 --> 00:16:51,560
+- Espera. Voy a ver si hay alguien, ¿vale?
+- Vale.
+
+245
+00:17:01,480 --> 00:17:02,481
+[Ares] ¿Hola?
+
+246
+00:17:06,320 --> 00:17:07,321
+Ah...
+
+247
+00:17:12,920 --> 00:17:13,739
+[ruido metálico]
+
+248
+00:17:13,840 --> 00:17:14,920
+[Claudia] Hola...
+
+249
+00:17:16,920 --> 00:17:18,480
+- Que...
+- [Ares] ¿Qué haces aquí?
+
+250
+00:17:19,200 --> 00:17:20,201
+[Artemis] ¿Y tú?
+
+251
+00:17:20,840 --> 00:17:22,080
+[golpes en el tragaluz]
+
+252
+00:17:25,360 --> 00:17:27,720
+- ¡Hola! Nos ha invitado mi novio.
+- ¡Hola!
+
+253
+00:17:32,640 --> 00:17:34,019
+[resopla]
+
+254
+00:17:34,120 --> 00:17:36,120
+[suena "Cold War" de Cautious Clay]
+
+255
+00:17:42,520 --> 00:17:43,800
+[inaudible]
+
+256
+00:19:06,840 --> 00:19:09,720
+[continúa "Cold War"]
+
+257
+00:20:02,160 --> 00:20:03,059
+[fin de la música]
+
+258
+00:20:03,160 --> 00:20:04,520
+[Raquel] ¿Así?
+
+259
+00:20:06,600 --> 00:20:07,419
+[Ares] Espera.
+
+260
+00:20:07,520 --> 00:20:09,419
+[jadean]
+
+261
+00:20:09,520 --> 00:20:10,521
+¿Mejor?
+
+262
+00:20:10,840 --> 00:20:12,200
+[jadean]
+
+263
+00:20:14,480 --> 00:20:15,481
+[Ares jadea]
+
+264
+00:20:15,840 --> 00:20:17,779
+- ¿Estás bien?
+- [exhala]
+
+265
+00:20:17,880 --> 00:20:19,059
+Sí.
+
+266
+00:20:19,160 --> 00:20:21,600
+- Sí, ¿y tú?
+- Sí.
+
+267
+00:20:23,280 --> 00:20:24,840
+Creo que estoy un poco cansada.
+
+268
+00:20:26,280 --> 00:20:28,200
+[jadea] Y... yo también.
+
+269
+00:20:36,720 --> 00:20:39,600
+Supongo que es normal.
+Hace mucho tiempo que no nos vemos.
+
+270
+00:20:40,640 --> 00:20:41,641
+Sí.
+
+271
+00:20:42,960 --> 00:20:43,961
+Sí.
+
+272
+00:20:44,920 --> 00:20:46,920
+[graznidos de gaviotas]
+
+273
+00:20:48,880 --> 00:20:51,219
+[oleaje]
+
+274
+00:20:51,320 --> 00:20:53,360
+[música pop lejana]
+
+275
+00:20:56,760 --> 00:20:58,059
+[Raquel ríe]
+
+276
+00:20:58,160 --> 00:20:59,339
+¿Qué?
+
+277
+00:20:59,440 --> 00:21:01,299
+- Que sabe a mí.
+- ¿Sí?
+
+278
+00:21:01,400 --> 00:21:02,440
+- Sí.
+- A ver.
+
+279
+00:21:03,760 --> 00:21:05,160
+- [ríe]
+- Mm...
+
+280
+00:21:16,640 --> 00:21:17,960
+Te he echado de menos.
+
+281
+00:21:20,320 --> 00:21:21,321
+Mucho.
+
+282
+00:21:30,400 --> 00:21:35,280
+Si en estos meses nos hemos perdido,
+vamos a buscarnos hasta encontrarnos.
+
+283
+00:21:36,280 --> 00:21:37,281
+¿Vale?
+
+284
+00:21:38,080 --> 00:21:39,081
+Vale.
+
+285
+00:21:41,200 --> 00:21:44,419
+- Se me hace difícil seguir así.
+- [Artemis] Así, ¿cómo?
+
+286
+00:21:44,520 --> 00:21:47,299
+Estás ocultando nuestra relación, Artemis.
+
+287
+00:21:47,400 --> 00:21:48,899
+- [Claudia resopla]
+- [titubea]
+
+288
+00:21:49,000 --> 00:21:51,080
+- Es absurdo.
+- No estoy ocultando nada.
+
+289
+00:21:51,920 --> 00:21:52,979
+[golpes en la puerta]
+
+290
+00:21:53,080 --> 00:21:54,081
+[Apolo] Artemis.
+
+291
+00:21:55,000 --> 00:21:56,539
+[chasquea la lengua y suspira]
+
+292
+00:21:56,640 --> 00:21:57,720
+[Apolo] Artemis.
+
+293
+00:22:00,920 --> 00:22:01,739
+[golpes]
+
+294
+00:22:01,840 --> 00:22:02,960
+- Artemis.
+- [resopla]
+
+295
+00:22:05,520 --> 00:22:06,521
+[golpes]
+
+296
+00:22:08,880 --> 00:22:10,139
+[Claudia suspira]
+
+297
+00:22:10,240 --> 00:22:13,499
+- Tu hermano tiene esto hecho un desastre.
+- ¿Y sabes dónde está?
+
+298
+00:22:13,600 --> 00:22:14,680
+No, ni idea.
+
+299
+00:22:15,480 --> 00:22:18,760
+- ¿Puedo ayudarte en algo?
+- [Apolo] Quería pedirle un condón.
+
+300
+00:22:24,200 --> 00:22:25,201
+[Claudia suspira]
+
+301
+00:22:26,040 --> 00:22:27,240
+¿Con uno te basta?
+
+302
+00:22:28,080 --> 00:22:30,360
+Mejor llévate dos, o tres...
+
+303
+00:22:34,320 --> 00:22:35,321
+[inaudible]
+
+304
+00:22:40,960 --> 00:22:41,961
+[resopla]
+
+305
+00:22:44,600 --> 00:22:48,019
+¿Te crees que tus hermanos
+son idiotas? Lo saben de sobra.
+
+306
+00:22:48,120 --> 00:22:51,699
+- Pues entonces ya está, ¿no?
+- Ocultar lo que tenemos es ridículo.
+
+307
+00:22:51,800 --> 00:22:54,139
+Sabes cómo son mis padres.
+Lo que nos enseñaron.
+
+308
+00:22:54,240 --> 00:22:56,339
+Sé lo que os enseñaron, estaba ahí.
+
+309
+00:22:56,440 --> 00:22:57,441
+Pues...
+
+310
+00:22:58,920 --> 00:23:00,539
+Pues quizá ese es el problema.
+
+311
+00:23:00,640 --> 00:23:02,699
+[música tensa suave]
+
+312
+00:23:02,800 --> 00:23:04,979
+Trabajo para tu familia,
+estudio por las noches,
+
+313
+00:23:05,080 --> 00:23:08,219
+ayudo a mi madre
+y aún encuentro tiempo para estar contigo.
+
+314
+00:23:08,320 --> 00:23:10,280
+Pero si para ti soy "la del servicio",
+
+315
+00:23:10,880 --> 00:23:14,179
+está claro que no vale la pena
+seguir agotada las 24 horas del día.
+
+316
+00:23:14,280 --> 00:23:17,040
+Espera, espera, espera, espera.
+
+317
+00:23:19,360 --> 00:23:20,361
+¿Qué hago?
+
+318
+00:23:20,880 --> 00:23:24,139
+Deja de actuar como un Hidalgo
+y empieza a hacerlo como un novio.
+
+319
+00:23:24,240 --> 00:23:25,920
+Si lo nuestro va en serio,
+
+320
+00:23:26,920 --> 00:23:28,240
+actúa en consecuencia.
+
+321
+00:23:31,040 --> 00:23:32,400
+Lo nuestro va en serio, sí.
+
+322
+00:23:33,120 --> 00:23:34,121
+¿Sí?
+
+323
+00:23:35,720 --> 00:23:37,920
+- ¿Seguro?
+- Sí.
+
+324
+00:23:39,480 --> 00:23:40,720
+Lo voy a hacer, ¿vale?
+
+325
+00:23:46,760 --> 00:23:47,699
+[resopla frustrada]
+
+326
+00:23:47,800 --> 00:23:52,619
+<i># No necesito que vengas #</i>
+
+327
+00:23:52,720 --> 00:23:56,859
+<i># a decirme que tenga un poquito... #</i>
+
+328
+00:23:56,960 --> 00:23:58,979
+- ¿Qué tal el curso?
+- No he ido a clase.
+
+329
+00:23:59,080 --> 00:24:01,960
+- [Daniela] ¡Traigo pizza!
+- ¿Y tú, has aprendido a nadar?
+
+330
+00:24:03,200 --> 00:24:05,619
+[Daniela] La de peperoni es mía.
+Ni te acerques.
+
+331
+00:24:05,720 --> 00:24:08,179
+- [Daniela y Apolo ininteligible]
+- Casi me matas.
+
+332
+00:24:08,280 --> 00:24:11,480
+Un sustito para los Hidalgo,
+pero un gran paso para la Humanidad.
+
+333
+00:24:12,520 --> 00:24:16,259
+[Raquel] Sí.
+Qué guay comer pizza frente al mar, ¿no?
+
+334
+00:24:16,360 --> 00:24:17,699
+Qué bien que hayáis venido.
+
+335
+00:24:17,800 --> 00:24:19,459
+- ¿Cuál?
+- [Raquel] Vegetal.
+
+336
+00:24:19,560 --> 00:24:22,120
+- [Daniela] ¿Vegetal?
+- Alguien tenía que vigilarte.
+
+337
+00:24:23,200 --> 00:24:24,800
+Artemis quiere deciros algo.
+
+338
+00:24:32,600 --> 00:24:35,419
+- [titubea]
+- [Juan] ¡Que alguien llame a la Policía!
+
+339
+00:24:35,520 --> 00:24:39,160
+[ríe] Una panda de holgazanes
+está haciendo uso de mis bienes.
+
+340
+00:24:39,920 --> 00:24:41,659
+[Artemis] ¿No volabais esta mañana?
+
+341
+00:24:41,760 --> 00:24:44,339
+[Sofía] El Hotel de Grecia se ha inundado.
+
+342
+00:24:44,440 --> 00:24:47,339
+Hemos visto en el perfil de Apolo
+que estabais aquí.
+
+343
+00:24:47,440 --> 00:24:49,920
+Qué bien que hayáis traído
+a alguien del servicio.
+
+344
+00:24:50,480 --> 00:24:53,859
+Claudia, trae un par de copas de cava
+para celebrar que estamos juntos.
+
+345
+00:24:53,960 --> 00:24:55,920
+- Hola, hijo.
+- ¿Tú también quieres una?
+
+346
+00:24:56,960 --> 00:24:58,840
+- Sí, por favor.
+- [Juan] ¿Y tú, Ares?
+
+347
+00:24:59,520 --> 00:25:02,920
+No. Claudia, mejor trae copas para todos.
+
+348
+00:25:04,840 --> 00:25:07,139
+- [Daniela] ¿Agua?
+- [Raquel] Sí, porfa.
+
+349
+00:25:07,240 --> 00:25:08,440
+¿Quién eres tú?
+
+350
+00:25:09,840 --> 00:25:10,841
+El soltero de oro.
+
+351
+00:25:12,640 --> 00:25:13,641
+- [Raquel ríe]
+- Mm.
+
+352
+00:25:15,360 --> 00:25:17,080
+[canto de pájaros]
+
+353
+00:25:29,120 --> 00:25:31,200
+[oleaje]
+
+354
+00:25:32,720 --> 00:25:33,760
+[teclea]
+
+355
+00:25:44,080 --> 00:25:45,219
+[notificación de móvil]
+
+356
+00:25:45,320 --> 00:25:46,480
+[suspira]
+
+357
+00:26:05,840 --> 00:26:07,000
+[notificación de móvil]
+
+358
+00:26:16,240 --> 00:26:17,241
+[ríe]
+
+359
+00:26:25,480 --> 00:26:26,640
+[notificación de móvil]
+
+360
+00:26:32,400 --> 00:26:33,520
+[teclea]
+
+361
+00:26:55,040 --> 00:26:56,760
+[Yoshi] Los novios son pasajeros.
+
+362
+00:26:57,480 --> 00:26:59,200
+Los amigos son para siempre.
+
+363
+00:27:04,360 --> 00:27:06,360
+[continúa oleaje]
+
+364
+00:27:30,000 --> 00:27:31,001
+[Ares] ¿Quieres?
+
+365
+00:27:32,880 --> 00:27:34,640
+[Artemis] ¿Qué tenemos, cinco años?
+
+366
+00:27:35,560 --> 00:27:36,561
+¿Quieres?
+
+367
+00:27:39,480 --> 00:27:40,960
+¿Me irá bien para dormir?
+
+368
+00:27:42,080 --> 00:27:43,520
+Te irá bien para pensar.
+
+369
+00:27:45,720 --> 00:27:46,960
+[Artemis suspira]
+
+370
+00:27:49,560 --> 00:27:52,160
+- [Artemis chasquea la lengua]
+- [tintineo]
+
+371
+00:27:54,040 --> 00:27:56,360
+[Artemis bebe]
+
+372
+00:28:00,160 --> 00:28:01,840
+[ríe] No me acordaba del sabor.
+
+373
+00:28:11,120 --> 00:28:12,480
+¿Tú qué tal por Estocolmo?
+
+374
+00:28:15,400 --> 00:28:17,400
+[música emotiva suave]
+
+375
+00:28:21,200 --> 00:28:22,201
+No lo sé.
+
+376
+00:28:24,000 --> 00:28:25,001
+[susurra] No lo sé.
+
+377
+00:28:33,800 --> 00:28:37,240
+Siempre habrá sitio para ti en Alpha 3.
+Lo sabes, ¿no?
+
+378
+00:28:42,640 --> 00:28:43,960
+Tú recuérdalo, ¿no?
+
+379
+00:28:47,640 --> 00:28:50,739
+<i>- # Te recordaré... #
+- # Te recordaré #</i>
+
+380
+00:28:50,840 --> 00:28:53,979
+<i>#...siempre por el beso #</i>
+
+381
+00:28:54,080 --> 00:28:57,459
+<i>- # que me diste allí #
+- # Que me diste allí #</i>
+
+382
+00:28:57,560 --> 00:29:02,899
+<i># En el aeropuerto, cogiendo aquel vuelo #</i>
+
+383
+00:29:03,000 --> 00:29:05,779
+<i>- # directo a Janeiro #
+- # Directo a Janeiro #</i>
+
+384
+00:29:05,880 --> 00:29:06,881
+[motor en marcha]
+
+385
+00:29:08,040 --> 00:29:09,680
+<i># Lo pasamos bien #</i>
+
+386
+00:29:10,880 --> 00:29:14,520
+<i># tomando cachaza y mirando el mar #</i>
+
+387
+00:29:15,640 --> 00:29:21,760
+<i># En Copacabana,
+no me imaginaba ciudad más animada #</i>
+
+388
+00:29:23,840 --> 00:29:27,320
+<i># Fuimos a lugares con bastante encanto #</i>
+
+389
+00:29:28,800 --> 00:29:31,440
+<i># Me sentía en la peli de Marisol #</i>
+
+390
+00:29:33,480 --> 00:29:37,499
+<i># Un punto de giro
+con un toque dramático #</i>
+
+391
+00:29:37,600 --> 00:29:43,459
+<i># Mirando a los ojos
+del Cristo redentor, #</i>
+
+392
+00:29:43,560 --> 00:29:48,139
+<i># me di cuenta yo de que no era amor #</i>
+
+393
+00:29:48,240 --> 00:29:50,019
+[fin de la canción]
+
+394
+00:29:50,120 --> 00:29:51,121
+[Raquel] ¿Hola?
+
+395
+00:29:52,600 --> 00:29:53,601
+Anna.
+
+396
+00:29:57,000 --> 00:29:58,059
+¿Hola?
+
+397
+00:29:58,160 --> 00:30:02,139
+- [Gregory] Está cerrado todavía.
+- Es sólo para unas botellas de agua.
+
+398
+00:30:02,240 --> 00:30:03,899
+¿Te has pensado una excusa mejor?
+
+399
+00:30:04,000 --> 00:30:06,339
+[suena música rock por la radio]
+
+400
+00:30:06,440 --> 00:30:10,400
+Tu madre. Le prometiste que estarías
+con ella estos días, ¿recuerdas?
+
+401
+00:30:10,880 --> 00:30:11,881
+Sí.
+
+402
+00:30:12,720 --> 00:30:13,800
+Estáis por aquí.
+
+403
+00:30:14,320 --> 00:30:15,299
+[asiente]
+
+404
+00:30:15,400 --> 00:30:16,401
+El finde.
+
+405
+00:30:16,880 --> 00:30:18,840
+[Gregory ríe] Ya.
+
+406
+00:30:20,600 --> 00:30:23,680
+- [ruido de cajas]
+- Este es el restaurante de mis padres.
+
+407
+00:30:24,320 --> 00:30:28,240
+Normalmente curro, pero si quieres,
+llámame y hacemos algo con o sin tu madre.
+
+408
+00:30:29,800 --> 00:30:32,160
+- [pasos acercándose]
+- [Ares] Esto sigue igual.
+
+409
+00:30:34,160 --> 00:30:35,200
+Ares.
+
+410
+00:30:35,680 --> 00:30:39,099
+- Gregory. Hace mucho que no nos vemos.
+- Dos veranos.
+
+411
+00:30:39,200 --> 00:30:40,739
+Sí. El pasado no viniste.
+
+412
+00:30:40,840 --> 00:30:42,080
+No, estaba fuera.
+
+413
+00:30:42,920 --> 00:30:43,960
+[Gregory] Ah.
+
+414
+00:30:45,080 --> 00:30:48,059
+Te presento a la futura Nobel
+en Literatura, Raquel Mendoza.
+
+415
+00:30:48,160 --> 00:30:49,320
+Vamos juntos a clase.
+
+416
+00:30:52,040 --> 00:30:53,480
+Encantado. Soy Ares.
+
+417
+00:30:54,560 --> 00:30:57,659
+Yo de ti le pediría un autógrafo
+antes de que se vuelva famosa.
+
+418
+00:30:57,760 --> 00:30:58,859
+¿Y eso?
+
+419
+00:30:58,960 --> 00:31:01,299
+Bueno, es la mejor de la clase
+
+420
+00:31:01,400 --> 00:31:03,480
+y la culpable de que me guste la carrera.
+
+421
+00:31:04,480 --> 00:31:06,819
+- Sacas dieces tú solito.
+- Para impresionarte.
+
+422
+00:31:06,920 --> 00:31:08,440
+Y, aun así, no lo consigo.
+
+423
+00:31:09,120 --> 00:31:12,200
+Siempre su madre de por medio.
+Medio año intentándolo, y nada.
+
+424
+00:31:12,760 --> 00:31:13,761
+Tu madre, ¿por?
+
+425
+00:31:14,560 --> 00:31:15,920
+Yo ya me voy.
+
+426
+00:31:17,040 --> 00:31:18,360
+Casi casi la tienes, ¿no?
+
+427
+00:31:19,760 --> 00:31:21,939
+Sabemos qué pasa
+cuando alguien intenta ligar
+
+428
+00:31:22,040 --> 00:31:23,720
+y, casualmente, apareces por ahí.
+
+429
+00:31:26,680 --> 00:31:28,120
+Prometo no entrometerme.
+
+430
+00:31:28,640 --> 00:31:30,560
+[oleaje]
+
+431
+00:31:34,680 --> 00:31:35,720
+Te dejas el agua.
+
+432
+00:31:38,040 --> 00:31:39,240
+No tiene gracia.
+
+433
+00:31:40,600 --> 00:31:41,800
+[ríen]
+
+434
+00:31:43,320 --> 00:31:47,680
+[suena "Cuando calienta el sol"
+de Hermanos Rigual]
+
+435
+00:31:57,280 --> 00:32:04,040
+<i># Cuando calienta el sol
+aquí en la playa, #</i>
+
+436
+00:32:04,520 --> 00:32:11,000
+<i># siento tu cuerpo vibrar cerca de mí #</i>
+
+437
+00:32:12,400 --> 00:32:14,779
+<i># Es tu palpitar, #</i>
+
+438
+00:32:14,880 --> 00:32:18,619
+<i># es tu cara, es tu pelo, #</i>
+
+439
+00:32:18,720 --> 00:32:20,499
+<i># son tus besos, #</i>
+
+440
+00:32:20,600 --> 00:32:26,040
+<i># me estremezco #</i>
+
+441
+00:32:26,840 --> 00:32:31,480
+<i># Cuando calienta el sol
+aquí en la playa... #</i>
+
+442
+00:32:32,360 --> 00:32:33,361
+[risas]
+
+443
+00:32:34,200 --> 00:32:40,840
+<i>#...siento tu cuerpo vibrar cerca de mí #</i>
+
+444
+00:32:41,480 --> 00:32:44,139
+<i># Es tu palpitar, #</i>
+
+445
+00:32:44,240 --> 00:32:47,659
+<i># tu recuerdo, mi locura, #</i>
+
+446
+00:32:47,760 --> 00:32:49,459
+<i>- # mi delirio... #
+- ¿Vamos a nadar?</i>
+
+447
+00:32:49,560 --> 00:32:51,219
+<i>#...me estremezco #</i>
+
+448
+00:32:51,320 --> 00:32:52,619
+- [Claudia] ¿Güisqui?
+- Sí.
+
+449
+00:32:52,720 --> 00:32:55,179
+[continúa canción de fondo]
+
+450
+00:32:55,280 --> 00:32:59,040
+[Juan] Oye, Sofía, ¿quieres comer
+algo aquí o nos vamos a un restaurante?
+
+451
+00:32:59,680 --> 00:33:01,320
+Mejor decide tú, que yo...
+
+452
+00:33:01,960 --> 00:33:02,819
+[Raquel ríe]
+
+453
+00:33:02,920 --> 00:33:04,480
+[zambullida]
+
+454
+00:33:10,360 --> 00:33:13,099
+<i># Cuando calienta el sol... #</i>
+
+455
+00:33:13,200 --> 00:33:17,379
+<i>- [Ares] Sígueme.
+- #...aquí en la playa... #</i>
+
+456
+00:33:17,480 --> 00:33:18,499
+[Raquel] ¡Espérame!
+
+457
+00:33:18,600 --> 00:33:20,600
+[transición a sonido de fondo marino]
+
+458
+00:33:46,080 --> 00:33:48,800
+[Ares jadea]
+
+459
+00:33:57,600 --> 00:33:58,819
+No me mires así, bruja.
+
+460
+00:33:58,920 --> 00:34:01,880
+[música emotiva suave]
+
+461
+00:34:07,400 --> 00:34:09,280
+He estado pensando en lo que dijimos.
+
+462
+00:34:12,280 --> 00:34:14,240
+Lo de buscarnos hasta encontrarnos.
+
+463
+00:34:17,680 --> 00:34:19,000
+¿Y qué has pensado?
+
+464
+00:34:19,600 --> 00:34:20,601
+He pensado...
+
+465
+00:34:22,160 --> 00:34:24,560
+que podrías empezar a buscar por aquí.
+
+466
+00:34:38,760 --> 00:34:40,760
+[continúa música emotiva]
+
+467
+00:35:46,160 --> 00:35:47,320
+[oleaje fuerte]
+
+468
+00:35:50,560 --> 00:35:52,120
+[chica] ¡Ares!
+
+469
+00:35:54,680 --> 00:35:55,960
+¡Ey!
+
+470
+00:35:57,800 --> 00:35:58,960
+¡Ares!
+
+471
+00:35:59,600 --> 00:36:00,601
+¡Ey!
+
+472
+00:36:01,280 --> 00:36:02,281
+¡Por acá!
+
+473
+00:36:09,320 --> 00:36:11,800
+- [en francés] Une serviette, monsieur?
+- Gracias.
+
+474
+00:36:16,920 --> 00:36:18,939
+[chica en inglés] ¡Madre mía!
+
+475
+00:36:19,040 --> 00:36:21,299
+- ¿Cómo estás?
+- [Ares en inglés] Bien. ¿Y tú?
+
+476
+00:36:21,400 --> 00:36:24,019
+[chica] Me alegro de verte.
+[en español] ¿Cómo estás?
+
+477
+00:36:24,120 --> 00:36:26,240
+- [en español] ¿Qué tal?
+- Bien, todo bien.
+
+478
+00:36:27,000 --> 00:36:29,059
+Tú... debes ser Raquel.
+
+479
+00:36:29,160 --> 00:36:32,259
+Un gusto. Vera, encantada de conocerte.
+
+480
+00:36:32,360 --> 00:36:34,080
+Ares no ha parado de hablar de ti.
+
+481
+00:36:35,040 --> 00:36:36,779
+Ella es mi madre, Camila.
+
+482
+00:36:36,880 --> 00:36:38,779
+- ¿Te acuerdas que te conté, ma?
+- ¡Sí!
+
+483
+00:36:38,880 --> 00:36:41,459
+Ay, tenía muchas ganas de conocerte.
+
+484
+00:36:41,560 --> 00:36:43,819
+He oído muchas cosas
+de Alpha 3, cosas buenas.
+
+485
+00:36:43,920 --> 00:36:46,819
+Mi padre y mi hermano
+llevan la empresa. El mérito es suyo.
+
+486
+00:36:46,920 --> 00:36:48,539
+Igual de rebelde que Vera.
+
+487
+00:36:48,640 --> 00:36:51,979
+- Por eso hacen buena pareja, ¿no?
+- [Vera] Mamá. No le hagan caso.
+
+488
+00:36:52,080 --> 00:36:55,779
+Últimamente dice lo que le da la gana,
+y como que ya no tiene modales.
+
+489
+00:36:55,880 --> 00:36:58,779
+No tendré modales, pero tengo ojos.
+
+490
+00:36:58,880 --> 00:37:01,040
+- [Vera en inglés] Madre mía.
+- [Camila ríe]
+
+491
+00:37:02,200 --> 00:37:03,520
+Sigan, sigan. Perdón.
+
+492
+00:37:05,800 --> 00:37:06,619
+Bueno...
+
+493
+00:37:06,720 --> 00:37:07,960
+[Juan] Sí. Sí, sí...
+
+494
+00:37:10,520 --> 00:37:14,360
+No, no, bueno...
+Mujer, que estoy de vacaciones.
+
+495
+00:37:15,240 --> 00:37:16,800
+[Sofía] Te va a dar algo, Juan.
+
+496
+00:37:17,880 --> 00:37:19,000
+Qué... ¿Qué haces aquí?
+
+497
+00:37:19,560 --> 00:37:20,659
+¿En mi yate?
+
+498
+00:37:20,760 --> 00:37:22,779
+[ríe] No pues, este...
+
+499
+00:37:22,880 --> 00:37:26,459
+Mi mamá hace un tour por el Mediterráneo
+cada verano. No sé si te conté.
+
+500
+00:37:26,560 --> 00:37:30,419
+Pero recordé que me dijiste que ibas
+a estar por aquí, entonces pues me uní.
+
+501
+00:37:30,520 --> 00:37:34,179
+[Vera ríe] Pero era más para chequearla,
+porque la última vez, en Venecia,
+
+502
+00:37:34,280 --> 00:37:38,040
+casi se nos cae por la borda.
+Fue un susto, ¿no? Hubieras visto.
+
+503
+00:37:38,880 --> 00:37:39,881
+[ríe]
+
+504
+00:37:41,120 --> 00:37:43,459
+Mi madre también estuvo
+en Venecia una vez.
+
+505
+00:37:43,560 --> 00:37:45,539
+Ah... Mucho turista, ¿no? Es como...
+
+506
+00:37:45,640 --> 00:37:46,699
+- Vera...
+- ¿Qué?
+
+507
+00:37:46,800 --> 00:37:49,659
+No... Me encanta.
+Es broma, me encanta. Amo Venecia.
+
+508
+00:37:49,760 --> 00:37:53,400
+En serio. Con todo ese turismo.
+Tu madre tiene muy buen gusto. En serio.
+
+509
+00:37:53,880 --> 00:37:56,600
+Y, bueno, si tú eres su hija,
+ella ha de ser muy guapa.
+
+510
+00:37:57,640 --> 00:37:58,499
+Gracias.
+
+511
+00:37:58,600 --> 00:38:00,979
+- Ares es afortunado.
+- [chico] Voulez boire quelque chose?
+
+512
+00:38:01,080 --> 00:38:04,139
+¿Por qué no se quedan a cenar?
+Dominique es un chef excelente.
+
+513
+00:38:04,240 --> 00:38:07,659
+- [ríe] Cuisine "française". ¿Os apetece?
+- [la corrige] "Française".
+
+514
+00:38:07,760 --> 00:38:09,459
+- "Française".
+- [Dominique] Ça va.
+
+515
+00:38:09,560 --> 00:38:10,920
+"Française". [ríe]
+
+516
+00:38:11,400 --> 00:38:12,401
+¿Os apetece?
+
+517
+00:38:15,000 --> 00:38:16,520
+- Pues sí.
+- [celebra jubilosa]
+
+518
+00:38:23,720 --> 00:38:25,979
+[música suave de fondo]
+
+519
+00:38:26,080 --> 00:38:28,939
+- [Vera] ¿Arte? Pues claro. Me encanta.
+- [Apolo] Sí.
+
+520
+00:38:29,040 --> 00:38:30,179
+[Vera] ¿Y tú qué haces?
+
+521
+00:38:30,280 --> 00:38:32,739
+[Yoshi] Mis padres
+se piensan que hago Derecho.
+
+522
+00:38:32,840 --> 00:38:34,219
+¿Y qué haces en realidad?
+
+523
+00:38:34,320 --> 00:38:36,739
+- Pensar qué hacer.
+- [Vera ríe] Me encanta.
+
+524
+00:38:36,840 --> 00:38:37,979
+Todo te encanta, ¿no?
+
+525
+00:38:38,080 --> 00:38:40,720
+Pues bueno, Raquel
+no me ha contado todavía.
+
+526
+00:38:41,240 --> 00:38:45,379
+- [Raquel] Yo hago Filología.
+- [Vera] Mm... Una humanista.
+
+527
+00:38:45,480 --> 00:38:48,440
+[ríe] Déjame que adivine...
+también te encanta.
+
+528
+00:38:49,040 --> 00:38:52,600
+Bueno, pero ¿cómo es estar
+con una mente tan científica como este?
+
+529
+00:38:53,440 --> 00:38:56,339
+Raquel fue la que le convenció
+para estudiar Medicina.
+
+530
+00:38:56,440 --> 00:38:58,099
+- [Vera] ¿Sí?
+- Bueno, pero era...
+
+531
+00:38:58,200 --> 00:39:00,099
+Es porque es lo que le gusta.
+
+532
+00:39:00,200 --> 00:39:03,080
+Ay, pero qué linda.
+Qué considerada, eso dice mucho de ti.
+
+533
+00:39:03,680 --> 00:39:05,840
+- ¿Tú qué habrías hecho?
+- ¿Con Ares?
+
+534
+00:39:06,480 --> 00:39:07,481
+[pensativa] Mm...
+
+535
+00:39:08,640 --> 00:39:11,819
+Creo que lo hubiera amarrado
+y quedármelo para mí, ¿no?
+
+536
+00:39:11,920 --> 00:39:12,979
+Claro.
+
+537
+00:39:13,080 --> 00:39:16,059
+[Vera] No, es broma.
+Escogió muy bien con Estocolmo.
+
+538
+00:39:16,160 --> 00:39:18,699
+El nivel de fiestas está
+a la misma exigencia que los estudios.
+
+539
+00:39:18,800 --> 00:39:20,499
+Ah. Suena coherente, claro.
+
+540
+00:39:20,600 --> 00:39:22,699
+[Ares] Vera es mucho más fiestera que yo.
+
+541
+00:39:22,800 --> 00:39:26,419
+[niega] ¿Quién fue el que quiso
+bailar en pelotas en la nieve?
+
+542
+00:39:26,520 --> 00:39:29,139
+- ¿Cómo?
+- [Ares] Estaba muy borracho y no...
+
+543
+00:39:29,240 --> 00:39:30,339
+Por eso, güey.
+
+544
+00:39:30,440 --> 00:39:33,339
+O como cuando empalmamos
+con Farmacia y explotó el bromuro.
+
+545
+00:39:33,440 --> 00:39:36,539
+- ¿Se han visto en pelotas?
+- Lo del bromuro no fui yo tampoco...
+
+546
+00:39:36,640 --> 00:39:38,560
+[Vera ríe] De acuerdo, de acuerdo... bueno.
+
+547
+00:39:39,040 --> 00:39:41,280
+Pero ¿sabes cuál es
+la realidad de todo esto?
+
+548
+00:39:41,840 --> 00:39:45,760
+Tú tienes cara de niño bueno, ¿no?
+Según todos. Pero de bueno no tiene nada.
+
+549
+00:39:47,640 --> 00:39:49,240
+¿Ah, sí? Cuéntanos.
+
+550
+00:39:50,680 --> 00:39:54,099
+No, o sea, en realidad
+él es muy bueno. Hasta aburre.
+
+551
+00:39:54,200 --> 00:39:57,099
+- Tienes suerte, Raquel.
+- Raquel publicará su primera novela.
+
+552
+00:39:57,200 --> 00:39:58,459
+- [Daniela] Sí.
+- Sí.
+
+553
+00:39:58,560 --> 00:40:01,200
+Lleva todo el curso
+revisándola y trabajando en ella.
+
+554
+00:40:01,840 --> 00:40:03,080
+No me habías dicho nada.
+
+555
+00:40:04,520 --> 00:40:05,419
+Es que...
+
+556
+00:40:05,520 --> 00:40:08,499
+[Yoshi] En la editorial
+esperan el mail con el manuscrito.
+
+557
+00:40:08,600 --> 00:40:10,259
+[Vera] ¡Qué noticia! Felicidades.
+
+558
+00:40:10,360 --> 00:40:13,019
+[Yoshi] Deberíais leerla.
+Se llama A través de mi ventana.
+
+559
+00:40:13,120 --> 00:40:14,299
+[Apolo] ¿Y de qué va?
+
+560
+00:40:14,400 --> 00:40:17,040
+- Es la historia de Raquel con...
+- Yoshi, para.
+
+561
+00:40:18,120 --> 00:40:19,680
+[agua vertida]
+
+562
+00:40:21,280 --> 00:40:22,281
+Perdón.
+
+563
+00:40:24,400 --> 00:40:25,840
+[casi inaudible] Mierda.
+
+564
+00:40:27,840 --> 00:40:31,739
+- [Yoshi] Es buenísima, ¿no? La novela.
+- [Apolo] ¿Y cuándo pensáis entregarla?
+
+565
+00:40:31,840 --> 00:40:34,160
+[risas y conversación ininteligible]
+
+566
+00:40:35,080 --> 00:40:36,081
+[Vera] Ey.
+
+567
+00:40:37,480 --> 00:40:38,481
+[suspira]
+
+568
+00:40:38,800 --> 00:40:40,080
+Es hermoso, ¿no?
+
+569
+00:40:41,960 --> 00:40:43,619
+- Lo siento.
+- ¿Por qué?
+
+570
+00:40:43,720 --> 00:40:45,499
+Yo acaparé toda la conversación.
+
+571
+00:40:45,600 --> 00:40:48,760
+Tú vas a publicar tu novela
+y nosotros hablando de fiestas...
+
+572
+00:40:50,000 --> 00:40:51,320
+No voy a publicar nada.
+
+573
+00:40:52,760 --> 00:40:54,840
+No he hablado con la editorial siquiera.
+
+574
+00:40:57,680 --> 00:40:58,681
+¿Por quién escribes?
+
+575
+00:40:59,440 --> 00:41:01,800
+Dicen que siempre hay un "quién", ¿no?
+
+576
+00:41:02,320 --> 00:41:03,640
+¿Cuál es el tuyo?
+
+577
+00:41:06,680 --> 00:41:07,681
+Mi padre.
+
+578
+00:41:08,560 --> 00:41:09,561
+Era escritor.
+
+579
+00:41:11,360 --> 00:41:12,400
+¿Era?
+
+580
+00:41:13,320 --> 00:41:15,040
+Murió cuando yo era pequeña.
+
+581
+00:41:19,840 --> 00:41:22,400
+El mío nos abandonó a mí y a mi madre.
+
+582
+00:41:23,080 --> 00:41:25,080
+Luego, mi mamá conoció a Carlos y...
+
+583
+00:41:25,680 --> 00:41:28,280
+todo bien.
+Pero en realidad yo sólo crecí con ella.
+
+584
+00:41:30,360 --> 00:41:31,960
+[música emotiva suave]
+
+585
+00:41:32,640 --> 00:41:36,200
+Mira, yo sé que me acabas
+de conocer y todo. [ríe]
+
+586
+00:41:36,760 --> 00:41:39,800
+Pero créeme que te entiendo
+con lo de la novela, ¿no?
+
+587
+00:41:40,760 --> 00:41:43,219
+Llevo estudiando Medicina
+por un año ya, casi,
+
+588
+00:41:43,320 --> 00:41:46,160
+y todavía no sé
+si en serio es porque me gusta o...
+
+589
+00:41:47,640 --> 00:41:49,720
+es porque le hubiera gustado a mi padre.
+
+590
+00:41:51,120 --> 00:41:54,200
+Es como que los que no están
+a veces pesan más que los que sí.
+
+591
+00:41:56,440 --> 00:41:57,560
+[Raquel suspira]
+
+592
+00:41:58,640 --> 00:41:59,939
+Pero tú tómate tu tiempo.
+
+593
+00:42:00,040 --> 00:42:03,840
+O sea, con el mail y todo eso.
+Vas a estar bien.
+
+594
+00:42:09,440 --> 00:42:12,699
+[suena "Silbando"
+de Silvestre Montez y Sus Guantanameros]
+
+595
+00:42:12,800 --> 00:42:14,219
+[Apolo] Daniela, es mi copa.
+
+596
+00:42:14,320 --> 00:42:15,819
+- ¿Cómo?
+- Que esa es mi copa.
+
+597
+00:42:15,920 --> 00:42:17,760
+Pues ya no. Lo siento, cariño.
+
+598
+00:42:22,920 --> 00:42:26,280
+[gritos y barullo]
+
+599
+00:42:31,200 --> 00:42:33,160
+[gritan jubilosos al son de la música]
+
+600
+00:42:33,920 --> 00:42:36,139
+<i># Sólo soy un canto negro #</i>
+
+601
+00:42:36,240 --> 00:42:38,019
+<i># de la madrugada #</i>
+
+602
+00:42:38,120 --> 00:42:39,859
+<i># Soy un canto negro #</i>
+
+603
+00:42:39,960 --> 00:42:41,960
+<i># de la madrugada #</i>
+
+604
+00:42:49,520 --> 00:42:50,840
+[orina]
+
+605
+00:42:54,480 --> 00:42:56,440
+[chico 1] Hola, hola.
+
+606
+00:42:57,000 --> 00:42:58,920
+- ¿Qué tal?
+- [chica] Venga, va. Fuera.
+
+607
+00:43:03,840 --> 00:43:05,720
+[chico 2] Pajaritos a sus nidos.
+
+608
+00:43:06,720 --> 00:43:07,960
+[chico 1] Venga, fuera.
+
+609
+00:43:10,640 --> 00:43:11,459
+[puerta cerrada]
+
+610
+00:43:11,560 --> 00:43:12,659
+[música tensa]
+
+611
+00:43:12,760 --> 00:43:15,459
+- [chico 2] Mira este.
+- [chica] No se entera de nada.
+
+612
+00:43:15,560 --> 00:43:17,880
+[chico 2] A lo mejor le apetece jugar.
+
+613
+00:43:19,040 --> 00:43:21,539
+[chico 1] ¿Tú, qué?
+¿Buscas problemas, pequeñín?
+
+614
+00:43:21,640 --> 00:43:22,641
+[chico 2 ríe]
+
+615
+00:43:23,880 --> 00:43:26,379
+[Anna] Déjalo en paz, Borja. Es amigo mío.
+
+616
+00:43:26,480 --> 00:43:29,219
+[ríe] ¿Qué hablas, tú?
+Que no te metas, Anna.
+
+617
+00:43:29,320 --> 00:43:31,459
+[chico 2 ríe]
+
+618
+00:43:31,560 --> 00:43:33,859
+- [Anna] Que lo dejes en paz.
+- [chica] ¡Para!
+
+619
+00:43:33,960 --> 00:43:35,099
+[chico 2] ¡Puta niñata!
+
+620
+00:43:35,200 --> 00:43:37,939
+- [Borja gime] ¡Mi brazo!
+- [chica] ¡Se lo vas a romper!
+
+621
+00:43:38,040 --> 00:43:40,339
+[Borja] ¡Joder,
+que me haces daño en la muñeca!
+
+622
+00:43:40,440 --> 00:43:41,720
+[chico 2] Que lo sueltes.
+
+623
+00:43:44,280 --> 00:43:46,200
+[Borja] Ten cuidado, pequeñaja.
+
+624
+00:43:47,000 --> 00:43:48,040
+[Borja exhala]
+
+625
+00:43:51,480 --> 00:43:52,520
+Vámonos.
+
+626
+00:43:58,760 --> 00:43:59,761
+[puerta cerrada]
+
+627
+00:44:00,840 --> 00:44:02,680
+[Anna] Se creen que esto es su casa.
+
+628
+00:44:04,560 --> 00:44:05,561
+Bueno...
+
+629
+00:44:06,080 --> 00:44:07,480
+Me flipa el anillo.
+
+630
+00:44:08,120 --> 00:44:11,000
+- ¿De dónde es?
+- Venía de regalo en una bolsa de patatas.
+
+631
+00:44:13,240 --> 00:44:14,241
+[susurra] Ah...
+
+632
+00:44:16,160 --> 00:44:17,299
+Interesante.
+
+633
+00:44:17,400 --> 00:44:20,419
+[puerta abierta y cerrada]
+
+634
+00:44:20,520 --> 00:44:21,760
+[Daniela] ¿Qué tal Vera?
+
+635
+00:44:23,200 --> 00:44:24,760
+[Raquel] Muy bien. Muy maja.
+
+636
+00:44:25,400 --> 00:44:28,240
+Se lo ha pasado muy bien con Ares
+este curso, más que tú.
+
+637
+00:44:29,200 --> 00:44:30,880
+Deja de meter mierda, te conozco.
+
+638
+00:44:31,480 --> 00:44:33,920
+- No me fío de ella.
+- Pues fíate de Ares.
+
+639
+00:44:34,920 --> 00:44:36,219
+Déjame dudar de él por ti.
+
+640
+00:44:36,320 --> 00:44:37,640
+Son sólo amigos.
+
+641
+00:44:43,880 --> 00:44:46,360
+[conversaciones indistintas]
+
+642
+00:44:48,640 --> 00:44:50,640
+[música animada]
+
+643
+00:44:54,280 --> 00:44:56,379
+[conversación ininteligible]
+
+644
+00:44:56,480 --> 00:44:59,080
+[ríen]
+
+645
+00:45:05,080 --> 00:45:06,400
+[agua corriendo]
+
+646
+00:45:07,160 --> 00:45:09,160
+[música relajada suave de fondo]
+
+647
+00:45:26,160 --> 00:45:27,379
+Has hablado mucho con Vera.
+
+648
+00:45:27,480 --> 00:45:30,019
+- ¿Qué?
+- Con Vera, que has hablado mucho, digo.
+
+649
+00:45:30,120 --> 00:45:32,080
+Ah, sí... no sé.
+
+650
+00:45:32,680 --> 00:45:34,000
+¿Y qué te ha contado?
+
+651
+00:45:35,840 --> 00:45:36,841
+[Raquel] Nada.
+
+652
+00:45:49,160 --> 00:45:50,320
+[notificación de móvil]
+
+653
+00:45:56,320 --> 00:45:57,480
+[pantalla desbloqueada]
+
+654
+00:46:02,480 --> 00:46:03,680
+<i>¿QUÉ COÑO?</i>
+
+655
+00:46:06,360 --> 00:46:07,560
+[música emotiva]
+
+656
+00:46:09,840 --> 00:46:11,440
+[oleaje]
+
+657
+00:46:38,720 --> 00:46:40,000
+Son sólo amigos.
+
+658
+00:46:43,280 --> 00:46:45,699
+Son sólo amigos. Son sólo amigos.
+
+659
+00:46:45,800 --> 00:46:47,280
+[Raquel] Son sólo amigos.
+
+660
+00:46:49,240 --> 00:46:51,240
+[motores en marcha]
+
+661
+00:46:58,120 --> 00:46:59,121
+[cremallera]
+
+662
+00:46:59,760 --> 00:47:00,800
+[Apolo] ¿Qué pasa?
+
+663
+00:47:07,160 --> 00:47:08,720
+[Vera] ¿Qué, güey? Yo manejo.
+
+664
+00:47:09,440 --> 00:47:10,419
+[Vera ríe]
+
+665
+00:47:10,520 --> 00:47:11,579
+[en inglés] Gracias.
+
+666
+00:47:11,680 --> 00:47:13,419
+[Vera en español] ¿Están listos?
+
+667
+00:47:13,520 --> 00:47:15,139
+- [Daniela] ¡Yeah!
+- [Apolo] ¡Sí!
+
+668
+00:47:15,240 --> 00:47:16,459
+[motores revolucionados]
+
+669
+00:47:16,560 --> 00:47:19,499
+- Pero ¿tú sabes llevar esto?
+- Como una moto normal, Yoshi.
+
+670
+00:47:19,600 --> 00:47:21,379
+Nunca has llevado una moto normal.
+
+671
+00:47:21,480 --> 00:47:24,699
+[suena "Te sigo esperando" de Kokoshca]
+
+672
+00:47:24,800 --> 00:47:26,219
+[ríe]
+
+673
+00:47:26,320 --> 00:47:28,480
+<i>- # Yo te sigo esperando #
+- [grita]</i>
+
+674
+00:47:31,720 --> 00:47:34,659
+<i># Me he tatuado tu nombre sin conocernos #</i>
+
+675
+00:47:34,760 --> 00:47:37,419
+<i># para que no haya dudas al conocernos #</i>
+
+676
+00:47:37,520 --> 00:47:39,880
+<i>- # Me he tatuado "tú" #
+- [gritan]</i>
+
+677
+00:47:40,440 --> 00:47:42,360
+<i># En mi brazo pone "tú" #</i>
+
+678
+00:47:44,080 --> 00:47:48,019
+<i># Pero yo me muero por abrazarte #</i>
+
+679
+00:47:48,120 --> 00:47:49,360
+[gritan y ríen]
+
+680
+00:47:51,880 --> 00:47:57,419
+<i># Y aunque me han hecho mucho daño, #</i>
+
+681
+00:47:57,520 --> 00:48:02,779
+<i># no he aprendido a hacer daño #</i>
+
+682
+00:48:02,880 --> 00:48:04,280
+<i># Lo mejor #</i>
+
+683
+00:48:05,760 --> 00:48:07,480
+<i># lo reservo #</i>
+
+684
+00:48:08,640 --> 00:48:11,219
+<i># para ti #</i>
+
+685
+00:48:11,320 --> 00:48:13,320
+<i># Para ti #</i>
+
+686
+00:48:23,000 --> 00:48:24,139
+[fin de la música]
+
+687
+00:48:24,240 --> 00:48:26,939
+- [Yoshi] ¿Seguro que es por aquí?
+- [Raquel] No lo sé.
+
+688
+00:48:27,040 --> 00:48:28,760
+No he venido aquí en mi vida.
+
+689
+00:48:33,080 --> 00:48:35,280
+[Gregory] Me imaginaba
+a tu madre más señora.
+
+690
+00:48:37,720 --> 00:48:39,360
+Anna, mi hermana.
+
+691
+00:48:39,880 --> 00:48:40,979
+Raquel y Yoshi.
+
+692
+00:48:41,080 --> 00:48:43,000
+- Hola.
+- Hola.
+
+693
+00:48:44,360 --> 00:48:48,179
+[Gregory] He quedado con Ares en la playa.
+Me ha dicho que está con su novia.
+
+694
+00:48:48,280 --> 00:48:50,720
+- [Raquel] Con su novia.
+- [Gregory] Sí.
+
+695
+00:48:51,600 --> 00:48:54,320
+¿Quién lo iba a decir?
+Ares Hidalgo, comprometido.
+
+696
+00:48:59,160 --> 00:49:00,161
+[Anna] Mm.
+
+697
+00:49:03,840 --> 00:49:06,379
+[Yoshi] Vaya con las playas secretas
+de los Hidalgo.
+
+698
+00:49:06,480 --> 00:49:07,481
+[Raquel] Hola.
+
+699
+00:49:08,520 --> 00:49:09,979
+[Anna] La historia se repite.
+
+700
+00:49:10,080 --> 00:49:12,640
+Esta vez, al menos,
+la broma ha estado bien, ¿no?
+
+701
+00:49:19,520 --> 00:49:20,521
+[Daniela ríe]
+
+702
+00:49:21,960 --> 00:49:24,800
+- [se queja] [ríe]
+- [Apolo] No os salgáis todavía.
+
+703
+00:49:26,680 --> 00:49:27,760
+[ríen]
+
+704
+00:49:39,800 --> 00:49:40,880
+[Apolo] Tengo hambre.
+
+705
+00:49:41,880 --> 00:49:44,840
+Seguro que Dominique
+ha preparado un manjar como el de ayer.
+
+706
+00:49:45,720 --> 00:49:48,059
+[Daniela] Si quieres,
+puedes pedirle una cita.
+
+707
+00:49:48,160 --> 00:49:49,400
+¿Vienes a nadar?
+
+708
+00:49:50,560 --> 00:49:52,320
+Estaba a punto de dormirme.
+
+709
+00:49:53,160 --> 00:49:54,280
+Ve tú, si quieres.
+
+710
+00:49:55,120 --> 00:49:57,240
+[Daniela y Apolo conversan de fondo]
+
+711
+00:50:18,240 --> 00:50:21,120
+[Vera y Ares ininteligible]
+
+712
+00:50:21,800 --> 00:50:23,360
+[música emotiva]
+
+713
+00:50:23,840 --> 00:50:25,680
+[Gregory] Pensaba que éramos amigos.
+
+714
+00:50:27,720 --> 00:50:29,160
+¿Quién, tú y Ares?
+
+715
+00:50:30,760 --> 00:50:31,761
+Tú y yo.
+
+716
+00:50:33,680 --> 00:50:36,400
+¿Y por qué se supone
+que no podemos seguir siéndolo?
+
+717
+00:50:37,040 --> 00:50:38,640
+¿Porque no sé nada de ti?
+
+718
+00:50:42,640 --> 00:50:44,000
+Siento lo del restaurante.
+
+719
+00:50:45,320 --> 00:50:46,600
+Ares no me dio opción.
+
+720
+00:50:47,320 --> 00:50:48,699
+Ya sabes cómo es.
+
+721
+00:50:48,800 --> 00:50:50,819
+[Vera ininteligible]
+
+722
+00:50:50,920 --> 00:50:54,640
+Hace años yo salía con Bea, una chica
+que venía con nosotros al instituto.
+
+723
+00:50:55,720 --> 00:50:59,819
+Estábamos muy enamorados hasta que...
+Ares tuvo que mostrar interés por ella.
+
+724
+00:50:59,920 --> 00:51:02,760
+- Gregory, no hace falta...
+- Salieron durante dos semanas.
+
+725
+00:51:06,040 --> 00:51:08,240
+Y, a la tercera, Ares se lio con otra.
+
+726
+00:51:25,040 --> 00:51:26,080
+¿Amigos?
+
+727
+00:51:29,880 --> 00:51:31,179
+[Gregory] Amigos.
+
+728
+00:51:31,280 --> 00:51:35,120
+- [Apolo] ¡Vamos al agua!
+- Esto de quedarse reflexivo frente al mar
+
+729
+00:51:35,840 --> 00:51:37,600
+es un poco cliché.
+
+730
+00:51:38,640 --> 00:51:40,339
+- ¿No?
+- [Daniela] ¡Ven al agua!
+
+731
+00:51:40,440 --> 00:51:43,360
+Te he estado stalkeando
+y no he encontrado nada.
+
+732
+00:51:44,040 --> 00:51:45,400
+¿Eso es un cumplido?
+
+733
+00:51:50,000 --> 00:51:51,760
+¿Quieres que nos enrollemos?
+
+734
+00:51:53,280 --> 00:51:55,000
+- No.
+- ¿No te gusto?
+
+735
+00:51:56,280 --> 00:51:58,619
+- No nos conocemos de nada.
+- ¿Hace falta?
+
+736
+00:51:58,720 --> 00:51:59,840
+Además,
+
+737
+00:52:00,920 --> 00:52:02,259
+yo sí te conozco.
+
+738
+00:52:02,360 --> 00:52:03,720
+Sé muchas cosas sobre ti.
+
+739
+00:52:04,320 --> 00:52:05,299
+¿Ah, sí? ¿Cuáles?
+
+740
+00:52:05,400 --> 00:52:06,760
+Pues sé...
+
+741
+00:52:10,560 --> 00:52:13,259
+que te gusta
+quedarte reflexivo frente al mar.
+
+742
+00:52:13,360 --> 00:52:15,680
+También sé
+que te gustan las patatas fritas.
+
+743
+00:52:17,840 --> 00:52:18,960
+¿Nos enrollamos o no?
+
+744
+00:52:19,760 --> 00:52:21,480
+¿Es así como conoces a tus ligues?
+
+745
+00:52:22,560 --> 00:52:23,720
+Me gustas.
+
+746
+00:52:24,680 --> 00:52:26,219
+Y yo a ti también te gusto.
+
+747
+00:52:26,320 --> 00:52:29,000
+- ¿Qué te hace pensar eso?
+- Pues que sigues aquí.
+
+748
+00:52:35,160 --> 00:52:36,320
+[grita]
+
+749
+00:52:39,720 --> 00:52:41,600
+[Claudia tararea]
+
+750
+00:52:42,880 --> 00:52:44,739
+[Sofía] Claudia, no encuentro el mail
+
+751
+00:52:44,840 --> 00:52:47,139
+de la reserva para esta noche,
+¿me lo reenvías?
+
+752
+00:52:47,240 --> 00:52:48,059
+[pitido]
+
+753
+00:52:48,160 --> 00:52:52,299
+Tema Grecia, habla con el de la agencia,
+y si pone pegas, me llamas.
+
+754
+00:52:52,400 --> 00:52:53,219
+[pitido]
+
+755
+00:52:53,320 --> 00:52:56,539
+Claudia, ¿dónde estás?
+Me puedes llamar, ¿por favor?
+
+756
+00:52:56,640 --> 00:52:57,459
+[pitido]
+
+757
+00:52:57,560 --> 00:52:59,520
+¿Sabes dónde está mi blusa color crema?
+
+758
+00:53:02,720 --> 00:53:05,840
+[Claudia continúa tarareando]
+
+759
+00:53:13,200 --> 00:53:14,480
+[motor revolucionado]
+
+760
+00:53:28,240 --> 00:53:30,019
+[motor apagado y tintineo de llaves]
+
+761
+00:53:30,120 --> 00:53:31,139
+[oleaje]
+
+762
+00:53:31,240 --> 00:53:33,379
+[campanadas]
+
+763
+00:53:33,480 --> 00:53:36,120
+[conversación indistinta]
+
+764
+00:53:41,040 --> 00:53:43,480
+[voces lejanas de gente del pueblo]
+
+765
+00:53:45,120 --> 00:53:46,480
+- Adiós.
+- [Artemis] Adiós
+
+766
+00:53:47,680 --> 00:53:50,000
+[suenan acordes de guitarra española]
+
+767
+00:53:51,320 --> 00:53:53,400
+[mujer canta de fondo balada flamenca]
+
+768
+00:53:54,600 --> 00:53:56,040
+[chica] ¿Qué tal?
+
+769
+00:53:57,120 --> 00:53:59,979
+Claudia, te estoy buscando
+por el pueblo, no te encuentro.
+
+770
+00:54:00,080 --> 00:54:02,019
+Me gustaría hablar contigo y...
+
+771
+00:54:02,120 --> 00:54:04,520
+<i>[Claudia canta] # Fuego pa quemarle #</i>
+
+772
+00:54:05,080 --> 00:54:10,360
+<i># Fuego pa cantarle, fuego #</i>
+
+773
+00:54:11,080 --> 00:54:13,480
+<i># Fría su mirá #</i>
+
+774
+00:54:14,040 --> 00:54:16,040
+<i># Y no me congela #</i>
+
+775
+00:54:16,560 --> 00:54:19,459
+<i># Frío corazón de piedra, #</i>
+
+776
+00:54:19,560 --> 00:54:21,659
+<i># a mi niña no la asusta #</i>
+
+777
+00:54:21,760 --> 00:54:24,800
+<i># A mi niña no desvela... #</i>
+
+778
+00:54:26,360 --> 00:54:30,080
+- Un aplauso. Ven aquí.
+- [público aplaude] ¡Olé!
+
+779
+00:54:30,880 --> 00:54:31,979
+[chico] Como siempre.
+
+780
+00:54:32,080 --> 00:54:33,619
+- [Claudia] Gracias.
+- ¿Sí o no?
+
+781
+00:54:33,720 --> 00:54:34,739
+[Claudia ríe] No.
+
+782
+00:54:34,840 --> 00:54:37,320
+- Muchas gracias.
+- [chico] Los clavas todos, ¿no?
+
+783
+00:54:39,960 --> 00:54:41,960
+[música dramática suave]
+
+784
+00:54:49,800 --> 00:54:51,800
+[motor revolucionado]
+
+785
+00:54:53,400 --> 00:54:55,200
+[chirrido de ruedas]
+
+786
+00:54:55,840 --> 00:54:58,459
+- Pruébalo.
+- [música relajada]
+
+787
+00:54:58,560 --> 00:55:01,419
+- [Ares] Joder.
+- [Vera] ¿Qué? Pensé que te iba a gustar.
+
+788
+00:55:01,520 --> 00:55:03,659
+[Ares] La menta y yo
+no somos buenos amigos.
+
+789
+00:55:03,760 --> 00:55:06,859
+Pero, oye, esto está muy bueno.
+Se nota que lo has hecho tú.
+
+790
+00:55:06,960 --> 00:55:10,259
+- ¿Estás bien?
+- [Vera] Te he puesto la menta. ¿No?
+
+791
+00:55:10,360 --> 00:55:12,259
+- [Ares] Sí.
+- [Vera] Así como fresón.
+
+792
+00:55:12,360 --> 00:55:15,760
+- [Ares] Yo sólo digo...
+- Vamos a jugar a un juego. La botella.
+
+793
+00:55:16,760 --> 00:55:19,579
+- Sabéis cómo se juega. Verdad o beso.
+- [Daniela] Vale.
+
+794
+00:55:19,680 --> 00:55:21,859
+Si la giras, decides.
+Y si te apunta, acatas.
+
+795
+00:55:21,960 --> 00:55:23,979
+- [Vera] Qué divertido.
+- El juego no es así.
+
+796
+00:55:24,080 --> 00:55:25,339
+Mi botella, mis normas.
+
+797
+00:55:25,440 --> 00:55:28,480
+- [Apolo ríe] Bueno, vale...
+- [Daniela] Venga, Raquel.
+
+798
+00:55:29,760 --> 00:55:31,400
+[Vera] A ver, a ver, a ver...
+
+799
+00:55:35,160 --> 00:55:36,760
+[Vera juguetona] Ares.
+
+800
+00:55:40,640 --> 00:55:43,120
+- [Apolo] ¿Qué?
+- ¿Verdad o beso?
+
+801
+00:55:44,200 --> 00:55:46,059
+- Verdad.
+- [Apolo] Vale, ya entiendo.
+
+802
+00:55:46,160 --> 00:55:49,339
+¿En algún momento del curso te hubiera
+gustado no estar saliendo con Ares?
+
+803
+00:55:49,440 --> 00:55:52,499
+Tú, cállate.
+La botella le ha señalado a él.
+
+804
+00:55:52,600 --> 00:55:54,120
+Eres tú quien pregunta, Ares.
+
+805
+00:55:54,920 --> 00:55:57,640
+- [Apolo] No entiendo nada.
+- ¿Por qué jugamos a esto?
+
+806
+00:55:58,480 --> 00:56:00,080
+Porque es divertido, nada más.
+
+807
+00:56:00,800 --> 00:56:02,960
+- [Apolo] Venga, va.
+- [Daniela] ¿A quién le toca?
+
+808
+00:56:09,000 --> 00:56:10,120
+[Anna] Vaya.
+
+809
+00:56:10,600 --> 00:56:12,579
+- [exclama] Me muero.
+- [Apolo] ¿Y ahora?
+
+810
+00:56:12,680 --> 00:56:14,160
+[Vera en francés] Oh Ià Ià!
+
+811
+00:56:15,360 --> 00:56:17,240
+- Bueno, vuelve a tirar.
+- Eh... No, no.
+
+812
+00:56:17,920 --> 00:56:20,739
+Está clarísimo
+dónde está apuntando. ¿Verdad o beso?
+
+813
+00:56:20,840 --> 00:56:24,219
+Pero no te puede contestar,
+no habla español. En français.
+
+814
+00:56:24,320 --> 00:56:25,619
+Ah...
+
+815
+00:56:25,720 --> 00:56:27,099
+Pues tocará beso, entonces.
+
+816
+00:56:27,200 --> 00:56:29,339
+[en francés] Dominique, es-tu dans le jeu?
+
+817
+00:56:29,440 --> 00:56:30,619
+Ça depends, je le suis?
+
+818
+00:56:30,720 --> 00:56:32,299
+Dice que sí, ¿no?
+
+819
+00:56:32,400 --> 00:56:35,299
+- [Daniela ríe]
+- [Dominique] Je n'ai pas vraiment dit ça.
+
+820
+00:56:35,400 --> 00:56:36,699
+La botella decide, amor.
+
+821
+00:56:36,800 --> 00:56:39,739
+Si c'est pour embrasser,
+je suis dans le jeu.
+
+822
+00:56:39,840 --> 00:56:41,379
+[Vera en inglés] Madre mía.
+
+823
+00:56:41,480 --> 00:56:43,760
+- ¿Qué ha dicho?
+- [Anna] Bueno, ya vale, ¿no?
+
+824
+00:56:49,040 --> 00:56:50,960
+[susurra] Prepárate.
+
+825
+00:56:52,760 --> 00:56:54,360
+[Apolo ríe] No...
+
+826
+00:56:57,080 --> 00:56:59,240
+[Daniela suspira] Ay, a ver. [ríe]
+
+827
+00:57:00,840 --> 00:57:01,960
+[Apolo] ¡Uy!
+
+828
+00:57:02,520 --> 00:57:03,659
+[ríen]
+
+829
+00:57:03,760 --> 00:57:05,779
+[titubea] La has trucado, está trucada.
+
+830
+00:57:05,880 --> 00:57:07,240
+[Vera en inglés] Madre mía.
+
+831
+00:57:07,840 --> 00:57:09,080
+Vamos, chica. Dale.
+
+832
+00:57:09,640 --> 00:57:11,560
+[murmuran y ríen]
+
+833
+00:57:12,080 --> 00:57:13,880
+[Gregory ríe] Madre mía.
+
+834
+00:57:15,240 --> 00:57:17,579
+- [Apolo] Joder.
+- [Daniela] Pinche Raquel.
+
+835
+00:57:17,680 --> 00:57:20,619
+Voy... Voy a buscar más mojitos.
+¿Alguien quiere?
+
+836
+00:57:20,720 --> 00:57:23,619
+Bueno, traigo... traigo para todos, ¿vale?
+
+837
+00:57:23,720 --> 00:57:25,920
+- [ríen]
+- [Raquel] ¡Pero, Yoshi, vuelve!
+
+838
+00:57:30,360 --> 00:57:31,960
+[jadea]
+
+839
+00:57:36,080 --> 00:57:37,081
+Joder.
+
+840
+00:57:37,960 --> 00:57:39,419
+No me hagas esto, por favor.
+
+841
+00:57:39,520 --> 00:57:41,059
+Raquel me necesita arriba.
+
+842
+00:57:41,160 --> 00:57:42,680
+Por favor, te lo suplico.
+
+843
+00:57:48,080 --> 00:57:52,320
+¿Te pones en el único sitio del barco
+que tiene pestillo y no lo echas?
+
+844
+00:57:53,480 --> 00:57:55,339
+Ahí tienes la prueba de que te gusto.
+
+845
+00:57:55,440 --> 00:57:57,320
+<i># Chica, ¿qué dices? #</i>
+
+846
+00:57:57,960 --> 00:58:00,659
+<i>- # Saoko, papi, saoko #
+- ¿Quieres alguna prueba más?</i>
+
+847
+00:58:00,760 --> 00:58:02,739
+[suena "Saoko" de Rosalía]
+
+848
+00:58:02,840 --> 00:58:05,179
+<i># Saoko, papi, saoko #</i>
+
+849
+00:58:05,280 --> 00:58:06,920
+<i># Chica, ¿qué dices? #</i>
+
+850
+00:58:07,720 --> 00:58:09,939
+<i>- # Saoko, papi, saoko #
+- [titubea] Sí.</i>
+
+851
+00:58:10,040 --> 00:58:12,299
+<i>- [Anna] Guay.
+- # Saoko, papi, saoko #</i>
+
+852
+00:58:12,400 --> 00:58:13,819
+[Anna] Tengo condones.
+
+853
+00:58:13,920 --> 00:58:16,299
+<i># Cuando pones perlas
+en el collar de Vivienne, #</i>
+
+854
+00:58:16,400 --> 00:58:19,099
+<i># es diferente,
+ya no son perlas, uh, no #</i>
+
+855
+00:58:19,200 --> 00:58:20,739
+<i># Cuando los cubitos de hielo, #</i>
+
+856
+00:58:20,840 --> 00:58:23,899
+<i># ya no es agua, ahora es hielo,
+se congela, uh, no #</i>
+
+857
+00:58:24,000 --> 00:58:28,619
+<i># Cuando es de noche en el cielo
+y se vuelve de día, ya todo eso cambió #</i>
+
+858
+00:58:28,720 --> 00:58:33,739
+<i># Cuando el caballo entra a Troya,
+tú te confías y ardió, uh, no #</i>
+
+859
+00:58:33,840 --> 00:58:36,019
+<i># Yo soy muy mía, yo me transformo #</i>
+
+860
+00:58:36,120 --> 00:58:38,339
+<i># Una mariposa, yo me transformo #</i>
+
+861
+00:58:38,440 --> 00:58:40,539
+<i># Makeup de drag queen,
+yo me transformo #</i>
+
+862
+00:58:40,640 --> 00:58:43,259
+<i># Lluvia de estrellas, yo me transformo #</i>
+
+863
+00:58:43,360 --> 00:58:45,619
+<i># Pasada de vueltas, yo m? transformo #</i>
+
+864
+00:58:45,720 --> 00:58:48,099
+<i># Como Sex Siren, yo me transformo #</i>
+
+865
+00:58:48,200 --> 00:58:50,419
+<i># Me contradigo, yo me transformo #</i>
+
+866
+00:58:50,520 --> 00:58:52,619
+<i># Soy todas las cosas, yo me transformo #</i>
+
+867
+00:58:52,720 --> 00:58:54,939
+<i># Frank me dice que abra el mundo
+como una nuez #</i>
+
+868
+00:58:55,040 --> 00:58:57,859
+<i># Si me muero, que me muera por la boca
+como muere el pez #</i>
+
+869
+00:58:57,960 --> 00:59:00,899
+<i># Sé quién soy,
+y a donde voy ya nunca se me olvida #</i>
+
+870
+00:59:01,000 --> 00:59:02,619
+<i># Yo manejo, Dios me guía #</i>
+
+871
+00:59:02,720 --> 00:59:05,539
+<i>- [jadean]
+- # El logo de LEGO, bebé #</i>
+
+872
+00:59:05,640 --> 00:59:07,859
+<i># Kim K cuando está blonde, bebé #</i>
+
+873
+00:59:07,960 --> 00:59:10,059
+<i># Un tee white con tie-dye, bebé #</i>
+
+874
+00:59:10,160 --> 00:59:12,019
+<i># La calle en Navidad, bebé #</i>
+
+875
+00:59:12,120 --> 00:59:13,019
+[gime] Raquel.
+
+876
+00:59:13,120 --> 00:59:15,619
+- [Yoshi gime]
+- [Anna jadea]
+
+877
+00:59:15,720 --> 00:59:16,721
+[Anna gime]
+
+878
+00:59:17,240 --> 00:59:18,640
+[jadean]
+
+879
+00:59:22,080 --> 00:59:23,120
+[Anna ríe]
+
+880
+00:59:27,360 --> 00:59:29,040
+[rumor de agua]
+
+881
+00:59:32,840 --> 00:59:34,120
+[ladrido lejano]
+
+882
+00:59:59,320 --> 01:00:01,160
+[música emotiva suave]
+
+883
+01:00:02,280 --> 01:00:03,600
+¿Qué tal con tu amiguito?
+
+884
+01:00:08,560 --> 01:00:09,561
+Claudia.
+
+885
+01:00:11,920 --> 01:00:13,080
+Me apetece una copa.
+
+886
+01:00:14,840 --> 01:00:16,360
+Tienes güisqui ahí.
+
+887
+01:00:17,160 --> 01:00:20,560
+Aunque quieras parecer quien no eres,
+sigues trabajando en esta casa.
+
+888
+01:00:21,040 --> 01:00:22,560
+[Claudia ríe dolida]
+
+889
+01:00:26,360 --> 01:00:29,560
+[repiqueteo de hielos y bebida vertida]
+
+890
+01:00:30,520 --> 01:00:31,600
+[pasos acercándose]
+
+891
+01:00:34,680 --> 01:00:35,880
+[Claudia aspira]
+
+892
+01:00:43,280 --> 01:00:44,281
+Vaya.
+
+893
+01:00:50,720 --> 01:00:52,179
+[Claudia suspira]
+
+894
+01:00:52,280 --> 01:00:53,720
+[música triste]
+
+895
+01:01:02,800 --> 01:01:05,040
+[restriega trapo mojado]
+
+896
+01:01:06,280 --> 01:01:07,281
+[Sofía carraspea]
+
+897
+01:01:10,200 --> 01:01:12,779
+No podemos ser
+pelirrojas las dos, ya te lo dije.
+
+898
+01:01:12,880 --> 01:01:15,240
+Podría parecer que eres de la familia.
+
+899
+01:01:16,920 --> 01:01:17,921
+Lo suyo es tinte.
+
+900
+01:01:21,280 --> 01:01:23,779
+- Estás despedida.
+- No, hijo, no...
+
+901
+01:01:23,880 --> 01:01:25,400
+Recoge tus cosas y vete.
+
+902
+01:01:27,840 --> 01:01:30,000
+- [trapo en el suelo]
+- [Claudia] Cuidado, no resbales.
+
+903
+01:01:34,040 --> 01:01:36,400
+[pasos alejándose]
+
+904
+01:01:47,520 --> 01:01:48,960
+[Claudia se detiene en seco]
+
+905
+01:01:56,000 --> 01:01:57,001
+[gruñe]
+
+906
+01:01:58,000 --> 01:01:59,001
+[Ares] Me toca.
+
+907
+01:02:00,440 --> 01:02:02,240
+- [botella gira]
+- [suspira]
+
+908
+01:02:04,880 --> 01:02:06,019
+[Apolo] Tu turno, Dani.
+
+909
+01:02:06,120 --> 01:02:07,160
+Verdad.
+
+910
+01:02:09,840 --> 01:02:11,000
+¿Preguntas tú, Raquel?
+
+911
+01:02:11,760 --> 01:02:14,139
+Eso es trampa.
+Tú misma lo has dicho antes.
+
+912
+01:02:14,240 --> 01:02:16,419
+Yo pregunto. ¿Tú me dices?
+
+913
+01:02:16,520 --> 01:02:17,521
+[Apolo] Yo alucino.
+
+914
+01:02:19,640 --> 01:02:22,539
+[susurra] Si la camisa que lleva
+la ha llevado alguien más.
+
+915
+01:02:22,640 --> 01:02:25,400
+- [Ares suspira]
+- [Gregory] Sí que se pone interesante.
+
+916
+01:02:26,560 --> 01:02:29,080
+La camisa que llevas,
+¿se la ha puesto alguien más?
+
+917
+01:02:33,720 --> 01:02:34,859
+No lo sé.
+
+918
+01:02:34,960 --> 01:02:36,859
+[Raquel] Debes decir la verdad.
+Son las normas.
+
+919
+01:02:36,960 --> 01:02:38,120
+Es la verdad, no lo sé.
+
+920
+01:02:38,600 --> 01:02:39,880
+Bueno... [suspira]
+
+921
+01:02:43,840 --> 01:02:45,880
+[botella continúa girando]
+
+922
+01:02:55,240 --> 01:02:56,459
+[suspira]
+
+923
+01:02:56,560 --> 01:02:57,561
+Verdad.
+
+924
+01:02:59,840 --> 01:03:01,059
+¿Te has acostado con él?
+
+925
+01:03:01,160 --> 01:03:03,040
+[resopla] Esto es una mierda, Raquel.
+
+926
+01:03:04,760 --> 01:03:06,680
+Tienes una foto con esa camisa.
+
+927
+01:03:07,560 --> 01:03:08,840
+¿Te has acostado con él?
+
+928
+01:03:10,960 --> 01:03:12,360
+[música emotiva triste]
+
+929
+01:03:16,440 --> 01:03:17,441
+[suspira]
+
+930
+01:03:25,320 --> 01:03:26,579
+[chasquea la lengua]
+
+931
+01:03:26,680 --> 01:03:27,720
+[jadea]
+
+932
+01:03:29,640 --> 01:03:30,720
+[gruñe]
+
+933
+01:03:31,240 --> 01:03:32,539
+[susurra] Joder.
+
+934
+01:03:32,640 --> 01:03:34,400
+- Eh...
+- [llora]
+
+935
+01:03:35,440 --> 01:03:36,441
+Eh...
+
+936
+01:03:36,800 --> 01:03:40,080
+[llora]
+
+937
+01:03:42,400 --> 01:03:44,400
+[respira fuerte]
+
+938
+01:03:46,440 --> 01:03:48,080
+Creo que soy idiota.
+
+939
+01:03:51,320 --> 01:03:52,179
+[sorbe]
+
+940
+01:03:52,280 --> 01:03:54,920
+Creo que las lágrimas
+van muy bien para el cutis.
+
+941
+01:03:56,120 --> 01:03:58,219
+- [música emotiva suave]
+- [Raquel resopla]
+
+942
+01:03:58,320 --> 01:03:59,321
+[sorbe]
+
+943
+01:04:00,640 --> 01:04:01,960
+Voy a quedar divino.
+
+944
+01:04:02,560 --> 01:04:05,520
+- [pasos acercándose]
+- Eres el mejor. Lo sabes, ¿no?
+
+945
+01:04:06,360 --> 01:04:07,400
+[Daniela] Está aquí.
+
+946
+01:04:11,800 --> 01:04:12,801
+¿Podemos hablar?
+
+947
+01:04:13,240 --> 01:04:14,320
+[Raquel suspira]
+
+948
+01:04:15,920 --> 01:04:18,320
+¿Para qué?
+¿Para que me cuentes los detalles?
+
+949
+01:04:19,920 --> 01:04:21,160
+Para explicarme.
+
+950
+01:04:24,560 --> 01:04:26,019
+[chasquea los dedos y chista]
+
+951
+01:04:26,120 --> 01:04:28,080
+[casi inaudible] Ven para acá. Ven.
+
+952
+01:04:32,240 --> 01:04:34,240
+La noche de la camisa bebí un montón.
+
+953
+01:04:37,000 --> 01:04:38,001
+Mucho.
+
+954
+01:04:39,320 --> 01:04:40,680
+Y no me acuerdo de nada.
+
+955
+01:04:43,720 --> 01:04:48,000
+Sólo recuerdo despertarme y ver
+que Vera estaba a mi lado. Con la camisa.
+
+956
+01:04:49,200 --> 01:04:50,201
+Pero nada más.
+
+957
+01:04:51,680 --> 01:04:54,320
+- Viniste porque te sentías culpable.
+- No.
+
+958
+01:04:55,960 --> 01:04:58,080
+Raquel, fui a buscarte
+porque quería verte.
+
+959
+01:04:59,200 --> 01:05:00,619
+Porque quería estar contigo.
+
+960
+01:05:00,720 --> 01:05:03,320
+[susurra] Vale, muy bien.
+[en voz alta] Entonces, eh...
+
+961
+01:05:03,800 --> 01:05:05,259
+No sé. ¿Te acostaste con Vera
+
+962
+01:05:05,360 --> 01:05:07,779
+para ver que quieres estar conmigo?
+Eso dices.
+
+963
+01:05:07,880 --> 01:05:09,699
+Sabes que es más complicado que eso.
+
+964
+01:05:09,800 --> 01:05:11,400
+¿Y por qué tendría que saberlo?
+
+965
+01:05:13,920 --> 01:05:17,280
+Tú no le dijiste a Gregory
+que tenías novio, ¿no?
+
+966
+01:05:19,680 --> 01:05:22,720
+- Yo no le oculté nada.
+- No te lo estoy echando en cara.
+
+967
+01:05:23,840 --> 01:05:25,880
+¿Ah, no? Pues... lo parece.
+
+968
+01:05:27,080 --> 01:05:29,419
+- Sólo intento explicarme.
+- ¡Pues explícate!
+
+969
+01:05:29,520 --> 01:05:31,000
+He tenido un año de mierda.
+
+970
+01:05:32,280 --> 01:05:35,579
+¿Vale? La carrera era mucho más complicada
+de lo que me esperaba
+
+971
+01:05:35,680 --> 01:05:36,779
+y me sentía un idiota.
+
+972
+01:05:36,880 --> 01:05:40,840
+Y todos los días, joder, me preguntaba
+qué cojones estaba haciendo en Estocolmo
+
+973
+01:05:41,400 --> 01:05:43,040
+y si quería estudiar Medicina.
+
+974
+01:05:44,040 --> 01:05:46,040
+[música emotiva triste]
+
+975
+01:05:47,840 --> 01:05:48,841
+Y apareció Vera.
+
+976
+01:05:55,840 --> 01:05:57,360
+Vera supo ver que estaba mal.
+
+977
+01:05:59,720 --> 01:06:00,800
+Y me ayudó.
+
+978
+01:06:03,600 --> 01:06:04,840
+Fue una buena amiga.
+
+979
+01:06:07,880 --> 01:06:10,120
+[suspira] Con ella, conocí a gente y...
+
+980
+01:06:11,800 --> 01:06:13,920
+salíamos de fiesta y nos emborrachábamos.
+
+981
+01:06:16,200 --> 01:06:17,320
+Y, a veces, me pasaba.
+
+982
+01:06:21,240 --> 01:06:22,960
+Y entonces pasó lo de la camisa.
+
+983
+01:06:26,080 --> 01:06:27,280
+[suspira lloroso]
+
+984
+01:06:31,440 --> 01:06:32,840
+Raquel, sé que la he cagado.
+
+985
+01:06:34,120 --> 01:06:35,240
+De verdad que lo sé.
+
+986
+01:06:37,040 --> 01:06:38,440
+Pero, por favor, entiéndeme.
+
+987
+01:06:43,720 --> 01:06:47,640
+Me encantaría decirte que el problema
+es que haya pasado algo con Vera.
+
+988
+01:06:52,600 --> 01:06:55,859
+Pero lo que más me duele
+es que no hayas contado conmigo para nada
+
+989
+01:06:55,960 --> 01:06:57,760
+de lo que te sucedió antes de eso.
+
+990
+01:06:58,960 --> 01:06:59,961
+[Ares suspira]
+
+991
+01:07:01,640 --> 01:07:04,219
+Es que... tenía miedo
+de quedar como un imbécil.
+
+992
+01:07:04,320 --> 01:07:06,000
+¿Imbécil, por dudar?
+
+993
+01:07:06,960 --> 01:07:09,240
+- ¿Por sentir? ¿Por qué?
+- Pues...
+
+994
+01:07:09,880 --> 01:07:12,400
+Porque tenía la sensación
+de que tú seguías con tu vida.
+
+995
+01:07:12,960 --> 01:07:15,000
+Mientras yo sólo
+esperaba a que me llamaras.
+
+996
+01:07:19,120 --> 01:07:20,121
+[Raquel resopla]
+
+997
+01:07:20,920 --> 01:07:22,200
+[Daniela da un respingo]
+
+998
+01:07:22,920 --> 01:07:24,120
+Yoshua me ha obligado.
+
+999
+01:07:26,400 --> 01:07:28,280
+- Nos vamos de fiesta.
+- [Daniela] Mm.
+
+1000
+01:07:33,600 --> 01:07:34,601
+A ver...
+
+1001
+01:07:34,960 --> 01:07:36,499
+- Ah...
+- Dios mío...
+
+1002
+01:07:36,600 --> 01:07:38,699
+- [Claudia] Pero...
+- [Artemis ininteligible]
+
+1003
+01:07:38,800 --> 01:07:41,619
+- [Claudia] Si lo ven tus padres...
+- Esto no lo ve nadie.
+
+1004
+01:07:41,720 --> 01:07:43,579
+- [timbre]
+- Señor Hidalgo, por favor,
+
+1005
+01:07:43,680 --> 01:07:45,979
+- su hijo está tan bueno...
+- Esto no lo ve nadie.
+
+1006
+01:07:46,080 --> 01:07:47,619
+Mira. Mira.
+
+1007
+01:07:47,720 --> 01:07:48,721
+[timbre]
+
+1008
+01:07:49,680 --> 01:07:53,619
+[Claudia ríe] Su hijo está pero... Ay... [ríe]
+
+1009
+01:07:53,720 --> 01:07:55,680
+[timbre insistente]
+
+1010
+01:08:02,640 --> 01:08:03,641
+¿Está Yoshi?
+
+1011
+01:08:04,360 --> 01:08:07,339
+- [música relajada]
+- [exclama emocionada] De verdad, ¿no?
+
+1012
+01:08:07,440 --> 01:08:10,419
+Te quedan... supersexi.
+
+1013
+01:08:10,520 --> 01:08:12,259
+¿Sí? ¿No son como muy atrevidas?
+
+1014
+01:08:12,360 --> 01:08:14,880
+[Daniela] Qué va.
+Más atrevido es más sexi.
+
+1015
+01:08:15,840 --> 01:08:17,280
+[ríen]
+
+1016
+01:08:20,840 --> 01:08:24,800
+Creo... que deberíamos estar hoy
+a la altura de estas uñas.
+
+1017
+01:08:29,040 --> 01:08:31,200
+Podríamos hacerlo con alguien más.
+
+1018
+01:08:35,520 --> 01:08:37,979
+- Daniela, estoy bien como estoy.
+- ¿Estás seguro?
+
+1019
+01:08:38,080 --> 01:08:40,120
+Porque en la fiesta puede ser muy fácil.
+
+1020
+01:08:40,680 --> 01:08:42,720
+Daniela, yo a la fiesta no voy a ir.
+
+1021
+01:08:44,400 --> 01:08:47,240
+Me parece una cosa de amigos
+y no quiero interrumpir.
+
+1022
+01:08:47,760 --> 01:08:49,499
+Qué va, Apolo. No interrumpes nada.
+
+1023
+01:08:49,600 --> 01:08:52,040
+No, y además,
+me quiero quedar aquí, en casa.
+
+1024
+01:08:52,520 --> 01:08:54,440
+Pero tú ve y pásalo bien.
+
+1025
+01:08:55,080 --> 01:08:57,659
+[Daniela] Pues claro
+que me lo voy a pasar bien.
+
+1026
+01:08:57,760 --> 01:09:00,520
+Aquí te quedas tú aburrido en casa.
+
+1027
+01:09:02,520 --> 01:09:03,680
+[oleaje]
+
+1028
+01:09:04,640 --> 01:09:05,920
+[Anna] Adivina adónde ir.
+
+1029
+01:09:06,680 --> 01:09:07,760
+[Yoshi] Eh...
+
+1030
+01:09:09,240 --> 01:09:10,720
+[Anna] Va, di algo. Un sitio.
+
+1031
+01:09:13,160 --> 01:09:14,240
+Las llaves del faro.
+
+1032
+01:09:15,320 --> 01:09:17,640
+Cada año veo
+los fuegos artificiales desde ahí.
+
+1033
+01:09:18,160 --> 01:09:19,161
+[Yoshi] Mm.
+
+1034
+01:09:27,480 --> 01:09:28,481
+Si quieres,
+
+1035
+01:09:29,320 --> 01:09:32,680
+puedes venir conmigo y lo vemos juntos.
+
+1036
+01:09:33,760 --> 01:09:35,659
+Parece lejos, pero es un momento, ¿no?
+
+1037
+01:09:35,760 --> 01:09:37,440
+Cuatro curvas y ya estamos.
+
+1038
+01:09:39,840 --> 01:09:43,160
+He... He quedado con mis amigas
+para ir a la fiesta de la playa.
+
+1039
+01:09:45,640 --> 01:09:46,680
+Ya...
+
+1040
+01:09:49,120 --> 01:09:51,400
+Pensaba que lo del baño
+había sido un lapsus.
+
+1041
+01:09:52,000 --> 01:09:53,001
+Ya veo que no.
+
+1042
+01:09:53,960 --> 01:09:55,099
+[exhala]
+
+1043
+01:09:55,200 --> 01:09:56,419
+No, no...
+
+1044
+01:09:56,520 --> 01:09:58,640
+¿A cuántos amores has renunciado por ella?
+
+1045
+01:09:59,800 --> 01:10:00,801
+Anna, ¿qué tal?
+
+1046
+01:10:01,280 --> 01:10:02,960
+[música emotiva]
+
+1047
+01:10:05,960 --> 01:10:06,961
+[Yoshi] Espera.
+
+1048
+01:10:08,600 --> 01:10:09,800
+¿Qué le pasa?
+
+1049
+01:10:10,440 --> 01:10:11,680
+Eh...
+
+1050
+01:10:12,760 --> 01:10:13,761
+Nada.
+
+1051
+01:10:14,960 --> 01:10:17,019
+- ¿Qué? ¿Ready pa'I lío?
+- [Raquel] Claro.
+
+1052
+01:10:17,120 --> 01:10:18,459
+- Ahora voy.
+- [Daniela] Ya.
+
+1053
+01:10:18,560 --> 01:10:20,520
+- Sí.
+- [Raquel] Te esperamos abajo.
+
+1054
+01:10:24,160 --> 01:10:26,280
+[moto en marcha]
+
+1055
+01:10:28,320 --> 01:10:31,040
+[moto alejándose]
+
+1056
+01:10:40,640 --> 01:10:43,299
+<i>- # Si no me ves... #
+- [Yoshi] ¡Vamos!</i>
+
+1057
+01:10:43,400 --> 01:10:44,760
+[Daniela ríe]
+
+1058
+01:10:46,440 --> 01:10:48,779
+<i>#...que estoy acá #</i>
+
+1059
+01:10:48,880 --> 01:10:51,899
+[risas y bullicio]
+
+1060
+01:10:52,000 --> 01:10:55,320
+<i># ¿Tan invisible soy #</i>
+
+1061
+01:10:55,920 --> 01:11:00,400
+<i># que ya no me buscás? #</i>
+
+1062
+01:11:02,880 --> 01:11:03,859
+<i># Si no... #</i>
+
+1063
+01:11:03,960 --> 01:11:05,539
+[la canción suena lejana]
+
+1064
+01:11:05,640 --> 01:11:07,000
+[oleaje]
+
+1065
+01:11:13,040 --> 01:11:14,560
+[Apolo] ¿No tendríamos que ir?
+
+1066
+01:11:22,360 --> 01:11:24,619
+[pasos acercándose]
+
+1067
+01:11:24,720 --> 01:11:26,720
+[fuegos artificiales lejanos]
+
+1068
+01:11:31,840 --> 01:11:33,080
+¿Vamos los tres?
+
+1069
+01:11:35,360 --> 01:11:36,840
+- ¿Ares?
+- Yo paso.
+
+1070
+01:11:39,400 --> 01:11:40,401
+Artemis...
+
+1071
+01:11:45,120 --> 01:11:48,779
+[suena "El anillo" de Jennifer Lopez]
+
+1072
+01:11:48,880 --> 01:11:52,179
+[gritos y silbidos]
+
+1073
+01:11:52,280 --> 01:11:55,360
+<i># Me tratas como una Princesa
+y me das lo que pido #</i>
+
+1074
+01:11:55,920 --> 01:11:58,419
+<i># Tú tienes el bate y la fuerza
+que yo necesito #</i>
+
+1075
+01:11:58,520 --> 01:11:59,379
+[ininteligible]
+
+1076
+01:11:59,480 --> 01:12:02,560
+<i># Cuando estamos sólos,
+te juro, no me falta nada #</i>
+
+1077
+01:12:03,280 --> 01:12:06,019
+<i># Te pongo un trece de diez
+cuando estamos en la cama #</i>
+
+1078
+01:12:06,120 --> 01:12:09,739
+<i># Nunca había sentido algo tan grande #</i>
+
+1079
+01:12:09,840 --> 01:12:13,379
+<i># y me vuelve loca tu lado salvaje #</i>
+
+1080
+01:12:13,480 --> 01:12:17,219
+<i># Tú me has dado tanto,
+que he estado pensando... #</i>
+
+1081
+01:12:17,320 --> 01:12:20,400
+<i># Ya lo tengo todo, pero... #</i>
+
+1082
+01:12:20,960 --> 01:12:22,280
+<i># ¿Y el anillo, pa cuándo? #</i>
+
+1083
+01:12:24,520 --> 01:12:26,000
+<i># ¿Y el anillo, pa cuándo? #</i>
+
+1084
+01:12:28,320 --> 01:12:29,960
+<i># ¿Y el anillo, pa cuándo? #</i>
+
+1085
+01:12:31,920 --> 01:12:33,360
+<i># ¿Y el anillo, pa cuándo? #</i>
+
+1086
+01:12:35,520 --> 01:12:37,259
+<i># Hueles como me gusta #</i>
+
+1087
+01:12:37,360 --> 01:12:39,259
+<i># Me besas como me gusta #</i>
+
+1088
+01:12:39,360 --> 01:12:40,979
+<i># Me agarras como me gusta #</i>
+
+1089
+01:12:41,080 --> 01:12:42,979
+<i># Así, así, que a mí me gusta #</i>
+
+1090
+01:12:43,080 --> 01:12:44,539
+<i># Cómo muerdes la fruta #</i>
+
+1091
+01:12:44,640 --> 01:12:46,299
+<i># Si sales de noche, me asusta #</i>
+
+1092
+01:12:46,400 --> 01:12:48,299
+<i># Sin mapa conoces las rutas #</i>
+
+1093
+01:12:48,400 --> 01:12:52,259
+<i># Así, así, que me gusta.
+Sigue aquí, papi, estoy pa ti #</i>
+
+1094
+01:12:52,360 --> 01:12:55,899
+<i># Nunca había sentido algo tan grande #</i>
+
+1095
+01:12:56,000 --> 01:12:59,739
+<i># y me vuelve loca tu lado salvaje #</i>
+
+1096
+01:12:59,840 --> 01:13:03,339
+<i># Tú me has dado tanto,
+que he estado pensando... #</i>
+
+1097
+01:13:03,440 --> 01:13:06,819
+<i># Ya lo tengo todo, pero... #</i>
+
+1098
+01:13:06,920 --> 01:13:08,520
+<i># ¿Y el anillo, pa cuándo? #</i>
+
+1099
+01:13:10,800 --> 01:13:12,240
+<i># ¿Y el anillo, pa cuándo? #</i>
+
+1100
+01:13:12,720 --> 01:13:14,120
+¡Por nosotras, las tres!
+
+1101
+01:13:14,720 --> 01:13:16,200
+[Raquel] Os quiero un montón.
+
+1102
+01:13:16,920 --> 01:13:19,259
+- ¿Estás llorando?
+- No.
+
+1103
+01:13:19,360 --> 01:13:20,659
+[Daniela exclama]
+
+1104
+01:13:20,760 --> 01:13:23,819
+- Voy a por más, ¿vale?
+- [Daniela] Está llorando.
+
+1105
+01:13:23,920 --> 01:13:26,840
+[tierna] Oh... Ya va borracho.
+
+1106
+01:13:27,840 --> 01:13:29,779
+[bullicio y conversaciones indistintas]
+
+1107
+01:13:29,880 --> 01:13:31,059
+[petardos]
+
+1108
+01:13:31,160 --> 01:13:32,720
+[moto]
+
+1109
+01:13:38,520 --> 01:13:39,521
+¿Y ahora qué?
+
+1110
+01:13:40,840 --> 01:13:42,440
+- Ahora vuelvo.
+- Pero...
+
+1111
+01:13:42,920 --> 01:13:44,720
+¿Para esto querías que viniera?
+
+1112
+01:13:45,960 --> 01:13:48,200
+Lejos de la barra, ¿no? Que te conozco.
+
+1113
+01:13:49,080 --> 01:13:51,419
+[música animada de fondo]
+
+1114
+01:13:51,520 --> 01:13:53,619
+[fuegos artificiales]
+
+1115
+01:13:53,720 --> 01:13:54,939
+[rumor de agua]
+
+1116
+01:13:55,040 --> 01:13:57,520
+[fuegos artificiales y música lejana]
+
+1117
+01:14:08,400 --> 01:14:10,520
+[Vera] Me imaginé que estarías por aquí.
+
+1118
+01:14:19,040 --> 01:14:22,240
+[suena "El magnetismo" de Lucía Tacchetti]
+
+1119
+01:14:50,640 --> 01:14:57,160
+<i># Ey, ¿quién te va a cuidar? #</i>
+
+1120
+01:15:01,640 --> 01:15:03,899
+<i># Ey... #</i>
+
+1121
+01:15:04,000 --> 01:15:05,019
+Estás aquí.
+
+1122
+01:15:05,120 --> 01:15:07,899
+<i>#...¿quién te va a cuidar? #</i>
+
+1123
+01:15:08,000 --> 01:15:09,520
+[ríe feliz]
+
+1124
+01:15:12,280 --> 01:15:15,960
+<i># En este mundo peligroso, #</i>
+
+1125
+01:15:17,760 --> 01:15:22,040
+<i># tenemos que estar juntos #</i>
+
+1126
+01:15:23,280 --> 01:15:26,520
+<i># ¿Quién detendrá la turba iracunda...? #</i>
+
+1127
+01:15:27,080 --> 01:15:28,081
+¿Artemis?
+
+1128
+01:15:33,600 --> 01:15:34,601
+Artemis Hidalgo.
+
+1129
+01:15:35,440 --> 01:15:36,441
+Eres tú, ¿no?
+
+1130
+01:15:37,360 --> 01:15:39,739
+Mi amor, que no tienen
+cerveza sin alcohol, toma.
+
+1131
+01:15:39,840 --> 01:15:43,040
+O sea, es que no sé.
+Voy a estar sin beber, porque, no sé...
+
+1132
+01:15:44,240 --> 01:15:46,779
+Artemis.
+
+1133
+01:15:46,880 --> 01:15:48,080
+Soy María.
+
+1134
+01:15:49,760 --> 01:15:53,280
+María Codina, de... del máster de Claudia.
+
+1135
+01:15:54,120 --> 01:15:56,579
+- Ah...
+- Bueno, y él es Eduard, mi marido.
+
+1136
+01:15:56,680 --> 01:15:58,579
+Oye, qué bien conocerte.
+
+1137
+01:15:58,680 --> 01:16:01,819
+Qué placer, de verdad.
+Hemos oído hablar muchísimo de ti.
+
+1138
+01:16:01,920 --> 01:16:03,379
+- [Eduard] Mucho.
+- Sí.
+
+1139
+01:16:03,480 --> 01:16:04,979
+[tambores]
+
+1140
+01:16:05,080 --> 01:16:08,880
+[continúa "Magnetismo"]
+
+1141
+01:16:11,840 --> 01:16:13,720
+[inaudible]
+
+1142
+01:16:22,960 --> 01:16:27,320
+[inaudible]
+
+1143
+01:16:50,720 --> 01:16:52,800
+[inaudible]
+
+1144
+01:17:00,200 --> 01:17:01,920
+[zambullida]
+
+1145
+01:17:05,800 --> 01:17:06,920
+[inhala fuerte]
+
+1146
+01:17:08,480 --> 01:17:09,600
+Está buenísima.
+
+1147
+01:17:11,480 --> 01:17:13,600
+Bueno, un poco salada para mi gusto, pero...
+
+1148
+01:17:14,600 --> 01:17:15,601
+está buena.
+
+1149
+01:17:18,120 --> 01:17:19,121
+¿No vienes?
+
+1150
+01:17:21,760 --> 01:17:23,440
+Ay, no me hagas tirarte vestido.
+
+1151
+01:17:31,680 --> 01:17:32,681
+[Vera jadea]
+
+1152
+01:17:35,600 --> 01:17:36,720
+¿Te cuento un secreto?
+
+1153
+01:17:42,160 --> 01:17:43,600
+La verdad es que...
+
+1154
+01:17:45,680 --> 01:17:47,720
+la noche de la camisa, sólo dormimos.
+
+1155
+01:17:51,640 --> 01:17:53,400
+Pero ahora podemos ir más allá.
+
+1156
+01:17:55,640 --> 01:17:56,720
+¿Por qué has mentido?
+
+1157
+01:17:58,600 --> 01:17:59,800
+En el juego. [resopla]
+
+1158
+01:18:01,120 --> 01:18:02,121
+¿Por qué has...?
+
+1159
+01:18:03,200 --> 01:18:04,760
+Ni siquiera dije nada, Ares.
+
+1160
+01:18:05,760 --> 01:18:08,899
+Tú fuiste el que respondió
+con tu reacción, eso depende de ti.
+
+1161
+01:18:09,000 --> 01:18:11,659
+- Es tu bar, sabrás dónde están.
+- Sí, sé dónde están.
+
+1162
+01:18:11,760 --> 01:18:13,880
+- Raquel. Traigo los cubatas.
+- Te lle...
+
+1163
+01:18:14,680 --> 01:18:16,200
+[Gregory] Yoshi, ¿qué tal?
+
+1164
+01:18:17,080 --> 01:18:18,400
+¿Dónde se ha ido Daniela?
+
+1165
+01:18:19,000 --> 01:18:20,001
+No lo sé.
+
+1166
+01:18:21,560 --> 01:18:23,280
+Yo me voy un momento.
+
+1167
+01:18:24,760 --> 01:18:26,979
+Pensaba que estábamos de fiesta los tres.
+
+1168
+01:18:27,080 --> 01:18:29,019
+Sí, pero ahora vuelvo, ¿vale?
+
+1169
+01:18:29,120 --> 01:18:30,819
+- ¿Y el cubata?
+- Para ti.
+
+1170
+01:18:30,920 --> 01:18:32,139
+<i>#...corazones rotos #</i>
+
+1171
+01:18:32,240 --> 01:18:34,259
+<i># Mi pedazo de sol #</i>
+
+1172
+01:18:34,360 --> 01:18:36,299
+<i># La niña de mis ojos #</i>
+
+1173
+01:18:36,400 --> 01:18:38,339
+<i># La que baila reguetón #</i>
+
+1174
+01:18:38,440 --> 01:18:40,539
+<i>- # con tacones rojos #
+- [Raquel] ¡Yoshi!</i>
+
+1175
+01:18:40,640 --> 01:18:42,059
+<i># Y me pone a volar #</i>
+
+1176
+01:18:42,160 --> 01:18:44,019
+<i>- [beso]
+- # La que me hace llorar #</i>
+
+1177
+01:18:44,120 --> 01:18:45,899
+<i>- ¡Te quiero!
+- # La que me hace sufrir, #</i>
+
+1178
+01:18:46,000 --> 01:18:48,259
+<i>- # pero no paro de amar #
+- [gritos y risas]</i>
+
+1179
+01:18:48,360 --> 01:18:51,899
+<i># Porque me hizo sentir
+que gané la lotería #</i>
+
+1180
+01:18:52,000 --> 01:18:56,720
+<i># Antes de ella no sabía
+que alguien podía amarme así #</i>
+
+1181
+01:18:59,560 --> 01:19:01,640
+[bullicio, silbidos y risas]
+
+1182
+01:19:04,720 --> 01:19:08,200
+[aplausos y silbidos]
+
+1183
+01:19:09,560 --> 01:19:12,939
+[vítores]
+
+1184
+01:19:13,040 --> 01:19:15,080
+[tambores]
+
+1185
+01:19:22,440 --> 01:19:25,739
+- ¿Qué coño haces, tío?
+- [chico] ¿Ese tío no era el de ayer?
+
+1186
+01:19:25,840 --> 01:19:28,920
+[chica] ¿Dónde te has dejado
+a la guardaespaldas, payaso?
+
+1187
+01:19:29,680 --> 01:19:32,360
+[continúan tambores, silbidos y bullicio]
+
+1188
+01:19:33,840 --> 01:19:37,120
+[suena música latina animada]
+
+1189
+01:19:51,720 --> 01:19:53,000
+[llama a la puerta]
+
+1190
+01:19:53,600 --> 01:19:54,601
+[Artemis] Claudia.
+
+1191
+01:19:57,680 --> 01:19:59,520
+María me ha dicho que estarías aquí.
+
+1192
+01:20:02,200 --> 01:20:04,280
+Quiero dejar de actuar como un Hidalgo.
+
+1193
+01:20:06,440 --> 01:20:09,240
+Y quiero empezar a actuar
+como el novio que mereces.
+
+1194
+01:20:24,960 --> 01:20:26,000
+[vaso sobre la mesa]
+
+1195
+01:20:27,920 --> 01:20:28,921
+[puerta cerrada]
+
+1196
+01:20:33,320 --> 01:20:34,360
+[Claudia suspira]
+
+1197
+01:20:35,440 --> 01:20:36,880
+[tapón sobre la mesa]
+
+1198
+01:20:49,000 --> 01:20:51,000
+[oleaje]
+
+1199
+01:20:51,800 --> 01:20:54,040
+[voces de fiesta lejanas]
+
+1200
+01:20:56,800 --> 01:20:57,801
+[beso]
+
+1201
+01:21:01,760 --> 01:21:02,920
+[cremallera bajada]
+
+1202
+01:21:03,640 --> 01:21:06,760
+[jadeos y besos]
+
+1203
+01:21:07,840 --> 01:21:10,200
+[música suave relajante]
+
+1204
+01:21:25,480 --> 01:21:27,200
+[Dominique en francés] Incroyable.
+
+1205
+01:21:34,600 --> 01:21:36,040
+Ne t'arrêtes pas. Continue.
+
+1206
+01:21:39,520 --> 01:21:41,040
+[Dominique jadea]
+
+1207
+01:22:02,880 --> 01:22:03,881
+[beso]
+
+1208
+01:22:04,400 --> 01:22:05,401
+[Apolo jadea]
+
+1209
+01:22:07,600 --> 01:22:10,000
+- ¡Buf! ¡Salud!
+- [Raquel ríe]
+
+1210
+01:22:10,840 --> 01:22:14,179
+- [continúa música suave]
+- [fuegos artificiales lejanos]
+
+1211
+01:22:14,280 --> 01:22:15,281
+Salud.
+
+1212
+01:22:22,840 --> 01:22:23,880
+[Raquel ríe]
+
+1213
+01:22:31,440 --> 01:22:32,600
+¿Por qué lo has hecho?
+
+1214
+01:22:33,640 --> 01:22:35,539
+¿Dices que todo esto es cosa mía ahora?
+
+1215
+01:22:35,640 --> 01:22:38,400
+Si he tenido algo que ver,
+no me siento orgulloso, Vera.
+
+1216
+01:22:39,840 --> 01:22:43,320
+Pues orgulloso o no, no puedes negar
+todo lo que pasó el último año.
+
+1217
+01:22:43,840 --> 01:22:44,841
+Estaba perdido.
+
+1218
+01:22:45,400 --> 01:22:46,401
+Lo sé.
+
+1219
+01:22:49,760 --> 01:22:51,840
+También sé exactamente cómo te sientes.
+
+1220
+01:22:53,000 --> 01:22:54,600
+Las dudas con la carrera,
+
+1221
+01:22:55,120 --> 01:22:56,400
+la presión...
+
+1222
+01:22:58,320 --> 01:23:00,200
+la exigencia de la familia.
+
+1223
+01:23:01,720 --> 01:23:02,721
+[resopla]
+
+1224
+01:23:07,600 --> 01:23:09,600
+[continúa música suave]
+
+1225
+01:23:13,920 --> 01:23:15,160
+[Artemis suspira]
+
+1226
+01:23:20,640 --> 01:23:21,641
+[jadea]
+
+1227
+01:23:22,640 --> 01:23:24,720
+Dejar de ser un Hidalgo es algo fácil,
+
+1228
+01:23:25,920 --> 01:23:28,840
+pero convertirte en el novio que merezco
+es más complicado.
+
+1229
+01:23:35,520 --> 01:23:36,760
+Bastante más.
+
+1230
+01:23:40,680 --> 01:23:41,819
+Porque merezco mucho.
+
+1231
+01:23:41,920 --> 01:23:43,920
+- Eh... [titubea]
+- Buenas noches, Artemis.
+
+1232
+01:23:50,160 --> 01:23:51,240
+Te...
+
+1233
+01:23:53,480 --> 01:23:54,760
+[Raquel ríe]
+
+1234
+01:24:00,080 --> 01:24:03,280
+Ares, tú y yo nos entendemos
+porque pertenecemos al mismo mundo.
+
+1235
+01:24:13,080 --> 01:24:14,800
+[continúa música suave]
+
+1236
+01:24:22,760 --> 01:24:23,840
+[Raquel resuella]
+
+1237
+01:24:26,680 --> 01:24:27,681
+¿He hecho algo mal?
+
+1238
+01:24:31,200 --> 01:24:32,539
+Es que no quiero esto.
+
+1239
+01:24:32,640 --> 01:24:35,800
+Pensaba que sí,
+pero me he dado cuenta de que no.
+
+1240
+01:24:37,880 --> 01:24:39,000
+[resopla con suavidad]
+
+1241
+01:24:41,480 --> 01:24:42,481
+[Vera] Pero...
+
+1242
+01:24:44,800 --> 01:24:46,699
+[tambores y voces lejanas]
+
+1243
+01:24:46,800 --> 01:24:48,160
+[música tensa juguetona]
+
+1244
+01:24:59,160 --> 01:24:59,979
+[golpe]
+
+1245
+01:25:00,080 --> 01:25:01,480
+[alarma]
+
+1246
+01:25:03,520 --> 01:25:05,600
+- [continúa alarma]
+- [Yoshi] Mierda.
+
+1247
+01:25:11,800 --> 01:25:14,339
+Eh, tú, que me ha robado
+las putas llaves, ¡joder!
+
+1248
+01:25:14,440 --> 01:25:16,659
+- [Borja] ¡Hijo de perra!
+- [moto en marcha]
+
+1249
+01:25:16,760 --> 01:25:18,120
+[acelerones y derrape]
+
+1250
+01:25:19,800 --> 01:25:22,240
+[música tensa suave]
+
+1251
+01:25:25,400 --> 01:25:27,059
+- [claxon]
+- [chirrido de ruedas]
+
+1252
+01:25:27,160 --> 01:25:28,161
+[estruendo]
+
+1253
+01:25:39,120 --> 01:25:40,779
+[clamor de voces lejano]
+
+1254
+01:25:40,880 --> 01:25:43,899
+Todo en esta vacación
+está saliendo perfecto.
+
+1255
+01:25:44,000 --> 01:25:45,979
+- [Juan ríe] Vaya.
+- [Camila]
+
+1256
+01:25:46,080 --> 01:25:46,979
+[botella rodando]
+
+1257
+01:25:47,080 --> 01:25:48,680
+[motor revolucionado]
+
+1258
+01:25:59,080 --> 01:26:00,320
+[música tensa suave]
+
+1259
+01:26:04,680 --> 01:26:06,840
+[acelerones de segunda moto]
+
+1260
+01:26:13,480 --> 01:26:14,481
+[Borja] ¡Eh!
+
+1261
+01:26:15,000 --> 01:26:16,240
+¡Mi moto!
+
+1262
+01:26:18,200 --> 01:26:20,760
+[acelerones de moto]
+
+1263
+01:26:24,600 --> 01:26:26,080
+[chica] ¡A por él, acelera!
+
+1264
+01:26:29,920 --> 01:26:33,560
+- [chico] ¡Ladrón de mierda!
+- [Borja] ¡Eh! ¡Frénate, hijo de perra!
+
+1265
+01:26:36,520 --> 01:26:39,720
+[Borja] ¡Que te he dicho que pares!
+¡Que pares, joder!
+
+1266
+01:26:40,480 --> 01:26:41,739
+¡Frena, cabrón!
+
+1267
+01:26:41,840 --> 01:26:43,960
+[Borja] ¡Que lo tenemos,
+va, joder! ¡Sigue!
+
+1268
+01:26:44,800 --> 01:26:45,840
+¡Vamos!
+
+1269
+01:26:46,960 --> 01:26:49,320
+- ¡Eh!
+- [chica] ¡Dale, venga, más!
+
+1270
+01:26:52,480 --> 01:26:55,139
+[acelerones]
+
+1271
+01:26:55,240 --> 01:26:56,920
+[Yoshi grita salvaje]
+
+1272
+01:26:59,360 --> 01:27:01,440
+[chica grita] ¡Eh!
+
+1273
+01:27:15,240 --> 01:27:17,240
+[música dramática]
+
+1274
+01:27:19,800 --> 01:27:22,840
+[fuegos artificiales]
+
+1275
+01:27:24,000 --> 01:27:26,019
+[claxon]
+
+1276
+01:27:26,120 --> 01:27:27,720
+[chirrido de ruedas y estruendo]
+
+1277
+01:27:28,320 --> 01:27:29,321
+[siseo veloz]
+
+1278
+01:27:30,360 --> 01:27:32,520
+- [fuegos artificiales]
+- [chapoteo de agua]
+
+1279
+01:27:35,120 --> 01:27:36,760
+[fuegos artificiales lejanos]
+
+1280
+01:27:37,840 --> 01:27:38,841
+[siseo veloz]
+
+1281
+01:27:39,520 --> 01:27:41,640
+- [música tensa]
+- [jadea]
+
+1282
+01:27:43,360 --> 01:27:44,361
+[Vera] ¿Qué pasa?
+
+1283
+01:27:46,000 --> 01:27:48,200
+- [motores]
+- [fuegos artificiales]
+
+1284
+01:27:49,960 --> 01:27:52,040
+[Borja] ¡Mierda! ¡Mierda! ¡Mierda, joder!
+
+1285
+01:27:53,280 --> 01:27:54,539
+¡Llamad a una ambulancia!
+
+1286
+01:27:54,640 --> 01:27:56,640
+[motor revolucionado]
+
+1287
+01:28:00,080 --> 01:28:02,200
+[continúan fuegos artificiales]
+
+1288
+01:28:03,720 --> 01:28:04,960
+[siseos veloces]
+
+1289
+01:28:08,080 --> 01:28:09,120
+[Raquel] ¿Ares?
+
+1290
+01:28:18,120 --> 01:28:20,019
+[Daniela] ¡Raquel! ¡Es Yoshi, ven!
+
+1291
+01:28:20,120 --> 01:28:21,099
+[Ares] ¿Yoshi?
+
+1292
+01:28:21,200 --> 01:28:23,160
+- [zambullida]
+- ¡Yoshi!
+
+1293
+01:28:27,800 --> 01:28:29,139
+[continúa música tensa]
+
+1294
+01:28:29,240 --> 01:28:30,241
+¡Yoshi!
+
+1295
+01:28:31,240 --> 01:28:32,241
+¡Yoshi!
+
+1296
+01:28:34,160 --> 01:28:35,800
+¡Yoshi! ¡Yoshi!
+
+1297
+01:28:36,480 --> 01:28:37,481
+Joder.
+
+1298
+01:28:38,800 --> 01:28:40,400
+[Ares jadea]
+
+1299
+01:28:44,720 --> 01:28:46,080
+Yoshi, ¿me escuchas?
+
+1300
+01:28:49,960 --> 01:28:51,320
+Yoshi, por favor, responde.
+
+1301
+01:28:52,040 --> 01:28:53,041
+Por favor.
+
+1302
+01:28:57,640 --> 01:28:58,720
+[desesperado] ¡Yoshi!
+
+1303
+01:29:07,040 --> 01:29:08,041
+Vamos, Yoshi.
+
+1304
+01:29:09,040 --> 01:29:10,160
+¡Yoshi, vamos!
+
+1305
+01:29:13,600 --> 01:29:14,939
+¡Ayuda!
+
+1306
+01:29:15,040 --> 01:29:16,240
+[siseo veloz]
+
+1307
+01:29:17,240 --> 01:29:19,240
+[continúan fuegos artificiales]
+
+1308
+01:29:21,680 --> 01:29:22,760
+[susurra] Vamos, tío.
+
+1309
+01:29:23,240 --> 01:29:24,241
+Vamos, Yoshi.
+
+1310
+01:29:25,280 --> 01:29:27,400
+[jadea]
+
+1311
+01:29:29,480 --> 01:29:30,481
+¡Yoshi, va!
+
+1312
+01:29:31,920 --> 01:29:33,440
+¡Ayuda! [llora]
+
+1313
+01:29:34,880 --> 01:29:36,099
+[Raquel] ¿Qué ha pasado?
+
+1314
+01:29:36,200 --> 01:29:37,699
+[chico] Joder, Borja, mierda.
+
+1315
+01:29:37,800 --> 01:29:39,160
+[Raquel] ¿Dónde está Yoshi?
+
+1316
+01:29:40,560 --> 01:29:42,659
+- ¿Yoshi?
+- [Daniela] ¿Ustedes saben algo?
+
+1317
+01:29:42,760 --> 01:29:46,219
+- [Borja] Llamamos una ambulancia.
+- [Daniela] Pero ¿qué le ha pasado?
+
+1318
+01:29:46,320 --> 01:29:47,379
+[chica] Un accidente.
+
+1319
+01:29:47,480 --> 01:29:49,419
+- [Raquel] ¿Yoshi?
+- [Daniela] ¿Qué le hicieron?
+
+1320
+01:29:49,520 --> 01:29:51,459
+- [Borja] Te lo juro.
+- [Raquel] ¿Yoshi?
+
+1321
+01:29:51,560 --> 01:29:53,579
+[continúan voces agitadas de fondo]
+
+1322
+01:29:53,680 --> 01:29:54,681
+¡Yoshi!
+
+1323
+01:29:55,360 --> 01:29:57,179
+¡Yoshi! ¡Yoshi!
+
+1324
+01:29:57,280 --> 01:29:59,859
+- [Daniela] ¡Raquel! ¡No! ¿Qué haces?
+- ¡Yoshi!
+
+1325
+01:29:59,960 --> 01:30:01,459
+[Raquel y Daniela gritan]
+
+1326
+01:30:01,560 --> 01:30:03,099
+- [Anna] ¡Raquel!
+- ¿Estás bien?
+
+1327
+01:30:03,200 --> 01:30:04,059
+[Anna] ¡Eh!
+
+1328
+01:30:04,160 --> 01:30:05,979
+- [Daniela] Anna.
+- ¿Qué ha pasado?
+
+1329
+01:30:06,080 --> 01:30:07,081
+[Daniela] Anna.
+
+1330
+01:30:07,520 --> 01:30:10,099
+- Yoshua. Se fue en una moto y...
+- ¿Yoshi? ¿Qué moto?
+
+1331
+01:30:10,200 --> 01:30:11,219
+¡Ayuda!
+
+1332
+01:30:11,320 --> 01:30:13,259
+- ¿Y tú? ¡Eh! ¡Tú!
+- Cálmate, Anna.
+
+1333
+01:30:13,360 --> 01:30:16,720
+- Tú llama a la ambulancia. Haz algo.
+- [Anna] Pero ¿qué le hiciste?
+
+1334
+01:30:22,240 --> 01:30:24,200
+[Ares jadea] Vamos.
+
+1335
+01:30:24,920 --> 01:30:26,200
+[llora]
+
+1336
+01:30:27,480 --> 01:30:29,920
+[Ares] ¡Yoshi! [jadea]
+
+1337
+01:30:31,400 --> 01:30:33,400
+[continúan fuegos artificiales lejanos]
+
+1338
+01:30:36,040 --> 01:30:37,041
+Vamos.
+
+1339
+01:30:38,440 --> 01:30:40,000
+Yoshi, no te vayas, por favor.
+
+1340
+01:30:42,480 --> 01:30:43,459
+[susurra] Yoshi...
+
+1341
+01:30:43,560 --> 01:30:45,160
+[Ares llora]
+
+1342
+01:30:55,320 --> 01:30:58,920
+[música triste]
+
+1343
+01:31:03,600 --> 01:31:05,040
+[susurra] No... no he podido.
+
+1344
+01:31:08,400 --> 01:31:10,400
+[respira entrecortada]
+
+1345
+01:31:15,040 --> 01:31:16,840
+[llora]
+
+1346
+01:31:28,800 --> 01:31:30,720
+[continúa música triste]
+
+1347
+01:31:50,680 --> 01:31:51,920
+[fin de la música]
+
+1348
+01:31:56,960 --> 01:31:58,960
+[conversaciones bajas indistintas]
+
+1349
+01:32:01,640 --> 01:32:02,641
+[madre] Ven aquí.
+
+1350
+01:32:10,080 --> 01:32:11,081
+[beso]
+
+1351
+01:32:12,960 --> 01:32:14,560
+Están ahí los padres de Yoshi.
+
+1352
+01:32:22,280 --> 01:32:25,720
+[mujer] Lo siento mucho, Raquel.
+Es un duro golpe para todos.
+
+1353
+01:32:30,640 --> 01:32:31,641
+[hombre 1] Raquel.
+
+1354
+01:32:39,040 --> 01:32:40,960
+[lloroso] Mejor amiga y futura esposa.
+
+1355
+01:32:42,160 --> 01:32:43,640
+[respira hondo]
+
+1356
+01:32:44,520 --> 01:32:46,360
+Siempre fue un niño muy especial.
+
+1357
+01:32:47,520 --> 01:32:50,040
+Y se atrevió a serlo
+porque tú estuviste a su lado.
+
+1358
+01:32:52,120 --> 01:32:53,121
+Gracias, Raquel.
+
+1359
+01:32:53,800 --> 01:32:56,600
+Gracias por cuidarlo todos estos años.
+
+1360
+01:32:58,600 --> 01:32:59,880
+¿Te acuerdas de Raquel?
+
+1361
+01:33:01,320 --> 01:33:02,680
+[hombre 2] Ya pueden pasar.
+
+1362
+01:33:06,800 --> 01:33:08,120
+[madre] Nos vemos dentro.
+
+1363
+01:33:20,520 --> 01:33:21,521
+[exhala]
+
+1364
+01:33:25,720 --> 01:33:27,720
+[continúan conversaciones bajas]
+
+1365
+01:33:36,880 --> 01:33:39,120
+[Daniela llora] Raquel, ¿por qué va así?
+
+1366
+01:33:45,760 --> 01:33:47,200
+¿Yoshi va de negro?
+
+1367
+01:33:50,080 --> 01:33:51,899
+Yoshi odia los trajes negros.
+
+1368
+01:33:52,000 --> 01:33:54,059
+Yoshi odia los trajes negros, no...
+
+1369
+01:33:54,160 --> 01:33:57,560
+No... no puede ir así.
+Yoshi odia el... odia el negro.
+
+1370
+01:33:58,080 --> 01:33:59,379
+Pero ¿es que no lo ves?
+
+1371
+01:33:59,480 --> 01:34:01,259
+- ¿Quién lo ha vestido así?
+- Tranquila.
+
+1372
+01:34:01,360 --> 01:34:03,939
+¡Que no! ¡Que Yoshi
+no puede ir vestido así!
+
+1373
+01:34:04,040 --> 01:34:05,579
+- Que Yo...
+- Cálmate, tranquila.
+
+1374
+01:34:05,680 --> 01:34:08,440
+Es mi amigo el que está
+ahí dentro, ¿quién coño eres tú?
+
+1375
+01:34:08,920 --> 01:34:10,040
+Vamos a tomar el aire.
+
+1376
+01:34:12,400 --> 01:34:14,080
+[Raquel] No quiero tomar el aire.
+
+1377
+01:34:15,000 --> 01:34:16,840
+¡No quiero! ¿Te molesta que llore?
+
+1378
+01:34:18,120 --> 01:34:19,280
+¿Te molesta?
+
+1379
+01:34:21,280 --> 01:34:24,699
+Cómo no te va a molestar. A ti te molesta
+todo lo que sea sentir algo, ¿no?
+
+1380
+01:34:24,800 --> 01:34:26,760
+[música emotiva]
+
+1381
+01:34:27,400 --> 01:34:30,139
+- Te pones tu armadura y ya está.
+- Raquel, para.
+
+1382
+01:34:30,240 --> 01:34:33,520
+No, es que eso es lo que haces tú siempre,
+ponerte la armadura.
+
+1383
+01:34:34,960 --> 01:34:36,200
+¿Y qué quieres que haga?
+
+1384
+01:34:39,240 --> 01:34:40,480
+¡Pues salvarlo!
+
+1385
+01:34:42,440 --> 01:34:43,960
+[llora] ¡Salvarlo, joder!
+
+1386
+01:34:44,560 --> 01:34:45,561
+¡Joder!
+
+1387
+01:34:47,320 --> 01:34:49,520
+¡De todas las personas del... [entrecortada]
+
+1388
+01:34:50,360 --> 01:34:51,960
+que haber salvado, era él!
+
+1389
+01:34:56,480 --> 01:34:57,520
+[susurra] Es...
+
+1390
+01:35:01,800 --> 01:35:03,000
+¿Qué pasa, Ares?
+
+1391
+01:35:03,520 --> 01:35:05,800
+[hiperventila]
+
+1392
+01:35:11,320 --> 01:35:12,321
+¡Habla!
+
+1393
+01:35:14,320 --> 01:35:15,321
+Que digas algo.
+
+1394
+01:35:16,160 --> 01:35:17,099
+¡Que digas algo!
+
+1395
+01:35:17,200 --> 01:35:18,299
+A lo mejor lo hubiera salvado
+
+1396
+01:35:18,400 --> 01:35:20,360
+si no hubiera estado el curso
+pendiente del móvil.
+
+1397
+01:35:25,040 --> 01:35:26,041
+[chasquea la lengua]
+
+1398
+01:35:30,760 --> 01:35:31,761
+Ya, pues...
+
+1399
+01:35:36,840 --> 01:35:39,379
+Entonces tengo yo la culpa
+de que Yoshi esté muerto.
+
+1400
+01:35:39,480 --> 01:35:42,280
+Lo dejaste tirado
+para ir a pasártelo bien con Gregory.
+
+1401
+01:35:54,360 --> 01:35:55,760
+[canto de pájaros]
+
+1402
+01:36:00,040 --> 01:36:02,080
+En nombre de toda mi familia,
+
+1403
+01:36:02,960 --> 01:36:05,360
+muchas gracias por estar esta noche aquí.
+
+1404
+01:36:23,760 --> 01:36:26,080
+"Tengo tres meses
+y cuatro días más que tú.
+
+1405
+01:36:26,920 --> 01:36:31,240
+Así que siempre pensé que serías tú quien
+tendría que hablar el día de mi entierro.
+
+1406
+01:36:31,840 --> 01:36:35,299
+Te imaginaba ante mi ataúd,
+y la verdad es que la idea me gustaba.
+
+1407
+01:36:35,400 --> 01:36:39,299
+Supongo que me gustaba precisamente
+porque nunca fui capaz de imaginarme
+
+1408
+01:36:39,400 --> 01:36:42,539
+un sólo segundo de mi vida
+en el que no estuvieras ahí". [llora]
+
+1409
+01:36:42,640 --> 01:36:44,840
+"Y todavía no sé cómo ni por qué...".
+
+1410
+01:36:45,880 --> 01:36:46,960
+[chica llora]
+
+1411
+01:36:48,280 --> 01:36:49,960
+"pero ese segundo ya son horas.
+
+1412
+01:36:51,600 --> 01:36:55,819
+Días, y supongo
+que dentro de poco... serán años".
+
+1413
+01:36:55,920 --> 01:36:59,019
+- [Anna llora]
+- [Raquel] "Nos has dejado mucho antes
+
+1414
+01:36:59,120 --> 01:37:01,520
+de lo que a todos
+nos hubiera gustado, Yoshi".
+
+1415
+01:37:02,520 --> 01:37:05,739
+[llora] "Y nos han quedado
+muchas cosas por hacer".
+
+1416
+01:37:05,840 --> 01:37:08,040
+[música triste]
+
+1417
+01:37:09,520 --> 01:37:12,539
+"Ojalá pudiéramos quedar
+más tarde para ir a ver una peli.
+
+1418
+01:37:12,640 --> 01:37:14,040
+Ojalá...
+
+1419
+01:37:14,840 --> 01:37:18,480
+tuviéramos exámenes
+y nos encerráramos a estudiar juntos.
+
+1420
+01:37:20,920 --> 01:37:24,040
+Ojalá tener un sólo segundo más de mi vida
+
+1421
+01:37:25,480 --> 01:37:26,920
+para decirte que lo siento".
+
+1422
+01:37:29,320 --> 01:37:30,640
+[lloros suaves]
+
+1423
+01:37:33,160 --> 01:37:34,161
+"Me dijiste...
+
+1424
+01:37:34,880 --> 01:37:37,979
+que los novios son pasajeros
+y que los amigos son para siempre,
+
+1425
+01:37:38,080 --> 01:37:39,081
+y yo me lo creí.
+
+1426
+01:37:40,680 --> 01:37:42,600
+Di por hecho que siempre estarías ahí
+
+1427
+01:37:43,400 --> 01:37:44,401
+y me equivoqué
+
+1428
+01:37:45,120 --> 01:37:47,320
+al elegir con quién compartir mis días".
+
+1429
+01:37:48,840 --> 01:37:50,160
+[chica llora]
+
+1430
+01:37:51,280 --> 01:37:54,360
+"Me volqué en lo pasajero
+y ahora no sé qué hacer sin...".
+
+1431
+01:37:57,000 --> 01:37:58,640
+[pasos alejándose]
+
+1432
+01:38:00,200 --> 01:38:02,200
+"sin lo que tenía que ser para siempre.
+
+1433
+01:38:03,200 --> 01:38:05,939
+Porque, aunque toda tu vida
+demostraste lo contrario,
+
+1434
+01:38:06,040 --> 01:38:08,739
+los amigos sí que se van,
+como tú te has ido".
+
+1435
+01:38:08,840 --> 01:38:11,160
+[Raquel solloza]
+
+1436
+01:38:18,960 --> 01:38:21,699
+"Aprenderé a querer...".
+
+1437
+01:38:21,800 --> 01:38:23,499
+Voy a ser el novio que mereces.
+
+1438
+01:38:23,600 --> 01:38:25,699
+[Raquel] "...sin excusas,
+
+1439
+01:38:25,800 --> 01:38:26,801
+sin...
+
+1440
+01:38:27,760 --> 01:38:29,040
+sin condiciones.
+
+1441
+01:38:30,800 --> 01:38:32,819
+Tú eres el que nos enseñó a amarnos".
+
+1442
+01:38:32,920 --> 01:38:33,779
+[Apolo llora]
+
+1443
+01:38:33,880 --> 01:38:36,400
+[Raquel] "Fuiste el amigo más leal,
+
+1444
+01:38:36,880 --> 01:38:39,360
+más fuerte, el mejor.
+
+1445
+01:38:40,480 --> 01:38:44,200
+Quizás te referías a esto cuando dijiste
+que siempre estaríamos juntos.
+
+1446
+01:38:49,480 --> 01:38:51,560
+Siempre serás imposible de olvidar".
+
+1447
+01:38:53,360 --> 01:38:55,920
+[llora]
+
+1448
+01:38:58,280 --> 01:39:00,280
+[lloros suaves]
+
+1449
+01:39:28,640 --> 01:39:31,400
+[Raquel solloza]
+
+1450
+01:39:37,440 --> 01:39:38,441
+[beso]
+
+1451
+01:39:40,480 --> 01:39:41,481
+[fin de la música]
+
+1452
+01:39:59,600 --> 01:40:02,400
+[música triste]
+
+1453
+01:40:06,880 --> 01:40:08,200
+[puerta metálica cerrada]
+
+1454
+01:40:19,160 --> 01:40:21,160
+[mecanismo activado]
+
+1455
+01:40:26,360 --> 01:40:27,361
+[sonido metálico]
+
+1456
+01:40:29,920 --> 01:40:31,200
+[puerta metálica abierta]
+
+1457
+01:40:32,320 --> 01:40:34,320
+[llamas ardiendo]
+
+1458
+01:40:43,800 --> 01:40:45,800
+[cantos de pájaros lejanos]
+
+1459
+01:41:02,680 --> 01:41:03,760
+¿Vamos?
+
+1460
+01:41:19,440 --> 01:41:21,200
+[música melancólica]
+
+1461
+01:41:26,560 --> 01:41:29,120
+[Ares] Cuando todo funciona,
+nadie se pregunta nada.
+
+1462
+01:41:30,600 --> 01:41:34,000
+Es cuando las cosas se tuercen que todo
+el mundo se cuestiona lo que ha hecho.
+
+1463
+01:41:35,880 --> 01:41:38,760
+Y este curso... Este curso
+me he hecho muchas preguntas.
+
+1464
+01:41:40,120 --> 01:41:41,659
+[graznidos de gaviotas]
+
+1465
+01:41:41,760 --> 01:41:44,720
+Cada noche pienso en las razones
+por las que decidí venir a Estocolmo.
+
+1466
+01:41:46,880 --> 01:41:50,000
+Y te juro que a veces
+preferiría olvidarme de todas ellas.
+
+1467
+01:41:51,920 --> 01:41:53,040
+Pero ya no puedo.
+
+1468
+01:41:56,920 --> 01:41:57,921
+Ya no.
+
+1469
+01:42:01,520 --> 01:42:03,459
+Porque esas cosas ya no están torcidas.
+
+1470
+01:42:03,560 --> 01:42:05,600
+[canto de pájaros]
+
+1471
+01:42:07,480 --> 01:42:08,520
+Están rotas.
+
+1472
+01:42:14,480 --> 01:42:15,680
+[notificación de móvil]
+
+1473
+01:42:22,640 --> 01:42:24,240
+[Ares] Ahora sé por qué estoy aquí.
+
+1474
+01:42:28,160 --> 01:42:30,400
+Para no cometer esos errores
+por segunda vez.
+
+1475
+01:42:32,080 --> 01:42:34,200
+Ni dejar que las cosas
+se tuerzan de nuevo.
+
+1476
+01:42:36,560 --> 01:42:37,680
+Nunca más.
+
+1477
+01:42:38,640 --> 01:42:40,760
+[ladrido lejano]
+
+1478
+01:42:41,440 --> 01:42:43,720
+[campanadas]
+
+1479
+01:42:50,920 --> 01:42:55,019
+"Hola Raquel, hemos leído tu manuscrito
+titulado A través de mi ventana.
+
+1480
+01:42:55,120 --> 01:42:56,459
+Nos ha gustado mucho.
+
+1481
+01:42:56,560 --> 01:42:58,899
+Encajaría muy bien
+en nuestra colección juvenil,
+
+1482
+01:42:59,000 --> 01:43:01,040
+así que nos gustaría publicar la novela.
+
+1483
+01:43:01,560 --> 01:43:04,499
+Tu agente, Yoshua García,
+nos facilitó tu contacto
+
+1484
+01:43:04,600 --> 01:43:06,480
+para hablar contigo directamente".
+
+1485
+01:43:08,400 --> 01:43:10,699
+[Raquel y Yoshi] "Hola, soy Yoshua García.
+
+1486
+01:43:10,800 --> 01:43:13,520
+Soy el agente literario de Raquel Mendoza.
+
+1487
+01:43:14,080 --> 01:43:17,579
+Mi representada ha escrito una novela,
+pero tiene miedo de mandárosla
+
+1488
+01:43:17,680 --> 01:43:19,939
+y que le digáis que no os interesa.
+
+1489
+01:43:20,040 --> 01:43:21,339
+Por eso os la mando yo,
+
+1490
+01:43:21,440 --> 01:43:24,000
+porque soy su agente
+y porque os gustará seguro.
+
+1491
+01:43:24,600 --> 01:43:26,899
+El texto es increíble,
+lo adjunto a este mail.
+
+1492
+01:43:27,000 --> 01:43:28,440
+La prota me encanta.
+
+1493
+01:43:29,360 --> 01:43:32,859
+Cuando acabéis la lectura,
+podéis escribir a Raquel directamente.
+
+1494
+01:43:32,960 --> 01:43:35,619
+[Yoshi] Y, en caso
+de no recibir respuesta de ella,
+
+1495
+01:43:35,720 --> 01:43:38,880
+podéis poneros en contacto
+con Daniela Fernández, mi asistente.
+
+1496
+01:43:39,440 --> 01:43:41,720
+Os paso sus direcciones
+de correo electrónico.
+
+1497
+01:43:43,080 --> 01:43:45,379
+- Un saludo cordial, Yoshi".
+- [Raquel] Yoshi.
+
+1498
+01:43:45,480 --> 01:43:47,859
+[música emotiva]
+
+1499
+01:43:47,960 --> 01:43:48,819
+[golpes puerta]
+
+1500
+01:43:48,920 --> 01:43:52,219
+[madre] Cariño, hay un chico abajo
+que pregunta por ti.
+
+1501
+01:43:52,320 --> 01:43:54,600
+Un tal... ¿Gregory?
+
+1502
+01:43:55,600 --> 01:43:58,480
+- ¿Le digo que suba?
+- [Daniela] Eh... ¿quieres que me vaya?
+
+1503
+01:44:00,640 --> 01:44:01,641
+No.
+
+1504
+01:44:02,160 --> 01:44:05,480
+Mejor no. Ya le llamaré otro día.
+
+1505
+01:44:05,960 --> 01:44:09,760
+[chirrido metálico]
+
+1506
+01:44:20,240 --> 01:44:21,241
+[fin de la música]
+
+1507
+01:44:26,480 --> 01:44:29,360
+[suena "Todo está donde lo dejé"
+de Lucía Tacchetti]
+
+1508
+01:44:31,400 --> 01:44:33,979
+<i># La clase está vacía hoy #</i>
+
+1509
+01:44:34,080 --> 01:44:36,699
+<i># No hay ruido en esta habitación #</i>
+
+1510
+01:44:36,800 --> 01:44:41,000
+<i># Me pierdo, me encuentro #</i>
+
+1511
+01:44:42,520 --> 01:44:44,499
+<i># Prendo el ordenador #</i>
+
+1512
+01:44:44,600 --> 01:44:47,299
+<i># No entiendo esta situación #</i>
+
+1513
+01:44:47,400 --> 01:44:51,720
+<i># Te pierdo, te encuentro #</i>
+
+1514
+01:44:53,160 --> 01:44:55,379
+<i># Todo está donde lo dejé #</i>
+
+1515
+01:44:55,480 --> 01:44:58,379
+<i># Todo sigue donde lo dejé #</i>
+
+1516
+01:44:58,480 --> 01:45:00,659
+<i># Todo está donde lo dejé #</i>
+
+1517
+01:45:00,760 --> 01:45:03,779
+<i># Todo sigue donde lo dejé #</i>
+
+1518
+01:45:03,880 --> 01:45:05,899
+<i># Todo está donde lo dejé #</i>
+
+1519
+01:45:06,000 --> 01:45:09,139
+<i># Todo sigue donde lo dejé #</i>
+
+1520
+01:45:09,240 --> 01:45:11,259
+<i># Todo está donde lo dejé #</i>
+
+1521
+01:45:11,360 --> 01:45:14,280
+<i># Todo sigue donde lo dejé #</i>
+
+1522
+01:45:24,720 --> 01:45:27,259
+<i># Te llamo con la cámara #</i>
+
+1523
+01:45:27,360 --> 01:45:29,979
+<i># Me dices que no me escuchás #</i>
+
+1524
+01:45:30,080 --> 01:45:34,440
+<i># Te extraño, te pierdo #</i>
+
+1525
+01:45:35,400 --> 01:45:37,979
+<i># Intento no disimular #</i>
+
+1526
+01:45:38,080 --> 01:45:40,659
+<i># Intento dejar de pensar #</i>
+
+1527
+01:45:40,760 --> 01:45:44,960
+<i># Me pierdo, me encuentro #</i>
+
+1528
+01:45:46,200 --> 01:45:48,739
+<i># Las calles en silencio están #</i>
+
+1529
+01:45:48,840 --> 01:45:51,080
+<i># Me muero por irte a buscar... #</i>
+
+1530
+01:45:55,240 --> 01:45:58,280
+[suena "Never Let You Down"
+de Prong Praison]
+
+1531
+01:46:33,760 --> 01:46:35,379
+[fin abrupto de la música]
+
+1532
+01:46:35,480 --> 01:46:38,240
+[continúa "Todo está donde lo dejé"]
+
+1533
+01:46:39,080 --> 01:46:41,779
+<i># Intento no disimular #</i>
+
+1534
+01:46:41,880 --> 01:46:44,299
+<i># Intento dejar de pensar #</i>
+
+1535
+01:46:44,400 --> 01:46:48,960
+<i># Me pierdo, me encuentro #</i>
+
+1536
+01:46:50,000 --> 01:46:52,459
+<i># Las calles en silencio están #</i>
+
+1537
+01:46:52,560 --> 01:46:55,059
+<i># Me muero por irte a buscar... #</i>
+
+1538
+01:46:55,160 --> 01:46:59,240
+<i># Me pierdo, me encuentro #</i>
+
+1539
+01:47:00,520 --> 01:47:03,019
+<i># Me quedo entre las sábanas #</i>
+
+1540
+01:47:03,120 --> 01:47:05,739
+<i># Me quiero teletransportar #</i>
+
+1541
+01:47:05,840 --> 01:47:10,200
+<i># Y empieza de nuevo #</i>
+
+1542
+01:47:11,520 --> 01:47:13,619
+<i># Todo está donde lo dejé #</i>
+
+1543
+01:47:13,720 --> 01:47:16,739
+<i># Todo sigue donde lo dejé #</i>
+
+1544
+01:47:16,840 --> 01:47:18,979
+<i># Todo está donde lo dejé #</i>
+
+1545
+01:47:19,080 --> 01:47:22,099
+<i># Todo sigue donde lo dejé #</i>
+
+1546
+01:47:22,200 --> 01:47:24,299
+<i># Todo está donde lo dejé #</i>
+
+1547
+01:47:24,400 --> 01:47:27,419
+<i># Todo sigue donde lo dejé #</i>
+
+1548
+01:47:27,520 --> 01:47:29,659
+<i># Todo está donde lo dejé #</i>
+
+1549
+01:47:29,760 --> 01:47:32,779
+<i># Todo sigue donde lo dejé #</i>
+
+1550
+01:47:32,880 --> 01:47:35,259
+<i># Todo está donde lo dejé #</i>
+
+1551
+01:47:35,360 --> 01:47:38,139
+<i># Todo sigue donde lo dejé #</i>
+
+1552
+01:47:38,240 --> 01:47:40,779
+<i># Todo está donde lo dejé #</i>
+
+1553
+01:47:40,880 --> 01:47:43,499
+<i># Todo sigue donde lo dejé #</i>
+
+1554
+01:47:43,600 --> 01:47:46,099
+<i># Todo está donde lo dejé #</i>
+
+1555
+01:47:46,200 --> 01:47:48,779
+<i># Todo sigue donde lo dejé #</i>
+
+1556
+01:47:48,880 --> 01:47:51,419
+<i># Todo está donde lo dejé #</i>
+
+1557
+01:47:51,520 --> 01:47:56,200
+<i># Todo sigue donde lo dejé #</i>
+
+1558
+01:47:57,320 --> 01:48:01,600
+<i># Donde lo dejé #</i>
+
+1559
+01:48:02,800 --> 01:48:05,459
+<i># Donde lo dejé #</i>
+
+1560
+01:48:05,560 --> 01:48:08,099
+<i># Donde lo dejé #</i>
+
+1561
+01:48:08,200 --> 01:48:12,800
+<i># Donde lo dejé #</i>
+
+1562
+01:48:15,560 --> 01:48:18,139
+<i># Todo sigue donde lo dejé #</i>
+
+1563
+01:48:18,240 --> 01:48:20,779
+<i># Todo está donde lo dejé #</i>
+
+1564
+01:48:20,880 --> 01:48:23,459
+<i># Todo sigue donde lo dejé #</i>
+
+1565
+01:48:23,560 --> 01:48:26,099
+<i># Todo está donde lo dejé #</i>
+
+1566
+01:48:26,200 --> 01:48:28,779
+<i># Todo sigue donde lo dejé #</i>
+
+1567
+01:48:28,880 --> 01:48:31,459
+<i># Todo está donde lo dejé #</i>
+
+1568
+01:48:31,560 --> 01:48:34,139
+<i># Todo sigue donde lo dejé #</i>
+
+1569
+01:48:34,240 --> 01:48:36,819
+<i># Todo está donde lo dejé #</i>
+
+1570
+01:48:36,920 --> 01:48:39,459
+<i># Todo sigue donde lo dejé #</i>
+
+1571
+01:48:39,560 --> 01:48:42,099
+<i># Todo está donde lo dejé #</i>
+
+1572
+01:48:42,200 --> 01:48:44,619
+<i># Todo sigue donde lo dejé #</i>
+
+1573
+01:48:44,720 --> 01:48:47,419
+<i># Todo está donde lo dejé #</i>
+
+1574
+01:48:47,520 --> 01:48:50,099
+<i># Todo sigue donde lo dejé #</i>
+
+1575
+01:48:50,200 --> 01:48:52,779
+<i># Todo está donde lo dejé #</i>
+
+1576
+01:48:52,880 --> 01:48:55,419
+<i># Todo sigue donde lo dejé #</i>
+
+1577
+01:48:55,520 --> 01:48:59,480
+<i># Todo está donde lo dejé #</i>
+
+1578
+01:49:43,920 --> 01:49:45,600
+[fin de la canción]
+
+1579
+01:49:46,640 --> 01:49:49,280
+[música melancólica]
+
+1580
+01:50:16,720 --> 01:50:18,440
+[fin de la música]
