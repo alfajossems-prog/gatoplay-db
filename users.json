@@ -65,7 +65,13 @@
       }
     ],
     "created_at": 1797101939470,
-    "devices": []
+    "devices": [
+      {
+        "device_id": "19f1d224868bafda",
+        "device_name": "TB370FU",
+        "last_seen": 1797826615967
+      }
+    ]
   },
   {
     "email": "joseangelsanchezmendez8@gmail.com",
