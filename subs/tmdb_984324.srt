@@ -1,0 +1,2433 @@
+1
+00:01:09,261 --> 00:01:10,261
+Mierda.
+
+2
+00:01:25,928 --> 00:01:26,928
+¿Dónde están?
+
+3
+00:01:28,470 --> 00:01:30,261
+¡No veo nada! Demasiado polvo.
+
+4
+00:01:30,345 --> 00:01:31,470
+Espera.
+
+5
+00:01:32,886 --> 00:01:34,178
+¡Ya no los veo!
+
+6
+00:01:42,095 --> 00:01:43,136
+¡Vamos!
+
+7
+00:01:46,178 --> 00:01:47,261
+¡Clara!
+
+8
+00:01:47,345 --> 00:01:50,011
+- ¡Sube!
+- ¡Tengo 3000 vacunas en el maletero!
+
+9
+00:02:17,136 --> 00:02:18,386
+¡Dale!
+
+10
+00:03:15,803 --> 00:03:17,261
+¡Sí!
+
+11
+00:03:21,136 --> 00:03:22,803
+- ¿Estás bien?
+- Sí.
+
+12
+00:03:22,886 --> 00:03:23,970
+¡Te toca!
+
+13
+00:03:24,053 --> 00:03:25,761
+¿Los habías visto tan cerca?
+
+14
+00:03:25,845 --> 00:03:28,261
+En su territorio. Nunca en esta zona.
+
+15
+00:03:29,095 --> 00:03:30,678
+¿Tienes algo que hacer?
+
+16
+00:03:30,761 --> 00:03:31,803
+Cuidado...
+
+17
+00:03:31,886 --> 00:03:33,011
+Nada. ¿Y tú?
+
+18
+00:04:12,845 --> 00:04:14,803
+¿Por qué sigues con estos viajes?
+
+19
+00:04:15,928 --> 00:04:17,803
+¿Ahora no puedes estar sin mí?
+
+20
+00:04:18,303 --> 00:04:21,136
+En serio, es demasiado peligroso.
+Deberías parar.
+
+21
+00:04:25,386 --> 00:04:26,220
+¿Ves esto?
+
+22
+00:04:27,470 --> 00:04:29,095
+Es lo que queda de mi papá.
+
+23
+00:04:29,761 --> 00:04:32,386
+Crecí aquí con él. Este es mi país.
+
+24
+00:04:32,886 --> 00:04:34,595
+No me importa el peligro.
+
+25
+00:04:40,261 --> 00:04:42,511
+¿Y tú? ¿Por qué te escondes aquí?
+
+26
+00:05:00,970 --> 00:05:03,928
+{\an8}9 MESES ANTES
+
+27
+00:05:04,595 --> 00:05:07,678
+<i>Hay oficiales de alto rango,
+suboficiales y soldados</i>
+
+28
+00:05:07,761 --> 00:05:09,845
+<i>involucrados en este golpe militar.</i>
+
+29
+00:05:09,928 --> 00:05:13,720
+<i>El presidente, que estuvo
+a punto de ser derrocado el mes pasado,</i>
+
+30
+00:05:13,803 --> 00:05:15,386
+<i>acaba de irse del país.</i>
+
+31
+00:05:15,470 --> 00:05:19,220
+<i>Este golpe acaba con el gobierno
+que derrocó a la monarquía.</i>
+
+32
+00:05:19,303 --> 00:05:21,845
+- ¿Hola?
+- <i>¿Hay noticias del barco?</i>
+
+33
+00:05:21,928 --> 00:05:24,595
+Salimos mañana, como planeamos.
+Yo los recojo.
+
+34
+00:05:25,761 --> 00:05:27,720
+- ¿Estás en casa?
+- <i>En la oficina.</i>
+
+35
+00:05:27,803 --> 00:05:30,178
+- Sacando explosivos.
+- <i>¿No los decomisaron?</i>
+
+36
+00:05:30,261 --> 00:05:32,345
+Mi trabajo es demoler edificios.
+
+37
+00:05:32,428 --> 00:05:35,345
+No les di todo mi equipo
+a los cabrones que vuelan el país.
+
+38
+00:05:35,428 --> 00:05:37,928
+<i>Que les des o no tus explosivos
+no cambiará nada.</i>
+
+39
+00:05:38,011 --> 00:05:40,345
+Al menos no tendré sangre en mis manos.
+
+40
+00:05:43,595 --> 00:05:44,595
+¿Qué suena?
+
+41
+00:05:48,011 --> 00:05:50,095
+<i>Fred, ¿me escuchas?</i>
+
+42
+00:05:50,178 --> 00:05:51,678
+Estoy en medio del lío.
+
+43
+00:05:51,761 --> 00:05:54,636
+<i>Debo expatriar a un cliente.
+Es difícil con estos disturbios.</i>
+
+44
+00:05:55,303 --> 00:05:56,595
+Ten cuidado.
+
+45
+00:05:57,845 --> 00:05:58,886
+Tú también.
+
+46
+00:05:58,970 --> 00:06:00,095
+Sí.
+
+47
+00:06:17,845 --> 00:06:22,136
+DEMOLICIONES ADV
+
+48
+00:07:00,970 --> 00:07:02,011
+Hola.
+
+49
+00:07:06,220 --> 00:07:07,261
+Gracias.
+
+50
+00:07:29,011 --> 00:07:32,011
+¿Señor? Hablé con el piloto.
+El avión está listo.
+
+51
+00:07:32,636 --> 00:07:33,636
+Bien.
+
+52
+00:07:42,511 --> 00:07:43,886
+¿Qué hace ella aquí?
+
+53
+00:07:48,470 --> 00:07:49,470
+Para ti.
+
+54
+00:07:51,345 --> 00:07:52,345
+Gracias.
+
+55
+00:08:06,761 --> 00:08:08,428
+Espérame afuera, ya voy.
+
+56
+00:08:09,553 --> 00:08:12,053
+¿Va a volver a hablarme de sus pozos?
+
+57
+00:08:19,303 --> 00:08:20,553
+Mira, es Fred.
+
+58
+00:08:24,053 --> 00:08:25,511
+¿Ella es tu clienta?
+
+59
+00:08:26,303 --> 00:08:27,678
+Creí que te habías ido.
+
+60
+00:08:27,761 --> 00:08:31,678
+Mi barco sale en ocho horas.
+Última noche de trabajo, y vida nueva.
+
+61
+00:08:32,803 --> 00:08:34,845
+¿Seguro? ¿No te arrepientes?
+
+62
+00:08:34,928 --> 00:08:38,011
+No, esto es un desastre.
+Prefiero volver a París.
+
+63
+00:08:38,095 --> 00:08:41,636
+Es una pena. Este desastre
+significa ganar más dinero.
+
+64
+00:08:41,720 --> 00:08:44,470
+Pero eso ya lo sabes. ¿Verdad?
+
+65
+00:08:49,345 --> 00:08:50,470
+¿Qué es eso?
+
+66
+00:08:57,428 --> 00:08:58,845
+¿El dueño?
+
+67
+00:08:58,928 --> 00:09:00,761
+Registren la casa. Tú, conmigo.
+
+68
+00:09:01,345 --> 00:09:02,428
+Quédense ahí.
+
+69
+00:09:15,511 --> 00:09:16,803
+¿Guardaespaldas?
+
+70
+00:09:34,053 --> 00:09:35,470
+¿Cómo está, señor?
+
+71
+00:09:36,720 --> 00:09:37,970
+Vamos por la piscina.
+
+72
+00:09:43,053 --> 00:09:44,303
+¿Y los demás?
+
+73
+00:09:45,595 --> 00:09:49,553
+Puedo hacerte rico.
+
+74
+00:09:50,886 --> 00:09:51,928
+Demasiado tarde.
+
+75
+00:10:14,928 --> 00:10:16,053
+Separémonos.
+
+76
+00:10:55,261 --> 00:10:57,136
+Somos policías.
+
+77
+00:11:00,261 --> 00:11:02,470
+¿Se dan cuenta de lo que hacen?
+
+78
+00:11:06,345 --> 00:11:08,011
+Venga, vamos.
+
+79
+00:11:17,428 --> 00:11:18,928
+Vamos, abra la puerta.
+
+80
+00:11:32,511 --> 00:11:34,470
+- Es hermoso.
+- Sí.
+
+81
+00:11:38,303 --> 00:11:42,761
+No quiero irme a vivir a París.
+Quiero quedarme aquí con mis amigos.
+
+82
+00:11:44,303 --> 00:11:48,428
+Lo sé, pero te lo explicamos.
+No podemos quedarnos, es muy peligroso.
+
+83
+00:11:56,761 --> 00:11:58,303
+- ¿Leíste tu mensaje?
+- No.
+
+84
+00:12:00,095 --> 00:12:01,095
+¡Hola!
+
+85
+00:12:01,636 --> 00:12:03,886
+- ¿Tío?
+- ¡Mi sobrina favorita!
+
+86
+00:12:04,511 --> 00:12:06,761
+- ¡La chica más linda!
+- Te extrañé.
+
+87
+00:12:06,845 --> 00:12:08,636
+Dame un beso. Otro.
+
+88
+00:12:10,178 --> 00:12:11,220
+Hola, Fred.
+
+89
+00:12:11,928 --> 00:12:13,553
+- ¿Lista para irte?
+- ¿Y tú?
+
+90
+00:12:13,636 --> 00:12:15,845
+Iré detrás. Lo dije cuando se casaron.
+
+91
+00:12:15,928 --> 00:12:18,720
+No te puedes llevar a un hermano
+sin el otro.
+
+92
+00:12:19,886 --> 00:12:21,011
+¿Tienes sed?
+
+93
+00:12:21,511 --> 00:12:22,553
+Ven aquí.
+
+94
+00:12:22,636 --> 00:12:23,553
+Debemos hablar.
+
+95
+00:12:23,636 --> 00:12:24,803
+¿Qué quieres?
+
+96
+00:12:34,178 --> 00:12:35,470
+¿Tus explosivos?
+
+97
+00:12:36,095 --> 00:12:38,886
+Los enterré. Guardé un par,
+pero nada peligroso.
+
+98
+00:12:38,970 --> 00:12:40,553
+¿Volarían una caja fuerte?
+
+99
+00:12:45,470 --> 00:12:50,011
+Una propina de mi cliente antes de que
+lo mataran. Hay más en una caja fuerte.
+
+100
+00:12:50,095 --> 00:12:53,720
+¿Lo mataron? ¿Qué me estás proponiendo?
+
+101
+00:12:54,220 --> 00:12:56,011
+- Vamos a buscarlo.
+- No.
+
+102
+00:12:56,511 --> 00:12:58,053
+- Oye, Alex.
+- ¡No!
+
+103
+00:13:03,886 --> 00:13:07,011
+No tengo nada.
+No puedo irme a Francia así.
+
+104
+00:13:07,095 --> 00:13:08,636
+¿Vuelvo a ser camionero?
+
+105
+00:13:10,345 --> 00:13:12,011
+Lo necesitas tanto como yo.
+
+106
+00:13:12,095 --> 00:13:14,261
+¿Sabes qué les hacen a los ladrones?
+
+107
+00:13:14,345 --> 00:13:16,386
+Oye, eres mi hermano.
+
+108
+00:13:17,095 --> 00:13:20,428
+¿Crees que te lo propondría
+si hubiera algún riesgo?
+
+109
+00:13:21,511 --> 00:13:22,886
+Te necesito.
+
+110
+00:13:30,345 --> 00:13:31,761
+Eres un dolor de cabeza.
+
+111
+00:14:00,928 --> 00:14:04,636
+EL SALARIO DEL MIEDO
+
+112
+00:14:28,011 --> 00:14:29,553
+Oye. Nos vemos en casa.
+
+113
+00:14:29,636 --> 00:14:31,636
+¿De acuerdo? Ve.
+
+114
+00:14:34,386 --> 00:14:36,053
+- Hola, tío.
+- ¿Qué tal, cariño?
+
+115
+00:14:36,970 --> 00:14:37,845
+Bien.
+
+116
+00:14:39,011 --> 00:14:40,803
+¿Estabas con tu novia?
+
+117
+00:14:41,386 --> 00:14:42,970
+¿Qué? No tengo novia.
+
+118
+00:14:43,053 --> 00:14:44,303
+Sí, la doctora.
+
+119
+00:14:45,220 --> 00:14:48,303
+No. Ella es una amiga, no mi novia.
+
+120
+00:15:10,636 --> 00:15:15,303
+Bueno, probemos una vez más.
+¿Puedes presentarte?
+
+121
+00:15:15,386 --> 00:15:17,720
+Mi nombre es Rihanna.
+
+122
+00:15:19,970 --> 00:15:21,428
+Terminemos por hoy.
+
+123
+00:15:27,720 --> 00:15:28,720
+Ve a jugar.
+
+124
+00:15:30,636 --> 00:15:33,595
+- ¿Qué es eso de los piratas?
+- ¿Qué piratas?
+
+125
+00:15:33,678 --> 00:15:37,511
+Basta. Todos hablan de eso.
+Los trajiste con tu trabajo de mierda.
+
+126
+00:15:40,011 --> 00:15:42,970
+- Necesitamos el dinero.
+- ¿Para qué?
+
+127
+00:15:43,720 --> 00:15:45,220
+Para que salgan del país.
+
+128
+00:15:48,095 --> 00:15:51,220
+Mi esposo, tu hermano,
+fue arrestado en tu lugar.
+
+129
+00:15:51,845 --> 00:15:53,886
+- Sí, lo sé.
+- No.
+
+130
+00:15:56,220 --> 00:15:59,136
+Mataste policías. ¿Lo olvidaste?
+
+131
+00:16:00,470 --> 00:16:05,261
+Déjame intentar que crucen la frontera.
+Las buscan a las dos. Es muy peligroso.
+
+132
+00:16:06,428 --> 00:16:09,011
+Haz lo que quieras. No me iré sin él.
+
+133
+00:16:14,636 --> 00:16:16,220
+- Vamos, vamos.
+- ¡Malya!
+
+134
+00:18:55,720 --> 00:18:56,761
+Eso no es todo.
+
+135
+00:18:56,845 --> 00:18:59,303
+Es la tarifa
+para los asesinos de policías.
+
+136
+00:19:02,886 --> 00:19:05,178
+Si no lo quieres, no hay problema.
+
+137
+00:19:05,845 --> 00:19:08,511
+¡Te enseñaré disciplina, idiota!
+
+138
+00:19:35,636 --> 00:19:38,345
+<i>¡Todos al suelo, ahora!</i>
+
+139
+00:19:38,428 --> 00:19:39,803
+<i>¡Muévanse!</i>
+
+140
+00:19:39,886 --> 00:19:44,386
+<i>¡Todos al suelo, ahora! ¡Muévanse!</i>
+
+141
+00:20:21,595 --> 00:20:22,678
+Ven aquí.
+
+142
+00:20:32,261 --> 00:20:36,011
+Con el lío que armaste,
+nos debes al menos diez peleas.
+
+143
+00:20:36,095 --> 00:20:39,011
+No volveré a pelear. Busca a alguien más.
+
+144
+00:20:39,636 --> 00:20:42,553
+Si ya no peleas, ¿de qué sirves?
+
+145
+00:20:45,761 --> 00:20:47,803
+Bien, tú decides.
+
+146
+00:20:47,886 --> 00:20:52,386
+Pero yo, en tu lugar,
+no cerraría los ojos.
+
+147
+00:20:53,095 --> 00:20:54,178
+Buenas noches.
+
+148
+00:21:28,970 --> 00:21:30,053
+Policías.
+
+149
+00:21:30,845 --> 00:21:32,678
+¿La policía mató a tu cliente?
+
+150
+00:21:32,761 --> 00:21:35,261
+Policías corruptos. ¿Qué diferencia hay?
+
+151
+00:21:35,345 --> 00:21:38,511
+Si me lo hubieras dicho, no estaría aquí.
+Y lo sabes.
+
+152
+00:21:39,011 --> 00:21:42,678
+Oye, confía en mí. ¿De acuerdo?
+
+153
+00:21:44,345 --> 00:21:45,386
+Vamos.
+
+154
+00:21:56,845 --> 00:21:57,970
+Aquí está.
+
+155
+00:22:05,011 --> 00:22:06,053
+¿Puedes?
+
+156
+00:22:06,136 --> 00:22:07,470
+Déjame trabajar.
+
+157
+00:22:07,553 --> 00:22:08,803
+Vigilaré afuera.
+
+158
+00:22:34,053 --> 00:22:36,345
+DEMOLICIONES ADV
+
+159
+00:23:14,803 --> 00:23:16,053
+¡Quieto!
+
+160
+00:23:17,428 --> 00:23:18,678
+Dese la vuelta.
+
+161
+00:24:38,636 --> 00:24:42,011
+Fue ayer, en el ataque de los piratas.
+Le dieron a un depósito de gas.
+
+162
+00:24:43,095 --> 00:24:45,345
+Se vuelve peligroso para los residentes.
+
+163
+00:24:45,845 --> 00:24:49,803
+Vete a dormir. Lo has estado vigilando.
+Ve a descansar.
+
+164
+00:24:49,886 --> 00:24:51,095
+Nos vemos.
+
+165
+00:24:57,678 --> 00:24:58,720
+Aquí tiene.
+
+166
+00:25:04,595 --> 00:25:05,845
+Un millón, como acordamos.
+
+167
+00:25:05,928 --> 00:25:08,928
+Como jefe de seguridad,
+debe salvar este pozo.
+
+168
+00:25:09,011 --> 00:25:11,553
+- ¿Hay noticias?
+- Confirmaron nuestros temores.
+
+169
+00:25:11,636 --> 00:25:15,595
+Bajo el depósito, hay otro más grande
+que se extiende por la ciudad.
+
+170
+00:25:15,678 --> 00:25:20,053
+Si el fuego se propaga, cederá el muro
+que separa los dos depósitos de gas.
+
+171
+00:25:20,136 --> 00:25:24,095
+Solo cien kilos de nitroglicerina
+apagarán el fuego del pozo.
+
+172
+00:25:24,178 --> 00:25:26,595
+Así no explotará el segundo depósito.
+
+173
+00:25:26,678 --> 00:25:30,595
+Si todo explota, estamos muertos.
+¿Está claro? ¿Confía en su equipo?
+
+174
+00:25:30,678 --> 00:25:32,761
+Hay un acuerdo
+con la representante de la ONG.
+
+175
+00:25:32,845 --> 00:25:34,970
+Hará lo que sea
+para salvar a los residentes.
+
+176
+00:25:35,053 --> 00:25:37,761
+En cuanto a los otros dos,
+leyó el expediente.
+
+177
+00:25:37,845 --> 00:25:42,053
+- No rechazarán nuestra oferta.
+- Tiene 24 horas para apagar el fuego.
+
+178
+00:25:45,136 --> 00:25:46,261
+¿Cuento con usted?
+
+179
+00:26:04,636 --> 00:26:05,636
+¡Un helicóptero!
+
+180
+00:26:13,136 --> 00:26:16,303
+Fred. Una gente de la petrolera
+quiere vernos.
+
+181
+00:26:29,428 --> 00:26:32,303
+- Tanto tiempo. ¿Cómo estás?
+- Bien.
+
+182
+00:26:33,136 --> 00:26:35,553
+Nos conocemos, ¿no? Anne Marchand.
+
+183
+00:26:38,345 --> 00:26:40,761
+Represento a la compañía en este pozo.
+
+184
+00:26:42,386 --> 00:26:43,928
+¿Qué quiere?
+
+185
+00:26:44,011 --> 00:26:46,636
+Lo necesitamos. Para apagar el fuego.
+
+186
+00:26:48,845 --> 00:26:51,261
+Podría soplar o mear encima, eso es todo.
+
+187
+00:26:51,345 --> 00:26:54,595
+Bajo el pozo hay un depósito de gas
+que alimenta el fuego.
+
+188
+00:26:54,678 --> 00:26:56,595
+Solo se apagará si lo volamos.
+
+189
+00:26:56,678 --> 00:27:00,470
+Tenemos nitroglicerina.
+Necesitamos que la traiga en un camión.
+
+190
+00:27:03,970 --> 00:27:04,803
+¿Dónde está?
+
+191
+00:27:04,886 --> 00:27:07,553
+A 800 kilómetros de aquí.
+En una planta solar.
+
+192
+00:27:08,886 --> 00:27:11,970
+¿Quiere que conduzca 800 km
+en un camión lleno de explosivos?
+
+193
+00:27:12,053 --> 00:27:15,220
+¿No encontró un buen conductor allá?
+
+194
+00:27:16,220 --> 00:27:17,220
+Todos se negaron.
+
+195
+00:27:18,386 --> 00:27:20,095
+Entenderá que me niegue.
+
+196
+00:27:20,970 --> 00:27:22,761
+Sabemos que su hermano está preso.
+
+197
+00:27:25,886 --> 00:27:29,386
+- Puedo sacarlo.
+- Necesitamos a un experto en explosivos.
+
+198
+00:27:29,970 --> 00:27:31,303
+Déjeme explicarle.
+
+199
+00:27:31,386 --> 00:27:34,261
+Usted conduce el camión
+y su hermano maneja la nitro.
+
+200
+00:27:34,345 --> 00:27:38,428
+El equipo de Gauthier maneja
+la seguridad en los territorios ocupados.
+
+201
+00:27:38,511 --> 00:27:41,178
+Recibirán un millón
+cuando lleguen al pozo.
+
+202
+00:27:41,261 --> 00:27:44,970
+Y los sacaremos del país. A los cuatro.
+
+203
+00:27:46,553 --> 00:27:47,886
+¿A los cuatro?
+
+204
+00:27:50,261 --> 00:27:53,636
+¿Esta mierda es en serio?
+Haz lo que piden.
+
+205
+00:27:53,720 --> 00:27:56,136
+Trae a mi esposo. Quiero a Alex en casa.
+
+206
+00:27:57,886 --> 00:28:00,303
+Déjame manejar esto, ¿sí? Déjame hacerlo.
+
+207
+00:28:01,261 --> 00:28:02,678
+La acompañaremos a casa.
+
+208
+00:28:10,636 --> 00:28:13,178
+- ¿Cómo liberarán a mi hermano?
+- Estamos en ello.
+
+209
+00:28:13,261 --> 00:28:15,595
+¿Cómo pondrán la nitro en el pozo?
+
+210
+00:28:15,678 --> 00:28:18,720
+Lo hará el equipo de perforación
+de la compañía.
+
+211
+00:28:19,428 --> 00:28:20,595
+No se preocupe.
+
+212
+00:28:20,678 --> 00:28:22,136
+Y no estará solo.
+
+213
+00:28:22,970 --> 00:28:24,803
+Tengo entendido que se conocen.
+
+214
+00:28:27,928 --> 00:28:30,928
+Vendrán con nosotros.
+Serán nuestros guías.
+
+215
+00:28:31,803 --> 00:28:33,220
+Revisaré el helicóptero.
+
+216
+00:28:35,720 --> 00:28:37,220
+Clara, ¿qué haces aquí?
+
+217
+00:28:37,303 --> 00:28:39,886
+Hemos estado yendo y viniendo
+de la capital.
+
+218
+00:28:39,970 --> 00:28:41,261
+Conocemos la ruta.
+
+219
+00:28:44,011 --> 00:28:45,428
+No llevaremos medicinas.
+
+220
+00:28:45,511 --> 00:28:47,053
+¿Conoces la ruta?
+
+221
+00:28:47,136 --> 00:28:50,136
+No. Entonces, deja de intentar protegerme.
+
+222
+00:28:50,761 --> 00:28:53,386
+¿Cuál es su relación exactamente?
+
+223
+00:28:54,345 --> 00:28:56,845
+A veces cogemos. De vez en cuando.
+
+224
+00:28:59,220 --> 00:29:02,595
+Bien. ¿Pueden dejarlo de lado
+o será un problema?
+
+225
+00:29:02,678 --> 00:29:03,761
+No hay problema.
+
+226
+00:29:03,845 --> 00:29:07,261
+Muy bien. Yo me encargaré
+del equipo de perforación.
+
+227
+00:29:24,386 --> 00:29:25,470
+Ponte esto.
+
+228
+00:29:28,261 --> 00:29:29,803
+¡Que te lo pongas!
+
+229
+00:30:23,220 --> 00:30:24,803
+¿Por qué no vuelan con la nitro?
+
+230
+00:30:24,886 --> 00:30:28,470
+Demasiado inestable.
+Explotaría con el cambio de altitud.
+
+231
+00:30:29,053 --> 00:30:30,345
+Fred. Mira.
+
+232
+00:30:32,928 --> 00:30:37,303
+La zona militar. Los piratas están aquí.
+Mis hombres se ocuparán de ellos.
+
+233
+00:30:37,386 --> 00:30:40,803
+- Dejaremos la capital esta noche.
+- ¿Y el control militar?
+
+234
+00:30:40,886 --> 00:30:43,761
+- Solo hay uno en esta ruta.
+- ¿Cómo lo evitamos?
+
+235
+00:30:43,845 --> 00:30:46,428
+No lo evitamos. Perderíamos mucho tiempo.
+
+236
+00:30:47,136 --> 00:30:49,178
+Pasaremos como un convoy de ayuda.
+
+237
+00:30:49,261 --> 00:30:50,678
+¿Cómo hacemos eso?
+
+238
+00:30:50,761 --> 00:30:54,011
+Tenemos pases en la oficina de la ONG.
+Iremos por ellos.
+
+239
+00:30:54,761 --> 00:30:57,678
+Piensa en la gente de la ciudad.
+Estamos aquí por ellos.
+
+240
+00:30:57,761 --> 00:30:59,970
+¿Qué tiene que ver esto con ellos?
+
+241
+00:31:00,053 --> 00:31:03,553
+Hay otros depósitos de gas.
+Uno va hasta la ciudad.
+
+242
+00:31:04,761 --> 00:31:05,761
+¿Y?
+
+243
+00:31:05,845 --> 00:31:09,178
+Si no apagamos el fuego,
+el muro entre los depósitos colapsará
+
+244
+00:31:09,261 --> 00:31:10,761
+y desaparecerá la ciudad.
+
+245
+00:31:10,845 --> 00:31:14,636
+¿Cuándo ibas a decírmelo? La esposa
+y la hija de mi hermano están allí.
+
+246
+00:31:14,720 --> 00:31:17,553
+Lo sé. Si pasa algo,
+serán evacuadas. Lo prometo.
+
+247
+00:31:17,636 --> 00:31:19,553
+Bien. ¿Y los demás residentes?
+
+248
+00:31:20,428 --> 00:31:25,011
+- No podemos ocuparnos de 5000 personas.
+- En el desierto, con los piratas.
+
+249
+00:31:25,970 --> 00:31:29,553
+Según los expertos, tenemos 24 horas.
+Tranquilo, volveremos.
+
+250
+00:31:29,636 --> 00:31:32,261
+¡Oigan! Debemos recorrer juntos 800 km.
+
+251
+00:31:32,345 --> 00:31:35,303
+Si queremos lograrlo,
+confiemos unos en otros.
+
+252
+00:31:47,720 --> 00:31:49,053
+Mascarillas.
+
+253
+00:31:49,136 --> 00:31:50,178
+¡Mierda!
+
+254
+00:32:25,386 --> 00:32:27,345
+Estamos fuera de su alcance.
+
+255
+00:33:12,428 --> 00:33:14,428
+Hay ropa limpia en el vestuario.
+
+256
+00:33:50,386 --> 00:33:51,511
+¡Para!
+
+257
+00:33:54,136 --> 00:33:55,220
+- ¡Para!
+- Suéltame.
+
+258
+00:33:55,303 --> 00:33:56,970
+¡Para, Alex! ¡Cálmate!
+
+259
+00:33:57,678 --> 00:33:58,886
+¡Alex, cálmate!
+
+260
+00:33:59,470 --> 00:34:00,553
+Basta. ¡Espera!
+
+261
+00:34:01,553 --> 00:34:03,220
+- ¡Cálmate!
+- ¡Suéltame!
+
+262
+00:34:10,095 --> 00:34:11,136
+Alex.
+
+263
+00:34:12,136 --> 00:34:14,511
+Sé por qué estás enojado, te entiendo.
+
+264
+00:34:14,595 --> 00:34:17,220
+Pero mucha gente morirá si no lo superas.
+
+265
+00:34:32,928 --> 00:34:33,928
+Oye.
+
+266
+00:34:34,511 --> 00:34:36,470
+Al menos piensa en tu familia.
+
+267
+00:34:37,845 --> 00:34:39,053
+¿Cómo están?
+
+268
+00:34:41,845 --> 00:34:45,178
+- ¿Cómo están?
+- Bien. Te están esperando.
+
+269
+00:34:52,886 --> 00:34:54,095
+¿Eso es nitro?
+
+270
+00:34:54,178 --> 00:34:55,678
+De la planta solar.
+
+271
+00:34:55,761 --> 00:34:59,720
+Cuando instalan nuevos paneles solares,
+la usan para volar las rocas
+
+272
+00:34:59,803 --> 00:35:01,136
+y nivelar el suelo.
+
+273
+00:35:01,220 --> 00:35:03,886
+Hace 30 años
+que no se usa un explosivo así.
+
+274
+00:35:03,970 --> 00:35:06,303
+Tienen mucho desde el golpe de Estado.
+
+275
+00:35:07,595 --> 00:35:08,803
+Iremos a buscarlo.
+
+276
+00:35:08,886 --> 00:35:11,386
+Allá hay un equipo. Cargaremos el camión.
+
+277
+00:35:28,053 --> 00:35:30,511
+Deben entender qué vamos a transportar.
+
+278
+00:35:32,178 --> 00:35:35,136
+- ¿Cuánto necesitan para volar el pozo?
+- Cien kilos.
+
+279
+00:35:35,220 --> 00:35:39,595
+- ¿Los encontraremos en la planta?
+- Incluso el doble. Nos llevaremos todo.
+
+280
+00:35:39,678 --> 00:35:41,761
+¿Por qué 200 si necesitamos 100?
+
+281
+00:35:41,845 --> 00:35:44,095
+Es el trabajo por el que pagan.
+
+282
+00:35:45,261 --> 00:35:47,428
+- No bastará con un camión.
+- ¿Por qué?
+
+283
+00:35:47,511 --> 00:35:50,428
+Necesitamos dos
+para estabilizar 200 kilos.
+
+284
+00:35:53,636 --> 00:35:54,761
+Solo hay un conductor.
+
+285
+00:35:57,303 --> 00:35:58,386
+Yo conduciré uno.
+
+286
+00:35:59,220 --> 00:36:02,720
+Bien. Vamos a la ONG.
+Preparen los camiones.
+
+287
+00:36:08,470 --> 00:36:10,386
+Obedece y cierra la boca.
+
+288
+00:36:14,720 --> 00:36:17,428
+Busca unas cajas.
+Necesitamos ocho por camión.
+
+289
+00:36:31,970 --> 00:36:33,178
+Espérennos aquí.
+
+290
+00:36:44,970 --> 00:36:48,095
+- ¿No deberías estar en la ciudad?
+- Regresé por ti.
+
+291
+00:36:48,595 --> 00:36:50,261
+Yo también regresé por ti.
+
+292
+00:36:51,761 --> 00:36:53,303
+Te gustó menos, ¿no?
+
+293
+00:36:59,386 --> 00:37:00,928
+- Toma esto.
+- Gracias.
+
+294
+00:37:06,886 --> 00:37:07,720
+PASE
+
+295
+00:37:11,511 --> 00:37:13,220
+¿Qué opinas de los hermanos?
+
+296
+00:37:14,511 --> 00:37:17,053
+Son un fastidio. Pero los necesitamos.
+
+297
+00:37:38,845 --> 00:37:41,386
+Alex. Tenemos que hablar.
+
+298
+00:37:41,470 --> 00:37:43,136
+¿Qué es lo que no entiendes?
+
+299
+00:37:43,636 --> 00:37:46,803
+De no ser por este pozo en llamas,
+moriría en prisión.
+
+300
+00:37:47,303 --> 00:37:48,345
+¿Verdad?
+
+301
+00:38:07,470 --> 00:38:09,845
+- ¿Funciona?
+- Funcionará.
+
+302
+00:38:18,845 --> 00:38:19,678
+<i>¿Cómo va todo?</i>
+
+303
+00:38:19,761 --> 00:38:23,345
+A diez minutos.
+La planta estará segura para su llegada.
+
+304
+00:38:23,428 --> 00:38:25,636
+Perfecto. Nos vemos ahí.
+
+305
+00:38:36,220 --> 00:38:37,428
+¿Tienes uno para mí?
+
+306
+00:38:40,053 --> 00:38:41,178
+Gracias.
+
+307
+00:38:46,678 --> 00:38:48,636
+Tu hija se llama Malya, ¿no?
+
+308
+00:38:51,053 --> 00:38:52,970
+La veo mucho en la ciudad.
+
+309
+00:38:54,095 --> 00:38:56,303
+Un día me dijo que quiere ser médica.
+
+310
+00:38:57,595 --> 00:38:58,678
+Es su sueño.
+
+311
+00:39:00,011 --> 00:39:01,011
+Oye.
+
+312
+00:39:01,678 --> 00:39:02,761
+Se reunirán.
+
+313
+00:39:05,803 --> 00:39:07,136
+Es todo lo que quiero.
+
+314
+00:39:38,178 --> 00:39:41,095
+¡Vamos! ¡Vámonos!
+
+315
+00:39:41,178 --> 00:39:43,220
+Tenemos menos de 20 horas.
+
+316
+00:40:43,678 --> 00:40:44,845
+{\an8}<i>No encontré nada.</i>
+
+317
+00:40:44,928 --> 00:40:46,595
+{\an8}<i>Bueno, busca más.</i>
+
+318
+00:40:49,970 --> 00:40:51,595
+Pongan el logo en sus chalecos.
+
+319
+00:41:10,970 --> 00:41:14,553
+- Mantén la calma.
+- Nunca he estado más calmada.
+
+320
+00:41:22,886 --> 00:41:23,970
+Hola.
+
+321
+00:41:28,928 --> 00:41:30,553
+Documentos, por favor.
+
+322
+00:41:48,970 --> 00:41:50,053
+Mira esto.
+
+323
+00:41:54,428 --> 00:41:56,553
+Cuartel General. Habla la Unidad 4.
+
+324
+00:41:58,303 --> 00:42:02,261
+Necesitamos una confirmación
+de la identificación A153025.
+
+325
+00:42:24,178 --> 00:42:27,136
+Deberían informarnos 24 horas antes
+
+326
+00:42:27,220 --> 00:42:28,511
+para dejarlos pasar.
+
+327
+00:42:29,011 --> 00:42:30,053
+¿No lo hicieron?
+
+328
+00:42:31,053 --> 00:42:32,678
+- No.
+- Lo siento.
+
+329
+00:42:32,761 --> 00:42:37,053
+Debemos pasar. Tenemos medicamentos
+para entregar urgentemente.
+
+330
+00:42:43,386 --> 00:42:44,928
+Está vacío.
+
+331
+00:42:52,845 --> 00:42:56,678
+Está bien. Pero si esto vuelve a pasar,
+no pasarán.
+
+332
+00:42:56,761 --> 00:42:59,136
+No volverá a pasar.
+
+333
+00:43:03,470 --> 00:43:04,470
+¡Déjenlos pasar!
+
+334
+00:43:07,886 --> 00:43:09,011
+Estuviste muy bien.
+
+335
+00:43:10,970 --> 00:43:14,720
+¡Vamos! ¡Adelante! ¡Vamos!
+
+336
+00:44:14,345 --> 00:44:16,761
+Llévalos al almacén. Sigan la moto.
+
+337
+00:44:20,011 --> 00:44:21,470
+Espera, no entiendo.
+
+338
+00:44:21,553 --> 00:44:23,178
+Ustedes cargarán la nitro.
+
+339
+00:44:25,928 --> 00:44:27,845
+Lo haremos más rápido juntos.
+
+340
+00:44:27,928 --> 00:44:31,095
+Si quisiera manejar explosivos,
+me habría quedado con tu parte.
+
+341
+00:44:34,345 --> 00:44:35,386
+¿Qué haces?
+
+342
+00:44:35,970 --> 00:44:38,428
+Los ayudaré. Teníamos prisa, ¿no?
+
+343
+00:44:38,511 --> 00:44:41,011
+No, conoces esa ruta. No podemos perderte.
+
+344
+00:44:42,178 --> 00:44:43,511
+Soy pragmático.
+
+345
+00:44:46,970 --> 00:44:49,428
+Adelante, Fred. No perdamos tiempo.
+
+346
+00:45:18,136 --> 00:45:19,553
+Eso es, ahí está bien.
+
+347
+00:46:58,428 --> 00:47:00,761
+Tomaremos esta pista al salir.
+
+348
+00:47:00,845 --> 00:47:03,428
+Regresaremos a este camino
+para ahorrar tiempo.
+
+349
+00:47:10,220 --> 00:47:11,511
+¿Cómo van?
+
+350
+00:47:12,011 --> 00:47:14,136
+<i>Terminando el segundo camión.</i>
+
+351
+00:47:37,095 --> 00:47:38,095
+¡Listo!
+
+352
+00:49:17,678 --> 00:49:18,720
+¿Cuál es tu problema?
+
+353
+00:49:20,636 --> 00:49:22,636
+¿Hasta cuándo vas a estar enojada?
+
+354
+00:49:38,553 --> 00:49:42,011
+- ¿Dos hombres murieron y está bien?
+- ¿Crees que no me importa?
+
+355
+00:49:45,761 --> 00:49:46,761
+¿Algún problema?
+
+356
+00:49:46,845 --> 00:49:48,470
+Tenemos 200 kilos de nitro.
+
+357
+00:49:49,261 --> 00:49:52,636
+Deja la arrogancia
+y concéntrate en el camino. ¿Entendido?
+
+358
+00:49:56,803 --> 00:49:58,803
+Sigue recto, no te perderás.
+
+359
+00:50:02,011 --> 00:50:03,345
+No, está bien.
+
+360
+00:50:18,511 --> 00:50:19,511
+¡Qué imbécil!
+
+361
+00:50:39,178 --> 00:50:41,053
+¿Por qué no mencionaste a tu hermano?
+
+362
+00:50:50,761 --> 00:50:52,845
+No sé qué pasó y no quiero saberlo.
+
+363
+00:50:52,928 --> 00:50:56,511
+Pero te vi con su familia en la ciudad.
+No creo que seas un cobarde.
+
+364
+00:51:54,803 --> 00:51:55,845
+¡Control militar!
+
+365
+00:51:56,720 --> 00:51:57,845
+<i>Control militar.</i>
+
+366
+00:51:59,178 --> 00:52:01,220
+Aquí nunca hay militares.
+
+367
+00:52:21,470 --> 00:52:22,470
+Mierda.
+
+368
+00:52:45,845 --> 00:52:47,803
+Seguro que no son soldados.
+
+369
+00:53:14,345 --> 00:53:15,720
+Hola.
+
+370
+00:53:16,303 --> 00:53:18,428
+- Hola.
+- ¿A dónde van?
+
+371
+00:53:19,011 --> 00:53:21,553
+Llevamos medicinas
+a un campo de refugiados.
+
+372
+00:53:24,220 --> 00:53:27,220
+- Es mucha gente para eso.
+- Es un camino peligroso.
+
+373
+00:53:28,386 --> 00:53:30,428
+Bájese. Muéstreme sus documentos.
+
+374
+00:53:50,428 --> 00:53:51,970
+Para pasar, deben pagar.
+
+375
+00:53:52,928 --> 00:53:55,178
+No tenemos dinero, solo medicinas.
+
+376
+00:53:56,595 --> 00:53:58,595
+- ¿Podemos ver las medicinas?
+- No.
+
+377
+00:53:59,178 --> 00:54:00,345
+Imposible.
+
+378
+00:54:05,011 --> 00:54:06,511
+Dijo que es imposible.
+
+379
+00:54:25,136 --> 00:54:26,345
+- Voy a ir.
+- ¿Qué haces?
+
+380
+00:54:26,428 --> 00:54:27,261
+Tranquilo.
+
+381
+00:54:33,470 --> 00:54:34,720
+¡Oigan!
+
+382
+00:54:35,595 --> 00:54:39,678
+¿Saben qué significa esto?
+¡Estamos aquí para ayudar a la gente!
+
+383
+00:54:44,886 --> 00:54:46,803
+¡Trabajamos con una ONG!
+
+384
+00:54:54,886 --> 00:54:57,220
+¡Si no pasamos, morirá gente!
+
+385
+00:55:04,678 --> 00:55:05,720
+Está bien.
+
+386
+00:55:09,928 --> 00:55:13,428
+No te muevas. Que no te muevas.
+
+387
+00:55:23,720 --> 00:55:26,345
+Muéstrenme las manos. ¡Muéstrenmelas!
+
+388
+00:55:26,845 --> 00:55:29,136
+- No somos peligrosos.
+- ¿Quién eres?
+
+389
+00:55:29,220 --> 00:55:31,303
+- Venimos a ayudar...
+- ¿Dónde crees que estás?
+
+390
+00:55:35,345 --> 00:55:37,428
+Baja el arma o estallamos los dos.
+
+391
+00:55:37,511 --> 00:55:40,136
+Vamos a calmarnos. Calmémonos todos.
+
+392
+00:55:41,303 --> 00:55:42,761
+Como perros. ¿Oyeron?
+
+393
+00:55:45,136 --> 00:55:46,803
+Tú. Suéltalo.
+
+394
+00:55:48,886 --> 00:55:51,220
+Aléjate de él.
+
+395
+00:55:51,928 --> 00:55:53,011
+No va a...
+
+396
+00:56:22,928 --> 00:56:23,928
+¡Djibril!
+
+397
+00:56:38,178 --> 00:56:40,011
+¡Djibril!
+
+398
+00:56:40,095 --> 00:56:43,178
+¡No! ¡Djibril!
+
+399
+00:56:43,261 --> 00:56:45,095
+- ¡No!
+- ¡Ven!
+
+400
+00:56:45,595 --> 00:56:47,845
+¡No! ¡Suéltame!
+
+401
+00:56:47,928 --> 00:56:50,470
+- ¡Vámonos! ¡A los camiones!
+- Suéltame.
+
+402
+00:56:50,553 --> 00:56:51,761
+¡Vamos!
+
+403
+00:56:52,470 --> 00:56:53,470
+¡Suéltame!
+
+404
+00:57:40,720 --> 00:57:42,595
+¡Vamos! Vamos a atraparlos.
+
+405
+00:57:43,345 --> 00:57:44,345
+¡Vamos!
+
+406
+00:58:09,386 --> 00:58:10,678
+Mierda.
+
+407
+00:59:06,553 --> 00:59:07,386
+¡Mátenlos a todos!
+
+408
+00:59:15,636 --> 00:59:16,720
+¡A la derecha!
+
+409
+01:00:35,345 --> 01:00:37,595
+Fuimos muy rápido.
+Hay que ajustar las correas.
+
+410
+01:00:37,678 --> 01:00:38,720
+Está bien.
+
+411
+01:00:56,136 --> 01:00:57,761
+La camioneta está averiada.
+
+412
+01:01:06,261 --> 01:01:07,386
+¿Por qué disparaste?
+
+413
+01:01:07,470 --> 01:01:08,928
+- ¡Cálmate!
+- No me toques.
+
+414
+01:01:09,011 --> 01:01:10,428
+- ¡Suéltame!
+- ¡No me toques!
+
+415
+01:01:10,511 --> 01:01:12,511
+¡Imbécil! ¡Deberías haber muerto!
+
+416
+01:01:12,595 --> 01:01:14,720
+- ¡Suéltame!
+- ¡Cálmate!
+
+417
+01:01:14,803 --> 01:01:16,553
+¡Djibril murió por tu culpa!
+
+418
+01:01:17,053 --> 01:01:18,428
+Él conocía los riesgos.
+
+419
+01:01:41,470 --> 01:01:44,220
+Déjame en paz, por favor.
+
+420
+01:02:30,595 --> 01:02:31,595
+Tomaremos otra ruta.
+
+421
+01:02:31,678 --> 01:02:34,803
+<i>Con el tiempo que queda,
+tomaremos el camino hacia el norte.</i>
+
+422
+01:02:34,886 --> 01:02:36,303
+Clara, ¿te lo consultó?
+
+423
+01:02:36,803 --> 01:02:39,595
+<i>No lo hice.
+¿Ella se esperaba esos piratas?</i>
+
+424
+01:02:39,678 --> 01:02:42,220
+Sigo al mando. Harán lo que yo diga.
+
+425
+01:02:42,303 --> 01:02:45,261
+<i>Tomamos el camino al norte.
+Ahorraremos tiempo.</i>
+
+426
+01:02:45,345 --> 01:02:46,845
+<i>Nos quedan ocho horas.</i>
+
+427
+01:02:53,303 --> 01:02:54,720
+<i>Echo, toma la delantera.</i>
+
+428
+01:02:55,220 --> 01:02:56,761
+<i>Vamos. Arranquemos.</i>
+
+429
+01:04:00,428 --> 01:04:01,970
+¿Cómo conociste a Djibril?
+
+430
+01:04:04,053 --> 01:04:06,886
+Después del golpe de Estado.
+Perdió a sus padres.
+
+431
+01:04:06,970 --> 01:04:08,803
+Lo acogimos en la ONG.
+
+432
+01:04:13,261 --> 01:04:16,428
+Debemos salvar la ciudad,
+y no habrá muerto en vano.
+
+433
+01:05:06,803 --> 01:05:09,511
+Esta ruta es complicada.
+Pero ahorramos tiempo.
+
+434
+01:05:13,095 --> 01:05:14,761
+<i>Estén alertas.</i>
+
+435
+01:05:45,220 --> 01:05:46,261
+Escóndete.
+
+436
+01:05:59,303 --> 01:06:00,595
+¡Apaga el motor!
+
+437
+01:06:27,928 --> 01:06:29,220
+¡Quietos!
+
+438
+01:06:32,595 --> 01:06:33,886
+No es un ataque.
+
+439
+01:06:37,595 --> 01:06:39,011
+Es un campo minado.
+
+440
+01:06:44,178 --> 01:06:45,845
+Debe llegar hasta el río.
+
+441
+01:06:52,886 --> 01:06:55,386
+¿Qué propones? Perdimos mucho tiempo.
+
+442
+01:07:11,720 --> 01:07:15,511
+- ¿Sabes desactivar una mina?
+- No, pero no te dejaré.
+
+443
+01:07:15,595 --> 01:07:17,553
+Es mejor que vuelvas a tu camión.
+
+444
+01:07:43,011 --> 01:07:44,720
+¡Aléjense todo lo que puedan!
+
+445
+01:08:14,345 --> 01:08:15,345
+Vamos.
+
+446
+01:09:54,095 --> 01:09:55,095
+Vamos.
+
+447
+01:10:05,511 --> 01:10:06,511
+No te muevas.
+
+448
+01:10:10,678 --> 01:10:13,178
+No te muevas. Suavemente.
+
+449
+01:10:29,386 --> 01:10:30,470
+Perdóname.
+
+450
+01:10:32,553 --> 01:10:33,553
+¿Hablamos después?
+
+451
+01:10:46,428 --> 01:10:47,428
+¿Qué?
+
+452
+01:10:52,136 --> 01:10:54,303
+Es una mina antitanques.
+No puedo desactivarla.
+
+453
+01:10:58,511 --> 01:10:59,511
+¡Mierda!
+
+454
+01:11:12,053 --> 01:11:13,261
+Dame las manos.
+
+455
+01:11:15,011 --> 01:11:16,720
+No dejaré que mueras aquí.
+
+456
+01:11:17,553 --> 01:11:19,678
+Si haces eso, moriremos. Déjame.
+
+457
+01:11:20,761 --> 01:11:22,303
+Eres mi hermano.
+
+458
+01:11:22,386 --> 01:11:24,303
+Escucha y haz lo que te diga.
+
+459
+01:11:24,886 --> 01:11:26,220
+Dame las manos.
+
+460
+01:11:27,011 --> 01:11:29,011
+- No.
+- ¡Vamos!
+
+461
+01:11:37,720 --> 01:11:38,720
+¿Listo?
+
+462
+01:11:38,803 --> 01:11:40,386
+- Sí.
+- ¡Hagámoslo!
+
+463
+01:11:40,470 --> 01:11:43,095
+- ¡No, espera!
+- ¿Una cuenta regresiva?
+
+464
+01:11:48,053 --> 01:11:49,678
+- ¿A las tres?
+- A las tres.
+
+465
+01:11:49,761 --> 01:11:50,803
+¡Tres!
+
+466
+01:12:06,761 --> 01:12:08,553
+Su equipo es una mierda.
+
+467
+01:12:18,553 --> 01:12:19,553
+¡Cúbranse!
+
+468
+01:12:52,345 --> 01:12:53,386
+¡Roca a las 2:00!
+
+469
+01:13:16,553 --> 01:13:17,928
+¡Solo un francotirador!
+
+470
+01:13:41,345 --> 01:13:42,928
+¡Los mataremos, imbéciles!
+
+471
+01:13:49,720 --> 01:13:51,053
+Uno por uno.
+
+472
+01:14:55,803 --> 01:14:57,595
+¿Sabes cómo arreglar esto?
+
+473
+01:14:58,970 --> 01:15:02,636
+Parece que se salió una manguera.
+Tranquilo, yo me encargo.
+
+474
+01:15:10,303 --> 01:15:11,345
+Lo siento.
+
+475
+01:15:13,303 --> 01:15:16,011
+Él conocía el peligro.
+Como todos nosotros.
+
+476
+01:15:16,886 --> 01:15:20,261
+- ¿Quieres que crea que no te afecta?
+- Eso no importa.
+
+477
+01:15:20,345 --> 01:15:22,345
+- Lo importante...
+- Es llegar.
+
+478
+01:15:22,428 --> 01:15:25,553
+Si crees que ayudarás
+siendo un imbécil, te equivocas.
+
+479
+01:15:42,636 --> 01:15:45,345
+Hay dos rutas. O vamos hacia el norte
+
+480
+01:15:45,428 --> 01:15:48,011
+o lo sorteamos hacia el oeste.
+¿De acuerdo?
+
+481
+01:15:48,095 --> 01:15:48,928
+Está bien.
+
+482
+01:15:49,720 --> 01:15:51,345
+Hay dos posibles rutas.
+
+483
+01:15:53,136 --> 01:15:54,511
+¿Cuál es la más segura?
+
+484
+01:15:55,011 --> 01:15:58,720
+Ninguna. Se juntan a 50 km de la ciudad.
+
+485
+01:15:58,803 --> 01:16:00,136
+Dividámonos en dos equipos.
+
+486
+01:16:01,511 --> 01:16:03,928
+Tú y yo iremos primero por el oeste.
+
+487
+01:16:04,011 --> 01:16:07,178
+Ustedes vayan hacia el norte
+cuando repares el camión.
+
+488
+01:16:07,261 --> 01:16:10,678
+Él tiene razón.
+Solo necesitamos un camión en el pozo.
+
+489
+01:16:11,595 --> 01:16:14,011
+Al separarnos,
+duplicamos la probabilidad de lograrlo.
+
+490
+01:16:14,095 --> 01:16:15,095
+Lo lograremos.
+
+491
+01:16:16,053 --> 01:16:17,136
+Los cuatro.
+
+492
+01:16:19,345 --> 01:16:21,636
+Estaremos en contacto.
+Nos vemos en el pozo.
+
+493
+01:16:32,261 --> 01:16:33,095
+Oye.
+
+494
+01:16:35,803 --> 01:16:38,011
+¿Por qué te vas con Gauthier y no conmigo?
+
+495
+01:16:39,845 --> 01:16:42,095
+No podré conducir contigo a mi lado.
+
+496
+01:16:45,928 --> 01:16:48,178
+¿Ves? Sabía que eras vulnerable.
+
+497
+01:16:58,220 --> 01:16:59,553
+Ten cuidado, ¿sí?
+
+498
+01:18:45,178 --> 01:18:46,178
+¡Mierda!
+
+499
+01:22:18,011 --> 01:22:20,011
+Está bien. Podemos continuar.
+
+500
+01:22:24,761 --> 01:22:26,261
+¿Qué haces?
+
+501
+01:22:27,386 --> 01:22:29,845
+Si llego solo, me toca tu parte.
+
+502
+01:22:29,928 --> 01:22:31,553
+Y la de los demás también.
+
+503
+01:22:32,261 --> 01:22:34,345
+No podrás llevar el camión al pozo.
+
+504
+01:22:35,136 --> 01:22:37,761
+Solo faltan 50 kilómetros.
+Me las arreglaré.
+
+505
+01:23:55,053 --> 01:23:57,386
+Si ellos pasaron, nosotros también.
+
+506
+01:24:12,303 --> 01:24:14,678
+- Toma el volante, yo te guiaré.
+- Bien.
+
+507
+01:24:16,220 --> 01:24:18,136
+Sigue.
+
+508
+01:24:21,470 --> 01:24:22,845
+Avanza.
+
+509
+01:24:23,386 --> 01:24:24,928
+Acelera.
+
+510
+01:25:22,261 --> 01:25:24,928
+Bien hecho.
+Hay que dejar reposar el camión.
+
+511
+01:25:30,845 --> 01:25:32,386
+¿Ya están allá arriba?
+
+512
+01:26:19,636 --> 01:26:21,136
+Vamos a morir todos.
+
+513
+01:26:23,303 --> 01:26:24,136
+¡Ayuda!
+
+514
+01:26:24,886 --> 01:26:26,970
+¡Ayuda! Hay un hombre herido.
+
+515
+01:26:27,053 --> 01:26:28,970
+- Hay un herido.
+- Hay un hombre herido.
+
+516
+01:26:29,553 --> 01:26:30,803
+Dice que hay un herido.
+
+517
+01:26:37,720 --> 01:26:38,720
+¡Fred!
+
+518
+01:26:41,303 --> 01:26:42,386
+¿Qué pasó?
+
+519
+01:26:42,470 --> 01:26:44,053
+- ¿Qué pasó?
+- Nada,
+
+520
+01:26:44,136 --> 01:26:45,303
+lo encontramos así.
+
+521
+01:26:45,886 --> 01:26:49,011
+Le disparó un hombre
+en un camión como el suyo.
+
+522
+01:26:51,845 --> 01:26:53,136
+Fue Gauthier.
+
+523
+01:26:54,553 --> 01:26:55,636
+Oye...
+
+524
+01:26:59,970 --> 01:27:01,553
+Traeré el camión.
+
+525
+01:27:01,636 --> 01:27:03,803
+Oye. Tienes que aguantar.
+
+526
+01:27:03,886 --> 01:27:05,970
+¿De acuerdo? Aguanta.
+
+527
+01:27:06,928 --> 01:27:08,886
+Fred, mírame.
+
+528
+01:27:08,970 --> 01:27:10,178
+Fred, no te duermas.
+
+529
+01:27:10,261 --> 01:27:12,386
+Mírame, por favor.
+
+530
+01:27:12,470 --> 01:27:14,845
+Eso es. No cierres los ojos.
+Respira despacio.
+
+531
+01:27:48,595 --> 01:27:51,386
+Sigo esperando al equipo de perforación.
+
+532
+01:27:51,470 --> 01:27:52,886
+No tengo noticias.
+
+533
+01:27:54,011 --> 01:27:57,261
+Derribaron el helicóptero.
+No tengo tiempo para enviar otro equipo.
+
+534
+01:27:57,345 --> 01:28:00,636
+- Es un desastre para la compañía.
+- Busque una solución.
+
+535
+01:28:00,720 --> 01:28:03,928
+<i>¿Qué solución espera?
+Estoy sola en este puto desierto.</i>
+
+536
+01:28:04,011 --> 01:28:07,011
+Es la responsable del sitio.
+Si el pozo explota,
+
+537
+01:28:07,095 --> 01:28:09,761
+olvídese de la compañía.
+Usted desaparece. ¿Está claro?
+
+538
+01:28:09,845 --> 01:28:11,386
+<i>Busque una solución local.</i>
+
+539
+01:28:12,220 --> 01:28:13,845
+¿Qué quiere decir con eso?
+
+540
+01:28:13,928 --> 01:28:15,595
+Me entendió perfectamente.
+
+541
+01:28:16,220 --> 01:28:17,511
+Tiene la nitro.
+
+542
+01:28:18,178 --> 01:28:19,845
+Asegúrese de que vaya al pozo.
+
+543
+01:28:27,220 --> 01:28:30,178
+Trae el helicóptero.
+Trae a la esposa y a la hija.
+
+544
+01:28:55,261 --> 01:28:56,303
+¡Mierda!
+
+545
+01:29:26,053 --> 01:29:27,678
+¡Oye! ¿Qué estás haciendo?
+
+546
+01:32:29,595 --> 01:32:31,220
+Aguanta, ya casi llegamos.
+
+547
+01:32:45,261 --> 01:32:46,803
+- ¡Alex!
+- Quédese aquí.
+
+548
+01:32:46,886 --> 01:32:47,886
+Ven aquí.
+
+549
+01:32:57,011 --> 01:32:58,136
+No intente nada.
+
+550
+01:33:27,178 --> 01:33:28,761
+¿Qué está haciendo?
+
+551
+01:33:28,845 --> 01:33:30,053
+¿Y Gauthier?
+
+552
+01:33:30,136 --> 01:33:34,886
+Está muerto. Pero tenemos la nitro.
+Llame al equipo para apagar el pozo.
+
+553
+01:33:36,011 --> 01:33:37,136
+¡No hay equipo!
+
+554
+01:33:37,220 --> 01:33:38,595
+¡No hay nadie!
+
+555
+01:33:40,720 --> 01:33:42,428
+Solo ustedes y yo.
+
+556
+01:33:42,511 --> 01:33:45,220
+Y la única forma
+de salvar a los residentes
+
+557
+01:33:45,303 --> 01:33:47,428
+es conducir al pozo con la nitro.
+
+558
+01:33:54,053 --> 01:33:57,303
+Un helicóptero viene en camino.
+Salva a tu familia.
+
+559
+01:33:57,928 --> 01:34:01,845
+Conduce hasta el pozo. Juro
+que me llevaré a tu esposa y a tu hija.
+
+560
+01:34:04,178 --> 01:34:05,386
+Papá.
+
+561
+01:34:15,553 --> 01:34:16,636
+¡Papá!
+
+562
+01:34:58,970 --> 01:35:00,011
+Fred.
+
+563
+01:35:06,595 --> 01:35:07,678
+Abre la puerta.
+
+564
+01:35:08,761 --> 01:35:10,345
+¿Qué estás haciendo?
+
+565
+01:35:10,428 --> 01:35:13,386
+No lo hagas, Fred. Por favor.
+
+566
+01:37:59,053 --> 01:38:02,678
+EL SALARIO DEL MIEDO
+
+567
+01:43:59,011 --> 01:44:03,011
+Subtítulos: Juanita Cardona
