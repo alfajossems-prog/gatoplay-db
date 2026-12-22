@@ -1,6 +1,6 @@
 {
   "__meta__": {
-    "last_batch_run": 1797914890.1338217,
+    "last_batch_run": 1797958920.7687497,
     "pd_day": "2026-12-22",
     "pd_bytes_today": 5094057130
   },
@@ -7722,6 +7722,317 @@
       "server": "VOE",
       "last_try": 1797914890.1230905,
       "last_ok": 1797914890.1230927,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/qWKGwQ81jzhzzXD": {
+      "hits": 0,
+      "entry_id": "tmdb_960704",
+      "title": "Fullmetal Alchemist: La Alquimia Final",
+      "server": "Streamtape",
+      "last_try": 1797958103.4454331,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/plVkem0xd0cr2y1": {
+      "hits": 1,
+      "entry_id": "tmdb_988078",
+      "title": "A través del mar",
+      "server": "Streamtape",
+      "last_try": 1797958132.6977036,
+      "last_ok": 1797958132.6977053,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/eku74i0mvutu": {
+      "hits": 0,
+      "entry_id": "tmdb_10126",
+      "title": "Colors: Colores de guerra",
+      "server": "VOE",
+      "last_try": 1797958142.404323,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/wuchp4qd85qp": {
+      "hits": 1,
+      "entry_id": "tmdb_287620",
+      "title": "Stuart no logra salvar el Universo S01E10",
+      "server": "VOE",
+      "last_try": 1797958170.5922577,
+      "last_ok": 1797958170.5922594,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/08R8Lkxb4vub3ZP": {
+      "hits": 1,
+      "entry_id": "tmdb_9798",
+      "title": "Enemigo Público",
+      "server": "Streamtape",
+      "last_try": 1797958200.120458,
+      "last_ok": 1797958200.1204596,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/vpr9KPkdJMf4eDO": {
+      "hits": 1,
+      "entry_id": "tmdb_5551",
+      "title": "Jinetes Del Espacio",
+      "server": "Streamtape",
+      "last_try": 1797958231.2061765,
+      "last_ok": 1797958231.2061787,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/BJrQRO6Ygbty4VY": {
+      "hits": 1,
+      "entry_id": "tmdb_82778",
+      "title": "El Portero",
+      "server": "Streamtape",
+      "last_try": 1797958261.4357975,
+      "last_ok": 1797958261.4357996,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/br1W7OW2q9uJa3": {
+      "hits": 1,
+      "entry_id": "tmdb_248830",
+      "title": "Stick: El swing perfecto S02E02",
+      "server": "Streamtape",
+      "last_try": 1797958293.9804099,
+      "last_ok": 1797958293.9804115,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/8RavmeZ07otoAmR": {
+      "hits": 1,
+      "entry_id": "tmdb_56906",
+      "title": "Plantación Maldita",
+      "server": "Streamtape",
+      "last_try": 1797958322.9244497,
+      "last_ok": 1797958322.924452,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ra4zvsvl1xcc": {
+      "hits": 0,
+      "entry_id": "tmdb_1013228",
+      "title": "Yo era famoso",
+      "server": "VOE",
+      "last_try": 1797958333.286231,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/x89ckt5maspa": {
+      "hits": 0,
+      "entry_id": "tmdb_818415",
+      "title": "Pilotos de Guerra: Una Historia Sobre el Honor y la Gloria",
+      "server": "VOE",
+      "last_try": 1797958346.072108,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/nvr1wvk70lxl": {
+      "hits": 1,
+      "entry_id": "tmdb_993710",
+      "title": "De vuelta a la acción",
+      "server": "VOE",
+      "last_try": 1797958378.5738084,
+      "last_ok": 1797958378.5738096,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/V0wJMpzo4jCKr4K": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S38E16",
+      "server": "Streamtape",
+      "last_try": 1797958408.0445805,
+      "last_ok": 1797958408.0445821,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/kt3qw0sac7em": {
+      "hits": 1,
+      "entry_id": "tmdb_426",
+      "title": "Vértigo",
+      "server": "VOE",
+      "last_try": 1797958438.2651715,
+      "last_ok": 1797958438.2651734,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/e4djxvcjlr2q": {
+      "hits": 1,
+      "entry_id": "tmdb_4379",
+      "title": "Si te casas te mato",
+      "server": "VOE",
+      "last_try": 1797958466.463168,
+      "last_ok": 1797958466.4631696,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/x3pKRgJYgBukPq7": {
+      "hits": 1,
+      "entry_id": "tmdb_69644",
+      "title": "Ni sangre ni arena",
+      "server": "Streamtape",
+      "last_try": 1797958493.7803886,
+      "last_ok": 1797958493.7803903,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/jrWe1a4QAbCJ3b": {
+      "hits": 1,
+      "entry_id": "tmdb_891",
+      "title": "Todos los Hombres del Presidente",
+      "server": "Streamtape",
+      "last_try": 1797958524.339661,
+      "last_ok": 1797958524.3396626,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/mujdf8p1p2g5": {
+      "hits": 0,
+      "entry_id": "tmdb_1037391",
+      "title": "Navidad en el paraíso",
+      "server": "VOE",
+      "last_try": 1797958534.8431878,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/ym1odri9dnep": {
+      "hits": 0,
+      "entry_id": "tmdb_948333",
+      "title": "En lo profundo",
+      "server": "VOE",
+      "last_try": 1797958544.9119017,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/ogo9R67ZLVijQ9": {
+      "hits": 0,
+      "entry_id": "tmdb_8204",
+      "title": "Las crónicas de Spiderwick",
+      "server": "Streamtape",
+      "last_try": 1797958553.1529999,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/g0XqvePAgkT4oX": {
+      "hits": 1,
+      "entry_id": "tmdb_1588838",
+      "title": "La fiera",
+      "server": "Streamtape",
+      "last_try": 1797958582.5818117,
+      "last_ok": 1797958582.5818133,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/8vJGXYMMGZUoLaw": {
+      "hits": 0,
+      "entry_id": "tmdb_384680",
+      "title": "Hostiles: Violencia americana",
+      "server": "Streamtape",
+      "last_try": 1797958593.7309575,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/XY7dWJOG4JhDJkB": {
+      "hits": 0,
+      "entry_id": "tmdb_11074",
+      "title": "Zona De Impacto",
+      "server": "Streamtape",
+      "last_try": 1797958604.478206,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/wsnuptzlx9oy": {
+      "hits": 1,
+      "entry_id": "tmdb_1002770",
+      "title": "Soy tu fan: La película",
+      "server": "VOE",
+      "last_try": 1797958634.0130706,
+      "last_ok": 1797958634.0130727,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/fh2jiotwjd8o": {
+      "hits": 1,
+      "entry_id": "tmdb_254630",
+      "title": "12 12 12 S01E05",
+      "server": "VOE",
+      "last_try": 1797958664.18265,
+      "last_ok": 1797958664.1826522,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/tpfqbskcwcvb": {
+      "hits": 0,
+      "entry_id": "tmdb_11635",
+      "title": "Aquellos Viejos Tiempos",
+      "server": "VOE",
+      "last_try": 1797958673.785418,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/lw16ba0zjvld": {
+      "hits": 0,
+      "entry_id": "tmdb_617126",
+      "title": "Los 4 Fantásticos: Primeros pasos",
+      "server": "VOE",
+      "last_try": 1797958683.7126474,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/0ZMLPVb73JSbloV": {
+      "hits": 1,
+      "entry_id": "tmdb_19904",
+      "title": "Asesino en casa",
+      "server": "Streamtape",
+      "last_try": 1797958714.2501342,
+      "last_ok": 1797958714.2501357,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/7brdhv8enrgt": {
+      "hits": 1,
+      "entry_id": "tmdb_133805",
+      "title": "Carrie",
+      "server": "VOE",
+      "last_try": 1797958744.3295567,
+      "last_ok": 1797958744.3295586,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/aindrvzwxb4n": {
+      "hits": 1,
+      "entry_id": "tmdb_993708",
+      "title": "Beso de tres",
+      "server": "VOE",
+      "last_try": 1797958772.5095792,
+      "last_ok": 1797958772.5095809,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/dko9nv3ri644": {
+      "hits": 0,
+      "entry_id": "tmdb_1068141",
+      "title": "Power Rangers: Ayer, hoy y siempre",
+      "server": "VOE",
+      "last_try": 1797958781.948739,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/MZQkx9r4dDFmjBw": {
+      "hits": 1,
+      "entry_id": "tmdb_82784",
+      "title": "El Gendarme Desconocido",
+      "server": "Streamtape",
+      "last_try": 1797958810.8721998,
+      "last_ok": 1797958810.8722014,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/hxpb42e2pcel": {
+      "hits": 1,
+      "entry_id": "tmdb_608",
+      "title": "Hombres de Negro 2",
+      "server": "VOE",
+      "last_try": 1797958841.379899,
+      "last_ok": 1797958841.3799012,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/jjsyupinptyh": {
+      "hits": 1,
+      "entry_id": "tmdb_21355",
+      "title": "Espíritu salvaje",
+      "server": "VOE",
+      "last_try": 1797958872.2503796,
+      "last_ok": 1797958872.2503815,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/6tnkvwcra5jj": {
+      "hits": 0,
+      "entry_id": "tmdb_2253",
+      "title": "Operación Valquiria",
+      "server": "VOE",
+      "last_try": 1797958882.5819678,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/efcp0g1otgfi": {
+      "hits": 1,
+      "entry_id": "tmdb_298",
+      "title": "Ahora son 13",
+      "server": "VOE",
+      "last_try": 1797958914.188939,
+      "last_ok": 1797958914.1889403,
       "last_status": "OK"
     }
   }
