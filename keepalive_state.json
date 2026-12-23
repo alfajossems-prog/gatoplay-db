@@ -1,6 +1,6 @@
 {
   "__meta__": {
-    "last_batch_run": 1798003829.4924748,
+    "last_batch_run": 1798047940.2091517,
     "pd_day": "2026-12-23",
     "pd_bytes_today": 5099232894
   },
@@ -8513,6 +8513,346 @@
       "last_try": 1798003829.4659529,
       "last_ok": 1798003829.4659545,
       "last_status": "OK"
+    },
+    "https://streamtape.com/e/g3bX09mOeeuq6xB": {
+      "hits": 1,
+      "entry_id": "tmdb_17610",
+      "title": "Año Uno",
+      "server": "Streamtape",
+      "last_try": 1798047063.1375058,
+      "last_ok": 1798047063.137508,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/fxr28psqgs2n": {
+      "hits": 1,
+      "entry_id": "tmdb_1592",
+      "title": "La raíz del miedo",
+      "server": "VOE",
+      "last_try": 1798047091.8119888,
+      "last_ok": 1798047091.81199,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/A1LLqLzJw1FXoKB": {
+      "hits": 0,
+      "entry_id": "tmdb_8952",
+      "title": "Una pareja dispareja",
+      "server": "Streamtape",
+      "last_try": 1798047102.2349865,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/fftkzxp67qxx": {
+      "hits": 0,
+      "entry_id": "tmdb_1086260",
+      "title": "La Astronauta",
+      "server": "VOE",
+      "last_try": 1798047110.5272677,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/wm9zxmznv5d0": {
+      "hits": 0,
+      "entry_id": "tmdb_1458215",
+      "title": "El ladrón caballero",
+      "server": "VOE",
+      "last_try": 1798047120.0441554,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/qW1lj4meGAFzd7x": {
+      "hits": 1,
+      "entry_id": "tmdb_253372",
+      "title": "El instituto S02E06",
+      "server": "Streamtape",
+      "last_try": 1798047148.9467819,
+      "last_ok": 1798047148.9467845,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/a9wsukpie3hu": {
+      "hits": 0,
+      "entry_id": "tmdb_8204",
+      "title": "Las crónicas de Spiderwick",
+      "server": "VOE",
+      "last_try": 1798047158.9687285,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/lQArLZ6XdmT7RJm": {
+      "hits": 1,
+      "entry_id": "tmdb_1149381",
+      "title": "Atrapaalmas",
+      "server": "Streamtape",
+      "last_try": 1798047186.482179,
+      "last_ok": 1798047186.4821808,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/923BBMvkqZcaw0R": {
+      "hits": 1,
+      "entry_id": "tmdb_917007",
+      "title": "Reposo absoluto",
+      "server": "Streamtape",
+      "last_try": 1798047216.4855776,
+      "last_ok": 1798047216.4855788,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/8RjGDXA2K3cGwD": {
+      "hits": 1,
+      "entry_id": "tmdb_1688652",
+      "title": "Gary",
+      "server": "Streamtape",
+      "last_try": 1798047244.965589,
+      "last_ok": 1798047244.9655905,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/gdQ7W2B74Rsq7zQ": {
+      "hits": 1,
+      "entry_id": "tmdb_1473222",
+      "title": "El novio de mamá",
+      "server": "Streamtape",
+      "last_try": 1798047274.9034846,
+      "last_ok": 1798047274.903486,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/roj4egpxkrhq": {
+      "hits": 0,
+      "entry_id": "tmdb_913",
+      "title": "El Caso Thomas Crown",
+      "server": "VOE",
+      "last_try": 1798047283.4615862,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/ksijf2jg2hmw": {
+      "hits": 0,
+      "entry_id": "tmdb_889227",
+      "title": "Brigada Heroica",
+      "server": "VOE",
+      "last_try": 1798047292.8700151,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/wnngude3ftud": {
+      "hits": 1,
+      "entry_id": "tmdb_184346",
+      "title": "Líbranos del mal",
+      "server": "VOE",
+      "last_try": 1798047323.5196922,
+      "last_ok": 1798047323.5196939,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/k3KDQBxoJotOGae": {
+      "hits": 1,
+      "entry_id": "tmdb_12245",
+      "title": "Los crímenes de Oxford",
+      "server": "Streamtape",
+      "last_try": 1798047353.6339743,
+      "last_ok": 1798047353.6339757,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/8cspeg7drm8g": {
+      "hits": 0,
+      "entry_id": "tmdb_4858",
+      "title": "Invasores",
+      "server": "VOE",
+      "last_try": 1798047364.6598184,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/9xaezbrqt1vu": {
+      "hits": 1,
+      "entry_id": "tmdb_1013601",
+      "title": "The Alto Knights: Mafia y poder",
+      "server": "VOE",
+      "last_try": 1798047392.8924544,
+      "last_ok": 1798047392.892456,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/QD8oO3p1XaT007e": {
+      "hits": 1,
+      "entry_id": "tmdb_51828",
+      "title": "Siempre el mismo día",
+      "server": "Streamtape",
+      "last_try": 1798047422.621743,
+      "last_ok": 1798047422.6217444,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/yig4ifheovgg": {
+      "hits": 0,
+      "entry_id": "tmdb_982543",
+      "title": "V de venganza",
+      "server": "VOE",
+      "last_try": 1798047432.6679447,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/RgKk7zy4mBSXZa": {
+      "hits": 1,
+      "entry_id": "tmdb_1388694",
+      "title": "El asesino del calendario",
+      "server": "Streamtape",
+      "last_try": 1798047459.6538703,
+      "last_ok": 1798047459.6538727,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/go0JYZbwp8Uvae": {
+      "hits": 1,
+      "entry_id": "tmdb_10632",
+      "title": "La cacería",
+      "server": "Streamtape",
+      "last_try": 1798047487.8026416,
+      "last_ok": 1798047487.802644,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/qg2qkzXg7OUz97B": {
+      "hits": 1,
+      "entry_id": "tmdb_1151039",
+      "title": "Nonnas",
+      "server": "Streamtape",
+      "last_try": 1798047515.386941,
+      "last_ok": 1798047515.3869429,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/cge90jvhcpvt": {
+      "hits": 0,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S38E04",
+      "server": "VOE",
+      "last_try": 1798047523.444078,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/Jkp9DxA4Keuj1WM": {
+      "hits": 1,
+      "entry_id": "tmdb_1121316",
+      "title": "El último vagón",
+      "server": "Streamtape",
+      "last_try": 1798047551.5809567,
+      "last_ok": 1798047551.5809584,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/aVxYV27jjaFxX8z": {
+      "hits": 1,
+      "entry_id": "tmdb_936108",
+      "title": "Pitufos",
+      "server": "Streamtape",
+      "last_try": 1798047580.3653584,
+      "last_ok": 1798047580.365361,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ckd5q686ke4d": {
+      "hits": 1,
+      "entry_id": "tmdb_9641",
+      "title": "Más Barato Por Docena 2",
+      "server": "VOE",
+      "last_try": 1798047608.943026,
+      "last_ok": 1798047608.9430282,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/L21pVrl6dQcRL6b": {
+      "hits": 1,
+      "entry_id": "tmdb_51162",
+      "title": "Winnie the Pooh",
+      "server": "Streamtape",
+      "last_try": 1798047638.6462514,
+      "last_ok": 1798047638.646253,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/svq3wpqgepfc": {
+      "hits": 0,
+      "entry_id": "tmdb_997120",
+      "title": "Francotirador: Misión Secreta",
+      "server": "VOE",
+      "last_try": 1798047648.0371509,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/dLYR72zWZ2UbA8": {
+      "hits": 1,
+      "entry_id": "tmdb_1058949",
+      "title": "Pequeña Dixie",
+      "server": "Streamtape",
+      "last_try": 1798047676.4748287,
+      "last_ok": 1798047676.4748304,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/GXvmrXZ2VWi1L87": {
+      "hits": 1,
+      "entry_id": "tmdb_225574",
+      "title": "Sin Escalas",
+      "server": "Streamtape",
+      "last_try": 1798047704.5953472,
+      "last_ok": 1798047704.5953486,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ZylyvPL3dVt78K": {
+      "hits": 1,
+      "entry_id": "tmdb_18781",
+      "title": "Extrañas apariciones",
+      "server": "Streamtape",
+      "last_try": 1798047732.1452496,
+      "last_ok": 1798047732.1452518,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/9R9PZbBWWYFBbj": {
+      "hits": 1,
+      "entry_id": "tmdb_570670",
+      "title": "El Hombre Invisible",
+      "server": "Streamtape",
+      "last_try": 1798047759.7597132,
+      "last_ok": 1798047759.7597148,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/8fl65foro7jc": {
+      "hits": 1,
+      "entry_id": "tmdb_945840",
+      "title": "Dead Zone: Operación Rescate",
+      "server": "VOE",
+      "last_try": 1798047788.3419187,
+      "last_ok": 1798047788.3419206,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/vrVQpyPQY6f4pD2": {
+      "hits": 1,
+      "entry_id": "tmdb_576",
+      "title": "La pandilla salvaje",
+      "server": "Streamtape",
+      "last_try": 1798047815.5950425,
+      "last_ok": 1798047815.5950437,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/BAVXPdmzPRUyyWL": {
+      "hits": 1,
+      "entry_id": "tmdb_1276073",
+      "title": "Pánico en el tren bala",
+      "server": "Streamtape",
+      "last_try": 1798047844.7112408,
+      "last_ok": 1798047844.7112422,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/h4iomofhfuyt": {
+      "hits": 1,
+      "entry_id": "tmdb_8467",
+      "title": "Una pareja de idiotas",
+      "server": "VOE",
+      "last_try": 1798047872.046783,
+      "last_ok": 1798047872.0467849,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Jq3Mb6k8WbIjmK8": {
+      "hits": 1,
+      "entry_id": "tmdb_575265",
+      "title": "Misión: Imposible - La sentencia final",
+      "server": "Streamtape",
+      "last_try": 1798047901.9449973,
+      "last_ok": 1798047901.9449992,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/izi7tisfmwrl": {
+      "hits": 1,
+      "entry_id": "tmdb_14430",
+      "title": "La Ley de Herodes",
+      "server": "VOE",
+      "last_try": 1798047931.9002974,
+      "last_ok": 1798047931.900299,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/lba4pmjjbf4a": {
+      "hits": 0,
+      "entry_id": "tmdb_293660",
+      "title": "Deadpool",
+      "server": "VOE",
+      "last_try": 1798047940.1932862,
+      "last_status": "NOT_FOUND"
     }
   }
 }
