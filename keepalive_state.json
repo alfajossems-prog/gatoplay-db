@@ -1,8 +1,8 @@
 {
   "__meta__": {
-    "last_batch_run": 1797958920.7687497,
-    "pd_day": "2026-12-22",
-    "pd_bytes_today": 5094057130
+    "last_batch_run": 1798003829.4924748,
+    "pd_day": "2026-12-23",
+    "pd_bytes_today": 5099232894
   },
   "urls": {
     "https://voe.sx/e/hkgyoen6apfc": {
@@ -8033,6 +8033,485 @@
       "server": "VOE",
       "last_try": 1797958914.188939,
       "last_ok": 1797958914.1889403,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/xhttxebyrf2r": {
+      "hits": 0,
+      "entry_id": "tmdb_977246",
+      "title": "Brujería",
+      "server": "VOE",
+      "last_try": 1798002133.2974067,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/s9liwffzqbet": {
+      "hits": 0,
+      "entry_id": "tmdb_6552",
+      "title": "El diablo metió la mano",
+      "server": "VOE",
+      "last_try": 1798002141.54961,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/jNJPEQH3": {
+      "hits": 1,
+      "entry_id": "tmdb_12589",
+      "title": "Jimmy Neutrón: El niño genio",
+      "server": "Pixeldrain",
+      "last_try": 1798002158.5502052,
+      "last_ok": 1798002158.550208,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/migoswfhoa2k": {
+      "hits": 1,
+      "entry_id": "tmdb_431693",
+      "title": "Espías a escondidas",
+      "server": "VOE",
+      "last_try": 1798002213.5032418,
+      "last_ok": 1798002213.5032432,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/HByfqpds": {
+      "hits": 1,
+      "entry_id": "tmdb_1088096",
+      "title": "El Padre Del Año",
+      "server": "Pixeldrain",
+      "last_try": 1798002230.7960742,
+      "last_ok": 1798002230.7960763,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/1McLxehQ": {
+      "hits": 1,
+      "entry_id": "tmdb_9587",
+      "title": "Mujercitas",
+      "server": "Pixeldrain",
+      "last_try": 1798002281.266827,
+      "last_ok": 1798002281.2668295,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/EbK1kBQS": {
+      "hits": 1,
+      "entry_id": "tmdb_9566",
+      "title": "El Fanático",
+      "server": "Pixeldrain",
+      "last_try": 1798002347.1518753,
+      "last_ok": 1798002347.1536896,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/bunbfr6qfztc": {
+      "hits": 1,
+      "entry_id": "tmdb_961268",
+      "title": "Bailarina",
+      "server": "VOE",
+      "last_try": 1798002397.109764,
+      "last_ok": 1798002397.1097662,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/izl4tkabxulw": {
+      "hits": 1,
+      "entry_id": "tmdb_103540",
+      "title": "Percy Jackson y los dioses del Olimpo S03E04",
+      "server": "VOE",
+      "last_try": 1798002425.2259173,
+      "last_ok": 1798002425.2259188,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/k7vh0plc4o6z": {
+      "hits": 0,
+      "entry_id": "tmdb_774100",
+      "title": "Alexander y un viaje terrible, horrible, malo... ¡Muy malo!",
+      "server": "VOE",
+      "last_try": 1798002434.1443493,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/5W8EmMd7": {
+      "hits": 1,
+      "entry_id": "tmdb_18183",
+      "title": "Como agua para chocolate",
+      "server": "Pixeldrain",
+      "last_try": 1798002501.6542675,
+      "last_ok": 1798002501.6542702,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/iCqSLeuo": {
+      "hits": 1,
+      "entry_id": "tmdb_922607",
+      "title": "La masacre del conejito de pascua",
+      "server": "Pixeldrain",
+      "last_try": 1798002583.271934,
+      "last_ok": 1798002583.2719371,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/rhjchp4gwy7o": {
+      "hits": 1,
+      "entry_id": "tmdb_607",
+      "title": "Hombres de negro",
+      "server": "VOE",
+      "last_try": 1798002649.2796414,
+      "last_ok": 1798002649.279643,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/BABpwdloZzSKW4": {
+      "hits": 1,
+      "entry_id": "tmdb_537915",
+      "title": "After: Aquí empieza todo",
+      "server": "Streamtape",
+      "last_try": 1798002679.6501467,
+      "last_ok": 1798002679.6501486,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/gqtrpv0hluss": {
+      "hits": 0,
+      "entry_id": "tmdb_9655",
+      "title": "Una chica en apuros",
+      "server": "VOE",
+      "last_try": 1798002688.7870102,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/o62u4zus": {
+      "hits": 1,
+      "entry_id": "tmdb_11652",
+      "title": "Invencible",
+      "server": "Pixeldrain",
+      "last_try": 1798002710.3694968,
+      "last_ok": 1798002710.3695002,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/JeQavOL6K1UjdgQ": {
+      "hits": 1,
+      "entry_id": "tmdb_10027",
+      "title": "Danny: La Bestia (Unleashed)",
+      "server": "Streamtape",
+      "last_try": 1798002773.9330785,
+      "last_ok": 1798002773.933081,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/0DDRDggjP4fZGj": {
+      "hits": 1,
+      "entry_id": "tmdb_1600653",
+      "title": "12 Citas de Navidad",
+      "server": "Streamtape",
+      "last_try": 1798002801.185979,
+      "last_ok": 1798002801.1859806,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ixlcgy8xi31k": {
+      "hits": 0,
+      "entry_id": "tmdb_1261188",
+      "title": "El vínculo sueco",
+      "server": "VOE",
+      "last_try": 1798002808.7943647,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/31traetkg4rq": {
+      "hits": 0,
+      "entry_id": "tmdb_10048",
+      "title": "Stealth: La Amenaza Invisible",
+      "server": "VOE",
+      "last_try": 1798002818.8672903,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/ApUFrhZw": {
+      "hits": 1,
+      "entry_id": "tmdb_19585",
+      "title": "Fuerza-G: Licencia Para Espiar",
+      "server": "Pixeldrain",
+      "last_try": 1798002863.3395116,
+      "last_ok": 1798002863.3395143,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/qkeUZ1aJ": {
+      "hits": 1,
+      "entry_id": "tmdb_33",
+      "title": "Los imperdonables",
+      "server": "Pixeldrain",
+      "last_try": 1798002919.9067545,
+      "last_ok": 1798002919.9067569,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/fjD3crHg": {
+      "hits": 1,
+      "entry_id": "tmdb_4141",
+      "title": "La huida",
+      "server": "Pixeldrain",
+      "last_try": 1798002972.486031,
+      "last_ok": 1798002972.4860342,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/jbMXFhJJ": {
+      "hits": 1,
+      "entry_id": "tmdb_1241982",
+      "title": "Moana 2",
+      "server": "Pixeldrain",
+      "last_try": 1798003028.6020882,
+      "last_ok": 1798003028.6020908,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/2RPbYSzu": {
+      "hits": 1,
+      "entry_id": "tmdb_1024627",
+      "title": "El Sistema",
+      "server": "Pixeldrain",
+      "last_try": 1798003072.9838812,
+      "last_ok": 1798003072.983884,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/WXzMjB1O3xTb6PQ": {
+      "hits": 1,
+      "entry_id": "tmdb_1151031",
+      "title": "Haz que regrese",
+      "server": "Streamtape",
+      "last_try": 1798003135.2954159,
+      "last_ok": 1798003135.2954173,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/4blg3oz3ubqt": {
+      "hits": 0,
+      "entry_id": "tmdb_1102776",
+      "title": "Alias",
+      "server": "VOE",
+      "last_try": 1798003143.7712865,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/hjxjka1pjulq": {
+      "hits": 1,
+      "entry_id": "tmdb_575265",
+      "title": "Misión: Imposible - La sentencia final",
+      "server": "VOE",
+      "last_try": 1798003171.796148,
+      "last_ok": 1798003171.7961495,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/3jdbbcuvlfsz": {
+      "hits": 0,
+      "entry_id": "tmdb_253372",
+      "title": "El instituto S02E08",
+      "server": "VOE",
+      "last_try": 1798003179.9212096,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/h7qrg9uqzz6v": {
+      "hits": 1,
+      "entry_id": "tmdb_281281",
+      "title": "GIGN: Unidad de élite S01E03",
+      "server": "VOE",
+      "last_try": 1798003207.7463553,
+      "last_ok": 1798003207.7463572,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/OJRg6Yrp46FZ0oR": {
+      "hits": 0,
+      "entry_id": "tmdb_1079078",
+      "title": "Royalteen: La Princesa Margrethe",
+      "server": "Streamtape",
+      "last_try": 1798003218.247641,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/VBR52Nnt": {
+      "hits": 1,
+      "entry_id": "tmdb_82",
+      "title": "Miami Vice",
+      "server": "Pixeldrain",
+      "last_try": 1798003243.84856,
+      "last_ok": 1798003243.8485632,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/wGMQ6jJDomsJZw8": {
+      "hits": 1,
+      "entry_id": "tmdb_49849",
+      "title": "Cowboys & Aliens",
+      "server": "Streamtape",
+      "last_try": 1798003292.303812,
+      "last_ok": 1798003292.3038142,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/vtcq8b35aqic": {
+      "hits": 1,
+      "entry_id": "tmdb_9800",
+      "title": "Filadelfia",
+      "server": "VOE",
+      "last_try": 1798003320.4204116,
+      "last_ok": 1798003320.4204135,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/WzGJZ2gM": {
+      "hits": 1,
+      "entry_id": "tmdb_4379",
+      "title": "Si te casas te mato",
+      "server": "Pixeldrain",
+      "last_try": 1798003340.4957278,
+      "last_ok": 1798003340.49573,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Z2zyqxMZlACq1Y3": {
+      "hits": 1,
+      "entry_id": "tmdb_60405",
+      "title": "La fabulosa aventura de Sharpay",
+      "server": "Streamtape",
+      "last_try": 1798003402.2959316,
+      "last_ok": 1798003402.2959335,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/v9xdzogKgqf4xVw": {
+      "hits": 1,
+      "entry_id": "tmdb_207",
+      "title": "La Sociedad de los Poetas Muertos",
+      "server": "Streamtape",
+      "last_try": 1798003429.422614,
+      "last_ok": 1798003429.4226155,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/lf4136febtzy": {
+      "hits": 0,
+      "entry_id": "tmdb_10567",
+      "title": "Dinosaurio",
+      "server": "VOE",
+      "last_try": 1798003439.117408,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/31fB5jNj": {
+      "hits": 1,
+      "entry_id": "tmdb_1428210",
+      "title": "Aquella canción",
+      "server": "Pixeldrain",
+      "last_try": 1798003453.4748075,
+      "last_ok": 1798003453.47481,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/QKx9b2Zzeof0PkL": {
+      "hits": 1,
+      "entry_id": "tmdb_956862",
+      "title": "Rumspringa",
+      "server": "Streamtape",
+      "last_try": 1798003521.5524886,
+      "last_ok": 1798003521.55249,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/R4vOy3ww4BTdWaJ": {
+      "hits": 1,
+      "entry_id": "tmdb_9766",
+      "title": "Un juego vs. el destino",
+      "server": "Streamtape",
+      "last_try": 1798003550.1529238,
+      "last_ok": 1798003550.1529255,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/dqalqnvg3auq": {
+      "hits": 1,
+      "entry_id": "tmdb_76338",
+      "title": "Thor: un mundo oscuro",
+      "server": "VOE",
+      "last_try": 1798003577.781582,
+      "last_ok": 1798003577.7815833,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/rD0RDqVxy2ibQp8": {
+      "hits": 1,
+      "entry_id": "tmdb_982939",
+      "title": "Desfile de corazones",
+      "server": "Streamtape",
+      "last_try": 1798003605.0247898,
+      "last_ok": 1798003605.0247912,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/y4xgftw3lhgz": {
+      "hits": 1,
+      "entry_id": "tmdb_180894",
+      "title": "Ninja 2: La venganza del guerrero",
+      "server": "VOE",
+      "last_try": 1798003633.4952958,
+      "last_ok": 1798003633.4952974,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/wmhgttfeqsdj": {
+      "hits": 0,
+      "entry_id": "tmdb_63492",
+      "title": "Contando a mis ex",
+      "server": "VOE",
+      "last_try": 1798003642.5457354,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/99cqcowhqcil": {
+      "hits": 0,
+      "entry_id": "tmdb_13690",
+      "title": "Open Season: amigos salvajes 2",
+      "server": "VOE",
+      "last_try": 1798003651.849463,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/chhte5fljfbd": {
+      "hits": 0,
+      "entry_id": "tmdb_1233575",
+      "title": "Código negro",
+      "server": "VOE",
+      "last_try": 1798003659.7498183,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/D4ZlGOY9oRUkoJm": {
+      "hits": 1,
+      "entry_id": "tmdb_933886",
+      "title": "Dos más dos",
+      "server": "Streamtape",
+      "last_try": 1798003688.61106,
+      "last_ok": 1798003688.6110618,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/au3twdxqkxim": {
+      "hits": 1,
+      "entry_id": "tmdb_303182",
+      "title": "El crimen de Pazos S01E02",
+      "server": "VOE",
+      "last_try": 1798003716.2185876,
+      "last_ok": 1798003716.2185888,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/c14e6avvmxmf": {
+      "hits": 1,
+      "entry_id": "tmdb_916053",
+      "title": "Algo de Tiffany’s (Something from Tiffany’s)",
+      "server": "VOE",
+      "last_try": 1798003743.6973546,
+      "last_ok": 1798003743.6973565,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ypnqlskr23sd": {
+      "hits": 0,
+      "entry_id": "tmdb_283587",
+      "title": "Bestias sin Patria",
+      "server": "VOE",
+      "last_try": 1798003752.1874902,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/jyvictnxhni7": {
+      "hits": 0,
+      "entry_id": "tmdb_14359",
+      "title": "La duda",
+      "server": "VOE",
+      "last_try": 1798003761.7485309,
+      "last_status": "NOT_FOUND"
+    },
+    "https://streamtape.com/e/YKmJvZGmmzuv7ao": {
+      "hits": 1,
+      "entry_id": "tmdb_951470",
+      "title": "El asedio de Silverton",
+      "server": "Streamtape",
+      "last_try": 1798003789.428204,
+      "last_ok": 1798003789.4282055,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/dijy20bap3go": {
+      "hits": 0,
+      "entry_id": "tmdb_7457",
+      "title": "Sospechas Mortales",
+      "server": "VOE",
+      "last_try": 1798003798.2417333,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/w8mtx3tfly7z": {
+      "hits": 1,
+      "entry_id": "tmdb_949218",
+      "title": "S.O.S. Mamis: La película",
+      "server": "VOE",
+      "last_try": 1798003829.4659529,
+      "last_ok": 1798003829.4659545,
       "last_status": "OK"
     }
   }
