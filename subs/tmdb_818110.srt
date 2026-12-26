@@ -1,0 +1,5413 @@
+1
+00:00:59,789 --> 00:01:05,336
+<font face="sans-serif" size="52">LA FLAUTA DE MOZART</font>
+
+2
+00:01:28,359 --> 00:01:29,444
+<font face="sans-serif" size="52">Está despierto.</font>
+
+3
+00:01:30,695 --> 00:01:32,488
+<font face="sans-serif" size="52">Y ya puede recibirlo.</font>
+
+4
+00:01:42,040 --> 00:01:43,124
+<font face="sans-serif" size="52">Papá.</font>
+
+5
+00:01:46,211 --> 00:01:48,796
+<font face="sans-serif" size="52">Ten, te traje música.</font>
+
+6
+00:01:49,672 --> 00:01:50,798
+<font face="sans-serif" size="52">Sí.</font>
+
+7
+00:01:56,554 --> 00:01:58,097
+<font face="sans-serif" size="52">Mamá me contó.</font>
+
+8
+00:02:01,976 --> 00:02:06,189
+<font face="sans-serif" size="52">Papá, agradezco que enviaras
+esa carta al director.</font>
+
+9
+00:02:06,856 --> 00:02:08,815
+<font face="sans-serif" size="52">Pero no puedo dejar a mamá aquí sola...</font>
+
+10
+00:02:10,235 --> 00:02:12,111
+<font face="sans-serif" size="52">con todo lo que está pasando.</font>
+
+11
+00:02:14,030 --> 00:02:17,742
+<font face="sans-serif" size="52">Siempre soñaste con ir a esa escuela.</font>
+
+12
+00:02:21,329 --> 00:02:23,331
+<font face="sans-serif" size="52">Mamá y yo hemos hablado.</font>
+
+13
+00:02:24,415 --> 00:02:26,125
+<font face="sans-serif" size="52">Y cuando ya no esté...</font>
+
+14
+00:02:28,753 --> 00:02:30,547
+<font face="sans-serif" size="52">irás.</font>
+
+15
+00:02:31,714 --> 00:02:33,216
+<font face="sans-serif" size="52">Prométemelo.</font>
+
+16
+00:02:37,262 --> 00:02:39,180
+<font face="sans-serif" size="52">Y otra promesa.</font>
+
+17
+00:02:41,224 --> 00:02:44,227
+<font face="sans-serif" size="52">A cambio por haber escrito
+al viejo Longbow.</font>
+
+18
+00:02:45,353 --> 00:02:47,647
+<font face="sans-serif" size="52">Hay algo bajo la cama.</font>
+
+19
+00:02:49,732 --> 00:02:51,192
+<font face="sans-serif" size="52">Adentro hay un libro.</font>
+
+20
+00:02:59,492 --> 00:03:03,121
+<font face="sans-serif" size="52"><i>LA FLAUTA MÁGICA
+</i>WOLFGANG AMADEUS MOZART</font>
+
+21
+00:03:03,246 --> 00:03:06,583
+<font face="sans-serif" size="52">Es increíble. ¿Cómo lo conseguiste?</font>
+
+22
+00:03:07,208 --> 00:03:12,672
+<font face="sans-serif" size="52">Me lo quedé como recuerdo
+de mi época de Mozart.</font>
+
+23
+00:03:13,965 --> 00:03:14,966
+<font face="sans-serif" size="52">Lo robaste.</font>
+
+24
+00:03:22,974 --> 00:03:24,434
+<font face="sans-serif" size="52">Necesitas regresarlo</font>
+
+25
+00:03:25,560 --> 00:03:26,978
+<font face="sans-serif" size="52">a donde pertenece.</font>
+
+26
+00:03:29,397 --> 00:03:32,275
+<font face="sans-serif" size="52">Disculpe. Debe descansar ahora.</font>
+
+27
+00:03:43,620 --> 00:03:45,663
+<font face="sans-serif" size="52">Prométeme que irás.</font>
+
+28
+00:03:48,791 --> 00:03:51,085
+<font face="sans-serif" size="52">Cambiará tu vida.</font>
+
+29
+00:03:56,925 --> 00:04:00,303
+<font face="sans-serif" size="52">SEIS SEMANAS DESPUÉS</font>
+
+30
+00:04:01,971 --> 00:04:04,349
+<font face="sans-serif" size="52">LA SERPIENTE</font>
+
+31
+00:04:51,229 --> 00:04:52,230
+<font face="sans-serif" size="52">Aquí.</font>
+
+32
+00:04:53,815 --> 00:04:55,358
+<font face="sans-serif" size="52">Boleto, por favor.</font>
+
+33
+00:04:55,650 --> 00:04:56,985
+<font face="sans-serif" size="52">Vaya...</font>
+
+34
+00:04:57,610 --> 00:05:01,781
+<font face="sans-serif" size="52">Debo haberlo dejado
+en mi esmoquin.</font>
+
+35
+00:05:01,906 --> 00:05:04,325
+<font face="sans-serif" size="52">Muy bien, señor.
+Pero debo cobrárselo otra vez.</font>
+
+36
+00:05:04,450 --> 00:05:05,660
+<font face="sans-serif" size="52">Claro.</font>
+
+37
+00:05:06,369 --> 00:05:08,997
+<font face="sans-serif" size="52">Gracias. A propósito, soy Sophie.</font>
+
+38
+00:05:09,581 --> 00:05:12,375
+<font face="sans-serif" size="52">Sí, claro. Un gusto.</font>
+
+39
+00:05:12,917 --> 00:05:14,335
+<font face="sans-serif" size="52">Soy Tim.</font>
+
+40
+00:05:14,669 --> 00:05:19,090
+<font face="sans-serif" size="52">Vas a Auer, ¿no? Detecto
+a un chico de Mozart a la distancia.</font>
+
+41
+00:05:20,425 --> 00:05:22,176
+<font face="sans-serif" size="52">¿Vas ahí también?</font>
+
+42
+00:05:22,302 --> 00:05:25,805
+<font face="sans-serif" size="52">Estoy en el edificio
+de las chicas, pero sí.</font>
+
+43
+00:05:27,849 --> 00:05:30,810
+<font face="sans-serif" size="52">Mañana es mi primer día.</font>
+
+44
+00:05:31,394 --> 00:05:33,229
+<font face="sans-serif" size="52">El trimestre ya empezó.</font>
+
+45
+00:05:33,354 --> 00:05:36,357
+<font face="sans-serif" size="52">No suelen admitir
+una vez que empezó el año.</font>
+
+46
+00:05:37,567 --> 00:05:39,444
+<font face="sans-serif" size="52">¿Por qué eres tan especial?</font>
+
+47
+00:05:41,321 --> 00:05:45,033
+<font face="sans-serif" size="52">Es una larga historia
+para otro momento.</font>
+
+48
+00:05:46,075 --> 00:05:47,076
+<font face="sans-serif" size="52">Sí.</font>
+
+49
+00:05:47,785 --> 00:05:50,955
+<font face="sans-serif" size="52">-¿Cuál es tu instrumento?
+-Pues, toco el piano.</font>
+
+50
+00:05:51,372 --> 00:05:53,750
+<font face="sans-serif" size="52">-Vaya.
+-Pero lo mío es el canto.</font>
+
+51
+00:05:54,083 --> 00:05:57,253
+<font face="sans-serif" size="52">Vaya, un cantante.</font>
+
+52
+00:05:57,712 --> 00:06:00,590
+<font face="sans-serif" size="52">¿Qué? Es un buen sitio
+para estudiar canto.</font>
+
+53
+00:06:00,715 --> 00:06:04,719
+<font face="sans-serif" size="52">¿Conoces a Enrico Milanesi?
+Empezó allí.</font>
+
+54
+00:06:04,844 --> 00:06:06,346
+<font face="sans-serif" size="52">-Sí.
+-Míralo ahora.</font>
+
+55
+00:06:06,471 --> 00:06:08,890
+<font face="sans-serif" size="52">No es de mi agrado.</font>
+
+56
+00:06:09,015 --> 00:06:11,100
+<font face="sans-serif" size="52">Me parece demasiado.</font>
+
+57
+00:06:11,226 --> 00:06:12,936
+<font face="sans-serif" size="52">Mucha técnica y cero sentimiento.</font>
+
+58
+00:06:13,645 --> 00:06:14,646
+<font face="sans-serif" size="52">Bien...</font>
+
+59
+00:06:15,605 --> 00:06:18,775
+<font face="sans-serif" size="52">Entonces, ¿qué escuchas?</font>
+
+60
+00:06:19,400 --> 00:06:22,987
+<font face="sans-serif" size="52">Déjame adivinar.
+¿Es algo vanguardista?</font>
+
+61
+00:06:23,112 --> 00:06:27,242
+<font face="sans-serif" size="52">-¿O un cantante gutural mongol?
+-Más bien Jackson Five.</font>
+
+62
+00:06:28,326 --> 00:06:29,327
+<font face="sans-serif" size="52">-¿En serio?
+-Sí.</font>
+
+63
+00:06:29,452 --> 00:06:33,289
+<font face="sans-serif" size="52">Me gusta estudiar, pero prefiero
+un buen tema romántico.</font>
+
+64
+00:07:08,950 --> 00:07:10,577
+<font face="sans-serif" size="52"><i>Atención, todos los pasajeros.</i></font>
+
+65
+00:07:10,702 --> 00:07:12,829
+<font face="sans-serif" size="52"><i>El tren arribó a su destino final.</i></font>
+
+66
+00:07:12,954 --> 00:07:16,541
+<font face="sans-serif" size="52"><i>Se ruega bajar
+y recoger su equipaje del vagón.</i></font>
+
+67
+00:07:21,254 --> 00:07:22,463
+<font face="sans-serif" size="52">Disculpe.</font>
+
+68
+00:08:01,044 --> 00:08:03,630
+<font face="sans-serif" size="52">ESCUELA INTERNACIONAL MOZART
+ACADEMIA DE MÚSICA</font>
+
+69
+00:08:31,616 --> 00:08:32,950
+<font face="sans-serif" size="52">El doctor Longbow.</font>
+
+70
+00:08:39,290 --> 00:08:42,377
+<font face="sans-serif" size="52">"Podemos mirar
+el estado actual del universo</font>
+
+71
+00:08:42,502 --> 00:08:46,839
+<font face="sans-serif" size="52">como el efecto de su pasado
+y la causa de su futuro".</font>
+
+72
+00:08:48,091 --> 00:08:52,387
+<font face="sans-serif" size="52">Pierre-Simon, marqués de Laplace,
+padre del determinismo.</font>
+
+73
+00:08:52,512 --> 00:08:54,305
+<font face="sans-serif" size="52">Según él, si supiéramos</font>
+
+74
+00:08:54,430 --> 00:08:59,394
+<font face="sans-serif" size="52">con precisión la ubicación y el momento
+de cada átomo del universo hoy,</font>
+
+75
+00:08:59,936 --> 00:09:03,064
+<font face="sans-serif" size="52">podríamos predecir la ubicación
+de esos átomos mañana.</font>
+
+76
+00:09:03,189 --> 00:09:07,402
+<font face="sans-serif" size="52">Y lo que es válido para el átomo,
+lo es para el hombre.</font>
+
+77
+00:09:10,363 --> 00:09:13,324
+<font face="sans-serif" size="52">¿Lo aburro, señor Walker? Siéntese.</font>
+
+78
+00:09:14,409 --> 00:09:15,410
+<font face="sans-serif" size="52">En la escuela Mozart,</font>
+
+79
+00:09:15,493 --> 00:09:20,039
+<font face="sans-serif" size="52">nos abstenemos de conceder
+privilegios especiales a un alumno.</font>
+
+80
+00:09:20,164 --> 00:09:25,378
+<font face="sans-serif" size="52">De hecho, no solemos aceptar alumnos
+con el trimestre empezado,</font>
+
+81
+00:09:25,503 --> 00:09:28,089
+<font face="sans-serif" size="52">pero debido a las circunstancias,</font>
+
+82
+00:09:28,214 --> 00:09:32,594
+<font face="sans-serif" size="52">decidimos que en su caso
+debía hacerse una excepción.</font>
+
+83
+00:09:33,177 --> 00:09:35,597
+<font face="sans-serif" size="52">Mis condolencias, señor Walker.</font>
+
+84
+00:09:35,972 --> 00:09:37,599
+<font face="sans-serif" size="52">Gracias. Gracias, señor.</font>
+
+85
+00:09:38,057 --> 00:09:41,811
+<font face="sans-serif" size="52">De hecho, tuve ocasión de escuchar
+cantar a su padre varias veces</font>
+
+86
+00:09:41,936 --> 00:09:46,316
+<font face="sans-serif" size="52">en estos mismos recintos sagrados,
+donde ambos nos iniciamos.</font>
+
+87
+00:09:46,441 --> 00:09:48,443
+<font face="sans-serif" size="52">Iba unos años más atrasado que yo,</font>
+
+88
+00:09:48,568 --> 00:09:52,614
+<font face="sans-serif" size="52">pero recuerdo su <i>Figaro,
+</i>poderoso pero a la vez flexible.</font>
+
+89
+00:09:53,364 --> 00:09:55,992
+<font face="sans-serif" size="52">Su padre era un gran cantante.</font>
+
+90
+00:09:56,117 --> 00:09:59,537
+<font face="sans-serif" size="52">Pero para adquirir grandeza,
+se debe tener disciplina.</font>
+
+91
+00:10:00,121 --> 00:10:03,041
+<font face="sans-serif" size="52">Y debe haber reglas.</font>
+
+92
+00:10:04,334 --> 00:10:09,047
+<font face="sans-serif" size="52">Como sea, ya se acerca
+nuestro recital de Navidad.</font>
+
+93
+00:10:09,297 --> 00:10:10,465
+<font face="sans-serif" size="52"><i>La flauta mágica.</i></font>
+
+94
+00:10:10,965 --> 00:10:13,009
+<font face="sans-serif" size="52">-Era el favorito de mi padre.
+-¿Sí?</font>
+
+95
+00:10:13,134 --> 00:10:15,929
+<font face="sans-serif" size="52">Sí, decía que siempre sintió
+una conexión especial con el príncipe,</font>
+
+96
+00:10:16,012 --> 00:10:17,013
+<font face="sans-serif" size="52">el príncipe Tamino.</font>
+
+97
+00:10:19,807 --> 00:10:21,226
+<font face="sans-serif" size="52">Pase.</font>
+
+98
+00:10:22,518 --> 00:10:25,813
+<font face="sans-serif" size="52">Señor Baumgartner.</font>
+
+99
+00:10:25,939 --> 00:10:29,651
+<font face="sans-serif" size="52">¿Sería tan amable de mostrar el lugar
+a nuestro recién llegado?</font>
+
+100
+00:10:29,776 --> 00:10:32,737
+<font face="sans-serif" size="52">Claro. Soy su nuevo profesor.</font>
+
+101
+00:10:34,405 --> 00:10:37,492
+<font face="sans-serif" size="52">Tiene un gran sentido
+de la oportunidad, jovencito.</font>
+
+102
+00:10:38,493 --> 00:10:39,994
+<font face="sans-serif" size="52">Tarde como para armar revuelo,</font>
+
+103
+00:10:40,119 --> 00:10:41,871
+<font face="sans-serif" size="52">pero no tanto
+como para perder audiciones.</font>
+
+104
+00:10:41,996 --> 00:10:45,083
+<font face="sans-serif" size="52">-Claro, los roles...
+-Aún no se han asignados.</font>
+
+105
+00:10:46,668 --> 00:10:47,835
+<font face="sans-serif" size="52">Recuerda mis palabras.</font>
+
+106
+00:10:47,961 --> 00:10:50,380
+<font face="sans-serif" size="52">Para un joven apasionado por la música,</font>
+
+107
+00:10:50,505 --> 00:10:53,299
+<font face="sans-serif" size="52">no existe mejor lugar que Mozart.</font>
+
+108
+00:10:58,012 --> 00:11:00,932
+<font face="sans-serif" size="52">Hay auténtica magia en estos muros.</font>
+
+109
+00:11:03,476 --> 00:11:04,477
+<font face="sans-serif" size="52">Vamos.</font>
+
+110
+00:11:12,986 --> 00:11:14,279
+<font face="sans-serif" size="52">Con permiso.</font>
+
+111
+00:11:14,404 --> 00:11:15,697
+<font face="sans-serif" size="52">Paolo.</font>
+
+112
+00:11:17,448 --> 00:11:19,951
+<font face="sans-serif" size="52">Deseo presentarte a tu nuevo compañero.</font>
+
+113
+00:11:20,285 --> 00:11:21,494
+<font face="sans-serif" size="52">Tim Walker.</font>
+
+114
+00:11:22,120 --> 00:11:24,539
+<font face="sans-serif" size="52">-¿Disculpe?
+-Los dejo solos.</font>
+
+115
+00:11:33,715 --> 00:11:34,966
+<font face="sans-serif" size="52">Los libros van allí,</font>
+
+116
+00:11:35,717 --> 00:11:38,261
+<font face="sans-serif" size="52">y puedes colgar tu ropa allí.</font>
+
+117
+00:11:46,603 --> 00:11:48,438
+<font face="sans-serif" size="52">Eso no se toca.</font>
+
+118
+00:11:50,190 --> 00:11:52,942
+<font face="sans-serif" size="52">Entendido. Dime...</font>
+
+119
+00:11:54,485 --> 00:11:56,070
+<font face="sans-serif" size="52">¿cuál es el mío?</font>
+
+120
+00:11:56,196 --> 00:11:58,489
+<font face="sans-serif" size="52">Usa el del rincón, si es necesario.</font>
+
+121
+00:12:02,660 --> 00:12:06,789
+<font face="sans-serif" size="52">¿Cómo conseguiste
+no tener compañero hasta ahora?</font>
+
+122
+00:12:08,249 --> 00:12:09,375
+<font face="sans-serif" size="52">Dejó la escuela.</font>
+
+123
+00:12:10,752 --> 00:12:13,004
+<font face="sans-serif" size="52">¿Cuál es la razón
+por la que empiezas tan tarde?</font>
+
+124
+00:12:14,714 --> 00:12:17,842
+<font face="sans-serif" size="52">Mi papá... estaba enfermo.</font>
+
+125
+00:12:20,428 --> 00:12:22,430
+<font face="sans-serif" size="52">Ahora solo somos mamá y yo.</font>
+
+126
+00:12:23,097 --> 00:12:25,433
+<font face="sans-serif" size="52">Al principio,
+yo no quería dejar Londres.</font>
+
+127
+00:12:25,558 --> 00:12:28,102
+<font face="sans-serif" size="52">Ni siquiera quería dejar mi cama,</font>
+
+128
+00:12:28,228 --> 00:12:30,563
+<font face="sans-serif" size="52">pero ella insistió.</font>
+
+129
+00:12:30,688 --> 00:12:32,482
+<font face="sans-serif" size="52">Me dijo que no sería bueno para ninguno</font>
+
+130
+00:12:32,607 --> 00:12:35,026
+<font face="sans-serif" size="52">que yo perdiera el año entero.</font>
+
+131
+00:12:36,110 --> 00:12:38,821
+<font face="sans-serif" size="52">Sobre todo con una beca, así que...</font>
+
+132
+00:12:39,697 --> 00:12:40,698
+<font face="sans-serif" size="52">aquí estoy.</font>
+
+133
+00:12:43,993 --> 00:12:45,328
+<font face="sans-serif" size="52">Lo siento.</font>
+
+134
+00:12:46,621 --> 00:12:49,040
+<font face="sans-serif" size="52">¿Así que tocas el xilófono?</font>
+
+135
+00:12:53,795 --> 00:12:56,339
+<font face="sans-serif" size="52">Seré tu "guía por la orquesta
+para el recién llegado".</font>
+
+136
+00:12:56,464 --> 00:12:59,008
+<font face="sans-serif" size="52">Aquí están los adinerados.</font>
+
+137
+00:13:00,718 --> 00:13:02,679
+<font face="sans-serif" size="52">Los divertidos.</font>
+
+138
+00:13:02,804 --> 00:13:04,514
+<font face="sans-serif" size="52">Y los cerebritos.</font>
+
+139
+00:13:04,639 --> 00:13:06,683
+<font face="sans-serif" size="52">Te tenía más por "bicho raro".</font>
+
+140
+00:13:06,808 --> 00:13:08,601
+<font face="sans-serif" size="52">Muchos cometen ese error.</font>
+
+141
+00:13:08,726 --> 00:13:10,770
+<font face="sans-serif" size="52">-¿Y cuál eres tú?
+-Puro cerebrito.</font>
+
+142
+00:13:10,895 --> 00:13:13,189
+<font face="sans-serif" size="52">Paolo, ¿este quién es?</font>
+
+143
+00:13:13,314 --> 00:13:15,984
+<font face="sans-serif" size="52">-¿Un amigo?
+-Trata de retenerlo esta vez.</font>
+
+144
+00:13:16,401 --> 00:13:18,862
+<font face="sans-serif" size="52">-Déjanos en paz, Anton.
+-Se ve que eres nuevo.</font>
+
+145
+00:13:18,987 --> 00:13:21,406
+<font face="sans-serif" size="52">Soy Anton. Como es tu primer día,
+te doy un consejo.</font>
+
+146
+00:13:21,531 --> 00:13:24,742
+<font face="sans-serif" size="52">No te juntes con él.
+Será tu ruina.</font>
+
+147
+00:13:29,330 --> 00:13:30,748
+<font face="sans-serif" size="52">Disfruta la asamblea.</font>
+
+148
+00:13:33,668 --> 00:13:34,836
+<font face="sans-serif" size="52">Vaya imbécil.</font>
+
+149
+00:13:35,378 --> 00:13:38,965
+<font face="sans-serif" size="52">Sí, un imbécil cuyo padre
+es Enrico Milanesi.</font>
+
+150
+00:13:39,674 --> 00:13:43,386
+<font face="sans-serif" size="52">-¿Te refieres...?
+-Es hijo de Enrico Milanesi.</font>
+
+151
+00:13:43,511 --> 00:13:45,471
+<font face="sans-serif" size="52">Eximio cantante de ópera.</font>
+
+152
+00:13:46,764 --> 00:13:49,392
+<font face="sans-serif" size="52">-Vaya. ¿Estás bien?
+-Sí.</font>
+
+153
+00:13:50,894 --> 00:13:55,440
+<font face="sans-serif" size="52">Si bien ya tuvimos tiempo
+para conocernos durante el período,</font>
+
+154
+00:13:55,565 --> 00:14:00,153
+<font face="sans-serif" size="52">el señor Walker llegó esta mañana.</font>
+
+155
+00:14:00,778 --> 00:14:03,448
+<font face="sans-serif" size="52">¿Nos concede el honor?</font>
+
+156
+00:14:04,616 --> 00:14:05,825
+<font face="sans-serif" size="52">Suerte.</font>
+
+157
+00:14:11,497 --> 00:14:13,583
+<font face="sans-serif" size="52">-De presentarnos su voz, hijo.
+-Yo...</font>
+
+158
+00:14:14,209 --> 00:14:16,044
+<font face="sans-serif" size="52">Lo siento... Yo...</font>
+
+159
+00:14:16,878 --> 00:14:19,214
+<font face="sans-serif" size="52">-No estoy...
+-¿Preparado?</font>
+
+160
+00:14:19,672 --> 00:14:21,049
+<font face="sans-serif" size="52">Sí.</font>
+
+161
+00:14:21,591 --> 00:14:24,594
+<font face="sans-serif" size="52">El acto de cruzar el umbral
+de esta escuela</font>
+
+162
+00:14:24,719 --> 00:14:27,847
+<font face="sans-serif" size="52">es un anuncio de que se está preparado.</font>
+
+163
+00:14:27,972 --> 00:14:29,891
+<font face="sans-serif" size="52">La pregunta es,</font>
+
+164
+00:14:30,016 --> 00:14:34,312
+<font face="sans-serif" size="52">con ese anuncio,
+¿somos fieles a nosotros mismos?</font>
+
+165
+00:15:33,371 --> 00:15:34,664
+<font face="sans-serif" size="52">Suficiente.</font>
+
+166
+00:15:35,623 --> 00:15:36,791
+<font face="sans-serif" size="52">¿Qué fue eso?</font>
+
+167
+00:15:37,542 --> 00:15:40,044
+<font face="sans-serif" size="52">Fue <i>Con te partirò</i>. Es un clásico.</font>
+
+168
+00:15:40,169 --> 00:15:43,006
+<font face="sans-serif" size="52">Apuesto a que todos
+la conocemos, señor Walker.</font>
+
+169
+00:15:43,131 --> 00:15:46,551
+<font face="sans-serif" size="52">Las tonterías sentimentales
+no me agradan.</font>
+
+170
+00:15:46,926 --> 00:15:48,970
+<font face="sans-serif" size="52">Lo que me preocupa es su comportamiento.</font>
+
+171
+00:15:49,512 --> 00:15:54,142
+<font face="sans-serif" size="52">-¿Qué cosa?
+-¡Su porte, hijo! ¿Qué fue eso?</font>
+
+172
+00:15:57,896 --> 00:16:01,983
+<font face="sans-serif" size="52">-Hice... No lo sé.
+-Exacto, no lo sabe.</font>
+
+173
+00:16:02,358 --> 00:16:04,068
+<font face="sans-serif" size="52">Y la verdad, me sorprende</font>
+
+174
+00:16:04,194 --> 00:16:07,572
+<font face="sans-serif" size="52">que quien acaba de hacer
+de príncipe Tamino</font>
+
+175
+00:16:07,697 --> 00:16:11,367
+<font face="sans-serif" size="52">no haya comprendido aún</font>
+
+176
+00:16:11,492 --> 00:16:16,080
+<font face="sans-serif" size="52">el nivel con el que trabajamos aquí.</font>
+
+177
+00:16:16,706 --> 00:16:20,501
+<font face="sans-serif" size="52">Para ser un cantante de excelencia,</font>
+
+178
+00:16:21,336 --> 00:16:23,671
+<font face="sans-serif" size="52">no se imita.</font>
+
+179
+00:16:24,923 --> 00:16:26,674
+<font face="sans-serif" size="52">Se personifica.</font>
+
+180
+00:16:58,498 --> 00:17:00,500
+<font face="sans-serif" size="52">LA SERPIENTE</font>
+
+181
+00:17:37,161 --> 00:17:38,162
+<font face="sans-serif" size="52">Ven.</font>
+
+182
+00:18:11,696 --> 00:18:12,947
+<font face="sans-serif" size="52">¿Dónde está?</font>
+
+183
+00:18:18,703 --> 00:18:19,746
+<font face="sans-serif" size="52">Largo.</font>
+
+184
+00:18:20,455 --> 00:18:23,875
+<font face="sans-serif" size="52">-¿Qué demonios, Paolo? ¿Le advertiste?
+-No sabía que aún hacían esto.</font>
+
+185
+00:18:24,459 --> 00:18:28,338
+<font face="sans-serif" size="52">-¿No? Pues sí.
+-Estaba aquí cuando me dormí.</font>
+
+186
+00:19:30,567 --> 00:19:31,568
+<font face="sans-serif" size="52">¿Quiénes son?</font>
+
+187
+00:19:31,693 --> 00:19:35,446
+<font face="sans-serif" size="52">Somos los que te ayudarán a llegar
+exactamente adonde necesitas.</font>
+
+188
+00:19:36,489 --> 00:19:37,532
+<font face="sans-serif" size="52">¿Adonde necesito?</font>
+
+189
+00:19:38,324 --> 00:19:40,451
+<font face="sans-serif" size="52">¿Como ayuda para obtener
+el papel en la obra?</font>
+
+190
+00:19:41,744 --> 00:19:43,037
+<font face="sans-serif" size="52">¿Qué tengo que hacer?</font>
+
+191
+00:19:43,162 --> 00:19:45,707
+<font face="sans-serif" size="52">Hay tres cosas a tener en cuenta.</font>
+
+192
+00:19:46,040 --> 00:19:50,211
+<font face="sans-serif" size="52">Primero: no debes contar a nadie
+el viaje que vas a emprender.</font>
+
+193
+00:19:50,336 --> 00:19:53,423
+<font face="sans-serif" size="52">Segundo: debes volverte parte
+de la historia.</font>
+
+194
+00:19:53,548 --> 00:19:56,676
+<font face="sans-serif" size="52">¿Historia? ¿Qué historia?</font>
+
+195
+00:19:56,801 --> 00:19:58,595
+<font face="sans-serif" size="52">Y tercero: lo más importante.</font>
+
+196
+00:19:58,720 --> 00:20:02,223
+<font face="sans-serif" size="52">Debes recordarlo y seguirlo
+al pie de la letra.</font>
+
+197
+00:20:02,348 --> 00:20:04,475
+<font face="sans-serif" size="52">Debes completar tu travesía
+como el príncipe Tamino</font>
+
+198
+00:20:04,601 --> 00:20:07,312
+<font face="sans-serif" size="52">antes de que la noche eterna
+se trague a la Tierra.</font>
+
+199
+00:20:07,687 --> 00:20:08,897
+<font face="sans-serif" size="52">¿Noche eterna?</font>
+
+200
+00:20:09,898 --> 00:20:12,859
+<font face="sans-serif" size="52">Si fallas,
+tu mayor deseo será denegado,</font>
+
+201
+00:20:12,984 --> 00:20:15,653
+<font face="sans-serif" size="52">y compartirás el destino de este mundo.</font>
+
+202
+00:20:17,071 --> 00:20:18,865
+<font face="sans-serif" size="52">-¿Entiendes?
+-¿Entiendes?</font>
+
+203
+00:20:18,990 --> 00:20:20,366
+<font face="sans-serif" size="52">¿Entiendes?</font>
+
+204
+00:20:20,491 --> 00:20:22,952
+<font face="sans-serif" size="52">No. No, la verdad, no. Lo siento.</font>
+
+205
+00:20:23,077 --> 00:20:25,205
+<font face="sans-serif" size="52">¿Podrían ser algo más...?</font>
+
+206
+00:20:25,330 --> 00:20:26,581
+<font face="sans-serif" size="52">¡Ya basta!</font>
+
+207
+00:20:27,582 --> 00:20:29,250
+<font face="sans-serif" size="52">Tu decisión, por favor.</font>
+
+208
+00:21:59,090 --> 00:22:00,592
+<font face="sans-serif" size="52"><i>¡Piedad! ¡Piedad!</i></font>
+
+209
+00:22:00,717 --> 00:22:03,636
+<font face="sans-serif" size="52"><i>Dioses bondadosos</i></font>
+
+210
+00:22:03,761 --> 00:22:05,388
+<font face="sans-serif" size="52"><i>¡Piedad! ¡Piedad!</i></font>
+
+211
+00:22:05,513 --> 00:22:08,558
+<font face="sans-serif" size="52"><i>No me rechacen</i></font>
+
+212
+00:22:08,683 --> 00:22:11,895
+<font face="sans-serif" size="52"><i>Una gran pesadilla
+Un monstruo me persigue</i></font>
+
+213
+00:22:12,020 --> 00:22:15,440
+<font face="sans-serif" size="52"><i>¡Piedad les suplico!</i></font>
+
+214
+00:22:16,941 --> 00:22:19,694
+<font face="sans-serif" size="52"><i>No puedo escapar</i></font>
+
+215
+00:22:20,320 --> 00:22:23,531
+<font face="sans-serif" size="52"><i>No puedo escapar</i></font>
+
+216
+00:22:23,656 --> 00:22:26,826
+<font face="sans-serif" size="52"><i>¡Sálvenme! ¡Piedad!</i></font>
+
+217
+00:22:26,951 --> 00:22:28,870
+<font face="sans-serif" size="52"><i>Les suplico</i></font>
+
+218
+00:22:28,995 --> 00:22:33,041
+<font face="sans-serif" size="52"><i>Tengan piedad y protéjanme</i></font>
+
+219
+00:22:33,166 --> 00:22:36,502
+<font face="sans-serif" size="52"><i>Dioses piadosos, ¡ayúdenme!</i></font>
+
+220
+00:23:22,257 --> 00:23:25,843
+<font face="sans-serif" size="52"><i>Vean este rostro joven y bello</i></font>
+
+221
+00:23:28,680 --> 00:23:32,350
+<font face="sans-serif" size="52"><i>Tan juvenil y puro
+Y de hermoso cabello</i></font>
+
+222
+00:23:34,352 --> 00:23:38,606
+<font face="sans-serif" size="52"><i>Sería una pena dejarlo aquí</i></font>
+
+223
+00:23:39,190 --> 00:23:43,820
+<font face="sans-serif" size="52"><i>Si fuera libre de amar y besar</i></font>
+
+224
+00:23:43,945 --> 00:23:48,658
+<font face="sans-serif" size="52"><i>Elegiría un joven que se viera así</i></font>
+
+225
+00:23:48,783 --> 00:23:53,162
+<font face="sans-serif" size="52"><i>Elegiría un joven que se viera así</i></font>
+
+226
+00:23:53,288 --> 00:23:56,207
+<font face="sans-serif" size="52">Corran a avisar a la reina.
+Me quedaré con él.</font>
+
+227
+00:23:57,417 --> 00:23:59,127
+<font face="sans-serif" size="52">Para cuidar que esté bien.</font>
+
+228
+00:23:59,252 --> 00:24:01,087
+<font face="sans-serif" size="52">¿Por qué eres tú quién se queda?</font>
+
+229
+00:24:01,462 --> 00:24:03,673
+<font face="sans-serif" size="52">Exacto. Yo debería quedarme con él.</font>
+
+230
+00:24:04,090 --> 00:24:08,177
+<font face="sans-serif" size="52"><i>¿Cómo dejar a este joven encantador?</i></font>
+
+231
+00:24:08,303 --> 00:24:12,307
+<font face="sans-serif" size="52"><i>Perderlo sería un error</i></font>
+
+232
+00:24:12,432 --> 00:24:17,687
+<font face="sans-serif" size="52"><i>Por eso debo quedarme</i></font>
+
+233
+00:24:17,896 --> 00:24:20,440
+<font face="sans-serif" size="52"><i>Pero el deber llama</i></font>
+
+234
+00:24:20,773 --> 00:24:23,234
+<font face="sans-serif" size="52"><i>Debemos partir</i></font>
+
+235
+00:24:23,359 --> 00:24:29,282
+<font face="sans-serif" size="52"><i>La reina manda
+Y debemos cumplir</i></font>
+
+236
+00:24:29,991 --> 00:24:33,661
+<font face="sans-serif" size="52"><i>Y cumpliremos</i></font>
+
+237
+00:24:47,592 --> 00:24:50,720
+<font face="sans-serif" size="52"><i>Sé que jamás podría existir</i></font>
+
+238
+00:24:50,845 --> 00:24:53,932
+<font face="sans-serif" size="52"><i>Más cuestionado estilo de vivir</i></font>
+
+239
+00:24:54,057 --> 00:24:57,310
+<font face="sans-serif" size="52"><i>Me gano la vida como me place</i></font>
+
+240
+00:24:57,435 --> 00:25:01,064
+<font face="sans-serif" size="52"><i>Atraigo a los pájaros de los árboles</i></font>
+
+241
+00:25:03,983 --> 00:25:07,028
+<font face="sans-serif" size="52"><i>Alzo mis redes al cielo</i></font>
+
+242
+00:25:07,153 --> 00:25:12,242
+<font face="sans-serif" size="52"><i>Llamo a las aves, hechizo su vuelo</i></font>
+
+243
+00:25:16,287 --> 00:25:19,874
+<font face="sans-serif" size="52"><i>Cuando oigan mi música tocar</i></font>
+
+244
+00:25:19,999 --> 00:25:23,336
+<font face="sans-serif" size="52"><i>Sabrán que cerca voy a estar</i></font>
+
+245
+00:25:29,676 --> 00:25:32,637
+<font face="sans-serif" size="52"><i>Si tan solo un hechizo pudiera tener</i></font>
+
+246
+00:25:32,762 --> 00:25:35,848
+<font face="sans-serif" size="52"><i>Para cazar jóvenes hermosas también</i></font>
+
+247
+00:25:35,974 --> 00:25:39,227
+<font face="sans-serif" size="52"><i>Llevaría a la más bella conmigo</i></font>
+
+248
+00:25:39,352 --> 00:25:42,564
+<font face="sans-serif" size="52"><i>A casa a compartir mi nido</i></font>
+
+249
+00:25:45,900 --> 00:25:49,153
+<font face="sans-serif" size="52"><i>Habría romance, abrazos y besos</i></font>
+
+250
+00:25:49,279 --> 00:25:54,284
+<font face="sans-serif" size="52"><i>Y cada noche le tocaría esto</i></font>
+
+251
+00:25:56,160 --> 00:25:57,328
+<font face="sans-serif" size="52">¿Qué estás haciendo allí?</font>
+
+252
+00:25:59,289 --> 00:26:00,665
+<font face="sans-serif" size="52">Sal.</font>
+
+253
+00:26:01,958 --> 00:26:06,504
+<font face="sans-serif" size="52">Por favor. Por favor, ayúdeme.
+No tengo idea de dónde estoy.</font>
+
+254
+00:26:08,006 --> 00:26:09,173
+<font face="sans-serif" size="52">Muy bien.</font>
+
+255
+00:26:09,299 --> 00:26:11,301
+<font face="sans-serif" size="52">-Empecemos con lo básico.
+-Está bien.</font>
+
+256
+00:26:11,426 --> 00:26:12,802
+<font face="sans-serif" size="52">¿Quién eres?</font>
+
+257
+00:26:12,927 --> 00:26:14,429
+<font face="sans-serif" size="52">-Soy...
+-Egad.</font>
+
+258
+00:26:15,179 --> 00:26:16,639
+<font face="sans-serif" size="52">-¿Eres príncipe?
+-¿Príncipe?</font>
+
+259
+00:26:16,931 --> 00:26:19,183
+<font face="sans-serif" size="52">-Tu escudo real.
+-¿Qué?</font>
+
+260
+00:26:19,517 --> 00:26:21,686
+<font face="sans-serif" size="52">No. Disculpe, lamento decirle que...</font>
+
+261
+00:26:24,022 --> 00:26:25,106
+<font face="sans-serif" size="52">Pero sí.</font>
+
+262
+00:26:25,982 --> 00:26:27,483
+<font face="sans-serif" size="52">Sí. Soy un príncipe.</font>
+
+263
+00:26:27,609 --> 00:26:29,027
+<font face="sans-serif" size="52">El príncipe...</font>
+
+264
+00:26:29,861 --> 00:26:30,945
+<font face="sans-serif" size="52">Príncipe Tamino.</font>
+
+265
+00:26:31,779 --> 00:26:33,031
+<font face="sans-serif" size="52">Su alteza.</font>
+
+266
+00:26:33,615 --> 00:26:36,409
+<font face="sans-serif" size="52">Permítame presentarme.
+Soy Papageno,</font>
+
+267
+00:26:36,534 --> 00:26:39,037
+<font face="sans-serif" size="52">pajarero personal
+de la Reina de la Noche.</font>
+
+268
+00:26:40,079 --> 00:26:43,041
+<font face="sans-serif" size="52">Me alegra que llegara cuando lo hizo.</font>
+
+269
+00:26:44,292 --> 00:26:46,044
+<font face="sans-serif" size="52">Me salvó, ¿verdad?</font>
+
+270
+00:26:46,544 --> 00:26:48,171
+<font face="sans-serif" size="52">¿Quién salvó de qué?</font>
+
+271
+00:26:54,219 --> 00:26:56,095
+<font face="sans-serif" size="52">Vaya. Sí, claro.</font>
+
+272
+00:26:56,221 --> 00:26:58,848
+<font face="sans-serif" size="52">Su alteza, lo salvé de una serpiente.</font>
+
+273
+00:26:58,973 --> 00:27:02,644
+<font face="sans-serif" size="52">La hipnoticé.
+La cautivé y la maté.</font>
+
+274
+00:27:02,769 --> 00:27:03,853
+<font face="sans-serif" size="52">Seguro coincidirá</font>
+
+275
+00:27:03,978 --> 00:27:07,357
+<font face="sans-serif" size="52">en que ninguna recompensa
+por tan heroico acto</font>
+
+276
+00:27:07,482 --> 00:27:09,776
+<font face="sans-serif" size="52">puede ser ostentosa o vulgar.</font>
+
+277
+00:27:09,901 --> 00:27:11,986
+<font face="sans-serif" size="52">¿Un título quizá?</font>
+
+278
+00:27:14,405 --> 00:27:16,491
+<font face="sans-serif" size="52">-¿Un castillo?
+-¿Papageno?</font>
+
+279
+00:27:19,577 --> 00:27:21,079
+<font face="sans-serif" size="52">Qué oportuno.</font>
+
+280
+00:27:22,247 --> 00:27:23,998
+<font face="sans-serif" size="52">Contemplen.</font>
+
+281
+00:27:24,541 --> 00:27:27,126
+<font face="sans-serif" size="52">¿No son de lo mejor
+que sus ojos hayan visto?</font>
+
+282
+00:27:27,252 --> 00:27:29,254
+<font face="sans-serif" size="52">-Seguro la reina...
+-Ya basta.</font>
+
+283
+00:27:29,379 --> 00:27:33,383
+<font face="sans-serif" size="52">Tu caza, la reina
+agradecerá con encanto.</font>
+
+284
+00:27:33,508 --> 00:27:35,593
+<font face="sans-serif" size="52">-Pero las mentiras que tejes...
+-No tanto.</font>
+
+285
+00:27:35,927 --> 00:27:39,681
+<font face="sans-serif" size="52">¿Qué hay de mi paga?
+¿Pan y vino?</font>
+
+286
+00:27:40,640 --> 00:27:41,766
+<font face="sans-serif" size="52">¿Solo vino?</font>
+
+287
+00:27:55,071 --> 00:27:56,072
+<font face="sans-serif" size="52">¿Y tú quién eres?</font>
+
+288
+00:27:58,199 --> 00:27:59,450
+<font face="sans-serif" size="52">Soy el príncipe Tamino.</font>
+
+289
+00:28:00,535 --> 00:28:02,412
+<font face="sans-serif" size="52">Eres el noble que estamos buscando.</font>
+
+290
+00:28:03,204 --> 00:28:06,374
+<font face="sans-serif" size="52">Hay algo que la reina desea mostrarte.</font>
+
+291
+00:28:32,859 --> 00:28:38,198
+<font face="sans-serif" size="52"><i>Nunca he visto belleza tan sublime</i></font>
+
+292
+00:28:38,823 --> 00:28:43,661
+<font face="sans-serif" size="52"><i>Tal belleza más allá de quien lo estime</i></font>
+
+293
+00:28:44,996 --> 00:28:47,457
+<font face="sans-serif" size="52"><i>Me colma</i></font>
+
+294
+00:28:48,291 --> 00:28:51,044
+<font face="sans-serif" size="52"><i>Me colma</i></font>
+
+295
+00:28:51,169 --> 00:28:54,714
+<font face="sans-serif" size="52"><i>De tal felicidad</i></font>
+
+296
+00:28:54,839 --> 00:28:57,717
+<font face="sans-serif" size="52"><i>Mi corazón</i></font>
+
+297
+00:28:57,842 --> 00:29:02,972
+<font face="sans-serif" size="52"><i>Colma mi pecho de emoción</i></font>
+
+298
+00:29:04,182 --> 00:29:07,018
+<font face="sans-serif" size="52"><i>Mi corazón</i></font>
+
+299
+00:29:07,143 --> 00:29:12,732
+<font face="sans-serif" size="52"><i>Colma mi pecho de emoción</i></font>
+
+300
+00:29:18,863 --> 00:29:24,619
+<font face="sans-serif" size="52"><i>Contra este deseo lucho en vano</i></font>
+
+301
+00:29:24,744 --> 00:29:29,707
+<font face="sans-serif" size="52"><i>Este arrebato
+Este fuego inhumano</i></font>
+
+302
+00:29:32,001 --> 00:29:36,673
+<font face="sans-serif" size="52"><i>¿Qué es este fuego que me consume?</i></font>
+
+303
+00:29:37,632 --> 00:29:42,637
+<font face="sans-serif" size="52"><i>¿Qué es este fuego que me consume?</i></font>
+
+304
+00:29:45,682 --> 00:29:47,684
+<font face="sans-serif" size="52"><i>Lo sé</i></font>
+
+305
+00:29:48,434 --> 00:29:53,314
+<font face="sans-serif" size="52"><i>Este arrebato que siento es amor</i></font>
+
+306
+00:29:57,068 --> 00:29:59,863
+<font face="sans-serif" size="52">-Disculpen.
+-¿Sí?</font>
+
+307
+00:30:00,864 --> 00:30:04,075
+<font face="sans-serif" size="52">-Me quedé sin palabras.
+-Ya veo.</font>
+
+308
+00:30:05,493 --> 00:30:07,078
+<font face="sans-serif" size="52">Deberíamos buscar a otro.</font>
+
+309
+00:30:08,121 --> 00:30:11,082
+<font face="sans-serif" size="52">No. No, estoy bien.</font>
+
+310
+00:30:11,749 --> 00:30:13,543
+<font face="sans-serif" size="52">Estoy muy bien.</font>
+
+311
+00:30:13,668 --> 00:30:15,169
+<font face="sans-serif" size="52">Ven, príncipe Tamino.</font>
+
+312
+00:30:16,087 --> 00:30:18,214
+<font face="sans-serif" size="52">La Reina de la Noche aguarda.</font>
+
+313
+00:31:11,768 --> 00:31:12,769
+<font face="sans-serif" size="52">Su majestad.</font>
+
+314
+00:31:22,195 --> 00:31:23,696
+<font face="sans-serif" size="52">El joven príncipe.</font>
+
+315
+00:31:24,239 --> 00:31:26,616
+<font face="sans-serif" size="52">Veo que aboga por el honor.</font>
+
+316
+00:31:26,741 --> 00:31:29,369
+<font face="sans-serif" size="52">Por el valor. Por la verdad.</font>
+
+317
+00:31:30,203 --> 00:31:33,623
+<font face="sans-serif" size="52">Por eso acudo a usted
+en momentos tan aciagos,</font>
+
+318
+00:31:34,332 --> 00:31:37,752
+<font face="sans-serif" size="52">y pido que rescate a mi amada hija</font>
+
+319
+00:31:38,336 --> 00:31:44,342
+<font face="sans-serif" size="52">de las garras de ese hombre malvado
+que la arrebató de mi lado.</font>
+
+320
+00:31:45,426 --> 00:31:46,886
+<font face="sans-serif" size="52">Sarastro.</font>
+
+321
+00:31:47,512 --> 00:31:50,890
+<font face="sans-serif" size="52">¿Me pide que rescate a una princesa?</font>
+
+322
+00:31:51,766 --> 00:31:53,810
+<font face="sans-serif" size="52">-¿Es eso un problema?
+-Pues...</font>
+
+323
+00:31:54,811 --> 00:31:58,064
+<font face="sans-serif" size="52">Ciertamente suena como algo importante.</font>
+
+324
+00:32:00,608 --> 00:32:02,485
+<font face="sans-serif" size="52">Acepto su pedido.</font>
+
+325
+00:32:04,863 --> 00:32:07,532
+<font face="sans-serif" size="52">Con honor.</font>
+
+326
+00:32:12,161 --> 00:32:14,080
+<font face="sans-serif" size="52"><i>Tú, tú</i></font>
+
+327
+00:32:14,205 --> 00:32:19,752
+<font face="sans-serif" size="52"><i>Has sido escogido para defenderla</i></font>
+
+328
+00:32:20,169 --> 00:32:24,924
+<font face="sans-serif" size="52"><i>Corre pronto a su lado</i></font>
+
+329
+00:32:25,133 --> 00:32:30,972
+<font face="sans-serif" size="52"><i>Sí, corre pronto a su lado</i></font>
+
+330
+00:32:33,224 --> 00:32:37,186
+<font face="sans-serif" size="52"><i>Y cuando la gloria corone tu victoria</i></font>
+
+331
+00:32:37,312 --> 00:32:41,441
+<font face="sans-serif" size="52"><i>A ella podrás desposar</i></font>
+
+332
+00:32:41,566 --> 00:32:44,110
+<font face="sans-serif" size="52"><i>Tu esposa será</i></font>
+
+333
+00:33:10,845 --> 00:33:13,348
+<font face="sans-serif" size="52"><i>Sí, tu esposa</i></font>
+
+334
+00:33:13,848 --> 00:33:17,685
+<font face="sans-serif" size="52"><i>Tu esposa será</i></font>
+
+335
+00:33:17,810 --> 00:33:22,357
+<font face="sans-serif" size="52"><i>Tu esposa será</i></font>
+
+336
+00:33:40,833 --> 00:33:43,169
+<font face="sans-serif" size="52"><i>Pobre Papageno, puedo notar</i></font>
+
+337
+00:33:43,294 --> 00:33:45,672
+<font face="sans-serif" size="52"><i>Que se te ordenó no hablar</i></font>
+
+338
+00:33:50,093 --> 00:33:52,387
+<font face="sans-serif" size="52"><i>Librarte no puedo</i></font>
+
+339
+00:33:52,512 --> 00:33:54,639
+<font face="sans-serif" size="52"><i>El hechizo es fuerte,
+y poderes no poseo</i></font>
+
+340
+00:33:56,015 --> 00:34:00,353
+<font face="sans-serif" size="52"><i>Realmente no puedo ayudarte</i></font>
+
+341
+00:34:00,478 --> 00:34:04,357
+<font face="sans-serif" size="52"><i>El hechizo es fuerte,
+y poderes no poseo</i></font>
+
+342
+00:34:08,236 --> 00:34:13,449
+<font face="sans-serif" size="52"><i>Príncipe, acepta de mí este regalo</i></font>
+
+343
+00:34:13,575 --> 00:34:17,452
+<font face="sans-serif" size="52"><i>Que la reina pone a tu cuidado</i></font>
+
+344
+00:34:19,622 --> 00:34:22,959
+<font face="sans-serif" size="52"><i>En las peores desgracias
+que el destino traerá</i></font>
+
+345
+00:34:24,752 --> 00:34:27,630
+<font face="sans-serif" size="52"><i>Su música mágica te defenderá</i></font>
+
+346
+00:34:27,755 --> 00:34:31,426
+<font face="sans-serif" size="52"><i>Bellas damas, partir me entristece</i></font>
+
+347
+00:34:32,635 --> 00:34:33,845
+<font face="sans-serif" size="52"><i>Me marcharé ya</i></font>
+
+348
+00:34:33,970 --> 00:34:36,680
+<font face="sans-serif" size="52"><i>Un hombre de valor
+ante el deber comparece</i></font>
+
+349
+00:34:36,805 --> 00:34:39,142
+<font face="sans-serif" size="52"><i>Y una tarea te espera</i></font>
+
+350
+00:34:39,267 --> 00:34:41,686
+<font face="sans-serif" size="52"><i>A Sarastro debemos enviarte</i></font>
+
+351
+00:34:41,811 --> 00:34:43,729
+<font face="sans-serif" size="52"><i>Papageno va a ayudarte</i></font>
+
+352
+00:34:43,854 --> 00:34:46,733
+<font face="sans-serif" size="52"><i>De corazón agradezco</i></font>
+
+353
+00:34:46,858 --> 00:34:49,193
+<font face="sans-serif" size="52"><i>Es lo último que merezco</i></font>
+
+354
+00:34:49,485 --> 00:34:53,781
+<font face="sans-serif" size="52"><i>Oí sobre el sacerdote pagano
+Es ferozmente inhumano</i></font>
+
+355
+00:34:53,907 --> 00:34:56,700
+<font face="sans-serif" size="52"><i>El salvaje me descuartizaría
+Para la cena me asaría</i></font>
+
+356
+00:34:56,825 --> 00:34:59,746
+<font face="sans-serif" size="52"><i>Su invitado de honor sería</i></font>
+
+357
+00:35:06,044 --> 00:35:07,795
+<font face="sans-serif" size="52">Tranquilo, Papageno.</font>
+
+358
+00:35:07,921 --> 00:35:10,882
+<font face="sans-serif" size="52">Ve. Creo que quizá puedo con esto solo.</font>
+
+359
+00:35:11,758 --> 00:35:13,051
+<font face="sans-serif" size="52">¿Solo?</font>
+
+360
+00:35:13,885 --> 00:35:16,137
+<font face="sans-serif" size="52">¿Lo ven? Él puede.</font>
+
+361
+00:35:17,388 --> 00:35:20,016
+<font face="sans-serif" size="52"><i>Estas campanas mágicas te damos</i></font>
+
+362
+00:35:20,475 --> 00:35:22,852
+<font face="sans-serif" size="52"><i>¿A mí? Vamos a ver</i></font>
+
+363
+00:35:22,977 --> 00:35:25,396
+<font face="sans-serif" size="52"><i>Te protegerán en tu misión</i></font>
+
+364
+00:35:25,522 --> 00:35:27,857
+<font face="sans-serif" size="52"><i>¿Pueden tocarse sin instrucción?</i></font>
+
+365
+00:35:27,982 --> 00:35:30,735
+<font face="sans-serif" size="52"><i>Claro que sí, pequeño necio</i></font>
+
+366
+00:35:31,236 --> 00:35:33,821
+<font face="sans-serif" size="52"><i>Música mágica</i></font>
+
+367
+00:35:33,947 --> 00:35:36,407
+<font face="sans-serif" size="52"><i>Poderes místicos</i></font>
+
+368
+00:35:36,533 --> 00:35:38,743
+<font face="sans-serif" size="52"><i>- Nuestros serán
+- Tuyos serán</i></font>
+
+369
+00:35:38,868 --> 00:35:41,704
+<font face="sans-serif" size="52"><i>Cuando el peligro pase</i></font>
+
+370
+00:35:41,829 --> 00:35:46,709
+<font face="sans-serif" size="52"><i>Adiós entonces
+Nos volveremos a ver</i></font>
+
+371
+00:35:46,834 --> 00:35:51,798
+<font face="sans-serif" size="52"><i>Así que adiós
+Hasta otra ocasión</i></font>
+
+372
+00:35:52,131 --> 00:35:56,177
+<font face="sans-serif" size="52"><i>Así que adiós
+Hasta otra ocasión</i></font>
+
+373
+00:35:56,302 --> 00:35:58,805
+<font face="sans-serif" size="52"><i>Damas místicas, bellas y de saber</i></font>
+
+374
+00:35:58,930 --> 00:36:02,308
+<font face="sans-serif" size="52"><i>Digan qué camino debemos recorrer</i></font>
+
+375
+00:36:03,017 --> 00:36:04,310
+<font face="sans-serif" size="52"><i>Sí, por favor</i></font>
+
+376
+00:36:05,520 --> 00:36:10,066
+<font face="sans-serif" size="52"><i>Dígannos dónde
+la fortaleza de Sarastro hallar</i></font>
+
+377
+00:36:22,996 --> 00:36:28,167
+<font face="sans-serif" size="52"><i>Tres duendes llegarán pronto
+A guiarlos</i></font>
+
+378
+00:36:28,293 --> 00:36:33,715
+<font face="sans-serif" size="52"><i>Ante la duda y el miedo
+Vendrán a acompañarlos</i></font>
+
+379
+00:36:33,840 --> 00:36:39,387
+<font face="sans-serif" size="52"><i>Para cuidarlos y guiarlos</i></font>
+
+380
+00:36:39,512 --> 00:36:44,601
+<font face="sans-serif" size="52"><i>A sus demandas deben obedecer</i></font>
+
+381
+00:36:44,726 --> 00:36:49,689
+<font face="sans-serif" size="52"><i>Tres duendes llegarán pronto
+A guiarnos</i></font>
+
+382
+00:36:49,814 --> 00:36:54,819
+<font face="sans-serif" size="52"><i>Ante la duda y el miedo
+Vendrán a acompañarnos</i></font>
+
+383
+00:36:54,986 --> 00:37:00,116
+<font face="sans-serif" size="52"><i>Para cuidarlos y guiarlos</i></font>
+
+384
+00:37:00,241 --> 00:37:04,621
+<font face="sans-serif" size="52"><i>A sus demandas deben obedecer</i></font>
+
+385
+00:37:05,079 --> 00:37:09,751
+<font face="sans-serif" size="52"><i>Adiós entonces
+Nos volveremos a ver</i></font>
+
+386
+00:37:10,126 --> 00:37:15,173
+<font face="sans-serif" size="52"><i>Adiós entonces
+Nos volveremos a ver</i></font>
+
+387
+00:37:15,298 --> 00:37:17,467
+<font face="sans-serif" size="52"><i>Nos volveremos a ver</i></font>
+
+388
+00:37:17,926 --> 00:37:20,303
+<font face="sans-serif" size="52"><i>Nos volveremos a ver</i></font>
+
+389
+00:37:20,470 --> 00:37:22,847
+<font face="sans-serif" size="52"><i>Nos volveremos a ver</i></font>
+
+390
+00:37:23,139 --> 00:37:26,059
+<font face="sans-serif" size="52"><i>Nos volveremos a ver</i></font>
+
+391
+00:37:33,274 --> 00:37:34,692
+<font face="sans-serif" size="52">Yo no maté a la serpiente.</font>
+
+392
+00:37:48,039 --> 00:37:50,375
+<font face="sans-serif" size="52">¿Tú...? ¿Oyes ese ruido?</font>
+
+393
+00:37:51,000 --> 00:37:53,086
+<font face="sans-serif" size="52">Sí. Gorriones.</font>
+
+394
+00:37:53,211 --> 00:37:57,632
+<font face="sans-serif" size="52">No, no son aves.
+Es como un... sonido de tictac.</font>
+
+395
+00:37:59,050 --> 00:38:01,886
+<font face="sans-serif" size="52">Nunca antes tuve un compañero de viaje
+que haya perdido la cordura.</font>
+
+396
+00:39:14,250 --> 00:39:15,293
+<font face="sans-serif" size="52">Oye, Bocelli.</font>
+
+397
+00:39:18,630 --> 00:39:20,256
+<font face="sans-serif" size="52">-Hola.
+-¿Cómo lo vas llevando?</font>
+
+398
+00:39:20,924 --> 00:39:25,595
+<font face="sans-serif" size="52">¿Cómo lo llamas cuando todos
+a tu alrededor te detestan?</font>
+
+399
+00:39:25,720 --> 00:39:27,138
+<font face="sans-serif" size="52">Martes.</font>
+
+400
+00:39:29,515 --> 00:39:31,517
+<font face="sans-serif" size="52">¿Dónde te habías metido anoche?</font>
+
+401
+00:39:32,393 --> 00:39:33,853
+<font face="sans-serif" size="52">No podía dormir.</font>
+
+402
+00:39:33,978 --> 00:39:37,565
+<font face="sans-serif" size="52">Nervios de la primer anoche.
+Así que fui a caminar.</font>
+
+403
+00:39:38,316 --> 00:39:43,154
+<font face="sans-serif" size="52">Qué oportuno. Te perdiste la bienvenida
+de Anton y sus amigos.</font>
+
+404
+00:39:44,489 --> 00:39:45,865
+<font face="sans-serif" size="52">-¿Qué?
+-Nada.</font>
+
+405
+00:39:45,990 --> 00:39:48,618
+<font face="sans-serif" size="52">Te espero afuera
+luego de tu última clase.</font>
+
+406
+00:39:48,743 --> 00:39:49,827
+<font face="sans-serif" size="52">¿Por qué?</font>
+
+407
+00:40:11,808 --> 00:40:13,935
+<font face="sans-serif" size="52">Aquí cortan los bloques de granito
+para la escuela.</font>
+
+408
+00:40:14,435 --> 00:40:16,479
+<font face="sans-serif" size="52">Queda entre nosotros
+y la escuela de las chicas.</font>
+
+409
+00:40:16,604 --> 00:40:18,690
+<font face="sans-serif" size="52">-Increíble.
+-Lo sé.</font>
+
+410
+00:40:19,941 --> 00:40:21,067
+<font face="sans-serif" size="52">Y dije: "¿Tú quién eres?".</font>
+
+411
+00:40:21,192 --> 00:40:23,027
+<font face="sans-serif" size="52">Entonces te miré, y dormías.</font>
+
+412
+00:40:23,152 --> 00:40:24,821
+<font face="sans-serif" size="52">Así que no entendía nada, y...</font>
+
+413
+00:40:27,824 --> 00:40:30,034
+<font face="sans-serif" size="52">-Dios. Esto es grandioso.
+-No.</font>
+
+414
+00:40:30,451 --> 00:40:33,997
+<font face="sans-serif" size="52">Así que eres el extraño misterioso.
+Sophie me contó todo de ti.</font>
+
+415
+00:40:34,122 --> 00:40:36,583
+<font face="sans-serif" size="52">Solo dije que eres cantante
+y que nos conocimos en el tren.</font>
+
+416
+00:40:36,708 --> 00:40:39,168
+<font face="sans-serif" size="52">Y que ronca. Lo dijo ella.</font>
+
+417
+00:40:39,294 --> 00:40:42,755
+<font face="sans-serif" size="52">Soy Olivia. O Liv. O bien Olive.</font>
+
+418
+00:40:42,881 --> 00:40:45,466
+<font face="sans-serif" size="52">-Aún no lo he decidido.
+-Un gusto conocerte.</font>
+
+419
+00:40:46,467 --> 00:40:49,554
+<font face="sans-serif" size="52">Tú... desapareciste en el tren.</font>
+
+420
+00:40:49,679 --> 00:40:51,556
+<font face="sans-serif" size="52">Desperté y ya no estabas.</font>
+
+421
+00:40:53,850 --> 00:40:57,270
+<font face="sans-serif" size="52">-Esperaba poder verte de nuevo.
+-Lo siento, estaba apurada.</font>
+
+422
+00:40:57,395 --> 00:40:59,939
+<font face="sans-serif" size="52">Y no me atreví a despertarte.</font>
+
+423
+00:41:00,481 --> 00:41:03,401
+<font face="sans-serif" size="52">Te veías tan tranquilo,
+cuando no roncabas.</font>
+
+424
+00:41:04,485 --> 00:41:05,778
+<font face="sans-serif" size="52">Yo... Yo no ronco.</font>
+
+425
+00:41:06,654 --> 00:41:07,780
+<font face="sans-serif" size="52">Tú sí roncas.</font>
+
+426
+00:41:07,906 --> 00:41:11,075
+<font face="sans-serif" size="52">Vaya, oficialmente es el peor flirteo
+que he presenciado.</font>
+
+427
+00:41:11,201 --> 00:41:13,077
+<font face="sans-serif" size="52">Así que... me aburren.</font>
+
+428
+00:41:13,203 --> 00:41:15,205
+<font face="sans-serif" size="52">-Disculpa, ¿cómo era tu nombre?
+-Soy Paolo.</font>
+
+429
+00:41:15,288 --> 00:41:16,497
+<font face="sans-serif" size="52">Encantada, Paolo.</font>
+
+430
+00:41:22,629 --> 00:41:23,671
+<font face="sans-serif" size="52"><i>Eso es horrible.</i></font>
+
+431
+00:41:24,464 --> 00:41:25,757
+<font face="sans-serif" size="52">¿Porte inadecuado?</font>
+
+432
+00:41:26,758 --> 00:41:28,176
+<font face="sans-serif" size="52">¿E interpretaste a Bocelli?</font>
+
+433
+00:41:29,636 --> 00:41:31,888
+<font face="sans-serif" size="52">Siempre fue un éxito dónde vivía.</font>
+
+434
+00:41:32,013 --> 00:41:34,307
+<font face="sans-serif" size="52">Pero en esta escuela
+Bocelli es casi música pop.</font>
+
+435
+00:41:37,393 --> 00:41:40,146
+<font face="sans-serif" size="52">Supongo que al viejo Longbow
+no le gustará el tema de Adele</font>
+
+436
+00:41:40,271 --> 00:41:42,148
+<font face="sans-serif" size="52">que tengo pensado
+para la semana próxima, ¿no?</font>
+
+437
+00:41:49,948 --> 00:41:51,449
+<font face="sans-serif" size="52">Dicen que tienes una voz hermosa.</font>
+
+438
+00:41:53,952 --> 00:41:56,287
+<font face="sans-serif" size="52">No estuve indagando ni nada de eso.</font>
+
+439
+00:41:56,412 --> 00:41:59,040
+<font face="sans-serif" size="52">Ya sabes, son dos edificios
+pero una misma escuela.</font>
+
+440
+00:41:59,165 --> 00:42:00,625
+<font face="sans-serif" size="52">-La gente comenta.
+-Claro.</font>
+
+441
+00:42:00,750 --> 00:42:05,088
+<font face="sans-serif" size="52">No te burles. Digo que oí decir
+que tienes una linda voz.</font>
+
+442
+00:42:05,213 --> 00:42:06,214
+<font face="sans-serif" size="52">Gracias.</font>
+
+443
+00:42:06,297 --> 00:42:10,218
+<font face="sans-serif" size="52">Y en cuanto a comienzos se refiere,
+es uno muy bueno.</font>
+
+444
+00:42:11,553 --> 00:42:15,348
+<font face="sans-serif" size="52">Pero si me permites
+un consejo no solicitado,</font>
+
+445
+00:42:16,891 --> 00:42:18,560
+<font face="sans-serif" size="52">deberías aprovechar la oportunidad.</font>
+
+446
+00:42:19,269 --> 00:42:23,648
+<font face="sans-serif" size="52">Corre riesgos, si quieres descubrir
+lo que te falta.</font>
+
+447
+00:42:26,484 --> 00:42:30,238
+<font face="sans-serif" size="52">¿Y por qué crees que me falta algo?</font>
+
+448
+00:43:38,640 --> 00:43:43,478
+<font face="sans-serif" size="52">Vemos símbolos masónicos similares
+a lo largo de <i>La flauta mágica.</i></font>
+
+449
+00:43:43,603 --> 00:43:46,356
+<font face="sans-serif" size="52">-¿Por qué es eso?
+-Porque Mozart era masón.</font>
+
+450
+00:43:46,481 --> 00:43:49,275
+<font face="sans-serif" size="52">-Claro que lo era. Como yo.
+-No, no lo es.</font>
+
+451
+00:43:49,651 --> 00:43:51,569
+<font face="sans-serif" size="52">No, no lo soy.
+Me encantaría unirme,</font>
+
+452
+00:43:51,694 --> 00:43:54,614
+<font face="sans-serif" size="52">pero no pude encontrar
+su página web para afiliarme.</font>
+
+453
+00:43:55,698 --> 00:43:57,367
+<font face="sans-serif" size="52">Pero les diré quién era masón.</font>
+
+454
+00:44:00,286 --> 00:44:02,247
+<font face="sans-serif" size="52">Aquí mismo, en sus chalecos.</font>
+
+455
+00:44:02,789 --> 00:44:04,582
+<font face="sans-serif" size="52">Los arquitectos que diseñaron
+este edificio.</font>
+
+456
+00:44:04,707 --> 00:44:06,334
+<font face="sans-serif" size="52">Y al igual que Mozart,</font>
+
+457
+00:44:06,459 --> 00:44:10,088
+<font face="sans-serif" size="52">no pudieron evitar arrojar
+algunos huevos de Pascua.</font>
+
+458
+00:44:10,838 --> 00:44:12,882
+<font face="sans-serif" size="52">Muy bien, muchachos.
+Nos vemos mañana.</font>
+
+459
+00:44:16,594 --> 00:44:19,472
+<font face="sans-serif" size="52">Oigan, ¿alguien sabe cómo llegar
+al Carnegie Hall?</font>
+
+460
+00:44:19,806 --> 00:44:21,432
+<font face="sans-serif" size="52">Práctica, práctica, práctica.</font>
+
+461
+00:44:22,141 --> 00:44:25,228
+<font face="sans-serif" size="52">Sí. Práctica, práctica, práctica.</font>
+
+462
+00:44:28,481 --> 00:44:29,566
+<font face="sans-serif" size="52">¿Puedo preguntarle algo?</font>
+
+463
+00:44:30,191 --> 00:44:34,529
+<font face="sans-serif" size="52">-Claro.
+-Todos esos símbolos masónicos.</font>
+
+464
+00:44:35,446 --> 00:44:37,740
+<font face="sans-serif" size="52">¿Qué significan exactamente?</font>
+
+465
+00:44:38,783 --> 00:44:41,703
+<font face="sans-serif" size="52">Pues, todo está ahí.</font>
+
+466
+00:44:43,246 --> 00:44:44,289
+<font face="sans-serif" size="52">¿Me permites?</font>
+
+467
+00:44:50,712 --> 00:44:51,963
+<font face="sans-serif" size="52">Vaya.</font>
+
+468
+00:44:53,214 --> 00:44:55,008
+<font face="sans-serif" size="52">Es una edición hermosa.</font>
+
+469
+00:44:55,800 --> 00:44:57,468
+<font face="sans-serif" size="52">Empecemos por el principio.</font>
+
+470
+00:44:57,969 --> 00:45:00,597
+<font face="sans-serif" size="52">No solo la frase en sí se compone
+de tres acordes,</font>
+
+471
+00:45:00,722 --> 00:45:02,515
+<font face="sans-serif" size="52">sino que está en mi bemol mayor.</font>
+
+472
+00:45:02,640 --> 00:45:04,517
+<font face="sans-serif" size="52">-¿Es decir...?
+-Tres bemoles.</font>
+
+473
+00:45:04,642 --> 00:45:06,978
+<font face="sans-serif" size="52">Exacto. Pero eso no es todo.</font>
+
+474
+00:45:07,937 --> 00:45:09,981
+<font face="sans-serif" size="52">La masonería consiste en la verdad...</font>
+
+475
+00:45:11,357 --> 00:45:12,609
+<font face="sans-serif" size="52">sobre la ignorancia.</font>
+
+476
+00:45:12,734 --> 00:45:18,865
+<font face="sans-serif" size="52">Los templos representan
+naturaleza, razón y sabiduría.</font>
+
+477
+00:45:19,824 --> 00:45:22,619
+<font face="sans-serif" size="52">-Tres. Tres templos.
+-Exacto.</font>
+
+478
+00:45:22,744 --> 00:45:24,996
+<font face="sans-serif" size="52">El simbolismo está presente
+en toda la ópera.</font>
+
+479
+00:45:25,121 --> 00:45:28,750
+<font face="sans-serif" size="52">Tres espíritus,
+tres damas, tres pruebas.</font>
+
+480
+00:45:30,752 --> 00:45:32,086
+<font face="sans-serif" size="52">Es el tiempo.</font>
+
+481
+00:45:41,346 --> 00:45:42,764
+<font face="sans-serif" size="52">De nada.</font>
+
+482
+00:46:06,454 --> 00:46:07,497
+<font face="sans-serif" size="52">¿Qué haces despierto?</font>
+
+483
+00:46:08,248 --> 00:46:10,792
+<font face="sans-serif" size="52">No podía dormir.
+¿Para qué la alarma?</font>
+
+484
+00:46:11,417 --> 00:46:14,462
+<font face="sans-serif" size="52">Debo haberla puesto sin querer.</font>
+
+485
+00:46:19,259 --> 00:46:20,260
+<font face="sans-serif" size="52">¿Qué haces?</font>
+
+486
+00:46:21,135 --> 00:46:22,720
+<font face="sans-serif" size="52">Escribo una carta.</font>
+
+487
+00:46:23,137 --> 00:46:24,389
+<font face="sans-serif" size="52">¿De madrugada?</font>
+
+488
+00:46:24,514 --> 00:46:26,724
+<font face="sans-serif" size="52">Es cuando se escriben
+las mejores cartas.</font>
+
+489
+00:46:26,849 --> 00:46:30,812
+<font face="sans-serif" size="52">Cuando la mente está más despejada,
+las palabras salen mejor,</font>
+
+490
+00:46:31,729 --> 00:46:34,065
+<font face="sans-serif" size="52">las emociones afloran más.</font>
+
+491
+00:46:37,777 --> 00:46:40,029
+<font face="sans-serif" size="52">Eso... Eso es brillante.</font>
+
+492
+00:46:40,154 --> 00:46:42,699
+<font face="sans-serif" size="52">-Te estás burlando.
+-No.</font>
+
+493
+00:46:42,824 --> 00:46:46,035
+<font face="sans-serif" size="52">No. Deberías escribir eso en tu carta.</font>
+
+494
+00:46:46,160 --> 00:46:47,245
+<font face="sans-serif" size="52">Quizá lo haga.</font>
+
+495
+00:46:50,331 --> 00:46:52,834
+<font face="sans-serif" size="52">-¿A quién le escribes?
+-A un amigo.</font>
+
+496
+00:46:54,168 --> 00:46:57,005
+<font face="sans-serif" size="52">-¿O a una amiga?
+-No.</font>
+
+497
+00:46:58,506 --> 00:47:00,842
+<font face="sans-serif" size="52">A mi antiguo compañero.</font>
+
+498
+00:47:01,593 --> 00:47:06,723
+<font face="sans-serif" size="52">¿Y por qué no le envías un correo?
+¿O lo llamas?</font>
+
+499
+00:47:07,849 --> 00:47:12,061
+<font face="sans-serif" size="52">-Sí. Me encantaría, pero...
+-Lo siento.</font>
+
+500
+00:47:12,186 --> 00:47:15,315
+<font face="sans-serif" size="52">-Lo siento, amigo, estoy apurado.
+-¿Ahora?</font>
+
+501
+00:47:15,690 --> 00:47:17,400
+<font face="sans-serif" size="52">-Sí.
+-¿Adónde vas?</font>
+
+502
+00:47:17,525 --> 00:47:19,652
+<font face="sans-serif" size="52">Luego te cuento.</font>
+
+503
+00:47:19,777 --> 00:47:21,696
+<font face="sans-serif" size="52">Nos vemos.
+Saluda a tu amigo de mi parte.</font>
+
+504
+00:47:52,644 --> 00:47:53,728
+<font face="sans-serif" size="52">¿Hola?</font>
+
+505
+00:47:57,482 --> 00:47:58,566
+<font face="sans-serif" size="52">¡Papageno!</font>
+
+506
+00:48:01,110 --> 00:48:03,780
+<font face="sans-serif" size="52">Como no estabas, siguió solo.</font>
+
+507
+00:48:04,447 --> 00:48:05,448
+<font face="sans-serif" size="52">Sígueme.</font>
+
+508
+00:48:06,407 --> 00:48:10,745
+<font face="sans-serif" size="52">Debe ir camino al palacio de Sarastro.</font>
+
+509
+00:48:12,872 --> 00:48:15,124
+<font face="sans-serif" size="52">De eso estaban hablando, ¿verdad?</font>
+
+510
+00:48:17,502 --> 00:48:19,629
+<font face="sans-serif" size="52">Se acerca la noche eterna.</font>
+
+511
+00:48:26,636 --> 00:48:29,347
+<font face="sans-serif" size="52">¡Suéltenme! ¡Suéltenme!</font>
+
+512
+00:48:32,267 --> 00:48:34,686
+<font face="sans-serif" size="52">La hallamos en la bodega de vinos
+esta vez, señor.</font>
+
+513
+00:48:38,565 --> 00:48:40,733
+<font face="sans-serif" size="52">Eres muy vehemente.</font>
+
+514
+00:48:43,069 --> 00:48:44,070
+<font face="sans-serif" size="52">¿Verdad?</font>
+
+515
+00:48:45,947 --> 00:48:47,448
+<font face="sans-serif" size="52">Sostenme esto.</font>
+
+516
+00:48:59,919 --> 00:49:05,008
+<font face="sans-serif" size="52">¿Al menos trajiste para mí
+un buen chablis?</font>
+
+517
+00:49:07,969 --> 00:49:09,804
+<font face="sans-serif" size="52">Vaya.</font>
+
+518
+00:49:10,680 --> 00:49:15,143
+<font face="sans-serif" size="52">No sé por qué insistes en querer huir.</font>
+
+519
+00:49:15,268 --> 00:49:17,312
+<font face="sans-serif" size="52">¿Dónde crees que vas a ir?</font>
+
+520
+00:49:17,437 --> 00:49:20,440
+<font face="sans-serif" size="52">Prefiero las alcantarillas
+a esta cueva de ratas.</font>
+
+521
+00:49:22,317 --> 00:49:24,527
+<font face="sans-serif" size="52"><i>No te atreverás a volver a escapar</i></font>
+
+522
+00:49:24,861 --> 00:49:27,322
+<font face="sans-serif" size="52"><i>Tamaña crueldad, ¿cómo soportar?</i></font>
+
+523
+00:49:27,864 --> 00:49:30,283
+<font face="sans-serif" size="52"><i>Te obligaré a obedecerme</i></font>
+
+524
+00:49:30,408 --> 00:49:32,493
+<font face="sans-serif" size="52"><i>Sus amenazas no me hieren</i></font>
+
+525
+00:49:32,660 --> 00:49:36,956
+<font face="sans-serif" size="52"><i>Es mi madre la causa de mi aflicción</i></font>
+
+526
+00:49:37,248 --> 00:49:42,212
+<font face="sans-serif" size="52"><i>Su corazón ha de estar destrozado
+por esta separación</i></font>
+
+527
+00:49:42,962 --> 00:49:45,381
+<font face="sans-serif" size="52"><i>Vengan, esclavos, sujétenla bien</i></font>
+
+528
+00:49:45,506 --> 00:49:48,009
+<font face="sans-serif" size="52"><i>Hasta que las muñecas le sangren</i></font>
+
+529
+00:49:48,134 --> 00:49:50,845
+<font face="sans-serif" size="52"><i>Mis ruegos no escuchará</i></font>
+
+530
+00:49:51,179 --> 00:49:56,684
+<font face="sans-serif" size="52"><i>Tiene por piedra un corazón</i></font>
+
+531
+00:49:56,809 --> 00:49:59,145
+<font face="sans-serif" size="52"><i>Quizá, se verá</i></font>
+
+532
+00:49:59,729 --> 00:50:01,689
+<font face="sans-serif" size="52"><i>Déjennos a solas, ya</i></font>
+
+533
+00:50:12,909 --> 00:50:14,869
+<font face="sans-serif" size="52">Iré a refrescarme.</font>
+
+534
+00:50:26,631 --> 00:50:28,633
+<font face="sans-serif" size="52"><i>¿Qué lugar es este?</i></font>
+
+535
+00:50:29,384 --> 00:50:31,344
+<font face="sans-serif" size="52"><i>¿Dónde estaré?</i></font>
+
+536
+00:50:32,595 --> 00:50:35,306
+<font face="sans-serif" size="52"><i>Vaya. ¿Estos quiénes son?</i></font>
+
+537
+00:50:35,848 --> 00:50:38,560
+<font face="sans-serif" size="52"><i>Mejor voy a ver</i></font>
+
+538
+00:50:44,524 --> 00:50:47,360
+<font face="sans-serif" size="52"><i>Una bella y joven doncella</i></font>
+
+539
+00:50:47,485 --> 00:50:50,530
+<font face="sans-serif" size="52"><i>De rostro gentil y agraciado</i></font>
+
+540
+00:51:02,208 --> 00:51:03,251
+<font face="sans-serif" size="52">Vaya.</font>
+
+541
+00:51:04,627 --> 00:51:06,921
+<font face="sans-serif" size="52">¿Qué es esto?</font>
+
+542
+00:51:14,637 --> 00:51:15,847
+<font face="sans-serif" size="52">Espera un segundo.</font>
+
+543
+00:51:25,690 --> 00:51:27,400
+<font face="sans-serif" size="52">Vayan.</font>
+
+544
+00:51:28,359 --> 00:51:29,444
+<font face="sans-serif" size="52">Estuvo cerca.</font>
+
+545
+00:51:31,738 --> 00:51:35,325
+<font face="sans-serif" size="52">-¿Princesa Pamina?
+-Sí. ¿Y tú quién eres?</font>
+
+546
+00:51:35,450 --> 00:51:36,743
+<font face="sans-serif" size="52">Permítame presentarme.</font>
+
+547
+00:51:36,868 --> 00:51:41,539
+<font face="sans-serif" size="52">Soy Papageno.
+Pajarero personal de su madre.</font>
+
+548
+00:51:41,664 --> 00:51:44,250
+<font face="sans-serif" size="52">Me enviaron con el príncipe Tamino
+a rescatarla.</font>
+
+549
+00:51:46,044 --> 00:51:47,462
+<font face="sans-serif" size="52">No comprendo, Papageno.</font>
+
+550
+00:51:47,587 --> 00:51:49,464
+<font face="sans-serif" size="52">¿Dices que te enviaron aquí
+con un príncipe?</font>
+
+551
+00:51:49,589 --> 00:51:52,300
+<font face="sans-serif" size="52">El príncipe Tamino. Buen chico.</font>
+
+552
+00:51:52,425 --> 00:51:56,554
+<font face="sans-serif" size="52">-No es de aquí. Ropa rara.
+-¿Y dónde está este príncipe Tamino?</font>
+
+553
+00:51:58,306 --> 00:51:59,432
+<font face="sans-serif" size="52">¡De prisa!</font>
+
+554
+00:52:02,977 --> 00:52:04,562
+<font face="sans-serif" size="52">Solo desapareció.</font>
+
+555
+00:52:04,687 --> 00:52:07,398
+<font face="sans-serif" size="52">Lo cual es extraño,
+considerando su embeleso por usted.</font>
+
+556
+00:52:07,607 --> 00:52:09,317
+<font face="sans-serif" size="52">¿Embelesado? ¿Por mí?</font>
+
+557
+00:52:09,442 --> 00:52:14,155
+<font face="sans-serif" size="52">Sí. Yo aún no he encontrado
+a mi amada.</font>
+
+558
+00:52:14,280 --> 00:52:16,366
+<font face="sans-serif" size="52">Elegí mi llamado por sobre el amor.</font>
+
+559
+00:52:16,491 --> 00:52:19,327
+<font face="sans-serif" size="52">No hay responsabilidades
+y te vuelves experto en vinos.</font>
+
+560
+00:52:19,994 --> 00:52:25,959
+<font face="sans-serif" size="52"><i>Un hombre en busca de verdad y belleza</i></font>
+
+561
+00:52:26,084 --> 00:52:32,632
+<font face="sans-serif" size="52"><i>Hallará el amor que su corazón clama</i></font>
+
+562
+00:52:35,301 --> 00:52:37,470
+<font face="sans-serif" size="52">Créeme, luego tendrás tiempo de cantar.</font>
+
+563
+00:52:40,056 --> 00:52:42,183
+<font face="sans-serif" size="52">Tendremos que bajar, alteza.</font>
+
+564
+00:52:42,308 --> 00:52:45,270
+<font face="sans-serif" size="52">-O podríamos directamente...
+-Hagamos eso.</font>
+
+565
+00:52:47,355 --> 00:52:48,606
+<font face="sans-serif" size="52">¡Vamos!</font>
+
+566
+00:53:39,407 --> 00:53:40,491
+<font face="sans-serif" size="52">Por aquí.</font>
+
+567
+00:54:27,622 --> 00:54:29,123
+<font face="sans-serif" size="52">Su alteza.</font>
+
+568
+00:54:30,124 --> 00:54:31,793
+<font face="sans-serif" size="52">Papageno.</font>
+
+569
+00:54:32,585 --> 00:54:34,295
+<font face="sans-serif" size="52">-¿Cómo me encontraste?
+-¿Cómo me encontraste?</font>
+
+570
+00:54:35,088 --> 00:54:36,714
+<font face="sans-serif" size="52">¿Eres el príncipe Tamino?</font>
+
+571
+00:54:37,840 --> 00:54:41,427
+<font face="sans-serif" size="52">Sí. A sus órdenes.</font>
+
+572
+00:54:45,348 --> 00:54:46,933
+<font face="sans-serif" size="52">¡Ustedes! ¡Alto!</font>
+
+573
+00:54:47,058 --> 00:54:49,852
+<font face="sans-serif" size="52">-Ese debe ser Mono...
+-Monostatos.</font>
+
+574
+00:54:53,398 --> 00:54:54,566
+<font face="sans-serif" size="52">¡Tras ellos!</font>
+
+575
+00:55:07,829 --> 00:55:08,830
+<font face="sans-serif" size="52">¡Alto!</font>
+
+576
+00:55:24,304 --> 00:55:27,557
+<font face="sans-serif" size="52"><i>¡Vaya! Dos pájaros echaron vuelo</i></font>
+
+577
+00:55:28,349 --> 00:55:30,894
+<font face="sans-serif" size="52"><i>No me costó encontrarlos</i></font>
+
+578
+00:55:31,019 --> 00:55:34,105
+<font face="sans-serif" size="52"><i>Nunca estuve muy lejos
+Nunca estuve muy lejos</i></font>
+
+579
+00:55:34,230 --> 00:55:36,733
+<font face="sans-serif" size="52"><i>A respetarme aprenderán</i></font>
+
+580
+00:55:36,858 --> 00:55:39,360
+<font face="sans-serif" size="52"><i>O las cadenas les oprimirán</i></font>
+
+581
+00:55:39,485 --> 00:55:41,321
+<font face="sans-serif" size="52"><i>Tan fuerte que no podrán respirar</i></font>
+
+582
+00:55:41,738 --> 00:55:43,740
+<font face="sans-serif" size="52">De prisa.
+Príncipe Tamino, piensa en algo.</font>
+
+583
+00:55:43,865 --> 00:55:44,866
+<font face="sans-serif" size="52">Eso intento.</font>
+
+584
+00:55:44,991 --> 00:55:47,660
+<font face="sans-serif" size="52"><i>Encadenados los quiero ver</i></font>
+
+585
+00:55:48,161 --> 00:55:49,996
+<font face="sans-serif" size="52">-La caja de música.
+-¿Qué?</font>
+
+586
+00:55:50,121 --> 00:55:52,207
+<font face="sans-serif" size="52">Las campanas mágicas
+que te dieron las Tres Damas.</font>
+
+587
+00:55:52,332 --> 00:55:55,668
+<font face="sans-serif" size="52">-¿Y qué hago con eso?
+-¡Hazlas sonar! Hazlas sonar, Papageno.</font>
+
+588
+00:55:56,211 --> 00:55:58,671
+<font face="sans-serif" size="52"><i>Pues muy bien.
+¿Si no qué?</i></font>
+
+589
+00:55:58,796 --> 00:56:00,924
+<font face="sans-serif" size="52"><i>Si no arriesgo, no ganaré</i></font>
+
+590
+00:56:01,049 --> 00:56:03,218
+<font face="sans-serif" size="52"><i>Las campanas mágicas a probar</i></font>
+
+591
+00:56:03,343 --> 00:56:05,678
+<font face="sans-serif" size="52"><i>Que la música empiece a cantar</i></font>
+
+592
+00:56:05,803 --> 00:56:08,765
+<font face="sans-serif" size="52"><i>Que sus oídos malvados
+la oigan sonar</i></font>
+
+593
+00:56:11,809 --> 00:56:13,686
+<font face="sans-serif" size="52">¡No!</font>
+
+594
+00:56:14,312 --> 00:56:16,606
+<font face="sans-serif" size="52">¡Ya basta! ¡Alto!</font>
+
+595
+00:56:19,067 --> 00:56:24,155
+<font face="sans-serif" size="52"><i>Qué música deliciosa
+Qué magia poderosa</i></font>
+
+596
+00:56:28,910 --> 00:56:33,665
+<font face="sans-serif" size="52"><i>No puedo dejar de sonreír y cantar</i></font>
+
+597
+00:56:55,770 --> 00:56:56,771
+<font face="sans-serif" size="52">¿Chocamos manos?</font>
+
+598
+00:56:58,356 --> 00:57:02,694
+<font face="sans-serif" size="52"><i>Larga vida a Sarastro
+Ante él nos postramos</i></font>
+
+599
+00:57:04,571 --> 00:57:08,783
+<font face="sans-serif" size="52"><i>Unidos en voz y gozo,
+Lo alabamos y adoramos</i></font>
+
+600
+00:57:10,827 --> 00:57:14,914
+<font face="sans-serif" size="52"><i>Cuando él lo ordena, acudimos todos</i></font>
+
+601
+00:57:15,039 --> 00:57:19,252
+<font face="sans-serif" size="52"><i>Cuando él lo ordena, acudimos todos</i></font>
+
+602
+00:57:19,377 --> 00:57:23,631
+<font face="sans-serif" size="52"><i>Nuestro guardián, nuestro padre
+El amo de todos</i></font>
+
+603
+00:57:23,756 --> 00:57:27,719
+<font face="sans-serif" size="52"><i>Nuestro guardián, nuestro padre
+El amo de todos</i></font>
+
+604
+00:57:27,844 --> 00:57:31,931
+<font face="sans-serif" size="52"><i>El amo de todos
+El amo de todos</i></font>
+
+605
+00:57:33,141 --> 00:57:35,435
+<font face="sans-serif" size="52">Levántate, hija.</font>
+
+606
+00:57:36,686 --> 00:57:37,687
+<font face="sans-serif" size="52">Mi señor.</font>
+
+607
+00:57:37,937 --> 00:57:41,274
+<font face="sans-serif" size="52">Tu sufrimiento ha llegado a su fin.</font>
+
+608
+00:57:41,608 --> 00:57:45,403
+<font face="sans-serif" size="52">Ahora dime, ¿qué te atormenta?</font>
+
+609
+00:57:46,738 --> 00:57:50,325
+<font face="sans-serif" size="52">Es su sirviente, Monostatos.
+Es un loco. Un maniático.</font>
+
+610
+00:57:50,450 --> 00:57:54,245
+<font face="sans-serif" size="52">Nunca he visto a alguien
+complacerse tanto ante el dolor ajeno.</font>
+
+611
+00:57:54,370 --> 00:57:56,664
+<font face="sans-serif" size="52">Y huele a carne salada.</font>
+
+612
+00:58:00,043 --> 00:58:01,044
+<font face="sans-serif" size="52">¿Monostatos?</font>
+
+613
+00:58:02,086 --> 00:58:04,881
+<font face="sans-serif" size="52">-¿Qué es esto?
+-Ella miente, mi señor.</font>
+
+614
+00:58:06,841 --> 00:58:08,509
+<font face="sans-serif" size="52">Pero él no.</font>
+
+615
+00:58:09,260 --> 00:58:14,098
+<font face="sans-serif" size="52">Mi querida, no serás sometida
+a este sufrimiento.</font>
+
+616
+00:58:14,224 --> 00:58:16,267
+<font face="sans-serif" size="52">No bajo mi cuidado.</font>
+
+617
+00:58:16,392 --> 00:58:18,186
+<font face="sans-serif" size="52">Gracias, mi señor.</font>
+
+618
+00:58:19,103 --> 00:58:21,606
+<font face="sans-serif" size="52">-Permítame volver con mi madre.
+-¿La Reina de la Noche?</font>
+
+619
+00:58:22,023 --> 00:58:25,735
+<font face="sans-serif" size="52">Me temo que esa petición
+no puedo conceder.</font>
+
+620
+00:58:26,027 --> 00:58:28,988
+<font face="sans-serif" size="52">-Mi señor, no comprendo...
+-¿Y quién es usted?</font>
+
+621
+00:58:30,365 --> 00:58:32,700
+<font face="sans-serif" size="52">-Soy el príncipe Tamino.
+-Vino a rescatarme.</font>
+
+622
+00:58:34,077 --> 00:58:35,537
+<font face="sans-serif" size="52">¿Oye esto, mi señor?</font>
+
+623
+00:58:35,912 --> 00:58:38,456
+<font face="sans-serif" size="52">Este traidor y su amigo emplumado</font>
+
+624
+00:58:38,581 --> 00:58:42,252
+<font face="sans-serif" size="52">conspiraron para robarse
+a la princesa ante sus ojos.</font>
+
+625
+00:58:42,377 --> 00:58:45,755
+<font face="sans-serif" size="52">Tu ojo, Monostatos. Tu ojo.</font>
+
+626
+00:58:45,880 --> 00:58:49,175
+<font face="sans-serif" size="52">Ella estaba bajo tu cuidado.</font>
+
+627
+00:58:52,470 --> 00:58:53,763
+<font face="sans-serif" size="52">Setenta azotes.</font>
+
+628
+00:58:54,138 --> 00:58:56,558
+<font face="sans-serif" size="52">No. Le ruego. No.</font>
+
+629
+00:58:58,268 --> 00:59:02,272
+<font face="sans-serif" size="52">No... me toques.</font>
+
+630
+00:59:16,995 --> 00:59:17,996
+<font face="sans-serif" size="52">En cuanto a ustedes dos.</font>
+
+631
+00:59:19,914 --> 00:59:23,585
+<font face="sans-serif" size="52">Se evaluará su coraje
+con una serie de pruebas.</font>
+
+632
+00:59:24,085 --> 00:59:25,086
+<font face="sans-serif" size="52">Las pruebas.</font>
+
+633
+00:59:25,211 --> 00:59:27,422
+<font face="sans-serif" size="52">Verán el cielo que oscurece
+sobre ustedes.</font>
+
+634
+00:59:27,547 --> 00:59:29,716
+<font face="sans-serif" size="52">Indica que una plaga nos acecha.</font>
+
+635
+00:59:30,049 --> 00:59:34,846
+<font face="sans-serif" size="52">Según la profecía, el único
+que puede detener la oscuridad</font>
+
+636
+00:59:34,971 --> 00:59:39,601
+<font face="sans-serif" size="52">será quien logre superar estas pruebas.</font>
+
+637
+00:59:40,476 --> 00:59:42,061
+<font face="sans-serif" size="52">-Espere.
+-¿Alteza?</font>
+
+638
+00:59:42,186 --> 00:59:44,272
+<font face="sans-serif" size="52">-Aquí estoy.
+-La oscuridad me da miedo.</font>
+
+639
+00:59:45,648 --> 00:59:49,611
+<font face="sans-serif" size="52">-No.
+-¿"No"? ¿Por qué "no"?</font>
+
+640
+00:59:49,736 --> 00:59:51,446
+<font face="sans-serif" size="52">Regresaré. Lo juro.</font>
+
+641
+01:00:20,141 --> 01:00:22,977
+<font face="sans-serif" size="52">El arquetipo del alemán de clase
+media baja, Hanswurst o "don nadie"</font>
+
+642
+01:00:23,102 --> 01:00:26,731
+<font face="sans-serif" size="52">inspiró al personaje de Papageno.</font>
+
+643
+01:00:28,274 --> 01:00:32,487
+<font face="sans-serif" size="52">Indulgente y festivo,
+con insaciable apetito de vino y comida.</font>
+
+644
+01:00:33,112 --> 01:00:35,657
+<font face="sans-serif" size="52">Pero sobre todo,
+lleno de amor perdurable y profundo</font>
+
+645
+01:00:35,782 --> 01:00:38,493
+<font face="sans-serif" size="52">hacia su otra mitad, su Papagena.</font>
+
+646
+01:00:39,244 --> 01:00:40,954
+<font face="sans-serif" size="52">Muy bien, caballeros. Escucho.</font>
+
+647
+01:00:41,579 --> 01:00:42,914
+<font face="sans-serif" size="52">¿Qué es tan gracioso?</font>
+
+648
+01:00:45,124 --> 01:00:46,125
+<font face="sans-serif" size="52">¿Paolo?</font>
+
+649
+01:00:48,920 --> 01:00:52,257
+<font face="sans-serif" size="52">-¿Adónde vas, Paolo?
+-Anton, ya basta.</font>
+
+650
+01:00:54,592 --> 01:00:56,344
+<font face="sans-serif" size="52">-¿Quién es?
+-¿No sabes?</font>
+
+651
+01:00:56,469 --> 01:00:59,931
+<font face="sans-serif" size="52">-Es Benjamin, el excompañero de Paolo.
+-¿El que dejó la escuela?</font>
+
+652
+01:01:01,015 --> 01:01:02,350
+<font face="sans-serif" size="52">Esa es una manera de decirlo.</font>
+
+653
+01:01:29,377 --> 01:01:30,545
+<font face="sans-serif" size="52">Bien.</font>
+
+654
+01:01:32,130 --> 01:01:33,715
+<font face="sans-serif" size="52">Se llama Benjamin.</font>
+
+655
+01:01:36,259 --> 01:01:40,555
+<font face="sans-serif" size="52">Todo lo que siempre he querido
+es ser músico.</font>
+
+656
+01:01:41,431 --> 01:01:45,560
+<font face="sans-serif" size="52">Y cuando supe que me habían aceptado
+en esta escuela,</font>
+
+657
+01:01:45,685 --> 01:01:47,562
+<font face="sans-serif" size="52">pensé que mis sueños
+se habían hecho realidad.</font>
+
+658
+01:01:48,855 --> 01:01:54,611
+<font face="sans-serif" size="52">Pero hasta ahora ha sido un calvario.
+Cada día es algo nuevo.</font>
+
+659
+01:01:54,736 --> 01:01:57,614
+<font face="sans-serif" size="52">"Paolo, eres demasiado gordo".
+"Demasiado diferente".</font>
+
+660
+01:01:58,740 --> 01:02:01,451
+<font face="sans-serif" size="52">Y no solo Anton y ese grupo.</font>
+
+661
+01:02:01,576 --> 01:02:04,412
+<font face="sans-serif" size="52">Son todos. No encajo.</font>
+
+662
+01:02:06,039 --> 01:02:07,999
+<font face="sans-serif" size="52">Un día, conocí a Benjamin.</font>
+
+663
+01:02:09,334 --> 01:02:10,460
+<font face="sans-serif" size="52">Era como yo.</font>
+
+664
+01:02:11,586 --> 01:02:16,174
+<font face="sans-serif" size="52">Las bromas no cesaron,
+pero al menos éramos dos.</font>
+
+665
+01:02:17,050 --> 01:02:18,218
+<font face="sans-serif" size="52">Hermanos de armas.</font>
+
+666
+01:02:20,094 --> 01:02:21,346
+<font face="sans-serif" size="52">Hasta que un día...</font>
+
+667
+01:02:23,139 --> 01:02:26,351
+<font face="sans-serif" size="52">la presión fue demasiado para él.</font>
+
+668
+01:02:26,809 --> 01:02:31,314
+<font face="sans-serif" size="52">Al principio, culpé a este lugar
+y a esta gente.</font>
+
+669
+01:02:31,439 --> 01:02:33,525
+<font face="sans-serif" size="52">Pensé que ellos lo indujeron a hacerlo.</font>
+
+670
+01:02:33,650 --> 01:02:38,446
+<font face="sans-serif" size="52">Pero últimamente siento miedo, Tim.</font>
+
+671
+01:02:40,615 --> 01:02:42,492
+<font face="sans-serif" size="52">Siento mucho miedo.</font>
+
+672
+01:02:42,617 --> 01:02:46,829
+<font face="sans-serif" size="52">Porque ahora creo
+que quizá no sea solo este lugar,</font>
+
+673
+01:02:46,955 --> 01:02:48,957
+<font face="sans-serif" size="52">o esta gente.</font>
+
+674
+01:02:49,999 --> 01:02:51,876
+<font face="sans-serif" size="52">Quizá sea este mundo.</font>
+
+675
+01:02:53,836 --> 01:02:56,422
+<font face="sans-serif" size="52">-Lo siento tanto.
+-No necesitas decir eso.</font>
+
+676
+01:02:57,215 --> 01:02:58,216
+<font face="sans-serif" size="52">Lo sé, pero...</font>
+
+677
+01:02:59,384 --> 01:03:01,594
+<font face="sans-serif" size="52">-Lo digo en serio.
+-¿Sí?</font>
+
+678
+01:03:01,719 --> 01:03:05,974
+<font face="sans-serif" size="52">Porque la otra noche,
+iba a hablarte sobre Benjamin.</font>
+
+679
+01:03:06,099 --> 01:03:08,560
+<font face="sans-serif" size="52">Él fue lo más importante en mi vida.</font>
+
+680
+01:03:08,685 --> 01:03:11,354
+<font face="sans-serif" size="52">Y tú te largaste.</font>
+
+681
+01:03:12,438 --> 01:03:15,233
+<font face="sans-serif" size="52">No somos amigos, Tim. Solo compañeros.</font>
+
+682
+01:03:30,748 --> 01:03:32,166
+<font face="sans-serif" size="52">El doctor Longbow desea...</font>
+
+683
+01:03:33,334 --> 01:03:37,547
+<font face="sans-serif" size="52">Señor Milanesi.
+El doctor Longbow desea verlo.</font>
+
+684
+01:03:50,685 --> 01:03:52,103
+<font face="sans-serif" size="52">¿Y tú qué miras?</font>
+
+685
+01:03:56,858 --> 01:04:00,069
+<font face="sans-serif" size="52">Lamento haber pasado esas hojas.</font>
+
+686
+01:04:00,195 --> 01:04:01,905
+<font face="sans-serif" size="52">No lo volveré a hacer.</font>
+
+687
+01:04:02,030 --> 01:04:05,992
+<font face="sans-serif" size="52">No lo convoqué
+para discutir eso, señor Milanesi.</font>
+
+688
+01:04:07,076 --> 01:04:09,954
+<font face="sans-serif" size="52">Dígame, ¿por qué está usted en Mozart?</font>
+
+689
+01:04:11,164 --> 01:04:12,624
+<font face="sans-serif" size="52">Ya sabe, por el...</font>
+
+690
+01:04:14,125 --> 01:04:16,002
+<font face="sans-serif" size="52">-El futuro.
+-Precisamente.</font>
+
+691
+01:04:16,586 --> 01:04:18,671
+<font face="sans-serif" size="52">Me parece estar viéndolo ya.</font>
+
+692
+01:04:18,796 --> 01:04:21,841
+<font face="sans-serif" size="52">El mundo entero espera por usted.</font>
+
+693
+01:04:22,342 --> 01:04:24,010
+<font face="sans-serif" size="52">No solo tiene talento,</font>
+
+694
+01:04:24,135 --> 01:04:26,638
+<font face="sans-serif" size="52">sino que también ha sido bendecido
+con cierta ventaja</font>
+
+695
+01:04:26,763 --> 01:04:29,891
+<font face="sans-serif" size="52">que el resto de los alumnos
+matarían por tener.</font>
+
+696
+01:04:32,894 --> 01:04:34,562
+<font face="sans-serif" size="52">-Mi apellido.
+-Sí.</font>
+
+697
+01:04:35,021 --> 01:04:36,147
+<font face="sans-serif" size="52">Siga trabajando,</font>
+
+698
+01:04:36,272 --> 01:04:40,527
+<font face="sans-serif" size="52">y el nombre Milanesi le abrirá
+el camino para ser cantante.</font>
+
+699
+01:04:40,652 --> 01:04:42,278
+<font face="sans-serif" size="52">¿Y si no quiero eso?</font>
+
+700
+01:04:43,321 --> 01:04:44,572
+<font face="sans-serif" size="52">Pensé que me había llamado</font>
+
+701
+01:04:44,697 --> 01:04:47,158
+<font face="sans-serif" size="52">para culparme por la muerte de Benjamin.
+Eso es fácil.</font>
+
+702
+01:04:47,283 --> 01:04:48,910
+<font face="sans-serif" size="52">Pero no quiero ser cantante.</font>
+
+703
+01:04:50,453 --> 01:04:51,454
+<font face="sans-serif" size="52">¿Bromea?</font>
+
+704
+01:04:54,123 --> 01:04:57,252
+<font face="sans-serif" size="52">Usted sabrá qué hacer con su vida,
+señor Milanesi.</font>
+
+705
+01:04:57,377 --> 01:04:59,921
+<font face="sans-serif" size="52">Pero su padre es cantante,
+y usted también.</font>
+
+706
+01:05:00,797 --> 01:05:02,632
+<font face="sans-serif" size="52">Si intenta otra cosa,</font>
+
+707
+01:05:03,049 --> 01:05:09,514
+<font face="sans-serif" size="52">temo que solo puedo augurarle
+una vida potencialmente mediocre.</font>
+
+708
+01:05:18,439 --> 01:05:21,776
+<font face="sans-serif" size="52">Estoy tan harto de este lugar
+en el quinto infierno. Muy harto.</font>
+
+709
+01:05:38,751 --> 01:05:39,752
+<font face="sans-serif" size="52">¿Anton?</font>
+
+710
+01:05:45,091 --> 01:05:47,635
+<font face="sans-serif" size="52">Anton, ¿dónde estás?</font>
+
+711
+01:05:51,514 --> 01:05:54,309
+<font face="sans-serif" size="52">¡Ayuda! ¡Ayuda!</font>
+
+712
+01:05:58,813 --> 01:06:00,398
+<font face="sans-serif" size="52">¡Ayuda!</font>
+
+713
+01:06:15,205 --> 01:06:16,331
+<font face="sans-serif" size="52">Ya voy, espera.</font>
+
+714
+01:06:17,457 --> 01:06:20,001
+<font face="sans-serif" size="52">¿Tú? ¿Por qué tú?</font>
+
+715
+01:06:39,520 --> 01:06:43,733
+<font face="sans-serif" size="52">TIM, TE VEO EN EL AUDITORIO
+A LAS 12 AM. SOPHIE</font>
+
+716
+01:06:50,823 --> 01:06:52,158
+<font face="sans-serif" size="52">Sabía que vendrías.</font>
+
+717
+01:06:55,578 --> 01:06:57,163
+<font face="sans-serif" size="52">Me encanta esta sala.</font>
+
+718
+01:06:59,415 --> 01:07:00,583
+<font face="sans-serif" size="52">¿Trajiste tu libro?</font>
+
+719
+01:07:02,210 --> 01:07:03,211
+<font face="sans-serif" size="52">Sí.</font>
+
+720
+01:07:03,336 --> 01:07:05,463
+<font face="sans-serif" size="52">¿Lo llevas a todas partes contigo?</font>
+
+721
+01:07:06,172 --> 01:07:08,675
+<font face="sans-serif" size="52">Sí, bastante últimamente.</font>
+
+722
+01:07:09,342 --> 01:07:10,552
+<font face="sans-serif" size="52">¿Qué estás haciendo aquí?</font>
+
+723
+01:07:10,677 --> 01:07:14,013
+<font face="sans-serif" size="52">-Si nos ve alguien, estaremos...
+-En problemas.</font>
+
+724
+01:07:14,639 --> 01:07:16,891
+<font face="sans-serif" size="52">-Sí.
+-Qué emocionante.</font>
+
+725
+01:07:17,934 --> 01:07:20,562
+<font face="sans-serif" size="52">Vamos. Muéstrame tu talento.</font>
+
+726
+01:07:36,744 --> 01:07:39,664
+<font face="sans-serif" size="52">No. Ni siquiera pienses
+en interpretar a Bocelli.</font>
+
+727
+01:07:41,124 --> 01:07:43,960
+<font face="sans-serif" size="52">-¿Qué?
+-Esto.</font>
+
+728
+01:07:47,297 --> 01:07:48,506
+<font face="sans-serif" size="52">No lo sé.</font>
+
+729
+01:07:49,465 --> 01:07:53,720
+<font face="sans-serif" size="52">-Creo que siento que me ayuda.
+-No, no, no.</font>
+
+730
+01:07:54,178 --> 01:07:55,763
+<font face="sans-serif" size="52">Necesitas cantar otra cosa.</font>
+
+731
+01:08:11,738 --> 01:08:14,616
+<font face="sans-serif" size="52">No vi este maldito hoyo,
+y estoy atorado.</font>
+
+732
+01:08:14,741 --> 01:08:16,451
+<font face="sans-serif" size="52">Tiene que verte un médico.</font>
+
+733
+01:08:16,576 --> 01:08:18,119
+<font face="sans-serif" size="52">Ahora tienes la oportunidad, ¿no?</font>
+
+734
+01:08:18,911 --> 01:08:21,664
+<font face="sans-serif" size="52">-¿De qué?
+-De reírte del bravucón.</font>
+
+735
+01:08:21,789 --> 01:08:23,124
+<font face="sans-serif" size="52">De patearlo en el suelo.</font>
+
+736
+01:08:24,083 --> 01:08:25,084
+<font face="sans-serif" size="52">No lo sé.</font>
+
+737
+01:08:28,545 --> 01:08:30,965
+<font face="sans-serif" size="52">¿Bajarás a ayudarme o no?</font>
+
+738
+01:10:03,516 --> 01:10:04,893
+<font face="sans-serif" size="52">¿Quieres uno?</font>
+
+739
+01:11:30,311 --> 01:11:31,604
+<font face="sans-serif" size="52">Lo siento.</font>
+
+740
+01:11:33,147 --> 01:11:35,024
+<font face="sans-serif" size="52">Siento haber pasado
+tus cartas en la clase.</font>
+
+741
+01:11:36,442 --> 01:11:38,570
+<font face="sans-serif" size="52">Will las encontró en tu bolso
+y me las dio.</font>
+
+742
+01:11:40,822 --> 01:11:43,992
+<font face="sans-serif" size="52">Creo que pensé que era
+lo que se esperaba de mí.</font>
+
+743
+01:11:44,117 --> 01:11:47,996
+<font face="sans-serif" size="52">¿Siempre haces lo que esperan de ti?</font>
+
+744
+01:11:48,955 --> 01:11:51,332
+<font face="sans-serif" size="52">¿Como ser cantante?</font>
+
+745
+01:11:54,752 --> 01:11:57,839
+<font face="sans-serif" size="52">Pensé que si podía bromear sobre eso,</font>
+
+746
+01:11:57,964 --> 01:12:02,176
+<font face="sans-serif" size="52">quizá sentiría que lo que pasó
+con Benjamin no fue mi culpa.</font>
+
+747
+01:12:06,014 --> 01:12:07,765
+<font face="sans-serif" size="52">Olvídate lo de cantar.</font>
+
+748
+01:12:09,976 --> 01:12:11,185
+<font face="sans-serif" size="52">No fue tu culpa.</font>
+
+749
+01:12:13,104 --> 01:12:14,230
+<font face="sans-serif" size="52">Sería fácil si así fuera.</font>
+
+750
+01:12:14,355 --> 01:12:16,816
+<font face="sans-serif" size="52">Te habría dejado morir en ese pozo.</font>
+
+751
+01:12:19,110 --> 01:12:21,654
+<font face="sans-serif" size="52">Tú no ayudaste mucho.</font>
+
+752
+01:12:23,239 --> 01:12:25,992
+<font face="sans-serif" size="52">Pero Benjamin tenía muchos problemas.</font>
+
+753
+01:12:26,784 --> 01:12:29,871
+<font face="sans-serif" size="52">Es complicado,
+había mucho más que burlas.</font>
+
+754
+01:12:30,663 --> 01:12:31,664
+<font face="sans-serif" size="52">Sí.</font>
+
+755
+01:12:31,789 --> 01:12:36,336
+<font face="sans-serif" size="52">Las expectativas
+que pone este lugar en uno.</font>
+
+756
+01:12:37,503 --> 01:12:39,172
+<font face="sans-serif" size="52">Es mucha presión.</font>
+
+757
+01:12:50,058 --> 01:12:51,726
+<font face="sans-serif" size="52">Vas a estar bien.</font>
+
+758
+01:12:57,565 --> 01:13:00,443
+<font face="sans-serif" size="52"><i>La música es maravillosa, claro, pero...</i></font>
+
+759
+01:13:01,653 --> 01:13:03,238
+<font face="sans-serif" size="52">no lo es todo.</font>
+
+760
+01:13:05,657 --> 01:13:07,700
+<font face="sans-serif" size="52">Quiero una vida fuera de esta burbuja.</font>
+
+761
+01:13:09,619 --> 01:13:10,828
+<font face="sans-serif" size="52">¿Y luego qué?</font>
+
+762
+01:13:11,955 --> 01:13:14,916
+<font face="sans-serif" size="52">No lo sé. Pero...</font>
+
+763
+01:13:16,334 --> 01:13:19,379
+<font face="sans-serif" size="52">lo sabré cuando lo vea,
+porque lo sentiré.</font>
+
+764
+01:13:19,504 --> 01:13:20,588
+<font face="sans-serif" size="52">¿Me entiendes?</font>
+
+765
+01:13:22,257 --> 01:13:23,466
+<font face="sans-serif" size="52">Sí, entiendo.</font>
+
+766
+01:13:24,842 --> 01:13:26,344
+<font face="sans-serif" size="52">Pues en mi caso,</font>
+
+767
+01:13:28,054 --> 01:13:29,681
+<font face="sans-serif" size="52">todo se centra en...</font>
+
+768
+01:13:30,682 --> 01:13:32,433
+<font face="sans-serif" size="52">Solo busco perfeccionar ese instante.</font>
+
+769
+01:13:34,936 --> 01:13:36,688
+<font face="sans-serif" size="52">Pasas tanto tiempo ensayando,</font>
+
+770
+01:13:37,689 --> 01:13:40,400
+<font face="sans-serif" size="52">y en el escenario
+todo se reduce a un instante.</font>
+
+771
+01:13:40,525 --> 01:13:42,861
+<font face="sans-serif" size="52">No hay tiempo para pensar.</font>
+
+772
+01:13:42,986 --> 01:13:45,947
+<font face="sans-serif" size="52">-Solo tienes que ser eso.
+-Exacto.</font>
+
+773
+01:13:46,573 --> 01:13:49,993
+<font face="sans-serif" size="52">-Estar inmerso en ese instante.
+-Solo que yo no.</font>
+
+774
+01:13:51,703 --> 01:13:53,037
+<font face="sans-serif" size="52">Nunca.</font>
+
+775
+01:13:55,999 --> 01:14:00,962
+<font face="sans-serif" size="52">Y para ser honesto,
+si logro sentir algo, es...</font>
+
+776
+01:14:02,046 --> 01:14:03,131
+<font face="sans-serif" size="52">miedo.</font>
+
+777
+01:14:05,383 --> 01:14:07,468
+<font face="sans-serif" size="52">De que todos me vean allí</font>
+
+778
+01:14:07,594 --> 01:14:09,762
+<font face="sans-serif" size="52">fingiendo ser otra persona.</font>
+
+779
+01:14:11,806 --> 01:14:13,141
+<font face="sans-serif" size="52">Entiendo.</font>
+
+780
+01:14:14,309 --> 01:14:15,810
+<font face="sans-serif" size="52">¿Y esa parte que cantaste?</font>
+
+781
+01:14:15,935 --> 01:14:18,646
+<font face="sans-serif" size="52">-¿De Bocelli?
+-¿Sí?</font>
+
+782
+01:14:18,771 --> 01:14:20,899
+<font face="sans-serif" size="52">Pareció exactamente eso.</font>
+
+783
+01:14:21,441 --> 01:14:22,901
+<font face="sans-serif" size="52">Pero encontraste tu estilo.</font>
+
+784
+01:14:24,235 --> 01:14:29,532
+<font face="sans-serif" size="52">Cuando atravesaste el escenario
+hacia el piano, hacia mí...</font>
+
+785
+01:14:32,327 --> 01:14:33,870
+<font face="sans-serif" size="52">se sintió como el auténtico Tim.</font>
+
+786
+01:14:34,787 --> 01:14:35,914
+<font face="sans-serif" size="52">Lo fue.</font>
+
+787
+01:14:36,831 --> 01:14:40,460
+<font face="sans-serif" size="52">Y la verdad... me gustó mucho.</font>
+
+788
+01:14:47,008 --> 01:14:48,843
+<font face="sans-serif" size="52">Siento haber sido excéntrico.</font>
+
+789
+01:14:49,427 --> 01:14:50,929
+<font face="sans-serif" size="52">Estuviste muy excéntrico.</font>
+
+790
+01:14:52,180 --> 01:14:55,850
+<font face="sans-serif" size="52">Y gracias por escuchar mi desahogo.</font>
+
+791
+01:14:57,060 --> 01:15:00,396
+<font face="sans-serif" size="52">-Llevo horas hablando.
+-Sí, horas y horas.</font>
+
+792
+01:15:00,522 --> 01:15:02,065
+<font face="sans-serif" size="52">Horas y horas.</font>
+
+793
+01:15:04,734 --> 01:15:05,777
+<font face="sans-serif" size="52">¿Qué hora es?</font>
+
+794
+01:15:07,946 --> 01:15:09,239
+<font face="sans-serif" size="52">Casi las tres.</font>
+
+795
+01:15:12,033 --> 01:15:13,785
+<font face="sans-serif" size="52">Lo siento, debo irme.</font>
+
+796
+01:15:15,328 --> 01:15:16,621
+<font face="sans-serif" size="52">¿Ahora? ¿Por qué?</font>
+
+797
+01:15:17,038 --> 01:15:19,374
+<font face="sans-serif" size="52">Lo siento, yo... no puedo.</font>
+
+798
+01:15:34,138 --> 01:15:36,391
+<font face="sans-serif" size="52">-Papageno.
+-Alteza, ¿eres tú?</font>
+
+799
+01:15:36,516 --> 01:15:37,976
+<font face="sans-serif" size="52">Quieto, quieto.</font>
+
+800
+01:15:39,310 --> 01:15:41,229
+<font face="sans-serif" size="52">-Regresó.
+-Sí.</font>
+
+801
+01:15:42,397 --> 01:15:44,315
+<font face="sans-serif" size="52">No imaginas a qué debí renunciar
+para estar aquí.</font>
+
+802
+01:16:00,582 --> 01:16:02,000
+<font face="sans-serif" size="52">Príncipe Tamino.</font>
+
+803
+01:16:02,584 --> 01:16:04,961
+<font face="sans-serif" size="52">¿Está listo para enfrentar las pruebas?</font>
+
+804
+01:16:06,462 --> 01:16:09,215
+<font face="sans-serif" size="52">-Lo estoy.
+-¿Aun con riesgo de muerte?</font>
+
+805
+01:16:09,799 --> 01:16:11,676
+<font face="sans-serif" size="52">Vaya, pues...</font>
+
+806
+01:16:13,845 --> 01:16:17,307
+<font face="sans-serif" size="52">-Sí.
+-¿Y tú, pajarero?</font>
+
+807
+01:16:18,016 --> 01:16:20,852
+<font face="sans-serif" size="52">¿Te haces eco de las palabras
+de tu compañero?</font>
+
+808
+01:16:20,977 --> 01:16:25,523
+<font face="sans-serif" size="52">No estoy seguro de la parte
+de "riesgo de muerte".</font>
+
+809
+01:16:25,648 --> 01:16:27,859
+<font face="sans-serif" size="52">Yo solo quiero hallar
+a la mujer indicada para mí.</font>
+
+810
+01:16:28,193 --> 01:16:31,988
+<font face="sans-serif" size="52">Su alma gemela ya ha sido elegida.</font>
+
+811
+01:16:32,113 --> 01:16:35,366
+<font face="sans-serif" size="52">Ideal para usted en todo sentido.</font>
+
+812
+01:16:36,117 --> 01:16:37,243
+<font face="sans-serif" size="52">¿Y...</font>
+
+813
+01:16:38,119 --> 01:16:40,663
+<font face="sans-serif" size="52">esa dama misteriosa tiene nombre?</font>
+
+814
+01:16:41,122 --> 01:16:42,290
+<font face="sans-serif" size="52">Su nombre...</font>
+
+815
+01:16:43,041 --> 01:16:44,417
+<font face="sans-serif" size="52">es Papagena.</font>
+
+816
+01:16:45,376 --> 01:16:46,628
+<font face="sans-serif" size="52">Papagena.</font>
+
+817
+01:16:49,797 --> 01:16:52,217
+<font face="sans-serif" size="52">Y conocerla podrás.</font>
+
+818
+01:16:52,342 --> 01:16:56,429
+<font face="sans-serif" size="52">Si la primera prueba logras pasar.</font>
+
+819
+01:16:56,554 --> 01:16:59,807
+<font face="sans-serif" size="52">Un voto de silencio.</font>
+
+820
+01:17:00,266 --> 01:17:02,477
+<font face="sans-serif" size="52">Cuando veas a la princesa,</font>
+
+821
+01:17:02,602 --> 01:17:05,772
+<font face="sans-serif" size="52">no podrás pronunciar palabra.</font>
+
+822
+01:17:17,534 --> 01:17:19,160
+<font face="sans-serif" size="52">¿Qué opinas, Sarastro?</font>
+
+823
+01:17:20,119 --> 01:17:22,163
+<font face="sans-serif" size="52">¿Podrá Tamino soportar la dura prueba?</font>
+
+824
+01:17:23,289 --> 01:17:25,083
+<font face="sans-serif" size="52">Que los dioses decidan.</font>
+
+825
+01:17:25,792 --> 01:17:29,128
+<font face="sans-serif" size="52">-Es un príncipe.
+-Es más que eso.</font>
+
+826
+01:17:30,171 --> 01:17:31,881
+<font face="sans-serif" size="52">Es un ser humano.</font>
+
+827
+01:17:39,847 --> 01:17:44,018
+<font face="sans-serif" size="52"><i>El mundo vive en lujuria
+Sumido en sed de afecto</i></font>
+
+828
+01:17:44,143 --> 01:17:47,856
+<font face="sans-serif" size="52"><i>¿Tanto rechazo les causo
+que no soportan mi aspecto?</i></font>
+
+829
+01:17:47,981 --> 01:17:49,607
+<font face="sans-serif" size="52"><i>Que no soportan mi aspecto</i></font>
+
+830
+01:17:53,361 --> 01:17:55,989
+<font face="sans-serif" size="52"><i>Soy un hombre, no un eunuco</i></font>
+
+831
+01:17:56,489 --> 01:17:58,575
+<font face="sans-serif" size="52"><i>Tengo apetitos también</i></font>
+
+832
+01:17:59,158 --> 01:18:01,786
+<font face="sans-serif" size="52"><i>Tengo apetitos también</i></font>
+
+833
+01:18:01,911 --> 01:18:02,912
+<font face="sans-serif" size="52"><i>¿Aplacarlos?</i></font>
+
+834
+01:18:03,037 --> 01:18:05,498
+<font face="sans-serif" size="52"><i>No, antes morir y en el infierno arder</i></font>
+
+835
+01:18:05,623 --> 01:18:07,458
+<font face="sans-serif" size="52"><i>Morir y en el infierno arder</i></font>
+
+836
+01:18:07,584 --> 01:18:09,210
+<font face="sans-serif" size="52"><i>Morir y en el infierno arder</i></font>
+
+837
+01:18:23,016 --> 01:18:24,100
+<font face="sans-serif" size="52">¡Guardias!</font>
+
+838
+01:18:32,692 --> 01:18:33,902
+<font face="sans-serif" size="52">Madre.</font>
+
+839
+01:18:34,861 --> 01:18:39,782
+<font face="sans-serif" size="52">Dime, mi niña, ¿qué fue
+del joven que te envié?</font>
+
+840
+01:18:39,908 --> 01:18:42,827
+<font face="sans-serif" size="52">El príncipe Tamino y Papageno
+fueron capturados por Sarastro.</font>
+
+841
+01:18:43,786 --> 01:18:44,871
+<font face="sans-serif" size="52">Me lo merezco,</font>
+
+842
+01:18:44,996 --> 01:18:48,416
+<font face="sans-serif" size="52">por enviar a un joven
+a cometidos aptos para un hombre.</font>
+
+843
+01:18:49,417 --> 01:18:50,543
+<font face="sans-serif" size="52">O mejor aún...</font>
+
+844
+01:18:53,838 --> 01:18:55,006
+<font face="sans-serif" size="52">para una mujer.</font>
+
+845
+01:19:07,435 --> 01:19:09,938
+<font face="sans-serif" size="52">Desde ahora no podrán hablar.</font>
+
+846
+01:19:10,063 --> 01:19:12,690
+<font face="sans-serif" size="52">Hasta que la trompeta oigan sonar.</font>
+
+847
+01:19:34,879 --> 01:19:36,172
+<font face="sans-serif" size="52">¿Qué hacemos ahora?</font>
+
+848
+01:19:38,424 --> 01:19:40,677
+<font face="sans-serif" size="52">Entendido.</font>
+
+849
+01:19:40,802 --> 01:19:42,637
+<font face="sans-serif" size="52">Desde ahora.</font>
+
+850
+01:19:43,388 --> 01:19:45,014
+<font face="sans-serif" size="52">Voto de silen...</font>
+
+851
+01:19:57,610 --> 01:19:58,903
+<font face="sans-serif" size="52"><i>Madre, ¿qué es eso?</i></font>
+
+852
+01:19:59,946 --> 01:20:00,989
+<font face="sans-serif" size="52">¿Qué crees?</font>
+
+853
+01:20:01,114 --> 01:20:04,617
+<font face="sans-serif" size="52">Lo que usarás para matar
+al diabólico Sarastro</font>
+
+854
+01:20:05,285 --> 01:20:07,453
+<font face="sans-serif" size="52">de una vez.</font>
+
+855
+01:20:08,162 --> 01:20:10,582
+<font face="sans-serif" size="52">Me estoy cansando de vivir
+en las sombras.</font>
+
+856
+01:20:11,541 --> 01:20:15,253
+<font face="sans-serif" size="52">Sarastro es lo único que se interpone
+entre nosotras</font>
+
+857
+01:20:15,837 --> 01:20:18,423
+<font face="sans-serif" size="52">y la libertad de la noche eterna.</font>
+
+858
+01:20:18,840 --> 01:20:22,802
+<font face="sans-serif" size="52">¿Noche eterna?
+¿Eres tú quien causa la oscuridad?</font>
+
+859
+01:20:26,306 --> 01:20:30,226
+<font face="sans-serif" size="52"><i>La venganza del Infierno
+hierve en mi corazón</i></font>
+
+860
+01:20:30,351 --> 01:20:33,730
+<font face="sans-serif" size="52"><i>Muerte y destrucción</i></font>
+
+861
+01:20:33,855 --> 01:20:39,861
+<font face="sans-serif" size="52"><i>Muerte y destrucción arden en mi mente</i></font>
+
+862
+01:20:40,528 --> 01:20:43,114
+<font face="sans-serif" size="52"><i>Si te rehúsas</i></font>
+
+863
+01:20:43,698 --> 01:20:46,451
+<font face="sans-serif" size="52"><i>A matar a Sarastro</i></font>
+
+864
+01:20:46,826 --> 01:20:50,371
+<font face="sans-serif" size="52"><i>A matar a Sarastro</i></font>
+
+865
+01:20:51,039 --> 01:20:56,753
+<font face="sans-serif" size="52"><i>El amor de tu madre por ti morirá</i></font>
+
+866
+01:20:56,878 --> 01:20:59,839
+<font face="sans-serif" size="52"><i>Todo mi amor</i></font>
+
+867
+01:21:00,298 --> 01:21:03,051
+<font face="sans-serif" size="52"><i>Todo mi amor por ti morirá</i></font>
+
+868
+01:21:16,648 --> 01:21:21,736
+<font face="sans-serif" size="52"><i>Todo mi amor por ti morirá</i></font>
+
+869
+01:21:35,041 --> 01:21:42,048
+<font face="sans-serif" size="52"><i>El amor de tu madre por ti morirá</i></font>
+
+870
+01:21:50,890 --> 01:21:54,060
+<font face="sans-serif" size="52"><i>Mi maldición reinará eternamente</i></font>
+
+871
+01:21:54,185 --> 01:21:57,438
+<font face="sans-serif" size="52"><i>Lazos con la naturaleza
+rotos por siempre</i></font>
+
+872
+01:21:57,564 --> 01:22:00,567
+<font face="sans-serif" size="52"><i>Y tu deseo será que nunca</i></font>
+
+873
+01:22:00,692 --> 01:22:05,405
+<font face="sans-serif" size="52"><i>Que nunca hubieses nacido</i></font>
+
+874
+01:22:05,655 --> 01:22:10,785
+<font face="sans-serif" size="52"><i>Maldición, desprecio y rechazo tendrás</i></font>
+
+875
+01:22:10,910 --> 01:22:15,748
+<font face="sans-serif" size="52"><i>Teme mi enojo y mi desdén</i></font>
+
+876
+01:22:15,999 --> 01:22:18,167
+<font face="sans-serif" size="52"><i>Teme mi...</i></font>
+
+877
+01:22:35,518 --> 01:22:36,519
+<font face="sans-serif" size="52"><i>Enojo</i></font>
+
+878
+01:22:36,644 --> 01:22:41,107
+<font face="sans-serif" size="52"><i>Teme mi enojo y mi desdén</i></font>
+
+879
+01:22:41,482 --> 01:22:44,652
+<font face="sans-serif" size="52"><i>Si te niegas</i></font>
+
+880
+01:22:44,986 --> 01:22:51,201
+<font face="sans-serif" size="52"><i>Si te niegas a matarlo</i></font>
+
+881
+01:22:53,244 --> 01:22:56,915
+<font face="sans-serif" size="52"><i>Oigan, oigan</i></font>
+
+882
+01:23:01,419 --> 01:23:04,464
+<font face="sans-serif" size="52"><i>Dioses de la venganza</i></font>
+
+883
+01:23:04,589 --> 01:23:11,304
+<font face="sans-serif" size="52"><i>¡Oigan mi juramento!</i></font>
+
+884
+01:23:22,023 --> 01:23:23,525
+<font face="sans-serif" size="52">Pamina.</font>
+
+885
+01:23:26,569 --> 01:23:27,695
+<font face="sans-serif" size="52">¿Puedo entrar?</font>
+
+886
+01:23:29,697 --> 01:23:30,865
+<font face="sans-serif" size="52">Sí.</font>
+
+887
+01:23:34,202 --> 01:23:37,622
+<font face="sans-serif" size="52">Hablé con Monostatos.
+Me dice que tuviste una visita.</font>
+
+888
+01:23:43,461 --> 01:23:45,046
+<font face="sans-serif" size="52">¿Esto te pertenece?</font>
+
+889
+01:23:48,466 --> 01:23:51,970
+<font face="sans-serif" size="52">Fue la Reina de la Noche.
+Tramaba matarlo, mi señor.</font>
+
+890
+01:23:53,137 --> 01:23:54,472
+<font face="sans-serif" size="52">¿Eso es cierto, Pamina?</font>
+
+891
+01:23:56,724 --> 01:24:00,228
+<font face="sans-serif" size="52">-Su sirviente dice la verdad.
+-¿En serio?</font>
+
+892
+01:24:02,480 --> 01:24:04,107
+<font face="sans-serif" size="52">Hay una primera vez para todo.</font>
+
+893
+01:24:04,232 --> 01:24:07,819
+<font face="sans-serif" size="52">Comprenda, mi señor,
+los deseos de mi madre no son los míos.</font>
+
+894
+01:24:11,072 --> 01:24:13,449
+<font face="sans-serif" size="52">Te miro a los ojos, mi niña,</font>
+
+895
+01:24:13,575 --> 01:24:17,412
+<font face="sans-serif" size="52">y veo la honestidad
+de tu puro corazón.</font>
+
+896
+01:24:18,496 --> 01:24:20,164
+<font face="sans-serif" size="52">-Pero tu madre...
+-¡Por favor!</font>
+
+897
+01:24:20,290 --> 01:24:22,584
+<font face="sans-serif" size="52">Mi señor, le suplico piedad hacia ella.</font>
+
+898
+01:24:26,129 --> 01:24:33,136
+<font face="sans-serif" size="52"><i>Ante nuestro altar sagrado</i></font>
+
+899
+01:24:33,303 --> 01:24:39,559
+<font face="sans-serif" size="52"><i>La venganza no prevalecerá</i></font>
+
+900
+01:24:39,976 --> 01:24:46,983
+<font face="sans-serif" size="52"><i>Si un hombre hubiera vacilado</i></font>
+
+901
+01:24:47,233 --> 01:24:53,865
+<font face="sans-serif" size="52"><i>Nosotros alinearemos su andar</i></font>
+
+902
+01:24:57,076 --> 01:25:03,124
+<font face="sans-serif" size="52"><i>Nuestro abrazo le dará el valor</i></font>
+
+903
+01:25:03,249 --> 01:25:09,714
+<font face="sans-serif" size="52"><i>Para hacer del mundo un lugar mejor</i></font>
+
+904
+01:25:10,048 --> 01:25:16,971
+<font face="sans-serif" size="52"><i>Nuestro abrazo le dará el valor</i></font>
+
+905
+01:25:17,096 --> 01:25:23,770
+<font face="sans-serif" size="52"><i>Para hacer del mundo un lugar mejor</i></font>
+
+906
+01:25:24,395 --> 01:25:31,361
+<font face="sans-serif" size="52"><i>Nuestro abrazo le dará el valor</i></font>
+
+907
+01:25:31,861 --> 01:25:38,326
+<font face="sans-serif" size="52"><i>Para hacer del mundo un lugar mejor</i></font>
+
+908
+01:25:38,993 --> 01:25:44,707
+<font face="sans-serif" size="52"><i>Un mejor...</i></font>
+
+909
+01:25:44,832 --> 01:25:48,336
+<font face="sans-serif" size="52"><i>Mejor...</i></font>
+
+910
+01:25:48,461 --> 01:25:51,798
+<font face="sans-serif" size="52"><i>Lugar</i></font>
+
+911
+01:25:56,427 --> 01:25:57,804
+<font face="sans-serif" size="52">Monostatos.</font>
+
+912
+01:26:11,484 --> 01:26:12,485
+<font face="sans-serif" size="52">¿Príncipe Tamino?</font>
+
+913
+01:26:36,134 --> 01:26:37,135
+<font face="sans-serif" size="52">Príncipe Tamino.</font>
+
+914
+01:26:38,261 --> 01:26:39,429
+<font face="sans-serif" size="52">¿Eres tú?</font>
+
+915
+01:26:41,014 --> 01:26:42,307
+<font face="sans-serif" size="52">¡Gracias a Dios te encontré!</font>
+
+916
+01:26:43,683 --> 01:26:45,143
+<font face="sans-serif" size="52">Todo está patas arriba.</font>
+
+917
+01:26:45,268 --> 01:26:48,021
+<font face="sans-serif" size="52">Mi madre me obligó a hacer
+algo terrible a un hombre</font>
+
+918
+01:26:48,146 --> 01:26:50,481
+<font face="sans-serif" size="52">que solo ha sido bueno conmigo.</font>
+
+919
+01:26:52,108 --> 01:26:55,904
+<font face="sans-serif" size="52">Actúas muy extraño, mi príncipe.</font>
+
+920
+01:26:57,322 --> 01:26:58,781
+<font face="sans-serif" size="52">¿No acudes a mí?</font>
+
+921
+01:27:02,493 --> 01:27:04,120
+<font face="sans-serif" size="52">¿Por qué no me ayudas?</font>
+
+922
+01:27:05,246 --> 01:27:07,582
+<font face="sans-serif" size="52">¿No notas mi dolor?</font>
+
+923
+01:27:08,708 --> 01:27:09,834
+<font face="sans-serif" size="52">Por favor.</font>
+
+924
+01:27:12,253 --> 01:27:14,297
+<font face="sans-serif" size="52">No soporto tu silencio.</font>
+
+925
+01:27:16,507 --> 01:27:20,011
+<font face="sans-serif" size="52">¿Acaso...? ¿Será que...?</font>
+
+926
+01:27:22,639 --> 01:27:24,933
+<font face="sans-serif" size="52">¿Tus sentimientos hacia mí
+han cambiado?</font>
+
+927
+01:27:28,144 --> 01:27:35,151
+<font face="sans-serif" size="52"><i>Ahora sé que el amor se va</i></font>
+
+928
+01:27:35,276 --> 01:27:40,615
+<font face="sans-serif" size="52"><i>Ahora sé que el amor trae dolor</i></font>
+
+929
+01:27:43,326 --> 01:27:49,999
+<font face="sans-serif" size="52"><i>Ahora sé que el amor trae dolor</i></font>
+
+930
+01:27:55,046 --> 01:28:02,053
+<font face="sans-serif" size="52"><i>Que la dicha y la esperanza no perduran</i></font>
+
+931
+01:28:02,929 --> 01:28:09,686
+<font face="sans-serif" size="52"><i>He amado y amado sin razón</i></font>
+
+932
+01:28:11,229 --> 01:28:14,649
+<font face="sans-serif" size="52"><i>He amado</i></font>
+
+933
+01:28:14,774 --> 01:28:16,860
+<font face="sans-serif" size="52"><i>Y amado</i></font>
+
+934
+01:28:17,235 --> 01:28:22,657
+<font face="sans-serif" size="52"><i>Sin razón</i></font>
+
+935
+01:28:23,783 --> 01:28:28,997
+<font face="sans-serif" size="52"><i>He amado sin razón</i></font>
+
+936
+01:28:33,126 --> 01:28:37,213
+<font face="sans-serif" size="52"><i>Entiende, Tamino</i></font>
+
+937
+01:28:58,484 --> 01:29:00,361
+<font face="sans-serif" size="52">Muy bien, príncipe Tamino.</font>
+
+938
+01:29:01,112 --> 01:29:03,198
+<font face="sans-serif" size="52">Ha superado la primera prueba.</font>
+
+939
+01:29:04,157 --> 01:29:05,909
+<font face="sans-serif" size="52">¿Le resultó difícil?</font>
+
+940
+01:29:06,868 --> 01:29:08,828
+<font face="sans-serif" size="52">Sí.</font>
+
+941
+01:29:08,953 --> 01:29:11,998
+<font face="sans-serif" size="52">Y temo que la princesa Pamina
+nunca volverá a hablarme.</font>
+
+942
+01:29:14,042 --> 01:29:16,377
+<font face="sans-serif" size="52">Yo no abandonaría las esperanzas
+tan fácilmente.</font>
+
+943
+01:29:18,421 --> 01:29:21,591
+<font face="sans-serif" size="52">En cuanto a ti... de pie, por favor.</font>
+
+944
+01:29:23,593 --> 01:29:28,306
+<font face="sans-serif" size="52">Has roto el voto de silencio
+de modo lamentable.</font>
+
+945
+01:29:28,431 --> 01:29:33,061
+<font face="sans-serif" size="52">No obstante, los dioses
+han decidido perdonarte, y yo...</font>
+
+946
+01:29:39,817 --> 01:29:41,069
+<font face="sans-serif" size="52">No, espere.</font>
+
+947
+01:29:45,281 --> 01:29:48,535
+<font face="sans-serif" size="52">¡No, no! Pude haberla salvado.</font>
+
+948
+01:29:48,785 --> 01:29:49,827
+<font face="sans-serif" size="52">No.</font>
+
+949
+01:30:01,297 --> 01:30:05,593
+<font face="sans-serif" size="52">AUDICIONES HOY</font>
+
+950
+01:30:19,440 --> 01:30:20,859
+<font face="sans-serif" size="52">Señor Walker.</font>
+
+951
+01:30:24,779 --> 01:30:27,490
+<font face="sans-serif" size="52">El doctor Longbow solicita
+que lo espere en su oficina.</font>
+
+952
+01:30:27,615 --> 01:30:29,951
+<font face="sans-serif" size="52">-Pero las audiciones...
+-Rapidito.</font>
+
+953
+01:30:32,370 --> 01:30:34,205
+<font face="sans-serif" size="52">No tengo posibilidad, ¿verdad?</font>
+
+954
+01:30:34,330 --> 01:30:37,625
+<font face="sans-serif" size="52">¿Para el rol de Príncipe Tamino? No.</font>
+
+955
+01:30:39,836 --> 01:30:43,381
+<font face="sans-serif" size="52">Tiene una voz maravillosa, señor Walker,</font>
+
+956
+01:30:43,506 --> 01:30:46,384
+<font face="sans-serif" size="52">y seguro la luce
+cuando canta en el baño.</font>
+
+957
+01:30:46,509 --> 01:30:50,138
+<font face="sans-serif" size="52">Pero al igual que su padre,
+le cuesta enfocarse.</font>
+
+958
+01:30:51,139 --> 01:30:54,559
+<font face="sans-serif" size="52">¿Recuerda el consejo que le di
+sobre las distracciones?</font>
+
+959
+01:30:55,393 --> 01:30:56,519
+<font face="sans-serif" size="52">Claro que lo recuerdo.</font>
+
+960
+01:30:56,644 --> 01:30:58,438
+<font face="sans-serif" size="52">¡Pero sigue sin hacer caso!</font>
+
+961
+01:31:00,481 --> 01:31:02,734
+<font face="sans-serif" size="52">Anoche, lo vi con ella.</font>
+
+962
+01:31:02,859 --> 01:31:04,235
+<font face="sans-serif" size="52">¿Sophie?</font>
+
+963
+01:31:04,944 --> 01:31:06,779
+<font face="sans-serif" size="52">Es solo una amiga.</font>
+
+964
+01:31:08,031 --> 01:31:09,365
+<font face="sans-serif" size="52">"Solo una amiga".</font>
+
+965
+01:31:10,950 --> 01:31:12,577
+<font face="sans-serif" size="52">Recuerde mis palabras, señor Walker.</font>
+
+966
+01:31:12,702 --> 01:31:15,413
+<font face="sans-serif" size="52">No hay nada que distraiga más a un joven</font>
+
+967
+01:31:15,538 --> 01:31:17,790
+<font face="sans-serif" size="52">que "solo una amiga".</font>
+
+968
+01:31:17,916 --> 01:31:20,710
+<font face="sans-serif" size="52">Pero no se preocupe, no lo culpo.</font>
+
+969
+01:31:21,085 --> 01:31:26,007
+<font face="sans-serif" size="52">Usted es solo
+un instrumento de su rebeldía.</font>
+
+970
+01:31:26,341 --> 01:31:32,639
+<font face="sans-serif" size="52">Pero ella, ¿atreverse a realizar
+tal acto de rebeldía en mi escuela?</font>
+
+971
+01:31:33,556 --> 01:31:34,557
+<font face="sans-serif" size="52">Ella es...</font>
+
+972
+01:31:36,267 --> 01:31:37,769
+<font face="sans-serif" size="52">Sí, señor Walker.</font>
+
+973
+01:31:40,980 --> 01:31:42,774
+<font face="sans-serif" size="52"><i>LA FLAUTA MÁGICA</i></font>
+
+974
+01:31:42,899 --> 01:31:44,692
+<font face="sans-serif" size="52">Príncipe Tamino.</font>
+
+975
+01:32:13,596 --> 01:32:17,267
+<font face="sans-serif" size="52">ESCUELA INTERNACIONAL MOZART
+ACADEMIA DE MÚSICA</font>
+
+976
+01:32:26,401 --> 01:32:29,404
+<font face="sans-serif" size="52">-Iré a verte. Lo prometo.
+-Gracias, Liv.</font>
+
+977
+01:32:29,529 --> 01:32:31,906
+<font face="sans-serif" size="52">Saldremos a divertirnos, a bailar y...</font>
+
+978
+01:32:36,661 --> 01:32:40,373
+<font face="sans-serif" size="52">Vaya, acabo de recordar
+que debo hacer algo en un lugar,</font>
+
+979
+01:32:40,498 --> 01:32:43,501
+<font face="sans-serif" size="52">así que me dirigiré ya mismo hacia allí.</font>
+
+980
+01:32:47,255 --> 01:32:49,257
+<font face="sans-serif" size="52">-¿Por qué no me dijiste?
+-¿Quién es mi padre?</font>
+
+981
+01:32:49,382 --> 01:32:52,302
+<font face="sans-serif" size="52">-Sí, quién es tu padre.
+-Nunca se dio la ocasión.</font>
+
+982
+01:32:52,427 --> 01:32:54,095
+<font face="sans-serif" size="52">Pero te dije que yo no le agradaba.</font>
+
+983
+01:32:54,220 --> 01:32:57,223
+<font face="sans-serif" size="52">Ahora no me deja hacer la audición
+porque nos vio juntos.</font>
+
+984
+01:32:57,348 --> 01:32:59,225
+<font face="sans-serif" size="52">-Era mi oportunidad.
+-Conozco a mi padre.</font>
+
+985
+01:32:59,350 --> 01:33:02,145
+<font face="sans-serif" size="52">Que nos viera no afecta en nada
+el que te den o no ese tonto rol.</font>
+
+986
+01:33:02,270 --> 01:33:04,314
+<font face="sans-serif" size="52">Si creíste que desde allí
+lanzarías tu carrera,</font>
+
+987
+01:33:04,439 --> 01:33:05,440
+<font face="sans-serif" size="52">me das pena.</font>
+
+988
+01:33:05,565 --> 01:33:07,567
+<font face="sans-serif" size="52">-Eso nunca iba a pasar.
+-¿Por qué actúas tan...?</font>
+
+989
+01:33:07,692 --> 01:33:09,861
+<font face="sans-serif" size="52">-¿Indiferente?
+-Sí.</font>
+
+990
+01:33:10,820 --> 01:33:12,947
+<font face="sans-serif" size="52">Difícil que me importe,
+pues ya no estaré aquí</font>
+
+991
+01:33:13,072 --> 01:33:14,699
+<font face="sans-serif" size="52">para que me abandones
+a mitad de la noche.</font>
+
+992
+01:33:18,286 --> 01:33:19,621
+<font face="sans-serif" size="52">Me marcho.</font>
+
+993
+01:33:21,497 --> 01:33:23,249
+<font face="sans-serif" size="52">¿Te envía lejos por mi culpa?</font>
+
+994
+01:33:25,960 --> 01:33:27,795
+<font face="sans-serif" size="52">Me voy a Londres, a casa de mi madre.</font>
+
+995
+01:33:27,921 --> 01:33:30,882
+<font face="sans-serif" size="52">Mi padre será ridículo,
+pero no me envía lejos</font>
+
+996
+01:33:31,007 --> 01:33:33,176
+<font face="sans-serif" size="52">porque veo a un chiquillo inmaduro</font>
+
+997
+01:33:33,301 --> 01:33:36,221
+<font face="sans-serif" size="52">que no tiene las agallas
+de decirme qué le pasa.</font>
+
+998
+01:33:36,346 --> 01:33:39,390
+<font face="sans-serif" size="52">-Yo no... No lo entiendo.
+-Me cansé.</font>
+
+999
+01:33:40,475 --> 01:33:42,185
+<font face="sans-serif" size="52">Este lugar es insano.</font>
+
+1000
+01:33:42,310 --> 01:33:44,479
+<font face="sans-serif" size="52">Convierte a las personas
+en aburridos ambiciosos.</font>
+
+1001
+01:33:50,026 --> 01:33:51,486
+<font face="sans-serif" size="52">Ahora debo empacar, así que...</font>
+
+1002
+01:34:13,341 --> 01:34:15,718
+<font face="sans-serif" size="52">-¿Estás bien?
+-Sí.</font>
+
+1003
+01:34:19,430 --> 01:34:22,100
+<font face="sans-serif" size="52">Tienes razón.
+No he sido un buen amigo.</font>
+
+1004
+01:34:25,520 --> 01:34:28,106
+<font face="sans-serif" size="52">Sé lo que es perder a alguien.</font>
+
+1005
+01:34:30,149 --> 01:34:34,320
+<font face="sans-serif" size="52">Y sé lo que es sentir deseos de huir.</font>
+
+1006
+01:34:41,703 --> 01:34:42,704
+<font face="sans-serif" size="52">Paolo...</font>
+
+1007
+01:34:44,873 --> 01:34:46,708
+<font face="sans-serif" size="52">Paolo, ¿puedo mostrarte algo?</font>
+
+1008
+01:34:47,208 --> 01:34:49,377
+<font face="sans-serif" size="52">¿Sabes qué clase de flauta es esta?</font>
+
+1009
+01:34:50,879 --> 01:34:53,464
+<font face="sans-serif" size="52">-Pues...
+-Es una flauta mágica.</font>
+
+1010
+01:34:54,048 --> 01:34:56,301
+<font face="sans-serif" size="52">¿Utilería para el recital?</font>
+
+1011
+01:34:56,426 --> 01:35:02,056
+<font face="sans-serif" size="52">No. Es una flauta... mágica.</font>
+
+1012
+01:35:09,647 --> 01:35:12,775
+<font face="sans-serif" size="52">Te parecerá una locura,
+pero escúchame, ¿de acuerdo?</font>
+
+1013
+01:35:13,651 --> 01:35:16,196
+<font face="sans-serif" size="52">-Está bien.
+-Verás,</font>
+
+1014
+01:35:16,321 --> 01:35:22,035
+<font face="sans-serif" size="52">en las últimas noches,
+he estado visitando...</font>
+
+1015
+01:35:22,160 --> 01:35:24,746
+<font face="sans-serif" size="52">la tierra de <i>La flauta mágica.</i></font>
+
+1016
+01:35:27,123 --> 01:35:28,625
+<font face="sans-serif" size="52">Continúa.</font>
+
+1017
+01:35:49,729 --> 01:35:52,607
+<font face="sans-serif" size="52">-¿Tim? ¿Estás bien?
+-Sí.</font>
+
+1018
+01:35:53,441 --> 01:35:55,026
+<font face="sans-serif" size="52">Sí, estoy bien.</font>
+
+1019
+01:35:58,947 --> 01:36:00,448
+<font face="sans-serif" size="52">Sé que parece una locura,</font>
+
+1020
+01:36:02,450 --> 01:36:04,702
+<font face="sans-serif" size="52">pero si no supero estas pruebas...</font>
+
+1021
+01:36:04,827 --> 01:36:07,288
+<font face="sans-serif" size="52">-Las pruebas del fuego y del agua.
+-Sí.</font>
+
+1022
+01:36:07,413 --> 01:36:11,334
+<font face="sans-serif" size="52">En la ópera,
+Tamino los supera con amor verdadero.</font>
+
+1023
+01:36:12,627 --> 01:36:15,588
+<font face="sans-serif" size="52">-¿A qué te refieres?
+-Su amor por Pamina le permitió...</font>
+
+1024
+01:36:15,713 --> 01:36:17,382
+<font face="sans-serif" size="52">Entonces ¿me crees?</font>
+
+1025
+01:36:17,507 --> 01:36:20,593
+<font face="sans-serif" size="52">¿Si creo que un reloj
+de la biblioteca de la escuela</font>
+
+1026
+01:36:20,718 --> 01:36:23,429
+<font face="sans-serif" size="52">es un portal hacia
+la amada obra maestra de Mozart?</font>
+
+1027
+01:36:23,680 --> 01:36:24,806
+<font face="sans-serif" size="52">-Sí.
+-No.</font>
+
+1028
+01:36:25,431 --> 01:36:29,060
+<font face="sans-serif" size="52">Pero parece que te sucede algo serio,</font>
+
+1029
+01:36:29,852 --> 01:36:33,231
+<font face="sans-serif" size="52">y quizá eso alcanza para otorgarte
+el beneficio de la duda.</font>
+
+1030
+01:36:35,650 --> 01:36:40,738
+<font face="sans-serif" size="52">Solo necesito regresar allí
+y detener a la Reina de la Noche.</font>
+
+1031
+01:36:41,948 --> 01:36:44,534
+<font face="sans-serif" size="52">Dices que la cosa solo funciona
+a las tres, ¿verdad?</font>
+
+1032
+01:36:44,659 --> 01:36:45,660
+<font face="sans-serif" size="52">Exacto.</font>
+
+1033
+01:36:45,785 --> 01:36:49,706
+<font face="sans-serif" size="52">¿Acaso no hay tres de la tarde también?</font>
+
+1034
+01:36:51,416 --> 01:36:52,917
+<font face="sans-serif" size="52">Maldición.</font>
+
+1035
+01:36:57,672 --> 01:36:58,673
+<font face="sans-serif" size="52">Ven conmigo.</font>
+
+1036
+01:36:59,507 --> 01:37:00,758
+<font face="sans-serif" size="52">¿Señor Walker?</font>
+
+1037
+01:37:02,760 --> 01:37:04,345
+<font face="sans-serif" size="52">-Bien.
+-¡Señor Walker!</font>
+
+1038
+01:37:04,470 --> 01:37:05,638
+<font face="sans-serif" size="52">-Yo me encargo.
+-Gracias.</font>
+
+1039
+01:37:05,763 --> 01:37:08,099
+<font face="sans-serif" size="52">¡Señor Walker! ¿Está aquí?</font>
+
+1040
+01:37:08,474 --> 01:37:14,856
+<font face="sans-serif" size="52">-No sabría decirle.
+-Sí, lo imaginé.</font>
+
+1041
+01:37:14,981 --> 01:37:20,737
+<font face="sans-serif" size="52">No importa qué haga por él,
+sigue desafiando mis órdenes.</font>
+
+1042
+01:37:21,029 --> 01:37:22,530
+<font face="sans-serif" size="52">¡Señor Walker!</font>
+
+1043
+01:37:37,420 --> 01:37:39,756
+<font face="sans-serif" size="52">-¿Es demasiado tarde?
+-Quizá.</font>
+
+1044
+01:37:39,881 --> 01:37:42,884
+<font face="sans-serif" size="52">Pero donde hay coraje y valor,
+hay esperanza.</font>
+
+1045
+01:37:44,052 --> 01:37:48,181
+<font face="sans-serif" size="52">Esto le dará una perspectiva diferente.</font>
+
+1046
+01:37:55,438 --> 01:37:56,606
+<font face="sans-serif" size="52">¡Esperen!</font>
+
+1047
+01:38:11,246 --> 01:38:14,165
+<font face="sans-serif" size="52">-Estamos contigo.
+-No deseo asistencia.</font>
+
+1048
+01:38:18,211 --> 01:38:22,173
+<font face="sans-serif" size="52">Todos los que me importan
+me han decepcionado.</font>
+
+1049
+01:38:25,510 --> 01:38:27,178
+<font face="sans-serif" size="52">Incluso el príncipe Tamino.</font>
+
+1050
+01:38:28,096 --> 01:38:30,348
+<font face="sans-serif" size="52">Yo no abandonaría las esperanzas
+tan fácilmente.</font>
+
+1051
+01:38:32,225 --> 01:38:33,351
+<font face="sans-serif" size="52">Ven.</font>
+
+1052
+01:38:58,334 --> 01:38:59,335
+<font face="sans-serif" size="52">Tamino.</font>
+
+1053
+01:39:07,760 --> 01:39:09,137
+<font face="sans-serif" size="52">¿Tu madre te dio eso?</font>
+
+1054
+01:39:11,723 --> 01:39:16,060
+<font face="sans-serif" size="52">Sí. Pero... ahora es mío.</font>
+
+1055
+01:39:16,895 --> 01:39:18,605
+<font face="sans-serif" size="52">Y supongo que es parte de quién soy.</font>
+
+1056
+01:39:21,065 --> 01:39:24,068
+<font face="sans-serif" size="52">Entonces... ¿ahora qué?</font>
+
+1057
+01:39:29,490 --> 01:39:32,076
+<font face="sans-serif" size="52">No lo sé exactamente.</font>
+
+1058
+01:39:58,269 --> 01:40:00,813
+<font face="sans-serif" size="52">El ojo que todo lo ve.
+Acaba de comenzar la prueba del fuego.</font>
+
+1059
+01:40:01,397 --> 01:40:03,691
+<font face="sans-serif" size="52">Vaya. Está bien.</font>
+
+1060
+01:40:03,816 --> 01:40:07,111
+<font face="sans-serif" size="52">-Creo saber cómo combatirlo.
+-¿Y bien? ¿Cómo lo combatimos?</font>
+
+1061
+01:40:07,237 --> 01:40:09,656
+<font face="sans-serif" size="52">Haciendo retroceder la oscuridad.</font>
+
+1062
+01:40:09,781 --> 01:40:13,368
+<font face="sans-serif" size="52">Eso se hace con amor verdadero.
+Y con música.</font>
+
+1063
+01:40:52,824 --> 01:40:54,158
+<font face="sans-serif" size="52">¿Y ahora qué?</font>
+
+1064
+01:40:55,785 --> 01:40:58,580
+<font face="sans-serif" size="52">No lo sé. Aún.</font>
+
+1065
+01:40:59,831 --> 01:41:01,082
+<font face="sans-serif" size="52">Pero debes hacer algo...</font>
+
+1066
+01:41:32,071 --> 01:41:33,364
+<font face="sans-serif" size="52"><i>Tim.</i></font>
+
+1067
+01:41:34,199 --> 01:41:37,535
+<font face="sans-serif" size="52"><i>Es demasiado tarde. Estoy muriendo.</i></font>
+
+1068
+01:41:38,453 --> 01:41:39,621
+<font face="sans-serif" size="52"><i>Mi mundo está muriendo.</i></font>
+
+1069
+01:41:40,205 --> 01:41:44,083
+<font face="sans-serif" size="52"><i>Pero tiene que funcionar.
+¿Qué falta?</i></font>
+
+1070
+01:41:44,876 --> 01:41:45,960
+<font face="sans-serif" size="52"><i>El amor verdadero.</i></font>
+
+1071
+01:41:47,128 --> 01:41:50,840
+<font face="sans-serif" size="52"><i>¿Acaso el amor no es
+lo más simple y puro?</i></font>
+
+1072
+01:41:51,591 --> 01:41:53,551
+<font face="sans-serif" size="52"><i>En este mundo, quizá.</i></font>
+
+1073
+01:41:54,302 --> 01:41:56,971
+<font face="sans-serif" size="52"><i>Pero en mi mundo no lo es.</i></font>
+
+1074
+01:41:58,723 --> 01:42:04,979
+<font face="sans-serif" size="52"><i>El amor es confuso, complejo, abrumador.</i></font>
+
+1075
+01:42:06,022 --> 01:42:07,148
+<font face="sans-serif" size="52"><i>Por favor, ayúdame.</i></font>
+
+1076
+01:42:08,399 --> 01:42:10,360
+<font face="sans-serif" size="52"><i>Dime qué hay en tu corazón.</i></font>
+
+1077
+01:42:11,236 --> 01:42:13,696
+<font face="sans-serif" size="52"><i>-En este mundo...
+-Por favor.</i></font>
+
+1078
+01:42:14,531 --> 01:42:16,407
+<font face="sans-serif" size="52"><i>Dime quién ocupa tu corazón.</i></font>
+
+1079
+01:42:18,743 --> 01:42:20,119
+<font face="sans-serif" size="52">Sophie.</font>
+
+1080
+01:42:47,188 --> 01:42:48,398
+<font face="sans-serif" size="52">Lo logramos.</font>
+
+1081
+01:42:56,447 --> 01:42:57,448
+<font face="sans-serif" size="52">Lo lograron.</font>
+
+1082
+01:42:59,701 --> 01:43:02,537
+<font face="sans-serif" size="52">-No comprendo.
+-El amor es la única solución.</font>
+
+1083
+01:43:02,662 --> 01:43:04,747
+<font face="sans-serif" size="52">Solo cuando es verdadero.</font>
+
+1084
+01:43:08,543 --> 01:43:14,757
+<font face="sans-serif" size="52">Y ahora, creo que...
+necesitamos una coronación.</font>
+
+1085
+01:43:31,900 --> 01:43:33,860
+<font face="sans-serif" size="52">Te pesqué mirando, ¿no?</font>
+
+1086
+01:43:34,235 --> 01:43:35,612
+<font face="sans-serif" size="52">¿A ti? No.</font>
+
+1087
+01:43:35,737 --> 01:43:39,991
+<font face="sans-serif" size="52">¿Y bien? ¿Pedirás mi mano en matrimonio?</font>
+
+1088
+01:43:40,450 --> 01:43:42,368
+<font face="sans-serif" size="52">Debes estar bromeando.</font>
+
+1089
+01:43:42,493 --> 01:43:48,208
+<font face="sans-serif" size="52">¿Tantas doncellas tienes
+suplicando tu mano?</font>
+
+1090
+01:43:48,333 --> 01:43:49,334
+<font face="sans-serif" size="52">No tantas.</font>
+
+1091
+01:43:49,459 --> 01:43:53,171
+<font face="sans-serif" size="52">¿Clamando compartir la vida contigo?</font>
+
+1092
+01:43:53,296 --> 01:43:54,881
+<font face="sans-serif" size="52">¿Por qué te mofas?</font>
+
+1093
+01:44:07,101 --> 01:44:08,102
+<font face="sans-serif" size="52">Papagena.</font>
+
+1094
+01:44:09,437 --> 01:44:10,688
+<font face="sans-serif" size="52">Papageno.</font>
+
+1095
+01:44:42,971 --> 01:44:43,972
+<font face="sans-serif" size="52">Lo detuvo.</font>
+
+1096
+01:44:44,389 --> 01:44:46,975
+<font face="sans-serif" size="52">Conozco todo sobre tu mundo.</font>
+
+1097
+01:44:47,475 --> 01:44:50,770
+<font face="sans-serif" size="52">Sé también que le hablaste a tu amigo
+sobre nuestro mundo.</font>
+
+1098
+01:44:53,565 --> 01:44:54,941
+<font face="sans-serif" size="52">-Pero...
+-Estoy seguro</font>
+
+1099
+01:44:55,066 --> 01:44:58,361
+<font face="sans-serif" size="52">que este secreto
+está más que a salvo contigo.</font>
+
+1100
+01:44:58,486 --> 01:44:59,863
+<font face="sans-serif" size="52">La razón por la que lo detuve</font>
+
+1101
+01:44:59,988 --> 01:45:04,117
+<font face="sans-serif" size="52">fue porque sabía
+que no querrías perderte esto.</font>
+
+1102
+01:45:09,372 --> 01:45:12,667
+<font face="sans-serif" size="52">Te proclamo Reina del Sol.</font>
+
+1103
+01:45:52,165 --> 01:45:54,542
+<font face="sans-serif" size="52"><i>- Papa-Papagena
+- Papa-Papageno</i></font>
+
+1104
+01:45:54,667 --> 01:45:59,172
+<font face="sans-serif" size="52"><i>- ¿Conmigo estarás por siempre?
+- Sí, contigo estaré por siempre</i></font>
+
+1105
+01:45:59,297 --> 01:46:03,468
+<font face="sans-serif" size="52"><i>- ¡Ahora juntos finalmente!
+- ¡Dos tórtolos y un plumaje solamente!</i></font>
+
+1106
+01:46:03,593 --> 01:46:05,929
+<font face="sans-serif" size="52"><i>Ahora juntos finalmente</i></font>
+
+1107
+01:46:07,513 --> 01:46:09,474
+<font face="sans-serif" size="52"><i>Solo una cosa hace falta</i></font>
+
+1108
+01:46:09,807 --> 01:46:11,643
+<font face="sans-serif" size="52"><i>Sí, solo una cosa hace falta</i></font>
+
+1109
+01:46:11,768 --> 01:46:14,103
+<font face="sans-serif" size="52"><i>Si los dioses no nos fallan</i></font>
+
+1110
+01:46:14,229 --> 01:46:16,314
+<font face="sans-serif" size="52"><i>Si los dioses no nos fallan</i></font>
+
+1111
+01:46:16,439 --> 01:46:18,650
+<font face="sans-serif" size="52"><i>Es un pequeño coro</i></font>
+
+1112
+01:46:18,775 --> 01:46:23,404
+<font face="sans-serif" size="52"><i>Sí, un pequeño coro
+de bocas hambrientas que alimentar</i></font>
+
+1113
+01:46:23,530 --> 01:46:25,073
+<font face="sans-serif" size="52"><i>Bocas que alimentar</i></font>
+
+1114
+01:46:25,990 --> 01:46:27,909
+<font face="sans-serif" size="52"><i>Bocas que alimentar</i></font>
+
+1115
+01:46:28,910 --> 01:46:30,161
+<font face="sans-serif" size="52"><i>Bocas que alimentar</i></font>
+
+1116
+01:46:30,286 --> 01:46:33,331
+<font face="sans-serif" size="52"><i>Sí, muchas bocas hambrientas
+que alimentar</i></font>
+
+1117
+01:46:33,456 --> 01:46:38,378
+<font face="sans-serif" size="52"><i>Sí, muchas bocas hambrientas
+que alimentar</i></font>
+
+1118
+01:46:38,503 --> 01:46:40,338
+<font face="sans-serif" size="52"><i>Primero será un pequeño Papageno</i></font>
+
+1119
+01:46:40,463 --> 01:46:42,549
+<font face="sans-serif" size="52"><i>Luego será una pequeña Papagena</i></font>
+
+1120
+01:46:42,674 --> 01:46:46,094
+<font face="sans-serif" size="52"><i>- Luego un pequeño Papageno
+- Luego una pequeña Papagena</i></font>
+
+1121
+01:46:46,177 --> 01:46:47,178
+<font face="sans-serif" size="52"><i>- Papageno
+- Papagena</i></font>
+
+1122
+01:46:47,262 --> 01:46:48,304
+<font face="sans-serif" size="52"><i>- Papageno
+- Papagena</i></font>
+
+1123
+01:46:48,429 --> 01:46:51,266
+<font face="sans-serif" size="52"><i>- Papageno
+- Papagena</i></font>
+
+1124
+01:46:53,184 --> 01:46:55,478
+<font face="sans-serif" size="52"><i>Nada hay que podamos desear más</i></font>
+
+1125
+01:46:55,603 --> 01:46:57,522
+<font face="sans-serif" size="52"><i>Nada hay que podamos desear más</i></font>
+
+1126
+01:46:57,647 --> 01:46:58,648
+<font face="sans-serif" size="52"><i>Que muchos...</i></font>
+
+1127
+01:46:58,773 --> 01:47:01,150
+<font face="sans-serif" size="52"><i>Que muchos Papa-Papagenos,
+Papa-Papagenos</i></font>
+
+1128
+01:47:01,359 --> 01:47:03,778
+<font face="sans-serif" size="52"><i>- ¡Papa-Papagenos!
+- ¡Papa-Papagenas!</i></font>
+
+1129
+01:47:03,903 --> 01:47:07,699
+<font face="sans-serif" size="52"><i>¿Qué mayor don puede un dios brindar?</i></font>
+
+1130
+01:47:07,824 --> 01:47:09,868
+<font face="sans-serif" size="52"><i>Nada hay que podamos desear más</i></font>
+
+1131
+01:47:09,993 --> 01:47:12,954
+<font face="sans-serif" size="52"><i>- Nada hay que podamos desear más
+- Que muchos pequeños...</i></font>
+
+1132
+01:47:13,079 --> 01:47:16,332
+<font face="sans-serif" size="52"><i>Que muchos pequeños Papa-Papagenas,
+Papa-Papagenas, Papa-Papagenas</i></font>
+
+1133
+01:47:16,457 --> 01:47:18,084
+<font face="sans-serif" size="52"><i>- ¡Papa-Papagenas!
+- ¡Papa-Papagenos!</i></font>
+
+1134
+01:47:18,209 --> 01:47:22,297
+<font face="sans-serif" size="52"><i>Colmados de orgullo
+a sus padres verán</i></font>
+
+1135
+01:47:22,380 --> 01:47:23,381
+<font face="sans-serif" size="52"><i>- Papageno
+- Papagena</i></font>
+
+1136
+01:47:23,464 --> 01:47:24,465
+<font face="sans-serif" size="52"><i>- Papageno
+- Papagena</i></font>
+
+1137
+01:47:24,549 --> 01:47:26,342
+<font face="sans-serif" size="52"><i>- Papa-Papa-Papageno
+- Papa-Papa-Papagena</i></font>
+
+1138
+01:47:26,467 --> 01:47:28,595
+<font face="sans-serif" size="52"><i>¿Qué mayor don puede un dios brindar?</i></font>
+
+1139
+01:47:28,803 --> 01:47:29,804
+<font face="sans-serif" size="52"><i>- Papagena
+- Papageno</i></font>
+
+1140
+01:47:29,929 --> 01:47:31,014
+<font face="sans-serif" size="52"><i>- Papagena
+- Papageno</i></font>
+
+1141
+01:47:31,139 --> 01:47:32,682
+<font face="sans-serif" size="52"><i>- Papa-Papa-Papageno
+- Papa-Papa-Papagena</i></font>
+
+1142
+01:47:32,807 --> 01:47:34,893
+<font face="sans-serif" size="52"><i>Colmados de orgullo
+a sus padres verán</i></font>
+
+1143
+01:47:35,018 --> 01:47:37,103
+<font face="sans-serif" size="52"><i>Colmados de orgullo
+a sus padres verán</i></font>
+
+1144
+01:47:37,228 --> 01:47:39,939
+<font face="sans-serif" size="52"><i>Colmados de orgullo
+a sus padres verán</i></font>
+
+1145
+01:47:40,064 --> 01:47:42,275
+<font face="sans-serif" size="52"><i>Papa-Papa-Papagena</i></font>
+
+1146
+01:47:42,400 --> 01:47:44,319
+<font face="sans-serif" size="52"><i>- Papa-Papa-Papageno
+- Papa-Papa-Papagena</i></font>
+
+1147
+01:47:44,444 --> 01:47:48,114
+<font face="sans-serif" size="52"><i>- Papa-Papa-Papageno
+- Papa-Papa-Papagena</i></font>
+
+1148
+01:47:56,080 --> 01:47:57,749
+<font face="sans-serif" size="52">¡Adiós, amigo mío!</font>
+
+1149
+01:48:05,632 --> 01:48:06,758
+<font face="sans-serif" size="52">Entonces...</font>
+
+1150
+01:48:07,926 --> 01:48:10,678
+<font face="sans-serif" size="52">¿No te entristece que no me quede?</font>
+
+1151
+01:48:13,306 --> 01:48:15,683
+<font face="sans-serif" size="52">Las cosas se pondrán frenéticas aquí.</font>
+
+1152
+01:48:16,643 --> 01:48:20,104
+<font face="sans-serif" size="52">No tendré tiempo para enseñarte
+cómo pertenecer a la realeza.</font>
+
+1153
+01:48:23,775 --> 01:48:26,528
+<font face="sans-serif" size="52">De algún modo, sospechaba
+que tú no pertenecías aquí.</font>
+
+1154
+01:48:28,780 --> 01:48:30,365
+<font face="sans-serif" size="52">Es extraño.</font>
+
+1155
+01:48:31,866 --> 01:48:36,204
+<font face="sans-serif" size="52">Con todos los peligros
+que nos amenazaron,</font>
+
+1156
+01:48:37,455 --> 01:48:39,916
+<font face="sans-serif" size="52">no me di cuenta
+de lo fáciles que son las cosas aquí.</font>
+
+1157
+01:48:40,333 --> 01:48:41,376
+<font face="sans-serif" size="52">¿Fáciles?</font>
+
+1158
+01:48:43,044 --> 01:48:44,295
+<font face="sans-serif" size="52">Sí, pues...</font>
+
+1159
+01:48:45,338 --> 01:48:49,926
+<font face="sans-serif" size="52">Todo parece darse... tan fácilmente.</font>
+
+1160
+01:48:51,261 --> 01:48:55,014
+<font face="sans-serif" size="52">Papageno canta una canción,
+y llega la mujer de sus sueños.</font>
+
+1161
+01:48:55,265 --> 01:48:57,225
+<font face="sans-serif" size="52">Como un cuento de hadas, ¿verdad?</font>
+
+1162
+01:48:58,059 --> 01:49:00,061
+<font face="sans-serif" size="52">Es solo una actuación.</font>
+
+1163
+01:49:09,821 --> 01:49:11,197
+<font face="sans-serif" size="52">-Me refiero...
+-Es una actuación.</font>
+
+1164
+01:49:14,242 --> 01:49:19,497
+<font face="sans-serif" size="52">De todas las pruebas que has pasado,
+silencio, fuego y agua,</font>
+
+1165
+01:49:19,873 --> 01:49:25,837
+<font face="sans-serif" size="52">fue la tercera, la elección,
+la más importante de todas.</font>
+
+1166
+01:49:43,605 --> 01:49:47,317
+<font face="sans-serif" size="52">Es cierto. Realmente cierto.</font>
+
+1167
+01:49:57,035 --> 01:49:58,870
+<font face="sans-serif" size="52">Nos vemos, amigo. Gracias.</font>
+
+1168
+01:50:27,649 --> 01:50:29,025
+<font face="sans-serif" size="52">Sophie.</font>
+
+1169
+01:50:30,318 --> 01:50:31,861
+<font face="sans-serif" size="52">No preguntes adónde fue.</font>
+
+1170
+01:50:32,570 --> 01:50:35,490
+<font face="sans-serif" size="52">-La estación de trenes.
+-¿Qué?</font>
+
+1171
+01:50:35,615 --> 01:50:37,492
+<font face="sans-serif" size="52">No estoy autorizada a decirte nada.</font>
+
+1172
+01:50:38,284 --> 01:50:39,327
+<font face="sans-serif" size="52">Estación de trenes.</font>
+
+1173
+01:50:40,828 --> 01:50:41,829
+<font face="sans-serif" size="52">Claro.</font>
+
+1174
+01:50:45,625 --> 01:50:46,751
+<font face="sans-serif" size="52">Buena suerte.</font>
+
+1175
+01:50:47,585 --> 01:50:50,588
+<font face="sans-serif" size="52">Esperen. ¡Esperen!</font>
+
+1176
+01:51:14,612 --> 01:51:17,365
+<font face="sans-serif" size="52">Te vi llegar a la estación
+corriendo con los brazos así,</font>
+
+1177
+01:51:17,490 --> 01:51:19,200
+<font face="sans-serif" size="52">así que me bajé a último momento.</font>
+
+1178
+01:51:19,951 --> 01:51:21,452
+<font face="sans-serif" size="52">Pues, supongo que era por mí.</font>
+
+1179
+01:51:22,537 --> 01:51:23,705
+<font face="sans-serif" size="52">Sí, era por ti.</font>
+
+1180
+01:51:26,457 --> 01:51:28,626
+<font face="sans-serif" size="52">Vine a disculparme.</font>
+
+1181
+01:51:30,628 --> 01:51:33,214
+<font face="sans-serif" size="52">Tenías razón. En verdad me faltaba algo.</font>
+
+1182
+01:51:34,132 --> 01:51:36,092
+<font face="sans-serif" size="52">Con todo el ruido, olvidé</font>
+
+1183
+01:51:36,217 --> 01:51:38,303
+<font face="sans-serif" size="52">que la razón de todo esto</font>
+
+1184
+01:51:38,428 --> 01:51:43,975
+<font face="sans-serif" size="52">es simplemente sentir algo sincero
+y compartirlo.</font>
+
+1185
+01:51:45,143 --> 01:51:47,145
+<font face="sans-serif" size="52">Sí, escapar.</font>
+
+1186
+01:51:48,771 --> 01:51:50,857
+<font face="sans-serif" size="52">Pero permitirte escapar conmigo.</font>
+
+1187
+01:51:53,776 --> 01:51:57,739
+<font face="sans-serif" size="52">Sophie, conocerte me dio tanto miedo.</font>
+
+1188
+01:51:58,698 --> 01:52:01,492
+<font face="sans-serif" size="52">-¿Yo doy miedo?
+-Sí.</font>
+
+1189
+01:52:01,618 --> 01:52:03,161
+<font face="sans-serif" size="52">Porque me desafías.</font>
+
+1190
+01:52:03,995 --> 01:52:06,414
+<font face="sans-serif" size="52">Y me entusiasmas.</font>
+
+1191
+01:52:07,415 --> 01:52:11,628
+<font face="sans-serif" size="52">Tú me haces...
+Tú me haces sentir todo.</font>
+
+1192
+01:52:15,965 --> 01:52:16,966
+<font face="sans-serif" size="52">Tú eres música.</font>
+
+1193
+01:52:18,593 --> 01:52:19,594
+<font face="sans-serif" size="52">Y eso...</font>
+
+1194
+01:52:21,304 --> 01:52:22,597
+<font face="sans-serif" size="52">Eso es todo lo que necesito.</font>
+
+1195
+01:52:46,120 --> 01:52:48,248
+<font face="sans-serif" size="52">Creo que podré pasar por alto
+la otra cosa.</font>
+
+1196
+01:52:48,373 --> 01:52:49,457
+<font face="sans-serif" size="52">¿Qué otra cosa?</font>
+
+1197
+01:53:06,015 --> 01:53:08,977
+<font face="sans-serif" size="52"><i>LA FLAUTA MÁGICA</i></font>
+
+1198
+01:53:20,738 --> 01:53:21,739
+<font face="sans-serif" size="52">Hola.</font>
+
+1199
+01:53:31,416 --> 01:53:34,127
+<font face="sans-serif" size="52">Tim. Ven aquí.</font>
+
+1200
+01:53:35,169 --> 01:53:36,421
+<font face="sans-serif" size="52">Iré a ver qué quiere.</font>
+
+1201
+01:53:37,338 --> 01:53:39,382
+<font face="sans-serif" size="52">-Ven.
+-Lo siento.</font>
+
+1202
+01:53:55,940 --> 01:53:59,068
+<font face="sans-serif" size="52">-Maestro, cante para nosotros.
+-¿Saben qué?</font>
+
+1203
+01:54:08,494 --> 01:54:10,872
+<font face="sans-serif" size="52">Muchas gracias. Gracias.</font>
+
+1204
+01:54:14,083 --> 01:54:15,710
+<font face="sans-serif" size="52">Alguien quiere hablar contigo.</font>
+
+1205
+01:54:28,973 --> 01:54:30,725
+<font face="sans-serif" size="52">Necesito un favor.</font>
+
+1206
+01:54:33,728 --> 01:54:35,355
+<font face="sans-serif" size="52">Necesito que tú uses este traje hoy.</font>
+
+1207
+01:54:35,897 --> 01:54:38,608
+<font face="sans-serif" size="52">-Anton, no, es tu papel.
+-Ambos sabemos que tú lo quieres más.</font>
+
+1208
+01:54:39,067 --> 01:54:41,027
+<font face="sans-serif" size="52">-Te sabes el papel, ¿no?
+-Pues...</font>
+
+1209
+01:54:41,152 --> 01:54:43,738
+<font face="sans-serif" size="52">Todos esperan que sea cantante
+como mi padre.</font>
+
+1210
+01:54:44,489 --> 01:54:46,241
+<font face="sans-serif" size="52">Ni siquiera me gusta cantar.
+Soy baterista.</font>
+
+1211
+01:54:47,992 --> 01:54:49,077
+<font face="sans-serif" size="52">Es obvio.</font>
+
+1212
+01:54:50,578 --> 01:54:51,829
+<font face="sans-serif" size="52">Buena suerte.</font>
+
+1213
+01:54:54,958 --> 01:54:55,959
+<font face="sans-serif" size="52">¿Qué?</font>
+
+1214
+01:55:02,507 --> 01:55:05,134
+<font face="sans-serif" size="52">-¿Ese es...?
+-Sí, el padre de Anton.</font>
+
+1215
+01:55:09,597 --> 01:55:11,099
+<font face="sans-serif" size="52">¿No olvidas algo?</font>
+
+1216
+01:55:15,144 --> 01:55:17,939
+<font face="sans-serif" size="52">Tienes esto.
+Y amigos que creen en ti.</font>
+
+1217
+01:55:23,903 --> 01:55:28,241
+<font face="sans-serif" size="52">Querido público,
+es un placer recibirlos a todos</font>
+
+1218
+01:55:28,366 --> 01:55:31,744
+<font face="sans-serif" size="52">al recital de la Escuela Mozart
+Academia de Música.</font>
+
+1219
+01:55:32,203 --> 01:55:36,249
+<font face="sans-serif" size="52">Tengo tantos recuerdos memorables
+de este lugar.</font>
+
+1220
+01:55:36,374 --> 01:55:40,503
+<font face="sans-serif" size="52">Y esta noche, créanme,
+los sueños se harán realidad.</font>
+
+1221
+01:55:40,628 --> 01:55:45,884
+<font face="sans-serif" size="52">Sí, los estudiantes interpretarán
+una pieza especial y amada.</font>
+
+1222
+01:55:46,593 --> 01:55:50,096
+<font face="sans-serif" size="52">De Wolfgang Amadeus Mozart,
+<i>La Flauta Mágica.</i></font>
+
+1223
+01:55:52,849 --> 01:55:58,521
+<font face="sans-serif" size="52">Deseo agradecer al doctor Longbow
+por concebir este recital aniversario,</font>
+
+1224
+01:55:58,646 --> 01:56:03,151
+<font face="sans-serif" size="52">y ahora seré solo un padre orgulloso</font>
+
+1225
+01:56:03,943 --> 01:56:07,071
+<font face="sans-serif" size="52">como todos aquí esta noche.</font>
+
+1226
+01:56:08,907 --> 01:56:10,408
+<font face="sans-serif" size="52">Muchas gracias.</font>
+
+1227
+01:56:21,336 --> 01:56:22,545
+<font face="sans-serif" size="52">¡Señor Walker!</font>
+
+1228
+01:56:22,670 --> 01:56:25,340
+<font face="sans-serif" size="52">Solo los intérpretes pueden estar aquí.</font>
+
+1229
+01:56:25,465 --> 01:56:27,717
+<font face="sans-serif" size="52">¿Qué está haciendo con eso?</font>
+
+1230
+01:56:27,842 --> 01:56:29,886
+<font face="sans-serif" size="52">-¿Dónde está Anton?
+-Yo...</font>
+
+1231
+01:56:30,220 --> 01:56:33,389
+<font face="sans-serif" size="52">Si pudiera dejar todo de lado
+por un momento,</font>
+
+1232
+01:56:33,514 --> 01:56:35,892
+<font face="sans-serif" size="52">y olvidara lo mío con su hija.</font>
+
+1233
+01:56:36,226 --> 01:56:40,021
+<font face="sans-serif" size="52">-¿Qué?
+-Creo que esta noche podrá ver...</font>
+
+1234
+01:56:40,688 --> 01:56:42,106
+<font face="sans-serif" size="52">Me refiero...</font>
+
+1235
+01:56:42,232 --> 01:56:46,236
+<font face="sans-serif" size="52">Yo soy Príncipe Tamino. Creo.</font>
+
+1236
+01:56:51,783 --> 01:56:53,618
+<font face="sans-serif" size="52">Mire, no sé...</font>
+
+1237
+01:56:53,743 --> 01:56:56,913
+<font face="sans-serif" size="52">No sé qué va a pasar
+cuando suba al escenario.</font>
+
+1238
+01:56:57,038 --> 01:56:59,249
+<font face="sans-serif" size="52">Últimamente, las únicas veces
+que he podido cantar,</font>
+
+1239
+01:56:59,374 --> 01:57:02,919
+<font face="sans-serif" size="52">y me refiero a cantar desde el corazón,
+es cuando estoy con Sophie.</font>
+
+1240
+01:57:03,044 --> 01:57:06,256
+<font face="sans-serif" size="52">-O cuando me persigue una serpiente.
+-Papá.</font>
+
+1241
+01:57:07,966 --> 01:57:10,343
+<font face="sans-serif" size="52">Sophie, no te marchaste.</font>
+
+1242
+01:57:11,761 --> 01:57:12,929
+<font face="sans-serif" size="52">Me quedé por Tim.</font>
+
+1243
+01:57:13,972 --> 01:57:17,308
+<font face="sans-serif" size="52">Deja que esto suceda, ¿sí?
+Se lo merece.</font>
+
+1244
+01:57:22,105 --> 01:57:23,481
+<font face="sans-serif" size="52">Estoy listo.</font>
+
+1245
+01:57:57,557 --> 01:58:02,520
+<font face="sans-serif" size="52">BASADA EN LA ÓPERA DE WOLFGANG
+A. MOZART Y EMANUEL SCHIKANEDER</font>
+
+1246
+02:00:02,098 --> 02:00:07,395
+<font face="sans-serif" size="52">LA FLAUTA DE MOZART</font>
+
+1247
+02:00:09,105 --> 02:00:11,107
+<font face="sans-serif" size="52">Subtítulos: Iyuno
+Traducido de: Graciela Cuello</font>
