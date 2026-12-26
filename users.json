@@ -266,5 +266,23 @@
         "last_seen": 1797540080435
       }
     ]
+  },
+  {
+    "email": "joaquin660797@gmail.com",
+    "name": "Joaquin",
+    "password_salt": "1e804b1e0254008738ff0858700b694a",
+    "password_hash": "1a569dee74253461ab75c4da59a941c995ead88749b69f4d4ab8dfb3206d21c7",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798253261615,
+    "devices": [
+      {
+        "device_id": "a67e3ee586fa5466",
+        "device_name": "23127PN0CG",
+        "last_seen": 1798253261615
+      }
+    ]
   }
 ]
