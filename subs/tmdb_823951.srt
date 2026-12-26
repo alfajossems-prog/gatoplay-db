@@ -1,0 +1,5702 @@
+1
+00:00:01,372 --> 00:00:04,084
+ESTA PELÍCULA ES FICTICIA,
+PERO ESTÁ INSPIRADA EN HECHOS REALES.
+
+2
+00:00:04,125 --> 00:00:06,252
+CUALQUIER POSTURA SOBRE UN CASO LEGAL
+ES SIN INTENCIÓN.
+
+3
+00:01:07,313 --> 00:01:11,484
+ATENAS
+
+4
+00:01:20,410 --> 00:01:22,495
+- ¿Café?
+- Sí, por favor.
+
+5
+00:01:22,537 --> 00:01:23,747
+No mucho.
+
+6
+00:01:24,456 --> 00:01:25,832
+¿A qué hora te levantaste?
+
+7
+00:01:25,874 --> 00:01:27,000
+A las ocho.
+
+8
+00:01:27,792 --> 00:01:29,377
+- ¿Quieres un poco?
+- Sí, por favor.
+
+9
+00:01:31,629 --> 00:01:35,550
+¿Quién quiere ajo?
+
+10
+00:01:36,301 --> 00:01:37,635
+¿Quién quiere ajo?
+
+11
+00:01:51,274 --> 00:01:53,401
+Oiga, señor, compre ajo.
+
+12
+00:01:53,443 --> 00:01:55,153
+- Mire este ajo.
+- No, gracias.
+
+13
+00:01:58,907 --> 00:02:00,325
+Toma.
+
+14
+00:03:04,180 --> 00:03:06,850
+Trabajaste muchas horas,
+debes estar cansado.
+
+15
+00:03:29,164 --> 00:03:30,165
+Enseguida vuelvo.
+
+16
+00:03:36,629 --> 00:03:38,465
+Es el piso equivocado.
+
+17
+00:04:03,907 --> 00:04:06,701
+¡Vamos!
+
+18
+00:04:16,336 --> 00:04:18,254
+- No, no.
+- Tranquilo.
+
+19
+00:04:24,928 --> 00:04:27,472
+Situación controlada.
+Envíen al francés.
+
+20
+00:04:35,730 --> 00:04:37,732
+No está aquí.
+
+21
+00:04:37,774 --> 00:04:39,192
+En el sofá.
+
+22
+00:04:42,862 --> 00:04:44,197
+¿Dónde está?
+
+23
+00:04:44,239 --> 00:04:45,740
+No entiendo.
+
+24
+00:04:45,782 --> 00:04:46,991
+Abdelhamid Abaaoud.
+
+25
+00:04:47,408 --> 00:04:49,577
+- No entiendo.
+- No entiendes.
+
+26
+00:04:50,286 --> 00:04:52,080
+Mira bien.
+
+27
+00:04:52,122 --> 00:04:53,498
+¿Ahmed?
+
+28
+00:04:53,540 --> 00:04:54,833
+¿Dónde está?
+
+29
+00:04:54,874 --> 00:04:55,959
+¿Lo conoces?
+
+30
+00:04:56,334 --> 00:04:58,336
+No sé nada de él.
+
+31
+00:04:58,378 --> 00:04:59,337
+¿Dónde está?
+
+32
+00:05:01,089 --> 00:05:03,216
+En el techo, tal vez.
+
+33
+00:05:04,217 --> 00:05:07,429
+- ¡A las escaleras!
+- ¡Vamos!
+
+34
+00:05:07,470 --> 00:05:11,015
+- ¡Suban!
+- ¡Dense prisa!
+
+35
+00:05:36,458 --> 00:05:37,834
+¿Hay algo ahí abajo?
+
+36
+00:05:38,501 --> 00:05:39,711
+<i>Nada que informar.</i>
+
+37
+00:05:41,171 --> 00:05:42,213
+Lo perdimos.
+
+38
+00:05:42,255 --> 00:05:43,381
+¿No?
+
+39
+00:05:43,423 --> 00:05:44,424
+Nada.
+
+40
+00:05:54,684 --> 00:05:56,227
+SDAT3, Atenas.
+
+41
+00:05:56,561 --> 00:05:57,771
+Hora 0948.
+
+42
+00:05:58,188 --> 00:06:00,440
+Operación de exfiltración
+de Abaaoud terminada.
+
+43
+00:06:01,775 --> 00:06:02,901
+Operación fallida.
+
+44
+00:06:10,700 --> 00:06:12,952
+DIEZ MESES DESPUÉS
+
+45
+00:07:13,221 --> 00:07:14,139
+¿Sí?
+
+46
+00:07:35,869 --> 00:07:36,911
+¿Sí?
+
+47
+00:08:02,270 --> 00:08:05,482
+<i>TN750 a todas las unidades,
+disparos en el distrito 10.</i>
+
+48
+00:08:05,523 --> 00:08:07,609
+<i>Repito, disparos en el distrito 10.</i>
+
+49
+00:08:09,194 --> 00:08:10,945
+Da la vuelta. ¿Sí, Marco?
+
+50
+00:08:10,987 --> 00:08:12,405
+¿Dos bombas en el partido?
+
+51
+00:08:12,447 --> 00:08:14,115
+Lo sé. Héloïse está con el PP.
+
+52
+00:08:14,157 --> 00:08:15,700
+Quédate ahí y llama a todos.
+
+53
+00:08:15,742 --> 00:08:19,078
+¿Disparos en el 10?
+Dame los nombres de las calles.
+
+54
+00:08:19,120 --> 00:08:21,289
+Bichat, Fontaine au Roi.
+Diez y once.
+
+55
+00:08:21,623 --> 00:08:24,250
+Dos hombres en autos
+disparándole a la multitud.
+
+56
+00:08:24,292 --> 00:08:25,752
+- Espera. ¿Algún muerto?
+- ¿Cuáles armas?
+
+57
+00:08:25,794 --> 00:08:26,753
+Está terrible en París.
+
+58
+00:08:27,796 --> 00:08:30,131
+<i>TN81 para BAC10, en escena.</i>
+
+59
+00:08:30,173 --> 00:08:32,926
+<i>- Necesitamos refuerzos.
+- Armas pesadas. Refuerzos, por favor.</i>
+
+60
+00:08:32,967 --> 00:08:35,053
+<i>¡Es una zona de guerra! Repito...</i>
+
+61
+00:08:35,512 --> 00:08:37,347
+<i>Heridas de arma en Rue de Charonne.</i>
+
+62
+00:08:37,388 --> 00:08:38,431
+<i>Envíen refuerzos.</i>
+
+63
+00:08:51,277 --> 00:08:53,071
+Subdirectorio de Antiterrorismo.
+
+64
+00:08:53,655 --> 00:08:55,532
+Lo siento, enviaré un equipo.
+
+65
+00:08:57,158 --> 00:08:59,828
+Unidades de vigilancia,
+sesión informativa en la Sala M.
+
+66
+00:09:05,625 --> 00:09:08,711
+Cantidad de tiradores desconocida.
+Un grupo en el partido, otro en París.
+
+67
+00:09:08,753 --> 00:09:10,839
+Tiros en Rue Bichat.
+En Fontaine au Roi, a confirmar.
+
+68
+00:09:11,548 --> 00:09:13,007
+Y en Rue de Charonne.
+
+69
+00:09:13,049 --> 00:09:14,968
+Séverine, ¡el Estadio de Francia
+con tu unidad!
+
+70
+00:09:15,009 --> 00:09:16,219
+Sébastien, distrito 10.
+
+71
+00:09:16,261 --> 00:09:18,930
+Terroristas en Le Bataclan en un recital.
+
+72
+00:09:27,647 --> 00:09:31,151
+<i>Frente al terror,
+Francia debe permanecer fuerte.</i>
+
+73
+00:09:31,192 --> 00:09:34,028
+Espera, Marco, ¿fueron
+desde los bares hasta Le Bataclan?
+
+74
+00:09:39,617 --> 00:09:40,743
+¿Cuántos?
+
+75
+00:09:40,785 --> 00:09:41,911
+¿Cuántos?
+
+76
+00:09:44,873 --> 00:09:46,166
+¿Cantidad de muertos?
+
+77
+00:09:51,838 --> 00:09:52,964
+Te llamo luego.
+
+78
+00:09:53,214 --> 00:09:54,174
+¿Hola?
+
+79
+00:09:54,215 --> 00:09:58,470
+Fred, las unidades RAID y BRI
+listas para ir a Le Bataclan.
+
+80
+00:09:58,511 --> 00:10:00,221
+¿Se sabe cuántos muertos hay?
+
+81
+00:10:00,263 --> 00:10:01,723
+No hay números precisos.
+
+82
+00:10:01,765 --> 00:10:04,642
+Al menos 30 en París.
+Aún no sabemos los de Le Bataclan.
+
+83
+00:10:04,684 --> 00:10:06,352
+Trae objetivos en curso.
+
+84
+00:10:06,394 --> 00:10:08,480
+- Están todos en camino.
+- Está bien.
+
+85
+00:10:08,521 --> 00:10:10,940
+<i>Por pedido mío,</i>
+
+86
+00:10:10,982 --> 00:10:13,359
+<i>movilizamos todas las fuerzas disponibles</i>
+
+87
+00:10:13,401 --> 00:10:17,655
+<i>para neutralizar a los terroristas</i>
+
+88
+00:10:17,697 --> 00:10:21,910
+<i>y para asegurar a todos los distritos
+que puedan ser afectados.</i>
+
+89
+00:10:22,452 --> 00:10:24,496
+<i>Además, decidí</i>
+
+90
+00:10:24,537 --> 00:10:26,456
+<i>cerrar las fronteras nacionales.</i>
+
+91
+00:10:26,915 --> 00:10:29,501
+Intervención cancelada en Les Halles.
+¡Falsa alarma!
+
+92
+00:10:29,542 --> 00:10:30,960
+No, falsa alarma.
+
+93
+00:10:31,002 --> 00:10:32,253
+¿Dónde estamos?
+
+94
+00:10:32,295 --> 00:10:35,090
+Fontaine au Roi,
+están buscando en los sótanos.
+
+95
+00:10:35,757 --> 00:10:37,300
+<i>Mis estimados compatriotas,</i>
+
+96
+00:10:37,550 --> 00:10:39,594
+<i>mis condolencias a las víctimas.</i>
+
+97
+00:10:39,636 --> 00:10:43,640
+<i>Hay muchísimos,
+además de sus familias y los heridos.</i>
+
+98
+00:10:43,681 --> 00:10:47,685
+<i>Se han disparado varias decenas de veces.
+Es un verdadero horror.</i>
+
+99
+00:10:47,727 --> 00:10:49,104
+Necesito saber los tiempos.
+
+100
+00:10:49,145 --> 00:10:50,730
+- Habla.
+- Te llamo luego.
+
+101
+00:10:50,772 --> 00:10:52,607
+Dos grupos, tal vez tres.
+
+102
+00:10:52,649 --> 00:10:54,275
+Uno en el Estadio de Francia,
+
+103
+00:10:54,317 --> 00:10:57,153
+otro en el distrito 10,
+atacando Le Bataclan ahora mismo.
+
+104
+00:10:57,195 --> 00:10:58,404
+Dejaron a un hombre aquí.
+
+105
+00:10:58,738 --> 00:11:01,491
+Entonces, de Bichat a Nación,
+¿y luego de vuelta a Le Bataclan?
+
+106
+00:11:02,117 --> 00:11:03,618
+Estamos revisando los tiempos.
+
+107
+00:11:03,660 --> 00:11:05,161
+¿Coordinando los servicios de emergencia?
+
+108
+00:11:05,203 --> 00:11:07,288
+Una unidad. Inundada de llamados.
+
+109
+00:11:07,330 --> 00:11:11,668
+Cuando salga el número 197,
+será un maldito tsunami.
+
+110
+00:11:12,293 --> 00:11:13,670
+¡Ataque en Bataclan aprobado!
+
+111
+00:11:13,711 --> 00:11:19,259
+<i>En este momento, nuestras fuerzas
+de seguridad iniciaron un ataque</i>
+
+112
+00:11:19,300 --> 00:11:20,927
+<i>en una locación en París.</i>
+
+113
+00:11:21,845 --> 00:11:24,639
+<i>Pedí refuerzos militares</i>
+
+114
+00:11:24,681 --> 00:11:28,268
+<i>para evitar posteriores ataques.</i>
+
+115
+00:11:28,309 --> 00:11:29,310
+<i>Mis estimados compatriotas...</i>
+
+116
+00:11:29,352 --> 00:11:31,062
+Estoy en el ministerio,
+luego te llamo.
+
+117
+00:11:31,104 --> 00:11:32,939
+<i>Les pido que mantengan</i>
+
+118
+00:11:32,981 --> 00:11:34,816
+<i>absoluta confianza</i>
+
+119
+00:11:34,858 --> 00:11:37,360
+<i>en lo que podemos hacer
+con nuestras fuerzas de seguridad</i>
+
+120
+00:11:37,652 --> 00:11:40,572
+<i>para proteger a nuestra nación
+de un ataque terrorista.</i>
+
+121
+00:11:40,613 --> 00:11:42,282
+¿Tenemos número de muertos?
+
+122
+00:11:42,323 --> 00:11:45,618
+Nada confiable.
+Aún no tenemos el informe de hospitales.
+
+123
+00:11:45,660 --> 00:11:48,329
+Pero nos confirmaron
+que los terroristas del Bataclan
+
+124
+00:11:48,371 --> 00:11:50,874
+no son los mismos de los bares.
+
+125
+00:11:50,915 --> 00:11:53,710
+- ¿Algunos están sueltos?
+- Exacto.
+
+126
+00:11:53,752 --> 00:11:56,880
+Pero dado que no tenemos idea
+de cuántos andan sueltos,
+
+127
+00:11:56,921 --> 00:12:00,300
+y si no actuarán otras células,
+como Coulibaly en enero,
+
+128
+00:12:00,341 --> 00:12:04,596
+recomiendo el cierre entero de la ciudad
+hasta que controlemos la situación.
+
+129
+00:12:05,054 --> 00:12:07,098
+No cederemos ante el pánico.
+
+130
+00:12:07,140 --> 00:12:08,850
+No significa ceder ante el pánico.
+
+131
+00:12:08,892 --> 00:12:11,311
+El presidente declarará
+el estado de emergencia.
+
+132
+00:12:11,352 --> 00:12:13,104
+Todos los servicios deben reinstaurarse.
+
+133
+00:12:13,521 --> 00:12:14,731
+Estamos recibiendo información.
+
+134
+00:12:14,773 --> 00:12:17,734
+El número de muertos provisorio
+en el distrito 11
+
+135
+00:12:18,568 --> 00:12:21,780
+indica unos 60 a 80 muertos
+en Le Bataclan, al menos.
+
+136
+00:12:27,035 --> 00:12:30,497
+El número de muertos sigue subiendo.
+Podría tener que ver con Atenas.
+
+137
+00:12:31,664 --> 00:12:33,333
+Para mí, es muy posible.
+
+138
+00:12:33,374 --> 00:12:36,920
+Sí, pero no iré a casa
+mientras sigan sueltos.
+
+139
+00:12:37,420 --> 00:12:39,589
+Saluda a los niños por mí.
+Te llamo luego.
+
+140
+00:12:59,234 --> 00:13:01,820
+<i>Tenemos al menos cien muertos en París.</i>
+
+141
+00:13:02,987 --> 00:13:04,322
+<i>Es una masacre.</i>
+
+142
+00:13:04,656 --> 00:13:07,492
+Hay servicios de emergencia,
+bomberos evacuando gente
+
+143
+00:13:07,534 --> 00:13:10,620
+y la policía está controlando la ciudad.
+
+144
+00:13:11,204 --> 00:13:12,914
+Obviamente, estamos entrenados para esto,
+
+145
+00:13:12,956 --> 00:13:16,251
+pero si la carga emocional es demasiada,
+pueden hacerse a un lado.
+
+146
+00:13:16,292 --> 00:13:17,460
+No se los juzgará.
+
+147
+00:13:17,961 --> 00:13:22,841
+Si conocen o creen conocer a una víctima,
+pueden irse a casa o trabajar.
+
+148
+00:13:23,967 --> 00:13:26,177
+No quiero
+que las emociones personales interfieran.
+
+149
+00:13:26,219 --> 00:13:27,387
+¿Está bien?
+
+150
+00:13:27,429 --> 00:13:28,638
+Está bien.
+
+151
+00:13:28,680 --> 00:13:31,266
+El grupo de Marco lidera la investigación,
+bajo mi comando,
+
+152
+00:13:31,307 --> 00:13:34,853
+con el grupo liderado por Stéphanie,
+quien supervisa el procedimiento.
+
+153
+00:13:34,894 --> 00:13:38,940
+Sarah estará a cargo de la vigilancia,
+bajo las órdenes de Investigación.
+
+154
+00:13:39,315 --> 00:13:41,901
+El área de Ciberataques
+estará a cargo de Julien y Mélanie.
+
+155
+00:13:41,943 --> 00:13:44,404
+Divídanse las áreas de Infiltración
+y Monitoreo de Redes.
+
+156
+00:13:44,446 --> 00:13:48,158
+Rastreen e informen todos los mensajes
+de apoyo al IS, ¿está bien?
+
+157
+00:13:48,199 --> 00:13:50,285
+Por último, el grupo de Margaux
+en el área de víctimas.
+
+158
+00:13:50,326 --> 00:13:53,204
+Identificación,
+ubicaciones de hospitales...
+
+159
+00:13:53,246 --> 00:13:57,792
+Lo último que sabemos es que hay
+dos o tres terroristas sueltos en París.
+
+160
+00:13:58,126 --> 00:14:01,337
+1:17 a. m. Quedaron fuera del radar
+a las 10 anoche.
+
+161
+00:14:01,379 --> 00:14:03,089
+Nos llevan tres horas de ventaja.
+
+162
+00:14:04,007 --> 00:14:06,760
+Definiremos las posibles áreas
+donde pueden estar.
+
+163
+00:14:07,177 --> 00:14:09,095
+Cerraremos París y los suburbios.
+
+164
+00:14:09,137 --> 00:14:13,266
+Informantes, agentes encubiertos y policía
+deben estar en coordinación.
+
+165
+00:14:13,308 --> 00:14:17,187
+Cualquiera que haya actuado raro
+en las últimas 24 horas debe ser detenido.
+
+166
+00:14:17,228 --> 00:14:19,814
+Los quiero a todos
+concentrados en el trabajo.
+
+167
+00:14:20,106 --> 00:14:21,149
+Como todos los días.
+
+168
+00:14:21,608 --> 00:14:22,817
+¿Está claro?
+
+169
+00:14:24,652 --> 00:14:25,737
+Gracias.
+
+170
+00:14:26,821 --> 00:14:30,700
+NOVIEMBRE
+
+171
+00:14:48,259 --> 00:14:51,137
+Encontramos el auto del tirador.
+Un Seat negro.
+
+172
+00:14:52,555 --> 00:14:53,681
+Ese de ahí.
+
+173
+00:14:55,475 --> 00:14:56,351
+Ahí...
+
+174
+00:14:56,935 --> 00:14:58,770
+se están yendo de la Rue de Charonne.
+
+175
+00:14:58,812 --> 00:15:01,356
+Luego van a Boulevard Voltaire.
+
+176
+00:15:02,023 --> 00:15:03,441
+Uno de ellos sale.
+
+177
+00:15:04,776 --> 00:15:06,528
+Ahora quedan solo dos en el auto.
+
+178
+00:15:06,945 --> 00:15:08,613
+Está bien. ¿Y luego?
+
+179
+00:15:08,905 --> 00:15:10,532
+El auto sale de nuevo.
+
+180
+00:15:11,324 --> 00:15:13,493
+Lo localizamos aquí, en el Nación.
+
+181
+00:15:14,369 --> 00:15:15,328
+Espera.
+
+182
+00:15:15,787 --> 00:15:16,704
+¿Qué?
+
+183
+00:15:18,623 --> 00:15:19,833
+¿Estamos seguros de eso?
+
+184
+00:15:22,293 --> 00:15:24,379
+Luego lo localizamos aquí.
+
+185
+00:15:25,171 --> 00:15:26,381
+En Rue d'Avron.
+
+186
+00:15:27,132 --> 00:15:29,175
+Y luego de Rue d'Avron, se termina,
+
+187
+00:15:29,217 --> 00:15:30,301
+los perdemos.
+
+188
+00:15:30,343 --> 00:15:32,637
+Bueno, suburbios del este.
+
+189
+00:15:32,679 --> 00:15:35,348
+Busca las grabaciones en Vincennes,
+Saint-Mandé, Montreuil y Bagnolet.
+
+190
+00:15:35,390 --> 00:15:36,516
+Señor...
+
+191
+00:15:36,558 --> 00:15:39,936
+El PTS encontró un documento de identidad
+en un auto afuera de Le Bataclan.
+
+192
+00:15:39,978 --> 00:15:41,312
+El nombre es Salah Abdeslam.
+
+193
+00:15:41,813 --> 00:15:44,107
+- ¿Francés?
+- Belga. De Molenbeek.
+
+194
+00:15:44,149 --> 00:15:45,400
+Socio de Abaaoud.
+
+195
+00:15:46,818 --> 00:15:49,070
+Sí, y esto le gustará aún menos...
+
+196
+00:15:49,112 --> 00:15:52,490
+Volvió a Bélgica anoche
+con otros dos hombres.
+
+197
+00:15:54,409 --> 00:15:58,621
+<i>Salah Abdeslam, 26 años,
+nacido en Bruselas, está prófugo.</i>
+
+198
+00:15:58,663 --> 00:16:02,709
+<i>Rentó a su nombre dos autos
+usados en los ataques de anoche.</i>
+
+199
+00:16:02,751 --> 00:16:05,378
+<i>Uno fue encontrado afuera de Le Bataclan.</i>
+
+200
+00:16:05,420 --> 00:16:10,842
+<i>El otro, un Seat negro, fue usado
+por dos terroristas en los bares,</i>
+
+201
+00:16:10,884 --> 00:16:12,260
+<i>armados con kalashnikovs,</i>
+
+202
+00:16:12,302 --> 00:16:13,762
+<i>y también están prófugos.</i>
+
+203
+00:16:13,803 --> 00:16:17,390
+<i>Salah Abdeslam fue visto esta mañana
+en la frontera belga</i>
+
+204
+00:16:17,432 --> 00:16:19,642
+<i>con otros dos hombres...</i>
+
+205
+00:16:19,684 --> 00:16:22,395
+No hay rastros de Abdeslam
+viajando a Siria.
+
+206
+00:16:22,437 --> 00:16:26,775
+La inteligencia belga dice que es amigo
+de la infancia de Abaaoud,
+
+207
+00:16:26,816 --> 00:16:30,820
+así que podría estar supervisando
+operaciones desde Bélgica o París
+
+208
+00:16:30,862 --> 00:16:32,155
+bajo las órdenes de Abaaoud.
+
+209
+00:16:32,197 --> 00:16:34,157
+¿Abaaoud definitivamente está en Siria?
+
+210
+00:16:34,199 --> 00:16:35,700
+Casi seguro.
+
+211
+00:16:35,742 --> 00:16:39,078
+Luego del desastre en Atenas,
+llegó a Al Raqa vía Bulgaria.
+
+212
+00:16:39,120 --> 00:16:41,039
+No sabemos nada de él desde entonces.
+
+213
+00:16:42,248 --> 00:16:44,334
+El presidente saldrá
+en televisión a las ocho.
+
+214
+00:16:44,375 --> 00:16:45,543
+¿Qué dice la División Antiterrorista?
+
+215
+00:16:45,585 --> 00:16:48,588
+Todas mis unidades
+están siguiendo varias pistas.
+
+216
+00:16:48,630 --> 00:16:53,384
+Acumulamos 214 búsquedas,
+hay 37 personas detenidas.
+
+217
+00:16:53,426 --> 00:16:55,345
+Bien. ¿Y el Directorio
+de Seguridad Interna?
+
+218
+00:16:55,386 --> 00:16:59,849
+Tenemos algo. Omar Alaoui, traficante
+y presidiario, está en nuestra lista,
+
+219
+00:16:59,891 --> 00:17:03,019
+radicalizado en prisión en los 2000
+por Djamel Bouzihad.
+
+220
+00:17:04,270 --> 00:17:05,396
+Ese es él.
+
+221
+00:17:07,315 --> 00:17:12,195
+Cambió su tarjeta SIM tres veces
+en dos semanas, tres viajes a Bélgica,
+
+222
+00:17:12,237 --> 00:17:14,531
+hace todo lo posible
+para escapar de la vigilancia.
+
+223
+00:17:16,157 --> 00:17:19,369
+<i>- Te envié el archivo de Omar Alaoui.
+</i>- Recibido.
+
+224
+00:17:19,410 --> 00:17:21,955
+<i>Te enviaremos la información de su SIM.</i>
+
+225
+00:17:21,996 --> 00:17:23,998
+<i>- Que Vigilancia se ocupe.
+</i>- Entendido.
+
+226
+00:17:26,543 --> 00:17:29,254
+- Kader, de Seguridad Interna.
+- ¿Qué saben de Alaoui?
+
+227
+00:17:29,295 --> 00:17:31,089
+Puede estar vinculado con los terroristas.
+
+228
+00:17:31,631 --> 00:17:33,883
+Buscamos un Seat negro
+huyendo de la escena.
+
+229
+00:17:37,053 --> 00:17:40,181
+- Un pedido importante de Vigilancia.
+- Enseguida.
+
+230
+00:17:41,433 --> 00:17:43,685
+Djibril, Foued,
+una operación de vigilancia para ustedes.
+
+231
+00:17:43,726 --> 00:17:46,604
+Omar Alaoui, 35 años,
+Rue du Faubourg Saint-Denis.
+
+232
+00:17:48,189 --> 00:17:49,232
+Vamos, Omar.
+
+233
+00:17:49,774 --> 00:17:51,359
+Vamos, muchacho.
+
+234
+00:17:56,072 --> 00:17:57,365
+Lo tenemos. Estamos activos.
+
+235
+00:18:04,247 --> 00:18:07,876
+09:30. Alaoui en el tránsito
+saliendo de un Smart negro,
+
+236
+00:18:07,917 --> 00:18:11,588
+<i>matrícula Bravo Max 5-4-7 India Echo.</i>
+
+237
+00:18:29,773 --> 00:18:32,317
+Eso es. Buen trabajo.
+
+238
+00:18:34,986 --> 00:18:36,613
+Toma, mira eso.
+
+239
+00:18:38,323 --> 00:18:40,700
+- ¿Aún no hay rastros del Seat negro?
+- Nada.
+
+240
+00:18:42,494 --> 00:18:43,828
+¿Sigue detenido?
+
+241
+00:18:44,454 --> 00:18:45,580
+Bueno, gracias.
+
+242
+00:18:45,622 --> 00:18:46,706
+Haz el informe.
+
+243
+00:18:52,087 --> 00:18:53,463
+<i>Es una locura.</i>
+
+244
+00:18:53,505 --> 00:18:55,924
+<i>Nuestros hermanos
+se fueron directo al paraíso.</i>
+
+245
+00:18:56,341 --> 00:18:59,344
+<i>En mi ciudad, estaría en la calle
+celebrando con mis hermanos.</i>
+
+246
+00:18:59,385 --> 00:19:00,678
+<i>Mashallah.</i>
+
+247
+00:19:00,720 --> 00:19:03,431
+<i>No quiero hablar por teléfono.
+¿Estarás en tu casa hoy?</i>
+
+248
+00:19:03,473 --> 00:19:04,599
+<i>Sí, ¿qué puedo hacer?</i>
+
+249
+00:19:05,391 --> 00:19:07,685
+<i>La parcela que te di hace tres días.</i>
+
+250
+00:19:07,727 --> 00:19:09,687
+<i>Tenemos que hablar de eso.</i>
+
+251
+00:19:09,729 --> 00:19:12,273
+<i>Pero es peligroso hablarlo por teléfono.</i>
+
+252
+00:19:12,315 --> 00:19:15,443
+<i>- Iré a tu casa luego.
+- Cuando quieras.</i>
+
+253
+00:19:15,485 --> 00:19:17,195
+<i>- ¿A qué hora?
+- La de siempre.</i>
+
+254
+00:19:17,237 --> 00:19:18,113
+<i>Bueno. Si Alá quiere.</i>
+
+255
+00:19:18,154 --> 00:19:19,614
+<i>Salaam, nos vemos luego.</i>
+
+256
+00:19:21,282 --> 00:19:23,034
+Oímos una charla interesante de Benkhadra.
+
+257
+00:19:23,076 --> 00:19:25,787
+Verá a un hombre llamado Mokrani
+esta noche.
+
+258
+00:19:25,829 --> 00:19:27,205
+¿Conocemos a algún Mokrani?
+
+259
+00:19:27,247 --> 00:19:28,373
+Yo no.
+
+260
+00:19:28,415 --> 00:19:29,290
+Yo tampoco.
+
+261
+00:19:31,418 --> 00:19:35,296
+Hablo del Subdirectorio de Antiterrorismo.
+Luego de escuchar a Benkhadra,
+
+262
+00:19:35,338 --> 00:19:37,549
+busco a un hombre llamado Mokrani.
+
+263
+00:19:38,133 --> 00:19:41,928
+Benkhadra aparece por todos lados,
+pero no hay nada de Mokrani.
+
+264
+00:19:42,804 --> 00:19:44,681
+Benkhadra nunca dejó de delinquir.
+
+265
+00:19:44,722 --> 00:19:46,307
+Me interesa más este tipo Mokrani.
+
+266
+00:19:46,850 --> 00:19:48,893
+- ¿Por qué?
+- Nadie nunca oyó hablar de él.
+
+267
+00:19:49,602 --> 00:19:50,562
+Interesante.
+
+268
+00:19:51,354 --> 00:19:54,983
+Pondré a Ciberataques a investigarlo.
+Está con los salafistas, pero no tanto.
+
+269
+00:19:55,024 --> 00:19:55,984
+Fantástico.
+
+270
+00:19:56,401 --> 00:19:58,236
+Lo enviaré a Vigilancia. Gracias, Inès.
+
+271
+00:20:04,951 --> 00:20:07,537
+BRUSELAS
+
+272
+00:20:47,035 --> 00:20:48,203
+¡Hijo de perra!
+
+273
+00:20:50,914 --> 00:20:52,082
+¡Alto!
+
+274
+00:20:53,374 --> 00:20:54,542
+¡Al suelo!
+
+275
+00:20:55,543 --> 00:20:56,711
+¡Al suelo!
+
+276
+00:20:58,338 --> 00:20:59,297
+¡Al suelo!
+
+277
+00:21:12,727 --> 00:21:16,231
+Un ataque terrorista.
+Abdeslam te llama, te subes al auto,
+
+278
+00:21:16,272 --> 00:21:18,483
+conduces 600 km en una noche,
+
+279
+00:21:18,525 --> 00:21:20,735
+lo llevas a su casa,
+¿y eso te parece normal?
+
+280
+00:21:20,777 --> 00:21:22,403
+No dije que fuera normal.
+
+281
+00:21:22,445 --> 00:21:25,573
+Salah es como mi hermano.
+Si me necesita, yo estoy ahí, punto.
+
+282
+00:21:25,615 --> 00:21:28,118
+Punto. ¿Y ahora no sabes dónde está?
+
+283
+00:21:28,451 --> 00:21:30,829
+Te dije que se fue por la estación.
+
+284
+00:21:31,246 --> 00:21:33,706
+- Es todo lo que sé.
+- Sí, entendemos.
+
+285
+00:21:33,748 --> 00:21:35,834
+- ¿No dijo nada?
+- Sí.
+
+286
+00:21:35,875 --> 00:21:38,086
+Dijo que participó del ataque.
+
+287
+00:21:38,753 --> 00:21:42,424
+Y que este es solo el comienzo.
+Seguirá atacando en París.
+
+288
+00:21:42,924 --> 00:21:45,051
+Dijo que tenía un chaleco explosivo.
+
+289
+00:21:45,093 --> 00:21:46,928
+Creímos que estaba mintiendo...
+
+290
+00:21:46,970 --> 00:21:48,096
+¿Dio algún detalle?
+
+291
+00:21:48,138 --> 00:21:50,056
+No, solo dijo eso.
+
+292
+00:21:50,098 --> 00:21:51,307
+¿Qué dijo?
+
+293
+00:21:51,349 --> 00:21:52,559
+Que haría explotar cosas.
+
+294
+00:21:54,436 --> 00:21:56,563
+¿Sabes qué? Vamos a detenerte.
+
+295
+00:21:56,604 --> 00:21:57,564
+Soy inocente.
+
+296
+00:21:57,605 --> 00:21:59,566
+RIESGO DE UN SEGUNDO ATAQUE
+
+297
+00:21:59,607 --> 00:22:01,443
+- ¡Dije la verdad!
+- Y te felicitamos.
+
+298
+00:22:01,484 --> 00:22:03,528
+- Hablaremos luego.
+- ¡Soy inocente!
+
+299
+00:22:10,869 --> 00:22:13,163
+Se están deteniendo. Estaciona.
+
+300
+00:22:15,582 --> 00:22:17,083
+Están saliendo.
+
+301
+00:22:17,125 --> 00:22:18,418
+Djibril, espera.
+
+302
+00:22:21,713 --> 00:22:23,256
+Está entrando.
+
+303
+00:22:23,298 --> 00:22:25,091
+<i>Entró. Vamos, Djibril.</i>
+
+304
+00:22:36,269 --> 00:22:40,023
+- ¿Te ayudo en algo?
+- Hola, una entrega para el Sr. Alaoui.
+
+305
+00:22:40,482 --> 00:22:42,358
+La última puerta, planta baja.
+
+306
+00:22:42,400 --> 00:22:43,777
+Gracias, señor.
+
+307
+00:22:54,829 --> 00:22:55,914
+¡Treinta minutos!
+
+308
+00:22:56,623 --> 00:22:58,792
+Preparen el traspaso
+para los equipos siguientes.
+
+309
+00:23:00,001 --> 00:23:01,086
+¿Novedades de Mokrani?
+
+310
+00:23:01,127 --> 00:23:03,838
+Estamos en eso.
+Vigilancia se ocupará por la mañana.
+
+311
+00:23:03,880 --> 00:23:06,883
+Será demasiado tarde.
+Benkhadra lo verá esta noche.
+
+312
+00:23:06,925 --> 00:23:08,676
+Mira, están muy atareados.
+
+313
+00:23:08,718 --> 00:23:10,011
+Todo es de alta prioridad.
+
+314
+00:23:10,053 --> 00:23:11,387
+¿Está bien?
+
+315
+00:23:25,860 --> 00:23:28,363
+MATRÍCULA
+CL-995-LI
+
+316
+00:24:07,902 --> 00:24:10,697
+Armas encontradas adentro,
+tres kalashikovs, seis cargadores.
+
+317
+00:24:10,738 --> 00:24:12,740
+Cartuchos vacíos y cargadores.
+
+318
+00:24:12,782 --> 00:24:15,034
+Se están haciendo los análisis
+papilares y biológicos.
+
+319
+00:24:16,870 --> 00:24:18,955
+- ¿Modo de disparo?
+- Automático.
+
+320
+00:24:20,874 --> 00:24:24,586
+- Los números están intactos.
+- Sí, sabremos pronto si hablan.
+
+321
+00:24:24,627 --> 00:24:28,131
+- ¿Los vieron salir?
+- Puerta a puerta. Hasta ahora, nada.
+
+322
+00:24:29,132 --> 00:24:31,176
+¿Es el metro Croix-de-Chavaux?
+
+323
+00:24:31,217 --> 00:24:33,511
+¿Cámaras de seguridad?
+Tal vez se fueron para allá.
+
+324
+00:24:33,553 --> 00:24:34,929
+Hicimos un pedido.
+
+325
+00:24:34,971 --> 00:24:36,931
+- Mantenme informado.
+- Claro.
+
+326
+00:24:36,973 --> 00:24:39,768
+<i>¿Fred? Vigilancia rastreó
+a Alaoui llegando a Vitry.</i>
+
+327
+00:24:39,809 --> 00:24:42,312
+<i>La policía pidió el arresto.</i>
+
+328
+00:25:03,917 --> 00:25:04,834
+¡Policía!
+
+329
+00:25:05,335 --> 00:25:06,419
+¡Omar Alaoui!
+
+330
+00:25:06,461 --> 00:25:07,629
+¡Alaoui, al suelo!
+
+331
+00:25:08,505 --> 00:25:09,839
+¡No te muevas!
+
+332
+00:25:09,881 --> 00:25:11,174
+- ¡No te muevas!
+- ¡Detente!
+
+333
+00:25:11,800 --> 00:25:12,634
+¡Policía!
+
+334
+00:25:14,594 --> 00:25:15,470
+¡Detente!
+
+335
+00:25:17,889 --> 00:25:19,390
+¡Muéstrame las manos!
+
+336
+00:25:19,849 --> 00:25:21,601
+¡Alto! ¡Al suelo!
+
+337
+00:25:25,814 --> 00:25:26,981
+¿Trece kilogramos de cocaína?
+
+338
+00:25:27,023 --> 00:25:30,151
+Sí, por eso Alaoui desapareció del radar.
+
+339
+00:25:30,193 --> 00:25:31,986
+¿No estaba involucrado en los ataques?
+
+340
+00:25:32,028 --> 00:25:33,822
+No según sus movimientos.
+
+341
+00:25:33,863 --> 00:25:35,907
+¿Seguridad Interna
+no tenía forma de saberlo?
+
+342
+00:25:35,949 --> 00:25:37,117
+¿Qué puedo decir?
+
+343
+00:25:37,367 --> 00:25:40,745
+¿Y qué hay del Seat en Montreuil?
+¿Y Abdeslam?
+
+344
+00:25:40,787 --> 00:25:41,871
+Nada por ahora.
+
+345
+00:25:44,999 --> 00:25:47,127
+Cebos en todas
+las locaciones estratégicas.
+
+346
+00:25:47,168 --> 00:25:50,046
+En bares,
+mezquitas subterráneas, prisiones...
+
+347
+00:25:50,088 --> 00:25:51,005
+Háblame.
+
+348
+00:25:51,047 --> 00:25:51,923
+Señor...
+
+349
+00:25:51,965 --> 00:25:55,969
+Las cámaras en Croix-de-Chavaux
+muestran dos sospechosos.
+
+350
+00:25:56,010 --> 00:25:57,512
+Tendremos las grabaciones
+en 30 minutos.
+
+351
+00:25:57,554 --> 00:25:59,514
+Treinta minutos es demasiado. Marco...
+
+352
+00:25:59,889 --> 00:26:03,935
+Dile a BRF que muevan el trasero,
+queremos las grabaciones en 15 minutos.
+
+353
+00:26:03,977 --> 00:26:07,147
+<i>Estoy de acuerdo con los invitados.
+Estamos en guerra.</i>
+
+354
+00:26:07,730 --> 00:26:09,858
+<i>¿Qué significa la palabra guerra aquí?</i>
+
+355
+00:26:09,899 --> 00:26:12,527
+<i>Sabíamos que podía suceder y sucedió,</i>
+
+356
+00:26:12,569 --> 00:26:15,530
+<i>a solo meses del ataque en Charlie Hebdo.</i>
+
+357
+00:26:15,572 --> 00:26:19,784
+<i>Las medidas que se están tomando
+no son suficientes para protegernos.</i>
+
+358
+00:26:20,201 --> 00:26:23,538
+<i>Nos dicen que en meses y días recientes,</i>
+
+359
+00:26:23,580 --> 00:26:26,875
+<i>logramos evitar varios ataques.</i>
+
+360
+00:26:26,916 --> 00:26:29,377
+<i>Según lo que leo en la prensa,</i>
+
+361
+00:26:29,419 --> 00:26:32,672
+<i>en gran medida,
+es porque los terroristas erraron,</i>
+
+362
+00:26:33,006 --> 00:26:36,676
+<i>no porque los servicios de seguridad
+nos estén protegiendo.</i>
+
+363
+00:27:36,444 --> 00:27:37,570
+¡Mierda!
+
+364
+00:29:06,826 --> 00:29:10,371
+23:04. Benkhadra llega
+a la presunta residencia de Tarek Mokrani.
+
+365
+00:29:27,889 --> 00:29:29,474
+NOVIEMBRE
+
+366
+00:29:42,028 --> 00:29:43,780
+Identificaste a dos hombres armados.
+
+367
+00:29:45,782 --> 00:29:46,950
+¿Correcto?
+
+368
+00:29:46,991 --> 00:29:48,409
+Correcto.
+
+369
+00:29:48,451 --> 00:29:51,788
+En un momento habló,
+pero no recuerdo qué dijo.
+
+370
+00:29:52,539 --> 00:29:55,291
+Sé que es difícil, pero intenta recordar.
+
+371
+00:29:57,585 --> 00:30:00,588
+Le habló al otro hombre, le dijo algo...
+
+372
+00:30:00,630 --> 00:30:02,757
+- ¿Estaban vestidos...
+- Uno se reía.
+
+373
+00:30:02,799 --> 00:30:03,842
+...de forma normal?
+
+374
+00:30:03,883 --> 00:30:05,844
+Miró al otro hombre y se rio.
+
+375
+00:30:05,885 --> 00:30:06,886
+¿Eran jóvenes?
+
+376
+00:30:07,720 --> 00:30:10,598
+Apenas pude ver a uno.
+
+377
+00:30:11,141 --> 00:30:13,017
+Es como si no hubiera visto nada.
+
+378
+00:30:17,147 --> 00:30:18,815
+No vio nada.
+
+379
+00:30:22,068 --> 00:30:24,779
+Toda la gente que mataron
+no era nada.
+
+380
+00:30:26,030 --> 00:30:29,826
+¿Recuerdas algún otro detalle? ¿Su ropa?
+
+381
+00:30:30,827 --> 00:30:33,872
+- Tenía un buzo azul.
+- Bien.
+
+382
+00:30:34,330 --> 00:30:36,124
+Del mismo color de tu chaqueta.
+
+383
+00:30:38,501 --> 00:30:39,753
+¿Qué edad tienes?
+
+384
+00:30:40,962 --> 00:30:42,005
+Veintitrés.
+
+385
+00:30:54,768 --> 00:30:56,519
+¿Este era uno de ellos?
+
+386
+00:30:57,812 --> 00:30:58,813
+No.
+
+387
+00:30:59,522 --> 00:31:00,857
+El único al que vi...
+
+388
+00:31:03,485 --> 00:31:04,903
+intentó dispararme.
+
+389
+00:31:06,529 --> 00:31:07,822
+Su arma se atascó.
+
+390
+00:31:09,282 --> 00:31:10,533
+Así que volvió a intentarlo.
+
+391
+00:31:12,118 --> 00:31:13,495
+Pero se volvió a atascar.
+
+392
+00:31:15,205 --> 00:31:17,290
+No sé cómo sigo viva.
+
+393
+00:31:17,332 --> 00:31:18,500
+No paraba de disparar.
+
+394
+00:31:19,334 --> 00:31:20,502
+Me escondí detrás de una mesa.
+
+395
+00:31:21,503 --> 00:31:22,712
+Solo les vi los pies.
+
+396
+00:31:23,296 --> 00:31:25,507
+Uno tenía zapatillas naranjas.
+
+397
+00:31:26,049 --> 00:31:27,550
+- ¿Naranjas?
+- Sí.
+
+398
+00:31:27,592 --> 00:31:28,718
+Un naranja estridente.
+
+399
+00:31:29,636 --> 00:31:30,804
+Después de eso...
+
+400
+00:31:32,388 --> 00:31:33,556
+silencio.
+
+401
+00:32:09,843 --> 00:32:10,927
+Lo sé, amor.
+
+402
+00:32:11,344 --> 00:32:13,638
+Llámame para darte amor cuando quieras.
+
+403
+00:32:14,055 --> 00:32:15,348
+Claro. Me encanta.
+
+404
+00:32:15,390 --> 00:32:17,434
+SDAT16 completa vigilancia de la casa
+
+405
+00:32:17,475 --> 00:32:19,269
+que se cree que es de Tarek Mokrani.
+
+406
+00:32:19,310 --> 00:32:22,272
+<i>Son las 12:45. Repórtalo.</i>
+
+407
+00:32:23,148 --> 00:32:25,233
+Sí, Enghien-les-Baines, tres días.
+
+408
+00:32:25,733 --> 00:32:26,818
+Tú y yo.
+
+409
+00:32:26,860 --> 00:32:28,820
+<i>- ¿Estás feliz?
+</i>- Están las cortinas cerradas.
+
+410
+00:32:29,404 --> 00:32:31,614
+No hay movimientos sospechosos adentro.
+
+411
+00:32:32,490 --> 00:32:34,117
+Foued, las cortinas. ¡Muévete!
+
+412
+00:32:34,159 --> 00:32:35,910
+<i>- ¡Muévete!
+</i>- Tres días ahí...
+
+413
+00:32:35,952 --> 00:32:37,495
+Notamos movimiento.
+
+414
+00:32:37,829 --> 00:32:39,622
+Individuo de ascendencia africana.
+
+415
+00:32:39,664 --> 00:32:41,958
+<i>- Con barba, unos 20 y tantos años.
+</i>- Descripción confirmada.
+
+416
+00:32:42,584 --> 00:32:44,043
+<i>No se escucha bien.</i>
+
+417
+00:32:44,085 --> 00:32:45,211
+Sigue moviéndote.
+
+418
+00:32:45,253 --> 00:32:47,005
+Tengo la cámara encendida.
+¡Cielos, eres hermosa!
+
+419
+00:32:47,046 --> 00:32:49,883
+Busquen las matrículas belgas en Eucaris.
+
+420
+00:33:01,686 --> 00:33:02,729
+¡Delattre!
+
+421
+00:33:03,229 --> 00:33:04,481
+¡Sí, espera!
+
+422
+00:33:04,522 --> 00:33:05,482
+¡Delattre!
+
+423
+00:33:15,450 --> 00:33:17,994
+<i>Un grupo de combatientes del califato,</i>
+
+424
+00:33:18,036 --> 00:33:20,413
+<i>con el poder y victoria
+conferidos por Alá,</i>
+
+425
+00:33:20,455 --> 00:33:23,833
+<i>atacó la capital
+de las abominaciones y la perversión,</i>
+
+426
+00:33:23,875 --> 00:33:27,420
+<i>que carga el estandarte
+de la cruz en Europa. ¡París!</i>
+
+427
+00:33:27,462 --> 00:33:28,797
+<i>Ocho hermanos</i>
+
+428
+00:33:28,838 --> 00:33:31,591
+<i>con chalecos explosivos
+y rifles automáticos</i>
+
+429
+00:33:31,633 --> 00:33:35,386
+<i>atacaron objetivos selectos
+en el corazón de la capital francesa.</i>
+
+430
+00:33:35,428 --> 00:33:37,013
+<i>El Estadio de Francia.</i>
+
+431
+00:33:37,055 --> 00:33:41,392
+<i>Le Bataclan, donde cientos de idólatras
+celebraban la perversión,</i>
+
+432
+00:33:41,434 --> 00:33:45,522
+<i>junto con otros objetivos
+en los distritos 10, 11 y 18.</i>
+
+433
+00:33:45,855 --> 00:33:49,150
+<i>Estos ataques mataron
+a al menos 200 infieles.</i>
+
+434
+00:33:49,192 --> 00:33:51,277
+<i>Francia y sus discípulos
+tienen que aprender</i>
+
+435
+00:33:52,153 --> 00:33:54,948
+<i>que son los objetivos principales
+del Estado Islámico.</i>
+
+436
+00:33:54,989 --> 00:33:58,451
+<i>Este ataque anuncia la tormenta.
+Es una advertencia de...</i>
+
+437
+00:33:59,119 --> 00:34:01,496
+El Estado Islámico
+se adjudica los ataques.
+
+438
+00:34:02,372 --> 00:34:04,165
+¿Sabes por qué te lo hice escuchar?
+
+439
+00:34:05,250 --> 00:34:07,377
+Para que oyeras las voces
+de tus amiguitos.
+
+440
+00:34:08,336 --> 00:34:12,340
+Cuando probemos que tú diste las armas,
+se lo informaremos al fiscal.
+
+441
+00:34:12,382 --> 00:34:14,634
+Estarás preso años, no meses.
+
+442
+00:34:14,676 --> 00:34:17,011
+Dos meses aquí, y no entiendo qué...
+
+443
+00:34:17,053 --> 00:34:18,763
+La pregunta no es qué,
+
+444
+00:34:19,264 --> 00:34:22,934
+- sino quién.
+- Nunca les vendí armas a esos idiotas.
+
+445
+00:34:22,976 --> 00:34:25,812
+Los números de serie
+de las armas en el auto de los terroristas
+
+446
+00:34:25,854 --> 00:34:28,106
+coinciden con armas
+que estaban en tu posesión.
+
+447
+00:34:28,606 --> 00:34:30,191
+¿Ves? Son tuyas.
+
+448
+00:34:30,233 --> 00:34:32,318
+Fueron encontradas
+en el auto de Montreuil.
+
+449
+00:34:33,903 --> 00:34:37,782
+Estaba dispuesto a hablar
+extraoficialmente, pero si no hablas,
+
+450
+00:34:37,824 --> 00:34:40,368
+ella quitará todo lo que digas.
+
+451
+00:34:40,618 --> 00:34:41,536
+Habla.
+
+452
+00:34:41,578 --> 00:34:43,663
+Lo siento, no tengo nada que decir.
+
+453
+00:34:44,289 --> 00:34:45,498
+Tengo principios.
+
+454
+00:34:45,832 --> 00:34:47,167
+¿Tienes principios?
+
+455
+00:34:49,210 --> 00:34:52,046
+¿Entregar armas a terroristas
+es uno de tus principios?
+
+456
+00:34:53,006 --> 00:34:55,383
+¿Eso explica la bella cruz
+en tu antebrazo?
+
+457
+00:35:02,307 --> 00:35:04,142
+Ciento treinta muertos. ¿Me escuchas?
+
+458
+00:35:05,268 --> 00:35:06,978
+Madres, padres, adolescentes...
+
+459
+00:35:10,190 --> 00:35:12,484
+Hay niños que se levantaron ayer
+
+460
+00:35:13,193 --> 00:35:15,320
+y se enteraron
+de que sus padres están muertos.
+
+461
+00:35:17,363 --> 00:35:18,782
+¿Tienes hijos?
+
+462
+00:35:19,574 --> 00:35:22,243
+- ¿Tienes hijos o no?
+- Como si te importara.
+
+463
+00:35:22,285 --> 00:35:23,578
+¿Dónde están?
+
+464
+00:35:24,662 --> 00:35:25,747
+¿Con tu ex?
+
+465
+00:35:25,789 --> 00:35:26,790
+¿Tu madre?
+
+466
+00:35:27,874 --> 00:35:31,044
+Mañana es probable que se los lleven.
+
+467
+00:35:31,086 --> 00:35:33,171
+No tengas dudas
+de que les diré lo que hiciste.
+
+468
+00:35:37,258 --> 00:35:38,635
+No conocía a los compradores.
+
+469
+00:35:38,676 --> 00:35:39,928
+¿Los compradores de qué?
+
+470
+00:35:39,969 --> 00:35:41,262
+Hace un año, obtuve...
+
+471
+00:35:41,304 --> 00:35:42,889
+¡No te escucho!
+
+472
+00:35:42,931 --> 00:35:45,433
+Hace un año, me contactaron para...
+
+473
+00:35:45,475 --> 00:35:47,894
+depositar armas en un contenedor
+en Charleroi.
+
+474
+00:35:47,936 --> 00:35:49,979
+Solo me dijeron dónde estaban las llaves.
+
+475
+00:35:51,231 --> 00:35:54,484
+¿Ves? Hagamos de cuenta
+que me lo dijiste voluntariamente.
+
+476
+00:35:54,526 --> 00:35:57,028
+Al fiscal le gustará.
+¿Quién es tu contacto?
+
+477
+00:35:57,070 --> 00:35:58,696
+Se hace llamar Abu Omar.
+
+478
+00:36:00,657 --> 00:36:02,367
+- ¿Es él?
+- No, a él no lo conozco.
+
+479
+00:36:02,784 --> 00:36:03,993
+¿Qué más?
+
+480
+00:36:04,035 --> 00:36:05,537
+¿Qué más, carajo?
+
+481
+00:36:05,578 --> 00:36:06,955
+¿Qué me dan a cambio?
+
+482
+00:36:06,996 --> 00:36:09,040
+Mi paciencia, pero no durará mucho. Habla.
+
+483
+00:36:10,041 --> 00:36:11,084
+Dos o tres semanas después,
+
+484
+00:36:11,126 --> 00:36:14,045
+me llamaron para hacer otra entrega en...
+
+485
+00:36:14,754 --> 00:36:16,965
+Cerca de París.
+No tengo idea de si tiene relación.
+
+486
+00:36:17,006 --> 00:36:18,842
+Todo tiene relación. ¿Nombre?
+
+487
+00:36:18,883 --> 00:36:19,884
+No me lo dijo.
+
+488
+00:36:20,802 --> 00:36:22,637
+Pero estuvo en la transacción.
+
+489
+00:36:22,679 --> 00:36:23,972
+¿Y?
+
+490
+00:36:25,723 --> 00:36:27,684
+Lo conocía de la cárcel de Fresnes.
+
+491
+00:36:27,725 --> 00:36:29,477
+De hace mucho tiempo.
+Khalid Ben Ahmet.
+
+492
+00:36:31,855 --> 00:36:35,483
+Se las vendí porque es un marica
+y me importa una mierda.
+
+493
+00:36:35,525 --> 00:36:37,318
+- Está bien.
+- ¿Ciento treinta muertos?
+
+494
+00:36:37,360 --> 00:36:39,779
+No culpes a mis kalashnikovs,
+culpa a los políticos maricas.
+
+495
+00:36:40,238 --> 00:36:42,031
+- ¿Terminaste?
+- No.
+
+496
+00:36:42,073 --> 00:36:44,242
+El viernes envíen al ejército.
+
+497
+00:36:44,284 --> 00:36:47,537
+Napalm en todos los proyectos.
+Pero no lo harán. ¡Imbéciles!
+
+498
+00:36:47,579 --> 00:36:48,872
+Bueno, hemos terminado.
+
+499
+00:36:49,205 --> 00:36:51,583
+Mi cruz. Mírala y déjala ser.
+
+500
+00:36:53,376 --> 00:36:55,211
+¿Este tal Ben Ahmet?
+
+501
+00:36:55,253 --> 00:36:57,797
+¿Cómo pudo escaparse tan fácilmente?
+
+502
+00:36:57,839 --> 00:37:01,259
+Es nuestra culpa.
+Lo empezamos a seguir y lo perdimos.
+
+503
+00:37:01,301 --> 00:37:02,469
+Es delicado, lo sé.
+
+504
+00:37:02,510 --> 00:37:03,970
+Delicado, sí.
+
+505
+00:37:04,012 --> 00:37:07,265
+¿Sabes que no podemos asignar
+cientos de agentes a la lista?
+
+506
+00:37:07,307 --> 00:37:11,978
+Sí, pero si hay alguien en la lista
+que acumula armas, investíguenlo bien.
+
+507
+00:37:12,020 --> 00:37:14,606
+Dejemos los temas de procedimiento
+para después
+
+508
+00:37:14,647 --> 00:37:17,609
+y enfoquémonos en neutralizar
+a los fugitivos, como estamos...
+
+509
+00:37:17,650 --> 00:37:20,153
+¿Cómo puede ser que hayan pasado
+tres días y no tengamos nada?
+
+510
+00:37:20,570 --> 00:37:22,572
+Tres malditos días.
+
+511
+00:37:22,614 --> 00:37:24,532
+Mis hombres no duermen desde el viernes.
+
+512
+00:37:24,574 --> 00:37:27,202
+Nosotros tampoco.
+¿Cuál es tu punto?
+
+513
+00:37:27,243 --> 00:37:30,705
+Nuestra responsabilidad con la nación,
+lo cual tal vez no entiendas...
+
+514
+00:37:30,747 --> 00:37:31,664
+¿Perdón?
+
+515
+00:37:31,706 --> 00:37:33,917
+...es que los ciudadanos
+se sientan seguros.
+
+516
+00:37:33,958 --> 00:37:37,045
+El ministro espera resultados.
+¡Encuentren a Ben Ahmet!
+
+517
+00:37:38,713 --> 00:37:42,217
+Vuelvan a escuchar las conversaciones
+de Ben Ahmet para ver si encuentran algo.
+
+518
+00:37:42,550 --> 00:37:44,135
+<i>Khalid, soy Mouss. ¿Dónde estás?</i>
+
+519
+00:37:44,177 --> 00:37:45,595
+<i>Nunca contestas.</i>
+
+520
+00:37:45,637 --> 00:37:47,764
+¿Dónde está el archivo
+del hombre detenido?
+
+521
+00:37:47,806 --> 00:37:50,725
+<i>El muchacho de Montargis
+vendrá con nosotros.</i>
+
+522
+00:37:50,767 --> 00:37:52,268
+¡Está en la lista!
+
+523
+00:37:52,310 --> 00:37:55,146
+<i>Es importante.
+Tengo un contacto para los instrumentos.</i>
+
+524
+00:37:55,188 --> 00:37:56,439
+<i>Guitarras y todo.</i>
+
+525
+00:37:57,107 --> 00:37:59,484
+<i>¿Khalid? No hablemos por teléfono.</i>
+
+526
+00:37:59,526 --> 00:38:01,569
+- Máxima prioridad.
+- Radicalizado, Turquía 2013.
+
+527
+00:38:01,611 --> 00:38:02,737
+¿Khalid Ben Ahmet?
+
+528
+00:38:02,779 --> 00:38:05,198
+Quiero ese informe
+en diez minutos, como máximo.
+
+529
+00:38:05,240 --> 00:38:06,699
+Seguridad Interna lo perdió.
+
+530
+00:38:06,741 --> 00:38:07,742
+¿Y Ciberataques?
+
+531
+00:38:07,784 --> 00:38:10,203
+Nada. Ni siquiera
+en cuentas sirias infiltradas.
+
+532
+00:38:10,245 --> 00:38:12,747
+Nada. Solo el comunicado
+del Estado Islámico.
+
+533
+00:38:15,792 --> 00:38:18,336
+URGENTE
+HERMANOS, NECESITO UN AUTO. ¿ALGUIEN?
+
+534
+00:38:18,378 --> 00:38:19,462
+Marco,
+
+535
+00:38:19,504 --> 00:38:20,839
+compró un Mercedes hace tres semanas.
+
+536
+00:38:20,880 --> 00:38:21,756
+Ahora voy.
+
+537
+00:38:24,008 --> 00:38:26,719
+Busca el modelo y matrícula.
+
+538
+00:38:27,804 --> 00:38:30,932
+Se hizo un llamamiento a testigos
+con su descripción.
+
+539
+00:38:30,974 --> 00:38:34,477
+- ¿Y el auto?
+- Se envió la matrícula a las unidades.
+
+540
+00:38:34,519 --> 00:38:36,771
+- ¿Coincide?
+- Estamos inundados de información.
+
+541
+00:38:36,813 --> 00:38:39,065
+Solo anoche hubo 500 llamadas.
+
+542
+00:38:57,250 --> 00:38:59,753
+- ¡Policía!
+- ¡Policía!
+
+543
+00:39:12,348 --> 00:39:13,558
+Tarek Mokrani,
+
+544
+00:39:13,600 --> 00:39:15,643
+a las 13:45, usted está arrestado
+
+545
+00:39:15,685 --> 00:39:18,938
+por conspirar
+para cometer actos terroristas.
+
+546
+00:39:18,980 --> 00:39:20,732
+¿Necesita un médico o abogado?
+
+547
+00:39:20,774 --> 00:39:22,484
+Mejor. Hablaré con su jefe.
+
+548
+00:39:29,783 --> 00:39:31,451
+- Como sabe...
+- ¿Está bien?
+
+549
+00:39:32,160 --> 00:39:33,244
+¿Podemos hablar?
+
+550
+00:39:33,870 --> 00:39:35,246
+Tráiganme a Martin Bérieux.
+
+551
+00:39:36,706 --> 00:39:38,583
+Hola. Trabajo para ustedes.
+
+552
+00:39:40,752 --> 00:39:43,963
+¡Tres años encubierto!
+Lo arruinaste en un día.
+
+553
+00:39:44,339 --> 00:39:45,924
+- Lo sé, me disculpo.
+- ¿Te disculpas?
+
+554
+00:39:45,965 --> 00:39:49,010
+Diles a tus muchachos
+que dejen de arruinar nuestro trabajo.
+
+555
+00:39:49,052 --> 00:39:50,887
+Martin, cálmate, por favor.
+
+556
+00:39:50,929 --> 00:39:52,555
+Cuando pongas orden en tu equipo.
+
+557
+00:39:52,597 --> 00:39:53,848
+Tranquilízate, ¿sí?
+
+558
+00:39:54,516 --> 00:39:58,103
+Cuando pongo 20 hombres
+para seguir a un traficante de cocaína,
+
+559
+00:39:58,144 --> 00:40:01,231
+¿te increpo por la incompetencia
+de tu servicio?
+
+560
+00:40:01,272 --> 00:40:02,482
+¿Qué quieres decir?
+
+561
+00:40:02,524 --> 00:40:06,736
+¿Quieres más? ¿Qué información dieron
+tus informantes encubiertos en tres años?
+
+562
+00:40:06,778 --> 00:40:09,489
+No tenía idea de que Mokrani
+trabajaba para Seguridad Interna.
+
+563
+00:40:09,531 --> 00:40:14,244
+No, el problema es que Seguridad Interna
+no sabía que lo estábamos rastreando.
+
+564
+00:40:14,953 --> 00:40:18,748
+No pedimos autorización, no hicimos
+una operación, no nos dieron luz verde.
+
+565
+00:40:18,790 --> 00:40:20,208
+¡Y no hicimos ningún registro!
+
+566
+00:40:21,584 --> 00:40:24,421
+La pregunta es:
+¿de dónde sacaste la dirección?
+
+567
+00:40:26,381 --> 00:40:28,383
+Información de una fuente interna.
+
+568
+00:40:28,425 --> 00:40:29,759
+La verdad, por favor.
+
+569
+00:40:33,596 --> 00:40:34,889
+Lo seguí.
+
+570
+00:40:35,598 --> 00:40:36,808
+¿A quién?
+
+571
+00:40:37,225 --> 00:40:38,268
+A Benkhadra.
+
+572
+00:40:38,768 --> 00:40:42,605
+Vigilancia no podía cubrir la reunión
+con Mokrani, así que lo seguí.
+
+573
+00:40:42,647 --> 00:40:46,568
+Era una pista sólida en una emergencia.
+No sabía que trabajaba para el gobierno.
+
+574
+00:40:46,609 --> 00:40:49,112
+¿Crees que ese es el problema?
+
+575
+00:40:50,447 --> 00:40:53,074
+El problema es la eficiencia
+de nuestro servicio, Inès.
+
+576
+00:40:53,116 --> 00:40:55,577
+Ignoraste todos
+los procedimientos oficiales.
+
+577
+00:40:56,578 --> 00:40:59,497
+En lugar de Mokrani,
+imagina si arrestabas a Abdeslam.
+
+578
+00:41:00,165 --> 00:41:03,293
+Si se entera su abogado,
+no hay control judicial,
+
+579
+00:41:03,334 --> 00:41:04,294
+¿y sabes qué sucede?
+
+580
+00:41:05,336 --> 00:41:06,880
+¿Sabes qué sucede?
+
+581
+00:41:08,298 --> 00:41:10,133
+Lo más probable es que quede libre.
+
+582
+00:41:12,510 --> 00:41:14,596
+Cumplí mi obligación.
+
+583
+00:41:14,637 --> 00:41:16,681
+Ya no eres policía provincial.
+
+584
+00:41:17,307 --> 00:41:20,268
+No improvisamos estando encubiertos.
+¿Comprendes?
+
+585
+00:41:21,644 --> 00:41:25,064
+"Cumplir tu obligación"
+fue lo peor que pudiste hacer.
+
+586
+00:41:26,232 --> 00:41:28,526
+Le da a esa gente una posible salida.
+
+587
+00:41:31,112 --> 00:41:32,572
+- Lo siento, señor.
+- Pero claro.
+
+588
+00:41:34,449 --> 00:41:36,493
+Es la primera y la última vez.
+
+589
+00:41:38,036 --> 00:41:39,078
+Vuelve a trabajar.
+
+590
+00:41:39,120 --> 00:41:41,164
+Reporta en dos horas sobre 197 llamadas.
+
+591
+00:41:45,251 --> 00:41:46,753
+Maldita sea.
+
+592
+00:42:35,385 --> 00:42:36,302
+¿Estás bien?
+
+593
+00:42:38,054 --> 00:42:39,264
+Sí.
+
+594
+00:42:39,973 --> 00:42:41,808
+¿Cuántas declaraciones
+hay que procesar?
+
+595
+00:42:41,850 --> 00:42:44,853
+Nos llegaron 1250 llamadas esta mañana.
+
+596
+00:42:46,980 --> 00:42:48,189
+Está bien.
+
+597
+00:43:00,201 --> 00:43:03,371
+Que la paz esté contigo.
+
+598
+00:43:03,913 --> 00:43:05,665
+¿Khalid también está vinculado con ellos?
+
+599
+00:43:06,040 --> 00:43:08,710
+¿Los hermanos belgas?
+
+600
+00:43:08,752 --> 00:43:11,421
+¿Khalid, el primo de Malik?
+¿El que solía venir aquí?
+
+601
+00:43:11,463 --> 00:43:12,756
+Sí, Ben Ahmet.
+
+602
+00:43:12,797 --> 00:43:15,258
+Al parecer, un emir en Siria lo llamó.
+
+603
+00:43:15,300 --> 00:43:19,262
+El único dios es Alá,
+y Mohama es su Mensajero.
+
+604
+00:43:19,804 --> 00:43:21,431
+En nombre de Alá.
+
+605
+00:43:39,699 --> 00:43:40,867
+Hola, señor.
+
+606
+00:43:40,909 --> 00:43:42,911
+Subdirectorio de Antiterrorismo.
+
+607
+00:43:42,952 --> 00:43:44,621
+¿Qué puedo hacer por usted?
+
+608
+00:43:44,662 --> 00:43:46,706
+Necesito información de Khalid Ben Ahmet.
+
+609
+00:43:51,711 --> 00:43:53,922
+Sé que él iba a su mezquita.
+
+610
+00:43:54,798 --> 00:43:58,218
+Y varias fuentes lo vinculan
+con los ataques del viernes.
+
+611
+00:43:58,927 --> 00:44:00,345
+Cuénteme sobre él.
+
+612
+00:44:00,762 --> 00:44:02,764
+Ojalá tuviera información, señor.
+
+613
+00:44:03,389 --> 00:44:05,058
+Khalid era un buen chico.
+
+614
+00:44:05,517 --> 00:44:07,393
+Pero hace pocos meses,
+se dio vuelta.
+
+615
+00:44:07,727 --> 00:44:09,813
+Se juntó con hermanos
+que se habían descarrilado.
+
+616
+00:44:10,188 --> 00:44:12,607
+Si supiera dónde está, lo diría.
+
+617
+00:44:13,024 --> 00:44:15,360
+Pero hace semanas que nadie lo ve.
+
+618
+00:44:16,528 --> 00:44:17,946
+Ayúdenlo, por favor.
+
+619
+00:44:54,524 --> 00:44:55,817
+Espera.
+
+620
+00:44:57,110 --> 00:44:58,445
+Planeaba llamarte.
+
+621
+00:45:00,613 --> 00:45:02,657
+Tenemos asegurado a Abaaoud.
+
+622
+00:45:02,699 --> 00:45:05,743
+El ministro acaba de llamar.
+Las autoridades están en camino.
+
+623
+00:45:06,703 --> 00:45:09,038
+<i>Los ataques aéreos franceses a Al Raqa,</i>
+
+624
+00:45:09,080 --> 00:45:11,291
+<i>el fuerte de los terroristas
+del Estado Islámico en Siria.</i>
+
+625
+00:45:11,332 --> 00:45:13,960
+<i>Diez cazabombarderos
+arrojaron 20 bombas,</i>
+
+626
+00:45:14,002 --> 00:45:17,464
+<i>apuntaron a polvorines, campos
+de entrenamiento y puestos de mando.</i>
+
+627
+00:45:17,839 --> 00:45:20,467
+<i>Francia no ha llevado a cabo
+semejantes ataques masivos</i>
+
+628
+00:45:20,508 --> 00:45:23,094
+<i>desde los ataques aéreos
+comenzados el 27 de septiembre.</i>
+
+629
+00:45:23,136 --> 00:45:25,597
+<i>El objetivo,
+el belga Abdelhamid Abaaoud,</i>
+
+630
+00:45:25,638 --> 00:45:29,184
+<i>está sospechado de planear
+los ataques del viernes desde Siria.</i>
+
+631
+00:45:29,225 --> 00:45:31,978
+<i>El yihadista fue noticia en enero,</i>
+
+632
+00:45:32,020 --> 00:45:34,731
+<i>cuando logró escapar
+de ser arrestado en Atenas.</i>
+
+633
+00:45:34,773 --> 00:45:38,651
+<i>La muerte de Abaaoud, de ser confirmada,
+será un golpe para el Estado Islámico,</i>
+
+634
+00:45:38,693 --> 00:45:43,239
+<i>ya que era cada vez más influyente
+entre los yihadistas francoparlantes.</i>
+
+635
+00:45:43,281 --> 00:45:45,158
+<i>Hubo una oportunidad...</i>
+
+636
+00:46:26,574 --> 00:46:28,493
+<i>Yo hacía atletismo y...</i>
+
+637
+00:46:29,119 --> 00:46:31,788
+<i>Uno de los eventos era el salto en largo.</i>
+
+638
+00:46:31,830 --> 00:46:32,872
+<i>Luego...</i>
+
+639
+00:46:33,706 --> 00:46:34,666
+<i>arrojamos...</i>
+
+640
+00:46:34,707 --> 00:46:36,209
+Te llamo luego, amor.
+
+641
+00:46:37,502 --> 00:46:39,045
+El archivo de Ben Ahmet.
+
+642
+00:46:39,087 --> 00:46:40,422
+Gracias.
+
+643
+00:46:40,463 --> 00:46:43,299
+Lo tomó la cámara de vigilancia
+en Montargis, el viernes a las 10.
+
+644
+00:46:43,341 --> 00:46:45,927
+- No estuvo en París para los ataques.
+- Está bien.
+
+645
+00:46:45,969 --> 00:46:48,930
+Pero el día 14,
+estuvo buscando un escondite.
+
+646
+00:46:48,972 --> 00:46:50,432
+Su teléfono desapareció del radar
+
+647
+00:46:50,473 --> 00:46:51,641
+a las 11 de anoche.
+
+648
+00:46:51,683 --> 00:46:52,851
+Bien, gracias.
+
+649
+00:47:05,113 --> 00:47:06,781
+Puede que tenga algo.
+
+650
+00:47:08,116 --> 00:47:11,119
+Una muchacha en Saint-Denis
+dice que los terroristas están escondidos
+
+651
+00:47:11,161 --> 00:47:13,413
+en un cruce cerca de Aubervilliers.
+
+652
+00:47:13,455 --> 00:47:14,956
+Están vestidos como vagabundos.
+
+653
+00:47:16,082 --> 00:47:20,420
+Abaaoud y Abdeslam, bla, bla,
+y un detalle curioso. Zapatillas naranjas.
+
+654
+00:47:20,462 --> 00:47:21,337
+¿Y eso?
+
+655
+00:47:21,921 --> 00:47:26,760
+Una víctima mencionó zapatillas naranjas,
+pero no salió en los medios.
+
+656
+00:47:27,260 --> 00:47:31,306
+Dice que el primo de Abaaoud
+está en su casa. Hasna Aït Boulhacen.
+
+657
+00:47:33,349 --> 00:47:34,559
+¿La transcripción?
+
+658
+00:47:37,479 --> 00:47:39,481
+Parece bastante improbable.
+
+659
+00:47:39,522 --> 00:47:41,566
+Pero lo de las zapatillas es raro.
+
+660
+00:47:42,108 --> 00:47:45,945
+Ve qué podemos averiguar de Boulhacen
+y el entorno de la testigo.
+
+661
+00:47:54,162 --> 00:47:55,163
+¿Hola?
+
+662
+00:47:55,205 --> 00:47:57,791
+<i>- Buenas noches. ¿Hablo con Samia Kelhouf?
+</i>- Sí.
+
+663
+00:47:57,832 --> 00:48:00,251
+<i>Capitana Inès Moreau,
+Subdirectorio de Antiterrorismo.</i>
+
+664
+00:48:00,293 --> 00:48:02,420
+<i>¿Usted nos llamó más temprano?</i>
+
+665
+00:48:02,462 --> 00:48:05,465
+¿Por qué tardaron tanto?
+Llamé muchas veces.
+
+666
+00:48:05,507 --> 00:48:07,801
+Sé dónde se esconden los terroristas.
+
+667
+00:48:07,842 --> 00:48:09,135
+<i>Repita eso, señora.</i>
+
+668
+00:48:11,513 --> 00:48:12,680
+<i>¿Señora?</i>
+
+669
+00:48:12,722 --> 00:48:15,183
+Sé dónde están los dos terroristas.
+
+670
+00:48:18,019 --> 00:48:19,354
+NOVIEMBRE
+
+671
+00:48:28,947 --> 00:48:30,406
+Marco, ¿tienes un minuto?
+
+672
+00:48:31,032 --> 00:48:35,370
+Samia, 30 años, residente de Saint-Denis,
+sin antecedentes penales.
+
+673
+00:48:35,411 --> 00:48:38,790
+Tiene a la prima lejana de Abaaoud
+en su casa. No está en los archivos.
+
+674
+00:48:38,832 --> 00:48:40,375
+Hasna Aït Boulhacen.
+
+675
+00:48:40,417 --> 00:48:42,460
+Samia dice que los dos terroristas
+
+676
+00:48:42,502 --> 00:48:45,630
+se esconden debajo del cruce de la A86
+cerca de Aubervilliers.
+
+677
+00:48:45,672 --> 00:48:46,798
+Ella los vio.
+
+678
+00:48:46,840 --> 00:48:48,508
+Uno lleva jeans.
+
+679
+00:48:48,550 --> 00:48:51,803
+El otro es desprolijo, vestido
+con una cazadora y zapatillas naranjas.
+
+680
+00:48:51,845 --> 00:48:53,596
+El problema
+es que identificó a dos personas.
+
+681
+00:48:53,638 --> 00:48:56,766
+Abbaoud seguro, y Abdeslam
+al principio antes de retractarse.
+
+682
+00:48:56,808 --> 00:49:00,228
+Abdeslam está en Bélgica
+y Abaaoud murió en un ataque aéreo.
+
+683
+00:49:00,270 --> 00:49:03,231
+- Lo sé.
+- ¿Lo hace por beneficio personal?
+
+684
+00:49:03,273 --> 00:49:06,151
+Tres testigos hablaron de las zapatillas
+naranjas, y eso nunca se filtró.
+
+685
+00:49:06,192 --> 00:49:07,944
+- Vale la pena escucharla.
+- Bueno.
+
+686
+00:49:07,986 --> 00:49:11,156
+Tráela para que declare.
+
+687
+00:49:13,950 --> 00:49:17,370
+Somos BAC26
+y estamos siguiendo a un Mercedes negro.
+
+688
+00:49:17,412 --> 00:49:20,331
+Vehículo señalado en el archivo,
+estamos siendo discretos.
+
+689
+00:49:20,373 --> 00:49:21,541
+La matrícula es Bravo Charlie
+
+690
+00:49:21,583 --> 00:49:24,627
+<i>2-5-4 India Uniform. Un solo pasajero.</i>
+
+691
+00:49:24,669 --> 00:49:26,087
+<i>Esperamos instrucciones.</i>
+
+692
+00:49:52,864 --> 00:49:54,657
+<i>Primero el impacto,
+luego los rezos.</i>
+
+693
+00:49:54,699 --> 00:49:55,867
+<i>En unos momentos,</i>
+
+694
+00:49:55,909 --> 00:49:59,078
+<i>Francia se detendrá
+y hará un minuto de silencio.</i>
+
+695
+00:49:59,120 --> 00:50:02,707
+<i>Los ciudadanos les rendirán tributo
+a las 130 víctimas asesinadas...</i>
+
+696
+00:51:03,226 --> 00:51:04,185
+¡Ven aquí!
+
+697
+00:51:04,227 --> 00:51:05,437
+¡Alto!
+
+698
+00:51:05,478 --> 00:51:07,439
+- ¡Ven aquí!
+- ¡Policía! ¡Alto!
+
+699
+00:51:07,480 --> 00:51:09,065
+¡Quítense del camino!
+
+700
+00:51:09,107 --> 00:51:10,191
+¡Alto!
+
+701
+00:51:12,152 --> 00:51:13,319
+¡Alto! ¡Policía!
+
+702
+00:51:20,869 --> 00:51:22,370
+¡Sal del auto!
+
+703
+00:51:22,412 --> 00:51:23,455
+¡Sal!
+
+704
+00:51:23,872 --> 00:51:24,998
+¡Suéltenme!
+
+705
+00:51:26,291 --> 00:51:27,208
+¡Estoy limpio!
+
+706
+00:51:27,792 --> 00:51:29,252
+- Las manos.
+- Tranquilo.
+
+707
+00:51:30,086 --> 00:51:31,379
+Khalid Ben Ahmet,
+
+708
+00:51:32,297 --> 00:51:35,300
+¿confirmas ese nombre
+o te llamas Abu lo que sea?
+
+709
+00:51:39,220 --> 00:51:41,014
+¿Jackie Delattre? ¿Te suena?
+
+710
+00:51:46,311 --> 00:51:47,395
+¿No lo conoces?
+
+711
+00:51:50,231 --> 00:51:51,274
+Este hombre.
+
+712
+00:51:52,108 --> 00:51:53,902
+Estuvieron juntos en prisión.
+
+713
+00:51:54,611 --> 00:51:56,321
+Le compraron armas a él.
+
+714
+00:52:00,575 --> 00:52:02,494
+¿Dónde estuviste el 13 de noviembre?
+
+715
+00:52:03,745 --> 00:52:05,663
+Atacan como un rayo, ¿no?
+
+716
+00:52:07,999 --> 00:52:08,958
+Están asustados.
+
+717
+00:52:12,879 --> 00:52:14,631
+Me doy cuenta de que están asustados.
+
+718
+00:52:16,633 --> 00:52:18,927
+Los hermanos les cortarán la garganta...
+
+719
+00:52:18,968 --> 00:52:21,846
+Cuéntanos sobre los dos hombres
+que atacaron los bares.
+
+720
+00:52:21,888 --> 00:52:23,431
+Solo puedo decirles
+
+721
+00:52:23,473 --> 00:52:25,058
+que la mano que los ataca
+
+722
+00:52:25,767 --> 00:52:27,268
+no es cualquier mano.
+
+723
+00:52:28,103 --> 00:52:29,938
+Es la mano de Alá
+
+724
+00:52:30,271 --> 00:52:33,066
+y de su profeta, Mahoma.
+
+725
+00:52:34,234 --> 00:52:35,610
+Y aún no ha terminado.
+
+726
+00:52:35,652 --> 00:52:37,320
+Volverán a atacar.
+
+727
+00:52:38,154 --> 00:52:40,615
+Mis hermanos prófugos
+los matarán a todos,
+
+728
+00:52:40,657 --> 00:52:43,284
+a uno tras otro.
+A ustedes, sus esposas infieles e hijos...
+
+729
+00:52:44,702 --> 00:52:45,787
+¡Fred!
+
+730
+00:52:47,956 --> 00:52:49,833
+No pasa nada, muchachos.
+
+731
+00:52:50,959 --> 00:52:52,377
+¡Detente ahora mismo!
+
+732
+00:52:52,710 --> 00:52:54,129
+¿Qué te pasa?
+
+733
+00:52:54,170 --> 00:52:55,296
+¡Contrólate!
+
+734
+00:52:55,338 --> 00:52:58,550
+Si pierdas la cordura,
+no nos sirves. ¡Vete a tu casa!
+
+735
+00:52:59,008 --> 00:53:01,136
+Contrólate. Piensa.
+
+736
+00:53:01,177 --> 00:53:02,429
+Te necesito.
+
+737
+00:53:02,470 --> 00:53:04,639
+Haz que ese idiota se ponga a hablar.
+
+738
+00:53:17,944 --> 00:53:19,446
+¿Samia Kelhouf?
+
+739
+00:53:19,487 --> 00:53:22,157
+Soy la capitana Moreau.
+Hablamos ayer por teléfono.
+
+740
+00:53:22,949 --> 00:53:26,161
+Sígueme. Voy a revisar tu bolso.
+
+741
+00:53:32,041 --> 00:53:33,626
+Date vuelta y abre los brazos.
+
+742
+00:53:41,134 --> 00:53:42,385
+Voltéate de nuevo.
+
+743
+00:53:50,226 --> 00:53:51,895
+Lo siento, así es el procedimiento.
+
+744
+00:54:01,696 --> 00:54:02,781
+Derecho.
+
+745
+00:54:05,658 --> 00:54:06,618
+Por aquí.
+
+746
+00:54:09,037 --> 00:54:12,415
+Eres Samia Kelhouf,
+nacida el 16 de agosto de 1983,
+
+747
+00:54:12,457 --> 00:54:14,042
+en Epinay-sur-Seine.
+
+748
+00:54:14,084 --> 00:54:15,752
+Nacionalidad francesa.
+
+749
+00:54:15,794 --> 00:54:19,089
+Vives en Rue Paul Eluard 45
+en Saint-Denis,
+
+750
+00:54:19,130 --> 00:54:22,675
+con Hasna Aït Boulhacen,
+quien vive contigo hace dos meses.
+
+751
+00:54:23,635 --> 00:54:24,719
+Adelante.
+
+752
+00:54:26,805 --> 00:54:30,892
+Bueno, eran las 9:30 a 10 de la noche.
+
+753
+00:54:30,934 --> 00:54:35,605
+Llegamos a Aubervilliers en el auto,
+a la rotonda debajo de la A86,
+
+754
+00:54:36,064 --> 00:54:38,024
+y Hasna estaba hablando por teléfono.
+
+755
+00:54:38,858 --> 00:54:41,111
+No sé con quién hablaba,
+
+756
+00:54:41,152 --> 00:54:43,404
+pero era de Bélgica.
+
+757
+00:54:43,446 --> 00:54:45,698
+¿Cómo sabes que hablaba
+con alguien de Bélgica?
+
+758
+00:54:50,912 --> 00:54:52,414
+Vi el número.
+
+759
+00:54:56,251 --> 00:55:00,422
+Dijo que tenía que salir
+a esperar a su primo de 14 años,
+
+760
+00:55:01,089 --> 00:55:03,842
+quien era indigente
+y estaba viviendo en la calle.
+
+761
+00:55:05,009 --> 00:55:06,845
+Llegamos a la entrada del campamento.
+
+762
+00:55:06,886 --> 00:55:08,680
+Él nos vio inmediatamente.
+
+763
+00:55:09,013 --> 00:55:11,891
+Tenía puesta una sudadera negra
+
+764
+00:55:11,933 --> 00:55:13,935
+y zapatillas naranjas.
+
+765
+00:55:15,728 --> 00:55:18,022
+No pude evitarlo, le pregunté:
+
+766
+00:55:18,064 --> 00:55:19,899
+"¿Tú fuiste el de los ataques?".
+
+767
+00:55:21,234 --> 00:55:22,861
+Me miró a los ojos
+
+768
+00:55:23,403 --> 00:55:24,654
+y me dijo: "Sí".
+
+769
+00:55:25,363 --> 00:55:27,240
+Dijo: "Yo fui el de los bares".
+
+770
+00:55:27,574 --> 00:55:30,326
+Y luego dijo: "Vamos a seguir.
+
+771
+00:55:30,368 --> 00:55:33,788
+Atacaremos una comisaría
+o un jardín de infantes en La Défense".
+
+772
+00:55:35,331 --> 00:55:37,709
+Le repetía a Hasna
+que ella podía ayudarlos.
+
+773
+00:55:37,751 --> 00:55:40,253
+Él necesitaba
+un lugar para quedarse y eso.
+
+774
+00:55:41,713 --> 00:55:45,216
+Nos fuimos y regresamos al auto.
+
+775
+00:55:45,717 --> 00:55:48,344
+En el camino, ella llamó a gente
+
+776
+00:55:48,386 --> 00:55:50,221
+para buscarle un lugar para dormir.
+
+777
+00:55:50,764 --> 00:55:54,100
+Y luego nos fuimos para casa.
+
+778
+00:55:59,314 --> 00:56:00,440
+Eso es todo.
+
+779
+00:56:01,566 --> 00:56:03,651
+¿Se encontró algo
+en el allanamiento del auto?
+
+780
+00:56:03,693 --> 00:56:04,569
+Solo sus huellas.
+
+781
+00:56:05,028 --> 00:56:07,197
+- ¿No hay rastros de explosivos?
+- Nada.
+
+782
+00:56:08,239 --> 00:56:10,742
+- Entramos a su galería de fotos.
+- Veamos.
+
+783
+00:56:16,456 --> 00:56:17,999
+Retrocede. Allí.
+
+784
+00:56:21,002 --> 00:56:21,920
+Continúa.
+
+785
+00:56:22,462 --> 00:56:23,505
+Ahí.
+
+786
+00:56:23,546 --> 00:56:24,756
+Agranda ese edificio.
+
+787
+00:56:26,633 --> 00:56:27,634
+Más.
+
+788
+00:56:29,928 --> 00:56:31,971
+Nos enteramos cosas de ti, Ben Ahmet.
+
+789
+00:56:32,388 --> 00:56:35,141
+Un viaje hace cinco años. ¿Te suena?
+
+790
+00:56:36,601 --> 00:56:38,269
+Vete a la mierda, ¿sí?
+
+791
+00:56:38,311 --> 00:56:40,146
+¡Púdrete!
+
+792
+00:56:40,188 --> 00:56:42,023
+¿Eres tú en la foto?
+
+793
+00:56:42,357 --> 00:56:43,274
+Mira.
+
+794
+00:56:44,400 --> 00:56:45,735
+¡Mira!
+
+795
+00:56:45,777 --> 00:56:46,903
+¿Ves eso?
+
+796
+00:56:46,945 --> 00:56:50,365
+Nos llevó un rato,
+pero nos dimos cuenta de que es Isfahan.
+
+797
+00:56:50,406 --> 00:56:52,408
+¿Y mi derecho a una vida privada?
+
+798
+00:56:52,450 --> 00:56:54,160
+Sí, es muy importante.
+
+799
+00:56:55,078 --> 00:56:59,874
+Sería grosero contarles a tus amigos
+sobre tu viaje para ver a los iraníes.
+
+800
+00:56:59,916 --> 00:57:02,961
+No, fui a ver a una chica que conozco.
+Es mi derecho...
+
+801
+00:57:03,002 --> 00:57:04,170
+¿A Shiite?
+
+802
+00:57:04,587 --> 00:57:06,506
+No luce bien.
+
+803
+00:57:06,548 --> 00:57:07,841
+¡Cállate, zorra!
+
+804
+00:57:07,882 --> 00:57:09,551
+Escucha, imbécil.
+
+805
+00:57:10,009 --> 00:57:13,763
+Dime quién lo hizo,
+y no publicaré a tu Shiite en Facebook.
+
+806
+00:57:15,056 --> 00:57:15,974
+¡Habla!
+
+807
+00:57:17,308 --> 00:57:18,977
+Bien, lárgalo.
+
+808
+00:57:19,018 --> 00:57:21,479
+No conozco a la gente que buscan.
+
+809
+00:57:21,521 --> 00:57:22,689
+¿Y las herramientas de Delattre?
+
+810
+00:57:22,730 --> 00:57:24,774
+Para mi celda.
+El 13, yo no estuve en París.
+
+811
+00:57:25,108 --> 00:57:29,237
+Con los ataques, sabía que me buscarían,
+así que escondí las armas.
+
+812
+00:57:29,279 --> 00:57:31,406
+- ¿Sí? ¿Dónde?
+- En un bosque en las provincias.
+
+813
+00:57:31,448 --> 00:57:33,658
+- ¿Dónde?
+- No puedo ubicarlo en un mapa.
+
+814
+00:57:33,700 --> 00:57:35,201
+Me estás mintiendo.
+
+815
+00:57:35,243 --> 00:57:36,119
+Es verdad.
+
+816
+00:57:36,161 --> 00:57:37,620
+¡Dime la verdad! ¡La verdad!
+
+817
+00:57:37,662 --> 00:57:40,999
+Por el profeta Mahoma,
+¡estoy diciendo la verdad!
+
+818
+00:57:43,418 --> 00:57:44,794
+Y Dios es mi testigo.
+
+819
+00:57:45,545 --> 00:57:47,005
+Por la vida del profeta.
+
+820
+00:58:15,116 --> 00:58:16,242
+Ya lo lograremos.
+
+821
+00:58:24,334 --> 00:58:25,627
+Es él.
+
+822
+00:58:25,668 --> 00:58:26,669
+¿Estás segura?
+
+823
+00:58:28,213 --> 00:58:29,172
+Sí, es él.
+
+824
+00:58:29,672 --> 00:58:33,009
+Es más delgado,
+está demacrado, pero es él.
+
+825
+00:58:33,051 --> 00:58:34,385
+¿Él? ¿Abaaoud?
+
+826
+00:58:34,427 --> 00:58:35,929
+Estoy 100 por ciento segura.
+
+827
+00:58:35,970 --> 00:58:37,806
+Lo vi debajo de la A86.
+
+828
+00:58:38,640 --> 00:58:41,142
+Quisiera corroborar esto,
+de ser posible.
+
+829
+00:58:41,559 --> 00:58:43,728
+¿Puedes decirnos por qué fuiste allí?
+
+830
+00:58:44,646 --> 00:58:47,607
+- ¿Y qué cambia eso?
+- ¿Qué cambia?
+
+831
+00:58:47,649 --> 00:58:51,027
+Recibes a la prima de Abaaoud,
+y tres días después de los ataques,
+
+832
+00:58:51,069 --> 00:58:53,446
+te pide que vayas
+a visitar a su primo, y vas.
+
+833
+00:58:53,488 --> 00:58:55,281
+¿No te parece raro?
+
+834
+00:58:55,657 --> 00:58:58,701
+Dijo que su primo
+tenía 14 años, así que...
+
+835
+00:58:59,494 --> 00:59:01,287
+Hasna es prácticamente indigente.
+
+836
+00:59:01,704 --> 00:59:03,498
+No tenía idea de que mentía,
+
+837
+00:59:03,540 --> 00:59:05,667
+de que era una psicópata.
+
+838
+00:59:06,084 --> 00:59:08,253
+Hicimos contacto visual
+en el espejo retrovisor.
+
+839
+00:59:08,294 --> 00:59:11,047
+Cuando dijo
+que le había disparado a la gente...
+
+840
+00:59:11,089 --> 00:59:12,757
+¿El espejo retrovisor?
+Dijiste que se conocieron afuera.
+
+841
+00:59:13,174 --> 00:59:16,428
+Nos conocimos afuera cerca del campamento,
+luego nos subimos a mi auto.
+
+842
+00:59:16,469 --> 00:59:18,763
+- ¿A tu auto?
+- ¿Por qué se metió en tu auto?
+
+843
+00:59:18,805 --> 00:59:19,722
+No lo sé.
+
+844
+00:59:19,764 --> 00:59:22,100
+- Tal vez tenía frío o...
+- ¿Frío?
+
+845
+00:59:25,270 --> 00:59:27,272
+¿De verdad creen que miento?
+
+846
+00:59:27,313 --> 00:59:30,150
+Cuéntanos todo de nuevo.
+No está claro.
+
+847
+00:59:30,608 --> 00:59:32,110
+Primero se conocieron afuera,
+
+848
+00:59:32,152 --> 00:59:34,362
+y luego los tres...
+
+849
+00:59:34,863 --> 00:59:36,114
+¿O los cuatro?
+
+850
+00:59:36,156 --> 00:59:37,657
+- Caminaron hasta tu auto.
+- Sí.
+
+851
+00:59:37,699 --> 00:59:38,700
+¿Tres o cuatro?
+
+852
+00:59:38,741 --> 00:59:41,119
+- ¿Por qué cuatro?
+- El segundo terrorista.
+
+853
+00:59:41,161 --> 00:59:43,747
+Estaba con los drogadictos.
+Mantengan el hilo.
+
+854
+00:59:43,788 --> 00:59:46,875
+Eso intentamos.
+Dices que esa persona era Salah Abdeslam.
+
+855
+00:59:46,916 --> 00:59:49,544
+- Y él nunca salió del campamento.
+- Claro que sí.
+
+856
+00:59:49,586 --> 00:59:51,546
+Él salió y lo vi...
+
+857
+00:59:51,588 --> 00:59:53,214
+- ¿Desde el auto o afuera?
+- Desde afuera.
+
+858
+00:59:53,256 --> 00:59:54,299
+¿Segura?
+
+859
+00:59:54,340 --> 00:59:56,009
+Estaba en el auto, no...
+
+860
+00:59:56,050 --> 00:59:57,552
+Espera, estaba en el auto.
+
+861
+00:59:57,594 --> 00:59:59,179
+- ¿Estabas en el auto?
+- Sí.
+
+862
+00:59:59,220 --> 01:00:00,805
+Ellos estaban afuera.
+
+863
+01:00:00,847 --> 01:00:02,891
+Y luego vi cuando Hasna...
+
+864
+01:00:03,933 --> 01:00:07,645
+Eso es, cuando Hasna salió del auto
+con su primo.
+
+865
+01:00:07,687 --> 01:00:10,690
+Los vi a los tres hablando
+afuera del campamento,
+
+866
+01:00:10,732 --> 01:00:13,651
+pero no los veía bien. Estaba oscuro.
+
+867
+01:00:14,944 --> 01:00:17,322
+- No tuve tiempo de verlos.
+- Qué pena.
+
+868
+01:00:18,031 --> 01:00:20,074
+¿Creen que estoy disfrutando esto?
+
+869
+01:00:21,159 --> 01:00:22,577
+Eso creen, ¿no?
+
+870
+01:00:22,619 --> 01:00:24,746
+No entiendo a qué quieren llegar con esto.
+
+871
+01:00:24,788 --> 01:00:26,247
+Empecemos desde el principio.
+
+872
+01:00:26,289 --> 01:00:28,458
+¿Al hombre que dices
+que es Abdelhamid Abaaoud
+
+873
+01:00:28,500 --> 01:00:32,170
+lo oíste pedirle a Hasna
+que le buscara un lugar para esconderse?
+
+874
+01:00:32,212 --> 01:00:36,132
+Sí, claramente. Un lugar
+para esconderse a cambio de dinero luego.
+
+875
+01:00:36,174 --> 01:00:38,426
+¿Sabes si le encontró un lugar?
+
+876
+01:00:38,468 --> 01:00:40,220
+No dijo nada, pero supongo que sí.
+
+877
+01:00:40,261 --> 01:00:43,807
+¿Tan fácilmente?
+Tú la recibiste porque no tenía adónde ir.
+
+878
+01:00:43,848 --> 01:00:45,058
+Llamó a algunas personas.
+
+879
+01:00:45,100 --> 01:00:47,143
+- ¿A quién?
+- No lo sé.
+
+880
+01:00:47,185 --> 01:00:49,979
+Sé que llamó a gente,
+a su familia...
+
+881
+01:00:50,021 --> 01:00:51,815
+¿A quién de su familia?
+
+882
+01:00:51,856 --> 01:00:54,567
+Por favor, no me hablen
+como si fuera una criminal.
+
+883
+01:00:55,652 --> 01:00:57,153
+Yo no hice nada malo.
+
+884
+01:00:57,195 --> 01:00:58,279
+Tal vez sí.
+
+885
+01:00:59,364 --> 01:01:01,366
+- ¿Es una broma?
+- Es muy importante.
+
+886
+01:01:01,407 --> 01:01:03,618
+Tienes que ser lo más precisa posible.
+
+887
+01:01:03,660 --> 01:01:08,665
+¿Por qué Abaaoud, un pez gordo del ISIS,
+vive debajo de una autopista?
+
+888
+01:01:08,706 --> 01:01:11,459
+Y la única persona
+a la que puede llamar para pedir ayuda
+
+889
+01:01:11,501 --> 01:01:14,254
+es la perdedora de su prima
+y la buenita de su amiga.
+
+890
+01:01:22,095 --> 01:01:23,304
+No lo sé.
+
+891
+01:01:23,346 --> 01:01:25,014
+No sabes mucho.
+
+892
+01:01:41,489 --> 01:01:42,949
+Hablaré con Fred.
+
+893
+01:01:42,991 --> 01:01:45,952
+Ve con tu equipo discretamente a la A86.
+
+894
+01:01:46,327 --> 01:01:47,328
+Inès.
+
+895
+01:01:47,370 --> 01:01:48,913
+Discretamente, nada más.
+
+896
+01:02:08,933 --> 01:02:10,393
+Hora 16:01.
+
+897
+01:02:10,435 --> 01:02:12,896
+Llegada a la locación brindada
+por la testigo. Rue des Bergeries.
+
+898
+01:02:13,772 --> 01:02:14,981
+Nada para informar.
+
+899
+01:03:15,417 --> 01:03:16,418
+Jefe...
+
+900
+01:03:17,168 --> 01:03:18,545
+- Disfruta.
+- Gracias.
+
+901
+01:03:28,805 --> 01:03:30,181
+Mira, las matrículas.
+
+902
+01:03:31,558 --> 01:03:34,269
+Hora 20:16. Auto con matrícula belga
+en la Rue des Bergeries.
+
+903
+01:03:34,310 --> 01:03:36,938
+Matrícula 9 Oscar Uniform Yankee.
+
+904
+01:03:36,980 --> 01:03:37,981
+4-6-2.
+
+905
+01:03:38,022 --> 01:03:39,691
+Regresamos a la base.
+
+906
+01:03:41,943 --> 01:03:43,069
+Un escondite ideal.
+
+907
+01:03:43,653 --> 01:03:44,779
+Remoto, asqueroso.
+
+908
+01:03:45,238 --> 01:03:47,907
+Hay una mezcla de indigentes,
+inmigrantes y drogadictos.
+
+909
+01:03:47,949 --> 01:03:50,994
+Cuando nos íbamos,
+llegó un auto con matrícula belga.
+
+910
+01:03:51,035 --> 01:03:53,329
+Estamos analizándolo,
+pero aún no encontramos nada.
+
+911
+01:03:53,872 --> 01:03:55,039
+Marco, ¿qué opinas?
+
+912
+01:03:55,915 --> 01:03:57,876
+Es frágil, hasta poco probable.
+
+913
+01:03:58,585 --> 01:04:03,214
+Samia, la testigo, nos dio
+información interesante que coincide.
+
+914
+01:04:03,256 --> 01:04:06,593
+Pero no puedo dejar de pensar
+que es una trampa.
+
+915
+01:04:07,051 --> 01:04:09,471
+Tal vez la manipularon
+para que nos engañara.
+
+916
+01:04:09,512 --> 01:04:10,972
+Para alejarnos de los atacantes.
+
+917
+01:04:12,515 --> 01:04:14,684
+Estamos exhaustos, Fred. Agotados.
+
+918
+01:04:14,726 --> 01:04:15,685
+Entonces...
+
+919
+01:04:16,311 --> 01:04:20,356
+Si por alguna razón
+está mintiéndonos o manipulándonos,
+
+920
+01:04:20,774 --> 01:04:21,649
+estamos arruinados.
+
+921
+01:04:23,276 --> 01:04:24,235
+¿Inès?
+
+922
+01:04:25,153 --> 01:04:26,404
+¿Qué presientes?
+
+923
+01:04:29,657 --> 01:04:30,784
+Yo le creo.
+
+924
+01:04:30,825 --> 01:04:31,826
+¿Por qué?
+
+925
+01:04:33,995 --> 01:04:36,539
+Conocí a muchas Samias en los proyectos.
+
+926
+01:04:37,123 --> 01:04:40,877
+Suelen esquivar estos temas.
+Corrió un gran riesgo al venir aquí.
+
+927
+01:04:43,421 --> 01:04:45,340
+Creo que dice la verdad.
+
+928
+01:04:45,715 --> 01:04:47,592
+Pero se presume que Abaaoud está muerto.
+
+929
+01:04:47,634 --> 01:04:49,886
+Ella recibió a la prima hace semanas
+
+930
+01:04:49,928 --> 01:04:52,138
+y dice que habló con él en el escondite.
+
+931
+01:04:52,472 --> 01:04:54,766
+También habló de las zapatillas naranjas
+
+932
+01:04:54,808 --> 01:04:56,601
+y dice que Abaaoud planea otro ataque.
+
+933
+01:04:56,643 --> 01:04:58,436
+- ¿Sabemos algo de la testigo?
+- No.
+
+934
+01:04:59,062 --> 01:05:02,816
+No hay información de ella
+ni de su relación con Abaaoud y la prima.
+
+935
+01:05:04,317 --> 01:05:05,819
+Las pistas más escasas.
+
+936
+01:05:05,860 --> 01:05:07,403
+¿Tú qué crees?
+
+937
+01:05:08,321 --> 01:05:10,448
+Creo que podemos ignorar a la testigo.
+
+938
+01:05:13,326 --> 01:05:15,787
+- También creo que es peligrosa.
+- No nos queda otra opción.
+
+939
+01:05:15,829 --> 01:05:17,539
+Tenemos que hacerlo, Fred.
+
+940
+01:05:18,748 --> 01:05:20,583
+Pondré a Investigación a trabajar.
+
+941
+01:05:21,042 --> 01:05:22,752
+También iré a ver a los marroquíes.
+
+942
+01:05:23,044 --> 01:05:25,463
+Están vigilando al tío de Abaaoud.
+
+943
+01:05:31,970 --> 01:05:33,930
+NOVIEMBRE
+
+944
+01:05:56,453 --> 01:05:57,454
+<i>Movimiento.</i>
+
+945
+01:05:58,997 --> 01:06:00,623
+<i>Djibril, va para tu ubicación.</i>
+
+946
+01:06:06,504 --> 01:06:09,007
+Foued, no la pierdas de vista.
+
+947
+01:06:41,915 --> 01:06:44,459
+Pondremos micrófonos en el apartamento.
+No tardaremos mucho.
+
+948
+01:06:48,088 --> 01:06:50,256
+- ¿Ella usa esta computadora?
+- Es mía.
+
+949
+01:06:50,298 --> 01:06:51,841
+¿Tuya? ¿Ella nunca la toca?
+
+950
+01:06:52,300 --> 01:06:53,802
+- No.
+- Muéstrame su habitación.
+
+951
+01:06:53,843 --> 01:06:55,470
+<i>- Por favor.
+- Sí, claro.</i>
+
+952
+01:06:56,221 --> 01:06:57,263
+<i>Ahí está.</i>
+
+953
+01:06:57,847 --> 01:06:59,516
+<i>Lamento el desorden.</i>
+
+954
+01:06:59,849 --> 01:07:02,602
+No toques nada,
+eso le hará saber que estuvimos aquí.
+
+955
+01:07:03,019 --> 01:07:06,356
+No entiendo por qué no lo arrestan
+debajo de la autopista.
+
+956
+01:07:06,397 --> 01:07:07,774
+¿Por qué perder el tiempo?
+
+957
+01:07:07,816 --> 01:07:09,651
+- Listo.
+- Bien, gracias.
+
+958
+01:07:09,692 --> 01:07:11,277
+Yo me ocupo de ahora en más.
+
+959
+01:08:20,263 --> 01:08:22,432
+Para una transacción. Desde Bélgica.
+
+960
+01:08:34,402 --> 01:08:36,362
+MARRUECOS
+
+961
+01:08:55,423 --> 01:08:58,468
+¡Desciendan! ¡Ahí está!
+
+962
+01:08:58,510 --> 01:09:00,220
+¡Muévanse!
+
+963
+01:09:00,261 --> 01:09:01,805
+- ¡Vamos!
+- ¡Deténganse, por favor!
+
+964
+01:09:01,846 --> 01:09:04,140
+- ¡Vamos!
+- ¡Yo no hice nada!
+
+965
+01:09:04,182 --> 01:09:06,601
+- ¡Ve adentro!
+- ¡Cállate!
+
+966
+01:09:09,521 --> 01:09:10,647
+¿Sí, Héloïse?
+
+967
+01:09:10,688 --> 01:09:13,525
+Estoy por ir a Marruecos.
+Arrestaron al tío de Abaaoud.
+
+968
+01:09:14,442 --> 01:09:17,237
+Dice que solo hablará
+con el Antiterrorismo de Francia.
+
+969
+01:09:17,278 --> 01:09:18,530
+Te mantendré informada.
+
+970
+01:09:43,179 --> 01:09:44,973
+Sofia, date prisa. Hay mucha gente.
+
+971
+01:09:45,974 --> 01:09:47,517
+<i>Ve.</i>
+
+972
+01:09:56,985 --> 01:09:58,528
+Benoit, se acerca a tu ubicación.
+
+973
+01:09:58,570 --> 01:09:59,821
+<i>Te toca. Buen trabajo.</i>
+
+974
+01:10:14,085 --> 01:10:15,211
+Disculpe, señora.
+
+975
+01:10:15,253 --> 01:10:16,588
+¿Dónde está?
+
+976
+01:10:16,629 --> 01:10:18,465
+<i>- Djib, ¿la ves?
+</i>- Le perdí el rastro.
+
+977
+01:10:21,718 --> 01:10:22,635
+La veo.
+
+978
+01:10:39,778 --> 01:10:41,571
+No es ella. ¡Maldición!
+
+979
+01:10:41,613 --> 01:10:42,697
+<i>Kader, Rudy...</i>
+
+980
+01:10:42,989 --> 01:10:45,575
+<i>La perdimos.
+Podría estar yendo para su ubicación.</i>
+
+981
+01:10:45,617 --> 01:10:47,786
+Inès, ven para aquí.
+Perdimos a Hasna.
+
+982
+01:10:47,827 --> 01:10:48,787
+Copiado.
+
+983
+01:10:48,828 --> 01:10:50,038
+- La perdieron.
+- ¿Qué?
+
+984
+01:10:50,080 --> 01:10:51,247
+<i>Perdieron a Hasna.</i>
+
+985
+01:10:51,289 --> 01:10:52,373
+Mierda.
+
+986
+01:10:52,707 --> 01:10:53,917
+<i>¿Puedo ayudar en algo?</i>
+
+987
+01:10:53,958 --> 01:10:55,376
+<i>No, yo me ocupo.</i>
+
+988
+01:10:56,461 --> 01:10:58,546
+- Juntaré esto.
+- Por favor.
+
+989
+01:11:02,383 --> 01:11:03,551
+<i>¿Me copias?</i>
+
+990
+01:11:03,593 --> 01:11:05,845
+<i>¿Inès?</i>
+
+991
+01:11:09,724 --> 01:11:11,559
+<i>Unidades, estamos arruinados.</i>
+
+992
+01:11:11,601 --> 01:11:12,560
+<i>¡Deténganse!</i>
+
+993
+01:11:12,602 --> 01:11:14,062
+¡Maldición!
+
+994
+01:11:15,271 --> 01:11:16,731
+Mierda.
+
+995
+01:11:17,982 --> 01:11:20,151
+Inès, Hasna está entrando.
+¡Sal ahora mismo!
+
+996
+01:11:21,152 --> 01:11:23,113
+<i>¿Me oyes? ¿Inès?</i>
+
+997
+01:11:23,154 --> 01:11:24,197
+¿Inès?
+
+998
+01:11:24,239 --> 01:11:25,740
+<i>No puedo ahora mismo.</i>
+
+999
+01:11:26,116 --> 01:11:27,742
+¿Qué mierda hace?
+
+1000
+01:11:27,784 --> 01:11:30,078
+SDAT6 para SDAT28,
+Kader se acerca.
+
+1001
+01:11:30,120 --> 01:11:31,412
+Dile que se vaya.
+
+1002
+01:11:31,454 --> 01:11:33,248
+No puedo. Se fue sin auriculares.
+
+1003
+01:11:33,289 --> 01:11:34,332
+¡Disculpa!
+
+1004
+01:11:34,374 --> 01:11:36,584
+Disculpa, hermana, un segundo.
+
+1005
+01:11:36,626 --> 01:11:38,420
+Mi amigo Aziz Melkoum vive aquí.
+
+1006
+01:11:38,461 --> 01:11:40,880
+- Pero no hay buzón. ¿Lo conoces?
+- No.
+
+1007
+01:11:40,922 --> 01:11:42,257
+Por favor, ayúdame.
+
+1008
+01:11:42,298 --> 01:11:44,634
+Tiene mi tarea para la universidad...
+
+1009
+01:11:44,676 --> 01:11:46,136
+¿Dónde estaba esto?
+
+1010
+01:11:46,177 --> 01:11:49,722
+<i>Kader se le acercó a Hasna
+en el pasillo. ¡Sal de ahí!</i>
+
+1011
+01:11:49,764 --> 01:11:52,058
+- Ya termino. ¡Dale!
+- Tengo que terminar.
+
+1012
+01:11:52,100 --> 01:11:53,143
+¡Sal de aquí!
+
+1013
+01:11:53,184 --> 01:11:55,687
+¿No lo entiendes?
+No tengo tiempo. ¡Vete!
+
+1014
+01:11:55,728 --> 01:11:58,231
+- Lo siento...
+- ¡Lárgate!
+
+1015
+01:11:58,273 --> 01:11:59,441
+- ¿Ya estamos?
+- Sí.
+
+1016
+01:11:59,899 --> 01:12:01,359
+Ve.
+
+1017
+01:12:01,401 --> 01:12:02,861
+¡Vete de aquí!
+
+1018
+01:12:08,575 --> 01:12:09,951
+- No me toques.
+- ¡Lo siento!
+
+1019
+01:12:09,993 --> 01:12:11,327
+No tengo tiempo.
+
+1020
+01:12:12,203 --> 01:12:13,830
+No lo conozco. ¡Lárgate!
+
+1021
+01:12:15,290 --> 01:12:17,083
+Sarah, ya estamos bien.
+Inès pudo salir.
+
+1022
+01:12:18,501 --> 01:12:19,419
+Kader también.
+
+1023
+01:12:20,628 --> 01:12:21,713
+Cielos, chicos.
+
+1024
+01:12:30,972 --> 01:12:32,891
+- Adelante, comandante.
+- Gracias.
+
+1025
+01:12:33,975 --> 01:12:34,976
+Hola.
+
+1026
+01:12:35,727 --> 01:12:38,229
+Soy comandante del Subdirectorio
+de Antiterrorismo francés.
+
+1027
+01:12:38,813 --> 01:12:40,231
+Tú vete de aquí.
+
+1028
+01:12:40,273 --> 01:12:41,483
+Cállate.
+
+1029
+01:12:41,816 --> 01:12:42,901
+¿Por qué?
+
+1030
+01:12:42,942 --> 01:12:44,903
+No quiero que me escuche ningún marroquí.
+
+1031
+01:12:44,944 --> 01:12:46,905
+Habla conmigo y estarás bien.
+
+1032
+01:12:47,489 --> 01:12:49,949
+- Hablaré cuando me den garantías.
+- No.
+
+1033
+01:12:49,991 --> 01:12:51,618
+Si te niegas a hablar,
+
+1034
+01:12:51,951 --> 01:12:53,661
+me vuelvo a subir al avión.
+
+1035
+01:12:56,498 --> 01:12:58,208
+Mi sobrino sigue vivo.
+
+1036
+01:12:59,626 --> 01:13:00,752
+Convénceme.
+
+1037
+01:13:01,711 --> 01:13:02,796
+Quiero la residencia.
+
+1038
+01:13:03,338 --> 01:13:05,173
+E inmunidad.
+
+1039
+01:13:05,882 --> 01:13:07,175
+No puedo prometer eso.
+
+1040
+01:13:07,675 --> 01:13:09,552
+Pero si quieres,
+
+1041
+01:13:09,886 --> 01:13:13,056
+puedo ayudarte a mudarte a Francia.
+
+1042
+01:13:14,766 --> 01:13:17,352
+Prométeme que no matarán a mi sobrino.
+
+1043
+01:13:18,061 --> 01:13:20,230
+Es posible que tu sobrino
+haya muerto en Sitia.
+
+1044
+01:13:22,232 --> 01:13:23,274
+No.
+
+1045
+01:13:29,489 --> 01:13:30,824
+Dime todo.
+
+1046
+01:13:36,329 --> 01:13:37,205
+¿Inès?
+
+1047
+01:13:37,247 --> 01:13:40,542
+El tío confirma que Abaaoud
+estuvo en Bélgica hace dos semanas.
+
+1048
+01:13:40,583 --> 01:13:43,294
+Hablaron por teléfono,
+y pudimos comprobar que es verdad.
+
+1049
+01:13:43,837 --> 01:13:45,547
+Debe ser él
+quien está debajo de la A86.
+
+1050
+01:13:45,588 --> 01:13:48,550
+Necesitamos la dirección
+de la casa que encontró Hasna.
+
+1051
+01:13:48,883 --> 01:13:50,760
+Habla con Samia.
+
+1052
+01:13:50,802 --> 01:13:52,470
+- Cuento contigo.
+<i>- Entendido.</i>
+
+1053
+01:13:52,971 --> 01:13:57,809
+<i>Multitudes de todo el mundo rinden tributo
+a las víctimas de los ataques en París.</i>
+
+1054
+01:13:57,851 --> 01:14:00,270
+<i>En Londres,
+la plaza Trafalgar está repleta...</i>
+
+1055
+01:14:13,950 --> 01:14:16,786
+TE ENCUENTRO EN EL CUARTO DE BASURA.
+BORRA ESTE MENSAJE.
+
+1056
+01:14:20,915 --> 01:14:22,417
+BORRAR
+
+1057
+01:14:36,347 --> 01:14:38,516
+Si vamos abajo de la autopista,
+
+1058
+01:14:38,558 --> 01:14:40,435
+hay un 50 % de probabilidades
+de que escapen.
+
+1059
+01:14:40,477 --> 01:14:44,564
+No sabemos cuántos están ahí.
+¿Tienen refuerzos? ¿Armas pesadas?
+
+1060
+01:14:45,064 --> 01:14:47,317
+Tendríamos que entrar
+al campamento para saberlo,
+
+1061
+01:14:47,358 --> 01:14:50,028
+pero es probable que se inmole allí mismo
+
+1062
+01:14:50,069 --> 01:14:51,488
+y mate vidas inocentes.
+
+1063
+01:14:51,946 --> 01:14:55,116
+Por eso necesitamos la dirección, Samia.
+
+1064
+01:14:55,158 --> 01:14:56,993
+No tengo la dirección.
+
+1065
+01:14:57,035 --> 01:14:58,953
+Arresten a Hasna. Ella la sabe.
+
+1066
+01:14:58,995 --> 01:15:02,165
+Si la arrestamos, sabrán que los buscamos.
+Perderemos la ventaja.
+
+1067
+01:15:03,041 --> 01:15:05,210
+Sé que tu situación es difícil.
+
+1068
+01:15:05,251 --> 01:15:06,586
+Ayúdanos una vez más.
+
+1069
+01:15:06,628 --> 01:15:08,546
+Tienes que conseguir la dirección.
+
+1070
+01:15:08,588 --> 01:15:12,008
+Ese es su trabajo, no el mío.
+No tiene nada que ver conmigo.
+
+1071
+01:15:12,050 --> 01:15:13,176
+- Lo sé.
+- ¿Entonces?
+
+1072
+01:15:13,218 --> 01:15:15,970
+Tienes que hacerlo,
+es la única manera.
+
+1073
+01:15:16,012 --> 01:15:16,930
+¡Mierda!
+
+1074
+01:15:16,971 --> 01:15:19,974
+Eres valiente, puedes hacerlo.
+
+1075
+01:15:20,558 --> 01:15:21,810
+Hazlo.
+
+1076
+01:15:23,728 --> 01:15:26,231
+¿Y qué pasará con Hasna?
+
+1077
+01:15:26,272 --> 01:15:27,899
+Tranquila, no estamos tras ella.
+
+1078
+01:15:28,441 --> 01:15:30,485
+Después de esto,
+te ayudaremos en lo que quieras.
+
+1079
+01:15:30,860 --> 01:15:32,237
+Estaremos para ti.
+
+1080
+01:15:33,905 --> 01:15:36,199
+- ¿Quieren ayudarme?
+- Lo prometo.
+
+1081
+01:15:36,241 --> 01:15:38,284
+No daremos nombres
+y nada se vinculará a ti.
+
+1082
+01:15:38,326 --> 01:15:40,286
+Dame la dirección, entraremos...
+
+1083
+01:15:40,578 --> 01:15:42,622
+y esto será historia para ti.
+
+1084
+01:15:42,664 --> 01:15:45,542
+No tienes de qué preocuparte,
+lo prometo.
+
+1085
+01:15:45,583 --> 01:15:48,294
+Lo prometo. Confía en mí.
+
+1086
+01:15:50,672 --> 01:15:52,132
+Estamos muy cerca.
+
+1087
+01:15:52,173 --> 01:15:53,174
+Mierda.
+
+1088
+01:16:00,014 --> 01:16:01,141
+Lo intentaré.
+
+1089
+01:16:02,350 --> 01:16:04,519
+No puedo garantizar nada,
+pero lo intentaré.
+
+1090
+01:16:04,561 --> 01:16:06,187
+Intentaré conseguir la dirección.
+
+1091
+01:17:11,252 --> 01:17:12,420
+¿Qué sucede?
+
+1092
+01:17:14,130 --> 01:17:15,256
+Nada.
+
+1093
+01:17:17,300 --> 01:17:18,510
+¿Te hice algo?
+
+1094
+01:17:20,804 --> 01:17:21,971
+Samia...
+
+1095
+01:17:24,849 --> 01:17:28,228
+Tenemos razones para creer
+que otro ataque es inminente.
+
+1096
+01:17:28,603 --> 01:17:32,482
+Como prueba, tenemos una transferencia
+de Hasna Aït Boulhacen
+
+1097
+01:17:32,524 --> 01:17:35,652
+dándole dinero a un terrorista
+desde Bélgica.
+
+1098
+01:17:35,693 --> 01:17:39,614
+La testigo indica que está armado
+al menos con un chaleco explosivo,
+
+1099
+01:17:39,656 --> 01:17:43,993
+y en las próximas horas,
+atacará en La Défense, una comisaría
+
+1100
+01:17:44,327 --> 01:17:45,537
+o un jardín de infantes.
+
+1101
+01:17:46,913 --> 01:17:48,373
+Daré aviso al Elíseo.
+
+1102
+01:17:49,624 --> 01:17:52,043
+<i>Los llevaré al apartamento
+a las 9 o 10 p. m.</i>
+
+1103
+01:17:52,085 --> 01:17:53,586
+<i>Tengo dinero para un taxi ahora.</i>
+
+1104
+01:17:54,212 --> 01:17:56,548
+<i>¿No pueden ir solos?
+¿Por qué te necesitan?</i>
+
+1105
+01:17:56,589 --> 01:17:58,550
+<i>- Es mi primo.
+- ¿Y qué?</i>
+
+1106
+01:17:58,591 --> 01:18:01,928
+¿Por qué tienes que ir?
+¿Por qué involucrarte en esto?
+
+1107
+01:18:01,970 --> 01:18:03,096
+No lo entiendo, Hasna.
+
+1108
+01:18:09,269 --> 01:18:12,272
+No te quedes a dormir.
+¿Dónde queda? Te iré a buscar.
+
+1109
+01:18:12,313 --> 01:18:14,023
+- Estás actuando raro.
+- Te iré a buscar.
+
+1110
+01:18:14,065 --> 01:18:16,818
+¿Qué estás diciendo?
+¿Me vas a delatar?
+
+1111
+01:18:16,860 --> 01:18:20,321
+¿Hablas en serio?
+Recuerda que vives en mi casa.
+
+1112
+01:18:20,363 --> 01:18:21,698
+Te comparto todo lo que tengo,
+
+1113
+01:18:21,739 --> 01:18:23,992
+me llevas con los hombres
+más buscados de Francia.
+
+1114
+01:18:24,033 --> 01:18:27,245
+Te ayudo y confío en ti,
+¿y dudas de mí?
+
+1115
+01:18:27,287 --> 01:18:29,789
+Vete de mi casa si desconfías de mí.
+
+1116
+01:18:31,708 --> 01:18:32,959
+Deja de llorar.
+
+1117
+01:18:35,128 --> 01:18:36,755
+Me voy a morir.
+
+1118
+01:18:36,796 --> 01:18:40,508
+No te vas a morir, confía en mí.
+Tendrás una vida hermosa.
+
+1119
+01:18:40,550 --> 01:18:43,219
+- No te vas a morir...
+- ¿Qué es lo que no entiendes?
+
+1120
+01:18:43,261 --> 01:18:44,971
+Jamás tendré una vida hermosa.
+
+1121
+01:18:45,305 --> 01:18:46,639
+¿No lo entiendes?
+
+1122
+01:18:47,849 --> 01:18:50,727
+<i>- No tiene sentido.
+- Basta, por favor. Confía en mí.</i>
+
+1123
+01:18:50,769 --> 01:18:52,395
+<i>Basta, tranquila.</i>
+
+1124
+01:18:52,937 --> 01:18:54,147
+<i>Salvaré a mi primo.</i>
+
+1125
+01:18:54,522 --> 01:18:55,857
+<i>Salvaré a mi primo.</i>
+
+1126
+01:18:55,899 --> 01:18:58,693
+<i>Hará lo que tenga que hacer
+y se convertirá en un shahid.</i>
+
+1127
+01:18:59,152 --> 01:19:00,695
+<i>Si Alá quiere, iré al paraíso.</i>
+
+1128
+01:19:01,196 --> 01:19:02,447
+<i>Hasna, basta.</i>
+
+1129
+01:19:03,156 --> 01:19:04,574
+<i>Basta de hablar así.</i>
+
+1130
+01:19:05,074 --> 01:19:08,119
+Muéstrame un poco de confianza.
+Confía en mí.
+
+1131
+01:19:10,830 --> 01:19:12,207
+Perdóname, hermana.
+
+1132
+01:19:12,248 --> 01:19:13,541
+Por favor, perdóname.
+
+1133
+01:19:16,127 --> 01:19:17,670
+Hasna, basta, por favor.
+
+1134
+01:19:17,712 --> 01:19:19,005
+Basta.
+
+1135
+01:19:20,215 --> 01:19:21,466
+Basta, por favor.
+
+1136
+01:19:22,342 --> 01:19:23,968
+No puedes arruinar tu vida.
+
+1137
+01:19:26,012 --> 01:19:28,515
+Si quieres irme a buscar,
+te enviaré un mensaje.
+
+1138
+01:19:29,432 --> 01:19:30,600
+Te enviaré un mensaje.
+
+1139
+01:19:32,435 --> 01:19:33,895
+Mouss encontró la casa.
+
+1140
+01:19:34,437 --> 01:19:36,231
+<i>Está en Rue du Corbillon 8,</i>
+
+1141
+01:19:36,272 --> 01:19:37,482
+<i>en Saint-Denis.</i>
+
+1142
+01:19:37,524 --> 01:19:38,441
+Todas las unidades...
+
+1143
+01:19:38,483 --> 01:19:40,026
+Reconocimiento en Rue du Corbillon 8,
+
+1144
+01:19:40,068 --> 01:19:41,236
+<i>en Saint-Denis.</i>
+
+1145
+01:19:41,277 --> 01:19:43,238
+<i>SDAT95, mantengan vigilada a Hasna.</i>
+
+1146
+01:19:43,655 --> 01:19:45,281
+Entendido. Estamos en camino.
+
+1147
+01:22:05,171 --> 01:22:06,297
+Ya podemos salir.
+
+1148
+01:22:07,715 --> 01:22:09,134
+Este es el lugar.
+
+1149
+01:22:09,175 --> 01:22:10,218
+El francotirador está aquí.
+
+1150
+01:22:10,260 --> 01:22:12,971
+Los equipos de vigilancia
+están aquí, aquí y aquí.
+
+1151
+01:22:13,012 --> 01:22:14,514
+Aquí están las unidades de intervención.
+
+1152
+01:22:14,556 --> 01:22:15,849
+Muy bien.
+
+1153
+01:22:28,236 --> 01:22:29,779
+Vehículo acercándose.
+
+1154
+01:22:30,530 --> 01:22:33,700
+<i>- Es un BMW.
+</i>- Está entrando a la rotonda.
+
+1155
+01:22:39,330 --> 01:22:41,291
+¿Qué hace? Hay prostitución.
+
+1156
+01:22:41,708 --> 01:22:43,001
+<i>Y tráfico de drogas.</i>
+
+1157
+01:22:43,918 --> 01:22:47,130
+<i>Sí, están hablando.
+No está claro qué está pasando.</i>
+
+1158
+01:22:48,381 --> 01:22:49,758
+¿Puedes identificar a alguno?
+
+1159
+01:22:50,341 --> 01:22:51,384
+<i>Negativo.</i>
+
+1160
+01:22:52,177 --> 01:22:53,470
+Hay movimiento.
+
+1161
+01:22:53,928 --> 01:22:54,888
+Se están escondiendo.
+
+1162
+01:22:55,388 --> 01:22:56,848
+Se están yendo.
+
+1163
+01:23:15,575 --> 01:23:17,827
+SDAT52, taxi acercándose.
+
+1164
+01:23:17,869 --> 01:23:21,790
+<i>Matrícula Alpha Delta 2-1-9.</i>
+
+1165
+01:23:21,831 --> 01:23:23,750
+<i>Delta Oscar. Cambio.</i>
+
+1166
+01:23:23,792 --> 01:23:25,251
+Taxi.
+
+1167
+01:23:25,293 --> 01:23:26,419
+Taxi.
+
+1168
+01:23:26,461 --> 01:23:28,963
+<i>Su teléfono aparece en el radar.
+Debe ser ella en el taxi.</i>
+
+1169
+01:23:30,340 --> 01:23:31,758
+<i>Está entrando a la rotonda.</i>
+
+1170
+01:23:33,134 --> 01:23:34,511
+<i>Parece que se está deteniendo.</i>
+
+1171
+01:23:35,678 --> 01:23:36,846
+<i>El taxi se detuvo.</i>
+
+1172
+01:23:39,432 --> 01:23:41,434
+No veo nada. Hay mucha gente.
+
+1173
+01:23:41,476 --> 01:23:42,477
+No hay visibilidad.
+
+1174
+01:23:46,648 --> 01:23:49,359
+Veo a dos hombres con chaquetas.
+
+1175
+01:23:49,400 --> 01:23:51,277
+Pueden ser chalecos explosivos.
+
+1176
+01:23:51,319 --> 01:23:52,821
+<i>Despejen la línea de fuego.</i>
+
+1177
+01:23:52,862 --> 01:23:53,988
+No tenemos autorización para intervenir.
+
+1178
+01:24:00,703 --> 01:24:02,872
+Movimiento.
+
+1179
+01:24:02,914 --> 01:24:04,416
+El taxi se fue.
+
+1180
+01:24:04,457 --> 01:24:05,625
+El taxi se fue.
+
+1181
+01:24:06,876 --> 01:24:09,337
+Vamos. Lanzamiento de dron autorizado.
+
+1182
+01:24:27,522 --> 01:24:30,650
+Todas las unidades,
+el vehículo está a 700 metros del sitio.
+
+1183
+01:24:31,192 --> 01:24:32,986
+Déjenlos entrar al apartamento.
+
+1184
+01:25:28,666 --> 01:25:29,584
+¿Héloïse?
+
+1185
+01:25:29,626 --> 01:25:30,543
+<i>¿Sí?</i>
+
+1186
+01:25:30,585 --> 01:25:31,586
+Entraron.
+
+1187
+01:25:32,170 --> 01:25:33,630
+Los dos presuntos terroristas
+
+1188
+01:25:33,671 --> 01:25:36,508
+entraron al apartamento
+acompañados de Hasna Aït Boulhacen.
+
+1189
+01:25:36,549 --> 01:25:38,176
+Las unidades están ubicadas.
+
+1190
+01:25:38,218 --> 01:25:39,094
+Bien.
+
+1191
+01:25:41,679 --> 01:25:43,807
+Tenemos luz verde del presidente
+para intervenir.
+
+1192
+01:25:43,848 --> 01:25:45,308
+NOVIEMBRE
+
+1193
+01:26:05,745 --> 01:26:07,122
+<i>Láser 2 y 3 para Láser 1.</i>
+
+1194
+01:26:07,622 --> 01:26:09,582
+<i>Mantengan el elemento sorpresa.</i>
+
+1195
+01:26:09,624 --> 01:26:11,167
+<i>No sabemos qué hay en el apartamento.</i>
+
+1196
+01:26:11,209 --> 01:26:14,003
+<i>La carga de explosivos en los chalecos
+es desconocida.</i>
+
+1197
+01:26:14,045 --> 01:26:16,798
+<i>La llegada es inminente.
+Repito, la llega es inminente.</i>
+
+1198
+01:26:29,769 --> 01:26:31,521
+Todas las unidades,
+pedido de acordonamiento.
+
+1199
+01:26:40,947 --> 01:26:42,157
+<i>Acordonamiento completo.</i>
+
+1200
+01:26:43,116 --> 01:26:44,367
+Láser 2, ya.
+
+1201
+01:26:50,373 --> 01:26:51,541
+<i>Láser 3, acción.</i>
+
+1202
+01:28:45,196 --> 01:28:46,364
+¡Policía!
+
+1203
+01:28:46,406 --> 01:28:48,116
+Mierda, la puerta está protegida.
+¡Retrocedan!
+
+1204
+01:28:48,158 --> 01:28:49,659
+¡Entren!
+
+1205
+01:28:49,701 --> 01:28:51,953
+En nombre de Alá,
+¡vengan a morir con nosotros!
+
+1206
+01:29:07,719 --> 01:29:10,805
+Elemento de sorpresa terminado.
+¡Que no se acerquen!
+
+1207
+01:29:10,847 --> 01:29:12,766
+Grave riesgo de explosión.
+
+1208
+01:29:12,807 --> 01:29:15,727
+<i>Fuego de saturación
+para mantenerlos lejos.</i>
+
+1209
+01:30:48,194 --> 01:30:49,362
+¡Basta!
+
+1210
+01:30:49,737 --> 01:30:51,656
+¡Déjenme salir, por favor!
+
+1211
+01:30:52,574 --> 01:30:54,534
+¡Por favor, se los ruego!
+
+1212
+01:30:55,160 --> 01:30:56,453
+¡Déjenme salir!
+
+1213
+01:30:56,494 --> 01:30:58,288
+¡Arriba las manos! ¡Los dos!
+
+1214
+01:30:58,329 --> 01:30:59,748
+No hice nada malo.
+
+1215
+01:30:59,789 --> 01:31:01,416
+Palmas visibles, dedos separados.
+
+1216
+01:31:01,458 --> 01:31:04,544
+No hice nada malo. ¡Déjeme salir, señor!
+
+1217
+01:31:05,044 --> 01:31:06,171
+Se lo ruego.
+
+1218
+01:31:06,212 --> 01:31:07,630
+¿Dónde está tu novio?
+
+1219
+01:31:07,672 --> 01:31:08,923
+¡No es mi novio!
+
+1220
+01:31:08,965 --> 01:31:11,009
+- ¿Dónde está?
+- ¡No es mi novio!
+
+1221
+01:31:11,426 --> 01:31:13,553
+¡Déjenme salir!
+
+1222
+01:31:13,595 --> 01:31:14,804
+Muéstrate.
+
+1223
+01:31:14,846 --> 01:31:15,972
+¡Por favor!
+
+1224
+01:33:52,378 --> 01:33:56,382
+Láser 1 para Láser 5, estamos adentro.
+Situación estable y controlada.
+
+1225
+01:33:57,050 --> 01:33:59,010
+No quedó nada, hay destrucción total.
+
+1226
+01:33:59,594 --> 01:34:02,806
+<i>No hay contacto visual con los elementos
+hostiles, están debajo de los escombros.</i>
+
+1227
+01:34:03,264 --> 01:34:04,682
+<i>Envíen al escuadrón de bombas.</i>
+
+1228
+01:34:05,725 --> 01:34:07,143
+<i>Operación de ingreso completada.</i>
+
+1229
+01:34:07,185 --> 01:34:10,522
+<i>Repito y confirmo,
+operación de ingreso completada.</i>
+
+1230
+01:34:38,216 --> 01:34:39,217
+Se terminó.
+
+1231
+01:34:55,483 --> 01:34:56,401
+Lo siento.
+
+1232
+01:34:56,443 --> 01:34:57,819
+¡Sáquenme de aquí!
+
+1233
+01:34:57,861 --> 01:34:59,320
+¡Sáquenme de aquí ahora!
+
+1234
+01:34:59,988 --> 01:35:01,531
+Quiero salir.
+
+1235
+01:35:01,573 --> 01:35:02,866
+¿Me entiendes?
+
+1236
+01:35:04,159 --> 01:35:06,119
+Me mintieron.
+Estoy arrestada como una criminal.
+
+1237
+01:35:06,161 --> 01:35:07,412
+¿Yo soy la criminal?
+
+1238
+01:35:07,454 --> 01:35:08,455
+No.
+
+1239
+01:35:08,496 --> 01:35:12,041
+Les doy información y me arrestan,
+¿y no me dices nada?
+
+1240
+01:35:12,083 --> 01:35:13,626
+Hablaré con ellos, lo prometo.
+
+1241
+01:35:13,668 --> 01:35:17,046
+Deja de prometer todo.
+¡Nunca cumples tus promesas!
+
+1242
+01:35:22,469 --> 01:35:23,428
+Mierda.
+
+1243
+01:35:30,059 --> 01:35:31,227
+¿Dónde está Hasna?
+
+1244
+01:35:32,061 --> 01:35:33,354
+¿Dónde está Hasna?
+
+1245
+01:35:35,607 --> 01:35:37,066
+¿Dónde está Hasna?
+
+1246
+01:35:40,779 --> 01:35:42,071
+¿Está a salvo?
+
+1247
+01:35:46,534 --> 01:35:47,911
+Está muerta.
+
+1248
+01:35:48,620 --> 01:35:49,871
+Lo siento.
+
+1249
+01:35:50,538 --> 01:35:51,831
+No.
+
+1250
+01:35:51,873 --> 01:35:54,334
+Intentamos sacarla,
+pero detonaron la bomba primero.
+
+1251
+01:35:54,375 --> 01:35:55,835
+Su primo la mató.
+
+1252
+01:35:56,878 --> 01:35:58,505
+¡Dices lamentarte!
+
+1253
+01:36:07,847 --> 01:36:09,099
+Lo siento, Samia.
+
+1254
+01:36:11,267 --> 01:36:12,977
+Lo siento.
+
+1255
+01:36:15,980 --> 01:36:17,398
+¿Qué pasará conmigo?
+
+1256
+01:36:19,067 --> 01:36:20,568
+¿Qué pasa conmigo ahora?
+
+1257
+01:36:21,861 --> 01:36:24,572
+Por ahora no lo sé.
+
+1258
+01:36:26,366 --> 01:36:28,243
+No lo sé, pero...
+
+1259
+01:36:29,911 --> 01:36:33,039
+No tengo respuestas.
+No esperaba que te arrestaran.
+
+1260
+01:36:38,962 --> 01:36:40,046
+No lo sé.
+
+1261
+01:36:45,885 --> 01:36:47,846
+Estoy de acuerdo.
+Ella no debería estar ahí.
+
+1262
+01:36:47,887 --> 01:36:50,682
+- Protección de testigos...
+- Le di mi palabra.
+
+1263
+01:36:50,723 --> 01:36:54,185
+Lo sé, pero así es la ley.
+No puedo cambiarla.
+
+1264
+01:36:54,227 --> 01:36:57,063
+Hicimos lo mejor que pudimos.
+Su caso es único, es el primero.
+
+1265
+01:36:58,398 --> 01:37:01,943
+Los informantes reciben
+una nueva identidad con un programa,
+
+1266
+01:37:01,985 --> 01:37:03,736
+pero los ciudadanos comunes, nada.
+
+1267
+01:37:03,778 --> 01:37:05,071
+Es una aberración.
+
+1268
+01:37:06,072 --> 01:37:08,158
+Lo que sientes es natural.
+
+1269
+01:37:08,199 --> 01:37:10,160
+No poder cumplir con tu palabra
+es injusto.
+
+1270
+01:37:11,286 --> 01:37:12,745
+Es despreciable.
+
+1271
+01:37:12,787 --> 01:37:14,581
+En serio, no puede ser.
+
+1272
+01:37:14,622 --> 01:37:16,916
+- Le prometí que la ayudaría.
+- Sí, pero...
+
+1273
+01:37:16,958 --> 01:37:19,836
+- Me dijeron que fuera por todo con ella.
+- Lo sé.
+
+1274
+01:37:19,878 --> 01:37:21,004
+Le exigí mucho.
+
+1275
+01:37:21,045 --> 01:37:24,090
+Le dije que la ayudaríamos
+y que estaría para ella.
+
+1276
+01:37:24,132 --> 01:37:26,468
+La usamos. Ella nos ayudó mucho.
+
+1277
+01:37:28,136 --> 01:37:29,846
+No podemos decir "es la ley" y ya.
+
+1278
+01:37:29,888 --> 01:37:33,600
+- Es irrelevante.
+- Inès, hiciste un gran trabajo.
+
+1279
+01:37:35,101 --> 01:37:36,561
+Inès.
+
+1280
+01:37:38,980 --> 01:37:40,523
+Tienes que estar orgullosa de ti misma.
+
+1281
+01:37:42,317 --> 01:37:43,318
+No.
+
+1282
+01:38:08,051 --> 01:38:10,470
+<i>En cinco días,
+atravesamos una tormenta</i>
+
+1283
+01:38:10,512 --> 01:38:12,138
+que nadie hubiera podido imaginar.
+
+1284
+01:38:13,139 --> 01:38:15,100
+Qué precio horrible hay que pagar.
+
+1285
+01:38:17,602 --> 01:38:19,187
+Nunca olvidaremos
+
+1286
+01:38:19,687 --> 01:38:21,397
+a las víctimas de ese viernes.
+
+1287
+01:38:24,484 --> 01:38:27,195
+Habrá un antes y un después
+del 13 de noviembre.
+
+1288
+01:38:30,323 --> 01:38:33,159
+Luego de esos cinco días,
+estaremos mejor armados...
+
+1289
+01:38:35,995 --> 01:38:38,289
+La batalla que estamos peleando
+es despiadada.
+
+1290
+01:38:39,457 --> 01:38:40,542
+Inescrupulosa.
+
+1291
+01:38:43,420 --> 01:38:45,964
+Para nuestros compatriotas,
+esta investigación terminó.
+
+1292
+01:38:47,882 --> 01:38:49,884
+Para nosotros, solo está comenzando.
+
+1293
+01:39:04,399 --> 01:39:07,235
+EL 13 DE NOVIEMBRE,
+LOS ATAQUES MATARON A 131, HIRIERON A 494
+
+1294
+01:39:07,277 --> 01:39:09,154
+Y PROVOCARON MILES DE VÍCTIMAS.
+
+1295
+01:39:10,113 --> 01:39:14,742
+LA INVESTIGACIÓN DURÓ MÁS DE CINCO AÑOS,
+TUVO MÁS DE 1000 INVESTIGADORES
+
+1296
+01:39:14,784 --> 01:39:18,621
+Y ALCANZÓ A CUATRO CONTINENTES
+Y 25 PAÍSES.
+
+1297
+01:39:20,039 --> 01:39:23,918
+SALAH ABDESLAM FUE ARRESTADO
+EL 18 DE MARZO DE 2016 EN BÉLGICA.
+
+1298
+01:39:23,960 --> 01:39:28,882
+37 PERSONAS FUERON ARRESTADAS EN FRANCIA,
+27 EN BÉLGICA Y CINCO EN AUSTRIA.
+
+1299
+01:39:29,674 --> 01:39:31,509
+EL CASO DE SAMIA KHELOUF
+SENTÓ UN PRECEDENTE LEGAL.
+
+1300
+01:39:31,551 --> 01:39:34,053
+AHORA LA LEY PROTEGE A LOS CIVILES
+QUE AYUDAN A COMBATIR EL TERRORISMO.
+
+1301
+01:39:34,095 --> 01:39:36,681
+SAMIA VIVE CON UNA NUEVA IDENTIDAD,
+PROTEGIDA POR EL ESTADO FRANCÉS.
+
+1302
+01:39:36,723 --> 01:39:38,475
+SI BIEN EL PERSONAJE
+DE SAMIA KHELOUF USA UN VELO,
+
+1303
+01:39:38,516 --> 01:39:40,518
+ESO NO REPRESENTA
+SUS CREENCIAS PERSONALES.
+
+1304
+01:39:41,519 --> 01:39:43,480
+LUEGO DE UN HISTÓRICO JUICIO
+QUE DURÓ NUEVE MESES,
+
+1305
+01:39:43,521 --> 01:39:46,941
+HUBO 20 SENTENCIADOS, CON PENAS
+DESDE DOS AÑOS HASTA CADENA PERPETUA.
+
+1306
+01:39:46,983 --> 01:39:49,319
+SALAH ABDESLAM RECIBIÓ CADENA PERPETUA.
+
+1307
+01:39:49,360 --> 01:39:51,362
+NINGÚN IMPUTADO APELÓ SU CONDENA.
