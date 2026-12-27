@@ -419,5 +419,23 @@
         "last_seen": 1798377310105
       }
     ]
+  },
+  {
+    "email": "cataldodiego7@gmail.com",
+    "name": "Diego",
+    "password_salt": "7cb996ea9ca795c22420af4a0b2b57a0",
+    "password_hash": "58fe05af8b79db2ac45d6db48a984a646334c552fc1ee1ff3e2f7d006e2037a0",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798377541632,
+    "devices": [
+      {
+        "device_id": "5c4274933ebe7b4a",
+        "device_name": "SM-M127F",
+        "last_seen": 1798377541632
+      }
+    ]
   }
 ]
