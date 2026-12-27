@@ -500,10 +500,18 @@
     "name": "Eliacim",
     "password_salt": "12005ebe0fe0bf73c268b949f272d18f",
     "password_hash": "0196ca059907a3df7122398750cc46ae9bbc474ed4b0c08803c03d34f230b444",
-    "is_premium": false,
-    "expires_at": 0,
-    "activated_code": "",
-    "code_history": [],
+    "is_premium": true,
+    "expires_at": 1800981347692,
+    "activated_code": "GP-REWY-E3NP",
+    "code_history": [
+      {
+        "code": "GP-REWY-E3NP",
+        "tier": "premium",
+        "days": 30,
+        "note": "VENTA_1M · TG:6587172166",
+        "used_at": 1798389347692
+      }
+    ],
     "created_at": 1798382896953,
     "devices": [
       {
@@ -511,6 +519,7 @@
         "device_name": "V2405A",
         "last_seen": 1798382896953
       }
-    ]
+    ],
+    "tier": "premium"
   }
 ]
