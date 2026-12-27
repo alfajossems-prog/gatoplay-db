@@ -1,0 +1,6031 @@
+1
+00:00:15,820 --> 00:00:16,988
+<font face="sans-serif" size="71">Hola, señorita Fox.</font>
+
+2
+00:00:17,989 --> 00:00:19,090
+<font face="sans-serif" size="71">Hola, Vinnie.</font>
+
+3
+00:00:19,157 --> 00:00:21,893
+<font face="sans-serif" size="71">Vi el partido en la televisión anoche.</font>
+
+4
+00:00:21,960 --> 00:00:23,561
+<font face="sans-serif" size="71">Mis condolencias.</font>
+
+5
+00:00:23,628 --> 00:00:25,063
+<font face="sans-serif" size="71">Kirkland consiguió otro triplete.</font>
+
+6
+00:00:25,130 --> 00:00:28,033
+<font face="sans-serif" size="71">-No teníamos chance. -Ganaremos la próxima.</font>
+
+7
+00:00:28,099 --> 00:00:29,601
+<font face="sans-serif" size="71">¿Cómo lo haces, Kerri?</font>
+
+8
+00:00:29,667 --> 00:00:30,935
+<font face="sans-serif" size="71">Estos niños te aman.</font>
+
+9
+00:00:31,002 --> 00:00:32,537
+<font face="sans-serif" size="71">Solo llevas aquí seis meses.</font>
+
+10
+00:00:33,872 --> 00:00:36,007
+<font face="sans-serif" size="71">Solo trato de que el aprendizaje sea divertido.</font>
+
+11
+00:00:36,074 --> 00:00:38,109
+<font face="sans-serif" size="71">También trato de ser la profesora divertida,</font>
+
+12
+00:00:38,176 --> 00:00:39,944
+<font face="sans-serif" size="71">pero igual no consigo agradarles.</font>
+
+13
+00:00:40,011 --> 00:00:42,747
+<font face="sans-serif" size="71">No sé cuál es tu secreto pero tienes un don.</font>
+
+14
+00:00:42,814 --> 00:00:46,084
+<font face="sans-serif" size="71">Les hablo como lo que son, personas, Marnie.</font>
+
+15
+00:00:46,151 --> 00:00:47,585
+<font face="sans-serif" size="71">-Son personas. -Sí.</font>
+
+16
+00:00:47,652 --> 00:00:50,055
+<font face="sans-serif" size="71">Estuve equivocada todos estos años.</font>
+
+17
+00:00:50,121 --> 00:00:51,322
+<font face="sans-serif" size="71">Te veo en el almuerzo.</font>
+
+18
+00:00:52,791 --> 00:00:53,725
+<font face="sans-serif" size="71">Riesgo.</font>
+
+19
+00:00:54,692 --> 00:00:56,728
+<font face="sans-serif" size="71">No es tan aterrador como suena</font>
+
+20
+00:00:56,795 --> 00:00:59,030
+<font face="sans-serif" size="71">porque los riesgos se pueden calcular.</font>
+
+21
+00:00:59,097 --> 00:01:00,765
+<font face="sans-serif" size="71">Créanme, lo sé.</font>
+
+22
+00:01:01,766 --> 00:01:04,536
+<font face="sans-serif" size="71">Hace seis meses, mudé aquí mi vida entera.</font>
+
+23
+00:01:04,602 --> 00:01:07,439
+<font face="sans-serif" size="71">Y ahora, mirando las caras de ustedes,</font>
+
+24
+00:01:07,505 --> 00:01:09,974
+<font face="sans-serif" size="71">lo primero que se me viene a la mente es:</font>
+
+25
+00:01:10,041 --> 00:01:12,777
+<font face="sans-serif" size="71">"¿Mi departamento en Oregón aún estará disponible?".</font>
+
+26
+00:01:14,279 --> 00:01:15,413
+<font face="sans-serif" size="71">Hablando en serio, chicos.</font>
+
+27
+00:01:15,480 --> 00:01:17,449
+<font face="sans-serif" size="71">Quiero que consideren tomar un riesgo real</font>
+
+28
+00:01:17,515 --> 00:01:19,517
+<font face="sans-serif" size="71">al comenzar el próximo proyecto,</font>
+
+29
+00:01:19,584 --> 00:01:22,487
+<font face="sans-serif" size="71">lo que valdrá el 40% de su nota.</font>
+
+30
+00:01:24,122 --> 00:01:26,357
+<font face="sans-serif" size="71">CAN.</font>
+
+31
+00:01:26,958 --> 00:01:28,593
+<font face="sans-serif" size="71">El Concurso Anual de Negocios.</font>
+
+32
+00:01:28,660 --> 00:01:30,962
+<font face="sans-serif" size="71">Era mi favorito en la otra escuela.</font>
+
+33
+00:01:31,029 --> 00:01:33,131
+<font face="sans-serif" size="71">En las próximas cinco semanas,</font>
+
+34
+00:01:33,198 --> 00:01:36,301
+<font face="sans-serif" size="71">cada uno creará su propio negocio.</font>
+
+35
+00:01:36,367 --> 00:01:39,704
+<font face="sans-serif" size="71">Un negocio real donde reciban pago por sus servicios.</font>
+
+36
+00:01:41,072 --> 00:01:43,541
+<font face="sans-serif" size="71">Para recaudar fondos para la escuela.</font>
+
+37
+00:01:45,510 --> 00:01:46,744
+<font face="sans-serif" size="71">Crearán un presupuesto,</font>
+
+38
+00:01:46,811 --> 00:01:48,847
+<font face="sans-serif" size="71">desarrollarán una lista de inventario.</font>
+
+39
+00:01:48,913 --> 00:01:51,449
+<font face="sans-serif" size="71">Pero la parte más importante es un pan plan completo</font>
+
+40
+00:01:51,516 --> 00:01:52,617
+<font face="sans-serif" size="71">de marketing.</font>
+
+41
+00:01:52,684 --> 00:01:54,886
+<font face="sans-serif" size="71">Quiero que vean más allá de sus narices, ¿sí?</font>
+
+42
+00:01:54,953 --> 00:01:57,822
+<font face="sans-serif" size="71">Porque es una competencia entre distritos.</font>
+
+43
+00:01:57,889 --> 00:01:59,691
+<font face="sans-serif" size="71">Y también hay un premio a la innovación,</font>
+
+44
+00:01:59,757 --> 00:02:01,292
+<font face="sans-serif" size="71">que se vería bien en su expediente</font>
+
+45
+00:02:01,359 --> 00:02:02,360
+<font face="sans-serif" size="71">para la universidad.</font>
+
+46
+00:02:02,427 --> 00:02:05,530
+<font face="sans-serif" size="71">Y bueno, si recaudamos fondos para la escuela,</font>
+
+47
+00:02:05,597 --> 00:02:07,966
+<font face="sans-serif" size="71">también me vendría bien un nuevo escritorio,</font>
+
+48
+00:02:08,032 --> 00:02:10,869
+<font face="sans-serif" size="71">una nueva laptop y... Vamos, chicos, por favor,</font>
+
+49
+00:02:10,935 --> 00:02:13,338
+<font face="sans-serif" size="71">no dejen que me sienta en esta vieja y horrible silla</font>
+
+50
+00:02:13,404 --> 00:02:14,539
+<font face="sans-serif" size="71">por siempre.</font>
+
+51
+00:02:14,606 --> 00:02:16,808
+<font face="sans-serif" size="71">Piensen en mi espalda, estoy vieja.</font>
+
+52
+00:02:17,609 --> 00:02:19,711
+<font face="sans-serif" size="71">Se los evaluará con tres criterios:</font>
+
+53
+00:02:19,777 --> 00:02:24,082
+<font face="sans-serif" size="71">Innovación, ejecución, y potencial para el éxito.</font>
+
+54
+00:02:24,149 --> 00:02:25,917
+<font face="sans-serif" size="71">Quiero sus ideas aquí para el viernes.</font>
+
+55
+00:02:25,984 --> 00:02:26,918
+<font face="sans-serif" size="71">Enorgullézcanme.</font>
+
+56
+00:02:27,919 --> 00:02:29,020
+<font face="sans-serif" size="71">Que tengan lindo día.</font>
+
+57
+00:02:31,422 --> 00:02:34,225
+<font face="sans-serif" size="71">-¿Estás bien, Clara? -Sí. Estoy bien.</font>
+
+58
+00:02:34,292 --> 00:02:36,728
+<font face="sans-serif" size="71">Te lo pregunto porque obtuviste un 55</font>
+
+59
+00:02:36,794 --> 00:02:39,097
+<font face="sans-serif" size="71">en tu última prueba y un 60 antes de eso.</font>
+
+60
+00:02:39,164 --> 00:02:40,999
+<font face="sans-serif" size="71">Estudiaré más para el próximo.</font>
+
+61
+00:02:41,633 --> 00:02:42,934
+<font face="sans-serif" size="71">Oye.</font>
+
+62
+00:02:43,001 --> 00:02:44,702
+<font face="sans-serif" size="71">Sé que no ha sido fácil,</font>
+
+63
+00:02:45,703 --> 00:02:48,006
+<font face="sans-serif" size="71">pero este proyecto va a ser muy importante para ti.</font>
+
+64
+00:02:48,840 --> 00:02:49,774
+<font face="sans-serif" size="71">Sí.</font>
+
+65
+00:02:51,576 --> 00:02:52,510
+<font face="sans-serif" size="71">Nos vemos.</font>
+
+66
+00:02:53,778 --> 00:02:54,913
+<font face="sans-serif" size="71">Que tengas buen día.</font>
+
+67
+00:02:55,914 --> 00:02:58,483
+<font face="sans-serif" size="71">Oí a tu clase riendo a través de la pared.</font>
+
+68
+00:02:58,750 --> 00:03:01,452
+<font face="sans-serif" size="71">Me haces ver como una villana.</font>
+
+69
+00:03:01,519 --> 00:03:02,720
+<font face="sans-serif" size="71">Puedes compensarme</font>
+
+70
+00:03:02,787 --> 00:03:05,023
+<font face="sans-serif" size="71">invitándome la primera ronda en la hora feliz.</font>
+
+71
+00:03:05,323 --> 00:03:07,158
+<font face="sans-serif" size="71">No puedo esta noche, Adam y yo tenemos planes.</font>
+
+72
+00:03:07,225 --> 00:03:09,327
+<font face="sans-serif" size="71">Es nuestro aniversario de un año y seis meses</font>
+
+73
+00:03:09,394 --> 00:03:11,429
+<font face="sans-serif" size="71">viviendo en la misma ciudad.</font>
+
+74
+00:03:11,496 --> 00:03:13,798
+<font face="sans-serif" size="71">¿No fue tu aniversario hace dos semanas?</font>
+
+75
+00:03:14,699 --> 00:03:16,501
+<font face="sans-serif" size="71">Lo sé, pero él estaba ocupado trabajando,</font>
+
+76
+00:03:16,568 --> 00:03:18,803
+<font face="sans-serif" size="71">así que esta noche nos reconectaremos.</font>
+
+77
+00:03:18,870 --> 00:03:20,638
+<font face="sans-serif" size="71">Hemos estamos un poco fuera de sintonía,</font>
+
+78
+00:03:20,705 --> 00:03:22,974
+<font face="sans-serif" size="71">pero volveremos a nuestra rutina.</font>
+
+79
+00:03:23,041 --> 00:03:24,976
+<font face="sans-serif" size="71">-¿Qué hay de ti? -¿Yo?</font>
+
+80
+00:03:25,043 --> 00:03:26,311
+<font face="sans-serif" size="71">Nadie nuevo.</font>
+
+81
+00:03:26,377 --> 00:03:28,246
+<font face="sans-serif" size="71">Quizás deba volver al sitio de citas.</font>
+
+82
+00:03:28,313 --> 00:03:31,149
+<font face="sans-serif" size="71">Bueno, no es que me desagrade Adam,</font>
+
+83
+00:03:31,216 --> 00:03:32,884
+<font face="sans-serif" size="71">pero fue allí donde lo encontraste</font>
+
+84
+00:03:32,951 --> 00:03:34,719
+<font face="sans-serif" size="71">y estoy segura de que hay más chicos.</font>
+
+85
+00:03:34,786 --> 00:03:36,454
+<font face="sans-serif" size="71">Las relaciones mueren a diario.</font>
+
+86
+00:03:37,855 --> 00:03:40,758
+<font face="sans-serif" size="71">Pero espero que las cosas salgan bien esta noche,</font>
+
+87
+00:03:40,825 --> 00:03:45,029
+<font face="sans-serif" size="71">mientras me siento sola mirando ese programa de citas.</font>
+
+88
+00:03:46,297 --> 00:03:48,233
+<font face="sans-serif" size="71">No puedo creer que sigas mirando eso.</font>
+
+89
+00:03:49,000 --> 00:03:50,468
+<font face="sans-serif" size="71">Es muy triste.</font>
+
+90
+00:04:08,052 --> 00:04:10,121
+<font face="sans-serif" size="71">¿Seguro no quiere nada?</font>
+
+91
+00:04:11,422 --> 00:04:13,258
+<font face="sans-serif" size="71">No, voy a esperar a que llegue mi novio.</font>
+
+92
+00:04:13,324 --> 00:04:15,093
+<font face="sans-serif" size="71">Me avisó que se le hizo tarde.</font>
+
+93
+00:04:16,594 --> 00:04:17,795
+<font face="sans-serif" size="71">¿Sabe qué?</font>
+
+94
+00:04:17,862 --> 00:04:19,597
+<font face="sans-serif" size="71">Le traeré a sangría de nuestra abuela.</font>
+
+95
+00:04:19,664 --> 00:04:21,466
+<font face="sans-serif" size="71">Nuestra especialidad.</font>
+
+96
+00:04:21,532 --> 00:04:23,067
+<font face="sans-serif" size="71">Receta de la familia.</font>
+
+97
+00:04:23,134 --> 00:04:25,370
+<font face="sans-serif" size="71">No se le dice que no a la especialidad de la casa,</font>
+
+98
+00:04:25,436 --> 00:04:26,537
+<font face="sans-serif" size="71">ni a una abuela.</font>
+
+99
+00:04:26,604 --> 00:04:28,106
+<font face="sans-serif" size="71">-Ya vuelvo. -Gracias.</font>
+
+100
+00:04:32,677 --> 00:04:33,811
+<font face="sans-serif" size="71">Lo siento.</font>
+
+101
+00:04:33,878 --> 00:04:36,147
+<font face="sans-serif" size="71">Sé que dije que llegaría solo un poco tarde.</font>
+
+102
+00:04:36,214 --> 00:04:38,049
+<font face="sans-serif" size="71">Una hora es más que un poco.</font>
+
+103
+00:04:38,116 --> 00:04:39,784
+<font face="sans-serif" size="71">Pero es por una buena razón.</font>
+
+104
+00:04:39,851 --> 00:04:42,186
+<font face="sans-serif" size="71">Me invitaron a beber unos tragos con los socios</font>
+
+105
+00:04:42,253 --> 00:04:43,788
+<font face="sans-serif" size="71">y clientes de mucho dinero.</font>
+
+106
+00:04:43,855 --> 00:04:46,190
+<font face="sans-serif" size="71">¿Fuiste por unos tragos antes de nuestra cena?</font>
+
+107
+00:04:46,257 --> 00:04:47,425
+<font face="sans-serif" size="71">Sí, pero porque los socios</font>
+
+108
+00:04:47,492 --> 00:04:49,193
+<font face="sans-serif" size="71">finalmente me están tomando en cuenta.</font>
+
+109
+00:04:49,260 --> 00:04:51,429
+<font face="sans-serif" size="71">No lo hacen a menos que vean potencial en alguien.</font>
+
+110
+00:04:51,496 --> 00:04:52,797
+<font face="sans-serif" size="71">Ni siquiera invitaron a Kevin</font>
+
+111
+00:04:52,864 --> 00:04:54,932
+<font face="sans-serif" size="71">y él es más antiguo y tiene más clientes.</font>
+
+112
+00:04:54,999 --> 00:04:56,968
+<font face="sans-serif" size="71">Bien, Adam, solo detente.</font>
+
+113
+00:04:57,035 --> 00:04:59,704
+<font face="sans-serif" size="71">Casi no nos hemos visto en dos semanas</font>
+
+114
+00:04:59,771 --> 00:05:01,639
+<font face="sans-serif" size="71">Llegas una hora tarde y ni siquiera un...</font>
+
+115
+00:05:01,706 --> 00:05:04,542
+<font face="sans-serif" size="71">"Hola, cariño, ¿cómo estás?", antes de hablar de trabajo.</font>
+
+116
+00:05:04,609 --> 00:05:06,611
+<font face="sans-serif" size="71">Lo siento, quería contarte.</font>
+
+117
+00:05:06,678 --> 00:05:07,979
+<font face="sans-serif" size="71">Pero...</font>
+
+118
+00:05:08,046 --> 00:05:09,514
+<font face="sans-serif" size="71">es por nuestro futuro.</font>
+
+119
+00:05:09,580 --> 00:05:11,249
+<font face="sans-serif" size="71">Siento que pasábamos mucho más tiempo juntos</font>
+
+120
+00:05:11,316 --> 00:05:13,618
+<font face="sans-serif" size="71">cuando estábamos a larga distancia.</font>
+
+121
+00:05:15,787 --> 00:05:18,122
+<font face="sans-serif" size="71">Tienes que mirar esto como lo que es, Kerri.</font>
+
+122
+00:05:19,557 --> 00:05:20,892
+<font face="sans-serif" size="71">Yo...</font>
+
+123
+00:05:21,592 --> 00:05:23,895
+<font face="sans-serif" size="71">me mudé aquí para estar contigo.</font>
+
+124
+00:05:23,961 --> 00:05:25,296
+<font face="sans-serif" size="71">Lo sé.</font>
+
+125
+00:05:25,363 --> 00:05:29,000
+<font face="sans-serif" size="71">Pero mi carrera y yo somos un paquete.</font>
+
+126
+00:05:29,067 --> 00:05:31,002
+<font face="sans-serif" size="71">Todos tenemos que hacer sacrificios.</font>
+
+127
+00:05:33,137 --> 00:05:34,572
+<font face="sans-serif" size="71">¿Sabes? Es interesante.</font>
+
+128
+00:05:34,639 --> 00:05:38,076
+<font face="sans-serif" size="71">Los que dicen que "todos debemos hacer sacrificios"</font>
+
+129
+00:05:38,142 --> 00:05:40,044
+<font face="sans-serif" size="71">nunca parecen ser los que los hacen.</font>
+
+130
+00:05:41,079 --> 00:05:42,280
+<font face="sans-serif" size="71">Vamos, ordenemos.</font>
+
+131
+00:05:43,648 --> 00:05:44,615
+<font face="sans-serif" size="71">¿Sabes qué?</font>
+
+132
+00:05:46,017 --> 00:05:47,752
+<font face="sans-serif" size="71">Ya no puedo más con esto.</font>
+
+133
+00:05:47,819 --> 00:05:51,556
+<font face="sans-serif" size="71">No se trata de tu carrera. Yo siempre te he apoyado en eso.</font>
+
+134
+00:05:51,622 --> 00:05:53,424
+<font face="sans-serif" size="71">Se trata de que estés presente,</font>
+
+135
+00:05:53,491 --> 00:05:56,394
+<font face="sans-serif" size="71">estar aquí cuando dices que estarás y nunca estás.</font>
+
+136
+00:05:56,461 --> 00:05:58,796
+<font face="sans-serif" size="71">¿No crees que estás exagerando un poco?</font>
+
+137
+00:05:59,497 --> 00:06:02,467
+<font face="sans-serif" size="71">Solo estoy cansada de que me decepciones.</font>
+
+138
+00:06:07,338 --> 00:06:08,272
+<font face="sans-serif" size="71">Gracias.</font>
+
+139
+00:06:10,174 --> 00:06:11,309
+<font face="sans-serif" size="71">Si no te importa,</font>
+
+140
+00:06:11,376 --> 00:06:14,345
+<font face="sans-serif" size="71">quisiera beber la sangría de la abuela en paz.</font>
+
+141
+00:06:14,412 --> 00:06:15,880
+<font face="sans-serif" size="71">Es la especialidad aquí.</font>
+
+142
+00:06:21,185 --> 00:06:22,487
+<font face="sans-serif" size="71">Bien.</font>
+
+143
+00:06:22,553 --> 00:06:23,688
+<font face="sans-serif" size="71">Adiós, Kerri.</font>
+
+144
+00:06:38,603 --> 00:06:39,537
+<font face="sans-serif" size="71">¿Otro?</font>
+
+145
+00:06:41,172 --> 00:06:46,077
+<font face="sans-serif" size="71">¿Qué es lo más decadente, grasoso,</font>
+
+146
+00:06:46,144 --> 00:06:48,679
+<font face="sans-serif" size="71">y lleno de queso que tienes en el menú?</font>
+
+147
+00:06:48,746 --> 00:06:52,550
+<font face="sans-serif" size="71">No sé si grasiento, pero, por lo que dices</font>
+
+148
+00:06:52,617 --> 00:06:54,986
+<font face="sans-serif" size="71">tendría que ser el burrito de carne asada.</font>
+
+149
+00:06:55,052 --> 00:06:57,755
+<font face="sans-serif" size="71">Con queso cotija y acompañado de salsa mole.</font>
+
+150
+00:06:57,822 --> 00:06:59,257
+<font face="sans-serif" size="71">Hazme uno doble.</font>
+
+151
+00:07:04,095 --> 00:07:07,899
+<font face="sans-serif" size="71">Mira, yo no sé qué fue lo que pasó hace un rato,</font>
+
+152
+00:07:07,965 --> 00:07:11,235
+<font face="sans-serif" size="71">pero me parece que si alguien te pone en segunda posición,</font>
+
+153
+00:07:11,302 --> 00:07:13,538
+<font face="sans-serif" size="71">no merece tu tiempo y atención.</font>
+
+154
+00:07:14,172 --> 00:07:15,606
+<font face="sans-serif" size="71">Es solo mi opinión.</font>
+
+155
+00:07:15,673 --> 00:07:17,275
+<font face="sans-serif" size="71">¿Dónde estabas hace un año?</font>
+
+156
+00:07:18,176 --> 00:07:20,077
+<font face="sans-serif" size="71">Habría necesitado ese instinto.</font>
+
+157
+00:07:20,144 --> 00:07:23,748
+<font face="sans-serif" size="71">En realidad, estaba pasando por mi propia separación.</font>
+
+158
+00:07:23,815 --> 00:07:26,918
+<font face="sans-serif" size="71">Grandes instintos para otros, terribles para mí.</font>
+
+159
+00:07:26,984 --> 00:07:28,820
+<font face="sans-serif" size="71">Debería ser la regla,</font>
+
+160
+00:07:28,886 --> 00:07:31,255
+<font face="sans-serif" size="71">no elegir por nosotros mismos.</font>
+
+161
+00:07:31,322 --> 00:07:33,291
+<font face="sans-serif" size="71">Esa regla llegó muy tarde.</font>
+
+162
+00:07:33,858 --> 00:07:36,327
+<font face="sans-serif" size="71">Gracias por tratar de animarme</font>
+
+163
+00:07:36,394 --> 00:07:38,930
+<font face="sans-serif" size="71">en esta noche tan desafortunada.</font>
+
+164
+00:07:38,996 --> 00:07:40,131
+<font face="sans-serif" size="71">Eso hacemos aquí.</font>
+
+165
+00:07:41,365 --> 00:07:44,101
+<font face="sans-serif" size="71">"Cantina Corazón", alimento para el alma.</font>
+
+166
+00:07:47,538 --> 00:07:48,906
+<font face="sans-serif" size="71">Iré por ese burrito doble.</font>
+
+167
+00:07:48,973 --> 00:07:50,208
+<font face="sans-serif" size="71">¡Gracias!</font>
+
+168
+00:07:53,711 --> 00:07:56,214
+<font face="sans-serif" size="71">Tú sabes que no quería tener razón,</font>
+
+169
+00:07:56,280 --> 00:07:58,883
+<font face="sans-serif" size="71">pero siempre estás pendiente de levantar a los demás</font>
+
+170
+00:07:58,950 --> 00:08:00,885
+<font face="sans-serif" size="71">y a Adam solo le importa él mismo.</font>
+
+171
+00:08:00,952 --> 00:08:03,921
+<font face="sans-serif" size="71">Siento que fallé, ¿sabes? Y lo odio.</font>
+
+172
+00:08:03,988 --> 00:08:05,590
+<font face="sans-serif" size="71">No sientas arrepentimiento.</font>
+
+173
+00:08:05,656 --> 00:08:08,326
+<font face="sans-serif" size="71">Es algo que necesitabas aprender por ti.</font>
+
+174
+00:08:08,392 --> 00:08:10,394
+<font face="sans-serif" size="71">Siempre confié en mis instintos y sentí que mudarme aquí</font>
+
+175
+00:08:10,461 --> 00:08:12,029
+<font face="sans-serif" size="71">era lo correcto.</font>
+
+176
+00:08:12,096 --> 00:08:14,565
+<font face="sans-serif" size="71">Y lo es, solo que...</font>
+
+177
+00:08:14,632 --> 00:08:17,335
+<font face="sans-serif" size="71">no es exactamente como pensaste que sería con Adam.</font>
+
+178
+00:08:18,469 --> 00:08:21,539
+<font face="sans-serif" size="71">Tal vez debería volver a Oregón cuando termine el año escolar.</font>
+
+179
+00:08:21,606 --> 00:08:24,375
+<font face="sans-serif" size="71">Estar con mi familia, ver a mis sobrinas crecer.</font>
+
+180
+00:08:25,476 --> 00:08:27,445
+<font face="sans-serif" size="71">Pero no tienes que decidir eso ahora.</font>
+
+181
+00:08:27,512 --> 00:08:29,947
+<font face="sans-serif" size="71">Nunca sabrás qué pasará en los próximos cuatro meses.</font>
+
+182
+00:08:32,116 --> 00:08:35,219
+<font face="sans-serif" size="71">A Clara le está yendo bien, Eva, no te preocupes por ella.</font>
+
+183
+00:08:35,286 --> 00:08:37,054
+<font face="sans-serif" size="71">Ser padre significa estar presente</font>
+
+184
+00:08:37,121 --> 00:08:39,524
+<font face="sans-serif" size="71">y eso es difícil de hacer cuando estás en Texas.</font>
+
+185
+00:08:40,858 --> 00:08:42,660
+<font face="sans-serif" size="71">Tu "temporalmente" ha durado un año,</font>
+
+186
+00:08:42,727 --> 00:08:44,495
+<font face="sans-serif" size="71">así que no sé qué decirte.</font>
+
+187
+00:08:44,562 --> 00:08:46,631
+<font face="sans-serif" size="71">¿Preparas uno de mole sin queso, por favor?</font>
+
+188
+00:08:47,832 --> 00:08:49,767
+<font face="sans-serif" size="71">Ella no va a ir a Texas.</font>
+
+189
+00:08:50,268 --> 00:08:51,669
+<font face="sans-serif" size="71">Debo seguir trabajando.</font>
+
+190
+00:08:54,805 --> 00:08:56,340
+<font face="sans-serif" size="71">Eso sonó divertido.</font>
+
+191
+00:08:56,407 --> 00:08:58,075
+<font face="sans-serif" size="71">El mariscal de campo tiene sugerencias</font>
+
+192
+00:08:58,142 --> 00:08:59,443
+<font face="sans-serif" size="71">sobre cómo criar a mi hija.</font>
+
+193
+00:09:05,483 --> 00:09:07,151
+<font face="sans-serif" size="71">¿Qué les dije de ese mole?</font>
+
+194
+00:09:08,152 --> 00:09:09,387
+<font face="sans-serif" size="71">-¿Todo bien? -Bien.</font>
+
+195
+00:09:11,055 --> 00:09:11,989
+<font face="sans-serif" size="71">Hola.</font>
+
+196
+00:09:14,058 --> 00:09:15,793
+<font face="sans-serif" size="71">¿Cómo les va, señoritas?</font>
+
+197
+00:09:15,860 --> 00:09:17,395
+<font face="sans-serif" size="71">Aún no sé qué hacer para el proyecto.</font>
+
+198
+00:09:17,461 --> 00:09:18,596
+<font face="sans-serif" size="71">No.</font>
+
+199
+00:09:18,663 --> 00:09:20,665
+<font face="sans-serif" size="71">Yo haré sitios web. Me gusta la codificación.</font>
+
+200
+00:09:20,731 --> 00:09:23,668
+<font face="sans-serif" size="71">-Me gusta eso, buena elección. -Mi mamá me ayuda.</font>
+
+201
+00:09:24,068 --> 00:09:26,103
+<font face="sans-serif" size="71">¿Sabes, hija? Usa la cocina del restaurante,</font>
+
+202
+00:09:26,170 --> 00:09:28,306
+<font face="sans-serif" size="71">si te ayuda con el proyecto.</font>
+
+203
+00:09:28,973 --> 00:09:30,541
+<font face="sans-serif" size="71">O haz una taquería ambulante.</font>
+
+204
+00:09:30,608 --> 00:09:32,710
+<font face="sans-serif" size="71">Así es como la abuela Liliana empezó.</font>
+
+205
+00:09:32,777 --> 00:09:34,512
+<font face="sans-serif" size="71">Esa es tu especialidad, papá.</font>
+
+206
+00:09:34,579 --> 00:09:36,514
+<font face="sans-serif" size="71">Esto tiene que ser único para mí.</font>
+
+207
+00:09:36,581 --> 00:09:40,384
+<font face="sans-serif" size="71">Bueno, es único para ti. Es tu familia. Nuestro legado.</font>
+
+208
+00:09:40,451 --> 00:09:42,787
+<font face="sans-serif" size="71">¿Me dejarás trabajar aquí y ganar dinero?</font>
+
+209
+00:09:42,853 --> 00:09:44,722
+<font face="sans-serif" size="71">Tu trabajo ahora es la escuela.</font>
+
+210
+00:09:44,789 --> 00:09:47,758
+<font face="sans-serif" size="71">-Si trabajas duro, podrás... -Crear tu propio futuro.</font>
+
+211
+00:09:47,825 --> 00:09:50,061
+<font face="sans-serif" size="71">Lo sé, papá, y eso hago.</font>
+
+212
+00:09:50,127 --> 00:09:52,396
+<font face="sans-serif" size="71">Tu informe dice algo diferente.</font>
+
+213
+00:09:52,463 --> 00:09:55,199
+<font face="sans-serif" size="71">Debes hacer bien este proyecto y subir las calificaciones.</font>
+
+214
+00:09:55,600 --> 00:09:56,534
+<font face="sans-serif" size="71">Lo haré.</font>
+
+215
+00:10:01,973 --> 00:10:03,140
+<font face="sans-serif" size="71">¡Hola, Marnie!</font>
+
+216
+00:10:03,207 --> 00:10:04,742
+<font face="sans-serif" size="71">-Hola. -¿Lo de siempre?</font>
+
+217
+00:10:04,809 --> 00:10:06,577
+<font face="sans-serif" size="71">Gracias, David.</font>
+
+218
+00:10:07,478 --> 00:10:08,613
+<font face="sans-serif" size="71">Hola, chicas.</font>
+
+219
+00:10:08,679 --> 00:10:10,982
+<font face="sans-serif" size="71">-Hola, Srta. Rossmore. -Hola, Srta. Rossmore.</font>
+
+220
+00:10:14,619 --> 00:10:17,021
+<font face="sans-serif" size="71">Yo solo... Me sentaré aquí.</font>
+
+221
+00:10:19,624 --> 00:10:21,592
+<font face="sans-serif" size="71">Le dije que siempre van juntos a los bailes</font>
+
+222
+00:10:21,659 --> 00:10:24,495
+<font face="sans-serif" size="71">y ella dijo que en octavo grado, todos tienen una cita.</font>
+
+223
+00:10:24,562 --> 00:10:27,164
+<font face="sans-serif" size="71">¿Y ahora debo preocuparme por que alguien me lo pida?</font>
+
+224
+00:10:29,433 --> 00:10:31,168
+<font face="sans-serif" size="71">¿Hola? ¿Clara?</font>
+
+225
+00:10:31,235 --> 00:10:33,304
+<font face="sans-serif" size="71">-¿Me escuchas? -¿Qué?</font>
+
+226
+00:10:33,371 --> 00:10:34,538
+<font face="sans-serif" size="71">Perdón, ¿qué?</font>
+
+227
+00:10:34,605 --> 00:10:37,341
+<font face="sans-serif" size="71">Te estaba hablando del baile. ¿Dónde estás?</font>
+
+228
+00:10:38,142 --> 00:10:40,945
+<font face="sans-serif" size="71">Míralos, se ven muy enamorados.</font>
+
+229
+00:10:44,315 --> 00:10:46,884
+<font face="sans-serif" size="71">-¿En serio? -Observa su lenguaje corporal.</font>
+
+230
+00:10:46,951 --> 00:10:48,419
+<font face="sans-serif" size="71">Él estaba leyendo,</font>
+
+231
+00:10:48,486 --> 00:10:50,788
+<font face="sans-serif" size="71">pero en cuanto ella entró, puso el libro a un lado.</font>
+
+232
+00:10:50,855 --> 00:10:52,957
+<font face="sans-serif" size="71">Está inclinado hacia delante y en alerta.</font>
+
+233
+00:10:53,024 --> 00:10:55,326
+<font face="sans-serif" size="71">Ella espera su comida de la cocina,</font>
+
+234
+00:10:55,393 --> 00:10:58,329
+<font face="sans-serif" size="71">pero se sentó justo frente a él solo para mirarlo.</font>
+
+235
+00:10:58,396 --> 00:11:00,364
+<font face="sans-serif" size="71">¿Ves? Está mirándolo ahora mismo.</font>
+
+236
+00:11:00,431 --> 00:11:01,432
+<font face="sans-serif" size="71">Le gusta.</font>
+
+237
+00:11:02,533 --> 00:11:04,635
+<font face="sans-serif" size="71">¿Viste todo eso mientras la Srta. Rossmore</font>
+
+238
+00:11:04,702 --> 00:11:06,070
+<font face="sans-serif" size="71">entraba al restaurante?</font>
+
+239
+00:11:06,137 --> 00:11:07,638
+<font face="sans-serif" size="71">Ella quiere hablar con él.</font>
+
+240
+00:11:07,705 --> 00:11:10,708
+<font face="sans-serif" size="71">Quizá quiere invitarlo al baile, ya que es una chaperona.</font>
+
+241
+00:11:10,775 --> 00:11:12,910
+<font face="sans-serif" size="71">Y ahora sí seremos las únicas sin cita.</font>
+
+242
+00:11:12,977 --> 00:11:14,178
+<font face="sans-serif" size="71">¿En serio? ¿De nuevo?</font>
+
+243
+00:11:14,245 --> 00:11:16,614
+<font face="sans-serif" size="71">Sabes que eso no importa, Liv.</font>
+
+244
+00:11:16,681 --> 00:11:19,116
+<font face="sans-serif" size="71">Los chicos de la escuela son feos y molestos.</font>
+
+245
+00:11:19,183 --> 00:11:20,451
+<font face="sans-serif" size="71">Incluyendo a Trevor.</font>
+
+246
+00:11:21,118 --> 00:11:22,319
+<font face="sans-serif" size="71">Iré a ayudarla.</font>
+
+247
+00:11:23,387 --> 00:11:24,321
+<font face="sans-serif" size="71">Espera.</font>
+
+248
+00:11:25,923 --> 00:11:27,391
+<font face="sans-serif" size="71">¿Ayudarla con qué?</font>
+
+249
+00:11:27,458 --> 00:11:29,860
+<font face="sans-serif" size="71">Srta. Rossmore, para el informe,</font>
+
+250
+00:11:29,927 --> 00:11:32,396
+<font face="sans-serif" size="71">no logro decidir entre "Rebelión en la granja"</font>
+
+251
+00:11:32,463 --> 00:11:34,732
+<font face="sans-serif" size="71">y "Matar a un ruiseñor".</font>
+
+252
+00:11:35,433 --> 00:11:39,570
+<font face="sans-serif" size="71">Ambos son grandes libros, pero me encanta cómo "Ruiseñor"</font>
+
+253
+00:11:39,637 --> 00:11:41,972
+<font face="sans-serif" size="71">explora la naturaleza moral de los seres humanos.</font>
+
+254
+00:11:42,039 --> 00:11:45,776
+<font face="sans-serif" size="71">¿Son inherentemente buenos o inherentemente malos?</font>
+
+255
+00:11:45,843 --> 00:11:47,645
+<font face="sans-serif" size="71">Yo diría que inherentemente buenos.</font>
+
+256
+00:11:48,746 --> 00:11:51,582
+<font face="sans-serif" size="71">Al menos Atticus Finch cree eso.</font>
+
+257
+00:11:51,649 --> 00:11:53,484
+<font face="sans-serif" size="71">Cada estudiante que pasa por mi clase</font>
+
+258
+00:11:53,551 --> 00:11:55,386
+<font face="sans-serif" size="71">lee eso en algún punto.</font>
+
+259
+00:11:55,453 --> 00:11:57,221
+<font face="sans-serif" size="71">-¿Eres profesora? -De secundaria.</font>
+
+260
+00:11:57,288 --> 00:11:58,889
+<font face="sans-serif" size="71">Una profesión admirable.</font>
+
+261
+00:12:00,491 --> 00:12:02,059
+<font face="sans-serif" size="71">Ambos me convencieron.</font>
+
+262
+00:12:02,126 --> 00:12:04,729
+<font face="sans-serif" size="71">Haré "Ruiseñor". Gracias.</font>
+
+263
+00:12:07,364 --> 00:12:08,866
+<font face="sans-serif" size="71">Soy Gavin, por cierto.</font>
+
+264
+00:12:08,933 --> 00:12:10,801
+<font face="sans-serif" size="71">-Marnie. -Hola, Marnie.</font>
+
+265
+00:12:11,569 --> 00:12:13,704
+<font face="sans-serif" size="71">-¿Puedo acompañarte? -Por favor.</font>
+
+266
+00:12:15,439 --> 00:12:18,876
+<font face="sans-serif" size="71">¡Eso fue majestuoso!</font>
+
+267
+00:12:19,477 --> 00:12:23,013
+<font face="sans-serif" size="71">Estás a cargo de conseguirme a mí una cita para el baile.</font>
+
+268
+00:12:23,080 --> 00:12:25,549
+<font face="sans-serif" size="71">A cualquiera podría encontrarle una cita,</font>
+
+269
+00:12:26,717 --> 00:12:29,687
+<font face="sans-serif" size="71">y eso es exactamente lo que haré para mi proyecto.</font>
+
+270
+00:12:44,435 --> 00:12:45,369
+<font face="sans-serif" size="71">¿Señorita Fox?</font>
+
+271
+00:12:48,672 --> 00:12:50,574
+<font face="sans-serif" size="71">Espera, ¿eres la profesora de Clara?</font>
+
+272
+00:12:51,041 --> 00:12:52,710
+<font face="sans-serif" size="71">-Sí. -Soy su padre,</font>
+
+273
+00:12:52,777 --> 00:12:55,279
+<font face="sans-serif" size="71">David Martínez, de Cantina Corazón.</font>
+
+274
+00:12:55,646 --> 00:12:57,114
+<font face="sans-serif" size="71">Yo...</font>
+
+275
+00:12:57,181 --> 00:13:00,117
+<font face="sans-serif" size="71">Lo siento, no sabía quién eras la otra noche.</font>
+
+276
+00:13:00,184 --> 00:13:02,486
+<font face="sans-serif" size="71">Normalmente no comparto mi vida personal</font>
+
+277
+00:13:02,553 --> 00:13:04,388
+<font face="sans-serif" size="71">con los padres de mis alumnos.</font>
+
+278
+00:13:04,455 --> 00:13:07,057
+<font face="sans-serif" size="71">Tampoco comparto la mía con los clientes.</font>
+
+279
+00:13:07,124 --> 00:13:09,326
+<font face="sans-serif" size="71">Bien, ahora que ya pasamos el momento incómodo,</font>
+
+280
+00:13:09,393 --> 00:13:10,728
+<font face="sans-serif" size="71">¿qué puedo hacer por ti?</font>
+
+281
+00:13:13,030 --> 00:13:14,064
+<font face="sans-serif" size="71">Esto.</font>
+
+282
+00:13:14,131 --> 00:13:15,166
+<font face="sans-serif" size="71">CUPIDO CLARA</font>
+
+283
+00:13:15,566 --> 00:13:17,935
+<font face="sans-serif" size="71">-¿No es una idea divertida? -Divertida, no.</font>
+
+284
+00:13:18,002 --> 00:13:19,103
+<font face="sans-serif" size="71">Loca, bastante.</font>
+
+285
+00:13:19,170 --> 00:13:20,104
+<font face="sans-serif" size="71">¿Papá?</font>
+
+286
+00:13:21,138 --> 00:13:22,640
+<font face="sans-serif" size="71">¿Qué haces aquí?</font>
+
+287
+00:13:22,706 --> 00:13:25,376
+<font face="sans-serif" size="71">Te dije que no vinieras. Es mi elección.</font>
+
+288
+00:13:25,442 --> 00:13:27,244
+<font face="sans-serif" size="71">Clara, celestina a los 13.</font>
+
+289
+00:13:27,311 --> 00:13:29,180
+<font face="sans-serif" size="71">¿Qué sabe una niña de 13 sobre el amor?</font>
+
+290
+00:13:29,246 --> 00:13:31,248
+<font face="sans-serif" size="71">¿Alguien sabe algo sobre el amor?</font>
+
+291
+00:13:31,315 --> 00:13:32,817
+<font face="sans-serif" size="71">A mí me parece innovador,</font>
+
+292
+00:13:32,883 --> 00:13:34,885
+<font face="sans-serif" size="71">y en todos estos años, nunca lo vi.</font>
+
+293
+00:13:34,952 --> 00:13:37,354
+<font face="sans-serif" size="71">Por supuesto que no, porque es un negocio</font>
+
+294
+00:13:37,421 --> 00:13:39,190
+<font face="sans-serif" size="71">en el que no puedes cuantificar el éxito.</font>
+
+295
+00:13:39,256 --> 00:13:41,025
+<font face="sans-serif" size="71">Los chicos no quieren tener pareja.</font>
+
+296
+00:13:41,091 --> 00:13:43,260
+<font face="sans-serif" size="71">Ella ya lucha con las clases. Podría atrasarse</font>
+
+297
+00:13:43,327 --> 00:13:45,095
+<font face="sans-serif" size="71">y su madre parece creer que...</font>
+
+298
+00:13:48,499 --> 00:13:50,134
+<font face="sans-serif" size="71">Mira, no quiero hablar de eso ahora.</font>
+
+299
+00:13:50,201 --> 00:13:53,103
+<font face="sans-serif" size="71">Creo que la ayudaría a subir sus calificaciones.</font>
+
+300
+00:13:53,170 --> 00:13:56,040
+<font face="sans-serif" size="71">Sus amigos están paseando perros y haciendo velas.</font>
+
+301
+00:13:56,106 --> 00:13:57,541
+<font face="sans-serif" size="71">También son grandes ideas.</font>
+
+302
+00:13:57,608 --> 00:13:59,343
+<font face="sans-serif" size="71">¿Por qué la alientas en esto?</font>
+
+303
+00:13:59,844 --> 00:14:02,646
+<font face="sans-serif" size="71">Porque aprendemos mucho cuando hacemos cosas</font>
+
+304
+00:14:02,713 --> 00:14:04,215
+<font face="sans-serif" size="71">por nuestros propios medios.</font>
+
+305
+00:14:04,281 --> 00:14:06,217
+<font face="sans-serif" size="71">Las ramas se quiebran y las personas caen.</font>
+
+306
+00:14:06,283 --> 00:14:07,685
+<font face="sans-serif" size="71">Yo puedo hacerlo, papá.</font>
+
+307
+00:14:07,751 --> 00:14:09,520
+<font face="sans-serif" size="71">Le conseguí pareja a la profesora Rossmore.</font>
+
+308
+00:14:09,587 --> 00:14:11,522
+<font face="sans-serif" size="71">Y yo sé que eso es verdad.</font>
+
+309
+00:14:11,589 --> 00:14:14,592
+<font face="sans-serif" size="71">Ella ha tenido un año difícil. Lo último que necesita</font>
+
+310
+00:14:14,658 --> 00:14:16,760
+<font face="sans-serif" size="71">es embarcarse en una batalla perdida.</font>
+
+311
+00:14:16,827 --> 00:14:19,496
+<font face="sans-serif" size="71">-Su futuro está en juego. -Papá, te estoy escuchando.</font>
+
+312
+00:14:19,563 --> 00:14:20,631
+<font face="sans-serif" size="71">Estoy aquí.</font>
+
+313
+00:14:20,698 --> 00:14:23,067
+<font face="sans-serif" size="71">Con todo respeto, Sr. Martínez,</font>
+
+314
+00:14:24,101 --> 00:14:25,736
+<font face="sans-serif" size="71">ella se está atreviendo a más.</font>
+
+315
+00:14:25,803 --> 00:14:28,305
+<font face="sans-serif" size="71">¿Qué hay de malo en no atreverse a más?</font>
+
+316
+00:14:28,372 --> 00:14:30,107
+<font face="sans-serif" size="71">Es seguro, es cómodo.</font>
+
+317
+00:14:30,174 --> 00:14:32,042
+<font face="sans-serif" size="71">Hay buenas calificaciones en lo normal.</font>
+
+318
+00:14:32,109 --> 00:14:33,043
+<font face="sans-serif" size="71">Bien</font>
+
+319
+00:14:34,178 --> 00:14:36,814
+<font face="sans-serif" size="71">Tal vez podamos hacerlo salir de lo convencional</font>
+
+320
+00:14:36,881 --> 00:14:38,449
+<font face="sans-serif" size="71">por dos segundos.</font>
+
+321
+00:14:39,516 --> 00:14:41,552
+<font face="sans-serif" size="71">¿Nos das un momento a solas?</font>
+
+322
+00:14:42,086 --> 00:14:43,220
+<font face="sans-serif" size="71">¡Papá!</font>
+
+323
+00:14:44,321 --> 00:14:46,523
+<font face="sans-serif" size="71">Está entusiasmada con esto.</font>
+
+324
+00:14:46,590 --> 00:14:48,826
+<font face="sans-serif" size="71">No la había visto así desde que llegué aquí.</font>
+
+325
+00:14:48,893 --> 00:14:50,895
+<font face="sans-serif" size="71">Como dije, ha sido un año difícil.</font>
+
+326
+00:14:50,961 --> 00:14:54,098
+<font face="sans-serif" size="71">Por eso estoy tan entusiasmada con esto.</font>
+
+327
+00:14:55,799 --> 00:14:57,434
+<font face="sans-serif" size="71">Solo te pido que confíes en mí.</font>
+
+328
+00:14:57,501 --> 00:14:59,503
+<font face="sans-serif" size="71">Y yo te pido una razón para hacerlo.</font>
+
+329
+00:15:01,805 --> 00:15:04,675
+<font face="sans-serif" size="71">Bien, parte de la calificación se basa en la ejecución.</font>
+
+330
+00:15:05,109 --> 00:15:08,812
+<font face="sans-serif" size="71">¿Sí? Y yo los asesoro desde el principio hasta el final.</font>
+
+331
+00:15:08,879 --> 00:15:11,515
+<font face="sans-serif" size="71">No puedo ver cómo esto pueda funcionar.</font>
+
+332
+00:15:11,582 --> 00:15:13,250
+<font face="sans-serif" size="71">¿Cómo lo calificarás?</font>
+
+333
+00:15:13,317 --> 00:15:14,852
+<font face="sans-serif" size="71">¿Vas a poner música suave</font>
+
+334
+00:15:14,919 --> 00:15:16,754
+<font face="sans-serif" size="71">y verás cuántas parejas salen a bailar?</font>
+
+335
+00:15:16,820 --> 00:15:18,422
+<font face="sans-serif" size="71">De hecho, no es mala idea.</font>
+
+336
+00:15:20,190 --> 00:15:24,261
+<font face="sans-serif" size="71">Mira, déjamelo a mí y a Clara, ¿sí?</font>
+
+337
+00:15:24,328 --> 00:15:25,629
+<font face="sans-serif" size="71">Vamos a resolverlo.</font>
+
+338
+00:15:25,696 --> 00:15:27,031
+<font face="sans-serif" size="71">Será genial.</font>
+
+339
+00:15:27,097 --> 00:15:28,465
+<font face="sans-serif" size="71">No puede fallar.</font>
+
+340
+00:15:30,301 --> 00:15:31,902
+<font face="sans-serif" size="71">Si lo hace, tendré problemas.</font>
+
+341
+00:15:31,969 --> 00:15:33,570
+<font face="sans-serif" size="71">No dejaré que eso pase.</font>
+
+342
+00:15:36,473 --> 00:15:37,408
+<font face="sans-serif" size="71">Bien.</font>
+
+343
+00:15:39,677 --> 00:15:40,611
+<font face="sans-serif" size="71">Bien.</font>
+
+344
+00:15:45,916 --> 00:15:49,053
+<font face="sans-serif" size="71">¿Un negocio de formar parejas? Es algo único.</font>
+
+345
+00:15:49,119 --> 00:15:51,422
+<font face="sans-serif" size="71">No puedo esperar a ver cómo le va.</font>
+
+346
+00:15:52,456 --> 00:15:55,826
+<font face="sans-serif" size="71">¿Sabes? Hace tiempo tenías sentido de la aventura.</font>
+
+347
+00:15:55,893 --> 00:15:58,095
+<font face="sans-serif" size="71">No con la escuela de mi hija. Nunca con sus calificaciones.</font>
+
+348
+00:15:58,162 --> 00:16:00,531
+<font face="sans-serif" size="71">Podrías soltar las riendas solo una pizca.</font>
+
+349
+00:16:00,597 --> 00:16:01,999
+<font face="sans-serif" size="71">¿Una pizca? No sé lo que es.</font>
+
+350
+00:16:05,002 --> 00:16:06,403
+<font face="sans-serif" size="71">Y ya le doy mucha cuerda.</font>
+
+351
+00:16:08,973 --> 00:16:10,708
+<font face="sans-serif" size="71">Bueno, tal vez no tanta.</font>
+
+352
+00:16:10,774 --> 00:16:12,209
+<font face="sans-serif" size="71">¿Qué se supone que haga?</font>
+
+353
+00:16:12,276 --> 00:16:14,511
+<font face="sans-serif" size="71">Depende de mí ahora asegurar que ella tenga éxito.</font>
+
+354
+00:16:14,578 --> 00:16:16,013
+<font face="sans-serif" size="71">Es una buena chica.</font>
+
+355
+00:16:16,080 --> 00:16:17,548
+<font face="sans-serif" size="71">Le va a ir bien.</font>
+
+356
+00:16:17,614 --> 00:16:20,484
+<font face="sans-serif" size="71">Peor no debería temer contártelo, David.</font>
+
+357
+00:16:20,551 --> 00:16:21,919
+<font face="sans-serif" size="71">¿Cómo sabes que teme hacerlo?</font>
+
+358
+00:16:23,120 --> 00:16:24,888
+<font face="sans-serif" size="71">A veces me llama,</font>
+
+359
+00:16:24,955 --> 00:16:27,391
+<font face="sans-serif" size="71">cuando no puede comunicarse con su madre.</font>
+
+360
+00:16:27,458 --> 00:16:29,159
+<font face="sans-serif" size="71">Puede hablar conmigo.</font>
+
+361
+00:16:29,226 --> 00:16:30,594
+<font face="sans-serif" size="71">Yo soy quien está aquí.</font>
+
+362
+00:16:32,296 --> 00:16:34,498
+<font face="sans-serif" size="71">Como siempre, Eva es el buen policía y yo el malvado.</font>
+
+363
+00:16:34,565 --> 00:16:37,368
+<font face="sans-serif" size="71">Hay ciertas cosas que las chicas no pueden hablar con su papá.</font>
+
+364
+00:16:37,434 --> 00:16:39,536
+<font face="sans-serif" size="71">-Clara sí. -Claro que no puede.</font>
+
+365
+00:16:39,603 --> 00:16:40,704
+<font face="sans-serif" size="71">David...</font>
+
+366
+00:16:42,039 --> 00:16:43,140
+<font face="sans-serif" size="71">No va a hacerlo.</font>
+
+367
+00:16:47,478 --> 00:16:49,346
+<font face="sans-serif" size="71">¿Ya te despedí esta semana?</font>
+
+368
+00:17:01,358 --> 00:17:02,726
+<font face="sans-serif" size="71">Hola, mamá.</font>
+
+369
+00:17:02,793 --> 00:17:04,261
+<font face="sans-serif" size="71">Perdón, soy un desastre. Estoy corriendo.</font>
+
+370
+00:17:04,328 --> 00:17:05,896
+<font face="sans-serif" size="71">¿Tú eres un desastre?</font>
+
+371
+00:17:05,963 --> 00:17:08,132
+<font face="sans-serif" size="71">Le dije a tu hermana que cuidaría a las niñas</font>
+
+372
+00:17:08,198 --> 00:17:10,300
+<font face="sans-serif" size="71">y parezco un mapache rabioso.</font>
+
+373
+00:17:10,367 --> 00:17:12,603
+<font face="sans-serif" size="71">Era más divertido cuando tú podías ayudarme.</font>
+
+374
+00:17:12,669 --> 00:17:13,837
+<font face="sans-serif" size="71">Las extraño.</font>
+
+375
+00:17:13,904 --> 00:17:15,072
+<font face="sans-serif" size="71">Los extraño a todos.</font>
+
+376
+00:17:15,139 --> 00:17:16,573
+<font face="sans-serif" size="71">Bueno, ven a casa.</font>
+
+377
+00:17:16,640 --> 00:17:19,243
+<font face="sans-serif" size="71">No puedo. Estoy a mitad del año escolar.</font>
+
+378
+00:17:19,309 --> 00:17:20,811
+<font face="sans-serif" size="71">No, me refiero a este momento.</font>
+
+379
+00:17:20,878 --> 00:17:25,115
+<font face="sans-serif" size="71">De verdad me serviría tu ayuda ahora mismo con las niñas.</font>
+
+380
+00:17:25,182 --> 00:17:27,518
+<font face="sans-serif" size="71">No entiendo por qué no puedes regresar.</font>
+
+381
+00:17:27,584 --> 00:17:30,220
+<font face="sans-serif" size="71">Siento que ahora estoy fuera de sintonía.</font>
+
+382
+00:17:30,287 --> 00:17:33,590
+<font face="sans-serif" size="71">Y no creo que pueda tomar decisiones en este momento.</font>
+
+383
+00:17:33,657 --> 00:17:34,858
+<font face="sans-serif" size="71">Por favor, no dudes de ti.</font>
+
+384
+00:17:34,925 --> 00:17:36,493
+<font face="sans-serif" size="71">Adam parecía diferente al principio.</font>
+
+385
+00:17:36,560 --> 00:17:38,796
+<font face="sans-serif" size="71">Todos lo creímos así.</font>
+
+386
+00:17:38,862 --> 00:17:41,031
+<font face="sans-serif" size="71">Sentí que tenía todo muy claro.</font>
+
+387
+00:17:41,098 --> 00:17:42,733
+<font face="sans-serif" size="71">Sabía cómo iba a cambiar mi vida.</font>
+
+388
+00:17:42,800 --> 00:17:45,002
+<font face="sans-serif" size="71">Y volverás a tener claridad.</font>
+
+389
+00:17:45,069 --> 00:17:47,004
+<font face="sans-serif" size="71">Todos te apoyamos, cariño.</font>
+
+390
+00:17:47,071 --> 00:17:48,439
+<font face="sans-serif" size="71">Y te extrañamos.</font>
+
+391
+00:17:48,505 --> 00:17:49,440
+<font face="sans-serif" size="71">Te quiero.</font>
+
+392
+00:17:50,307 --> 00:17:52,576
+<font face="sans-serif" size="71">Te llamaré el fin de semana, ¿sí?</font>
+
+393
+00:17:55,913 --> 00:17:58,115
+<font face="sans-serif" size="71">Y la preventa de boletos para el baile</font>
+
+394
+00:17:58,182 --> 00:17:59,349
+<font face="sans-serif" size="71">también es muy importante.</font>
+
+395
+00:17:59,416 --> 00:18:01,585
+<font face="sans-serif" size="71">Ahora, en cuanto a la recaudación de los fondos,</font>
+
+396
+00:18:01,652 --> 00:18:04,822
+<font face="sans-serif" size="71">lo próximo es la venta de los candygramas.</font>
+
+397
+00:18:04,888 --> 00:18:07,758
+<font face="sans-serif" size="71">¿Este tipo? Está en todas partes.</font>
+
+398
+00:18:07,825 --> 00:18:09,927
+<font face="sans-serif" size="71">Vamos a venderlos a un dólar frente a la escuela</font>
+
+399
+00:18:09,993 --> 00:18:11,328
+<font face="sans-serif" size="71">toda la semana antes del baile</font>
+
+400
+00:18:11,395 --> 00:18:13,163
+<font face="sans-serif" size="71">y serán distribuidos en las aulas.</font>
+
+401
+00:18:13,230 --> 00:18:15,332
+<font face="sans-serif" size="71">¿Por qué dirige la Asociación de Padres?</font>
+
+402
+00:18:15,399 --> 00:18:18,102
+<font face="sans-serif" size="71">Pensé que Marcy Fulton era la presidenta.</font>
+
+403
+00:18:18,168 --> 00:18:20,304
+<font face="sans-serif" size="71">Lo era, pero dio a luz antes de lo planeado.</font>
+
+404
+00:18:20,370 --> 00:18:22,573
+<font face="sans-serif" size="71">Hicieron una elección especial el martes</font>
+
+405
+00:18:22,639 --> 00:18:24,475
+<font face="sans-serif" size="71">y David Martínez entró.</font>
+
+406
+00:18:26,176 --> 00:18:27,411
+<font face="sans-serif" size="71">Claro que sí.</font>
+
+407
+00:18:27,478 --> 00:18:30,047
+<font face="sans-serif" size="71">Le gusta tenerlo todo bajo control.</font>
+
+408
+00:18:30,114 --> 00:18:31,815
+<font face="sans-serif" size="71">De verdad no lo entiendo.</font>
+
+409
+00:18:33,050 --> 00:18:34,485
+<font face="sans-serif" size="71">Parece ser un buen hombre.</font>
+
+410
+00:18:34,551 --> 00:18:37,087
+<font face="sans-serif" size="71">Pero esta mañana, se apareció en mi clase,</font>
+
+411
+00:18:37,154 --> 00:18:40,657
+<font face="sans-serif" size="71">y me dejó muy en claro que no es fanático de mis métodos.</font>
+
+412
+00:18:40,724 --> 00:18:44,027
+<font face="sans-serif" size="71">Es un poco intenso cuando se trata de su hija.</font>
+
+413
+00:18:44,094 --> 00:18:46,230
+<font face="sans-serif" size="71">Obtuvo una C en su reporte</font>
+
+414
+00:18:46,296 --> 00:18:50,467
+<font face="sans-serif" size="71">y él le hizo hacer tres reportes de créditos extra.</font>
+
+415
+00:18:50,534 --> 00:18:52,236
+<font face="sans-serif" size="71">Yo solo le pedí que hiciera uno.</font>
+
+416
+00:18:52,302 --> 00:18:53,570
+<font face="sans-serif" size="71">Sí.</font>
+
+417
+00:18:53,637 --> 00:18:56,140
+<font face="sans-serif" size="71">Aunque sabe canalizar esa energía</font>
+
+418
+00:18:56,206 --> 00:18:59,443
+<font face="sans-serif" size="71">en unos tamales brutalmente buenos. Se me antojan.</font>
+
+419
+00:18:59,510 --> 00:19:01,778
+<font face="sans-serif" size="71">Así que iremos a la cantina después.</font>
+
+420
+00:19:01,845 --> 00:19:04,648
+<font face="sans-serif" size="71">No, ¿bromeas? Un encuentro con él fue suficiente.</font>
+
+421
+00:19:04,715 --> 00:19:06,250
+<font face="sans-serif" size="71">No necesito otro.</font>
+
+422
+00:19:06,316 --> 00:19:08,852
+<font face="sans-serif" size="71">No está allí esta noche. Está aquí.</font>
+
+423
+00:19:08,919 --> 00:19:13,023
+<font face="sans-serif" size="71">Todo lo referido al ensamblaje, las ventas, la contabilidad...</font>
+
+424
+00:19:13,090 --> 00:19:17,895
+<font face="sans-serif" size="71">Bueno, pero solo porque su burrito de mole es increíble</font>
+
+425
+00:19:18,228 --> 00:19:20,764
+<font face="sans-serif" size="71">y me ayuda a que se me quite la tristeza.</font>
+
+426
+00:19:21,965 --> 00:19:24,568
+<font face="sans-serif" size="71">¿Podrían dejar de hablar allá atrás y enfocarse, por favor?</font>
+
+427
+00:19:24,635 --> 00:19:25,969
+<font face="sans-serif" size="71">Por favor, enfóquense.</font>
+
+428
+00:19:27,037 --> 00:19:29,540
+<font face="sans-serif" size="71">Vamos a necesitar consejeros para que nos ayuden</font>
+
+429
+00:19:29,606 --> 00:19:31,308
+<font face="sans-serif" size="71">con el candygrama también...</font>
+
+430
+00:19:31,375 --> 00:19:33,644
+<font face="sans-serif" size="71">-Vámonos. -Todo lo que sea organización,</font>
+
+431
+00:19:33,710 --> 00:19:36,513
+<font face="sans-serif" size="71">contabilidad, ventas...</font>
+
+432
+00:19:36,580 --> 00:19:38,549
+<font face="sans-serif" size="71">¿Pueden alzar las manos los que estén disponibles</font>
+
+433
+00:19:38,615 --> 00:19:39,850
+<font face="sans-serif" size="71">esta semana?</font>
+
+434
+00:19:40,484 --> 00:19:43,053
+<font face="sans-serif" size="71">-Con permiso. -Nadie. Bien.</font>
+
+435
+00:19:43,987 --> 00:19:46,023
+<font face="sans-serif" size="71">Bueno, solo hagamos una hoja de firmas.</font>
+
+436
+00:20:03,440 --> 00:20:05,342
+<font face="sans-serif" size="71">¿Te pagan un salario aquí?</font>
+
+437
+00:20:05,409 --> 00:20:06,543
+<font face="sans-serif" size="71">Ojalá.</font>
+
+438
+00:20:06,610 --> 00:20:08,645
+<font face="sans-serif" size="71">Cuando mi papá está aquí, yo también.</font>
+
+439
+00:20:09,479 --> 00:20:10,914
+<font face="sans-serif" size="71">¿Oíste eso, Marnie?</font>
+
+440
+00:20:10,981 --> 00:20:11,915
+<font face="sans-serif" size="71">Está aquí.</font>
+
+441
+00:20:12,683 --> 00:20:14,351
+<font face="sans-serif" size="71">¿No te parece genial?</font>
+
+442
+00:20:14,418 --> 00:20:17,621
+<font face="sans-serif" size="71">Si tan solo tuviera a alguien que se encargara por él.</font>
+
+443
+00:20:17,688 --> 00:20:20,390
+<font face="sans-serif" size="71">No lo sé, tal vez alguien que ya lo estuvo haciendo</font>
+
+444
+00:20:20,457 --> 00:20:22,893
+<font face="sans-serif" size="71">por, digamos, 15 años.</font>
+
+445
+00:20:22,960 --> 00:20:24,228
+<font face="sans-serif" size="71">Escuché eso.</font>
+
+446
+00:20:24,928 --> 00:20:26,863
+<font face="sans-serif" size="71">Y como dueño, la responsabilidad es mía.</font>
+
+447
+00:20:26,930 --> 00:20:28,832
+<font face="sans-serif" size="71">Antes eras divertido.</font>
+
+448
+00:20:28,899 --> 00:20:30,968
+<font face="sans-serif" size="71">Tenías una vida fuera de este lugar.</font>
+
+449
+00:20:31,034 --> 00:20:33,704
+<font face="sans-serif" size="71">Ambos sabemos que no es cierto. Jamás lo fui.</font>
+
+450
+00:20:34,871 --> 00:20:35,939
+<font face="sans-serif" size="71">¿Están siguiéndome?</font>
+
+451
+00:20:36,873 --> 00:20:38,542
+<font face="sans-serif" size="71">Son los tamales.</font>
+
+452
+00:20:39,142 --> 00:20:40,410
+<font face="sans-serif" size="71">Me sorprende verte.</font>
+
+453
+00:20:40,477 --> 00:20:42,846
+<font face="sans-serif" size="71">Tienes toda una clase que guiar para el proyecto.</font>
+
+454
+00:20:42,913 --> 00:20:46,049
+<font face="sans-serif" size="71">Bueno, a algunos nos gusta tomarnos un tiempo libre.</font>
+
+455
+00:20:46,116 --> 00:20:47,451
+<font face="sans-serif" size="71">Vivir un poco la vida.</font>
+
+456
+00:20:47,517 --> 00:20:49,052
+<font face="sans-serif" size="71">Hacer el trabajo a un lado.</font>
+
+457
+00:20:51,188 --> 00:20:54,925
+<font face="sans-serif" size="71">Y en cuanto al proyecto, algunos padres me ayudan.</font>
+
+458
+00:20:54,992 --> 00:20:57,027
+<font face="sans-serif" size="71">Tres o cuatro emprendedores,</font>
+
+459
+00:20:57,094 --> 00:20:59,630
+<font face="sans-serif" size="71">muchos mentores que me ayudan a dividir y conquistar.</font>
+
+460
+00:21:00,497 --> 00:21:04,468
+<font face="sans-serif" size="71">Si las ideas son tan poco ortodoxas como las de mi hija,</font>
+
+461
+00:21:04,935 --> 00:21:06,603
+<font face="sans-serif" size="71">necesitarás mucha ayuda.</font>
+
+462
+00:21:07,638 --> 00:21:09,973
+<font face="sans-serif" size="71">-¿Te estás ofreciendo? -No.</font>
+
+463
+00:21:10,040 --> 00:21:12,576
+<font face="sans-serif" size="71">Tengo demasiado que hacer con las tareas de Clara,</font>
+
+464
+00:21:12,643 --> 00:21:15,512
+<font face="sans-serif" size="71">la Asociación de Padres... Sí, y este lugar.</font>
+
+465
+00:21:15,579 --> 00:21:17,547
+<font face="sans-serif" size="71">Está bien, yo puedo cubrirte aquí.</font>
+
+466
+00:21:17,614 --> 00:21:19,182
+<font face="sans-serif" size="71">No, no te preocupes.</font>
+
+467
+00:21:19,249 --> 00:21:22,085
+<font face="sans-serif" size="71">Tengo dos mentores que van a ayudarme, estamos bien.</font>
+
+468
+00:21:22,152 --> 00:21:24,488
+<font face="sans-serif" size="71">Dijiste que necesitabas tres o cuatro.</font>
+
+469
+00:21:24,554 --> 00:21:26,657
+<font face="sans-serif" size="71">Y voy a encontrarlos, Marnie.</font>
+
+470
+00:21:26,723 --> 00:21:30,694
+<font face="sans-serif" size="71">Y tú dijiste que ningún miembro quiso ofrecerse en la reunión</font>
+
+471
+00:21:30,761 --> 00:21:32,062
+<font face="sans-serif" size="71">de esta noche.</font>
+
+472
+00:21:32,129 --> 00:21:35,032
+<font face="sans-serif" size="71">Estabas tan frustrado cuando regresaste.</font>
+
+473
+00:21:35,098 --> 00:21:37,234
+<font face="sans-serif" size="71">Ya sé, ¿por qué no un intercambio?</font>
+
+474
+00:21:38,535 --> 00:21:40,203
+<font face="sans-serif" size="71">-Eso no es necesario. -No.</font>
+
+475
+00:21:40,270 --> 00:21:44,174
+<font face="sans-serif" size="71">Te uniste a la Asociación para pasar más tiempo con tu hija.</font>
+
+476
+00:21:44,241 --> 00:21:47,944
+<font face="sans-serif" size="71">Esto literalmente te pone dentro de su clase.</font>
+
+477
+00:21:48,011 --> 00:21:49,846
+<font face="sans-serif" size="71">En mi clase.</font>
+
+478
+00:21:50,113 --> 00:21:51,214
+<font face="sans-serif" size="71">Gran idea.</font>
+
+479
+00:21:53,984 --> 00:21:55,118
+<font face="sans-serif" size="71">Bien.</font>
+
+480
+00:21:55,485 --> 00:21:58,689
+<font face="sans-serif" size="71">No vas a estar observándome como un halcón, ¿verdad?</font>
+
+481
+00:21:58,755 --> 00:22:00,657
+<font face="sans-serif" size="71">¿Viendo que no le arruine la vida a tu hija?</font>
+
+482
+00:22:00,724 --> 00:22:02,793
+<font face="sans-serif" size="71">Porque no me gusta que me cuestionen.</font>
+
+483
+00:22:02,859 --> 00:22:04,628
+<font face="sans-serif" size="71">De hecho, es la parte que me atrae más.</font>
+
+484
+00:22:04,695 --> 00:22:05,696
+<font face="sans-serif" size="71">Mantenerte vigilada.</font>
+
+485
+00:22:10,100 --> 00:22:13,170
+<font face="sans-serif" size="71">No, en esto. En el proyecto.</font>
+
+486
+00:22:13,236 --> 00:22:15,238
+<font face="sans-serif" size="71">¿Todos los maestros de Clara están bajo tu ojo</font>
+
+487
+00:22:15,305 --> 00:22:17,307
+<font face="sans-serif" size="71">o yo soy la afortunada?</font>
+
+488
+00:22:17,374 --> 00:22:18,709
+<font face="sans-serif" size="71">No, todos lo estamos.</font>
+
+489
+00:22:20,177 --> 00:22:22,112
+<font face="sans-serif" size="71">Lo siento. Aunque la comida es genial.</font>
+
+490
+00:22:23,847 --> 00:22:25,949
+<font face="sans-serif" size="71">Bueno, lo haré.</font>
+
+491
+00:22:26,016 --> 00:22:27,150
+<font face="sans-serif" size="71">Bien.</font>
+
+492
+00:22:27,217 --> 00:22:29,486
+<font face="sans-serif" size="71">Ve a mi clase el martes al mediodía, puntual.</font>
+
+493
+00:22:29,553 --> 00:22:30,487
+<font face="sans-serif" size="71">De acuerdo.</font>
+
+494
+00:22:31,722 --> 00:22:32,656
+<font face="sans-serif" size="71">De acuerdo.</font>
+
+495
+00:22:38,028 --> 00:22:39,730
+<font face="sans-serif" size="71">Al trabajar en su presupuesto operativo,</font>
+
+496
+00:22:39,796 --> 00:22:42,833
+<font face="sans-serif" size="71">no olviden el seguro ni el impuesto.</font>
+
+497
+00:22:42,899 --> 00:22:45,302
+<font face="sans-serif" size="71">Y quiero sus planes de marketing el jueves.</font>
+
+498
+00:22:45,369 --> 00:22:50,507
+<font face="sans-serif" size="71">Chicos, él es el Sr. Martínez, el papá de Clara.</font>
+
+499
+00:22:51,108 --> 00:22:53,243
+<font face="sans-serif" size="71">Es el dueño de la Cantina Corazón en el centro.</font>
+
+500
+00:22:53,310 --> 00:22:55,011
+<font face="sans-serif" size="71">Seguro algunos han ido.</font>
+
+501
+00:22:55,078 --> 00:22:58,749
+<font face="sans-serif" size="71">El Sr. Martinez también va a ser mentor en nuestra clase,</font>
+
+502
+00:22:58,815 --> 00:23:01,952
+<font face="sans-serif" size="71">con el padre de Trevor y la madre de Arden.</font>
+
+503
+00:23:05,889 --> 00:23:07,023
+<font face="sans-serif" size="71">Llegas tarde.</font>
+
+504
+00:23:07,090 --> 00:23:08,759
+<font face="sans-serif" size="71">Lo sé, había un almuerzo corporativo</font>
+
+505
+00:23:08,825 --> 00:23:11,461
+<font face="sans-serif" size="71">-y tuve que ayudar... -Solo permito una llegada tarde.</font>
+
+506
+00:23:12,262 --> 00:23:14,297
+<font face="sans-serif" size="71">Después de eso, te reportaré.</font>
+
+507
+00:23:15,565 --> 00:23:17,000
+<font face="sans-serif" size="71">Lo voy a recordar.</font>
+
+508
+00:23:18,268 --> 00:23:19,436
+<font face="sans-serif" size="71">Me pondré a trabajar.</font>
+
+509
+00:23:27,177 --> 00:23:29,713
+<font face="sans-serif" size="71">Y cuando lama a Trevor de "The Cutting Edge",</font>
+
+510
+00:23:29,780 --> 00:23:31,548
+<font face="sans-serif" size="71">su césped siempre luce perfecto.</font>
+
+511
+00:23:31,882 --> 00:23:33,283
+<font face="sans-serif" size="71">Voy a hacer millones,</font>
+
+512
+00:23:33,350 --> 00:23:35,719
+<font face="sans-serif" size="71">pero prometo que no los olvidaré cuando sea famoso.</font>
+
+513
+00:23:37,521 --> 00:23:39,790
+<font face="sans-serif" size="71">Me encanta el nombre de tu empresa, Trevor.</font>
+
+514
+00:23:40,190 --> 00:23:41,658
+<font face="sans-serif" size="71">Solo quiero que seas más sensible</font>
+
+515
+00:23:41,725 --> 00:23:42,993
+<font face="sans-serif" size="71">con tu proyección de ingresos.</font>
+
+516
+00:23:43,326 --> 00:23:46,163
+<font face="sans-serif" size="71">Siendo realistas, ¿cuánto césped puedes cortar</font>
+
+517
+00:23:46,229 --> 00:23:47,998
+<font face="sans-serif" size="71">después de clases y el fin de semana?</font>
+
+518
+00:23:48,899 --> 00:23:51,468
+<font face="sans-serif" size="71">Pero sería grandioso que ganaras millones.</font>
+
+519
+00:23:51,535 --> 00:23:53,970
+<font face="sans-serif" size="71">Después de todo, recaudamos para la escuela.</font>
+
+520
+00:23:55,539 --> 00:23:57,407
+<font face="sans-serif" size="71">Bien, Clara, sigues tú.</font>
+
+521
+00:24:10,420 --> 00:24:12,556
+<font face="sans-serif" size="71">La pones nerviosa.</font>
+
+522
+00:24:13,356 --> 00:24:15,358
+<font face="sans-serif" size="71">Al menos sonríe o algo.</font>
+
+523
+00:24:20,030 --> 00:24:21,932
+<font face="sans-serif" size="71">Al menos es algo.</font>
+
+524
+00:24:21,998 --> 00:24:24,501
+<font face="sans-serif" size="71">Soy Cupido Clara y he venido a ayudarlos a encontrar pareja</font>
+
+525
+00:24:24,568 --> 00:24:26,169
+<font face="sans-serif" size="71">para el baile de San Valentín.</font>
+
+526
+00:24:26,236 --> 00:24:27,671
+<font face="sans-serif" size="71">Soy una celestina.</font>
+
+527
+00:24:27,737 --> 00:24:30,640
+<font face="sans-serif" size="71">Así que si estás soltero el día de San Valentín,</font>
+
+528
+00:24:30,707 --> 00:24:32,142
+<font face="sans-serif" size="71">puedo ayudarte a cambiarlo.</font>
+
+529
+00:24:32,209 --> 00:24:33,810
+<font face="sans-serif" size="71">Ya saben cómo son estas cosas.</font>
+
+530
+00:24:33,877 --> 00:24:36,480
+<font face="sans-serif" size="71">Chicas a un lado, chicos al otro.</font>
+
+531
+00:24:36,546 --> 00:24:38,748
+<font face="sans-serif" size="71">Todos con miedo de pedir una cita.</font>
+
+532
+00:24:38,815 --> 00:24:40,550
+<font face="sans-serif" size="71">Puedo ayudarte a cambiar eso.</font>
+
+533
+00:24:40,617 --> 00:24:42,285
+<font face="sans-serif" size="71">Déjame a mí hacer ese trabajo.</font>
+
+534
+00:24:42,352 --> 00:24:45,322
+<font face="sans-serif" size="71">¿Podrías explicar un poco más cómo lo haces?</font>
+
+535
+00:24:45,388 --> 00:24:46,990
+<font face="sans-serif" size="71">Mayormente, me guía el instinto.</font>
+
+536
+00:24:47,057 --> 00:24:50,460
+<font face="sans-serif" size="71">Bien, el instinto es genial, en especial en los negocios,</font>
+
+537
+00:24:51,194 --> 00:24:53,630
+<font face="sans-serif" size="71">pero tienes que demostrarles a tus potenciales clientes</font>
+
+538
+00:24:53,697 --> 00:24:55,866
+<font face="sans-serif" size="71">cómo pones eso en acción.</font>
+
+539
+00:24:56,233 --> 00:25:01,872
+<font face="sans-serif" size="71">Tomemos, por ejemplo, a Neil y a Sarah.</font>
+
+540
+00:25:02,572 --> 00:25:05,575
+<font face="sans-serif" size="71">Resulta que Neil es fanático del fútbol</font>
+
+541
+00:25:05,642 --> 00:25:07,811
+<font face="sans-serif" size="71">y Sarah juega para el equipo de fútbol</font>
+
+542
+00:25:07,878 --> 00:25:09,279
+<font face="sans-serif" size="71">de la secundaria Austen.</font>
+
+543
+00:25:09,346 --> 00:25:12,048
+<font face="sans-serif" size="71">Y ambos vieron la misma película el fin de semana,</font>
+
+544
+00:25:12,115 --> 00:25:14,317
+<font face="sans-serif" size="71">así que es claro que están en sincronía.</font>
+
+545
+00:25:14,384 --> 00:25:17,554
+<font face="sans-serif" size="71">Yo sugiero esta pareja, si están interesados.</font>
+
+546
+00:25:20,690 --> 00:25:22,826
+<font face="sans-serif" size="71">No, claramente no lo están.</font>
+
+547
+00:25:22,893 --> 00:25:25,395
+<font face="sans-serif" size="71">Miro a mis clientes y busco algo en común.</font>
+
+548
+00:25:25,462 --> 00:25:26,963
+<font face="sans-serif" size="71">Es un buen comienzo.</font>
+
+549
+00:25:28,498 --> 00:25:30,300
+<font face="sans-serif" size="71">Pero te pediré que investigues más</font>
+
+550
+00:25:30,367 --> 00:25:32,602
+<font face="sans-serif" size="71">para avanzar con tu plan.</font>
+
+551
+00:25:32,669 --> 00:25:35,205
+<font face="sans-serif" size="71">El marketing es clave en un negocio directo al cliente</font>
+
+552
+00:25:35,272 --> 00:25:36,373
+<font face="sans-serif" size="71">como este.</font>
+
+553
+00:25:36,439 --> 00:25:40,410
+<font face="sans-serif" size="71">Así que tienes que encontrar un ángulo único, ¿sí?</font>
+
+554
+00:25:41,711 --> 00:25:43,380
+<font face="sans-serif" size="71">Está bien, Clara.</font>
+
+555
+00:25:43,446 --> 00:25:45,081
+<font face="sans-serif" size="71">Lo hallarás, lo prometo.</font>
+
+556
+00:26:05,402 --> 00:26:07,103
+<font face="sans-serif" size="71">CAMBIO DE PLANES</font>
+
+557
+00:26:07,170 --> 00:26:09,839
+<font face="sans-serif" size="71">NO HAREMOS LOS CANDYGRAMAS EN EL RESTAURANTE.</font>
+
+558
+00:26:09,906 --> 00:26:12,042
+<font face="sans-serif" size="71">LAS CAJAS ESTÁN EN CASA, ¿TE VEO ALLÁ?</font>
+
+559
+00:26:12,108 --> 00:26:13,710
+<font face="sans-serif" size="71">YO COCINO</font>
+
+560
+00:26:18,615 --> 00:26:20,116
+<font face="sans-serif" size="71">¿BURRITO DE MOLE?</font>
+
+561
+00:26:20,183 --> 00:26:22,719
+<font face="sans-serif" size="71">ERES EXIGENTE, PERO ESTÁ BIEN TE ENVÍO LA DIRECCIÓN.</font>
+
+562
+00:26:38,401 --> 00:26:40,203
+<font face="sans-serif" size="71">Mira quién llegó tarde ahora.</font>
+
+563
+00:26:40,637 --> 00:26:42,005
+<font face="sans-serif" size="71">Tendré que reportarte.</font>
+
+564
+00:26:43,607 --> 00:26:45,008
+<font face="sans-serif" size="71">No tientes tu suerte.</font>
+
+565
+00:26:45,742 --> 00:26:47,377
+<font face="sans-serif" size="71">Soy voluntaria aquí.</font>
+
+566
+00:26:50,847 --> 00:26:52,082
+<font face="sans-serif" size="71">¿No lo somos todos?</font>
+
+567
+00:26:56,686 --> 00:26:58,188
+<font face="sans-serif" size="71">Cuando ofreciste cocinarme,</font>
+
+568
+00:26:58,254 --> 00:27:00,757
+<font face="sans-serif" size="71">pensé que la traerías de tu restaurante.</font>
+
+569
+00:27:02,692 --> 00:27:04,861
+<font face="sans-serif" size="71">Mi madre odiaba la comida para llevar.</font>
+
+570
+00:27:04,928 --> 00:27:06,630
+<font face="sans-serif" size="71">Es parte de nuestro negocio ahora,</font>
+
+571
+00:27:06,696 --> 00:27:09,466
+<font face="sans-serif" size="71">pero ella creía que, cuando cocinas para alguien,</font>
+
+572
+00:27:09,532 --> 00:27:10,700
+<font face="sans-serif" size="71">debe estar fresco.</font>
+
+573
+00:27:11,701 --> 00:27:13,603
+<font face="sans-serif" size="71">-¿Vino? -Claro.</font>
+
+574
+00:27:15,238 --> 00:27:18,408
+<font face="sans-serif" size="71">Sabes que no se pueden comprar calificaciones, ¿no?</font>
+
+575
+00:27:18,475 --> 00:27:21,011
+<font face="sans-serif" size="71">Ni siquiera con comida tan rica como la tuya.</font>
+
+576
+00:27:21,077 --> 00:27:22,545
+<font face="sans-serif" size="71">Eso ya lo veremos.</font>
+
+577
+00:27:23,747 --> 00:27:25,982
+<font face="sans-serif" size="71">Tomamos a nuestros clientes muy en serio.</font>
+
+578
+00:27:27,550 --> 00:27:31,121
+<font face="sans-serif" size="71">No podría darte un burrito que fue hecho hace una hora.</font>
+
+579
+00:27:31,187 --> 00:27:32,489
+<font face="sans-serif" size="71">¿Qué diría la abuela?</font>
+
+580
+00:27:33,523 --> 00:27:34,724
+<font face="sans-serif" size="71">No lo sé.</font>
+
+581
+00:27:34,791 --> 00:27:37,360
+<font face="sans-serif" size="71">Pero estoy segura de que habría sido su amiga.</font>
+
+582
+00:27:38,261 --> 00:27:39,763
+<font face="sans-serif" size="71">Es probable.</font>
+
+583
+00:27:39,829 --> 00:27:41,197
+<font face="sans-serif" size="71">Igual ella amaba a todo el mundo.</font>
+
+584
+00:27:41,264 --> 00:27:43,700
+<font face="sans-serif" size="71">Toma una tortilla. Te voy a dar carne asada.</font>
+
+585
+00:27:43,767 --> 00:27:45,502
+<font face="sans-serif" size="71">Tú podrás elegir los complementos</font>
+
+586
+00:27:45,568 --> 00:27:48,772
+<font face="sans-serif" size="71">y, por último, una deliciosa salsa de mole.</font>
+
+587
+00:27:52,108 --> 00:27:54,844
+<font face="sans-serif" size="71">No puedo creer que hayas cocinado todo esto.</font>
+
+588
+00:27:54,911 --> 00:27:57,313
+<font face="sans-serif" size="71">-No es nada, en serio. -¿Dónde está Clara?</font>
+
+589
+00:27:57,380 --> 00:27:58,915
+<font face="sans-serif" size="71">Pensé que vendría a ayudar.</font>
+
+590
+00:27:58,982 --> 00:28:01,317
+<font face="sans-serif" size="71">En práctica de básquetbol hasta las 21h.</font>
+
+591
+00:28:02,852 --> 00:28:05,455
+<font face="sans-serif" size="71">Así que estoy forzado a alimentar a la profesora.</font>
+
+592
+00:28:05,522 --> 00:28:07,891
+<font face="sans-serif" size="71">Bueno, funcionó.</font>
+
+593
+00:28:08,725 --> 00:28:11,227
+<font face="sans-serif" size="71">Ella cree que sabe exactamente lo que hace.</font>
+
+594
+00:28:11,628 --> 00:28:15,065
+<font face="sans-serif" size="71">Todos lo creen, son niños. Creen que lo saben todo.</font>
+
+595
+00:28:15,131 --> 00:28:17,067
+<font face="sans-serif" size="71">Son un completo misterio para mí.</font>
+
+596
+00:28:17,133 --> 00:28:18,768
+<font face="sans-serif" size="71">¿Bromeas?</font>
+
+597
+00:28:18,835 --> 00:28:20,904
+<font face="sans-serif" size="71">Hace muy poco tiempo, éramos como ellos.</font>
+
+598
+00:28:20,970 --> 00:28:22,005
+<font face="sans-serif" size="71">Yo no.</font>
+
+599
+00:28:22,706 --> 00:28:24,774
+<font face="sans-serif" size="71">Trabajo en el restaurante desde que tenía 12,</font>
+
+600
+00:28:24,841 --> 00:28:27,177
+<font face="sans-serif" size="71">antes de la escuela, después de la escuela.</font>
+
+601
+00:28:28,611 --> 00:28:29,946
+<font face="sans-serif" size="71">Lo amaba.</font>
+
+602
+00:28:30,513 --> 00:28:31,781
+<font face="sans-serif" size="71">Y me fue bien.</font>
+
+603
+00:28:32,482 --> 00:28:34,951
+<font face="sans-serif" size="71">Aún nos va bien, incluso después de que mamá murió.</font>
+
+604
+00:28:35,018 --> 00:28:38,855
+<font face="sans-serif" size="71">No sé, pensé que un día Clara querría hacerse cargo.</font>
+
+605
+00:28:39,823 --> 00:28:42,625
+<font face="sans-serif" size="71">Pero parece que ser celestina le interesa más.</font>
+
+606
+00:28:44,327 --> 00:28:47,363
+<font face="sans-serif" size="71">Son solo un par de semanas. No es para siempre.</font>
+
+607
+00:28:49,299 --> 00:28:52,736
+<font face="sans-serif" size="71">Y creo que cuanto más rápido lo aceptes,</font>
+
+608
+00:28:52,802 --> 00:28:54,604
+<font face="sans-serif" size="71">más fácil será para los dos.</font>
+
+609
+00:28:54,671 --> 00:28:58,575
+<font face="sans-serif" size="71">¿Nos conocemos? Aceptar cosas no es mi fuerte.</font>
+
+610
+00:29:00,009 --> 00:29:02,345
+<font face="sans-serif" size="71">No, no me había dado cuenta.</font>
+
+611
+00:29:03,213 --> 00:29:06,449
+<font face="sans-serif" size="71">Tal vez podrías intentarlo.</font>
+
+612
+00:29:13,523 --> 00:29:15,892
+<font face="sans-serif" size="71">¿Qué hizo que quisieras ser maestra?</font>
+
+613
+00:29:18,194 --> 00:29:21,064
+<font face="sans-serif" size="71">Cuando era niña, era tartamuda.</font>
+
+614
+00:29:21,631 --> 00:29:24,434
+<font face="sans-serif" size="71">Incluso con toda la ayuda que mis padres buscaron,</font>
+
+615
+00:29:26,302 --> 00:29:29,439
+<font face="sans-serif" size="71">no fue sino hasta tercer grado que logré superarlo.</font>
+
+616
+00:29:30,006 --> 00:29:32,041
+<font face="sans-serif" size="71">Mi maestra, la Srta. LaBelle,</font>
+
+617
+00:29:33,176 --> 00:29:35,111
+<font face="sans-serif" size="71">de verdad se dedicó a mí.</font>
+
+618
+00:29:35,178 --> 00:29:37,447
+<font face="sans-serif" size="71">Me hizo sentir que mi voz importaba.</font>
+
+619
+00:29:39,749 --> 00:29:41,484
+<font face="sans-serif" size="71">Y no se detenía hasta que lo lograba.</font>
+
+620
+00:29:44,220 --> 00:29:45,955
+<font face="sans-serif" size="71">Ese es el poder de los maestros.</font>
+
+621
+00:29:47,123 --> 00:29:50,093
+<font face="sans-serif" size="71">Y entonces supe que quería hacer eso por otras personas.</font>
+
+622
+00:29:54,230 --> 00:29:57,233
+<font face="sans-serif" size="71">Perdón, fue una respuesta larga para una pregunta corta.</font>
+
+623
+00:29:57,300 --> 00:29:59,335
+<font face="sans-serif" size="71">No, es fabulosa.</font>
+
+624
+00:30:02,305 --> 00:30:04,941
+<font face="sans-serif" size="71">También me gusta decirle a la gente qué tiene que hacer.</font>
+
+625
+00:30:08,411 --> 00:30:11,414
+<font face="sans-serif" size="71">Yo trato de hablar con mis alumnos,</font>
+
+626
+00:30:11,481 --> 00:30:12,916
+<font face="sans-serif" size="71">no dar órdenes.</font>
+
+627
+00:30:13,349 --> 00:30:16,019
+<font face="sans-serif" size="71">Y creo que a veces la gente se olvida de hacerlo.</font>
+
+628
+00:30:18,588 --> 00:30:20,456
+<font face="sans-serif" size="71">Yo trato de escuchar a mi hija,</font>
+
+629
+00:30:21,825 --> 00:30:24,394
+<font face="sans-serif" size="71">pero probablemente sea responsable de muchas</font>
+
+630
+00:30:24,460 --> 00:30:26,663
+<font face="sans-serif" size="71">facturas futuras de terapia.</font>
+
+631
+00:30:27,964 --> 00:30:30,099
+<font face="sans-serif" size="71">Creo que Clara estará bien.</font>
+
+632
+00:30:32,969 --> 00:30:34,871
+<font face="sans-serif" size="71">Gracias por preocuparte por ella.</font>
+
+633
+00:30:36,706 --> 00:30:37,874
+<font face="sans-serif" size="71">De nada.</font>
+
+634
+00:30:40,643 --> 00:30:43,112
+<font face="sans-serif" size="71">-Hace mucho frío. ¿Quieres...? -Sí.</font>
+
+635
+00:30:43,179 --> 00:30:44,214
+<font face="sans-serif" size="71">Sí, bien.</font>
+
+636
+00:30:47,951 --> 00:30:49,085
+<font face="sans-serif" size="71">Cuidado.</font>
+
+637
+00:30:50,253 --> 00:30:51,487
+<font face="sans-serif" size="71">Gracias.</font>
+
+638
+00:30:55,225 --> 00:30:56,326
+<font face="sans-serif" size="71">¡No!</font>
+
+639
+00:30:59,028 --> 00:31:02,098
+<font face="sans-serif" size="71">Estos estaban en el piso y, aunque están envueltos,</font>
+
+640
+00:31:02,165 --> 00:31:05,535
+<font face="sans-serif" size="71">creo que no pasarían un control de calidad,</font>
+
+641
+00:31:05,602 --> 00:31:07,170
+<font face="sans-serif" size="71">así que debemos comerlos.</font>
+
+642
+00:31:07,237 --> 00:31:09,839
+<font face="sans-serif" size="71">Sí, el piso está mugriento.</font>
+
+643
+00:31:09,906 --> 00:31:12,242
+<font face="sans-serif" size="71">-No los podemos vender. -¿Qué dirían los padres?</font>
+
+644
+00:31:12,308 --> 00:31:13,409
+<font face="sans-serif" size="71">Mucho.</font>
+
+645
+00:31:13,476 --> 00:31:15,845
+<font face="sans-serif" size="71">-Siempre dirán algo. -Sí, eso lo sé.</font>
+
+646
+00:31:17,447 --> 00:31:18,514
+<font face="sans-serif" size="71">¿Qué es tan gracioso?</font>
+
+647
+00:31:20,950 --> 00:31:22,986
+<font face="sans-serif" size="71">Estábamos trabajando para la escuela.</font>
+
+648
+00:31:23,052 --> 00:31:23,987
+<font face="sans-serif" size="71">Bueno.</font>
+
+649
+00:31:24,787 --> 00:31:26,155
+<font face="sans-serif" size="71">Necesito consejos.</font>
+
+650
+00:31:26,222 --> 00:31:29,158
+<font face="sans-serif" size="71">Busqué por Internet y encontré muchos servicios de citas</font>
+
+651
+00:31:29,225 --> 00:31:31,861
+<font face="sans-serif" size="71">y tienen cuestionarios que la gente llena.</font>
+
+652
+00:31:31,928 --> 00:31:34,497
+<font face="sans-serif" size="71">-¿Debería hacerlo? -Creo que es una gran idea.</font>
+
+653
+00:31:34,564 --> 00:31:36,366
+<font face="sans-serif" size="71">¿Qué es lo que buscan en una cita?</font>
+
+654
+00:31:36,432 --> 00:31:38,868
+<font face="sans-serif" size="71">Además de la edad y la profesión.</font>
+
+655
+00:31:41,938 --> 00:31:43,640
+<font face="sans-serif" size="71">Se puede aprender mucho de una persona</font>
+
+656
+00:31:43,706 --> 00:31:45,575
+<font face="sans-serif" size="71">por la gente con la que pasa el tiempo.</font>
+
+657
+00:31:45,642 --> 00:31:47,176
+<font face="sans-serif" size="71">Si es solo gente del trabajo,</font>
+
+658
+00:31:47,243 --> 00:31:49,445
+<font face="sans-serif" size="71">es una mala señal y no hay que ignorarla.</font>
+
+659
+00:31:49,712 --> 00:31:51,948
+<font face="sans-serif" size="71">Las personas tienen visiones diferentes.</font>
+
+660
+00:31:52,015 --> 00:31:54,050
+<font face="sans-serif" size="71">Es importante salir con alguien de mente abierta.</font>
+
+661
+00:31:54,117 --> 00:31:55,652
+<font face="sans-serif" size="71">Alguien que no crea que lo sabe todo.</font>
+
+662
+00:31:55,718 --> 00:31:56,886
+<font face="sans-serif" size="71">Muy importante.</font>
+
+663
+00:31:56,953 --> 00:31:58,888
+<font face="sans-serif" size="71">A nadie le gusta que lo cuestionen o que duden.</font>
+
+664
+00:31:58,955 --> 00:32:00,456
+<font face="sans-serif" size="71">O que le den órdenes.</font>
+
+665
+00:32:00,523 --> 00:32:02,625
+<font face="sans-serif" size="71">Averigua qué hace con sus amigos,</font>
+
+666
+00:32:02,692 --> 00:32:04,527
+<font face="sans-serif" size="71">cómo le gusta pasar el sábado en la noche.</font>
+
+667
+00:32:04,594 --> 00:32:07,864
+<font face="sans-serif" size="71">Compartir intereses, valores. Las cosas que importan.</font>
+
+668
+00:32:08,364 --> 00:32:09,866
+<font face="sans-serif" size="71">¿Qué quieres tú en una cita?</font>
+
+669
+00:32:10,233 --> 00:32:11,968
+<font face="sans-serif" size="71">Ella no quiere tener citas.</font>
+
+670
+00:32:13,303 --> 00:32:14,237
+<font face="sans-serif" size="71">¿Cierto?</font>
+
+671
+00:32:15,505 --> 00:32:17,640
+<font face="sans-serif" size="71">Papá, no. Obvio que no.</font>
+
+672
+00:32:20,643 --> 00:32:22,845
+<font face="sans-serif" size="71">¿Te gusta alguien?</font>
+
+673
+00:32:22,912 --> 00:32:25,081
+<font face="sans-serif" size="71">No. Qué asco.</font>
+
+674
+00:32:25,148 --> 00:32:28,318
+<font face="sans-serif" size="71">Además, esto no es sobre mí. Creo que ya sé qué debo hacer.</font>
+
+675
+00:32:28,384 --> 00:32:31,187
+<font face="sans-serif" size="71">Haré que mis compañeros llenen mi cuestionario</font>
+
+676
+00:32:31,254 --> 00:32:34,290
+<font face="sans-serif" size="71">y luego que decidan si quieren o no pagar</font>
+
+677
+00:32:34,357 --> 00:32:36,459
+<font face="sans-serif" size="71">por los resultados y ver coincidencias.</font>
+
+678
+00:32:36,526 --> 00:32:38,294
+<font face="sans-serif" size="71">Es una gran herramienta de marketing.</font>
+
+679
+00:32:38,361 --> 00:32:41,431
+<font face="sans-serif" size="71">Creas intriga con el producto y así querrán comprarlo.</font>
+
+680
+00:32:42,665 --> 00:32:45,368
+<font face="sans-serif" size="71">Deberían hacerlo, ya que están los dos solteros.</font>
+
+681
+00:32:46,869 --> 00:32:48,338
+<font face="sans-serif" size="71">-No necesitamos hacerlo. -No es sobre nosotros.</font>
+
+682
+00:32:48,404 --> 00:32:50,974
+<font face="sans-serif" size="71">Solo de práctica, para mí.</font>
+
+683
+00:33:00,216 --> 00:33:02,385
+<font face="sans-serif" size="71">Te lo digo, le di vacaciones a mi jardinero</font>
+
+684
+00:33:02,452 --> 00:33:04,120
+<font face="sans-serif" size="71">para darle una oportunidad a Trevor.</font>
+
+685
+00:33:04,187 --> 00:33:05,855
+<font face="sans-serif" size="71">Y creo que no lo volveré a llamar,</font>
+
+686
+00:33:05,922 --> 00:33:07,457
+<font face="sans-serif" size="71">está haciendo un gran trabajo.</font>
+
+687
+00:33:07,523 --> 00:33:09,525
+<font face="sans-serif" size="71">Y ahora está podando el césped del vecino.</font>
+
+688
+00:33:10,259 --> 00:33:12,862
+<font face="sans-serif" size="71">Y está dispuesto a venir después de la escuela.</font>
+
+689
+00:33:12,929 --> 00:33:15,865
+<font face="sans-serif" size="71">Es genial. Gracias por apoyar a mis alumnos.</font>
+
+690
+00:33:15,932 --> 00:33:17,934
+<font face="sans-serif" size="71">También son mis alumnos.</font>
+
+691
+00:33:18,001 --> 00:33:20,803
+<font face="sans-serif" size="71">Además, Trevor es más barato que el otro. No se lo digas.</font>
+
+692
+00:33:21,070 --> 00:33:22,138
+<font face="sans-serif" size="71">De acuerdo.</font>
+
+693
+00:33:23,006 --> 00:33:26,376
+<font face="sans-serif" size="71">-Otro cliente satisfecho. -Gran trabajo, Trevor</font>
+
+694
+00:33:26,442 --> 00:33:28,611
+<font face="sans-serif" size="71">Te veré en clase, ¿sí? Bueno...</font>
+
+695
+00:33:30,680 --> 00:33:32,215
+<font face="sans-serif" size="71">Debo ir a la escuela ahora.</font>
+
+696
+00:33:32,515 --> 00:33:35,284
+<font face="sans-serif" size="71">Y lo siento, no puedo almorzar contigo.</font>
+
+697
+00:33:35,351 --> 00:33:36,986
+<font face="sans-serif" size="71">Tengo que evaluar a Kristy Forbes</font>
+
+698
+00:33:37,053 --> 00:33:38,755
+<font face="sans-serif" size="71">y su negocio de tutorías.</font>
+
+699
+00:33:38,821 --> 00:33:41,224
+<font face="sans-serif" size="71">Estás trabajando duro.</font>
+
+700
+00:33:41,290 --> 00:33:43,626
+<font face="sans-serif" size="71">Le das nueva cara a la frase "más allá del deber".</font>
+
+701
+00:33:43,960 --> 00:33:45,661
+<font face="sans-serif" size="71">¿No estás evitando algo?</font>
+
+702
+00:33:46,129 --> 00:33:47,463
+<font face="sans-serif" size="71">¿Eso qué significa?</font>
+
+703
+00:33:47,830 --> 00:33:51,334
+<font face="sans-serif" size="71">Cuando rompí con Dennis, aspiraba la casa todos los días.</font>
+
+704
+00:33:51,401 --> 00:33:53,970
+<font face="sans-serif" size="71">Me sentía mejor al ver esas líneas en la alfombra.</font>
+
+705
+00:33:54,037 --> 00:33:56,572
+<font face="sans-serif" size="71">Creo que este proyecto de la escuela es tu aspiradora.</font>
+
+706
+00:33:56,639 --> 00:34:00,176
+<font face="sans-serif" size="71">Si ese es el caso, es porque esto puedo controlarlo.</font>
+
+707
+00:34:00,610 --> 00:34:02,345
+<font face="sans-serif" size="71">Necesito tener más control en mi vida.</font>
+
+708
+00:34:02,412 --> 00:34:04,347
+<font face="sans-serif" size="71">No quiero cometer más errores.</font>
+
+709
+00:34:04,414 --> 00:34:07,016
+<font face="sans-serif" size="71">Les digo a mis alumnos que no existen los errores.</font>
+
+710
+00:34:07,083 --> 00:34:08,217
+<font face="sans-serif" size="71">Son lecciones.</font>
+
+711
+00:34:08,284 --> 00:34:11,287
+<font face="sans-serif" size="71">Busca la lección y está dispuesta a ceder.</font>
+
+712
+00:34:11,354 --> 00:34:12,455
+<font face="sans-serif" size="71">Oye.</font>
+
+713
+00:34:12,522 --> 00:34:14,891
+<font face="sans-serif" size="71">Yo cedo, ¿sí?</font>
+
+714
+00:34:14,957 --> 00:34:17,193
+<font face="sans-serif" size="71">Fui yo quien empacó y se mudó aquí.</font>
+
+715
+00:34:17,260 --> 00:34:19,796
+<font face="sans-serif" size="71">Adam es quien necesita ceder.</font>
+
+716
+00:34:19,862 --> 00:34:21,064
+<font face="sans-serif" size="71">¿Necesita?</font>
+
+717
+00:34:21,964 --> 00:34:24,033
+<font face="sans-serif" size="71">-¿Quieres volver? -Yo solo...</font>
+
+718
+00:34:24,700 --> 00:34:27,336
+<font face="sans-serif" size="71">quiero que las cosas sean como eran al principio,</font>
+
+719
+00:34:27,403 --> 00:34:28,838
+<font face="sans-serif" size="71">cuando eran buenas.</font>
+
+720
+00:34:28,905 --> 00:34:30,840
+<font face="sans-serif" size="71">Pero lo bueno termina.</font>
+
+721
+00:34:31,140 --> 00:34:34,510
+<font face="sans-serif" size="71">Lo bueno aún espera por ti, si te abres a ello.</font>
+
+722
+00:34:34,577 --> 00:34:37,680
+<font face="sans-serif" size="71">No dejes que esta situación con Adam te desanime.</font>
+
+723
+00:34:37,747 --> 00:34:39,916
+<font face="sans-serif" size="71">-Te veo luego. -Adiós.</font>
+
+724
+00:34:57,533 --> 00:34:58,734
+<font face="sans-serif" size="71">Buenos días, dormilona.</font>
+
+725
+00:35:00,169 --> 00:35:01,871
+<font face="sans-serif" size="71">¿Cómo va la escuela?</font>
+
+726
+00:35:01,938 --> 00:35:03,039
+<font face="sans-serif" size="71">Bien.</font>
+
+727
+00:35:03,106 --> 00:35:04,340
+<font face="sans-serif" size="71">¿Y tu proyecto?</font>
+
+728
+00:35:05,541 --> 00:35:06,476
+<font face="sans-serif" size="71">Bien.</font>
+
+729
+00:35:07,677 --> 00:35:10,246
+<font face="sans-serif" size="71">-¿Qué hay de tus otras clases? -Bien.</font>
+
+730
+00:35:10,313 --> 00:35:12,815
+<font face="sans-serif" size="71">¿Terminaste el ensayo que la Srta. Rossmore te pidió?</font>
+
+731
+00:35:14,283 --> 00:35:16,285
+<font face="sans-serif" size="71">-Aún no. -¿Y qué pasó con...?</font>
+
+732
+00:35:16,352 --> 00:35:18,821
+<font face="sans-serif" size="71">¿Por qué siempre tenemos que hablar de la escuela?</font>
+
+733
+00:35:26,295 --> 00:35:27,697
+<font face="sans-serif" size="71">Mira, Clarita...</font>
+
+734
+00:35:29,298 --> 00:35:30,466
+<font face="sans-serif" size="71">Yo me esfuerzo.</font>
+
+735
+00:35:32,668 --> 00:35:35,671
+<font face="sans-serif" size="71">Sé que hablas con tu mamá por horas en las noches.</font>
+
+736
+00:35:40,810 --> 00:35:43,012
+<font face="sans-serif" size="71">La Srta. Fox dice que debo mejorar</font>
+
+737
+00:35:43,079 --> 00:35:45,181
+<font face="sans-serif" size="71">en cuando a aceptar cosas.</font>
+
+738
+00:35:47,850 --> 00:35:50,653
+<font face="sans-serif" size="71">Bueno, es una gran maestra.</font>
+
+739
+00:35:55,892 --> 00:35:57,460
+<font face="sans-serif" size="71">Lo voy a mejorar, ¿de acuerdo?</font>
+
+740
+00:35:59,428 --> 00:36:00,463
+<font face="sans-serif" size="71">Bien.</font>
+
+741
+00:36:00,863 --> 00:36:01,864
+<font face="sans-serif" size="71">Oye.</font>
+
+742
+00:36:11,641 --> 00:36:13,776
+<font face="sans-serif" size="71">-¿Tocino? -Sí, por favor.</font>
+
+743
+00:36:16,979 --> 00:36:18,247
+<font face="sans-serif" size="71">¿Es todo?</font>
+
+744
+00:36:18,314 --> 00:36:19,448
+<font face="sans-serif" size="71">Está bien.</font>
+
+745
+00:36:21,984 --> 00:36:24,487
+<font face="sans-serif" size="71">¿Y ahora Sarah y Neil van a ir al baile juntos?</font>
+
+746
+00:36:24,554 --> 00:36:26,489
+<font face="sans-serif" size="71">Más clientes satisfechos.</font>
+
+747
+00:36:26,556 --> 00:36:27,823
+<font face="sans-serif" size="71">¿Yo coincidí con alguien?</font>
+
+748
+00:36:28,124 --> 00:36:30,593
+<font face="sans-serif" size="71">¿O alguien preguntó por mí?</font>
+
+749
+00:36:30,660 --> 00:36:33,129
+<font face="sans-serif" size="71">Esto es un negocio y, si quieres mi producto,</font>
+
+750
+00:36:33,196 --> 00:36:35,531
+<font face="sans-serif" size="71">deberías comprarlo, como los demás.</font>
+
+751
+00:36:35,598 --> 00:36:37,934
+<font face="sans-serif" size="71">No te dejes estar. El baile es el viernes</font>
+
+752
+00:36:38,000 --> 00:36:39,635
+<font face="sans-serif" size="71">y todos ya tienen pareja.</font>
+
+753
+00:36:39,702 --> 00:36:41,370
+<font face="sans-serif" size="71">Entonces sí coincidí con alguien.</font>
+
+754
+00:36:43,206 --> 00:36:44,740
+<font face="sans-serif" size="71">¿Qué hay de, ya coincidiste?</font>
+
+755
+00:36:44,807 --> 00:36:48,377
+<font face="sans-serif" size="71">-Quizás, solo por práctica. -¿Y? ¿Con quién?</font>
+
+756
+00:36:48,444 --> 00:36:50,580
+<font face="sans-serif" size="71">No se trata de mí. Soy la conectora.</font>
+
+757
+00:36:56,586 --> 00:36:57,920
+<font face="sans-serif" size="71">Es Trevor, ¿verdad?</font>
+
+758
+00:36:57,987 --> 00:37:00,690
+<font face="sans-serif" size="71">No, ni siquiera es alguien de la clase.</font>
+
+759
+00:37:01,857 --> 00:37:04,427
+<font face="sans-serif" size="71">Debo hablar con la Srta. Fox. Te veo después.</font>
+
+760
+00:37:05,027 --> 00:37:06,662
+<font face="sans-serif" size="71">¡Bien, tú ganas!</font>
+
+761
+00:37:06,729 --> 00:37:07,997
+<font face="sans-serif" size="71">¡Lo pagaré!</font>
+
+762
+00:37:11,133 --> 00:37:13,369
+<font face="sans-serif" size="71">Hola, Srta. Fox. ¿Está ocupada?</font>
+
+763
+00:37:13,436 --> 00:37:16,172
+<font face="sans-serif" size="71">Siempre, pero tengo tiempo para ti.</font>
+
+764
+00:37:16,239 --> 00:37:18,808
+<font face="sans-serif" size="71">La intriga con mi cuestionario está funcionando.</font>
+
+765
+00:37:18,874 --> 00:37:21,410
+<font face="sans-serif" size="71">-Mucha gente lo compró. -¡Eso es genial!</font>
+
+766
+00:37:21,477 --> 00:37:24,247
+<font face="sans-serif" size="71">¿Qué tal si hago algo más grande,</font>
+
+767
+00:37:24,313 --> 00:37:26,916
+<font face="sans-serif" size="71">y llevo a Cupido Clara fuera de la escuela?</font>
+
+768
+00:37:26,983 --> 00:37:29,285
+<font face="sans-serif" size="71">Todos los que coincidieron están juntos,</font>
+
+769
+00:37:29,352 --> 00:37:31,187
+<font face="sans-serif" size="71">así que ya no queda nadie más.</font>
+
+770
+00:37:31,254 --> 00:37:32,688
+<font face="sans-serif" size="71">¿Qué se te ocurre?</font>
+
+771
+00:37:32,755 --> 00:37:35,191
+<font face="sans-serif" size="71">Voy a necesitar su ayuda con mi papá en esa parte.</font>
+
+772
+00:37:37,260 --> 00:37:39,395
+<font face="sans-serif" size="71">Creo que sobrestimas mis habilidades</font>
+
+773
+00:37:39,462 --> 00:37:42,031
+<font face="sans-serif" size="71">si crees que puedo convencer a tu padre de algo.</font>
+
+774
+00:37:42,098 --> 00:37:44,000
+<font face="sans-serif" size="71">No, sí puede.</font>
+
+775
+00:37:44,066 --> 00:37:45,668
+<font face="sans-serif" size="71">Es medio raro, por cierto.</font>
+
+776
+00:37:50,640 --> 00:37:52,775
+<font face="sans-serif" size="71">Una fiesta de San Valentín en el restaurante</font>
+
+777
+00:37:52,842 --> 00:37:54,143
+<font face="sans-serif" size="71">para recaudar fondos.</font>
+
+778
+00:37:54,210 --> 00:37:55,978
+<font face="sans-serif" size="71">¿Ahora quieres emparejar adultos?</font>
+
+779
+00:37:56,045 --> 00:37:58,314
+<font face="sans-serif" size="71">Tienes que darle crédito por su confianza.</font>
+
+780
+00:37:58,381 --> 00:38:00,916
+<font face="sans-serif" size="71">Es perfecto. Tu logo es un corazón.</font>
+
+781
+00:38:01,183 --> 00:38:03,953
+<font face="sans-serif" size="71">Y lo llamaremos "el día del amor y la amistad",</font>
+
+782
+00:38:04,020 --> 00:38:05,855
+<font face="sans-serif" size="71">como la abuela hacía cada año.</font>
+
+783
+00:38:05,921 --> 00:38:07,023
+<font face="sans-serif" size="71">¿Qué significa?</font>
+
+784
+00:38:07,089 --> 00:38:08,624
+<font face="sans-serif" size="71">El día del amor y la amistad</font>
+
+785
+00:38:08,691 --> 00:38:10,693
+<font face="sans-serif" size="71">es igual que el día de San Valentín.</font>
+
+786
+00:38:10,760 --> 00:38:12,928
+<font face="sans-serif" size="71">Así lo llamaban en la ciudad donde nació mi madre</font>
+
+787
+00:38:12,995 --> 00:38:14,297
+<font face="sans-serif" size="71">en México.</font>
+
+788
+00:38:14,363 --> 00:38:16,899
+<font face="sans-serif" size="71">Le encantaba celebrarlo en el restaurante.</font>
+
+789
+00:38:16,966 --> 00:38:18,134
+<font face="sans-serif" size="71">Me gusta.</font>
+
+790
+00:38:18,200 --> 00:38:20,536
+<font face="sans-serif" size="71">Creo que lo hace sonar menos formal.</font>
+
+791
+00:38:20,603 --> 00:38:22,772
+<font face="sans-serif" size="71">Puede que consigas una cita en el día de San Valentín</font>
+
+792
+00:38:22,838 --> 00:38:24,473
+<font face="sans-serif" size="71">o quizás un amigo.</font>
+
+793
+00:38:24,540 --> 00:38:27,109
+<font face="sans-serif" size="71">Sí, los solteros llenarán mi cuestionario</font>
+
+794
+00:38:27,176 --> 00:38:29,211
+<font face="sans-serif" size="71">y yo los emparejaré con su top tres.</font>
+
+795
+00:38:29,278 --> 00:38:31,447
+<font face="sans-serif" size="71">Incluso, podemos agregar tradiciones,</font>
+
+796
+00:38:31,514 --> 00:38:33,282
+<font face="sans-serif" size="71">como la abuela lo hacía.</font>
+
+797
+00:38:33,349 --> 00:38:36,552
+<font face="sans-serif" size="71">Y los mariachis podrían venir y tocar canciones de amor.</font>
+
+798
+00:38:36,619 --> 00:38:38,154
+<font face="sans-serif" size="71">¿Esto va a funcionar?</font>
+
+799
+00:38:38,220 --> 00:38:39,689
+<font face="sans-serif" size="71">Digo, es una niña.</font>
+
+800
+00:38:40,022 --> 00:38:42,158
+<font face="sans-serif" size="71">-Sin ofender. -Sí, va a funcionar.</font>
+
+801
+00:38:42,224 --> 00:38:45,494
+<font face="sans-serif" size="71">Tu restaurante es el mejor. Buena música, comida, tragos.</font>
+
+802
+00:38:45,561 --> 00:38:47,630
+<font face="sans-serif" size="71">Ahora tratas de endulzarme.</font>
+
+803
+00:38:47,697 --> 00:38:49,865
+<font face="sans-serif" size="71">Y eso me recuerda a Marnie Rossmore,</font>
+
+804
+00:38:49,932 --> 00:38:52,501
+<font face="sans-serif" size="71">cuya relación es cada vez más fuerte.</font>
+
+805
+00:38:52,568 --> 00:38:54,904
+<font face="sans-serif" size="71">Sí. Soy buena en esto, papá.</font>
+
+806
+00:38:54,970 --> 00:38:57,673
+<font face="sans-serif" size="71">Todos en mi clase tienen pareja gracias a mí.</font>
+
+807
+00:38:57,740 --> 00:39:00,643
+<font face="sans-serif" size="71">No lo sé, tendría que cerrar el restaurante al público.</font>
+
+808
+00:39:00,710 --> 00:39:02,678
+<font face="sans-serif" size="71">Y San Valentín es sábado este año.</font>
+
+809
+00:39:02,745 --> 00:39:05,281
+<font face="sans-serif" size="71">¿Y crees que los solteros vendrán a probar su suerte</font>
+
+810
+00:39:05,348 --> 00:39:06,949
+<font face="sans-serif" size="71">y no comprarán tacos?</font>
+
+811
+00:39:07,016 --> 00:39:08,217
+<font face="sans-serif" size="71">Buen punto.</font>
+
+812
+00:39:08,284 --> 00:39:11,053
+<font face="sans-serif" size="71">Es recaudación de fondos y como presidente de la Asociación</font>
+
+813
+00:39:11,120 --> 00:39:13,089
+<font face="sans-serif" size="71">haces lo posible por ayudar a la gente.</font>
+
+814
+00:39:14,357 --> 00:39:16,025
+<font face="sans-serif" size="71">-Aprenden rápido. -Así es.</font>
+
+815
+00:39:16,092 --> 00:39:18,961
+<font face="sans-serif" size="71">Creo que con eso ya podría ganar el Premio a la innovación.</font>
+
+816
+00:39:19,028 --> 00:39:21,464
+<font face="sans-serif" size="71">Lo que se verá muy bien ante una universidad.</font>
+
+817
+00:39:21,530 --> 00:39:24,367
+<font face="sans-serif" size="71">-¿Verdad, Srta. Fox? -Conoces bien a tu padre, hija.</font>
+
+818
+00:39:24,433 --> 00:39:26,168
+<font face="sans-serif" size="71">Ayudaré en todo lo que pueda.</font>
+
+819
+00:39:26,235 --> 00:39:27,703
+<font face="sans-serif" size="71">Solo debe ser después de las 16h.</font>
+
+820
+00:39:27,770 --> 00:39:30,272
+<font face="sans-serif" size="71">Debo ver el negocio de autolavado de Ricky Morris.</font>
+
+821
+00:39:30,339 --> 00:39:31,273
+<font face="sans-serif" size="71">Bien.</font>
+
+822
+00:39:32,108 --> 00:39:35,344
+<font face="sans-serif" size="71">Si logras que la gente se anote, lo haremos.</font>
+
+823
+00:39:35,411 --> 00:39:37,113
+<font face="sans-serif" size="71">¡Sí, lo haré, lo haré!</font>
+
+824
+00:39:38,247 --> 00:39:39,382
+<font face="sans-serif" size="71">¡Gracias!</font>
+
+825
+00:39:41,217 --> 00:39:44,520
+<font face="sans-serif" size="71">Va a salir bien, ¿sí? Estarás orgulloso. Gracias.</font>
+
+826
+00:39:47,490 --> 00:39:48,424
+<font face="sans-serif" size="71">Bueno...</font>
+
+827
+00:39:49,458 --> 00:39:51,494
+<font face="sans-serif" size="71">-Parece que lo haremos. -Así es.</font>
+
+828
+00:39:51,961 --> 00:39:53,028
+<font face="sans-serif" size="71">Va a ser genial.</font>
+
+829
+00:39:53,396 --> 00:39:58,167
+<font face="sans-serif" size="71">Sí, y aquí me ves, soltando y aceptando.</font>
+
+830
+00:39:58,934 --> 00:40:00,469
+<font face="sans-serif" size="71">Te ves un poco tenso.</font>
+
+831
+00:40:02,605 --> 00:40:05,174
+<font face="sans-serif" size="71">Y aquí me ves, orgullosa de ti.</font>
+
+832
+00:40:08,277 --> 00:40:09,745
+<font face="sans-serif" size="71">Gracias por venir hasta aquí.</font>
+
+833
+00:40:09,812 --> 00:40:11,914
+<font face="sans-serif" size="71">El partido del hijo de Andrea fue a tiempo extra</font>
+
+834
+00:40:11,981 --> 00:40:13,416
+<font face="sans-serif" size="71">y nadie me ayudaba con esto.</font>
+
+835
+00:40:14,083 --> 00:40:16,652
+<font face="sans-serif" size="71">Comeremos como a la abuela y a mí nos gustaba.</font>
+
+836
+00:40:17,019 --> 00:40:19,288
+<font face="sans-serif" size="71">Papá, llegaron Alivia y su mamá. Debo irme.</font>
+
+837
+00:40:19,355 --> 00:40:21,157
+<font face="sans-serif" size="71">-Bueno. ¿Tienes todo? -Todo listo.</font>
+
+838
+00:40:21,223 --> 00:40:22,458
+<font face="sans-serif" size="71">Bien, beso.</font>
+
+839
+00:40:23,826 --> 00:40:26,262
+<font face="sans-serif" size="71">Tal vez otro cliente de Cupido Clara.</font>
+
+840
+00:40:26,328 --> 00:40:27,797
+<font face="sans-serif" size="71">Ya llevo 15, por cierto.</font>
+
+841
+00:40:29,198 --> 00:40:31,901
+<font face="sans-serif" size="71">Mamá. Hola, mamá. Adiós.</font>
+
+842
+00:40:31,967 --> 00:40:33,002
+<font face="sans-serif" size="71">-Adiós. -Adiós.</font>
+
+843
+00:40:37,506 --> 00:40:41,710
+<font face="sans-serif" size="71">Le di un teléfono para que hable con su madre cuando quiera.</font>
+
+844
+00:40:42,611 --> 00:40:46,182
+<font face="sans-serif" size="71">Y lo hace, por horas, pero está bien.</font>
+
+845
+00:40:46,248 --> 00:40:48,717
+<font face="sans-serif" size="71">Necesitaba eso. El divorcio fue difícil para ella.</font>
+
+846
+00:40:49,018 --> 00:40:50,419
+<font face="sans-serif" size="71">Bueno, mírala ahora.</font>
+
+847
+00:40:50,486 --> 00:40:52,254
+<font face="sans-serif" size="71">Está saliendo del cascarón.</font>
+
+848
+00:40:52,521 --> 00:40:53,923
+<font face="sans-serif" size="71">Y es lindo verlo.</font>
+
+849
+00:40:55,791 --> 00:40:56,926
+<font face="sans-serif" size="71">¿Y qué hay de ti?</font>
+
+850
+00:40:57,693 --> 00:40:58,861
+<font face="sans-serif" size="71">¿Fue muy difícil?</font>
+
+851
+00:41:02,698 --> 00:41:06,802
+<font face="sans-serif" size="71">A veces, las personas parecen perfectas para uno.</font>
+
+852
+00:41:06,869 --> 00:41:10,372
+<font face="sans-serif" size="71">Tratas y tratas por tu hija de que todo funcione.</font>
+
+853
+00:41:11,106 --> 00:41:12,308
+<font face="sans-serif" size="71">Y jamás funcionará.</font>
+
+854
+00:41:13,576 --> 00:41:14,510
+<font face="sans-serif" size="71">Sí.</font>
+
+855
+00:41:16,111 --> 00:41:19,482
+<font face="sans-serif" size="71">Y a veces un algoritmo basado en respuestas de sí y no</font>
+
+856
+00:41:19,548 --> 00:41:22,651
+<font face="sans-serif" size="71">dice que alguien es perfecto para ti.</font>
+
+857
+00:41:22,718 --> 00:41:25,588
+<font face="sans-serif" size="71">Y tú lo crees porque, bueno, la computadora dice</font>
+
+858
+00:41:25,654 --> 00:41:26,989
+<font face="sans-serif" size="71">que son la pareja perfecta,</font>
+
+859
+00:41:27,056 --> 00:41:29,124
+<font face="sans-serif" size="71">así que deben ser la pareja perfecta.</font>
+
+860
+00:41:31,060 --> 00:41:33,062
+<font face="sans-serif" size="71">Todos tenemos historias, ¿no?</font>
+
+861
+00:41:33,128 --> 00:41:34,263
+<font face="sans-serif" size="71">Sí.</font>
+
+862
+00:41:34,864 --> 00:41:37,166
+<font face="sans-serif" size="71">Pero no quiero aburrirte con las mías.</font>
+
+863
+00:41:37,600 --> 00:41:38,767
+<font face="sans-serif" size="71">No.</font>
+
+864
+00:41:38,834 --> 00:41:40,803
+<font face="sans-serif" size="71">Por favor, no. Me encanta escucharte.</font>
+
+865
+00:41:43,138 --> 00:41:44,473
+<font face="sans-serif" size="71">Digo...</font>
+
+866
+00:41:44,540 --> 00:41:47,109
+<font face="sans-serif" size="71">¿Quién conoce mejor a una adolescente que su maestra?</font>
+
+867
+00:41:47,176 --> 00:41:48,911
+<font face="sans-serif" size="71">De ti puedo aprender mucho.</font>
+
+868
+00:41:49,245 --> 00:41:52,882
+<font face="sans-serif" size="71">Espera, disculpa- ¿Podrías decir eso otra vez?</font>
+
+869
+00:41:52,948 --> 00:41:55,417
+<font face="sans-serif" size="71">-Creo que no te escuché bien. -¿Qué parte?</font>
+
+870
+00:41:55,484 --> 00:41:57,887
+<font face="sans-serif" size="71">Cuando dijiste que confiabas en mis consejos.</font>
+
+871
+00:41:59,054 --> 00:42:01,323
+<font face="sans-serif" size="71">De hecho, espera. Grabaré esto,</font>
+
+872
+00:42:01,390 --> 00:42:03,025
+<font face="sans-serif" size="71">porque puede que no vuelva a suceder.</font>
+
+873
+00:42:03,092 --> 00:42:05,361
+<font face="sans-serif" size="71">Me escuchaste perfectamente.</font>
+
+874
+00:42:05,427 --> 00:42:07,530
+<font face="sans-serif" size="71">No, no. No escuché. Solo dilo otra vez.</font>
+
+875
+00:42:16,305 --> 00:42:17,806
+<font face="sans-serif" size="71">Cuatro cajas de 200 cada una,</font>
+
+876
+00:42:17,873 --> 00:42:19,775
+<font face="sans-serif" size="71">sin contar lo que tenemos en mi casa.</font>
+
+877
+00:42:19,842 --> 00:42:21,076
+<font face="sans-serif" size="71">¿Debimos traer más?</font>
+
+878
+00:42:22,044 --> 00:42:22,978
+<font face="sans-serif" size="71">¿Kerri?</font>
+
+879
+00:42:34,690 --> 00:42:36,292
+<font face="sans-serif" size="71">Los llevaré a la mejor mesa.</font>
+
+880
+00:42:36,759 --> 00:42:37,693
+<font face="sans-serif" size="71">¿Kerri?</font>
+
+881
+00:42:41,664 --> 00:42:42,598
+<font face="sans-serif" size="71">Hola.</font>
+
+882
+00:42:44,500 --> 00:42:45,901
+<font face="sans-serif" size="71">Ella es Gail.</font>
+
+883
+00:42:45,968 --> 00:42:47,202
+<font face="sans-serif" size="71">Estamos...</font>
+
+884
+00:42:48,270 --> 00:42:49,204
+<font face="sans-serif" size="71">Ya sabes.</font>
+
+885
+00:42:51,173 --> 00:42:53,876
+<font face="sans-serif" size="71">David Martínez. Soy el dueño del restaurante.</font>
+
+886
+00:42:54,476 --> 00:42:55,611
+<font face="sans-serif" size="71">Adam.</font>
+
+887
+00:42:55,678 --> 00:42:57,379
+<font face="sans-serif" size="71">Sí, he venido antes. Trabajo cerca.</font>
+
+888
+00:42:57,446 --> 00:43:00,649
+<font face="sans-serif" size="71">Sí, disculpen. Adam, él es David, mi...</font>
+
+889
+00:43:01,083 --> 00:43:03,218
+<font face="sans-serif" size="71">¿Sabes? No me gustan las etiquetas.</font>
+
+890
+00:43:03,285 --> 00:43:05,387
+<font face="sans-serif" size="71">Solo digamos buenos amigos.</font>
+
+891
+00:43:06,021 --> 00:43:08,223
+<font face="sans-serif" size="71">Claro, buenos amigos.</font>
+
+892
+00:43:09,458 --> 00:43:10,926
+<font face="sans-serif" size="71">Qué rápido.</font>
+
+893
+00:43:10,993 --> 00:43:14,129
+<font face="sans-serif" size="71">Bueno, sabes lo que dicen. Cuando se da, se da.</font>
+
+894
+00:43:14,196 --> 00:43:15,531
+<font face="sans-serif" size="71">-¿Cierto? -Cierto.</font>
+
+895
+00:43:18,067 --> 00:43:19,802
+<font face="sans-serif" size="71">Disfruten la cena.</font>
+
+896
+00:43:19,868 --> 00:43:21,303
+<font face="sans-serif" size="71">Los llevaré a su mesa.</font>
+
+897
+00:43:22,204 --> 00:43:23,606
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+898
+00:43:27,710 --> 00:43:29,678
+<font face="sans-serif" size="71">-Gracias por eso. -De nada.</font>
+
+899
+00:43:31,947 --> 00:43:33,882
+<font face="sans-serif" size="71">Yo no me sentí incómodo.</font>
+
+900
+00:43:36,051 --> 00:43:38,988
+<font face="sans-serif" size="71">Siento llegar tarde, pero Jacob anotó</font>
+
+901
+00:43:39,054 --> 00:43:40,956
+<font face="sans-serif" size="71">-justo en el tiempo extra. -¡Genial!</font>
+
+902
+00:43:41,023 --> 00:43:42,558
+<font face="sans-serif" size="71">Estoy tan orgullosa.</font>
+
+903
+00:43:42,625 --> 00:43:44,493
+<font face="sans-serif" size="71">Vaya gran cierre para graduarse.</font>
+
+904
+00:43:44,560 --> 00:43:47,229
+<font face="sans-serif" size="71">¿Está bien si dejo mi auto aquí esta noche?</font>
+
+905
+00:43:47,296 --> 00:43:49,365
+<font face="sans-serif" size="71">-Claro. -Creo que prefiero caminar.</font>
+
+906
+00:43:49,431 --> 00:43:51,066
+<font face="sans-serif" size="71">Bien, buenas noches.</font>
+
+907
+00:43:51,533 --> 00:43:53,502
+<font face="sans-serif" size="71">Ve, acompáñala a su casa.</font>
+
+908
+00:43:59,775 --> 00:44:03,078
+<font face="sans-serif" size="71">¿Qué haces cuando termina la vida que pensabas que tenías?</font>
+
+909
+00:44:03,145 --> 00:44:06,615
+<font face="sans-serif" size="71">¿Cambias de identidad, te tiñes el cabello, qué?</font>
+
+910
+00:44:06,915 --> 00:44:08,951
+<font face="sans-serif" size="71">Dicen que la aceptación es el primer paso.</font>
+
+911
+00:44:09,251 --> 00:44:12,187
+<font face="sans-serif" size="71">Era más fácil cuando hablábamos de ti.</font>
+
+912
+00:44:12,888 --> 00:44:14,490
+<font face="sans-serif" size="71">Es una linda noche, ¿nos sentamos?</font>
+
+913
+00:44:15,157 --> 00:44:16,091
+<font face="sans-serif" size="71">Sí.</font>
+
+914
+00:44:19,828 --> 00:44:22,765
+<font face="sans-serif" size="71">Yo diría que te enfoques en las cosas que te hacen feliz.</font>
+
+915
+00:44:25,334 --> 00:44:27,670
+<font face="sans-serif" size="71">¿Y a ti qué te hace feliz?</font>
+
+916
+00:44:27,736 --> 00:44:30,139
+<font face="sans-serif" size="71">Siempre he querido visitar Veracruz,</font>
+
+917
+00:44:30,606 --> 00:44:32,174
+<font face="sans-serif" size="71">es de donde es mi madre en México.</font>
+
+918
+00:44:33,242 --> 00:44:35,511
+<font face="sans-serif" size="71">Casi cada cosa que hay en mi menú se inventó allá.</font>
+
+919
+00:44:35,778 --> 00:44:38,847
+<font face="sans-serif" size="71">Es parte importante de mi vida y jamás he estado ahí.</font>
+
+920
+00:44:39,148 --> 00:44:40,616
+<font face="sans-serif" size="71">¿Qué te lo impide?</font>
+
+921
+00:44:40,683 --> 00:44:41,950
+<font face="sans-serif" size="71">No lo sé.</font>
+
+922
+00:44:42,017 --> 00:44:43,185
+<font face="sans-serif" size="71">Iré algún día.</font>
+
+923
+00:44:44,687 --> 00:44:46,021
+<font face="sans-serif" size="71">Algún día es ahora.</font>
+
+924
+00:44:51,627 --> 00:44:53,228
+<font face="sans-serif" size="71">Mira, yo sé que...</font>
+
+925
+00:44:54,096 --> 00:44:56,999
+<font face="sans-serif" size="71">tu vida no resultó como esperabas,</font>
+
+926
+00:44:57,599 --> 00:44:59,935
+<font face="sans-serif" size="71">pero eso no necesariamente es malo.</font>
+
+927
+00:45:00,002 --> 00:45:01,370
+<font face="sans-serif" size="71">Tal vez fue para mejor.</font>
+
+928
+00:45:04,239 --> 00:45:05,340
+<font face="sans-serif" size="71">Eso no lo sabes.</font>
+
+929
+00:45:05,674 --> 00:45:07,142
+<font face="sans-serif" size="71">No es que no lo sepa.</font>
+
+930
+00:45:08,777 --> 00:45:10,612
+<font face="sans-serif" size="71">La mía es diferente.</font>
+
+931
+00:45:10,679 --> 00:45:11,714
+<font face="sans-serif" size="71">No es peor.</font>
+
+932
+00:45:12,981 --> 00:45:14,650
+<font face="sans-serif" size="71">Está mejorando cada día.</font>
+
+933
+00:45:16,518 --> 00:45:17,886
+<font face="sans-serif" size="71">A Clara le va genial.</font>
+
+934
+00:45:18,887 --> 00:45:20,789
+<font face="sans-serif" size="71">Y te agradezco a ti por eso.</font>
+
+935
+00:45:22,558 --> 00:45:24,860
+<font face="sans-serif" size="71">-No soy yo, es el proyecto. -No.</font>
+
+936
+00:45:26,628 --> 00:45:27,563
+<font face="sans-serif" size="71">Eres tú.</font>
+
+937
+00:45:29,164 --> 00:45:30,265
+<font face="sans-serif" size="71">Eres tú.</font>
+
+938
+00:45:30,866 --> 00:45:34,203
+<font face="sans-serif" size="71">Le das un entusiasmo que no sentía en mucho tiempo.</font>
+
+939
+00:45:36,138 --> 00:45:37,306
+<font face="sans-serif" size="71">Ni ella ni yo.</font>
+
+940
+00:45:39,341 --> 00:45:40,275
+<font face="sans-serif" size="71">Yo igual.</font>
+
+941
+00:45:42,344 --> 00:45:44,213
+<font face="sans-serif" size="71">Empezaba a creer que no sabía lo que era</font>
+
+942
+00:45:44,279 --> 00:45:46,648
+<font face="sans-serif" size="71">un hombre confiable y bueno...</font>
+
+943
+00:45:51,587 --> 00:45:54,456
+<font face="sans-serif" size="71">hasta que entraste a mi clase y me amenazaste.</font>
+
+944
+00:45:54,523 --> 00:45:56,225
+<font face="sans-serif" size="71">No te amenacé.</font>
+
+945
+00:45:56,592 --> 00:45:58,127
+<font face="sans-serif" size="71">¡Sí, lo hiciste!</font>
+
+946
+00:45:59,461 --> 00:46:02,498
+<font face="sans-serif" size="71">"Si fracasa, tendremos un problema".</font>
+
+947
+00:46:03,732 --> 00:46:05,768
+<font face="sans-serif" size="71">Mira, esas palabras siguen en pie.</font>
+
+948
+00:46:05,834 --> 00:46:08,403
+<font face="sans-serif" size="71">Es pura suerte que le esté yendo mucho mejor.</font>
+
+949
+00:46:16,044 --> 00:46:19,214
+<font face="sans-serif" size="71">Y te preocupaba que nadie pagara por diseñar un sitio.</font>
+
+950
+00:46:19,782 --> 00:46:20,983
+<font face="sans-serif" size="71">Y ahora mira.</font>
+
+951
+00:46:21,049 --> 00:46:22,918
+<font face="sans-serif" size="71">-Estoy orgullosa de ti. -Gracias.</font>
+
+952
+00:46:22,985 --> 00:46:24,419
+<font face="sans-serif" size="71">Bien, ahora toma ese número</font>
+
+953
+00:46:24,486 --> 00:46:27,723
+<font face="sans-serif" size="71">y aquí es donde pones tus costos operativos.</font>
+
+954
+00:46:27,790 --> 00:46:28,724
+<font face="sans-serif" size="71">Oye.</font>
+
+955
+00:46:29,758 --> 00:46:31,927
+<font face="sans-serif" size="71">¿Sabes si coincidí con alguien?</font>
+
+956
+00:46:31,994 --> 00:46:35,898
+<font face="sans-serif" size="71">No lo sé. Debo revisar mis registros. Aquí.</font>
+
+957
+00:46:36,198 --> 00:46:38,267
+<font face="sans-serif" size="71">No puedo recordar todos.</font>
+
+958
+00:46:38,333 --> 00:46:39,401
+<font face="sans-serif" size="71">Bueno.</font>
+
+959
+00:46:39,902 --> 00:46:41,170
+<font face="sans-serif" size="71">Genial.</font>
+
+960
+00:46:41,236 --> 00:46:42,171
+<font face="sans-serif" size="71">Genial.</font>
+
+961
+00:46:43,272 --> 00:46:44,406
+<font face="sans-serif" size="71">Lo arruiné.</font>
+
+962
+00:46:45,874 --> 00:46:46,809
+<font face="sans-serif" size="71">Está bien.</font>
+
+963
+00:46:50,412 --> 00:46:52,447
+<font face="sans-serif" size="71">Srta. Fox, ¿podría firmar mi folleto?</font>
+
+964
+00:46:53,582 --> 00:46:54,683
+<font face="sans-serif" size="71">Seguro.</font>
+
+965
+00:46:55,083 --> 00:46:56,285
+<font face="sans-serif" size="71">Veamos.</font>
+
+966
+00:46:56,552 --> 00:46:58,554
+<font face="sans-serif" size="71">Compraste este dominio, ¿correcto?</font>
+
+967
+00:46:58,620 --> 00:47:01,723
+<font face="sans-serif" size="71">Sí, y Liv hizo el sitio web.</font>
+
+968
+00:47:01,790 --> 00:47:04,493
+<font face="sans-serif" size="71">Me encanta que se apoyen con sus negocios.</font>
+
+969
+00:47:05,294 --> 00:47:07,496
+<font face="sans-serif" size="71">Bien, envíame el sitio cuando esté listo,</font>
+
+970
+00:47:07,563 --> 00:47:09,198
+<font face="sans-serif" size="71">y el folleto estará aprobado.</font>
+
+971
+00:47:09,998 --> 00:47:12,568
+<font face="sans-serif" size="71">-No tan rápido, señorita. -¿Qué?</font>
+
+972
+00:47:12,634 --> 00:47:15,370
+<font face="sans-serif" size="71">-¿Qué tiene de malo? -Como si no lo supieras.</font>
+
+973
+00:47:16,071 --> 00:47:17,539
+<font face="sans-serif" size="71">No, no lo sé.</font>
+
+974
+00:47:17,806 --> 00:47:18,874
+<font face="sans-serif" size="71">Míralo bien.</font>
+
+975
+00:47:23,545 --> 00:47:25,080
+<font face="sans-serif" size="71">No, nada.</font>
+
+976
+00:47:25,147 --> 00:47:26,215
+<font face="sans-serif" size="71">La marca.</font>
+
+977
+00:47:26,615 --> 00:47:29,151
+<font face="sans-serif" size="71">A menos que el anuncio incluya mi logo, estoy fuera.</font>
+
+978
+00:47:29,218 --> 00:47:31,787
+<font face="sans-serif" size="71">No puedo creer que olvidé eso. Lo siento.</font>
+
+979
+00:47:31,854 --> 00:47:34,189
+<font face="sans-serif" size="71">Está bien, no es tu culpa. Fue tu mentora.</font>
+
+980
+00:47:36,024 --> 00:47:37,392
+<font face="sans-serif" size="71">Ten, bien hecho.</font>
+
+981
+00:47:41,697 --> 00:47:44,466
+<font face="sans-serif" size="71">Ahora solo debemos rezar para que esos clientes vayan.</font>
+
+982
+00:47:46,368 --> 00:47:47,302
+<font face="sans-serif" size="71">Irán.</font>
+
+983
+00:47:50,706 --> 00:47:52,241
+<font face="sans-serif" size="71">Esfuércense, chicos.</font>
+
+984
+00:47:52,307 --> 00:47:54,543
+<font face="sans-serif" size="71">No sé cuánto tiempo más resistirá esta silla.</font>
+
+985
+00:47:56,612 --> 00:47:58,447
+<font face="sans-serif" size="71">Empezamos a vender candygramas mañana.</font>
+
+986
+00:47:58,881 --> 00:47:59,882
+<font face="sans-serif" size="71">Sí.</font>
+
+987
+00:48:00,382 --> 00:48:01,516
+<font face="sans-serif" size="71">Bien temprano.</font>
+
+988
+00:48:01,583 --> 00:48:02,651
+<font face="sans-serif" size="71">No puedo esperar.</font>
+
+989
+00:48:07,823 --> 00:48:08,757
+<font face="sans-serif" size="71">Te veo luego.</font>
+
+990
+00:48:23,171 --> 00:48:25,607
+<font face="sans-serif" size="71">Parece que están pasando mucho tiempo juntos.</font>
+
+991
+00:48:27,609 --> 00:48:29,244
+<font face="sans-serif" size="71">Es solo por trabajo.</font>
+
+992
+00:48:31,380 --> 00:48:33,315
+<font face="sans-serif" size="71">Es por la escuela, por mi hija.</font>
+
+993
+00:48:33,582 --> 00:48:34,516
+<font face="sans-serif" size="71">Claro.</font>
+
+994
+00:48:38,153 --> 00:48:39,354
+<font face="sans-serif" size="71">Puede ser.</font>
+
+995
+00:48:39,888 --> 00:48:41,857
+<font face="sans-serif" size="71">Pero has estado mucho más relajada,</font>
+
+996
+00:48:42,157 --> 00:48:44,459
+<font face="sans-serif" size="71">incluso más que cuando estabas con Adam.</font>
+
+997
+00:48:44,726 --> 00:48:46,295
+<font face="sans-serif" size="71">¿Tal vez está pasando algo?</font>
+
+998
+00:48:49,564 --> 00:48:51,433
+<font face="sans-serif" size="71">Es decir, claro, es agradable.</font>
+
+999
+00:48:52,000 --> 00:48:53,502
+<font face="sans-serif" size="71">Es confiable.</font>
+
+1000
+00:48:53,969 --> 00:48:55,404
+<font face="sans-serif" size="71">Se preocupa.</font>
+
+1001
+00:48:56,138 --> 00:48:58,006
+<font face="sans-serif" size="71">Pero también pensé todas esas cosas de Adam</font>
+
+1002
+00:48:58,073 --> 00:48:59,408
+<font face="sans-serif" size="71">cuando lo conocí.</font>
+
+1003
+00:49:02,644 --> 00:49:03,712
+<font face="sans-serif" size="71">Solo digo...</font>
+
+1004
+00:49:05,614 --> 00:49:06,782
+<font face="sans-serif" size="71">abre tu mente.</font>
+
+1005
+00:49:08,250 --> 00:49:09,952
+<font face="sans-serif" size="71">¿Tal vez está pasando algo?</font>
+
+1006
+00:49:10,018 --> 00:49:12,187
+<font face="sans-serif" size="71">Ella acaba de romper con alguien...</font>
+
+1007
+00:49:13,188 --> 00:49:15,390
+<font face="sans-serif" size="71">en mi restaurante. Necesita más tiempo.</font>
+
+1008
+00:49:15,757 --> 00:49:19,061
+<font face="sans-serif" size="71">No estés asumiendo lo que ella necesita.</font>
+
+1009
+00:49:19,127 --> 00:49:20,295
+<font face="sans-serif" size="71">Te gusta.</font>
+
+1010
+00:49:23,699 --> 00:49:25,534
+<font face="sans-serif" size="71">No sé, siento que es demasiado pronto.</font>
+
+1011
+00:49:28,837 --> 00:49:30,439
+<font face="sans-serif" size="71">No hay un tiempo establecido.</font>
+
+1012
+00:49:30,872 --> 00:49:33,709
+<font face="sans-serif" size="71">Y las cosas ya andaban mal con Adam antes de que rompieran.</font>
+
+1013
+00:49:33,775 --> 00:49:35,978
+<font face="sans-serif" size="71">Mi mente está abierta. De hecho, por primera vez,</font>
+
+1014
+00:49:36,044 --> 00:49:38,447
+<font face="sans-serif" size="71">considero la idea de salir con alguien después de Eva.</font>
+
+1015
+00:49:38,513 --> 00:49:39,681
+<font face="sans-serif" size="71">Pero ¿qué pasa si...?</font>
+
+1016
+00:49:40,649 --> 00:49:42,617
+<font face="sans-serif" size="71">Los "qué pasa si" son inútiles.</font>
+
+1017
+00:49:42,684 --> 00:49:44,219
+<font face="sans-serif" size="71">Son preparación.</font>
+
+1018
+00:49:45,120 --> 00:49:47,289
+<font face="sans-serif" size="71">Es que siento que creé una fantasía</font>
+
+1019
+00:49:47,356 --> 00:49:49,124
+<font face="sans-serif" size="71">en mi historia de amor con Adam,</font>
+
+1020
+00:49:49,191 --> 00:49:51,660
+<font face="sans-serif" size="71">y ahora ya ni siquiera sé qué es real.</font>
+
+1021
+00:49:51,727 --> 00:49:54,296
+<font face="sans-serif" size="71">Mira, Ker, te mudaste aquí por amor.</font>
+
+1022
+00:49:54,363 --> 00:49:56,565
+<font face="sans-serif" size="71">Pero tal vez ese amor no era con Adam.</font>
+
+1023
+00:49:56,631 --> 00:49:58,400
+<font face="sans-serif" size="71">Tal vez era con otra persona.</font>
+
+1024
+00:50:03,238 --> 00:50:04,673
+<font face="sans-serif" size="71">Tres dólares de cambio.</font>
+
+1025
+00:50:04,740 --> 00:50:06,708
+<font face="sans-serif" size="71">Puedes escribir el nombre y la clase del destinatario</font>
+
+1026
+00:50:06,775 --> 00:50:09,778
+<font face="sans-serif" size="71">en la tarjeta y la pones en la caja de...</font>
+
+1027
+00:50:09,845 --> 00:50:11,747
+<font face="sans-serif" size="71">No le importa. Hola.</font>
+
+1028
+00:50:12,848 --> 00:50:13,782
+<font face="sans-serif" size="71">Gracias.</font>
+
+1029
+00:50:15,550 --> 00:50:16,618
+<font face="sans-serif" size="71">Hola.</font>
+
+1030
+00:50:16,685 --> 00:50:17,686
+<font face="sans-serif" size="71">Cinco, por favor.</font>
+
+1031
+00:50:18,620 --> 00:50:19,554
+<font face="sans-serif" size="71">Cinco.</font>
+
+1032
+00:50:20,889 --> 00:50:22,524
+<font face="sans-serif" size="71">-¿Para quién son? -Amigos.</font>
+
+1033
+00:50:22,591 --> 00:50:24,593
+<font face="sans-serif" size="71">-¿Qué amigos? -No te preocupes por eso.</font>
+
+1034
+00:50:25,861 --> 00:50:26,995
+<font face="sans-serif" size="71">Aquí tienes.</font>
+
+1035
+00:50:27,062 --> 00:50:28,597
+<font face="sans-serif" size="71">-¿Puedes con todo? -Sí, gracias.</font>
+
+1036
+00:50:34,269 --> 00:50:37,773
+<font face="sans-serif" size="71">Tranquilo. No pueden gustarle tantos chicos.</font>
+
+1037
+00:50:37,839 --> 00:50:38,907
+<font face="sans-serif" size="71">¿Soy tan transparente?</font>
+
+1038
+00:50:40,042 --> 00:50:41,410
+<font face="sans-serif" size="71">Sí.</font>
+
+1039
+00:50:41,476 --> 00:50:44,046
+<font face="sans-serif" size="71">Definitivamente, debemos ordenar más.</font>
+
+1040
+00:50:44,112 --> 00:50:46,114
+<font face="sans-serif" size="71">Maravilloso, más listones.</font>
+
+1041
+00:50:46,481 --> 00:50:48,083
+<font face="sans-serif" size="71">Más dulces.</font>
+
+1042
+00:50:48,817 --> 00:50:50,218
+<font face="sans-serif" size="71">Creo que no entendiste bien.</font>
+
+1043
+00:50:54,322 --> 00:50:56,892
+<font face="sans-serif" size="71">-Dame un segundo. -Sí, yo termino con esto.</font>
+
+1044
+00:50:59,528 --> 00:51:00,462
+<font face="sans-serif" size="71">Eva.</font>
+
+1045
+00:51:04,933 --> 00:51:07,469
+<font face="sans-serif" size="71">No aprovecho su proyecto para promover mi negocio.</font>
+
+1046
+00:51:07,536 --> 00:51:10,405
+<font face="sans-serif" size="71">Permito que use mi negocio para promover su proyecto.</font>
+
+1047
+00:51:11,606 --> 00:51:14,543
+<font face="sans-serif" size="71">No, no voy a cancelarlo. Esto significa mucho para ella.</font>
+
+1048
+00:51:15,143 --> 00:51:16,311
+<font face="sans-serif" size="71">Basta, Eva...</font>
+
+1049
+00:51:17,979 --> 00:51:20,415
+<font face="sans-serif" size="71">Basta. No, no va a regresar a Texas.</font>
+
+1050
+00:51:20,849 --> 00:51:22,184
+<font face="sans-serif" size="71">Bien, puedes venir aquí.</font>
+
+1051
+00:51:22,250 --> 00:51:24,319
+<font face="sans-serif" size="71">Se suponía que tu mudanza era algo temporal.</font>
+
+1052
+00:51:24,920 --> 00:51:26,221
+<font face="sans-serif" size="71">Eso pensé.</font>
+
+1053
+00:51:26,855 --> 00:51:28,657
+<font face="sans-serif" size="71">Mira, si aún estás ahí en verano,</font>
+
+1054
+00:51:28,723 --> 00:51:30,659
+<font face="sans-serif" size="71">tal vez ella pueda viajar a Dallas,</font>
+
+1055
+00:51:31,226 --> 00:51:33,829
+<font face="sans-serif" size="71">pero le va bien por primera vez en un año.</font>
+
+1056
+00:51:34,729 --> 00:51:36,731
+<font face="sans-serif" size="71">No necesita más sacudones en su vida.</font>
+
+1057
+00:51:37,365 --> 00:51:39,434
+<font face="sans-serif" size="71">Sí, adiós.</font>
+
+1058
+00:51:47,042 --> 00:51:48,510
+<font face="sans-serif" size="71">-Lo siento. -Está bien.</font>
+
+1059
+00:51:49,711 --> 00:51:53,148
+<font face="sans-serif" size="71">¿Quieres ir por un café o algo de comer?</font>
+
+1060
+00:51:54,716 --> 00:51:56,818
+<font face="sans-serif" size="71">¿O una botella de vino?</font>
+
+1061
+00:51:57,119 --> 00:51:58,386
+<font face="sans-serif" size="71">Un café suena bien.</font>
+
+1062
+00:51:59,621 --> 00:52:00,856
+<font face="sans-serif" size="71">Gracias.</font>
+
+1063
+00:52:00,922 --> 00:52:02,190
+<font face="sans-serif" size="71">De nada.</font>
+
+1064
+00:52:16,838 --> 00:52:20,108
+<font face="sans-serif" size="71">PARA LA SRTA. FOX DE TU ADMIRADOR SECRETO</font>
+
+1065
+00:52:26,648 --> 00:52:28,283
+<font face="sans-serif" size="71">Hay algo que quiero contarte.</font>
+
+1066
+00:52:28,350 --> 00:52:30,952
+<font face="sans-serif" size="71">Compré boletos a Veracruz para el verano para mí y Clara.</font>
+
+1067
+00:52:31,019 --> 00:52:32,587
+<font face="sans-serif" size="71">Eso es genial.</font>
+
+1068
+00:52:32,654 --> 00:52:36,158
+<font face="sans-serif" size="71">Me alegra que finalmente vayas. Y Clara también.</font>
+
+1069
+00:52:36,224 --> 00:52:38,593
+<font face="sans-serif" size="71">Espero que regreses con mil recetas nuevas.</font>
+
+1070
+00:52:38,660 --> 00:52:40,262
+<font face="sans-serif" size="71">Otra cosa que te debo a ti.</font>
+
+1071
+00:52:41,163 --> 00:52:42,864
+<font face="sans-serif" size="71">No me debes nada.</font>
+
+1072
+00:52:42,931 --> 00:52:45,700
+<font face="sans-serif" size="71">Llegaste a nuestras vidas y las cambiaste.</font>
+
+1073
+00:52:45,767 --> 00:52:48,170
+<font face="sans-serif" size="71">Solo hice lo que cualquiera habría hecho,</font>
+
+1074
+00:52:48,236 --> 00:52:50,005
+<font face="sans-serif" size="71">meterme en asuntos ajenos</font>
+
+1075
+00:52:50,071 --> 00:52:52,007
+<font face="sans-serif" size="71">para no tener que lidiar con los míos.</font>
+
+1076
+00:52:52,073 --> 00:52:54,409
+<font face="sans-serif" size="71">Una buena estrategia de evasión. La conozco bien.</font>
+
+1077
+00:52:57,712 --> 00:53:00,582
+<font face="sans-serif" size="71">Mi madre piensa que debería volver a casa</font>
+
+1078
+00:53:00,649 --> 00:53:02,217
+<font face="sans-serif" size="71">después del semestre.</font>
+
+1079
+00:53:03,251 --> 00:53:04,452
+<font face="sans-serif" size="71">¿Y tú qué piensas?</font>
+
+1080
+00:53:05,720 --> 00:53:07,055
+<font face="sans-serif" size="71">No lo sé.</font>
+
+1081
+00:53:07,122 --> 00:53:09,591
+<font face="sans-serif" size="71">Creo que espero algún tipo de señal.</font>
+
+1082
+00:53:10,058 --> 00:53:13,261
+<font face="sans-serif" size="71">Algo que lo deje tan claro como cuando me mudé.</font>
+
+1083
+00:53:13,929 --> 00:53:15,864
+<font face="sans-serif" size="71">Pero no logro decidirme.</font>
+
+1084
+00:53:18,800 --> 00:53:20,602
+<font face="sans-serif" size="71">Quisiera poder ayudarte.</font>
+
+1085
+00:53:21,603 --> 00:53:23,338
+<font face="sans-serif" size="71">Pero hay algo que sí sé.</font>
+
+1086
+00:53:23,972 --> 00:53:25,373
+<font face="sans-serif" size="71">Si te vas...</font>
+
+1087
+00:53:26,508 --> 00:53:27,742
+<font face="sans-serif" size="71">muchos de nosotros</font>
+
+1088
+00:53:28,143 --> 00:53:30,612
+<font face="sans-serif" size="71">estaremos tristes de verte partir.</font>
+
+1089
+00:53:33,248 --> 00:53:35,083
+<font face="sans-serif" size="71">-Gracias. -Gracias.</font>
+
+1090
+00:53:44,092 --> 00:53:46,728
+<font face="sans-serif" size="71">Y les recuerdo que necesito un desglose</font>
+
+1091
+00:53:46,795 --> 00:53:49,030
+<font face="sans-serif" size="71">de su negocio mañana para poder enviarlo</font>
+
+1092
+00:53:49,097 --> 00:53:50,465
+<font face="sans-serif" size="71">a la competencia.</font>
+
+1093
+00:53:50,532 --> 00:53:52,067
+<font face="sans-serif" size="71">La última fecha es el viernes.</font>
+
+1094
+00:53:54,436 --> 00:53:57,939
+<font face="sans-serif" size="71">Bien, chicos, tienen cinco minutos para los candygramas.</font>
+
+1095
+00:54:05,547 --> 00:54:07,249
+<font face="sans-serif" size="71">Uno para usted, Srta. Fox.</font>
+
+1096
+00:54:09,384 --> 00:54:10,485
+<font face="sans-serif" size="71">¿Para mí?</font>
+
+1097
+00:54:10,552 --> 00:54:11,953
+<font face="sans-serif" size="71">Y es uno muy interesante.</font>
+
+1098
+00:54:12,020 --> 00:54:14,189
+<font face="sans-serif" size="71">PARA LA SRTA. FOX DE TU ADMIRADOR SECRETO</font>
+
+1099
+00:54:16,157 --> 00:54:18,326
+<font face="sans-serif" size="71">¿Bueno? ¿Quién es, Srta. Fox?</font>
+
+1100
+00:54:19,628 --> 00:54:22,063
+<font face="sans-serif" size="71">Creo que para alguien soy su maestra favorita.</font>
+
+1101
+00:54:24,532 --> 00:54:26,101
+<font face="sans-serif" size="71">Bien, sigan trabajando.</font>
+
+1102
+00:54:32,040 --> 00:54:34,709
+<font face="sans-serif" size="71">Hola, Jane. Vine por el correo de la Asociación de Padres.</font>
+
+1103
+00:54:44,953 --> 00:54:47,055
+<font face="sans-serif" size="71">PARA DAVID DE TU ADMIRADORA SECRETA</font>
+
+1104
+00:55:07,676 --> 00:55:11,012
+<font face="sans-serif" size="71">"¿Nos vemos afuera del baile a las 19h?".</font>
+
+1105
+00:55:21,156 --> 00:55:23,491
+<font face="sans-serif" size="71">-Hola. ¿Te enteraste? -Hola.</font>
+
+1106
+00:55:23,558 --> 00:55:25,460
+<font face="sans-serif" size="71">Las ventas de candygramas dieron suficiente dinero</font>
+
+1107
+00:55:25,527 --> 00:55:28,096
+<font face="sans-serif" size="71">para pagarlos paseos hasta el final del año.</font>
+
+1108
+00:55:29,464 --> 00:55:31,132
+<font face="sans-serif" size="71">¿Significa que no habrá más listones?</font>
+
+1109
+00:55:31,833 --> 00:55:35,103
+<font face="sans-serif" size="71">Te tenemos tanta suerte. La demanda va a seguir estando.</font>
+
+1110
+00:55:35,170 --> 00:55:38,173
+<font face="sans-serif" size="71">Bueno, es que a los niños les encantan, así que...</font>
+
+1111
+00:55:38,573 --> 00:55:40,141
+<font face="sans-serif" size="71">No solo a los niños.</font>
+
+1112
+00:55:40,208 --> 00:55:44,012
+<font face="sans-serif" size="71">Hay adultos aquí en la escuela que también los aprovechan.</font>
+
+1113
+00:55:44,079 --> 00:55:45,380
+<font face="sans-serif" size="71">Absolutamente.</font>
+
+1114
+00:55:46,314 --> 00:55:49,050
+<font face="sans-serif" size="71">Es lindo saber que le importas a alguien.</font>
+
+1115
+00:55:49,117 --> 00:55:51,553
+<font face="sans-serif" size="71">Sí, es loco cómo un pequeño gesto</font>
+
+1116
+00:55:51,619 --> 00:55:54,956
+<font face="sans-serif" size="71">dispara cosas que alguien lleva tiempo sin sentir.</font>
+
+1117
+00:55:56,291 --> 00:55:57,759
+<font face="sans-serif" size="71">Totalmente de acuerdo.</font>
+
+1118
+00:55:57,826 --> 00:55:59,127
+<font face="sans-serif" size="71">¿Qué hacen aquí?</font>
+
+1119
+00:55:59,627 --> 00:56:01,129
+<font face="sans-serif" size="71">Yo ya me iba.</font>
+
+1120
+00:56:01,196 --> 00:56:03,765
+<font face="sans-serif" size="71">Pasé por el correo de la Asociación de Padres.</font>
+
+1121
+00:56:03,832 --> 00:56:06,101
+<font face="sans-serif" size="71">Podías buscarlo en la oficina.</font>
+
+1122
+00:56:06,167 --> 00:56:08,436
+<font face="sans-serif" size="71">Sí, pero tenía que ver al tesorero</font>
+
+1123
+00:56:08,503 --> 00:56:10,839
+<font face="sans-serif" size="71">por lo de la venta de candygramas.</font>
+
+1124
+00:56:12,307 --> 00:56:15,310
+<font face="sans-serif" size="71">Bueno, el evento va por 36 personas y en aumento.</font>
+
+1125
+00:56:15,377 --> 00:56:18,680
+<font face="sans-serif" size="71">Mamá dice que es una locura, pero yo creo que es un éxito.</font>
+
+1126
+00:56:18,747 --> 00:56:20,915
+<font face="sans-serif" size="71">Serán muchas tortillas con forma de corazón.</font>
+
+1127
+00:56:21,282 --> 00:56:23,451
+<font face="sans-serif" size="71">Me convenció de hacer tortillas con forma de corazón.</font>
+
+1128
+00:56:23,518 --> 00:56:25,887
+<font face="sans-serif" size="71">¿Tienes idea del tiempo que eso consume?</font>
+
+1129
+00:56:25,954 --> 00:56:27,789
+<font face="sans-serif" size="71">Papá, debemos hacerlo,</font>
+
+1130
+00:56:27,856 --> 00:56:30,358
+<font face="sans-serif" size="71">igual a como lo hacía la abuela en el día del amor y la amistad.</font>
+
+1131
+00:56:30,425 --> 00:56:33,762
+<font face="sans-serif" size="71">Vamos, será divertido. Igual que antes.</font>
+
+1132
+00:56:33,828 --> 00:56:37,932
+<font face="sans-serif" size="71">-Sí, bueno, tú me vas a ayudar. -No puedo, tengo básquetbol.</font>
+
+1133
+00:56:37,999 --> 00:56:39,234
+<font face="sans-serif" size="71">¿Qué hay de Andrea?</font>
+
+1134
+00:56:39,300 --> 00:56:42,237
+<font face="sans-serif" size="71">No, sus sobrinos están enfermos. Tiene que ayudar a cuidarlos.</font>
+
+1135
+00:56:42,303 --> 00:56:43,705
+<font face="sans-serif" size="71">Le di la noche libre.</font>
+
+1136
+00:56:43,772 --> 00:56:44,939
+<font face="sans-serif" size="71">Me encantaría ayudar.</font>
+
+1137
+00:56:45,006 --> 00:56:47,742
+<font face="sans-serif" size="71">No, sería demasiado. Ya te hemos pedido mucho.</font>
+
+1138
+00:56:48,042 --> 00:56:49,511
+<font face="sans-serif" size="71">Y tienes una clase que atender.</font>
+
+1139
+00:56:50,612 --> 00:56:55,083
+<font face="sans-serif" size="71">Gracias, pero yo nunca hice tortillas con forma de corazón.</font>
+
+1140
+00:56:55,150 --> 00:56:58,653
+<font face="sans-serif" size="71">Y siento que es una habilidad que me será muy útil.</font>
+
+1141
+00:56:59,087 --> 00:57:02,090
+<font face="sans-serif" size="71">Sé que es tu departamento,</font>
+
+1142
+00:57:03,324 --> 00:57:04,959
+<font face="sans-serif" size="71">pero soy muy bueno enseñando.</font>
+
+1143
+00:57:06,428 --> 00:57:07,395
+<font face="sans-serif" size="71">Eso ya lo veremos.</font>
+
+1144
+00:57:08,563 --> 00:57:10,632
+<font face="sans-serif" size="71">Bien, asunto arreglado.</font>
+
+1145
+00:57:11,433 --> 00:57:13,234
+<font face="sans-serif" size="71">Gracias, Srta. Fox. Le debo una.</font>
+
+1146
+00:57:15,270 --> 00:57:16,738
+<font face="sans-serif" size="71">"Bien, asunto arreglado".</font>
+
+1147
+00:57:19,307 --> 00:57:20,942
+<font face="sans-serif" size="71">Sabe lo que quiere.</font>
+
+1148
+00:57:21,876 --> 00:57:23,445
+<font face="sans-serif" size="71">¿Quieres ir a tomar algo esta noche?</font>
+
+1149
+00:57:23,511 --> 00:57:25,013
+<font face="sans-serif" size="71">Esta noche no puedo, lo siento.</font>
+
+1150
+00:57:25,280 --> 00:57:26,714
+<font face="sans-serif" size="71">Déjame adivinar.</font>
+
+1151
+00:57:26,781 --> 00:57:30,318
+<font face="sans-serif" size="71">Ayudarás a David Martínez a erradicar el hambre mundial.</font>
+
+1152
+00:57:31,085 --> 00:57:32,821
+<font face="sans-serif" size="71">No, le prometí a Clara</font>
+
+1153
+00:57:32,887 --> 00:57:35,423
+<font face="sans-serif" size="71">que la ayudaría a preparar el día de San Valentín.</font>
+
+1154
+00:57:36,324 --> 00:57:38,493
+<font face="sans-serif" size="71">¿Les das tanta atención a todos tus alumnos?</font>
+
+1155
+00:57:38,927 --> 00:57:40,895
+<font face="sans-serif" size="71">Sí, de hecho así es.</font>
+
+1156
+00:57:41,463 --> 00:57:43,565
+<font face="sans-serif" size="71">Por eso estoy siempre tan cansada.</font>
+
+1157
+00:57:46,167 --> 00:57:47,569
+<font face="sans-serif" size="71">Está bien, puede que...</font>
+
+1158
+00:57:48,570 --> 00:57:50,004
+<font face="sans-serif" size="71">tú tuvieras razón.</font>
+
+1159
+00:57:50,071 --> 00:57:53,374
+<font face="sans-serif" size="71">Tal vez mudarme aquí tenía más que ofrecer que solo Adam.</font>
+
+1160
+00:57:54,442 --> 00:57:58,480
+<font face="sans-serif" size="71">¡Lo sabía! ¡Te gusta David Martínez!</font>
+
+1161
+00:58:00,748 --> 00:58:05,720
+<font face="sans-serif" size="71">Te juro que ese restaurante es como un mágico portal del amor.</font>
+
+1162
+00:58:40,154 --> 00:58:43,925
+<font face="sans-serif" size="71">¿Es un concierto privado o cualquiera puede unirse?</font>
+
+1163
+00:58:44,626 --> 00:58:45,927
+<font face="sans-serif" size="71">¡Por Dios!</font>
+
+1164
+00:58:46,861 --> 00:58:48,796
+<font face="sans-serif" size="71">Toma esta zanahoria gigante y únete.</font>
+
+1165
+00:59:39,547 --> 00:59:40,648
+<font face="sans-serif" size="71">¿Quieres bailar?</font>
+
+1166
+00:59:59,367 --> 01:00:02,303
+<font face="sans-serif" size="71">Deberíamos empezar con las tortillas.</font>
+
+1167
+01:00:03,071 --> 01:00:04,005
+<font face="sans-serif" size="71">Sí.</font>
+
+1168
+01:00:06,240 --> 01:00:07,942
+<font face="sans-serif" size="71">No toques nada, ya vuelvo.</font>
+
+1169
+01:00:08,009 --> 01:00:09,010
+<font face="sans-serif" size="71">Manos afuera.</font>
+
+1170
+01:00:20,221 --> 01:00:22,824
+<font face="sans-serif" size="71">Tortillas con forma de corazón, globos que dicen "amor",</font>
+
+1171
+01:00:22,890 --> 01:00:24,092
+<font face="sans-serif" size="71">y le envió a los mariachis</font>
+
+1172
+01:00:24,158 --> 01:00:26,361
+<font face="sans-serif" size="71">una lista de canciones de amor aprobadas.</font>
+
+1173
+01:00:27,061 --> 01:00:28,896
+<font face="sans-serif" size="71">Ella lo está dando todo.</font>
+
+1174
+01:00:28,963 --> 01:00:30,198
+<font face="sans-serif" size="71">Es una tirana.</font>
+
+1175
+01:00:30,264 --> 01:00:32,500
+<font face="sans-serif" size="71">El cliente siempre tiene la razón.</font>
+
+1176
+01:00:32,567 --> 01:00:34,535
+<font face="sans-serif" size="71">Así que sé amable con ella.</font>
+
+1177
+01:00:36,004 --> 01:00:39,707
+<font face="sans-serif" size="71">Si te pones aceite en las manos, ayuda a que la masa no se pegue.</font>
+
+1178
+01:00:43,011 --> 01:00:45,747
+<font face="sans-serif" size="71">-¿Otro secreto de la abuela? -Tenía cientos.</font>
+
+1179
+01:00:46,180 --> 01:00:48,149
+<font face="sans-serif" size="71">La veía cocinar por horas.</font>
+
+1180
+01:00:48,216 --> 01:00:51,586
+<font face="sans-serif" size="71">Primero en el puesto de tacos, luego mi papá le dio este lugar.</font>
+
+1181
+01:00:53,021 --> 01:00:54,455
+<font face="sans-serif" size="71">Amaba alimentar a las personas.</font>
+
+1182
+01:00:55,356 --> 01:00:57,125
+<font face="sans-serif" size="71">Estás a cargo de un gran legado.</font>
+
+1183
+01:00:59,527 --> 01:01:02,497
+<font face="sans-serif" size="71">Ahora necesitas harina. Demasiado aceite.</font>
+
+1184
+01:01:03,831 --> 01:01:06,000
+<font face="sans-serif" size="71">Pon un poco aquí. Déjame ponerle debajo.</font>
+
+1185
+01:01:07,168 --> 01:01:09,704
+<font face="sans-serif" size="71">Ponte aceite en las manos o se pegará otra vez.</font>
+
+1186
+01:01:14,475 --> 01:01:16,177
+<font face="sans-serif" size="71">¿Cuántas más tenemos que hacer?</font>
+
+1187
+01:01:16,744 --> 01:01:17,912
+<font face="sans-serif" size="71">Muchas.</font>
+
+1188
+01:01:19,681 --> 01:01:21,582
+<font face="sans-serif" size="71">Estaremos aquí toda la noche.</font>
+
+1189
+01:01:21,849 --> 01:01:23,351
+<font face="sans-serif" size="71">Yo creo que hay cosas peores.</font>
+
+1190
+01:01:36,264 --> 01:01:38,366
+<font face="sans-serif" size="71">Espero no estar interrumpiendo nada.</font>
+
+1191
+01:01:38,966 --> 01:01:39,901
+<font face="sans-serif" size="71">¡Eva!</font>
+
+1192
+01:01:55,583 --> 01:01:56,751
+<font face="sans-serif" size="71">¿Marnie?</font>
+
+1193
+01:01:56,818 --> 01:01:58,019
+<font face="sans-serif" size="71">Pon el canal nueve ahora.</font>
+
+1194
+01:01:59,053 --> 01:01:59,987
+<font face="sans-serif" size="71">¿Qué?</font>
+
+1195
+01:02:03,624 --> 01:02:06,360
+<font face="sans-serif" size="71">Y mis amigos se anotaron en un evento</font>
+
+1196
+01:02:06,427 --> 01:02:08,029
+<font face="sans-serif" size="71">del día del amor y la amistad</font>
+
+1197
+01:02:08,096 --> 01:02:10,298
+<font face="sans-serif" size="71">que fue organizado por una celestina de la preparatoria</font>
+
+1198
+01:02:10,364 --> 01:02:13,101
+<font face="sans-serif" size="71">-para un proyecto escolar. -Tiene 13 años.</font>
+
+1199
+01:02:13,167 --> 01:02:15,837
+<font face="sans-serif" size="71">No sé, cuando tenía 13, estaba loca por los chicos.</font>
+
+1200
+01:02:15,903 --> 01:02:17,672
+<font face="sans-serif" size="71">Creo que podría coincidir con alguien.</font>
+
+1201
+01:02:17,739 --> 01:02:20,441
+<font face="sans-serif" size="71">Por favor, Misty, ¿qué sabe una niña de 13 años del amor?</font>
+
+1202
+01:02:21,042 --> 01:02:22,310
+<font face="sans-serif" size="71">No, gracias.</font>
+
+1203
+01:02:24,312 --> 01:02:27,148
+<font face="sans-serif" size="71">si quiero encontrar a alguien completamente incompatible.</font>
+
+1204
+01:02:27,215 --> 01:02:28,416
+<font face="sans-serif" size="71">Me va a matar.</font>
+
+1205
+01:02:29,350 --> 01:02:31,686
+<font face="sans-serif" size="71">Además, nadie ve "Buenos días, Seattle".</font>
+
+1206
+01:02:31,753 --> 01:02:33,888
+<font face="sans-serif" size="71">Todo el mundo lo mira.</font>
+
+1207
+01:02:33,955 --> 01:02:36,090
+<font face="sans-serif" size="71">Por eso todos queremos ganar el premio.</font>
+
+1208
+01:02:36,157 --> 01:02:37,592
+<font face="sans-serif" size="71">Eso ni importa.</font>
+
+1209
+01:02:37,658 --> 01:02:40,394
+<font face="sans-serif" size="71">Si nadie viene o si vienen todos,</font>
+
+1210
+01:02:41,062 --> 01:02:42,263
+<font face="sans-serif" size="71">¿qué más da?</font>
+
+1211
+01:02:42,330 --> 01:02:44,332
+<font face="sans-serif" size="71">Es un gran proyecto y estoy orgulloso de ti.</font>
+
+1212
+01:02:44,398 --> 01:02:45,466
+<font face="sans-serif" size="71">Necesito que salga bien.</font>
+
+1213
+01:02:46,367 --> 01:02:47,502
+<font face="sans-serif" size="71">Pero...</font>
+
+1214
+01:02:48,803 --> 01:02:50,171
+<font face="sans-serif" size="71">no solo eso.</font>
+
+1215
+01:02:55,243 --> 01:02:58,646
+<font face="sans-serif" size="71">Creo que alguien intenta jugarme una broma.</font>
+
+1216
+01:03:01,115 --> 01:03:02,650
+<font face="sans-serif" size="71">¿Por qué piensas eso?</font>
+
+1217
+01:03:03,184 --> 01:03:04,552
+<font face="sans-serif" size="71">No lo sé.</font>
+
+1218
+01:03:04,619 --> 01:03:07,955
+<font face="sans-serif" size="71">La verdad, nunca pensé en citas y esas cosas.</font>
+
+1219
+01:03:10,525 --> 01:03:12,660
+<font face="sans-serif" size="71">Es decir, mira a nuestra familia.</font>
+
+1220
+01:03:14,962 --> 01:03:15,897
+<font face="sans-serif" size="71">Clarita.</font>
+
+1221
+01:03:16,998 --> 01:03:20,935
+<font face="sans-serif" size="71">No, mi amor, lo que pasó entre tu mamá y yo</font>
+
+1222
+01:03:21,002 --> 01:03:23,838
+<font face="sans-serif" size="71">no es un indicativo de tu futuro.</font>
+
+1223
+01:03:23,905 --> 01:03:25,006
+<font face="sans-serif" size="71">Te lo prometo.</font>
+
+1224
+01:03:26,174 --> 01:03:27,108
+<font face="sans-serif" size="71">Clarita,</font>
+
+1225
+01:03:28,643 --> 01:03:32,280
+<font face="sans-serif" size="71">harás a un muchacho afortunado y muy feliz algún día.</font>
+
+1226
+01:03:34,348 --> 01:03:35,283
+<font face="sans-serif" size="71">¿Tú crees?</font>
+
+1227
+01:03:37,251 --> 01:03:38,186
+<font face="sans-serif" size="71">Lo sé.</font>
+
+1228
+01:03:40,955 --> 01:03:45,026
+<font face="sans-serif" size="71">Siempre que sea bueno, decente, y no salgas antes de los 30.</font>
+
+1229
+01:03:45,092 --> 01:03:45,993
+<font face="sans-serif" size="71">Bueno.</font>
+
+1230
+01:03:47,395 --> 01:03:48,863
+<font face="sans-serif" size="71">Hablando en serio, mija,</font>
+
+1231
+01:03:50,498 --> 01:03:52,466
+<font face="sans-serif" size="71">tal vez debas darle a tu admirador secreto</font>
+
+1232
+01:03:52,533 --> 01:03:54,001
+<font face="sans-serif" size="71">el beneficio de la duda.</font>
+
+1233
+01:03:55,236 --> 01:03:57,605
+<font face="sans-serif" size="71">No sabrás lo que pasa si no te arriesgas del corazón.</font>
+
+1234
+01:03:59,640 --> 01:04:01,375
+<font face="sans-serif" size="71">-Gracias, papá. -Te quiero.</font>
+
+1235
+01:04:08,683 --> 01:04:10,251
+<font face="sans-serif" size="71">Rápido, te estás mojando.</font>
+
+1236
+01:04:16,490 --> 01:04:19,393
+<font face="sans-serif" size="71">¡Qué exesposa tan inoportuna!</font>
+
+1237
+01:04:19,460 --> 01:04:22,530
+<font face="sans-serif" size="71">Dímelo a mí. Ni sabíamos que ella iba a venir.</font>
+
+1238
+01:04:22,597 --> 01:04:24,699
+<font face="sans-serif" size="71">Entre eso y el segmento de "Buenos días, Seattle",</font>
+
+1239
+01:04:24,765 --> 01:04:26,701
+<font face="sans-serif" size="71">fue un golpe tras otro.</font>
+
+1240
+01:04:26,767 --> 01:04:28,436
+<font face="sans-serif" size="71">¿Volviste a hablar con David?</font>
+
+1241
+01:04:28,502 --> 01:04:30,504
+<font face="sans-serif" size="71">No, dijo que hablaremos después,</font>
+
+1242
+01:04:30,571 --> 01:04:33,140
+<font face="sans-serif" size="71">pero aparte de un mensaje esta mañana por lo del segmento,</font>
+
+1243
+01:04:33,207 --> 01:04:35,076
+<font face="sans-serif" size="71">ha estado en completo silencio.</font>
+
+1244
+01:04:35,142 --> 01:04:38,613
+<font face="sans-serif" size="71">Seguro solo están resolviéndolo por el bien de Clara.</font>
+
+1245
+01:04:39,814 --> 01:04:41,983
+<font face="sans-serif" size="71">Espero no haber guiado mal a Clara.</font>
+
+1246
+01:04:42,416 --> 01:04:43,918
+<font face="sans-serif" size="71">Está muy entusiasmada con la fiesta.</font>
+
+1247
+01:04:43,985 --> 01:04:46,554
+<font face="sans-serif" size="71">-¿Y si nadie va? -Tú misma lo dijiste.</font>
+
+1248
+01:04:46,621 --> 01:04:48,956
+<font face="sans-serif" size="71">Lo importante es la ejecución, no el éxito.</font>
+
+1249
+01:04:49,023 --> 01:04:51,859
+<font face="sans-serif" size="71">No quiero romperle el corazón a una niña de 13 años</font>
+
+1250
+01:04:51,926 --> 01:04:53,561
+<font face="sans-serif" size="71">el día de San Valentín.</font>
+
+1251
+01:04:53,628 --> 01:04:56,130
+<font face="sans-serif" size="71">Ella tiene el baile esta noche. Va a estar bien.</font>
+
+1252
+01:04:56,197 --> 01:04:57,732
+<font face="sans-serif" size="71">Lo va a olvidar por completo.</font>
+
+1253
+01:04:59,867 --> 01:05:01,502
+<font face="sans-serif" size="71">¿Por qué estamos haciendo esto?</font>
+
+1254
+01:05:03,971 --> 01:05:04,906
+<font face="sans-serif" size="71">¡Kerri!</font>
+
+1255
+01:05:06,073 --> 01:05:07,975
+<font face="sans-serif" size="71">Me alegra verte antes de que te vayas.</font>
+
+1256
+01:05:08,042 --> 01:05:09,477
+<font face="sans-serif" size="71">¿Hablamos un segundo?</font>
+
+1257
+01:05:09,543 --> 01:05:10,645
+<font face="sans-serif" size="71">Sí, sube.</font>
+
+1258
+01:05:19,086 --> 01:05:21,188
+<font face="sans-serif" size="71">-Hola. -Hola.</font>
+
+1259
+01:05:21,255 --> 01:05:25,359
+<font face="sans-serif" size="71">Quería disculparme por la interrupción de anoche.</font>
+
+1260
+01:05:25,426 --> 01:05:27,495
+<font face="sans-serif" size="71">No tienes que disculparte.</font>
+
+1261
+01:05:28,229 --> 01:05:29,730
+<font face="sans-serif" size="71">La familia está primero.</font>
+
+1262
+01:05:31,232 --> 01:05:33,267
+<font face="sans-serif" size="71">¿Cómo se siente Clara hoy?</font>
+
+1263
+01:05:33,334 --> 01:05:35,903
+<font face="sans-serif" size="71">Está más preocupada por el baile de esta noche.</font>
+
+1264
+01:05:36,771 --> 01:05:38,172
+<font face="sans-serif" size="71">Cosas de chicos.</font>
+
+1265
+01:05:38,239 --> 01:05:40,308
+<font face="sans-serif" size="71">Es normal para una chica de 13 años.</font>
+
+1266
+01:05:40,741 --> 01:05:42,643
+<font face="sans-serif" size="71">En serio quiere el Premio a la innovación.</font>
+
+1267
+01:05:42,710 --> 01:05:44,478
+<font face="sans-serif" size="71">Aún puede que lo gane,</font>
+
+1268
+01:05:44,545 --> 01:05:46,414
+<font face="sans-serif" size="71">aunque el evento sea un fracaso.</font>
+
+1269
+01:05:50,418 --> 01:05:52,486
+<font face="sans-serif" size="71">Oye, no era eso de lo que quería hablarte.</font>
+
+1270
+01:05:55,022 --> 01:05:56,791
+<font face="sans-serif" size="71">Nuestro momento anoche...</font>
+
+1271
+01:05:57,325 --> 01:05:59,894
+<font face="sans-serif" size="71">lo disfruté, aun con la interrupción.</font>
+
+1272
+01:06:02,330 --> 01:06:03,564
+<font face="sans-serif" size="71">Yo también.</font>
+
+1273
+01:06:08,903 --> 01:06:11,605
+<font face="sans-serif" size="71">Entonces, te veré en el evento mañana.</font>
+
+1274
+01:06:13,240 --> 01:06:16,410
+<font face="sans-serif" size="71">Oí que tienes que estar allí, si quieres coincidir.</font>
+
+1275
+01:06:19,480 --> 01:06:21,349
+<font face="sans-serif" size="71">Sí, yo escuché lo mismo.</font>
+
+1276
+01:06:22,350 --> 01:06:23,784
+<font face="sans-serif" size="71">-Adiós. -Adiós.</font>
+
+1277
+01:06:48,376 --> 01:06:49,310
+<font face="sans-serif" size="71">Clara.</font>
+
+1278
+01:06:51,278 --> 01:06:52,613
+<font face="sans-serif" size="71">¿Qué haces aquí afuera?</font>
+
+1279
+01:06:52,680 --> 01:06:54,548
+<font face="sans-serif" size="71">Estaba...</font>
+
+1280
+01:06:54,615 --> 01:06:57,551
+<font face="sans-serif" size="71">Estaba viendo a mis parejas felices llegar.</font>
+
+1281
+01:06:57,618 --> 01:06:58,719
+<font face="sans-serif" size="71">Ustedes son los últimos.</font>
+
+1282
+01:06:59,620 --> 01:07:01,355
+<font face="sans-serif" size="71">Bueno, ven con nosotros.</font>
+
+1283
+01:07:22,443 --> 01:07:25,513
+<font face="sans-serif" size="71">NOCHE DE CITAS DE CUPIDO CLARA</font>
+
+1284
+01:07:39,193 --> 01:07:40,995
+<font face="sans-serif" size="71">REGISTRARSE AQUÍ</font>
+
+1285
+01:08:31,245 --> 01:08:33,180
+<font face="sans-serif" size="71">Grupo tres, una mesa a la izquierda.</font>
+
+1286
+01:08:33,247 --> 01:08:34,915
+<font face="sans-serif" size="71">Grupo dos, a la derecha.</font>
+
+1287
+01:08:54,969 --> 01:08:57,738
+<font face="sans-serif" size="71">Y te preocupaba que no viniera nadie.</font>
+
+1288
+01:08:57,805 --> 01:09:00,541
+<font face="sans-serif" size="71">Tú te preocupabas, yo nunca me preocupé.</font>
+
+1289
+01:09:20,728 --> 01:09:23,497
+<font face="sans-serif" size="71">FINALISTAS DE LA COMPETENCIA CLARA MARTÍNEZ</font>
+
+1290
+01:09:39,513 --> 01:09:40,614
+<font face="sans-serif" size="71">Srta. Fox.</font>
+
+1291
+01:09:40,681 --> 01:09:41,615
+<font face="sans-serif" size="71">Hola.</font>
+
+1292
+01:09:42,950 --> 01:09:45,252
+<font face="sans-serif" size="71">Tengo muy buenas noticias para Clara.</font>
+
+1293
+01:09:45,319 --> 01:09:47,821
+<font face="sans-serif" size="71">Es una de las finalistas del proyecto escolar.</font>
+
+1294
+01:09:49,390 --> 01:09:53,294
+<font face="sans-serif" size="71">¿Siempre hace visitas a sus alumnos?</font>
+
+1295
+01:09:54,161 --> 01:09:57,231
+<font face="sans-serif" size="71">No, yo solo estaba muy ansiosa por decírselo.</font>
+
+1296
+01:09:57,298 --> 01:09:59,967
+<font face="sans-serif" size="71">Sé que trabajó muy duro y...</font>
+
+1297
+01:10:00,034 --> 01:10:02,436
+<font face="sans-serif" size="71">Iba camino a casa, así que quise decirle.</font>
+
+1298
+01:10:02,503 --> 01:10:05,039
+<font face="sans-serif" size="71">Lo sé. Estamos muy orgullosos de ella.</font>
+
+1299
+01:10:05,539 --> 01:10:08,342
+<font face="sans-serif" size="71">Y de verdad apreciamos todo lo que ha hecho.</font>
+
+1300
+01:10:08,409 --> 01:10:11,812
+<font face="sans-serif" size="71">Estaré feliz de darle su mensaje.</font>
+
+1301
+01:10:11,879 --> 01:10:13,881
+<font face="sans-serif" size="71">Estamos en medio de algo familiar.</font>
+
+1302
+01:10:13,948 --> 01:10:15,149
+<font face="sans-serif" size="71">Claro.</font>
+
+1303
+01:10:15,216 --> 01:10:16,817
+<font face="sans-serif" size="71">Lo siento, por favor, dígaselo.</font>
+
+1304
+01:10:19,987 --> 01:10:20,921
+<font face="sans-serif" size="71">Kerri.</font>
+
+1305
+01:10:22,456 --> 01:10:25,259
+<font face="sans-serif" size="71">Clara es finalista de su proyecto.</font>
+
+1306
+01:10:25,326 --> 01:10:28,095
+<font face="sans-serif" size="71">La Srta. Fox quería que lo supieras.</font>
+
+1307
+01:10:28,495 --> 01:10:29,697
+<font face="sans-serif" size="71">¿No es una ternura?</font>
+
+1308
+01:10:39,073 --> 01:10:41,375
+<font face="sans-serif" size="71">Clara debe estar muy feliz por su regreso.</font>
+
+1309
+01:10:41,442 --> 01:10:42,776
+<font face="sans-serif" size="71">Sí, lo está.</font>
+
+1310
+01:10:42,843 --> 01:10:45,613
+<font face="sans-serif" size="71">Entre el proyecto y que Eva haya vuelto,</font>
+
+1311
+01:10:45,679 --> 01:10:47,248
+<font face="sans-serif" size="71">ella es la misma otra vez.</font>
+
+1312
+01:10:50,517 --> 01:10:53,654
+<font face="sans-serif" size="71">Tal vez sea algo confuso para ella si tú y yo...</font>
+
+1313
+01:10:53,721 --> 01:10:55,823
+<font face="sans-serif" size="71">Yo pensé lo mismo.</font>
+
+1314
+01:10:56,457 --> 01:10:59,893
+<font face="sans-serif" size="71">Es importante que no haya demasiados cambios</font>
+
+1315
+01:10:59,960 --> 01:11:01,328
+<font face="sans-serif" size="71">para Clara.</font>
+
+1316
+01:11:01,395 --> 01:11:03,831
+<font face="sans-serif" size="71">Sí, solo por un tiempo.</font>
+
+1317
+01:11:03,897 --> 01:11:06,233
+<font face="sans-serif" size="71">-Lo siento, Kerri. -No tienes que disculparte.</font>
+
+1318
+01:11:08,669 --> 01:11:11,972
+<font face="sans-serif" size="71">Porque, de hecho, decidí que voy a regresa a Oregón</font>
+
+1319
+01:11:12,039 --> 01:11:13,841
+<font face="sans-serif" size="71">cuando termine el año escolar,</font>
+
+1320
+01:11:14,308 --> 01:11:16,243
+<font face="sans-serif" size="71">para estar con mi familia.</font>
+
+1321
+01:11:18,612 --> 01:11:19,546
+<font face="sans-serif" size="71">Bueno.</font>
+
+1322
+01:11:20,848 --> 01:11:23,917
+<font face="sans-serif" size="71">Si eso es lo que te hace feliz.</font>
+
+1323
+01:11:26,153 --> 01:11:27,154
+<font face="sans-serif" size="71">Lo es.</font>
+
+1324
+01:11:30,724 --> 01:11:33,827
+<font face="sans-serif" size="71">Te vamos a extrañar mucho por aquí.</font>
+
+1325
+01:11:35,896 --> 01:11:36,897
+<font face="sans-serif" size="71">Todos.</font>
+
+1326
+01:11:41,101 --> 01:11:42,336
+<font face="sans-serif" size="71">Es lo mejor.</font>
+
+1327
+01:11:45,806 --> 01:11:47,775
+<font face="sans-serif" size="71">Bien, buenas noches y...</font>
+
+1328
+01:11:48,208 --> 01:11:50,477
+<font face="sans-serif" size="71">por favor, felicita a Clara por mí</font>
+
+1329
+01:11:51,945 --> 01:11:53,647
+<font face="sans-serif" size="71">y dile que la veré el lunes.</font>
+
+1330
+01:11:55,416 --> 01:11:56,517
+<font face="sans-serif" size="71">Lo haré.</font>
+
+1331
+01:11:59,019 --> 01:12:00,187
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+1332
+01:12:01,789 --> 01:12:03,157
+<font face="sans-serif" size="71">Buenas noches, Kerri.</font>
+
+1333
+01:12:23,610 --> 01:12:25,412
+<font face="sans-serif" size="71">Mi prensa ya comenzó.</font>
+
+1334
+01:12:25,479 --> 01:12:27,748
+<font face="sans-serif" size="71">Y no contaré el segmento de "Buenos días, Seattle"</font>
+
+1335
+01:12:27,815 --> 01:12:29,249
+<font face="sans-serif" size="71">donde dudaron de mí.</font>
+
+1336
+01:12:29,316 --> 01:12:31,518
+<font face="sans-serif" size="71">Y ni siquiera sabemos nada del premio del distrito..</font>
+
+1337
+01:12:31,585 --> 01:12:33,854
+<font face="sans-serif" size="71">En realidad, eso no me importa.</font>
+
+1338
+01:12:33,921 --> 01:12:35,356
+<font face="sans-serif" size="71">Siento que ya gané.</font>
+
+1339
+01:12:35,422 --> 01:12:36,857
+<font face="sans-serif" size="71">Mi mamá está en casa,</font>
+
+1340
+01:12:36,924 --> 01:12:39,626
+<font face="sans-serif" size="71">mi papá está más feliz que nunca.</font>
+
+1341
+01:12:39,693 --> 01:12:40,928
+<font face="sans-serif" size="71">Las cosas van bien.</font>
+
+1342
+01:12:40,994 --> 01:12:42,563
+<font face="sans-serif" size="71">Estoy muy feliz por ti.</font>
+
+1343
+01:12:42,629 --> 01:12:45,099
+<font face="sans-serif" size="71">Y aunque no sé mucho acerca de de otras escuelas,</font>
+
+1344
+01:12:45,165 --> 01:12:48,001
+<font face="sans-serif" size="71">creo que tienes oportunidad de ganar el Premio a la innovación.</font>
+
+1345
+01:12:48,068 --> 01:12:49,703
+<font face="sans-serif" size="71">Lo sabremos mañana.</font>
+
+1346
+01:12:57,211 --> 01:12:58,712
+<font face="sans-serif" size="71">¡No puedes irte!</font>
+
+1347
+01:12:59,480 --> 01:13:00,881
+<font face="sans-serif" size="71">Has mejorado nuestras vidas</font>
+
+1348
+01:13:00,948 --> 01:13:03,884
+<font face="sans-serif" size="71">¿y ahora quieres quitarnos ese privilegio?</font>
+
+1349
+01:13:04,284 --> 01:13:05,919
+<font face="sans-serif" size="71">Estarás bien.</font>
+
+1350
+01:13:05,986 --> 01:13:07,521
+<font face="sans-serif" size="71">Ahora tienes a Gavin.</font>
+
+1351
+01:13:07,588 --> 01:13:10,824
+<font face="sans-serif" size="71">Serán felices para siempre y te olvidarás de mí.</font>
+
+1352
+01:13:10,891 --> 01:13:12,459
+<font face="sans-serif" size="71">No es posible.</font>
+
+1353
+01:13:15,729 --> 01:13:18,665
+<font face="sans-serif" size="71">Tal vez esto fue una experiencia para aprender.</font>
+
+1354
+01:13:18,732 --> 01:13:21,769
+<font face="sans-serif" size="71">Tal vez yo no debería tomar tantos riesgos</font>
+
+1355
+01:13:21,835 --> 01:13:23,203
+<font face="sans-serif" size="71">con mi vida personal.</font>
+
+1356
+01:13:23,771 --> 01:13:27,241
+<font face="sans-serif" size="71">Solo me alegra que terminara antes de estar más involucrada.</font>
+
+1357
+01:13:28,409 --> 01:13:29,943
+<font face="sans-serif" size="71">Tus riesgos no fueron en vano.</font>
+
+1358
+01:13:31,678 --> 01:13:33,180
+<font face="sans-serif" size="71">No tienes por qué huir.</font>
+
+1359
+01:13:34,114 --> 01:13:35,916
+<font face="sans-serif" size="71">No estoy huyendo.</font>
+
+1360
+01:13:40,821 --> 01:13:42,990
+<font face="sans-serif" size="71">Bueno, tal vez sí, un poco.</font>
+
+1361
+01:13:46,627 --> 01:13:48,462
+<font face="sans-serif" size="71">Solo estaba buscando...</font>
+
+1362
+01:13:49,129 --> 01:13:50,998
+<font face="sans-serif" size="71">una señal concreta,</font>
+
+1363
+01:13:52,032 --> 01:13:53,400
+<font face="sans-serif" size="71">una razón para quedarme.</font>
+
+1364
+01:13:56,336 --> 01:13:57,771
+<font face="sans-serif" size="71">Y encontré lo opuesto.</font>
+
+1365
+01:14:05,546 --> 01:14:07,181
+<font face="sans-serif" size="71">¿Mamá no va a venir?</font>
+
+1366
+01:14:07,247 --> 01:14:10,884
+<font face="sans-serif" size="71">No, ella está buscando un departamento.</font>
+
+1367
+01:14:11,952 --> 01:14:15,088
+<font face="sans-serif" size="71">Con dos dormitorios, así podrás quedarte con ella.</font>
+
+1368
+01:14:22,262 --> 01:14:26,333
+<font face="sans-serif" size="71">Mira, mija, sé que estás feliz de que tu madre haya vuelto,</font>
+
+1369
+01:14:27,067 --> 01:14:29,269
+<font face="sans-serif" size="71">pero ella y yo solo seremos amigos.</font>
+
+1370
+01:14:29,336 --> 01:14:31,738
+<font face="sans-serif" size="71">Sé que es duro para ti oírlo y lo siento.</font>
+
+1371
+01:14:33,474 --> 01:14:35,275
+<font face="sans-serif" size="71">Soy Cupido Clara, papá.</font>
+
+1372
+01:14:35,342 --> 01:14:37,644
+<font face="sans-serif" size="71">Sé cuándo una pareja es la indicada</font>
+
+1373
+01:14:37,711 --> 01:14:38,912
+<font face="sans-serif" size="71">y cuándo no.</font>
+
+1374
+01:14:40,214 --> 01:14:41,148
+<font face="sans-serif" size="71">Claro que sí.</font>
+
+1375
+01:14:42,182 --> 01:14:45,719
+<font face="sans-serif" size="71">Me alegra que mamá haya vuelto, pero no coinciden para nada.</font>
+
+1376
+01:14:45,786 --> 01:14:47,554
+<font face="sans-serif" size="71">Lo sé desde antes que ustedes.</font>
+
+1377
+01:14:48,355 --> 01:14:52,125
+<font face="sans-serif" size="71">Pero resulta que sé quién es tu pareja perfecta.</font>
+
+1378
+01:14:52,192 --> 01:14:53,527
+<font face="sans-serif" size="71">¿En serio?</font>
+
+1379
+01:14:53,594 --> 01:14:56,163
+<font face="sans-serif" size="71">Solo necesitan algo de ayuda.</font>
+
+1380
+01:14:58,732 --> 01:15:01,235
+<font face="sans-serif" size="71">Espera, ¿tú eras la admiradora secreta?</font>
+
+1381
+01:15:01,301 --> 01:15:03,537
+<font face="sans-serif" size="71">Considéralo un poder para ella.</font>
+
+1382
+01:15:03,604 --> 01:15:04,705
+<font face="sans-serif" size="71">¿Poder?</font>
+
+1383
+01:15:05,405 --> 01:15:06,840
+<font face="sans-serif" size="71">Buen vocabulario.</font>
+
+1384
+01:15:06,907 --> 01:15:09,610
+<font face="sans-serif" size="71">Claro, me está yendo muy bien en la escuela.</font>
+
+1385
+01:15:09,676 --> 01:15:11,111
+<font face="sans-serif" size="71">Lo sé, Cupido Clara.</font>
+
+1386
+01:15:11,912 --> 01:15:12,913
+<font face="sans-serif" size="71">Lo sé.</font>
+
+1387
+01:15:14,681 --> 01:15:17,384
+<font face="sans-serif" size="71">COMPETENCIA ANUAL DE NEGOCIOS</font>
+
+1388
+01:15:22,022 --> 01:15:23,457
+<font face="sans-serif" size="71">Hola. Hola.</font>
+
+1389
+01:15:24,324 --> 01:15:25,259
+<font face="sans-serif" size="71">Hola.</font>
+
+1390
+01:15:27,494 --> 01:15:30,430
+<font face="sans-serif" size="71">Hola, chicos. Oigan, mucha suerte esta noche.</font>
+
+1391
+01:15:30,931 --> 01:15:33,433
+<font face="sans-serif" size="71">Tengo un buen presentimiento de que el Premio a la innovación</font>
+
+1392
+01:15:33,500 --> 01:15:35,235
+<font face="sans-serif" size="71">será para alguien de nuestra clase.</font>
+
+1393
+01:15:35,302 --> 01:15:38,005
+<font face="sans-serif" size="71">Srta. Fox, ¿recuerda a Bink y Misty</font>
+
+1394
+01:15:38,071 --> 01:15:40,974
+<font face="sans-serif" size="71">de "Buenos días, Seattle"? Están aquí, grabando.</font>
+
+1395
+01:15:41,909 --> 01:15:43,010
+<font face="sans-serif" size="71">Allá.</font>
+
+1396
+01:15:43,076 --> 01:15:45,212
+<font face="sans-serif" size="71">Cortando el césped de todos los vecinos.</font>
+
+1397
+01:15:45,279 --> 01:15:46,980
+<font face="sans-serif" size="71">¿Te gusta hacerlo, Riley?</font>
+
+1398
+01:15:47,047 --> 01:15:48,782
+<font face="sans-serif" size="71">-Esa es una buena señal. -Lo sé.</font>
+
+1399
+01:15:50,183 --> 01:15:51,952
+<font face="sans-serif" size="71">Deberíamos ir a sentarnos.</font>
+
+1400
+01:15:52,019 --> 01:15:53,654
+<font face="sans-serif" size="71">-Mucha suerte. -Sí.</font>
+
+1401
+01:15:53,720 --> 01:15:54,655
+<font face="sans-serif" size="71">Nos vemos.</font>
+
+1402
+01:15:56,957 --> 01:15:58,191
+<font face="sans-serif" size="71">-Hola. -Hola.</font>
+
+1403
+01:15:59,393 --> 01:16:00,694
+<font face="sans-serif" size="71">Damas y caballeros,</font>
+
+1404
+01:16:00,761 --> 01:16:04,197
+<font face="sans-serif" size="71">por favor, démosle la bienvenida al superintendente Weaver.</font>
+
+1405
+01:16:10,837 --> 01:16:14,441
+<font face="sans-serif" size="71">Gracias y bienvenidos a la Competencia Anual de Negocios.</font>
+
+1406
+01:16:14,841 --> 01:16:18,512
+<font face="sans-serif" size="71">Este año tuvimos el grupo más creativo e innovador</font>
+
+1407
+01:16:18,579 --> 01:16:21,348
+<font face="sans-serif" size="71">que he visto en mis 22 años de carrera.</font>
+
+1408
+01:16:21,415 --> 01:16:23,684
+<font face="sans-serif" size="71">Específicamente, en la escuela secundaria de Austen,</font>
+
+1409
+01:16:23,750 --> 01:16:27,154
+<font face="sans-serif" size="71">que tuvo el más alto número de finalistas del distrito.</font>
+
+1410
+01:16:30,090 --> 01:16:33,493
+<font face="sans-serif" size="71">Y ahora es momento del codiciado Premio a la Innovación.</font>
+
+1411
+01:16:33,560 --> 01:16:37,931
+<font face="sans-serif" size="71">Cada uno de los nominados se lució con este proyecto.</font>
+
+1412
+01:16:37,998 --> 01:16:39,366
+<font face="sans-serif" size="71">Todo son ganadores.</font>
+
+1413
+01:16:41,535 --> 01:16:44,471
+<font face="sans-serif" size="71">Dicho esto, el negocio que fue elegido</font>
+
+1414
+01:16:44,538 --> 01:16:47,007
+<font face="sans-serif" size="71">este año para el Premio a la innovación</font>
+
+1415
+01:16:47,074 --> 01:16:48,508
+<font face="sans-serif" size="71">en nuestro distrito...</font>
+
+1416
+01:16:50,477 --> 01:16:51,845
+<font face="sans-serif" size="71">es bastante...</font>
+
+1417
+01:16:51,912 --> 01:16:54,348
+<font face="sans-serif" size="71">bastante inusual este negocio.</font>
+
+1418
+01:16:54,414 --> 01:16:56,984
+<font face="sans-serif" size="71">Felicidades a Clara Martínez</font>
+
+1419
+01:16:57,050 --> 01:16:59,553
+<font face="sans-serif" size="71">por Cupido Clara, Servicios de Celestina.</font>
+
+1420
+01:17:03,490 --> 01:17:05,025
+<font face="sans-serif" size="71">Estoy muy orgulloso de ti.</font>
+
+1421
+01:17:05,092 --> 01:17:06,159
+<font face="sans-serif" size="71">Los quiero.</font>
+
+1422
+01:17:06,226 --> 01:17:07,628
+<font face="sans-serif" size="71">Ven aquí.</font>
+
+1423
+01:17:10,297 --> 01:17:11,598
+<font face="sans-serif" size="71">Felicidades.</font>
+
+1424
+01:17:12,265 --> 01:17:14,167
+<font face="sans-serif" size="71">-Gracias. -Bien hecho.</font>
+
+1425
+01:17:16,470 --> 01:17:18,372
+<font face="sans-serif" size="71">Srta. Fox, ¿puede venir, por favor?</font>
+
+1426
+01:17:18,438 --> 01:17:19,373
+<font face="sans-serif" size="71">¿Srta. Fox?</font>
+
+1427
+01:17:29,650 --> 01:17:30,717
+<font face="sans-serif" size="71">¡Felicidades!</font>
+
+1428
+01:17:32,219 --> 01:17:33,620
+<font face="sans-serif" size="71">Estoy orgullosa de ti.</font>
+
+1429
+01:17:33,687 --> 01:17:35,822
+<font face="sans-serif" size="71">¿Recuerda los arreglos que quería en clase?</font>
+
+1430
+01:17:35,889 --> 01:17:38,892
+<font face="sans-serif" size="71">Los arreglos. Clara, yo solo bromeaba.</font>
+
+1431
+01:17:38,959 --> 01:17:40,961
+<font face="sans-serif" size="71">Pero lo merece y quiero hacer esto por usted.</font>
+
+1432
+01:17:43,563 --> 01:17:44,731
+<font face="sans-serif" size="71">¡Chicos!</font>
+
+1433
+01:17:44,798 --> 01:17:47,601
+<font face="sans-serif" size="71">Un escritorio y una nueva silla</font>
+
+1434
+01:17:47,668 --> 01:17:50,337
+<font face="sans-serif" size="71">con soporte lumbar extra, solo para usted.</font>
+
+1435
+01:17:50,404 --> 01:17:52,839
+<font face="sans-serif" size="71">Chicos, gracias.</font>
+
+1436
+01:17:54,007 --> 01:17:55,208
+<font face="sans-serif" size="71">¿Puedo sentarme en la silla?</font>
+
+1437
+01:17:55,275 --> 01:17:56,843
+<font face="sans-serif" size="71">-¡Sí! -¿Sí? Bueno.</font>
+
+1438
+01:17:58,111 --> 01:17:59,413
+<font face="sans-serif" size="71">¿Le gusta?</font>
+
+1439
+01:17:59,479 --> 01:18:00,414
+<font face="sans-serif" size="71">Es perfecta.</font>
+
+1440
+01:18:01,581 --> 01:18:02,683
+<font face="sans-serif" size="71">Genial.</font>
+
+1441
+01:18:05,886 --> 01:18:06,820
+<font face="sans-serif" size="71">La queremos.</font>
+
+1442
+01:18:08,188 --> 01:18:09,122
+<font face="sans-serif" size="71">Gracias.</font>
+
+1443
+01:18:10,557 --> 01:18:11,692
+<font face="sans-serif" size="71">Y...</font>
+
+1444
+01:18:13,260 --> 01:18:14,361
+<font face="sans-serif" size="71">Para ti.</font>
+
+1445
+01:18:16,396 --> 01:18:19,332
+<font face="sans-serif" size="71">Sé que solo bromeabas, pero David Martínez</font>
+
+1446
+01:18:19,399 --> 01:18:22,536
+<font face="sans-serif" size="71">y la madre de Clara, Eva, quisieron hacer esto para ti.</font>
+
+1447
+01:18:22,602 --> 01:18:24,237
+<font face="sans-serif" size="71">Ellos coordinaron todo.</font>
+
+1448
+01:18:34,781 --> 01:18:36,950
+<font face="sans-serif" size="71">¿De verdad querías olvidarte de todo esto?</font>
+
+1449
+01:18:43,156 --> 01:18:44,191
+<font face="sans-serif" size="71">Gracias.</font>
+
+1450
+01:18:59,773 --> 01:19:01,742
+<font face="sans-serif" size="71">Gracias, nos vemos luego.</font>
+
+1451
+01:19:03,009 --> 01:19:04,311
+<font face="sans-serif" size="71">Hola.</font>
+
+1452
+01:19:04,377 --> 01:19:06,480
+<font face="sans-serif" size="71">Quisiera saber mi coincidencia ahora.</font>
+
+1453
+01:19:08,281 --> 01:19:10,584
+<font face="sans-serif" size="71">Aunque, en realidad, no me importa quién es,</font>
+
+1454
+01:19:10,884 --> 01:19:12,319
+<font face="sans-serif" size="71">a menos que seas tú.</font>
+
+1455
+01:19:14,454 --> 01:19:17,157
+<font face="sans-serif" size="71">¿Tú eres mi admirador secreto?</font>
+
+1456
+01:19:18,391 --> 01:19:19,359
+<font face="sans-serif" size="71">Sí.</font>
+
+1457
+01:19:19,826 --> 01:19:23,130
+<font face="sans-serif" size="71">Lo siento, me acobardé la noche del baile.</font>
+
+1458
+01:19:23,463 --> 01:19:25,665
+<font face="sans-serif" size="71">Estaba pensando en cuánto arriesgaste</font>
+
+1459
+01:19:25,732 --> 01:19:29,569
+<font face="sans-serif" size="71">con tu proyecto y quise tomar el riesgo también.</font>
+
+1460
+01:19:29,636 --> 01:19:32,439
+<font face="sans-serif" size="71">Bien, y coincidimos.</font>
+
+1461
+01:19:32,506 --> 01:19:34,007
+<font face="sans-serif" size="71">Eso pensé.</font>
+
+1462
+01:19:35,375 --> 01:19:36,309
+<font face="sans-serif" size="71">Bueno...</font>
+
+1463
+01:19:36,777 --> 01:19:38,111
+<font face="sans-serif" size="71">¿Y ahora qué?</font>
+
+1464
+01:19:38,178 --> 01:19:40,847
+<font face="sans-serif" size="71">Yo solo hago coincidencias.</font>
+
+1465
+01:19:40,914 --> 01:19:43,483
+<font face="sans-serif" size="71">No sé qué viene después.</font>
+
+1466
+01:19:45,252 --> 01:19:49,389
+<font face="sans-serif" size="71">Bueno, ¿te gustaría ir al cine conmigo</font>
+
+1467
+01:19:49,456 --> 01:19:50,824
+<font face="sans-serif" size="71">el sábado a la noche?</font>
+
+1468
+01:19:51,124 --> 01:19:52,926
+<font face="sans-serif" size="71">Sí, me encantaría.</font>
+
+1469
+01:19:52,993 --> 01:19:54,795
+<font face="sans-serif" size="71">Bien, genial.</font>
+
+1470
+01:19:54,861 --> 01:19:57,230
+<font face="sans-serif" size="71">-Nos vemos. -Adiós.</font>
+
+1471
+01:19:59,733 --> 01:20:01,268
+<font face="sans-serif" size="71">¿Acaba de invitarla a salir?</font>
+
+1472
+01:20:01,334 --> 01:20:03,837
+<font face="sans-serif" size="71">Creo que vas a tener que encargarte de eso.</font>
+
+1473
+01:20:05,705 --> 01:20:08,508
+<font face="sans-serif" size="71">Bueno, no tienes que hacerlo solo.</font>
+
+1474
+01:20:16,883 --> 01:20:19,553
+<font face="sans-serif" size="71">Gracias, y a tu clase también.</font>
+
+1475
+01:20:19,619 --> 01:20:21,421
+<font face="sans-serif" size="71">Hicieron un excelente trabajo.</font>
+
+1476
+01:20:22,088 --> 01:20:23,190
+<font face="sans-serif" size="71">Nos vemos.</font>
+
+1477
+01:20:23,256 --> 01:20:24,391
+<font face="sans-serif" size="71">-Hola. -Hola.</font>
+
+1478
+01:20:24,457 --> 01:20:25,759
+<font face="sans-serif" size="71">Felicidades otra vez.</font>
+
+1479
+01:20:26,393 --> 01:20:29,763
+<font face="sans-serif" size="71">Festejaremos en el restaurante. ¿Quiere venir?</font>
+
+1480
+01:20:29,830 --> 01:20:31,932
+<font face="sans-serif" size="71">-No lo sé. -Por favor.</font>
+
+1481
+01:20:31,998 --> 01:20:33,233
+<font face="sans-serif" size="71">Por favor, debe venir.</font>
+
+1482
+01:20:33,300 --> 01:20:35,001
+<font face="sans-serif" size="71">Usted hizo que todo fuera posible.</font>
+
+1483
+01:20:35,068 --> 01:20:36,002
+<font face="sans-serif" size="71">Tiene que estar.</font>
+
+1484
+01:20:40,073 --> 01:20:43,276
+<font face="sans-serif" size="71">-Está bien, pasaré un rato. -Gracias.</font>
+
+1485
+01:20:43,343 --> 01:20:44,611
+<font face="sans-serif" size="71">-Nos vemos. -Nos vemos.</font>
+
+1486
+01:21:00,427 --> 01:21:01,428
+<font face="sans-serif" size="71">¿Hola?</font>
+
+1487
+01:21:32,792 --> 01:21:35,061
+<font face="sans-serif" size="71">Espero que no te importe que sea una fiesta para dos.</font>
+
+1488
+01:21:37,297 --> 01:21:38,431
+<font face="sans-serif" size="71">¿Sabes qué es gracioso?</font>
+
+1489
+01:21:39,466 --> 01:21:42,068
+<font face="sans-serif" size="71">Mi hija es tan buena como celestina</font>
+
+1490
+01:21:43,637 --> 01:21:45,572
+<font face="sans-serif" size="71">que pensé que tú eras mi admiradora secreta.</font>
+
+1491
+01:21:46,673 --> 01:21:48,808
+<font face="sans-serif" size="71">Tú eras mi admirador secreto también.</font>
+
+1492
+01:21:50,677 --> 01:21:52,078
+<font face="sans-serif" size="71">Esa niña.</font>
+
+1493
+01:21:52,779 --> 01:21:55,448
+<font face="sans-serif" size="71">-Es muy especial. -Sí, lo es.</font>
+
+1494
+01:21:57,550 --> 01:21:59,653
+<font face="sans-serif" size="71">Pero seguiré guardando la distancia</font>
+
+1495
+01:21:59,719 --> 01:22:00,921
+<font face="sans-serif" size="71">para que no sea raro para ella.</font>
+
+1496
+01:22:00,987 --> 01:22:01,988
+<font face="sans-serif" size="71">-No quiero... -No.</font>
+
+1497
+01:22:03,056 --> 01:22:03,990
+<font face="sans-serif" size="71">Por favor, no.</font>
+
+1498
+01:22:04,958 --> 01:22:06,126
+<font face="sans-serif" size="71">Nadie quiere eso.</font>
+
+1499
+01:22:08,061 --> 01:22:10,096
+<font face="sans-serif" size="71">Ya sé que decidiste regresar a tu hogar.</font>
+
+1500
+01:22:11,598 --> 01:22:14,267
+<font face="sans-serif" size="71">Pero si pudieras darnos una oportunidad estos meses</font>
+
+1501
+01:22:14,334 --> 01:22:16,002
+<font face="sans-serif" size="71">y ver qué pasa.</font>
+
+1502
+01:22:18,171 --> 01:22:21,808
+<font face="sans-serif" size="71">De hecho, cambié de opinión esta noche.</font>
+
+1503
+01:22:24,678 --> 01:22:26,212
+<font face="sans-serif" size="71">Esos niños...</font>
+
+1504
+01:22:28,448 --> 01:22:29,783
+<font face="sans-serif" size="71">Voy a quedarme en Seattle.</font>
+
+1505
+01:22:34,487 --> 01:22:36,022
+<font face="sans-serif" size="71">¿Acaso no viste mi nueva silla?</font>
+
+1506
+01:22:37,857 --> 01:22:40,293
+<font face="sans-serif" size="71">Si eso no es una señal, no sé qué podría serlo.</font>
+
+1507
+01:22:41,528 --> 01:22:43,096
+<font face="sans-serif" size="71">Yo elegí esa silla.</font>
+
+1508
+01:22:44,464 --> 01:22:46,199
+<font face="sans-serif" size="71">Entonces, no hay manera de que me vaya.</font>
