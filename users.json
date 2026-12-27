@@ -518,6 +518,11 @@
         "device_id": "aa17350583decc3a",
         "device_name": "V2405A",
         "last_seen": 1798382896953
+      },
+      {
+        "device_id": "bc9a54db657536a5",
+        "device_name": "25040RP0AG",
+        "last_seen": 1798396647446
       }
     ],
     "tier": "premium"
