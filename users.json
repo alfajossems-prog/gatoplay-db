@@ -474,7 +474,13 @@
       }
     ],
     "created_at": 1798380152091,
-    "devices": [],
+    "devices": [
+      {
+        "device_id": "6f764a09ac2c825f",
+        "device_name": "SM-G990E",
+        "last_seen": 1798380377336
+      }
+    ],
     "tier": "standard"
   },
   {
