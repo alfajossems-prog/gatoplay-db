@@ -347,5 +347,23 @@
         "last_seen": 1798367985501
       }
     ]
+  },
+  {
+    "email": "aroni16@gmail.com",
+    "name": "Aroni",
+    "password_salt": "e5bfb63193e0cfdfd5c5be657214bff4",
+    "password_hash": "2ff75bfae4c1e3995752dd9c7141a7da43828075fc091f0d67ec9cca41e8a5ad",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798368883189,
+    "devices": [
+      {
+        "device_id": "d4b49c0cd8567f00",
+        "device_name": "25028PC03G",
+        "last_seen": 1798368883189
+      }
+    ]
   }
 ]
