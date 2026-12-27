@@ -1,5 +1,18 @@
 [
   {
+    "code": "GP-XJEQ-3G78",
+    "note": "VENTA_STD_1M",
+    "tier": "standard",
+    "status": "active",
+    "days": 30,
+    "is_promo": false,
+    "device_id": "",
+    "email": "",
+    "created_by": "GatoPlay",
+    "created_at": "2026-12-27T16:12:19.796Z",
+    "expires_at": ""
+  },
+  {
     "code": "GP-YRP9-YS9C",
     "note": "VENTA_STD_1M",
     "tier": "standard",
