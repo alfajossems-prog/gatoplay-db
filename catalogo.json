@@ -406,7 +406,7 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e10.srt",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-27T07:17:02.558Z",
+      "updatedAt": "2026-12-27T07:20:43.027Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
@@ -524,31 +524,35 @@
               ]
             },
             {
-              "episode_number": 5,
+              "episode_number": 4,
               "title": "Cosas del pasado",
               "duration": "45 min",
               "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e05.srt",
               "url": "https://streamtape.com/e/GjDLl7pDBQu1v4W",
               "servers": [
                 {
+                  "server": "Streamtape",
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/GjDLl7pDBQu1v4W"
                 },
                 {
+                  "server": "VOE",
                   "name": "VOE",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/o6feb5xrrxjm"
                 },
                 {
+                  "server": "Pixeldrain",
                   "name": "Pixeldrain",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/JdkjNXgB"
                 },
                 {
+                  "server": "BurstCloud",
                   "name": "BurstCloud",
                   "quality": "1080p",
                   "format": "MP4",
@@ -557,31 +561,35 @@
               ]
             },
             {
-              "episode_number": 6,
+              "episode_number": 5,
               "title": "Ataqué de pánico",
               "duration": "45 min",
               "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e06.srt",
               "url": "https://streamtape.com/e/QwP0wAqbvJSwrl",
               "servers": [
                 {
+                  "server": "Streamtape",
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/QwP0wAqbvJSwrl"
                 },
                 {
+                  "server": "VOE",
                   "name": "VOE",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/tufqqde9uq6v"
                 },
                 {
+                  "server": "Pixeldrain",
                   "name": "Pixeldrain",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/Z6r6d9sp"
                 },
                 {
+                  "server": "BurstCloud",
                   "name": "BurstCloud",
                   "quality": "1080p",
                   "format": "MP4",
@@ -590,31 +598,35 @@
               ]
             },
             {
-              "episode_number": 7,
+              "episode_number": 6,
               "title": "Que empiece el juego",
               "duration": "45 min",
               "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e07.srt",
               "url": "https://streamtape.com/e/v2VeRAgrZ9tJ3O",
               "servers": [
                 {
+                  "server": "Streamtape",
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/v2VeRAgrZ9tJ3O"
                 },
                 {
+                  "server": "VOE",
                   "name": "VOE",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/p7z7srohb1hf"
                 },
                 {
+                  "server": "Pixeldrain",
                   "name": "Pixeldrain",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/AyLhVGQK"
                 },
                 {
+                  "server": "BurstCloud",
                   "name": "BurstCloud",
                   "quality": "1080p",
                   "format": "MP4",
@@ -623,31 +635,35 @@
               ]
             },
             {
-              "episode_number": 8,
+              "episode_number": 7,
               "title": "Regla número uno",
               "duration": "45 min",
               "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e08.srt",
               "url": "https://streamtape.com/e/xlM0Ya39qoSkadm",
               "servers": [
                 {
+                  "server": "Streamtape",
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/xlM0Ya39qoSkadm"
                 },
                 {
+                  "server": "VOE",
                   "name": "VOE",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/e0tr7haojlv4"
                 },
                 {
+                  "server": "Pixeldrain",
                   "name": "Pixeldrain",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/Z2krgGrK"
                 },
                 {
+                  "server": "BurstCloud",
                   "name": "BurstCloud",
                   "quality": "1080p",
                   "format": "MP4",
