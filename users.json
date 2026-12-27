@@ -284,5 +284,23 @@
         "last_seen": 1798253261615
       }
     ]
+  },
+  {
+    "email": "eric_55_53@hotmail.com",
+    "name": "Eric",
+    "password_salt": "688f790d7f473ee173a223290a3d6d82",
+    "password_hash": "4d577529fee294c0b6f3e008c5416bfe80a6e0d85f37eb93634dc67d8caefca1",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798343367270,
+    "devices": [
+      {
+        "device_id": "4d61c70a145a328e",
+        "device_name": "motorola edge 60 fusion",
+        "last_seen": 1798343367270
+      }
+    ]
   }
 ]
