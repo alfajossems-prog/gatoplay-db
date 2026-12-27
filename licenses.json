@@ -1,5 +1,18 @@
 [
   {
+    "code": "GP-42JB-2UTN",
+    "note": "BOT_PROMO",
+    "tier": "standard",
+    "status": "active",
+    "days": 30,
+    "is_promo": true,
+    "device_id": "",
+    "email": "",
+    "created_by": "GatoPlay",
+    "created_at": "2026-12-27T06:23:59.494Z",
+    "expires_at": ""
+  },
+  {
     "code": "GP-PDFE-NHR9",
     "note": "VENTA_1M",
     "status": "used",
