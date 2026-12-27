@@ -1,0 +1,3272 @@
+1
+00:00:05,506 --> 00:00:07,424
+<i>Anteriormente en</i>
+Dexter: Resurrection...
+
+2
+00:00:07,549 --> 00:00:10,552
+Cielos, estás vivo, carajo.
+
+3
+00:00:10,677 --> 00:00:11,553
+Ven acá.
+
+4
+00:00:11,678 --> 00:00:13,514
+<i>El maldito Joey Quinn.</i>
+
+5
+00:00:13,639 --> 00:00:15,140
+- Soy investigador privado.
+- ¿IP?
+
+6
+00:00:15,307 --> 00:00:17,267
+La NYPD no ha logrado
+encontrar a Prater.
+
+7
+00:00:17,392 --> 00:00:20,229
+- Sé que se esconde en algún lugar.
+- Dime si necesitas ayuda.
+
+8
+00:00:20,354 --> 00:00:21,687
+Encontramos este archivo
+
+9
+00:00:21,688 --> 00:00:23,774
+<i>en la bóveda de asesinos seriales
+de Prater.</i>
+
+10
+00:00:23,899 --> 00:00:25,692
+<i>Y Don Framt es el Destripador de NY.</i>
+
+11
+00:00:25,817 --> 00:00:29,279
+<i>Sabemos que Framt es el asesino,
+pero no tienes evidencia ni caso.</i>
+
+12
+00:00:29,404 --> 00:00:33,075
+Quítame de encima a tu sabueso.
+
+13
+00:00:33,367 --> 00:00:34,368
+Tranquilo.
+
+14
+00:00:35,327 --> 00:00:36,620
+No soy una amenaza.
+
+15
+00:00:36,745 --> 00:00:38,080
+<i>Lo que tengo es una oferta.</i>
+
+16
+00:00:38,205 --> 00:00:41,250
+<i>Mataste al Asesino de Yonkers
+y el Descuartizador de Medianoche.</i>
+
+17
+00:00:41,416 --> 00:00:43,043
+Te daré al Partidor de Mandíbulas
+
+18
+00:00:43,168 --> 00:00:44,962
+y el Desconocido
+de Ojos Somnolientos.
+
+19
+00:00:45,087 --> 00:00:47,339
+<i>Invítalos a una reunión
+del Club de Prater.</i>
+
+20
+00:00:47,464 --> 00:00:49,591
+<i>Trae a Desconocido primero.</i>
+
+21
+00:00:49,716 --> 00:00:51,009
+<i>Cuéntame de él. ¿Cómo es?</i>
+
+22
+00:00:51,134 --> 00:00:54,721
+<i>Se mete en las casas
+y los observa mientras duermen</i>
+
+23
+00:00:54,846 --> 00:00:57,349
+<i>antes de apuñalarlos
+con un picahielo.</i>
+
+24
+00:00:57,474 --> 00:00:59,268
+¿Dejaremos que crean
+que somos pareja?
+
+25
+00:00:59,434 --> 00:01:02,104
+- Es la tapadera perfecta.
+- De acuerdo, cariño.
+
+26
+00:01:02,229 --> 00:01:04,397
+<i>Una mujer es asesinada
+en un estacionamiento.</i>
+
+27
+00:01:04,522 --> 00:01:05,732
+A nadie le importa.
+
+28
+00:01:05,857 --> 00:01:08,193
+<i>Su nombre:
+Asesino de los Cinco Distritos</i>
+
+29
+00:01:08,318 --> 00:01:10,237
+sugiere que atacará otra vez.
+
+30
+00:01:10,362 --> 00:01:12,281
+Alguien morirá
+en Broadway esta noche.
+
+31
+00:01:13,699 --> 00:01:14,825
+¡Ay, Dios!
+
+32
+00:01:14,950 --> 00:01:16,994
+Me largo de aquí.
+Nada de policías para mí.
+
+33
+00:01:17,244 --> 00:01:20,163
+<i>Broadway.
+Es el Asesino de los Cinco Distritos.</i>
+
+34
+00:01:20,330 --> 00:01:21,790
+<i>Bien, van dos.</i>
+
+35
+00:01:21,915 --> 00:01:24,710
+<i>Te voy a detener
+antes de que llegues al tres.</i>
+
+36
+00:01:40,392 --> 00:01:45,188
+{\an8}DEXTER: RESURRECCIÓN
+
+37
+00:03:12,359 --> 00:03:16,113
+'VIVE LIBRE Y MUERE'
+
+38
+00:03:19,408 --> 00:03:21,034
+<i>Para hacer lo que hago,</i>
+
+39
+00:03:22,327 --> 00:03:23,745
+<i>necesitas determinación,</i>
+
+40
+00:03:26,873 --> 00:03:29,584
+{\an8}<i>compromiso, fe en el proceso.</i>
+
+41
+00:03:30,585 --> 00:03:32,546
+{\an8}<i>Pero puede ser un camino solitario.</i>
+
+42
+00:03:49,312 --> 00:03:50,647
+- ¿Te ayudo?
+- Hola.
+
+43
+00:03:50,772 --> 00:03:52,983
+{\an8}Sí, mi novia está en uno
+de los departamentos,
+
+44
+00:03:53,108 --> 00:03:55,861
+{\an8}su aire está fallando.
+Me pidió que lo revisara. Ya sabes.
+
+45
+00:03:55,986 --> 00:03:57,195
+Quizá es el condensador.
+
+46
+00:03:57,320 --> 00:03:59,531
+{\an8}- Lo revisaré.
+- ¿Te importa si voy contigo?
+
+47
+00:03:59,656 --> 00:04:02,075
+También me gusta arreglar cosas.
+
+48
+00:04:02,200 --> 00:04:04,536
+{\an8}Si no te molestan las alturas.
+Está en la azotea.
+
+49
+00:04:04,703 --> 00:04:05,954
+{\an8}Sí, tendré cuidado.
+
+50
+00:04:11,376 --> 00:04:14,045
+{\an8}- Nunca me canso de esta vista.
+- Sí.
+
+51
+00:04:14,504 --> 00:04:17,214
+Nueva York siempre es mejor
+cuando la miras desde arriba.
+
+52
+00:04:17,339 --> 00:04:19,050
+{\an8}Estas cosas siempre fallan.
+
+53
+00:04:21,636 --> 00:04:24,306
+{\an8}El tipo del 9B tuvo un problema
+similar la semana pasada.
+
+54
+00:04:25,307 --> 00:04:27,559
+{\an8}Debería ser fácil de arreglar.
+
+55
+00:04:27,684 --> 00:04:28,727
+{\an8}Gracias.
+
+56
+00:04:30,562 --> 00:04:33,023
+{\an8}Aprecio que de verdad te importe.
+
+57
+00:04:41,531 --> 00:04:43,533
+¿En qué apartamento vive tu novia?
+
+58
+00:04:46,703 --> 00:04:47,746
+¿Hola?
+
+59
+00:04:49,122 --> 00:04:51,792
+- ¿Qué carajo pasa, hombre?
+- La vista es impresionante.
+
+60
+00:04:51,917 --> 00:04:54,085
+Por favor, por favor, por favor.
+
+61
+00:04:54,211 --> 00:04:55,420
+Para, para.
+
+62
+00:04:56,588 --> 00:04:59,132
+Tengo esposa.
+Una hija de nueve años, hombre.
+
+63
+00:04:59,424 --> 00:05:01,092
+Te voy a contar un secreto.
+
+64
+00:05:01,218 --> 00:05:02,511
+Bien. Sí, sí.
+
+65
+00:05:03,762 --> 00:05:06,181
+- ¡No!
+- A nadie le importa.
+
+66
+00:05:17,943 --> 00:05:19,194
+Mierda.
+
+67
+00:05:40,715 --> 00:05:43,885
+<i>No es la primera vez que activar
+una alarma de incendios me ayuda.</i>
+
+68
+00:05:49,099 --> 00:05:51,059
+Ay, mierda.
+
+69
+00:06:14,082 --> 00:06:15,375
+<i>Solo hay una salida ahora.</i>
+
+70
+00:06:22,382 --> 00:06:24,801
+<i>Lo que sube tiene que bajar.</i>
+
+71
+00:06:42,068 --> 00:06:44,362
+<i>Hola, Asesino de los Dos Distritos.</i>
+
+72
+00:07:51,179 --> 00:07:52,722
+<i>Escalera de incendios.</i>
+
+73
+00:07:52,847 --> 00:07:56,184
+<i>Tenía un plan de contingencia
+para su plan de contingencia.</i>
+
+74
+00:07:56,351 --> 00:07:58,937
+<i>Lamento que te escaparas,
+Asesino de los Dos Distritos,</i>
+
+75
+00:07:59,062 --> 00:08:00,730
+<i>pero tengo un compromiso previo...</i>
+
+76
+00:08:03,066 --> 00:08:04,985
+<i>con el Desconocido
+de Ojos Somnolientos.</i>
+
+77
+00:08:27,966 --> 00:08:29,634
+Lo vi pasar. El tipo saltó.
+
+78
+00:08:29,759 --> 00:08:31,636
+El diablo debió metérsele.
+
+79
+00:08:31,761 --> 00:08:33,847
+<i>Si el diablo usa lentes inteligentes.</i>
+
+80
+00:08:37,475 --> 00:08:40,854
+<i>No es exactamente el momento ideal
+para una reunión familiar.</i>
+
+81
+00:08:44,566 --> 00:08:46,693
+Señor, ¿le importa
+si le hago unas preguntas?
+
+82
+00:08:47,444 --> 00:08:49,195
+- Claro.
+- Bien.
+
+83
+00:08:49,487 --> 00:08:50,697
+¿Qué carajo haces aquí?
+
+84
+00:08:50,822 --> 00:08:53,241
+No es lo que parece. No tuve que ver.
+
+85
+00:08:53,742 --> 00:08:55,910
+Te lo diría si así fuera.
+
+86
+00:08:56,036 --> 00:08:58,872
+- Estaba tomando algo con Charley.
+- ¿Ahora son amigos?
+
+87
+00:08:58,997 --> 00:09:02,042
+No, estrictamente negocios.
+Pero diré algo, no fue un suicidio.
+
+88
+00:09:02,167 --> 00:09:05,587
+¿Recuerdas tu advertencia
+sobre Broadway? Fue el FBK.
+
+89
+00:09:05,837 --> 00:09:07,672
+Espera. ¿También lo estás cazando?
+
+90
+00:09:07,797 --> 00:09:10,425
+No, pero lo vi en la azotea.
+
+91
+00:09:11,092 --> 00:09:13,928
+Traté de perseguirlo,
+pero fue muy rápido.
+
+92
+00:09:14,054 --> 00:09:17,098
+Bien. Dile a Claudette y Oliva,
+puedes ayudar a identificarlo.
+
+93
+00:09:17,223 --> 00:09:19,768
+Volver al radar de Claudette
+no es buena idea,
+
+94
+00:09:19,893 --> 00:09:22,228
+pero prometo contarte todo
+lo que pueda recordar.
+
+95
+00:09:22,353 --> 00:09:24,898
+- Pero no aquí, no ahora.
+- Haré que cumplas tu palabra.
+
+96
+00:09:25,065 --> 00:09:26,107
+Cuenta con eso.
+
+97
+00:09:27,067 --> 00:09:29,694
+Mierda. Carajo.
+
+98
+00:09:30,904 --> 00:09:32,405
+Aquí vamos.
+
+99
+00:09:34,240 --> 00:09:36,910
+Atrás. Gente, atrás.
+
+100
+00:09:37,035 --> 00:09:38,661
+Bajen sus teléfonos.
+
+101
+00:09:39,996 --> 00:09:41,623
+Gracias por acompañarnos, Morgan.
+
+102
+00:09:41,748 --> 00:09:44,042
+- ¿Quién era ese tipo?
+- Pensé que era un testigo.
+
+103
+00:09:44,167 --> 00:09:47,045
+- ¿Y?
+- No es nada útil.
+
+104
+00:09:56,387 --> 00:09:58,431
+Cuando empecé,
+la detective Wallace me dijo
+
+105
+00:09:58,556 --> 00:10:00,600
+que nunca olvidas tu primer cadáver.
+
+106
+00:10:07,816 --> 00:10:10,193
+Creo que no olvidarías
+ninguno de ellos.
+
+107
+00:10:24,916 --> 00:10:26,000
+¿Dónde estás?
+
+108
+00:10:26,167 --> 00:10:29,212
+En camino.
+Todavía no me dices a dónde voy.
+
+109
+00:10:29,712 --> 00:10:31,297
+Es 67 Beekman.
+
+110
+00:10:35,176 --> 00:10:36,553
+Nos vemos mañana.
+
+111
+00:10:44,978 --> 00:10:46,437
+<i>Canción de cuna asesina.</i>
+
+112
+00:10:46,563 --> 00:10:50,483
+<i>El asesino de hoy es tan perturbador
+que tendrás pesadillas por semanas.</i>
+
+113
+00:10:50,733 --> 00:10:54,487
+<i>Este pervertido soñoliento
+entra a casas de noche,</i>
+
+114
+00:10:54,612 --> 00:10:58,074
+<i>revolviendo las cosas
+de sus víctimas durante días,</i>
+
+115
+00:10:58,199 --> 00:10:59,868
+<i>esperando el momento justo,</i>
+
+116
+00:10:59,993 --> 00:11:02,328
+<i>el capricho justo
+para clavar un picahielo</i>
+
+117
+00:11:02,453 --> 00:11:03,830
+<i>en la base de su cráneo.</i>
+
+118
+00:11:03,955 --> 00:11:06,374
+<i>Rápido, limpio, silencioso.</i>
+
+119
+00:11:06,499 --> 00:11:09,669
+<i>Mueren antes de saber
+qué pasó o quién lo hizo.</i>
+
+120
+00:11:11,963 --> 00:11:13,715
+¿Dónde está lo divertido en eso?
+
+121
+00:11:19,929 --> 00:11:23,641
+<i>Cortó contacto con sus padres
+a los 14.</i>
+
+122
+00:11:23,808 --> 00:11:26,436
+<i>Trabaja desde casa como</i> day trader
+
+123
+00:11:26,561 --> 00:11:29,647
+<i>para poder seguir
+su verdadera vocación de noche.</i>
+
+124
+00:11:29,772 --> 00:11:31,608
+<i>Por lo que veo, no ha socializado</i>
+
+125
+00:11:31,733 --> 00:11:34,402
+<i>en la sociedad civil
+en más de 20 años...</i>
+
+126
+00:11:36,279 --> 00:11:37,697
+<i>y se nota.</i>
+
+127
+00:11:38,198 --> 00:11:39,407
+¡Dexter!
+
+128
+00:11:39,532 --> 00:11:41,034
+Te vi en la cámara.
+
+129
+00:11:42,118 --> 00:11:44,746
+- Necesito hablar contigo.
+- Carajo.
+
+130
+00:11:44,871 --> 00:11:47,165
+- ¡Dexter!
+- Un segundo.
+
+131
+00:11:54,214 --> 00:11:56,758
+- ¿Qué pasa?
+- Has estado llegando tarde.
+
+132
+00:11:56,883 --> 00:11:58,801
+La otra noche
+no llegaste para nada.
+
+133
+00:11:59,177 --> 00:12:00,637
+Tengo que saber.
+
+134
+00:12:02,430 --> 00:12:05,016
+¿Estás viendo a alguien?
+
+135
+00:12:05,141 --> 00:12:06,142
+No.
+
+136
+00:12:06,351 --> 00:12:09,229
+Solo estoy tomando
+viajes extra de UrCar.
+
+137
+00:12:09,354 --> 00:12:10,772
+¡Eso es lo que me temía!
+
+138
+00:12:12,774 --> 00:12:17,153
+Me preocupa que todo este trabajo
+te esté alejando de familia y amigos.
+
+139
+00:12:17,278 --> 00:12:18,738
+No. Veo a Harrison...
+
+140
+00:12:18,863 --> 00:12:20,657
+cuando no está ocupado
+con su trabajo.
+
+141
+00:12:20,823 --> 00:12:23,243
+Demasiada soledad es insalubre.
+
+142
+00:12:23,826 --> 00:12:26,955
+La mente de un hombre puede ser
+un lugar peligroso.
+
+143
+00:12:27,372 --> 00:12:29,332
+<i>No tienes idea.</i>
+
+144
+00:12:29,540 --> 00:12:31,292
+¿Sabes?
+
+145
+00:12:31,417 --> 00:12:34,504
+Deberías acompañarme al grupo
+de hombres de mi iglesia.
+
+146
+00:12:34,629 --> 00:12:36,339
+- No sé.
+- Antes de que digas nada,
+
+147
+00:12:36,464 --> 00:12:37,632
+no es lo que crees.
+
+148
+00:12:37,757 --> 00:12:40,301
+Es un grupo de tipos
+hablando de nuestros problemas,
+
+149
+00:12:40,426 --> 00:12:41,928
+ayudándonos mutuamente.
+
+150
+00:12:42,053 --> 00:12:44,681
+Y hacemos <i>potlucks.</i>
+
+151
+00:12:44,806 --> 00:12:46,933
+- Sí me gusta un buen <i>potluck.</i>
+- Claro que sí.
+
+152
+00:12:47,517 --> 00:12:48,893
+Pero sobre todo, el grupo...
+
+153
+00:12:49,769 --> 00:12:53,273
+nos ayuda a sentirnos menos solos.
+
+154
+00:12:55,483 --> 00:12:58,861
+¿Me prometes que lo pensarás?
+
+155
+00:13:00,905 --> 00:13:02,407
+Sí, lo pensaré.
+
+156
+00:14:19,942 --> 00:14:22,820
+BUSCAR CARA
+
+157
+00:14:33,206 --> 00:14:35,333
+NO HAY COINCIDENCIAS
+
+158
+00:14:52,350 --> 00:14:54,519
+¿Quién eres?
+
+159
+00:15:04,445 --> 00:15:05,571
+Sacamos huellas.
+
+160
+00:15:05,696 --> 00:15:07,907
+Pero salieron mil personas
+de ese edificio.
+
+161
+00:15:08,032 --> 00:15:10,701
+- Todos estaban tocando todo.
+- ¿Y la alarma de incendios?
+
+162
+00:15:10,827 --> 00:15:12,787
+Solo las huellas
+del tipo que la instaló.
+
+163
+00:15:12,912 --> 00:15:14,414
+No queda nada que revisar.
+
+164
+00:15:14,539 --> 00:15:16,416
+Asumo que tienes imaginación.
+
+165
+00:15:16,541 --> 00:15:19,001
+Si estoy en lo correcto,
+sugiero que la uses.
+
+166
+00:15:21,295 --> 00:15:22,380
+¿Algún avance?
+
+167
+00:15:22,505 --> 00:15:24,715
+Hablamos con los inquilinos
+y los desalojamos.
+
+168
+00:15:24,882 --> 00:15:27,135
+No hay cámaras de seguridad adentro.
+
+169
+00:15:27,260 --> 00:15:29,303
+La víctima era la persona
+de mantenimiento.
+
+170
+00:15:29,429 --> 00:15:32,723
+Y por las herramientas en la azotea,
+reparaba un aire acondicionado,
+
+171
+00:15:32,849 --> 00:15:36,269
+así que pudo haber sido un accidente
+o suicidio.
+
+172
+00:15:36,394 --> 00:15:39,063
+¿Alguna unidad de aire acondicionado
+está fallando?
+
+173
+00:15:39,230 --> 00:15:40,440
+- No.
+- Los que se suicidan
+
+174
+00:15:40,565 --> 00:15:43,526
+caen más lejos del edificio.
+Los homicidios caen más cerca.
+
+175
+00:15:43,651 --> 00:15:46,195
+Habiendo agotado toda su energía
+tratando de no caer.
+
+176
+00:15:47,613 --> 00:15:48,906
+Estamos en Broadway.
+
+177
+00:15:49,115 --> 00:15:51,826
+Es el Asesino de los Cinco Distritos.
+Juega con nosotros.
+
+178
+00:15:52,118 --> 00:15:54,704
+Quería que creyéramos que sería
+en el distrito teatral
+
+179
+00:15:54,829 --> 00:15:56,998
+- para crear un caos.
+- Y caímos derechitos.
+
+180
+00:15:57,290 --> 00:15:59,208
+¿Pueden confirmar
+si la muerte de anoche
+
+181
+00:15:59,333 --> 00:16:01,586
+fue un acto
+del Asesino de los Cinco Distritos?
+
+182
+00:16:01,919 --> 00:16:04,213
+Parece que tu teoría está pegando.
+
+183
+00:16:04,338 --> 00:16:06,466
+No daremos declaraciones de momento.
+
+184
+00:16:07,842 --> 00:16:11,220
+No queremos que Mixon se moleste
+porque hablamos con la prensa.
+
+185
+00:16:11,345 --> 00:16:13,723
+Si el capitán Mixon
+no hubiera avisado al público,
+
+186
+00:16:13,890 --> 00:16:16,017
+la prensa no estaría aquí
+en primer lugar.
+
+187
+00:16:17,059 --> 00:16:20,313
+FBK: dos. NYPD: cero.
+
+188
+00:16:21,147 --> 00:16:23,107
+Solo podemos hacer nuestro trabajo.
+
+189
+00:16:23,649 --> 00:16:27,153
+<i>Puedes mirar hacia otro lado
+Pero podemos tratar de entender</i>
+
+190
+00:16:27,278 --> 00:16:29,322
+<i>El efecto
+Del New York Times en el hombre</i>
+
+191
+00:16:29,447 --> 00:16:33,409
+<i>Seas un hermano o una madre
+Estás sobreviviendo</i>
+
+192
+00:16:33,534 --> 00:16:35,495
+¿Qué carajo hace aquí?
+
+193
+00:16:35,620 --> 00:16:37,622
+<i>Hay que sobrevivir, sobrevivir</i>
+
+194
+00:16:39,207 --> 00:16:40,750
+¿Por qué cantas esa canción?
+
+195
+00:16:40,875 --> 00:16:43,961
+<i>Todos tiemblan y todos toman
+Y sobrevivimos</i>
+
+196
+00:16:44,086 --> 00:16:46,047
+<i>Sobrevivimos Siente la ciudad romperse</i>
+
+197
+00:16:46,172 --> 00:16:48,299
+<i>- Y todos tiemblan...</i>
+- Estabas ahí.
+
+198
+00:16:48,424 --> 00:16:50,134
+- <i>Sobrevivimos</i>
+- ¡Estabas ahí!
+
+199
+00:16:50,259 --> 00:16:51,552
+¡No sé de qué hablas!
+
+200
+00:16:51,677 --> 00:16:54,263
+Solo canto mi canción favorita,
+eso es todo.
+
+201
+00:16:54,388 --> 00:16:56,849
+Es una canción que me hace muy feliz.
+
+202
+00:16:56,974 --> 00:16:58,601
+¿Qué tiene de malo eso? ¿Eh?
+
+203
+00:17:01,062 --> 00:17:01,938
+Para.
+
+204
+00:17:02,188 --> 00:17:03,564
+Dije para.
+
+205
+00:17:03,689 --> 00:17:05,483
+- <i>Sobrevivimos</i>
+- ¡Para! ¡Dije que pares!
+
+206
+00:17:07,777 --> 00:17:10,780
+- ¡Ayuda!
+- ¡Estabas en la escalera! ¡Lo sabía!
+
+207
+00:17:10,905 --> 00:17:12,823
+- ¡Estabas ahí!
+- ¡Abuso policial! ¡Ayuda!
+
+208
+00:17:12,949 --> 00:17:15,492
+- ¿Qué demonios pasa? ¡Basta!
+- Lo sabía. ¡Lo sabía!
+
+209
+00:17:16,452 --> 00:17:17,369
+¡Oye!
+
+210
+00:17:20,540 --> 00:17:21,790
+¿Estás bien?
+
+211
+00:17:21,915 --> 00:17:24,835
+No estoy ni cerca de estar bien.
+
+212
+00:17:54,574 --> 00:17:58,077
+<i>Más te vale no estar pensando
+en recrear el Club de los Asesinos.</i>
+
+213
+00:18:00,496 --> 00:18:02,331
+Aprendí la lección.
+
+214
+00:18:03,457 --> 00:18:05,334
+No somos
+"Individuos de mentes afines".
+
+215
+00:18:06,127 --> 00:18:08,378
+Somos personas
+que usan los mismos impulsos
+
+216
+00:18:08,379 --> 00:18:10,464
+para propósitos
+totalmente diferentes.
+
+217
+00:18:14,010 --> 00:18:16,512
+Solo hablaré con el Desconocido
+de Ojos Somnolientos
+
+218
+00:18:16,637 --> 00:18:20,016
+el tiempo suficiente
+para acorralarlo con mi aguja.
+
+219
+00:18:25,479 --> 00:18:27,231
+CLORHIDRATO DE ETORFINA
+
+220
+00:18:29,150 --> 00:18:31,485
+Para hacerlo abrir los ojos
+y mirar...
+
+221
+00:18:31,611 --> 00:18:33,112
+¡Mierda!
+
+222
+00:18:37,617 --> 00:18:40,286
+¿Mejor ahora? ¿O mejor antes?
+
+223
+00:18:41,412 --> 00:18:43,414
+Mejor antes.
+
+224
+00:18:43,998 --> 00:18:45,750
+¿Mejor ahora...
+
+225
+00:18:45,916 --> 00:18:47,835
+o mejor antes?
+
+226
+00:18:48,002 --> 00:18:49,420
+Mejor ahora.
+
+227
+00:18:49,587 --> 00:18:52,381
+Bueno, eso lo confirma.
+Necesita lentes de lectura.
+
+228
+00:18:53,174 --> 00:18:55,551
+- Qué bien.
+- No es nada de que preocuparse.
+
+229
+00:18:55,676 --> 00:18:57,637
+La mayoría las necesita con la edad.
+
+230
+00:19:07,521 --> 00:19:08,898
+<i>Muy gruesos.</i>
+
+231
+00:19:13,069 --> 00:19:14,236
+<i>Demasiado cuadrados.</i>
+
+232
+00:19:17,615 --> 00:19:18,824
+<i>Muy Dahmer.</i>
+
+233
+00:19:21,535 --> 00:19:23,871
+<i>Mierda. Muy FBK.</i>
+
+234
+00:19:26,457 --> 00:19:29,043
+<i>Ah, perfectos.</i>
+
+235
+00:19:37,343 --> 00:19:38,301
+<i>Es hora de actuar.</i>
+
+236
+00:19:38,302 --> 00:19:39,928
+HOLA, CARIÑO. INVITADO EN UNA HORA.
+
+237
+00:19:39,929 --> 00:19:41,305
+¿"Cariño"?
+
+238
+00:19:41,806 --> 00:19:43,474
+Esto está gustando, ¿verdad?
+
+239
+00:19:43,599 --> 00:19:47,061
+Es una tapadera. Por si alguien
+ve nuestros mensajes.
+
+240
+00:19:47,186 --> 00:19:49,021
+¿No querías que trabajara
+con Charley?
+
+241
+00:19:49,146 --> 00:19:51,023
+Trabajar con ella,
+no jugar a la casita.
+
+242
+00:19:51,148 --> 00:19:54,360
+¿Me estás sermoneando sobre mezclar
+negocios con placer? Súper.
+
+243
+00:19:54,527 --> 00:19:56,862
+No dejes que tus límites
+se confundan, hijo.
+
+244
+00:19:56,987 --> 00:19:58,489
+Las cosas pueden ponerse feas.
+
+245
+00:19:58,656 --> 00:20:00,783
+Es la mujer
+que amenazó la vida de Harrison.
+
+246
+00:20:00,908 --> 00:20:04,578
+¿Debería ser como el Desconocido
+de Ojos Somnolientos? ¿Sin ataduras?
+
+247
+00:20:05,413 --> 00:20:06,831
+Solo digo.
+
+248
+00:20:06,956 --> 00:20:08,708
+Ten cuidado con lo que le confías.
+
+249
+00:20:09,417 --> 00:20:11,210
+Tengo que ir a la casa adosada.
+
+250
+00:20:17,049 --> 00:20:19,802
+<i>Pero siempre puedo darle
+unos minutos para mi hijo.</i>
+
+251
+00:20:19,927 --> 00:20:22,847
+Lentes, ¿eh? Qué lindos.
+
+252
+00:20:23,931 --> 00:20:26,350
+Necesito que me cuentes todo
+lo que viste anoche.
+
+253
+00:20:26,517 --> 00:20:27,768
+También me da gusto verte.
+
+254
+00:20:28,227 --> 00:20:29,103
+Esto es serio.
+
+255
+00:20:29,645 --> 00:20:32,815
+Todos en la NYPD buscan al FBK
+y tú podrías haber visto su cara.
+
+256
+00:20:32,940 --> 00:20:35,568
+Es peligroso que te diga
+algo oficialmente.
+
+257
+00:20:35,693 --> 00:20:39,238
+Claudette no le creyó a Batista
+de que era el Carnicero de la Bahía.
+
+258
+00:20:39,363 --> 00:20:42,533
+Pero si admito que perseguí
+a otro asesino, lo reconsiderará.
+
+259
+00:20:42,658 --> 00:20:44,785
+De acuerdo.
+Hablemos extraoficialmente.
+
+260
+00:20:45,202 --> 00:20:48,706
+Me ayudaría saber qué buscar
+mientras avanza la investigación.
+
+261
+00:20:48,831 --> 00:20:50,416
+<i>Pensé que si Harrison era policía</i>
+
+262
+00:20:50,583 --> 00:20:53,502
+<i>sería más conveniente
+para mí que al revés.</i>
+
+263
+00:20:56,172 --> 00:20:58,174
+- El FBK conocía el edificio.
+- Bien.
+
+264
+00:20:58,299 --> 00:21:00,468
+Tenía una ruta de escape
+alternativa.
+
+265
+00:21:00,593 --> 00:21:02,052
+De acuerdo. Genial.
+
+266
+00:21:02,178 --> 00:21:03,554
+Eh, ¿cómo se veía?
+
+267
+00:21:03,679 --> 00:21:06,223
+Todo pasó durante una persecución,
+lo vi de soslayo.
+
+268
+00:21:06,348 --> 00:21:08,224
+¿Quieres intentar
+un retrato policial?
+
+269
+00:21:08,225 --> 00:21:11,019
+Aislar rasgos individuales
+ayuda a refrescar la memoria.
+
+270
+00:21:11,020 --> 00:21:13,898
+<i>Puedo darle
+unos minutos más a mi hijo.</i>
+
+271
+00:21:14,023 --> 00:21:15,775
+Siempre fuiste muy bueno dibujando.
+
+272
+00:21:17,234 --> 00:21:18,736
+Genial.
+
+273
+00:21:18,861 --> 00:21:20,613
+¿Tienes algo más grande que esto?
+
+274
+00:21:20,738 --> 00:21:21,781
+Sí. Sí.
+
+275
+00:21:28,454 --> 00:21:32,208
+Bien. De acuerdo,
+empecemos con lo general.
+
+276
+00:21:32,333 --> 00:21:33,334
+¿Qué recuerdas?
+
+277
+00:21:36,170 --> 00:21:37,880
+Complexión media,
+
+278
+00:21:38,005 --> 00:21:40,174
+cabello castaño
+bajo una gorra de béisbol.
+
+279
+00:21:40,299 --> 00:21:41,467
+Caucásico.
+
+280
+00:21:42,343 --> 00:21:43,760
+Eso... eso es nuevo.
+
+281
+00:21:43,761 --> 00:21:45,971
+No, en el video usa guantes.
+
+282
+00:21:46,096 --> 00:21:47,389
+Eso... eso ayuda.
+
+283
+00:21:48,140 --> 00:21:49,058
+Muy bien.
+
+284
+00:21:49,391 --> 00:21:50,601
+Bien. ¿Qué más?
+
+285
+00:21:52,603 --> 00:21:54,188
+Estaba en forma.
+
+286
+00:21:54,522 --> 00:21:55,856
+<i>Mandíbula cuadrada.</i>
+
+287
+00:21:58,526 --> 00:22:00,528
+<i>Llevaba lentes inteligentes.</i>
+
+288
+00:22:00,653 --> 00:22:02,780
+Eh, ¿qué tipo de armazón?
+
+289
+00:22:03,697 --> 00:22:05,533
+Bueno, en realidad,
+
+290
+00:22:06,116 --> 00:22:07,993
+se parecían mucho a...
+
+291
+00:22:14,834 --> 00:22:15,709
+estas.
+
+292
+00:22:17,419 --> 00:22:20,047
+Perfecto. Muy bien.
+
+293
+00:22:22,007 --> 00:22:25,553
+Bien. ¿Algo más distintivo?
+
+294
+00:22:26,095 --> 00:22:28,556
+¿Como un lunar o tatuaje?
+
+295
+00:22:28,681 --> 00:22:31,225
+¿Algo identificable
+en una rueda de reconocimiento?
+
+296
+00:22:32,017 --> 00:22:33,310
+No. Lo siento.
+
+297
+00:22:35,062 --> 00:22:36,313
+Espera.
+
+298
+00:22:36,814 --> 00:22:38,315
+Llevaba un anillo de bodas.
+
+299
+00:22:38,440 --> 00:22:39,984
+<i>Un anillo de bodas de plata.</i>
+
+300
+00:22:40,985 --> 00:22:42,736
+Según el perfil que hicimos de FBK,
+
+301
+00:22:42,862 --> 00:22:44,780
+es un solitario aislado.
+
+302
+00:22:45,573 --> 00:22:46,448
+Sí.
+
+303
+00:22:49,535 --> 00:22:52,913
+- Creo que eso es todo por hoy.
+- No, está bien, está bien.
+
+304
+00:22:53,038 --> 00:22:56,041
+Eh, podemos retomarlo
+si recuerdas algo más.
+
+305
+00:23:01,255 --> 00:23:04,717
+¿Quieres ir a comer algo?
+¿Sacar a lucir esos lindos lentes?
+
+306
+00:23:06,552 --> 00:23:08,762
+Ojalá pudiera, pero, eh...
+
+307
+00:23:08,888 --> 00:23:11,015
+¿Eso es...?
+Es la sudadera de Red.
+
+308
+00:23:11,515 --> 00:23:14,059
+Es lo que estabas haciendo
+con Charley la otra noche.
+
+309
+00:23:14,184 --> 00:23:15,853
+Sí, te dije que era solo negocios.
+
+310
+00:23:15,978 --> 00:23:19,565
+Vendrá uno de los viejos...
+invitados de Prater.
+
+311
+00:23:20,524 --> 00:23:22,860
+No te preocupes.
+Esto fue extraoficialmente.
+
+312
+00:23:23,193 --> 00:23:25,321
+Veremos al Desconocido
+de Ojos Somnolientos.
+
+313
+00:23:27,114 --> 00:23:28,157
+Genial.
+
+314
+00:23:28,532 --> 00:23:29,742
+Bueno, eh...
+
+315
+00:23:30,576 --> 00:23:32,953
+¿me escribes cuando llegues
+a casa a salvo?
+
+316
+00:23:33,662 --> 00:23:36,040
+¿No debería yo decir eso?
+
+317
+00:23:39,126 --> 00:23:41,962
+<i>Bien, ahora sí es hora de actuar.</i>
+
+318
+00:23:46,592 --> 00:23:49,053
+<i>A veces extraño no tener ataduras.</i>
+
+319
+00:23:49,511 --> 00:23:50,971
+Perdón, no es buen momento.
+
+320
+00:23:51,096 --> 00:23:52,723
+No lo creerás. Encontré a Prater.
+
+321
+00:23:52,848 --> 00:23:55,601
+<i>A menos que se haya puesto
+a bucear, lo dudo mucho.</i>
+
+322
+00:23:55,726 --> 00:23:56,852
+¿Lo encontraste?
+
+323
+00:23:56,977 --> 00:23:58,854
+Rentó una casa en Manhattan.
+
+324
+00:24:00,189 --> 00:24:01,899
+Oye, ¿por qué no tomamos algo?
+
+325
+00:24:02,566 --> 00:24:03,817
+Claro. Estoy libre mañana.
+
+326
+00:24:04,485 --> 00:24:05,778
+¿Qué tal ahora?
+
+327
+00:24:05,903 --> 00:24:07,613
+<i>¿Qué son unos minutos más?</i>
+
+328
+00:24:24,880 --> 00:24:26,423
+<i>A nadie le importa.</i>
+
+329
+00:24:35,975 --> 00:24:37,434
+<i>A nadie le importa.</i>
+
+330
+00:25:10,509 --> 00:25:12,052
+A nadie le importa.
+
+331
+00:25:18,434 --> 00:25:20,310
+Notificamos a la familia
+de la víctima.
+
+332
+00:25:20,644 --> 00:25:23,605
+Justo a tiempo. Otro video llegó
+a internet hace unos minutos.
+
+333
+00:25:23,731 --> 00:25:25,524
+Eso no es bueno. Más pánico.
+
+334
+00:25:25,649 --> 00:25:28,027
+Bueno, al menos
+confirma que anoche fue el FBK.
+
+335
+00:25:28,152 --> 00:25:30,320
+No necesitaba confirmación.
+
+336
+00:25:30,863 --> 00:25:33,365
+Hasta ahora, no hay conexión
+entre las dos víctimas.
+
+337
+00:25:33,490 --> 00:25:36,243
+- El <i>modus operandi</i> es distinto.
+- Eso no es cierto.
+
+338
+00:25:36,368 --> 00:25:39,621
+El Asesino de los Cinco Distritos
+tiene un <i>modus operandi</i> específico.
+
+339
+00:25:39,747 --> 00:25:41,582
+Las llamadas a la policía,
+el AirDrop.
+
+340
+00:25:41,707 --> 00:25:43,667
+Provocación antes
+y revelación después.
+
+341
+00:25:43,792 --> 00:25:45,377
+El Asesino de los Cinco Distritos
+
+342
+00:25:45,502 --> 00:25:48,047
+cae en la categoría
+de asesinos de poder-control.
+
+343
+00:25:48,172 --> 00:25:50,174
+El asesinato en sí
+es casi secundario.
+
+344
+00:25:50,299 --> 00:25:53,176
+Su motivación principal es
+controlar a sus víctimas.
+
+345
+00:25:53,177 --> 00:25:57,473
+Su placer deriva del tormento
+psicológico de sus víctimas.
+
+346
+00:25:57,598 --> 00:25:59,808
+Y en este caso,
+su víctima es toda la ciudad.
+
+347
+00:25:59,933 --> 00:26:01,518
+- Tormento psicológico.
+- Sí.
+
+348
+00:26:01,643 --> 00:26:04,188
+Como lo que Framt te hizo.
+
+349
+00:26:04,313 --> 00:26:08,275
+- ¿Podemos hablar de lo que pasó?
+- No, gracias. No es necesario.
+
+350
+00:26:24,208 --> 00:26:27,419
+Gracias a que lo atacaste
+en público,
+
+351
+00:26:27,544 --> 00:26:30,631
+Framt ahora está demandando
+a la NYPD por acoso.
+
+352
+00:26:30,756 --> 00:26:33,550
+No lo ataqué. Ni siquiera lo toqué.
+
+353
+00:26:33,926 --> 00:26:35,886
+Estás fuera del caso del Destripador.
+
+354
+00:26:41,058 --> 00:26:42,559
+<i>Es 67 Beekman.</i>
+
+355
+00:26:42,684 --> 00:26:46,188
+<i>Es donde veré al Desconocido
+de Ojos Somnolientos.</i>
+
+356
+00:26:46,313 --> 00:26:49,024
+<i>¿Cuándo se volvió Joey Quinn
+bueno en esto?</i>
+
+357
+00:26:49,149 --> 00:26:52,361
+Significa que Prater podría estar
+escondido en una de estas casas.
+
+358
+00:26:52,486 --> 00:26:53,987
+Solo tengo que averiguar cuál.
+
+359
+00:26:54,113 --> 00:26:56,615
+- ¿Cómo encontraste esto?
+- Una amiga en las Caimán.
+
+360
+00:26:56,740 --> 00:26:58,241
+No preguntes cómo la conozco.
+
+361
+00:26:58,242 --> 00:27:00,618
+Me avisó de movimientos
+en una cuenta de Prater.
+
+362
+00:27:00,619 --> 00:27:02,246
+La única transacción que rastreé
+
+363
+00:27:02,412 --> 00:27:05,124
+era de un grupo inmobiliario
+que es dueño de todas estas.
+
+364
+00:27:06,375 --> 00:27:07,835
+CARIÑO, LLEGÓ NUESTRO AMIGO.
+
+365
+00:27:07,960 --> 00:27:09,962
+Voy a visitar todas esta noche.
+
+366
+00:27:10,087 --> 00:27:13,423
+Hallaré al maldito escurridizo
+antes de que pueda huir.
+
+367
+00:27:13,632 --> 00:27:15,676
+Es mucho terreno que cubrir.
+
+368
+00:27:16,677 --> 00:27:19,805
+¿Sabes? Recojo muchos viajes
+de UrCar por aquí.
+
+369
+00:27:19,930 --> 00:27:22,391
+Podría quitarte esa área
+de encima si quieres.
+
+370
+00:27:22,683 --> 00:27:24,893
+Amigo, este tipo es peligroso.
+
+371
+00:27:25,018 --> 00:27:26,478
+No quiero ponerte en peligro.
+
+372
+00:27:26,603 --> 00:27:28,438
+<i>Yo soy el peligro.</i>
+
+373
+00:27:28,564 --> 00:27:31,150
+Solo me daré una vuelta.
+Ni me bajaré del auto.
+
+374
+00:27:31,275 --> 00:27:33,152
+Si veo algo sospechoso, te llamo.
+
+375
+00:27:33,277 --> 00:27:36,697
+- De acuerdo. No te hagas el héroe.
+- No tienes que preocuparte por eso.
+
+376
+00:27:38,949 --> 00:27:40,826
+¿DÓNDE ESTÁS, QUERIDO?
+
+377
+00:27:41,535 --> 00:27:42,870
+¿Qué tenemos aquí?
+
+378
+00:27:43,829 --> 00:27:45,289
+"Querido".
+
+379
+00:27:45,873 --> 00:27:48,500
+Cuando suena tanto mi teléfono,
+sé que es una mujer.
+
+380
+00:27:50,627 --> 00:27:53,630
+- Le gusta pelear. Llámale.
+- Gracias. Voy a...
+
+381
+00:27:54,339 --> 00:27:57,134
+encargarme de eso.
+Te aviso sobre las casas adosadas.
+
+382
+00:27:57,426 --> 00:27:58,844
+Oye.
+
+383
+00:27:58,969 --> 00:28:00,554
+Ojo con esta tipa.
+
+384
+00:28:02,264 --> 00:28:05,142
+- ¿Quién es?
+- La exjefa de seguridad de Prater.
+
+385
+00:28:05,267 --> 00:28:08,103
+La NYPD la absolvió.
+Todavía tengo unas preguntas.
+
+386
+00:28:22,367 --> 00:28:24,244
+¿Cuándo llega Prater?
+
+387
+00:28:24,369 --> 00:28:26,622
+Está programado para llegar mañana.
+
+388
+00:28:27,664 --> 00:28:30,542
+El otro invitado
+debería llegar pronto.
+
+389
+00:28:30,667 --> 00:28:32,711
+No estoy aquí para hacer amigos.
+
+390
+00:28:37,424 --> 00:28:39,259
+Hola. Perdón por llegar
+un poco tarde.
+
+391
+00:28:39,384 --> 00:28:40,510
+No tan rápido.
+
+392
+00:28:49,186 --> 00:28:50,938
+¿Dónde demonios has estado, cariño?
+
+393
+00:28:54,566 --> 00:28:58,237
+Lidiando con un asunto menor.
+Te explico cuando termine.
+
+394
+00:28:59,363 --> 00:29:00,489
+Estás limpio.
+
+395
+00:29:01,573 --> 00:29:04,701
+Desconocido de Ojos Somnolientos
+conoce al Pasajero Oscuro.
+
+396
+00:29:06,411 --> 00:29:09,206
+Hola. Por aquí, todos me dicen Red.
+
+397
+00:29:10,916 --> 00:29:12,793
+¿Y cómo te puedo llamar?
+
+398
+00:29:14,002 --> 00:29:15,712
+Desconocido de Ojos Somnolientos.
+
+399
+00:29:15,837 --> 00:29:16,713
+De acuerdo.
+
+400
+00:29:18,090 --> 00:29:21,301
+- ¿"Somnoliento" para abreviar?
+- ¿Qué tal si no me dices nada?
+
+401
+00:29:21,760 --> 00:29:24,763
+<i>Parece que no tendré que preocuparme
+por conectar con este tipo.</i>
+
+402
+00:29:25,305 --> 00:29:28,767
+Necesito prepararme
+para la llegada del Sr. Prater.
+
+403
+00:29:28,892 --> 00:29:31,728
+Estoy segura de que ustedes dos
+tienen mucho de qué hablar.
+
+404
+00:29:32,771 --> 00:29:34,356
+Llámame cuando termines, cariño.
+
+405
+00:29:37,567 --> 00:29:40,237
+- Ella nunca me agradó.
+- Igualmente.
+
+406
+00:29:46,493 --> 00:29:48,787
+Hombre, tenemos
+que revisar este lugar.
+
+407
+00:29:50,414 --> 00:29:51,623
+Estoy bien.
+
+408
+00:29:51,748 --> 00:29:53,458
+¿Viste que tiene ascensor?
+
+409
+00:29:55,335 --> 00:29:56,753
+¿Por qué llegaste tarde?
+
+410
+00:29:59,131 --> 00:30:01,758
+Surgieron unas cosas
+con amigos y familia.
+
+411
+00:30:04,344 --> 00:30:05,429
+Sí.
+
+412
+00:30:06,263 --> 00:30:08,265
+Corté toda esa mierda hace años.
+
+413
+00:30:09,850 --> 00:30:12,060
+Las demás personas
+solo se interponen.
+
+414
+00:30:12,477 --> 00:30:13,895
+Mierda. Brindo por eso.
+
+415
+00:30:15,939 --> 00:30:18,108
+Sí, prefiero observar la vida,
+
+416
+00:30:18,608 --> 00:30:19,860
+ver sus...
+
+417
+00:30:20,777 --> 00:30:23,864
+intimidades desde afuera.
+
+418
+00:30:26,658 --> 00:30:30,245
+Justo antes de... terminarla.
+
+419
+00:30:30,787 --> 00:30:33,123
+<i>Empiezo a ver
+por qué no lo invitaron de vuelta.</i>
+
+420
+00:30:37,711 --> 00:30:40,964
+La última vez, Prater guardaba
+todas las cosas buenas en el sótano.
+
+421
+00:30:41,840 --> 00:30:44,217
+¿Quieres ver
+si tiene un escondite secreto?
+
+422
+00:30:45,052 --> 00:30:46,303
+Claro.
+
+423
+00:30:59,399 --> 00:31:02,277
+<i>¿Lo pincho ahora
+o lo llevo al cuarto de matar?</i>
+
+424
+00:31:02,944 --> 00:31:05,113
+<i>Trabaja más inteligente,
+no más duro.</i>
+
+425
+00:31:05,238 --> 00:31:07,866
+Sí, vi esa foto familiar
+en la mesa del comedor.
+
+426
+00:31:07,991 --> 00:31:10,494
+- ¿Esa es tu contribución?
+- No. No.
+
+427
+00:31:11,411 --> 00:31:12,621
+Traje a George.
+
+428
+00:31:14,081 --> 00:31:15,248
+¿George?
+
+429
+00:31:15,832 --> 00:31:17,167
+El hombre de la foto.
+
+430
+00:31:18,543 --> 00:31:20,379
+Lo voy a matar frente a Prater.
+
+431
+00:31:20,504 --> 00:31:23,673
+Debo admitir, siempre quise ver
+a alguien como tú en acción.
+
+432
+00:31:23,799 --> 00:31:25,008
+Le va a encantar.
+
+433
+00:31:28,512 --> 00:31:30,514
+Entonces, una víctima viva.
+
+434
+00:31:30,639 --> 00:31:33,100
+¿Está aquí? ¿En esta casa?
+
+435
+00:31:34,726 --> 00:31:35,894
+No.
+
+436
+00:31:37,813 --> 00:31:39,231
+Lo tengo guardado.
+
+437
+00:31:39,898 --> 00:31:41,149
+Pero lo conocerás pronto.
+
+438
+00:31:41,274 --> 00:31:42,526
+<i>Perdón, Harry.</i>
+
+439
+00:31:42,651 --> 00:31:44,194
+<i>Si George va a sobrevivir esto,</i>
+
+440
+00:31:44,319 --> 00:31:47,322
+<i>tendré que pasar tiempo
+con Somnoliento después de todo.</i>
+
+441
+00:31:54,538 --> 00:31:55,789
+¿Qué es todo esto?
+
+442
+00:31:56,289 --> 00:31:58,583
+El sótano de vinos debe estar
+en construcción.
+
+443
+00:32:00,085 --> 00:32:01,503
+De vuelta arriba.
+
+444
+00:32:09,344 --> 00:32:11,012
+¿Charley sabe de esto?
+
+445
+00:32:12,139 --> 00:32:13,807
+Cuanto menos sepa, mejor.
+
+446
+00:32:13,974 --> 00:32:16,643
+- ¿Cómo lo trajiste aquí?
+- En una camioneta U-Haul.
+
+447
+00:32:18,270 --> 00:32:19,563
+Manejé desde New Hampshire.
+
+448
+00:32:19,688 --> 00:32:21,731
+No puedes documentar
+este tipo de equipaje.
+
+449
+00:32:23,692 --> 00:32:25,193
+¿Dónde la estacionaste?
+
+450
+00:32:25,318 --> 00:32:28,280
+Hay muchas áreas restringidas en NY,
+podrían remolcarla.
+
+451
+00:32:29,197 --> 00:32:31,533
+Puedo ayudarte a encontrar
+un lugar seguro.
+
+452
+00:32:33,201 --> 00:32:35,787
+Ya tuve suficiente contacto
+personal por hoy.
+
+453
+00:32:39,166 --> 00:32:40,375
+Voy a desempacar.
+
+454
+00:32:43,753 --> 00:32:44,713
+Mierda.
+
+455
+00:33:08,403 --> 00:33:09,696
+Necesito un minuto.
+
+456
+00:33:20,707 --> 00:33:22,000
+Eso fue rápido.
+
+457
+00:33:22,125 --> 00:33:24,127
+- Tenemos un problema.
+- <i>No.</i>
+
+458
+00:33:24,252 --> 00:33:26,755
+<i>Tú tienes un problema.
+Yo cumplí mi parte del trato.</i>
+
+459
+00:33:29,049 --> 00:33:31,801
+No me involucro con matar gente.
+
+460
+00:33:33,845 --> 00:33:35,305
+¿Y con salvarla?
+
+461
+00:33:43,647 --> 00:33:45,649
+Los planes del Sr. Prater cambiaron.
+
+462
+00:33:45,774 --> 00:33:47,567
+Estará en la ciudad solo una noche.
+
+463
+00:33:47,692 --> 00:33:51,071
+Llegará pronto y quiere ver
+sus muestras al llegar.
+
+464
+00:33:51,988 --> 00:33:52,989
+Eso es muy pronto.
+
+465
+00:33:53,114 --> 00:33:55,367
+No estés nervioso.
+Tienes una gran contribución.
+
+466
+00:33:55,534 --> 00:33:58,411
+Lo sé. Por eso no me pueden apurar.
+
+467
+00:33:58,537 --> 00:34:01,873
+Si no quieres participar,
+eres libre de irte.
+
+468
+00:34:01,998 --> 00:34:02,874
+¡No!
+
+469
+00:34:04,376 --> 00:34:05,544
+Lo haré funcionar.
+
+470
+00:34:06,503 --> 00:34:07,420
+Debo recoger algo.
+
+471
+00:34:07,546 --> 00:34:09,797
+Dile a Prater que no se vaya
+hasta que regrese.
+
+472
+00:34:10,840 --> 00:34:12,592
+Avísame si necesitas una mano.
+
+473
+00:34:12,717 --> 00:34:13,885
+¡Trabajo solo!
+
+474
+00:34:18,639 --> 00:34:19,683
+¿Estás lista?
+
+475
+00:34:20,225 --> 00:34:23,143
+Tomemos mi auto
+ya que soy conductor de UrCar.
+
+476
+00:34:23,270 --> 00:34:25,355
+Y yo soy Fuerzas Especiales.
+
+477
+00:34:25,480 --> 00:34:28,817
+Podemos llevar dos autos.
+Por si uno de nosotros lo pierde.
+
+478
+00:34:44,748 --> 00:34:47,127
+Oye, Siri, llamar a Amorcito.
+
+479
+00:34:59,139 --> 00:35:01,224
+Se detuvo en la intersección.
+
+480
+00:35:01,349 --> 00:35:03,602
+¿UrCar te enseñó
+a hacer un seguimiento frontal?
+
+481
+00:35:04,603 --> 00:35:08,148
+No, pero aprendí unas cosas
+de los tipos en Miami Metro.
+
+482
+00:35:08,273 --> 00:35:10,066
+Bien. Gira a la derecha aquí.
+
+483
+00:35:10,191 --> 00:35:11,401
+Te digo cuándo cruzar.
+
+484
+00:35:11,818 --> 00:35:13,403
+Copiado, sargento Brown.
+
+485
+00:35:13,528 --> 00:35:14,988
+Es sargento mayor.
+
+486
+00:35:21,077 --> 00:35:22,162
+Mierda.
+
+487
+00:35:23,288 --> 00:35:24,164
+<i>¿Qué pasa?</i>
+
+488
+00:35:25,457 --> 00:35:26,499
+¿Dexter?
+
+489
+00:35:26,625 --> 00:35:28,585
+<i>¿Recuerdas ese asunto menor?</i>
+
+490
+00:35:29,002 --> 00:35:30,754
+Se llama Joey Quinn.
+
+491
+00:35:31,129 --> 00:35:34,090
+¿Qué tan menor es este Joey Quinn?
+
+492
+00:35:34,215 --> 00:35:36,343
+No tan menor de lo que esperaba.
+
+493
+00:35:36,676 --> 00:35:38,428
+Trabajé con él en Miami Metro.
+
+494
+00:35:38,553 --> 00:35:41,389
+Está buscando respuestas
+sobre la muerte de Batista.
+
+495
+00:35:42,265 --> 00:35:45,810
+<i>De alguna forma logró
+encontrar el puto fondo.</i>
+
+496
+00:35:45,935 --> 00:35:48,730
+Vio el pago
+a la compañía de alquiler,
+
+497
+00:35:48,855 --> 00:35:50,815
+y ahora va camino
+a nuestra casa adosada.
+
+498
+00:35:50,940 --> 00:35:53,985
+¿Y por qué no lo mencionaste antes?
+
+499
+00:35:54,110 --> 00:35:55,070
+<i>Acabo de enterarme.</i>
+
+500
+00:35:55,779 --> 00:35:58,531
+Además, es un poco pronto
+para presentarte a mis amigos.
+
+501
+00:36:00,367 --> 00:36:03,243
+Lo último que necesitamos
+es otro detective de homicidios
+
+502
+00:36:03,244 --> 00:36:04,496
+hurgando por ahí.
+
+503
+00:36:05,038 --> 00:36:07,082
+No, está retirado.
+Es investigador privado.
+
+504
+00:36:07,332 --> 00:36:10,460
+Oh, eso es peor.
+No tienen que seguir las reglas.
+
+505
+00:36:11,002 --> 00:36:12,295
+Yo me encargo.
+
+506
+00:36:12,420 --> 00:36:13,296
+<i>Más te vale.</i>
+
+507
+00:36:14,089 --> 00:36:17,175
+Ray está girando a la derecha.
+Va hacia ti.
+
+508
+00:36:21,596 --> 00:36:22,806
+Sigue en Hudson.
+
+509
+00:36:23,848 --> 00:36:25,266
+Ponte detrás de él.
+
+510
+00:36:25,392 --> 00:36:27,018
+Voy a rodear y adelantarme.
+
+511
+00:36:27,560 --> 00:36:30,730
+<i>Las pocas veces que he trabajado
+con alguien, le estaba enseñando.</i>
+
+512
+00:36:31,940 --> 00:36:34,067
+<i>Esto es... agradable.</i>
+
+513
+00:36:34,192 --> 00:36:35,443
+Está girando a la derecha.
+
+514
+00:36:37,362 --> 00:36:40,115
+Bien. Me tocó un semáforo.
+¿Puedes seguirlo?
+
+515
+00:36:41,366 --> 00:36:42,617
+Entendido.
+
+516
+00:36:59,134 --> 00:37:01,302
+¿Sabes? Tú y yo estamos
+en el mismo negocio.
+
+517
+00:37:01,803 --> 00:37:02,887
+¿En qué sentido?
+
+518
+00:37:03,012 --> 00:37:06,141
+Los dos hemos pasado
+nuestras vidas cazando a los malos.
+
+519
+00:37:06,850 --> 00:37:09,352
+Bueno, con resultados muy diferentes.
+
+520
+00:37:10,854 --> 00:37:12,522
+<i>Tu objetivo era matarlos.</i>
+
+521
+00:37:13,189 --> 00:37:16,317
+Mi trabajo era enviarlos a casa
+con dinero en los bolsillos.
+
+522
+00:37:16,776 --> 00:37:18,695
+Oye, no seas tan dura
+contigo misma.
+
+523
+00:37:19,529 --> 00:37:22,031
+<i>Tu perspectiva cambia con la edad...</i>
+
+524
+00:37:23,658 --> 00:37:24,826
+te vuelves más sabio.
+
+525
+00:37:24,993 --> 00:37:28,079
+Tomé una decisión,
+y ahora tengo que vivir con ella.
+
+526
+00:37:29,664 --> 00:37:32,459
+Hice lo que tenía que hacer
+para mantener viva a mi madre.
+
+527
+00:37:33,710 --> 00:37:36,337
+Pero cuando le conté
+lo que había hecho...
+
+528
+00:37:38,298 --> 00:37:40,258
+dijo que preferiría haber muerto.
+
+529
+00:37:41,217 --> 00:37:42,510
+Lo entiendo.
+
+530
+00:37:42,635 --> 00:37:43,678
+Mi padre...
+
+531
+00:37:46,639 --> 00:37:48,767
+<i>No querría que compartiera esto.</i>
+
+532
+00:37:51,352 --> 00:37:53,396
+Mi padre me entrenó
+para hacer lo que hago,
+
+533
+00:37:53,521 --> 00:37:55,940
+pero cuando de verdad vio
+en lo que me convertí...
+
+534
+00:38:02,280 --> 00:38:04,073
+también me rechazó.
+
+535
+00:38:04,699 --> 00:38:07,535
+Las personas
+a las que más quieres complacer,
+
+536
+00:38:09,037 --> 00:38:11,498
+son las más imposibles de complacer.
+
+537
+00:38:23,426 --> 00:38:24,886
+Espera. Se está deteniendo.
+
+538
+00:38:33,061 --> 00:38:34,729
+Se detuvo en un estacionamiento.
+
+539
+00:38:36,356 --> 00:38:37,398
+¿Estás listo?
+
+540
+00:38:40,819 --> 00:38:42,070
+Claro que sí, cariño.
+
+541
+00:38:57,710 --> 00:38:59,587
+- Oye, George.
+- Oye, idiota.
+
+542
+00:39:05,301 --> 00:39:08,972
+¿No oíste lo que dije? Trabajo solo.
+
+543
+00:39:12,141 --> 00:39:13,852
+Yo solía decir lo mismo.
+
+544
+00:39:17,939 --> 00:39:19,274
+¿Te veo en casa?
+
+545
+00:39:19,399 --> 00:39:21,734
+Siempre que tu asunto menor
+no interfiera.
+
+546
+00:39:28,783 --> 00:39:30,743
+Tengo una forma
+de mantenerlo ocupado.
+
+547
+00:39:33,580 --> 00:39:35,790
+<i>Aguanta, George.
+Ya viene la ayuda.</i>
+
+548
+00:39:37,250 --> 00:39:38,126
+<i>¿Sí?</i>
+
+549
+00:39:38,501 --> 00:39:41,170
+- <i>Oye, ¿dónde estás?</i>
+- 63 Beekman.
+
+550
+00:39:41,462 --> 00:39:43,923
+Hombre, acabo de ver
+a un tipo sospechoso
+
+551
+00:39:44,048 --> 00:39:46,426
+cargando una caja rara
+en una camioneta U-Haul
+
+552
+00:39:46,551 --> 00:39:48,469
+justo frente
+a una de tus casas adosadas.
+
+553
+00:39:48,636 --> 00:39:50,263
+Se ve bastante sospechoso.
+
+554
+00:39:50,388 --> 00:39:51,472
+Mierda. ¿Dónde?
+
+555
+00:39:51,598 --> 00:39:54,601
+Lo seguí a un estacionamiento
+en la 10 y Washington,
+
+556
+00:39:54,726 --> 00:39:56,936
+pero tengo que recoger
+a un pasajero de UrCar.
+
+557
+00:39:57,061 --> 00:39:58,563
+Bien. Yo me encargo de aquí.
+
+558
+00:40:44,108 --> 00:40:46,277
+Oye, oye. ¿Qué estás haciendo?
+
+559
+00:40:46,694 --> 00:40:47,987
+Voy a hablar con el capitán
+
+560
+00:40:48,112 --> 00:40:50,490
+sobre el caso del Destripador.
+Estás en mi camino.
+
+561
+00:40:50,615 --> 00:40:51,991
+- Tienes que dejarlo ir.
+- No.
+
+562
+00:40:52,116 --> 00:40:53,242
+No puedo.
+
+563
+00:40:53,826 --> 00:40:55,411
+¡Maldita sea, Claudette!
+
+564
+00:41:02,752 --> 00:41:06,130
+- ¿Cuánto llevamos trabajando juntos?
+- Nueve años, tres meses, dos días.
+
+565
+00:41:07,006 --> 00:41:09,133
+Suficiente para saber
+que tú no eres así.
+
+566
+00:41:09,258 --> 00:41:11,886
+No dejas que cosas personales
+se interpongan en el caso.
+
+567
+00:41:12,011 --> 00:41:14,180
+¿Por qué dejas que Framt
+destruya tu carrera?
+
+568
+00:41:14,305 --> 00:41:15,640
+¿Que te destruya a ti?
+
+569
+00:41:20,770 --> 00:41:23,106
+Mi primera semana
+como oficial uniformada,
+
+570
+00:41:23,231 --> 00:41:24,983
+respondí a un 311.
+
+571
+00:41:25,400 --> 00:41:27,110
+<i>Por una reporte de ruido.</i>
+
+572
+00:41:27,235 --> 00:41:29,946
+Alguien reportó a su vecino
+poniendo música muy fuerte.
+
+573
+00:41:33,908 --> 00:41:37,036
+<i>No lo sabía en ese momento,
+pero en mi primera escena de crimen</i>
+
+574
+00:41:37,161 --> 00:41:40,123
+<i>me topé con la brutalidad
+del Destripador de NY.</i>
+
+575
+00:41:41,749 --> 00:41:43,001
+<i>Aquí la oficial Wallace.</i>
+
+576
+00:41:43,126 --> 00:41:45,712
+<i>Necesito reportar un homicidio
+en 1153 Orchard.</i>
+
+577
+00:41:46,254 --> 00:41:47,880
+<i>Copiado, oficial Wallace.</i>
+
+578
+00:41:48,006 --> 00:41:50,383
+<i>Quédese con el cuerpo
+hasta que llegue el forense.</i>
+
+579
+00:41:50,508 --> 00:41:52,969
+<i>Me quedé en esa habitación,
+sola, 48 minutos,</i>
+
+580
+00:41:53,094 --> 00:41:55,471
+<i>mirando a la chica asesinada,
+Vicky Lawson,</i>
+
+581
+00:41:55,596 --> 00:41:57,849
+<i>que era solo unos años menor que yo.</i>
+
+582
+00:42:05,857 --> 00:42:08,693
+<i>Requirió toda mi fuerza
+no apagar la música.</i>
+
+583
+00:42:09,527 --> 00:42:11,779
+<i>Pero no podía alterar
+la escena del crimen.</i>
+
+584
+00:42:11,904 --> 00:42:12,905
+<i>Cielos.</i>
+
+585
+00:42:13,448 --> 00:42:16,701
+- ¿Por eso escuchas esa canción?
+- Para nunca olvidar.
+
+586
+00:42:18,286 --> 00:42:19,829
+No podías haber hecho nada.
+
+587
+00:42:19,954 --> 00:42:20,830
+Pero sí había.
+
+588
+00:42:22,415 --> 00:42:23,499
+Lo vi.
+
+589
+00:42:26,794 --> 00:42:28,296
+<i>Pasé al lado de él.</i>
+
+590
+00:42:29,881 --> 00:42:32,592
+Por eso dijiste
+que Framt estaba en la escalera.
+
+591
+00:42:32,717 --> 00:42:34,761
+Y ahora sé que él también me vio.
+
+592
+00:42:34,886 --> 00:42:38,431
+Ese detalle del disco de los Bee Gees
+nunca se reveló al público.
+
+593
+00:42:38,556 --> 00:42:40,183
+El cabrón te estaba provocando.
+
+594
+00:42:40,308 --> 00:42:42,060
+Pasó junto a una oficial
+
+595
+00:42:42,185 --> 00:42:44,896
+momentos después de matar
+a Vicky Lawson.
+
+596
+00:42:45,938 --> 00:42:47,231
+Y yo no hice nada.
+
+597
+00:42:47,356 --> 00:42:50,193
+Estabas respondiendo
+a una queja por ruido.
+
+598
+00:42:50,985 --> 00:42:53,821
+Nueve de cada diez veces,
+son solo adolescentes de fiesta.
+
+599
+00:42:53,946 --> 00:42:55,490
+No, si hubiera detenido a Framt,
+
+600
+00:42:55,615 --> 00:42:59,202
+si simplemente hubiera tomado
+nota de su apariencia...
+
+601
+00:43:00,328 --> 00:43:02,538
+19 mujeres seguirían vivas.
+
+602
+00:43:02,663 --> 00:43:05,416
+Te prometo
+que vamos a atrapar a Framt.
+
+603
+00:43:05,917 --> 00:43:08,419
+Pero no podemos hacer nada
+respecto a él de momento.
+
+604
+00:43:09,212 --> 00:43:12,215
+Así que necesito...
+la ciudad de Nueva York necesita
+
+605
+00:43:12,340 --> 00:43:15,468
+que tomes esa hipervigilancia
+y la uses para atrapar al FBK.
+
+606
+00:43:16,344 --> 00:43:19,347
+O más de sus víctimas
+estarán en nuestras manos.
+
+607
+00:43:20,640 --> 00:43:22,850
+Tu retroalimentación
+ha sido anotada.
+
+608
+00:43:31,192 --> 00:43:32,860
+Qué día de mierda.
+
+609
+00:43:36,489 --> 00:43:38,241
+Nunca olvidas tu primer cadáver.
+
+610
+00:43:45,915 --> 00:43:47,625
+¿Por qué las fotos?
+
+611
+00:43:47,750 --> 00:43:49,877
+Necesita saber
+por qué tiene que morir.
+
+612
+00:43:50,628 --> 00:43:54,757
+¿Lo tuyo es más sobre el impulso,
+
+613
+00:43:56,092 --> 00:43:57,426
+o la venganza?
+
+614
+00:44:00,054 --> 00:44:02,515
+No sé cuál es la proporción
+entre los dos,
+
+615
+00:44:02,640 --> 00:44:06,227
+pero mi necesidad de...
+justicia es real.
+
+616
+00:44:08,604 --> 00:44:11,357
+Después de todo este tiempo,
+sigo reconciliándome con eso.
+
+617
+00:44:11,482 --> 00:44:13,901
+He conocido a muchos
+asesinos seriales.
+
+618
+00:44:15,069 --> 00:44:18,489
+Nunca uno al que le importe
+salvar víctimas inocentes.
+
+619
+00:44:22,451 --> 00:44:23,536
+¿Por qué?
+
+620
+00:44:28,499 --> 00:44:31,335
+Mi madre fue asesinada
+con una motosierra.
+
+621
+00:44:31,460 --> 00:44:32,837
+Fue un cartel de drogas.
+
+622
+00:44:32,962 --> 00:44:34,046
+Lo vi todo.
+
+623
+00:44:35,590 --> 00:44:36,924
+Tenía tres años.
+
+624
+00:44:37,508 --> 00:44:38,551
+Cielos.
+
+625
+00:44:43,806 --> 00:44:47,518
+¿Por eso cortas los cuerpos?
+
+626
+00:44:47,768 --> 00:44:50,104
+No, lo hago
+para facilitar la eliminación.
+
+627
+00:44:53,399 --> 00:44:54,775
+Mierda.
+
+628
+00:44:56,402 --> 00:44:59,113
+Nunca había conectado eso antes. Sí.
+
+629
+00:45:00,531 --> 00:45:02,825
+Quizás eso es parte
+de por qué lo hago, también.
+
+630
+00:45:03,701 --> 00:45:04,744
+¿Crees?
+
+631
+00:45:09,207 --> 00:45:11,042
+Bueno, tengo trabajo que hacer.
+
+632
+00:45:12,752 --> 00:45:14,337
+A menos que quieras quedarte.
+
+633
+00:45:17,256 --> 00:45:18,341
+No.
+
+634
+00:45:20,176 --> 00:45:21,344
+Estoy bien.
+
+635
+00:45:22,595 --> 00:45:24,096
+¿Misma hora mañana?
+
+636
+00:45:24,430 --> 00:45:26,891
+Ojalá con menos complicaciones.
+
+637
+00:45:53,000 --> 00:45:54,210
+¿Qué... qué carajo?
+
+638
+00:45:55,378 --> 00:45:56,796
+¡Robaste mi idea!
+
+639
+00:45:57,880 --> 00:45:59,423
+Vas a matarme frente a Prater.
+
+640
+00:46:01,384 --> 00:46:02,718
+Eso sería imposible.
+
+641
+00:46:03,886 --> 00:46:06,806
+Porque el cuerpo de Prater
+está en el fondo del puerto de NY.
+
+642
+00:46:06,931 --> 00:46:08,599
+¿Qué? ¡Ay!
+
+643
+00:46:16,983 --> 00:46:20,194
+Estas son las únicas personas
+frente a las que te voy a matar.
+
+644
+00:46:30,454 --> 00:46:32,373
+Pero, primero,
+tengo unas preguntas.
+
+645
+00:46:34,292 --> 00:46:36,794
+Sé por qué hago esto
+con gente como tú,
+
+646
+00:46:36,919 --> 00:46:41,215
+pero ¿qué ganas tú
+matando a gente mientras duerme?
+
+647
+00:46:41,340 --> 00:46:43,384
+¿Dónde está la gratificación en eso?
+
+648
+00:46:45,594 --> 00:46:46,929
+Claro.
+
+649
+00:46:47,972 --> 00:46:50,850
+- No ves más allá del asesinato.
+- Dime.
+
+650
+00:46:51,684 --> 00:46:54,437
+- Tengo curiosidad.
+- ¿Qué preferirías que hiciera?
+
+651
+00:46:54,812 --> 00:46:56,939
+¿Despertarlos
+para una charla sincera?
+
+652
+00:46:57,356 --> 00:46:58,482
+¿Por qué no?
+
+653
+00:46:58,607 --> 00:47:00,901
+¡No me importa lo que piensan!
+
+654
+00:47:02,278 --> 00:47:03,529
+No son nada.
+
+655
+00:47:05,031 --> 00:47:06,907
+Los observo por días.
+
+656
+00:47:08,117 --> 00:47:09,702
+Ni siquiera saben que estoy ahí.
+
+657
+00:47:11,287 --> 00:47:14,749
+Sostengo sus destinos
+en mis manos.
+
+658
+00:47:15,291 --> 00:47:16,751
+¡Como un dios!
+
+659
+00:47:18,836 --> 00:47:22,423
+Hasta el día en que decido
+que es el momento adecuado,
+
+660
+00:47:23,215 --> 00:47:24,759
+se los quito todo.
+
+661
+00:47:24,884 --> 00:47:26,260
+Pero ¿cómo puedes ser su dios
+
+662
+00:47:26,385 --> 00:47:29,430
+cuando ni siquiera saben
+qué pasa o quién lo hace?
+
+663
+00:47:30,139 --> 00:47:31,599
+Puede que no lo sepan.
+
+664
+00:47:32,683 --> 00:47:34,143
+Pero sus familias lo saben.
+
+665
+00:47:35,061 --> 00:47:36,145
+Sus amigos.
+
+666
+00:47:36,729 --> 00:47:38,022
+Sienten el dolor.
+
+667
+00:47:38,689 --> 00:47:40,066
+Nunca se recuperan.
+
+668
+00:47:46,739 --> 00:47:48,491
+Todos piensan
+
+669
+00:47:48,616 --> 00:47:52,787
+que estas relaciones
+hacen sus vidas mejores.
+
+670
+00:47:53,079 --> 00:47:55,206
+Pero en realidad los hace débiles.
+
+671
+00:47:55,331 --> 00:47:56,415
+Vulnerables.
+
+672
+00:47:57,333 --> 00:47:59,251
+Los libero de esa mentira.
+
+673
+00:48:01,003 --> 00:48:03,214
+Es el regalo
+que les doy a todas mis víctimas.
+
+674
+00:48:09,887 --> 00:48:11,389
+Sabía que entenderías.
+
+675
+00:48:11,847 --> 00:48:13,140
+¿A eso le llamas un regalo?
+
+676
+00:48:18,187 --> 00:48:19,397
+Ray...
+
+677
+00:48:21,023 --> 00:48:24,068
+eres un asesino despiadado
+y sin escrúpulos.
+
+678
+00:48:24,902 --> 00:48:26,821
+No le estás haciendo
+ningún favor a nadie
+
+679
+00:48:26,946 --> 00:48:28,656
+matándolos mientras duermen.
+
+680
+00:48:29,198 --> 00:48:31,700
+¿Preferirías que lo hiciera
+cuando están despiertos?
+
+681
+00:48:31,992 --> 00:48:33,202
+¿Hacerlos gritar?
+
+682
+00:48:33,869 --> 00:48:35,079
+¿Sentirlo?
+
+683
+00:48:37,039 --> 00:48:38,082
+No.
+
+684
+00:48:39,792 --> 00:48:41,544
+Lo que hago es piadoso.
+
+685
+00:48:41,669 --> 00:48:43,295
+¿Asesinato piadoso, eh?
+
+686
+00:48:50,177 --> 00:48:51,470
+No es mi estilo.
+
+687
+00:49:08,279 --> 00:49:10,406
+Yo creo en la justicia.
+
+688
+00:49:39,685 --> 00:49:41,061
+Santo cielo.
+
+689
+00:50:03,918 --> 00:50:05,419
+NO VAS A CREER LO QUE ENCONTRÉ.
+
+690
+00:50:08,714 --> 00:50:10,007
+<i>Misión cumplida.</i>
+
+691
+00:50:11,634 --> 00:50:13,219
+<i>Digamos que dos misiones.</i>
+
+692
+00:50:13,636 --> 00:50:16,180
+<i>Ray muerto, George salvado.</i>
+
+693
+00:50:58,847 --> 00:51:00,849
+<i>Tren número 4 con destino al Bronx.</i>
+
+694
+00:51:00,975 --> 00:51:02,893
+<i>Apártense de las puertas, por favor.</i>
+
+695
+00:51:31,088 --> 00:51:33,674
+<i>Solía ser que el único lugar
+donde podía ser honesto:</i>
+
+696
+00:51:33,799 --> 00:51:36,594
+<i>mi cuarto de matar
+con una víctima.</i>
+
+697
+00:51:39,680 --> 00:51:42,683
+<i>Alguien que se llevaría
+mis secretos a la tumba.</i>
+
+698
+00:51:44,685 --> 00:51:47,354
+<i>Dejar entrar a cualquier otro
+era demasiado peligroso.</i>
+
+699
+00:52:04,830 --> 00:52:07,916
+<i>Sin ataduras se sentía
+más simple, más limpio.</i>
+
+700
+00:52:09,001 --> 00:52:10,753
+<i>Pero mi vida ha cambiado.</i>
+
+701
+00:52:11,211 --> 00:52:14,506
+<i>Hoy habría sido imposible
+sin Charley, sin Quinn.</i>
+
+702
+00:52:15,924 --> 00:52:19,386
+<i>Quizás debo decidir
+no preocuparme tanto por eso.</i>
+
+703
+00:52:29,521 --> 00:52:31,148
+Hola, amigo. ¿Qué hay?
+
+704
+00:52:31,774 --> 00:52:34,276
+¿Cómo te fue con el Desconocido
+de Ojos Somnolientos?
+
+705
+00:52:34,735 --> 00:52:36,236
+¿De verdad quieres saber?
+
+706
+00:52:37,696 --> 00:52:38,697
+Sí.
+
+707
+00:52:41,116 --> 00:52:42,576
+Bueno, me encargué de él.
+
+708
+00:52:43,494 --> 00:52:45,829
+Y salvé a una
+de sus víctimas potenciales.
+
+709
+00:52:46,288 --> 00:52:47,623
+Lo haces sonar tan fácil.
+
+710
+00:52:48,624 --> 00:52:49,625
+No lo fue.
+
+711
+00:52:51,001 --> 00:52:53,504
+Sí, aun así,
+tuviste un día mejor que el mío.
+
+712
+00:52:56,090 --> 00:52:57,633
+Pregúntale por qué.
+
+713
+00:53:01,303 --> 00:53:03,389
+- ¿Qué pasó?
+- <i>Nada.</i>
+
+714
+00:53:04,306 --> 00:53:07,810
+Estuvimos revisando el caso del FBK,
+no llegamos a nada, y...
+
+715
+00:53:08,977 --> 00:53:11,855
+Fuiste la mejor pista del día
+y ni siquiera puedo decírselos.
+
+716
+00:53:12,231 --> 00:53:14,858
+Así que ahora el FBK sigue suelto.
+
+717
+00:53:15,317 --> 00:53:17,194
+<i>Y el puto Destripador. O sea,</i>
+
+718
+00:53:17,820 --> 00:53:19,613
+es como, ¿cuál es el puto punto?
+
+719
+00:53:21,990 --> 00:53:23,200
+Lo entiendo.
+
+720
+00:53:24,451 --> 00:53:26,495
+¿Así era en Miami Metro?
+
+721
+00:53:28,747 --> 00:53:31,166
+Tuvimos nuestra cuota
+de casos frustrantes.
+
+722
+00:53:31,709 --> 00:53:32,960
+Eso es...
+
+723
+00:53:36,964 --> 00:53:39,800
+Eso es justo por lo que
+Harry hizo lo que hizo.
+
+724
+00:53:40,300 --> 00:53:41,510
+Conmigo.
+
+725
+00:53:42,678 --> 00:53:44,263
+- ¿De verdad?
+- <i>Sí.</i>
+
+726
+00:53:44,847 --> 00:53:47,099
+Para los que
+se escapan por las grietas.
+
+727
+00:53:48,600 --> 00:53:51,145
+La justicia necesita ayuda a veces.
+
+728
+00:53:56,608 --> 00:53:57,818
+Correcto.
+
+729
+00:54:00,446 --> 00:54:01,780
+Ahora duérmete.
+
+730
+00:54:01,905 --> 00:54:04,366
+La NYPD va a necesitar
+a su mejor policía novato
+
+731
+00:54:04,491 --> 00:54:05,909
+en su mejor forma mañana.
+
+732
+00:54:07,327 --> 00:54:08,203
+Sí.
+
+733
+00:54:08,871 --> 00:54:10,497
+Sí. Gracias, papá.
+
+734
+00:54:25,429 --> 00:54:27,598
+<i>Uno menos, falta uno.</i>
+
+735
+00:54:38,358 --> 00:54:41,695
+<i>Partidor de Mandíbulas,
+bienvenido a Nueva York.</i>
+
+736
+00:54:42,196 --> 00:54:45,365
+<i>Charley y yo tendremos
+una bienvenida muy especial</i>
+
+737
+00:54:45,491 --> 00:54:46,408
+<i>solo para ti.</i>
+
+738
+00:54:48,202 --> 00:54:51,079
+Traducción y subtítulos
+por Macias Group International
