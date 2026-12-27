@@ -383,5 +383,23 @@
         "last_seen": 1798375762427
       }
     ]
+  },
+  {
+    "email": "cristianestremor947@gmail.com",
+    "name": "Cdbless",
+    "password_salt": "1b54e5cf8c2aec1648bbe780df66a81a",
+    "password_hash": "0799a2a101f4ec4a200026307e2786be2b8dd57234b363658c49178fc513bdc9",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798375782853,
+    "devices": [
+      {
+        "device_id": "da9d2bc4941c7455",
+        "device_name": "ALT-NX3",
+        "last_seen": 1798375782853
+      }
+    ]
   }
 ]
