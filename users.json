@@ -437,5 +437,23 @@
         "last_seen": 1798377541632
       }
     ]
+  },
+  {
+    "email": "nike.06avengers@gmail.com",
+    "name": "Edwin",
+    "password_salt": "c0c1a23ff4e6c17433fa9d63286ca1fc",
+    "password_hash": "10948b9ef567b3fab52dc0902494e83e7f6e16bc940a8643e9e793af259ef7fe",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798377726371,
+    "devices": [
+      {
+        "device_id": "5fbbd1192ad159cd",
+        "device_name": "25078PC3EG",
+        "last_seen": 1798377726371
+      }
+    ]
   }
 ]
