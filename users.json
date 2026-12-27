@@ -308,10 +308,18 @@
     "name": "Fernando",
     "password_salt": "49a77cb73d7dc60e61bdf7d7d3eafb3e",
     "password_hash": "134711915d662e86d3089534af1242d7f3d23ddbd035465be62c62caa2a1f645",
-    "is_premium": false,
-    "expires_at": 0,
-    "activated_code": "",
-    "code_history": [],
+    "is_premium": true,
+    "expires_at": 1800942256985,
+    "activated_code": "GP-ANUP-84NK",
+    "code_history": [
+      {
+        "code": "GP-ANUP-84NK",
+        "tier": "standard",
+        "days": 30,
+        "note": "BOT_PROMO (promo_1) · proprono36@gmail.com",
+        "used_at": 1798350256985
+      }
+    ],
     "created_at": 1798350184939,
     "devices": [
       {
@@ -319,6 +327,7 @@
         "device_name": "BLK-LX9",
         "last_seen": 1798350184939
       }
-    ]
+    ],
+    "tier": "standard"
   }
 ]
