@@ -494,5 +494,23 @@
     "code_history": [],
     "created_at": 1798380282340,
     "devices": []
+  },
+  {
+    "email": "eliacim.cabrales@gmail.com",
+    "name": "Eliacim",
+    "password_salt": "12005ebe0fe0bf73c268b949f272d18f",
+    "password_hash": "0196ca059907a3df7122398750cc46ae9bbc474ed4b0c08803c03d34f230b444",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798382896953,
+    "devices": [
+      {
+        "device_id": "aa17350583decc3a",
+        "device_name": "V2405A",
+        "last_seen": 1798382896953
+      }
+    ]
   }
 ]
