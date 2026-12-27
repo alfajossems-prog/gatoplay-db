@@ -474,13 +474,7 @@
       }
     ],
     "created_at": 1798380152091,
-    "devices": [
-      {
-        "device_id": "33ab1b80d0d2f0f1",
-        "device_name": "23073RPBFL",
-        "last_seen": 1798380152091
-      }
-    ],
+    "devices": [],
     "tier": "standard"
   },
   {
