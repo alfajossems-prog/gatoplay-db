@@ -526,5 +526,23 @@
       }
     ],
     "tier": "premium"
+  },
+  {
+    "email": "jijosi6995@indoroot.com",
+    "name": "jijosi6995",
+    "password_salt": "ff198de4b52af0fa1cf63b4af3cfc2ee",
+    "password_hash": "040c1c9bc745aae7b0739f9c9507c93d1d698be1a6f76fedf49ea20f753afb00",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798398211715,
+    "devices": [
+      {
+        "device_id": "f92989e860f3902b",
+        "device_name": "SM-S9210",
+        "last_seen": 1798398211715
+      }
+    ]
   }
 ]
