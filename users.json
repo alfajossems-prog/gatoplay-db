@@ -302,5 +302,23 @@
         "last_seen": 1798343367270
       }
     ]
+  },
+  {
+    "email": "proprono36@gmail.com",
+    "name": "Fernando",
+    "password_salt": "49a77cb73d7dc60e61bdf7d7d3eafb3e",
+    "password_hash": "134711915d662e86d3089534af1242d7f3d23ddbd035465be62c62caa2a1f645",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798350184939,
+    "devices": [
+      {
+        "device_id": "e78c09929b22b71a",
+        "device_name": "BLK-LX9",
+        "last_seen": 1798350184939
+      }
+    ]
   }
 ]
