@@ -76,14 +76,21 @@
   },
   {
     "code": "GP-ANUP-84NK",
-    "note": "BOT_PROMO",
+    "note": "BOT_PROMO (promo_1) · proprono36@gmail.com",
     "status": "active",
     "days": 30,
     "device_id": "",
     "email": "",
     "created_by": "GatoPlay",
     "created_at": "2026-12-12T18:10:57.429Z",
-    "expires_at": "2027-01-11T18:10:57.429Z"
+    "expires_at": "",
+    "is_promo": true,
+    "tier": "standard",
+    "bound_email": "proprono36@gmail.com",
+    "bound_device_id": "e78c09929b22b71a",
+    "bound_tg_id": "662097841",
+    "promo_campaign_id": "promo_1",
+    "assigned_at": 1798350198941
   },
   {
     "code": "GP-Z9GG-9622",
