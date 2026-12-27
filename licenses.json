@@ -178,7 +178,7 @@
   },
   {
     "code": "GP-REWY-E3NP",
-    "note": "VENTA_1M",
+    "note": "VENTA_1M · TG:6587172166",
     "tier": "premium",
     "status": "active",
     "days": 30,
@@ -187,7 +187,10 @@
     "email": "",
     "created_by": "GatoPlay",
     "created_at": "2026-12-27T07:07:22.848Z",
-    "expires_at": ""
+    "expires_at": "",
+    "bound_tg_id": "6587172166",
+    "sale_plan": "prem_1m",
+    "assigned_at": 1798383944088
   },
   {
     "code": "GP-BMU8-TTHH",
