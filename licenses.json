@@ -1,5 +1,18 @@
 [
   {
+    "code": "GP-9EU9-Z9GQ",
+    "note": "BOT_PROMO",
+    "tier": "standard",
+    "status": "active",
+    "days": 30,
+    "is_promo": true,
+    "device_id": "",
+    "email": "",
+    "created_by": "GatoPlay",
+    "created_at": "2026-12-27T07:07:45.770Z",
+    "expires_at": ""
+  },
+  {
     "code": "GP-GH6X-4VWG",
     "note": "VENTA_3M",
     "tier": "premium",
