@@ -1,0 +1,6693 @@
+1
+00:01:54,104 --> 00:01:55,229
+<font face="sans-serif" size="71">¿Hoy es jueves?</font>
+
+2
+00:01:56,604 --> 00:01:57,437
+<font face="sans-serif" size="71">No.</font>
+
+3
+00:01:58,354 --> 00:02:00,396
+<font face="sans-serif" size="71">Podemos tener ganas
+otro día, ¿no?</font>
+
+4
+00:02:00,479 --> 00:02:01,896
+<font face="sans-serif" size="71">Ah, claro, por supuesto.</font>
+
+5
+00:02:01,979 --> 00:02:04,062
+<font face="sans-serif" size="71">No quise... Discúlpame.</font>
+
+6
+00:02:04,146 --> 00:02:06,437
+<font face="sans-serif" size="71">Por supuesto que después de un tiempo
+se vuelve una monserga.</font>
+
+7
+00:02:06,521 --> 00:02:08,187
+<font face="sans-serif" size="71">19 años de matrimonio...</font>
+
+8
+00:02:10,895 --> 00:02:14,021
+<font face="sans-serif" size="71">- ¿Cómo lo hacen los demás?
+- Pues ni idea.</font>
+
+9
+00:02:14,104 --> 00:02:16,354
+<font face="sans-serif" size="71">Tal vez no haya nada que hacer,
+hay que aceptar el desgaste.</font>
+
+10
+00:02:16,437 --> 00:02:18,646
+<font face="sans-serif" size="71">No, no digas eso.</font>
+
+11
+00:02:20,646 --> 00:02:22,271
+<font face="sans-serif" size="71">¿Y si hacemos juegos de rol?</font>
+
+12
+00:02:22,354 --> 00:02:24,146
+<font face="sans-serif" size="71">- ¿Juegos de rol?
+- Sí.</font>
+
+13
+00:02:24,229 --> 00:02:26,854
+<font face="sans-serif" size="71">Mira, como que somos
+tú y yo, pero...</font>
+
+14
+00:02:26,937 --> 00:02:28,646
+<font face="sans-serif" size="71">Pero... ¡otros!</font>
+
+15
+00:02:29,562 --> 00:02:32,604
+<font face="sans-serif" size="71">- Pero ¿quién te gustaría que fuera?
+- Pues hay que pensarlo.</font>
+
+16
+00:02:33,021 --> 00:02:35,687
+<font face="sans-serif" size="71">Solo se me han ocurrido
+cosas básicas.</font>
+
+17
+00:02:37,187 --> 00:02:38,729
+<font face="sans-serif" size="71">¿Un mecánico?</font>
+
+18
+00:02:39,229 --> 00:02:40,896
+<font face="sans-serif" size="71">- ¡Un policía!
+- Sí...</font>
+
+19
+00:02:40,979 --> 00:02:42,021
+<font face="sans-serif" size="71">Un bombero...</font>
+
+20
+00:02:42,104 --> 00:02:44,396
+<font face="sans-serif" size="71">Un bombero,
+vendrías a apagar mi fuego.</font>
+
+21
+00:02:44,937 --> 00:02:47,646
+<font face="sans-serif" size="71">¿No preferirías acostarte
+con un bombero de verdad?</font>
+
+22
+00:02:47,729 --> 00:02:48,812
+<font face="sans-serif" size="71">No entiendes nada.</font>
+
+23
+00:02:49,771 --> 00:02:51,979
+<font face="sans-serif" size="71">Me chocas,
+no haces ningún esfuerzo.</font>
+
+24
+00:02:52,062 --> 00:02:53,562
+<font face="sans-serif" size="71">Quiero hacerlo contigo.</font>
+
+25
+00:02:55,979 --> 00:02:56,979
+<font face="sans-serif" size="71">Anda,</font>
+
+26
+00:02:57,771 --> 00:02:58,771
+<font face="sans-serif" size="71">¿lo intentamos?</font>
+
+27
+00:02:58,854 --> 00:03:00,729
+<font face="sans-serif" size="71">No, no creo
+que me salga muy bien.</font>
+
+28
+00:03:00,812 --> 00:03:02,312
+<font face="sans-serif" size="71">Sí, sí, sí.</font>
+
+29
+00:03:02,396 --> 00:03:04,687
+<font face="sans-serif" size="71">Tampoco es que tengas
+que ser un gran actor.</font>
+
+30
+00:03:05,437 --> 00:03:07,312
+<font face="sans-serif" size="71">Seguro lo harás muy bien.</font>
+
+31
+00:03:07,812 --> 00:03:09,604
+<font face="sans-serif" size="71">Bueno ya, buenas noches.</font>
+
+32
+00:03:11,646 --> 00:03:12,979
+<font face="sans-serif" size="71">LUDOFILIA</font>
+
+33
+00:03:13,062 --> 00:03:16,479
+<font face="sans-serif" size="71">EXCITARSE CON LA IDEA
+DE JUGAR UN ROL</font>
+
+34
+00:03:42,312 --> 00:03:43,979
+<font face="sans-serif" size="71">- Buenas noches, señora.
+- Buenas noches, oficial.</font>
+
+35
+00:03:44,062 --> 00:03:46,021
+<font face="sans-serif" size="71">- Por favor, apague el motor.
+- Sí.</font>
+
+36
+00:03:46,937 --> 00:03:48,521
+<font face="sans-serif" size="71">¿Sabe por qué la detuve?</font>
+
+37
+00:03:49,521 --> 00:03:50,771
+<font face="sans-serif" size="71">No.</font>
+
+38
+00:03:50,854 --> 00:03:53,229
+<font face="sans-serif" size="71">Circula con un faro descompuesto.</font>
+
+39
+00:03:53,312 --> 00:03:54,521
+<font face="sans-serif" size="71">Es muy peligroso.</font>
+
+40
+00:03:54,604 --> 00:03:56,854
+<font face="sans-serif" size="71">Tarjeta de circulación
+y licencia, por favor.</font>
+
+41
+00:03:57,521 --> 00:03:59,437
+<font face="sans-serif" size="71">¡Ah! No las traigo.</font>
+
+42
+00:03:59,521 --> 00:04:01,062
+<font face="sans-serif" size="71">- ¿No?
+- No traigo nada.</font>
+
+43
+00:04:01,146 --> 00:04:03,604
+<font face="sans-serif" size="71">Entonces salga del vehículo señora.</font>
+
+44
+00:04:12,937 --> 00:04:16,145
+<font face="sans-serif" size="71">¿Le parece chistoso poner en riesgo
+la vida de los demás?</font>
+
+45
+00:04:16,229 --> 00:04:17,145
+<font face="sans-serif" size="71">No.</font>
+
+46
+00:04:18,312 --> 00:04:20,562
+<font face="sans-serif" size="71">La voy a tener que multar.</font>
+
+47
+00:04:23,312 --> 00:04:25,646
+<font face="sans-serif" size="71">¿No nos podremos arreglar?</font>
+
+48
+00:04:25,729 --> 00:04:27,312
+<font face="sans-serif" size="71">- ¿Ah sí?
+- Sí.</font>
+
+49
+00:04:27,854 --> 00:04:28,896
+<font face="sans-serif" size="71">¡Así!</font>
+
+50
+00:04:53,437 --> 00:04:55,937
+<font face="sans-serif" size="71">- De verdad me la creí, eh...
+- ¿Sí?</font>
+
+51
+00:04:56,021 --> 00:04:58,187
+<font face="sans-serif" size="71">Te salió perfecto.</font>
+
+52
+00:04:58,271 --> 00:04:59,854
+<font face="sans-serif" size="71">Gracias.</font>
+
+53
+00:05:02,521 --> 00:05:04,937
+<font face="sans-serif" size="71">Sigo sin creer
+que alquilaste un uniforme.</font>
+
+54
+00:05:05,021 --> 00:05:06,896
+<font face="sans-serif" size="71">No tenían el de teniente.</font>
+
+55
+00:05:07,437 --> 00:05:09,812
+<font face="sans-serif" size="71">La próxima vez seré el teniente.</font>
+
+56
+00:05:09,896 --> 00:05:10,979
+<font face="sans-serif" size="71">Sí...</font>
+
+57
+00:05:11,354 --> 00:05:12,396
+<font face="sans-serif" size="71">Teniente.</font>
+
+58
+00:05:13,396 --> 00:05:16,021
+<font face="sans-serif" size="71">Guardando su arma en su funda.</font>
+
+59
+00:05:17,229 --> 00:05:19,437
+<font face="sans-serif" size="71">...y en el marco
+de la decisión del BCE</font>
+
+60
+00:05:19,521 --> 00:05:22,021
+<font face="sans-serif" size="71">de posponer el aumento
+de tasas hasta 2020,</font>
+
+61
+00:05:22,104 --> 00:05:25,854
+<font face="sans-serif" size="71">al mismo tiempo que lanzan una nueva gama
+de préstamos gigantes.</font>
+
+62
+00:05:25,937 --> 00:05:27,396
+<font face="sans-serif" size="71">Muchas acciones,</font>
+
+63
+00:05:27,479 --> 00:05:30,271
+<font face="sans-serif" size="71">de entre las cuales AXA,
+no se salvarán.</font>
+
+64
+00:05:30,354 --> 00:05:32,687
+<font face="sans-serif" size="71">Y con las dos últimas TLTROS,</font>
+
+65
+00:05:32,771 --> 00:05:37,229
+<font face="sans-serif" size="71">observamos la misma baja
+en el mercado sudamericano.</font>
+
+66
+00:05:37,771 --> 00:05:39,646
+<font face="sans-serif" size="71">Nuestro objetivo principal.</font>
+
+67
+00:05:41,146 --> 00:05:42,104
+<font face="sans-serif" size="71">¿Lebrun?</font>
+
+68
+00:05:42,187 --> 00:05:44,229
+<font face="sans-serif" size="71">¿No te interesa
+lo que estoy diciendo?</font>
+
+69
+00:05:44,312 --> 00:05:45,312
+<font face="sans-serif" size="71">Sí, sí.</font>
+
+70
+00:05:46,062 --> 00:05:48,354
+<font face="sans-serif" size="71">De hecho, estaba pensando</font>
+
+71
+00:05:48,437 --> 00:05:51,354
+<font face="sans-serif" size="71">en un nuevo software
+de datos cruzados</font>
+
+72
+00:05:51,771 --> 00:05:53,021
+<font face="sans-serif" size="71">para la contabilidad.</font>
+
+73
+00:05:53,104 --> 00:05:54,937
+<font face="sans-serif" size="71">Bien. Está bien.</font>
+
+74
+00:05:56,062 --> 00:05:57,812
+<font face="sans-serif" size="71">Pero no estamos en eso.</font>
+
+75
+00:05:57,896 --> 00:05:59,646
+<font face="sans-serif" size="71">Concéntrate, Lebrun.</font>
+
+76
+00:06:01,229 --> 00:06:03,146
+<font face="sans-serif" size="71">¿Qué estás haciendo?</font>
+
+77
+00:06:03,229 --> 00:06:05,021
+<font face="sans-serif" size="71">Y tú, ¿qué haces aquí?</font>
+
+78
+00:06:05,104 --> 00:06:06,854
+<font face="sans-serif" size="71">¿No tendrías que estar
+en casa de Rayan?</font>
+
+79
+00:06:06,937 --> 00:06:09,896
+<font face="sans-serif" size="71">Perdió sus llaves.
+Estamos esperando a su mamá.</font>
+
+80
+00:06:09,979 --> 00:06:14,021
+<font face="sans-serif" size="71">Ok, pero ¿no puedes
+esperar en el parque con él?</font>
+
+81
+00:06:14,104 --> 00:06:16,021
+<font face="sans-serif" size="71">No, olvídalo,
+está lleno de niños gritando.</font>
+
+82
+00:06:16,104 --> 00:06:18,437
+<font face="sans-serif" size="71">¿Sabes qué? Ve a uno
+de esos “juegos de escape” con Rayan.</font>
+
+83
+00:06:18,521 --> 00:06:21,521
+<font face="sans-serif" size="71">-Sí, pero no tengo dinero.
+-Mira...</font>
+
+84
+00:06:22,396 --> 00:06:23,812
+<font face="sans-serif" size="71">Toma.</font>
+
+85
+00:06:25,187 --> 00:06:27,604
+<font face="sans-serif" size="71">- ¿De verdad?
+- Sí, anda, ve a divertirte.</font>
+
+86
+00:06:27,687 --> 00:06:29,979
+<font face="sans-serif" size="71">- ¡Súper!
+- Pásenla bien.</font>
+
+87
+00:06:30,062 --> 00:06:31,979
+<font face="sans-serif" size="71">- Bueno, adiós.
+- Adiós.</font>
+
+88
+00:07:33,021 --> 00:07:35,729
+<font face="sans-serif" size="71">- Hola, doctor.
+- Sra. Pécheux, adelante por favor.</font>
+
+89
+00:07:37,979 --> 00:07:40,521
+<font face="sans-serif" size="71">Disculpe mi retraso,
+mi secretaria tuvo que ausentarse.</font>
+
+90
+00:07:40,604 --> 00:07:42,021
+<font face="sans-serif" size="71">Su hija está enferma.</font>
+
+91
+00:07:43,854 --> 00:07:45,312
+<font face="sans-serif" size="71">Nada grave, espero.</font>
+
+92
+00:07:45,396 --> 00:07:48,229
+<font face="sans-serif" size="71">No, no. Solo una cistitis.
+Le receté Fosfomicina.</font>
+
+93
+00:07:48,312 --> 00:07:51,187
+<font face="sans-serif" size="71">Por favor, espere dos minutos.</font>
+
+94
+00:07:51,812 --> 00:07:52,729
+<font face="sans-serif" size="71">Sí.</font>
+
+95
+00:08:06,729 --> 00:08:07,979
+<font face="sans-serif" size="71">Nos toca.</font>
+
+96
+00:08:09,062 --> 00:08:10,312
+<font face="sans-serif" size="71">Nos toca.</font>
+
+97
+00:08:20,062 --> 00:08:22,146
+<font face="sans-serif" size="71">Se le ve muy bien
+esa bata, doctor.</font>
+
+98
+00:08:22,229 --> 00:08:25,479
+<font face="sans-serif" size="71">Recibí los resultados
+de sus análisis.</font>
+
+99
+00:08:25,562 --> 00:08:26,396
+<font face="sans-serif" size="71">¿Ya?</font>
+
+100
+00:08:27,271 --> 00:08:29,896
+<font face="sans-serif" size="71">¿No necesita examinarme
+más a profundidad?</font>
+
+101
+00:08:29,979 --> 00:08:31,437
+<font face="sans-serif" size="71">No, no hace falta.</font>
+
+102
+00:08:31,521 --> 00:08:35,604
+<font face="sans-serif" size="71">Son bastante claros y me temo
+que no son buenas noticias.</font>
+
+103
+00:08:37,020 --> 00:08:38,854
+<font face="sans-serif" size="71">Sin duda es que he sido...</font>
+
+104
+00:08:39,229 --> 00:08:41,520
+<font face="sans-serif" size="71">Muy, muy traviesa...</font>
+
+105
+00:08:41,604 --> 00:08:42,895
+<font face="sans-serif" size="71">Y merezco...</font>
+
+106
+00:08:42,979 --> 00:08:44,354
+<font face="sans-serif" size="71">Usted tiene hepatitis.</font>
+
+107
+00:08:47,937 --> 00:08:48,896
+<font face="sans-serif" size="71">¿Qué?</font>
+
+108
+00:08:48,979 --> 00:08:53,437
+<font face="sans-serif" size="71">Hepatitis. Es una inflamación
+crónica del hígado, causada por...</font>
+
+109
+00:08:53,521 --> 00:08:55,187
+<font face="sans-serif" size="71">Sí, sí entiendo.</font>
+
+110
+00:08:55,271 --> 00:08:58,687
+<font face="sans-serif" size="71">Pero eso no es muy sexy, doctor.</font>
+
+111
+00:08:58,771 --> 00:09:01,854
+<font face="sans-serif" size="71">No, claro que no.
+Especialmente la Hepatitis C.</font>
+
+112
+00:09:01,937 --> 00:09:05,729
+<font face="sans-serif" size="71">Así que le voy a recetar
+un antiviral muy potente.</font>
+
+113
+00:09:06,104 --> 00:09:10,521
+<font face="sans-serif" size="71">Es un medicamento bastante caro
+pero se le puede reembolsar.</font>
+
+114
+00:09:10,604 --> 00:09:11,771
+<font face="sans-serif" size="71">¿Tiene seguro?</font>
+
+115
+00:09:13,021 --> 00:09:14,687
+<font face="sans-serif" size="71">Sí, sí tengo.</font>
+
+116
+00:09:15,146 --> 00:09:17,729
+<font face="sans-serif" size="71">Menos mal.
+¿Me permite su tarjeta del seguro?</font>
+
+117
+00:09:19,479 --> 00:09:20,771
+<font face="sans-serif" size="71">No la traigo.</font>
+
+118
+00:09:20,854 --> 00:09:23,562
+<font face="sans-serif" size="71">No se preocupe,
+nos podemos arreglar.</font>
+
+119
+00:09:23,646 --> 00:09:27,562
+<font face="sans-serif" size="71">Tráigala la próxima vez,
+y paga todo en una sola vez.</font>
+
+120
+00:09:27,646 --> 00:09:30,937
+<font face="sans-serif" size="71">La veo en tres semanas
+para ver cómo sigue.</font>
+
+121
+00:09:31,021 --> 00:09:33,604
+<font face="sans-serif" size="71">Puede ser
+que le dé dolor de cabeza</font>
+
+122
+00:09:33,687 --> 00:09:37,396
+<font face="sans-serif" size="71">o incluso vómito,
+pero es mejor eso que la cirrosis.</font>
+
+123
+00:09:39,854 --> 00:09:40,812
+<font face="sans-serif" size="71">Tenga.</font>
+
+124
+00:09:42,354 --> 00:09:43,854
+<font face="sans-serif" size="71">No entiendo, Vincent.</font>
+
+125
+00:09:43,937 --> 00:09:47,229
+<font face="sans-serif" size="71">Quédate en el personaje,
+si no vamos a tener que volver a empezar.</font>
+
+126
+00:09:47,312 --> 00:09:49,062
+<font face="sans-serif" size="71">Pero se supone
+que esto nos debe excitar.</font>
+
+127
+00:09:49,729 --> 00:09:51,229
+<font face="sans-serif" size="71">¿Por qué tengo hepatitis?</font>
+
+128
+00:09:52,229 --> 00:09:53,979
+<font face="sans-serif" size="71">Sí, lo admito...</font>
+
+129
+00:09:56,021 --> 00:09:57,104
+<font face="sans-serif" size="71">¡Espera!</font>
+
+130
+00:09:57,437 --> 00:09:58,437
+<font face="sans-serif" size="71">Imagínate.</font>
+
+131
+00:09:58,937 --> 00:10:04,062
+<font face="sans-serif" size="71">Tuviste un accidente de auto terrible
+y llegas al hospital en coma</font>
+
+132
+00:10:04,146 --> 00:10:06,437
+<font face="sans-serif" size="71">con una fractura en el cráneo.</font>
+
+133
+00:10:06,896 --> 00:10:09,479
+<font face="sans-serif" size="71">Revisé todos los procedimientos
+de Urgencias.</font>
+
+134
+00:10:09,562 --> 00:10:10,521
+<font face="sans-serif" size="71">Sí, qué bien.</font>
+
+135
+00:10:10,604 --> 00:10:14,479
+<font face="sans-serif" size="71">¿Y cómo me voy a venir yo
+si estoy en coma?</font>
+
+136
+00:10:15,479 --> 00:10:19,479
+<font face="sans-serif" size="71">¿Por qué dos seres que viven juntos
+deben terminar odiándose?</font>
+
+137
+00:10:19,562 --> 00:10:22,021
+<font face="sans-serif" size="71">Pues para comprarse
+una seguridad externa,</font>
+
+138
+00:10:22,104 --> 00:10:24,312
+<font face="sans-serif" size="71">el mundo pide
+un precio muy alto:</font>
+
+139
+00:10:24,396 --> 00:10:27,312
+<font face="sans-serif" size="71">La destrucción permanente
+de la personalidad.</font>
+
+140
+00:10:27,771 --> 00:10:29,729
+<font face="sans-serif" size="71">No tengo nada
+que reprocharte, Marianne.</font>
+
+141
+00:10:29,812 --> 00:10:31,437
+<font face="sans-serif" size="71">Es solo que todo se...</font>
+
+142
+00:10:31,521 --> 00:10:34,104
+<font face="sans-serif" size="71">Ok, está bien,
+no te preocupes Gaël.</font>
+
+143
+00:10:34,187 --> 00:10:35,146
+<font face="sans-serif" size="71">Estuvo muy bien.</font>
+
+144
+00:10:35,229 --> 00:10:37,354
+<font face="sans-serif" size="71">Ismène, puedes regresar a sentarte.</font>
+
+145
+00:10:37,437 --> 00:10:39,479
+<font face="sans-serif" size="71">Gaël, perfecto.
+Estuvieron impecables.</font>
+
+146
+00:10:39,562 --> 00:10:41,646
+<font face="sans-serif" size="71">¿Ven? Eso es lo que importa.</font>
+
+147
+00:10:41,729 --> 00:10:44,229
+<font face="sans-serif" size="71">Trabajar en personajes
+que son lejanos a ustedes.</font>
+
+148
+00:10:47,687 --> 00:10:49,437
+<font face="sans-serif" size="71">A ver tú, el nuevo.</font>
+
+149
+00:10:50,562 --> 00:10:52,229
+<font face="sans-serif" size="71">- ¿Yo?
+- ¿Me repites tu nombre?</font>
+
+150
+00:10:52,896 --> 00:10:54,312
+<font face="sans-serif" size="71">Vincent Lebrun.</font>
+
+151
+00:10:54,396 --> 00:10:57,479
+<font face="sans-serif" size="71">Vincent es suficiente.
+No estamos en primaria.</font>
+
+152
+00:10:58,521 --> 00:10:59,687
+<font face="sans-serif" size="71">Levántate por favor.</font>
+
+153
+00:11:02,187 --> 00:11:06,229
+<font face="sans-serif" size="71">Y ponte al centro del escenario,
+por favor. Sí, sí.</font>
+
+154
+00:11:06,646 --> 00:11:07,937
+<font face="sans-serif" size="71">Ahora, Vincent.</font>
+
+155
+00:11:08,354 --> 00:11:11,729
+<font face="sans-serif" size="71">Quiero que interpretes
+la versión totalmente opuesta a ti.</font>
+
+156
+00:11:13,271 --> 00:11:15,229
+<font face="sans-serif" size="71">No, no, no.</font>
+
+157
+00:11:15,312 --> 00:11:17,187
+<font face="sans-serif" size="71">Alto. Sin pensarlo.</font>
+
+158
+00:11:17,646 --> 00:11:18,521
+<font face="sans-serif" size="71">Sé.</font>
+
+159
+00:12:07,104 --> 00:12:09,062
+<font face="sans-serif" size="71">Vincent, Vincent, Vincent.</font>
+
+160
+00:12:09,146 --> 00:12:11,104
+<font face="sans-serif" size="71">¡Oh! ¡Oh! ¡Vincent!</font>
+
+161
+00:12:12,146 --> 00:12:13,146
+<font face="sans-serif" size="71">Perdón.</font>
+
+162
+00:12:18,271 --> 00:12:19,521
+<font face="sans-serif" size="71">¿No estás dormido?</font>
+
+163
+00:12:22,771 --> 00:12:23,896
+<font face="sans-serif" size="71">¿Qué?</font>
+
+164
+00:12:24,521 --> 00:12:26,271
+<font face="sans-serif" size="71">¿No estás dormido?</font>
+
+165
+00:12:26,354 --> 00:12:28,354
+<font face="sans-serif" size="71">No, estoy viendo La Casa de Papel.</font>
+
+166
+00:12:28,437 --> 00:12:29,937
+<font face="sans-serif" size="71">¿Qué es eso?</font>
+
+167
+00:12:30,021 --> 00:12:33,271
+<font face="sans-serif" size="71">Es sobre unos ladrones con máscaras
+y nombres de ciudades que roban</font>
+
+168
+00:12:33,354 --> 00:12:35,062
+<font face="sans-serif" size="71">un banco con un profesor extraño
+que se quiere vengar.</font>
+
+169
+00:12:35,146 --> 00:12:36,562
+<font face="sans-serif" size="71">Es en España.</font>
+
+170
+00:12:36,646 --> 00:12:37,521
+<font face="sans-serif" size="71">Ah ok.</font>
+
+171
+00:12:41,437 --> 00:12:42,271
+<font face="sans-serif" size="71">Siéntate.</font>
+
+172
+00:12:47,979 --> 00:12:50,479
+<font face="sans-serif" size="71">Está bien que te intereses
+en lo audiovisual.</font>
+
+173
+00:12:52,604 --> 00:12:54,021
+<font face="sans-serif" size="71">Tal vez,</font>
+
+174
+00:12:54,396 --> 00:12:55,854
+<font face="sans-serif" size="71">más adelante,</font>
+
+175
+00:12:56,479 --> 00:12:58,604
+<font face="sans-serif" size="71">me acompañes a los rodajes.</font>
+
+176
+00:13:00,146 --> 00:13:01,187
+<font face="sans-serif" size="71">¿Qué?</font>
+
+177
+00:13:10,771 --> 00:13:12,729
+<font face="sans-serif" size="71">Sigue tus sueños, hijo.</font>
+
+178
+00:13:14,604 --> 00:13:16,312
+<font face="sans-serif" size="71">¿Acaso sabes...</font>
+
+179
+00:13:17,604 --> 00:13:19,187
+<font face="sans-serif" size="71">en el fondo...</font>
+
+180
+00:13:22,187 --> 00:13:24,146
+<font face="sans-serif" size="71">qué es lo que en verdad te apasiona?</font>
+
+181
+00:13:30,604 --> 00:13:32,396
+<font face="sans-serif" size="71">Aún no lo sabes</font>
+
+182
+00:13:32,479 --> 00:13:34,354
+<font face="sans-serif" size="71">y eso es lo bonito.</font>
+
+183
+00:13:35,729 --> 00:13:37,104
+<font face="sans-serif" size="71">Buenas noches, mi niño.</font>
+
+184
+00:13:40,562 --> 00:13:41,604
+<font face="sans-serif" size="71">Sí.</font>
+
+185
+00:13:45,479 --> 00:13:46,979
+<font face="sans-serif" size="71">A este se le zafó un tornillo.</font>
+
+186
+00:13:56,729 --> 00:13:58,146
+<font face="sans-serif" size="71">¿Vincent?</font>
+
+187
+00:14:09,271 --> 00:14:10,562
+<font face="sans-serif" size="71">¿Vincent?</font>
+
+188
+00:14:13,229 --> 00:14:14,146
+<font face="sans-serif" size="71">¡Vincent!</font>
+
+189
+00:14:15,271 --> 00:14:17,687
+<font face="sans-serif" size="71">Ah, hola. Disculpe.</font>
+
+190
+00:14:18,604 --> 00:14:21,937
+<font face="sans-serif" size="71">No la oí.
+Vaya fuga la que tiene ahí.</font>
+
+191
+00:14:22,021 --> 00:14:23,604
+<font face="sans-serif" size="71">¿Qué haces?</font>
+
+192
+00:14:23,687 --> 00:14:27,021
+<font face="sans-serif" size="71">Hay que cambiar el tubo.
+Y yo, tengo muchos tubos.</font>
+
+193
+00:14:27,562 --> 00:14:30,396
+<font face="sans-serif" size="71">- ¿Quieres mi tubote?
+- Basta, Vincent.</font>
+
+194
+00:14:30,479 --> 00:14:33,687
+<font face="sans-serif" size="71">¡Maxime está arriba
+y hay agua por todos lados, no puede ser!</font>
+
+195
+00:14:33,771 --> 00:14:35,687
+<font face="sans-serif" size="71">Sí, pero, señora...</font>
+
+196
+00:14:36,062 --> 00:14:38,146
+<font face="sans-serif" size="71">¡Mira nada más este relajo!
+¡Cierra eso!</font>
+
+197
+00:14:39,854 --> 00:14:42,562
+<font face="sans-serif" size="71">- ¡Ciérralo!
+- Bueno, está bien, ya.</font>
+
+198
+00:14:43,437 --> 00:14:44,771
+<font face="sans-serif" size="71">Qué aburrida.</font>
+
+199
+00:14:45,354 --> 00:14:47,604
+<font face="sans-serif" size="71">No te gusta la hepatitis.
+No te gusta la fuga.</font>
+
+200
+00:14:47,687 --> 00:14:49,187
+<font face="sans-serif" size="71">Yo lo hago para darte gusto.</font>
+
+201
+00:14:49,271 --> 00:14:52,354
+<font face="sans-serif" size="71">Le llamé a Janusz esta mañana
+para que me ayudara con el acento polaco.</font>
+
+202
+00:14:52,437 --> 00:14:54,812
+<font face="sans-serif" size="71">¡Y ahora perforé
+este tubo para nada!</font>
+
+203
+00:14:54,896 --> 00:14:58,187
+<font face="sans-serif" size="71">¿Perforaste un tubo?
+¿Pero eres tonto o te haces?</font>
+
+204
+00:14:58,271 --> 00:15:01,896
+<font face="sans-serif" size="71">Cuando la hagas de bombero,
+¿vas a incendiar la casa o qué?</font>
+
+205
+00:15:01,979 --> 00:15:04,146
+<font face="sans-serif" size="71">No, no.
+Solo le estoy echando ganas.</font>
+
+206
+00:15:04,229 --> 00:15:07,146
+<font face="sans-serif" size="71">Dicen que Brando en El Padrino
+se metía Kleenex a la boca.</font>
+
+207
+00:15:07,229 --> 00:15:10,521
+<font face="sans-serif" size="71">Pero no, eran cáscaras de limón
+que le sabían amargas</font>
+
+208
+00:15:10,604 --> 00:15:12,604
+<font face="sans-serif" size="71">y le permitían
+interpretar mejor el desdén.</font>
+
+209
+00:15:12,687 --> 00:15:13,771
+<font face="sans-serif" size="71">¡Un genio!</font>
+
+210
+00:15:15,021 --> 00:15:15,937
+<font face="sans-serif" size="71">Así.</font>
+
+211
+00:15:23,062 --> 00:15:25,229
+<font face="sans-serif" size="71">Pero ¿qué te pasa?</font>
+
+212
+00:15:25,604 --> 00:15:27,854
+<font face="sans-serif" size="71">¿Tú crees que Coppola vendría
+a nuestra cocina</font>
+
+213
+00:15:27,937 --> 00:15:30,104
+<font face="sans-serif" size="71">para ofrecerte un papel
+en una película?</font>
+
+214
+00:15:30,187 --> 00:15:32,729
+<font face="sans-serif" size="71">Despierta Vincent.
+Tienes 50 años y eres contador.</font>
+
+215
+00:15:33,312 --> 00:15:36,771
+<font face="sans-serif" size="71">Qué mala eres por decirme eso.
+Es verdad, pero es cruel.</font>
+
+216
+00:15:37,146 --> 00:15:39,562
+<font face="sans-serif" size="71">Llama a Janusz para que venga
+a reparar esto.</font>
+
+217
+00:15:39,646 --> 00:15:42,271
+<font face="sans-serif" size="71">Porque me niego a despertar
+en este relajo.</font>
+
+218
+00:15:47,312 --> 00:15:50,812
+<font face="sans-serif" size="71">Puede sonar trillado,
+pero para todo lo relacionado</font>
+
+219
+00:15:50,896 --> 00:15:53,479
+<font face="sans-serif" size="71">con las emociones,
+somos unos analfabetas.</font>
+
+220
+00:15:53,562 --> 00:15:56,896
+<font face="sans-serif" size="71">¿Por qué no permitirnos
+ser felices y alegres?</font>
+
+221
+00:15:58,396 --> 00:16:00,687
+<font face="sans-serif" size="71">Imagínate.
+Estaríamos bien juntos.</font>
+
+222
+00:16:00,771 --> 00:16:04,521
+<font face="sans-serif" size="71">Toda mi vida he sido
+tan razonable, moderado, tibio.</font>
+
+223
+00:16:04,937 --> 00:16:08,396
+<font face="sans-serif" size="71">No digas eso, al contrario,
+pienso que eres muy temerario.</font>
+
+224
+00:16:08,979 --> 00:16:10,521
+<font face="sans-serif" size="71">¿Los molesto?</font>
+
+225
+00:16:11,729 --> 00:16:13,104
+<font face="sans-serif" size="71">¿Y tú?</font>
+
+226
+00:16:13,187 --> 00:16:15,312
+<font face="sans-serif" size="71">¿Discutimos e inmediatamente
+traes a una chica a la casa?</font>
+
+227
+00:16:15,396 --> 00:16:17,854
+<font face="sans-serif" size="71">¡Para nada!
+Estamos ensayando.</font>
+
+228
+00:16:17,937 --> 00:16:19,312
+<font face="sans-serif" size="71">¿Ensayando qué?</font>
+
+229
+00:16:20,812 --> 00:16:23,604
+<font face="sans-serif" size="71">Te presento a Ismène,
+mi compañera de clase.</font>
+
+230
+00:16:23,687 --> 00:16:24,687
+<font face="sans-serif" size="71">Hola, señora.</font>
+
+231
+00:16:26,146 --> 00:16:28,521
+<font face="sans-serif" size="71">- ¿Cuál clase?
+- Studio 14.</font>
+
+232
+00:16:28,604 --> 00:16:31,104
+<font face="sans-serif" size="71">Debe estar orgullosa,
+su marido es muy talentoso.</font>
+
+233
+00:16:32,479 --> 00:16:35,229
+<font face="sans-serif" size="71">¿No estás en el trabajo?
+¿Te tomaste el día?</font>
+
+234
+00:16:35,854 --> 00:16:36,687
+<font face="sans-serif" size="71">No.</font>
+
+235
+00:16:37,271 --> 00:16:38,271
+<font face="sans-serif" size="71">¿Cómo que no?</font>
+
+236
+00:16:39,562 --> 00:16:41,229
+<font face="sans-serif" size="71">Me tomé...</font>
+
+237
+00:16:41,312 --> 00:16:42,562
+<font face="sans-serif" size="71">Un poco más que un día.</font>
+
+238
+00:16:43,771 --> 00:16:45,021
+<font face="sans-serif" size="71">¿Entonces?</font>
+
+239
+00:16:45,104 --> 00:16:48,104
+<font face="sans-serif" size="71">¡No me digas que te tomaste
+tu última semana de vacaciones!</font>
+
+240
+00:16:48,187 --> 00:16:49,604
+<font face="sans-serif" size="71">Un poco más todavía.</font>
+
+241
+00:16:50,562 --> 00:16:51,937
+<font face="sans-serif" size="71">¿Más de una semana?</font>
+
+242
+00:16:52,437 --> 00:16:53,479
+<font face="sans-serif" size="71">Renuncié.</font>
+
+243
+00:16:54,146 --> 00:16:55,146
+<font face="sans-serif" size="71">¿Qué?</font>
+
+244
+00:16:55,771 --> 00:16:57,687
+<font face="sans-serif" size="71">¡Te volviste completamente loco!</font>
+
+245
+00:16:58,521 --> 00:17:00,771
+<font face="sans-serif" size="71">Disculpen, creo que mejor me voy.</font>
+
+246
+00:17:01,354 --> 00:17:02,437
+<font face="sans-serif" size="71">Sí, gracias.</font>
+
+247
+00:17:02,521 --> 00:17:05,604
+<font face="sans-serif" size="71">No, no hemos terminado.
+Vamos a seguir, vamos a trabajar.</font>
+
+248
+00:17:07,520 --> 00:17:10,312
+<font face="sans-serif" size="71">No, no. Ya no te entiendo.</font>
+
+249
+00:17:10,395 --> 00:17:11,437
+<font face="sans-serif" size="71">No.</font>
+
+250
+00:17:14,729 --> 00:17:17,979
+<font face="sans-serif" size="71">- Bueno, vamos a volver a sentarnos.
+- ¿Y si tomamos un descanso?</font>
+
+251
+00:17:18,062 --> 00:17:19,145
+<font face="sans-serif" size="71">No, no...</font>
+
+252
+00:17:21,687 --> 00:17:23,770
+<font face="sans-serif" size="71">Toda mi vida he sido</font>
+
+253
+00:17:23,854 --> 00:17:25,562
+<font face="sans-serif" size="71">moderado, tibio...</font>
+
+254
+00:17:26,937 --> 00:17:29,271
+<font face="sans-serif" size="71">- Tibio.
+- No... No diga eso.</font>
+
+255
+00:17:29,354 --> 00:17:31,354
+<font face="sans-serif" size="71">Al contrario,
+yo lo encuentro muy temerario.</font>
+
+256
+00:17:31,937 --> 00:17:35,271
+<font face="sans-serif" size="71">Estás muy emocionado con el teatro
+pero te va a durar seis meses.</font>
+
+257
+00:17:35,354 --> 00:17:36,646
+<font face="sans-serif" size="71">Lo sabes muy bien.</font>
+
+258
+00:17:36,729 --> 00:17:39,687
+<font face="sans-serif" size="71">Nunca te comprometes.
+Dejas todo para después.</font>
+
+259
+00:17:39,771 --> 00:17:41,687
+<font face="sans-serif" size="71">Hace un año que tienes
+que arreglar la persiana.</font>
+
+260
+00:17:42,437 --> 00:17:45,646
+<font face="sans-serif" size="71">No, pero esto es distinto.
+Puedo sentirlo, es palpable.</font>
+
+261
+00:17:45,729 --> 00:17:49,937
+<font face="sans-serif" size="71">¿Y qué te impide seguir trabajando
+y vivir tu pasión,</font>
+
+262
+00:17:50,021 --> 00:17:51,312
+<font face="sans-serif" size="71">como dices,</font>
+
+263
+00:17:51,771 --> 00:17:52,937
+<font face="sans-serif" size="71">pero aparte?</font>
+
+264
+00:17:53,021 --> 00:17:55,729
+<font face="sans-serif" size="71">No... no quiero vivir “aparte”.</font>
+
+265
+00:17:55,812 --> 00:17:59,229
+<font face="sans-serif" size="71">Ya no quiero vivir “aparte”
+de mi vida nunca.</font>
+
+266
+00:17:59,312 --> 00:18:00,521
+<font face="sans-serif" size="71">Se acabó.</font>
+
+267
+00:18:00,854 --> 00:18:05,146
+<font face="sans-serif" size="71">Me tengo que ir a París.
+Ahí sucede todo. Los castings, todo.</font>
+
+268
+00:18:05,604 --> 00:18:07,729
+<font face="sans-serif" size="71">¿Qué me estás diciendo?</font>
+
+269
+00:18:11,229 --> 00:18:12,646
+<font face="sans-serif" size="71">¿Quieres que nos separemos?</font>
+
+270
+00:18:14,104 --> 00:18:15,062
+<font face="sans-serif" size="71">No.</font>
+
+271
+00:18:17,687 --> 00:18:19,729
+<font face="sans-serif" size="71">No nos estamos entendiendo.</font>
+
+272
+00:18:23,062 --> 00:18:24,521
+<font face="sans-serif" size="71">Seamos honestos.</font>
+
+273
+00:18:24,896 --> 00:18:27,979
+<font face="sans-serif" size="71">Me doy cuenta de que a ti
+también te falta algo.</font>
+
+274
+00:18:28,062 --> 00:18:29,187
+<font face="sans-serif" size="71">No lo sé...</font>
+
+275
+00:18:32,146 --> 00:18:33,604
+<font face="sans-serif" size="71">Esto no hubiera pasado</font>
+
+276
+00:18:33,687 --> 00:18:37,187
+<font face="sans-serif" size="71">si hubiéramos continuado con la posición
+de misionero de los jueves.</font>
+
+277
+00:19:16,687 --> 00:19:18,562
+<font face="sans-serif" size="71">¿Estás seguro que es esta noche?</font>
+
+278
+00:19:18,646 --> 00:19:21,021
+<font face="sans-serif" size="71">Sí, me dijo que era
+en el episodio de hoy.</font>
+
+279
+00:19:22,521 --> 00:19:23,937
+<font face="sans-serif" size="71">¿Aparte de eso, está bien?</font>
+
+280
+00:19:24,771 --> 00:19:26,937
+<font face="sans-serif" size="71">Sí, pues está trabajando.</font>
+
+281
+00:19:28,104 --> 00:19:30,479
+<font face="sans-serif" size="71">Asiste a castings. Le gusta.</font>
+
+282
+00:19:32,604 --> 00:19:33,854
+<font face="sans-serif" size="71">¡Ahí está, mira!</font>
+
+283
+00:19:38,646 --> 00:19:40,062
+<font face="sans-serif" size="71">Fue muy rápido.</font>
+
+284
+00:19:40,146 --> 00:19:42,104
+<font face="sans-serif" size="71">¡Se ve muy bien en la tele!</font>
+
+285
+00:19:42,187 --> 00:19:43,729
+<font face="sans-serif" size="71">Mándale un mensaje.</font>
+
+286
+00:19:45,062 --> 00:19:46,812
+<font face="sans-serif" size="71">Dile que estuvo súper.</font>
+
+287
+00:19:46,896 --> 00:19:48,646
+<font face="sans-serif" size="71">- Ok.
+- ¿Querida?</font>
+
+288
+00:19:49,562 --> 00:19:50,854
+<font face="sans-serif" size="71">¿Has visto mis llaves?</font>
+
+289
+00:19:50,937 --> 00:19:53,146
+<font face="sans-serif" size="71">- Sobre la mesa.
+- Ah, sí, gracias.</font>
+
+290
+00:19:54,771 --> 00:19:57,396
+<font face="sans-serif" size="71">Bueno, entonces, ¿ya salió?
+¿Estuvo bien?</font>
+
+291
+00:19:57,729 --> 00:19:58,979
+<font face="sans-serif" size="71">Estuvo muy bien.</font>
+
+292
+00:20:00,271 --> 00:20:01,687
+<font face="sans-serif" size="71">Cuídate mucho.</font>
+
+293
+00:20:03,146 --> 00:20:05,187
+<font face="sans-serif" size="71">Tranquila, esta noche
+solo son rondas.</font>
+
+294
+00:20:05,521 --> 00:20:07,104
+<font face="sans-serif" size="71">Adiós Max, buenas noches.</font>
+
+295
+00:20:07,187 --> 00:20:08,146
+<font face="sans-serif" size="71">Adiós.</font>
+
+296
+00:20:11,854 --> 00:20:13,396
+<font face="sans-serif" size="71">¿Ya puedo ver mi película?</font>
+
+297
+00:20:13,771 --> 00:20:15,062
+<font face="sans-serif" size="71">Sí, sí, adelante.</font>
+
+298
+00:20:17,396 --> 00:20:18,437
+<font face="sans-serif" size="71">¡Rayos!</font>
+
+299
+00:20:18,521 --> 00:20:21,604
+<font face="sans-serif" size="71">Se me olvidó recoger
+mi vestido verde de la tintorería.</font>
+
+300
+00:20:21,687 --> 00:20:24,729
+<font face="sans-serif" size="71">Y mañana tengo
+llamada hasta las 8 pm.</font>
+
+301
+00:20:25,437 --> 00:20:27,312
+<font face="sans-serif" size="71">Y el domingo está cerrado.</font>
+
+302
+00:20:27,687 --> 00:20:29,646
+<font face="sans-serif" size="71">Tal vez el lunes en la mañana,
+antes de ir a trabajar.</font>
+
+303
+00:20:29,729 --> 00:20:31,979
+<font face="sans-serif" size="71">O mejor cancelo la comida
+con Hélène mañana.</font>
+
+304
+00:20:32,062 --> 00:20:34,312
+<font face="sans-serif" size="71">Ya van dos veces que le cancelo.</font>
+
+305
+00:20:34,396 --> 00:20:36,104
+<font face="sans-serif" size="71">No, no puedo cancelarle.</font>
+
+306
+00:20:36,896 --> 00:20:38,687
+<font face="sans-serif" size="71">Además, tengo que hablar con ella,
+es importante.</font>
+
+307
+00:20:38,771 --> 00:20:41,312
+<font face="sans-serif" size="71">- ¿Te gusta, mi amor?
+- ¡Sí, me encanta!</font>
+
+308
+00:20:56,312 --> 00:20:57,646
+<font face="sans-serif" size="71">¡Carajo!</font>
+
+309
+00:21:00,146 --> 00:21:03,396
+<font face="sans-serif" size="71">Eso es lo que es muy raro.
+Solía ser increíble, al principio.</font>
+
+310
+00:21:03,479 --> 00:21:06,687
+<font face="sans-serif" size="71">Bastaba con que me mirara
+para que me prendiera. Pero ahora...</font>
+
+311
+00:21:06,771 --> 00:21:07,771
+<font face="sans-serif" size="71">No sé.</font>
+
+312
+00:21:08,187 --> 00:21:10,604
+<font face="sans-serif" size="71">Desde que tratamos de tener un hijo,
+la pasión se apagó.</font>
+
+313
+00:21:10,687 --> 00:21:12,854
+<font face="sans-serif" size="71">Es normal,
+te estás presionando mucho.</font>
+
+314
+00:21:13,271 --> 00:21:14,812
+<font face="sans-serif" size="71">Seguro él se da cuenta, ¿no?</font>
+
+315
+00:21:17,146 --> 00:21:19,146
+<font face="sans-serif" size="71">No quiero lastimarlo.</font>
+
+316
+00:21:19,646 --> 00:21:22,854
+<font face="sans-serif" size="71">Lo amo tanto. Imagínate su cara
+si le digo que hace un año que finjo.</font>
+
+317
+00:21:23,854 --> 00:21:25,271
+<font face="sans-serif" size="71">¿Hace un año?</font>
+
+318
+00:21:25,812 --> 00:21:27,437
+<font face="sans-serif" size="71">Bueno, tal vez no un año…</font>
+
+319
+00:21:27,521 --> 00:21:29,854
+<font face="sans-serif" size="71">No, pero ya es urgente
+que hables con él.</font>
+
+320
+00:21:29,937 --> 00:21:33,062
+<font face="sans-serif" size="71">Si no, terminarás dejándolo
+y eso sí que le va doler.</font>
+
+321
+00:21:33,437 --> 00:21:35,604
+<font face="sans-serif" size="71">Es absurdo. Solo habla con él.</font>
+
+322
+00:21:35,687 --> 00:21:36,729
+<font face="sans-serif" size="71">Sí.</font>
+
+323
+00:21:37,354 --> 00:21:39,187
+<font face="sans-serif" size="71">¿Y tú, con Karim siempre te vienes?</font>
+
+324
+00:21:39,604 --> 00:21:40,979
+<font face="sans-serif" size="71">No, no…</font>
+
+325
+00:21:42,396 --> 00:21:44,187
+<font face="sans-serif" size="71">Pero sí muy seguido.</font>
+
+326
+00:21:45,646 --> 00:21:46,854
+<font face="sans-serif" size="71">Pero…</font>
+
+327
+00:21:46,937 --> 00:21:51,104
+<font face="sans-serif" size="71">Yo no sé cómo le haces,
+yo lo necesito si no, me marchito.</font>
+
+328
+00:21:53,562 --> 00:21:55,562
+<font face="sans-serif" size="71">Habla con él, en serio.</font>
+
+329
+00:21:56,437 --> 00:21:59,896
+<font face="sans-serif" size="71">¿Quién es la Bianca de papá?
+¿Quién?</font>
+
+330
+00:21:59,979 --> 00:22:02,271
+<font face="sans-serif" size="71">Eres tú, mi amor.</font>
+
+331
+00:22:02,354 --> 00:22:03,604
+<font face="sans-serif" size="71">¿Cómo está Hélène?</font>
+
+332
+00:22:04,062 --> 00:22:05,021
+<font face="sans-serif" size="71">Bien.</font>
+
+333
+00:22:06,437 --> 00:22:09,437
+<font face="sans-serif" size="71">- Cambiaron la pintura de su sala.
+- Ah, genial.</font>
+
+334
+00:22:09,854 --> 00:22:12,729
+<font face="sans-serif" size="71">Pero también hablamos de…</font>
+
+335
+00:22:13,646 --> 00:22:15,854
+<font face="sans-serif" size="71">Hablamos y pensé:</font>
+
+336
+00:22:16,312 --> 00:22:18,854
+<font face="sans-serif" size="71">- "Le tengo que decir".
+- Sí, dime.</font>
+
+337
+00:22:19,271 --> 00:22:22,437
+<font face="sans-serif" size="71">Sí. Es un poco
+vergonzoso, pero bueno.</font>
+
+338
+00:22:22,521 --> 00:22:24,354
+<font face="sans-serif" size="71">Sí, ok. Dime.</font>
+
+339
+00:22:24,437 --> 00:22:25,396
+<font face="sans-serif" size="71">¡Ruédate!</font>
+
+340
+00:22:26,146 --> 00:22:28,479
+<font face="sans-serif" size="71">¿Viste cómo se rodó?</font>
+
+341
+00:22:28,562 --> 00:22:30,854
+<font face="sans-serif" size="71">Es increíble.
+¡Es una cirquera esta perra!</font>
+
+342
+00:22:30,937 --> 00:22:33,437
+<font face="sans-serif" size="71">¡No puede ser, mi nena!
+¡No puede ser mi bebé!</font>
+
+343
+00:22:33,521 --> 00:22:34,771
+<font face="sans-serif" size="71">¡Qué lista eres!</font>
+
+344
+00:22:38,271 --> 00:22:39,604
+<font face="sans-serif" size="71">¡Bravo, mi Bianca, bravo!</font>
+
+345
+00:22:39,687 --> 00:22:41,479
+<font face="sans-serif" size="71">Disculpa. ¿Qué me decías?
+Te escucho, mi amor.</font>
+
+346
+00:22:41,562 --> 00:22:44,396
+<font face="sans-serif" size="71">Ah, pues mira,
+estábamos tomando el té</font>
+
+347
+00:22:44,479 --> 00:22:46,354
+<font face="sans-serif" size="71">nos pusimos a hablar de cosas,
+cosas un poco…</font>
+
+348
+00:22:46,437 --> 00:22:49,562
+<font face="sans-serif" size="71">Perdón, es Grimaud,
+tengo que contestar, perdón.</font>
+
+349
+00:22:49,646 --> 00:22:50,729
+<font face="sans-serif" size="71">Dos segundos.</font>
+
+350
+00:22:52,062 --> 00:22:53,896
+<font face="sans-serif" size="71">Es obvio que a ti,</font>
+
+351
+00:22:53,979 --> 00:22:55,896
+<font face="sans-serif" size="71">con solo tocarte, te excita.</font>
+
+352
+00:23:03,104 --> 00:23:04,396
+<font face="sans-serif" size="71">¿Qué pasa?</font>
+
+353
+00:23:04,479 --> 00:23:05,937
+<font face="sans-serif" size="71">Mierda.</font>
+
+354
+00:23:08,729 --> 00:23:09,937
+<font face="sans-serif" size="71">Cariño, dime.</font>
+
+355
+00:23:10,354 --> 00:23:12,229
+<font face="sans-serif" size="71">Mi prima, Laetitia.</font>
+
+356
+00:23:12,937 --> 00:23:14,354
+<font face="sans-serif" size="71">Tuvo un accidente.</font>
+
+357
+00:23:14,437 --> 00:23:15,937
+<font face="sans-serif" size="71">¡Ay, mi amor!</font>
+
+358
+00:23:16,021 --> 00:23:17,229
+<font face="sans-serif" size="71">Murió al instante.</font>
+
+359
+00:23:18,104 --> 00:23:19,312
+<font face="sans-serif" size="71">Mierda.</font>
+
+360
+00:23:20,646 --> 00:23:22,396
+<font face="sans-serif" size="71">Crecimos juntos.</font>
+
+361
+00:23:22,479 --> 00:23:23,687
+<font face="sans-serif" size="71">¡Cariño!</font>
+
+362
+00:23:23,771 --> 00:23:24,979
+<font face="sans-serif" size="71">Era como mi...</font>
+
+363
+00:23:25,937 --> 00:23:27,062
+<font face="sans-serif" size="71">¡Qué horror!</font>
+
+364
+00:23:27,146 --> 00:23:28,937
+<font face="sans-serif" size="71">- ¡Cariño!
+- ¡Horrible!</font>
+
+365
+00:23:29,021 --> 00:23:30,896
+<font face="sans-serif" size="71">Querido, aquí estoy.</font>
+
+366
+00:23:48,021 --> 00:23:49,146
+<font face="sans-serif" size="71">Aquí estoy.</font>
+
+367
+00:23:49,229 --> 00:23:50,562
+<font face="sans-serif" size="71">Aquí estoy.</font>
+
+368
+00:23:52,396 --> 00:23:53,521
+<font face="sans-serif" size="71">Tranquilo.</font>
+
+369
+00:24:16,312 --> 00:24:18,271
+<font face="sans-serif" size="71">DACRYFILIA</font>
+
+370
+00:24:18,354 --> 00:24:22,062
+<font face="sans-serif" size="71">EXCITARSE CON LAS LÁGRIMAS</font>
+
+371
+00:24:58,771 --> 00:25:00,062
+<font face="sans-serif" size="71">¿Cómo te sientes?</font>
+
+372
+00:25:00,812 --> 00:25:01,729
+<font face="sans-serif" size="71">Bien.</font>
+
+373
+00:25:02,854 --> 00:25:04,604
+<font face="sans-serif" size="71">Estoy preocupado por mi tía.</font>
+
+374
+00:25:04,687 --> 00:25:06,062
+<font face="sans-serif" size="71">Sí, entiendo.</font>
+
+375
+00:25:06,562 --> 00:25:08,604
+<font face="sans-serif" size="71">Pero ella sabe que cuenta contigo.</font>
+
+376
+00:25:08,687 --> 00:25:09,604
+<font face="sans-serif" size="71">Sí.</font>
+
+377
+00:25:09,687 --> 00:25:11,146
+<font face="sans-serif" size="71">Me impresionaste.</font>
+
+378
+00:25:11,646 --> 00:25:12,937
+<font face="sans-serif" size="71">¿De verdad?</font>
+
+379
+00:25:13,021 --> 00:25:14,229
+<font face="sans-serif" size="71">Sí.</font>
+
+380
+00:25:14,312 --> 00:25:16,021
+<font face="sans-serif" size="71">Permaneciste muy digno.</font>
+
+381
+00:25:16,854 --> 00:25:17,812
+<font face="sans-serif" size="71">No lloraste.</font>
+
+382
+00:25:20,062 --> 00:25:20,937
+<font face="sans-serif" size="71">No sé…</font>
+
+383
+00:25:23,562 --> 00:25:26,021
+<font face="sans-serif" size="71">Ahora estás conmigo, mi amor.</font>
+
+384
+00:25:26,854 --> 00:25:29,229
+<font face="sans-serif" size="71">Puedes expresar tu dolor.
+Debes hacerlo.</font>
+
+385
+00:25:29,604 --> 00:25:31,396
+<font face="sans-serif" size="71">Era alguien muy...</font>
+
+386
+00:25:31,771 --> 00:25:33,187
+<font face="sans-serif" size="71">Especial.</font>
+
+387
+00:25:34,771 --> 00:25:35,771
+<font face="sans-serif" size="71">Sí.</font>
+
+388
+00:25:39,396 --> 00:25:41,687
+<font face="sans-serif" size="71">Va a dejar un hueco inmenso.</font>
+
+389
+00:25:44,479 --> 00:25:46,604
+<font face="sans-serif" size="71">Hasta yo la voy a ex...</font>
+
+390
+00:25:51,937 --> 00:25:53,187
+<font face="sans-serif" size="71">Perdón.</font>
+
+391
+00:25:53,271 --> 00:25:54,604
+<font face="sans-serif" size="71">Perdona.</font>
+
+392
+00:26:03,562 --> 00:26:04,479
+<font face="sans-serif" size="71">No.</font>
+
+393
+00:26:05,396 --> 00:26:06,604
+<font face="sans-serif" size="71">No te preocupes.</font>
+
+394
+00:26:12,187 --> 00:26:13,396
+<font face="sans-serif" size="71">La adoraba.</font>
+
+395
+00:26:13,479 --> 00:26:15,187
+<font face="sans-serif" size="71">- La adoraba.
+- Lo sé.</font>
+
+396
+00:26:15,271 --> 00:26:16,854
+<font face="sans-serif" size="71">- La adoraba.
+- Lo sé.</font>
+
+397
+00:26:17,646 --> 00:26:18,979
+<font face="sans-serif" size="71">No pasa nada.</font>
+
+398
+00:26:21,771 --> 00:26:23,187
+<font face="sans-serif" size="71">No, por favor, vamos.</font>
+
+399
+00:26:23,271 --> 00:26:26,312
+<font face="sans-serif" size="71">Tenemos que ir.
+Todo el mundo nos está esperando.</font>
+
+400
+00:26:28,312 --> 00:26:30,021
+<font face="sans-serif" size="71">Enciende el auto, por favor.</font>
+
+401
+00:26:32,771 --> 00:26:34,271
+<font face="sans-serif" size="71">Es aquí a la izquierda.</font>
+
+402
+00:26:46,062 --> 00:26:48,229
+<font face="sans-serif" size="71">¿Me ayudas?
+Voy a hacer una fugazzeta.</font>
+
+403
+00:26:48,312 --> 00:26:49,646
+<font face="sans-serif" size="71">Sí, por supuesto.</font>
+
+404
+00:26:51,729 --> 00:26:52,646
+<font face="sans-serif" size="71">Gracias.</font>
+
+405
+00:26:55,604 --> 00:26:57,479
+<font face="sans-serif" size="71">¿Vemos una película esta noche?</font>
+
+406
+00:26:57,562 --> 00:26:58,979
+<font face="sans-serif" size="71">Sí, buena idea.</font>
+
+407
+00:26:59,062 --> 00:27:01,396
+<font face="sans-serif" size="71">¿Sabes que nunca vi
+La Lista de Schindler?</font>
+
+408
+00:27:01,479 --> 00:27:04,687
+<font face="sans-serif" size="71">¿Para hoy en la noche? ¿en serio?
+Es un poco pesada, ¿no?</font>
+
+409
+00:27:07,146 --> 00:27:10,812
+<font face="sans-serif" size="71">Y esa película.
+¿Quién me contó?</font>
+
+410
+00:27:10,896 --> 00:27:13,812
+<font face="sans-serif" size="71">El escocés que llega al hospital
+y está en coma.</font>
+
+411
+00:27:13,896 --> 00:27:17,812
+<font face="sans-serif" size="71">Y cuando despierta, toda su familia
+está muerta y a él le falta una pierna.</font>
+
+412
+00:27:19,729 --> 00:27:22,062
+<font face="sans-serif" size="71">¿Por qué no vemos alguna
+bobada, tipo X-Men?</font>
+
+413
+00:27:23,854 --> 00:27:25,812
+<font face="sans-serif" size="71">- Algo ligero.
+- Sí.</font>
+
+414
+00:27:42,979 --> 00:27:44,604
+<font face="sans-serif" size="71">¿Estás bien, aparte de eso?</font>
+
+415
+00:27:44,687 --> 00:27:47,646
+<font face="sans-serif" size="71">¿Cómo te sientes?
+¿No piensas mucho en ella?</font>
+
+416
+00:27:49,687 --> 00:27:52,479
+<font face="sans-serif" size="71">Ya han pasado cuatro días
+y no la mencionas.</font>
+
+417
+00:27:52,562 --> 00:27:54,646
+<font face="sans-serif" size="71">Me imagino que la extrañas.</font>
+
+418
+00:27:55,187 --> 00:27:57,146
+<font face="sans-serif" size="71">Intento no pensar en ella.</font>
+
+419
+00:27:57,771 --> 00:27:59,104
+<font face="sans-serif" size="71">Lo intento.</font>
+
+420
+00:28:00,562 --> 00:28:02,812
+<font face="sans-serif" size="71">¿Sabes?
+No debes arrepentirte de nada.</font>
+
+421
+00:28:02,896 --> 00:28:04,562
+<font face="sans-serif" size="71">¿Por qué dices eso?</font>
+
+422
+00:28:05,687 --> 00:28:09,062
+<font face="sans-serif" size="71">Dijiste que ella te mandó
+un mensaje esa mañana.</font>
+
+423
+00:28:09,146 --> 00:28:10,271
+<font face="sans-serif" size="71">La mañana que...</font>
+
+424
+00:28:11,104 --> 00:28:13,479
+<font face="sans-serif" size="71">Y que no tuviste tiempo de llamarla.</font>
+
+425
+00:28:15,021 --> 00:28:17,396
+<font face="sans-serif" size="71">- No podías saberlo.
+- ¿Saber qué?</font>
+
+426
+00:28:18,729 --> 00:28:23,396
+<font face="sans-serif" size="71">Pues que los bomberos tardarían
+tanto en extraer su cuerpo.</font>
+
+427
+00:28:27,979 --> 00:28:30,271
+<font face="sans-serif" size="71">Que estaría ahí, agonizando</font>
+
+428
+00:28:31,396 --> 00:28:33,562
+<font face="sans-serif" size="71">sola, durante dos horas.</font>
+
+429
+00:28:41,396 --> 00:28:44,187
+<font face="sans-serif" size="71">¿Es en serio?
+¿Qué estás haciendo?</font>
+
+430
+00:28:44,271 --> 00:28:46,312
+<font face="sans-serif" size="71">¡Nada! O sea...</font>
+
+431
+00:28:46,771 --> 00:28:49,479
+<font face="sans-serif" size="71">Pensé que te haría bien.</font>
+
+432
+00:28:50,062 --> 00:28:51,229
+<font face="sans-serif" size="71">¿Hacerme bien?</font>
+
+433
+00:28:51,312 --> 00:28:54,271
+<font face="sans-serif" size="71">Me estás hablando
+de mi prima muerta...</font>
+
+434
+00:28:54,354 --> 00:28:55,937
+<font face="sans-serif" size="71">¡Qué rara eres!</font>
+
+435
+00:28:56,854 --> 00:28:58,646
+<font face="sans-serif" size="71">¡En serio, qué rara eres!</font>
+
+436
+00:29:00,562 --> 00:29:01,812
+<font face="sans-serif" size="71">¡Perdón!</font>
+
+437
+00:29:01,896 --> 00:29:05,229
+<font face="sans-serif" size="71">Anda, vamos bebé.
+Ven mi bebé del amor.</font>
+
+438
+00:29:05,312 --> 00:29:07,896
+<font face="sans-serif" size="71">Voy a ir a pasear con Bianca.</font>
+
+439
+00:29:09,354 --> 00:29:13,479
+<font face="sans-serif" size="71">Nos va a hacer bien. Vamos
+a ver a tus amiguitos del parque.</font>
+
+440
+00:29:17,979 --> 00:29:20,562
+<font face="sans-serif" size="71">¿Entonces?
+¿Lista para un paseo?</font>
+
+441
+00:29:29,979 --> 00:29:31,062
+<font face="sans-serif" size="71">Solo por esta noche,</font>
+
+442
+00:29:31,146 --> 00:29:33,104
+<font face="sans-serif" size="71">te prometo que vengo a recogerla
+mañana por la mañana.</font>
+
+443
+00:29:33,854 --> 00:29:36,812
+<font face="sans-serif" size="71">No sé… Karim no es
+muy fan de los animales.</font>
+
+444
+00:29:36,896 --> 00:29:39,604
+<font face="sans-serif" size="71">No importa, enciérrala en el baño.</font>
+
+445
+00:29:39,687 --> 00:29:41,854
+<font face="sans-serif" size="71">Es muy limpia, te lo juro.</font>
+
+446
+00:29:42,229 --> 00:29:43,396
+<font face="sans-serif" size="71">¡Por favor!</font>
+
+447
+00:29:43,812 --> 00:29:46,187
+<font face="sans-serif" size="71">De verdad necesitamos
+una noche solos.</font>
+
+448
+00:29:46,896 --> 00:29:48,062
+<font face="sans-serif" size="71">Para reencontrarnos.</font>
+
+449
+00:29:48,146 --> 00:29:50,062
+<font face="sans-serif" size="71">¿En serio los molesta
+tanto la perrita?</font>
+
+450
+00:29:50,146 --> 00:29:51,479
+<font face="sans-serif" size="71">No, es solo que…</font>
+
+451
+00:29:51,562 --> 00:29:54,062
+<font face="sans-serif" size="71">cuando ella está ahí,
+él le da mucha atención.</font>
+
+452
+00:29:54,146 --> 00:29:56,062
+<font face="sans-serif" size="71">Como la adora...</font>
+
+453
+00:29:56,146 --> 00:29:59,771
+<font face="sans-serif" size="71">No te hace caso a ti
+y entonces no puedes...</font>
+
+454
+00:30:00,229 --> 00:30:01,271
+<font face="sans-serif" size="71">Exacto.</font>
+
+455
+00:30:02,021 --> 00:30:04,521
+<font face="sans-serif" size="71">¿Y por qué no empezaste por ahí?</font>
+
+456
+00:30:05,021 --> 00:30:07,229
+<font face="sans-serif" size="71">Por supuesto que sí,
+si es para eso.</font>
+
+457
+00:30:07,312 --> 00:30:08,979
+<font face="sans-serif" size="71">- ¿De verdad?
+- ¡Sí!</font>
+
+458
+00:30:09,687 --> 00:30:11,104
+<font face="sans-serif" size="71">- Gracias.
+- De nada.</font>
+
+459
+00:30:11,646 --> 00:30:14,437
+<font face="sans-serif" size="71">Pero ¿cómo es posible?
+¡No puede ser!</font>
+
+460
+00:30:15,521 --> 00:30:17,271
+<font face="sans-serif" size="71">¿Pero cómo que la puerta
+estaba abierta?</font>
+
+461
+00:30:17,354 --> 00:30:19,812
+<font face="sans-serif" size="71">Pues fui a buscar el correo,
+como siempre.</font>
+
+462
+00:30:19,896 --> 00:30:21,771
+<font face="sans-serif" size="71">Ella nunca me sigue.
+No sé qué pasó.</font>
+
+463
+00:30:21,854 --> 00:30:24,479
+<font face="sans-serif" size="71">¡Pero ya sabes
+que hay que cerrar la puerta!</font>
+
+464
+00:30:24,562 --> 00:30:28,396
+<font face="sans-serif" size="71">Lo siento mucho, cariño.
+Me siento terrible, me odio.</font>
+
+465
+00:30:30,187 --> 00:30:31,562
+<font face="sans-serif" size="71">¿Crees que se haya escapado?</font>
+
+466
+00:30:36,104 --> 00:30:38,312
+<font face="sans-serif" size="71">Espero que no la hayan atropellado.</font>
+
+467
+00:30:38,771 --> 00:30:40,854
+<font face="sans-serif" size="71">Basta, no digas eso.</font>
+
+468
+00:30:40,937 --> 00:30:44,354
+<font face="sans-serif" size="71">No, ha de estar asustada
+y buscándonos por todo el barrio.</font>
+
+469
+00:30:44,771 --> 00:30:45,812
+<font face="sans-serif" size="71">Voy a buscarla.</font>
+
+470
+00:30:45,896 --> 00:30:46,812
+<font face="sans-serif" size="71">¡Espera!</font>
+
+471
+00:30:48,354 --> 00:30:49,396
+<font face="sans-serif" size="71">No.</font>
+
+472
+00:30:50,354 --> 00:30:52,979
+<font face="sans-serif" size="71">Creo que es mejor
+que nos quedemos aquí</font>
+
+473
+00:30:53,354 --> 00:30:54,812
+<font face="sans-serif" size="71">por si regresa.</font>
+
+474
+00:30:56,062 --> 00:30:58,104
+<font face="sans-serif" size="71">- ¿No crees?
+- Pero ¿tú qué crees?</font>
+
+475
+00:30:58,187 --> 00:31:00,979
+<font face="sans-serif" size="71">¿Que me puedo quedar aquí
+esperando sin hacer nada?</font>
+
+476
+00:31:01,062 --> 00:31:02,271
+<font face="sans-serif" size="71">¡Es mi perra!</font>
+
+477
+00:31:13,146 --> 00:31:15,229
+<font face="sans-serif" size="71">SE BUSCA
+BIANCA</font>
+
+478
+00:31:24,521 --> 00:31:26,021
+<font face="sans-serif" size="71">Lo siento tanto.</font>
+
+479
+00:31:26,104 --> 00:31:27,812
+<font face="sans-serif" size="71">No es tu culpa.</font>
+
+480
+00:31:27,896 --> 00:31:30,771
+<font face="sans-serif" size="71">Hace mucho que debí poner una reja.</font>
+
+481
+00:31:34,562 --> 00:31:36,646
+<font face="sans-serif" size="71">Estoy segura
+que regresará mañana.</font>
+
+482
+00:31:37,062 --> 00:31:38,479
+<font face="sans-serif" size="71">Eso espero.</font>
+
+483
+00:31:39,437 --> 00:31:41,479
+<font face="sans-serif" size="71">¿Vienes a la cama?</font>
+
+484
+00:31:42,437 --> 00:31:44,187
+<font face="sans-serif" size="71">No puedo dormir.</font>
+
+485
+00:31:44,854 --> 00:31:48,354
+<font face="sans-serif" size="71">Toma. ¿Puedes pegar
+estos mañana en la mañana?</font>
+
+486
+00:31:51,187 --> 00:31:52,646
+<font face="sans-serif" size="71">¿Cómo que se escapó?</font>
+
+487
+00:31:52,729 --> 00:31:54,646
+<font face="sans-serif" size="71">No sé qué pasó.</font>
+
+488
+00:31:54,729 --> 00:31:57,604
+<font face="sans-serif" size="71">La quise poner en el baño,
+como me dijiste.</font>
+
+489
+00:31:57,687 --> 00:32:02,354
+<font face="sans-serif" size="71">Pero no quiso, se puso a chillar.
+Yo estaba fumando en la sala</font>
+
+490
+00:32:02,437 --> 00:32:06,312
+<font face="sans-serif" size="71">y Karim siempre abre la ventana
+por el olor y se escapó.</font>
+
+491
+00:32:06,396 --> 00:32:08,396
+<font face="sans-serif" size="71">¿Cómo es posible, Hélène?
+Esto es un desastre.</font>
+
+492
+00:32:08,479 --> 00:32:09,812
+<font face="sans-serif" size="71">Lo sé.
+Me siento muy mal.</font>
+
+493
+00:32:09,896 --> 00:32:13,729
+<font face="sans-serif" size="71">Me tienes que jurar que nunca
+le vas a hablar de esto a Romain.</font>
+
+494
+00:32:13,812 --> 00:32:16,021
+<font face="sans-serif" size="71">- ¿Qué? ¿Por qué?
+- Hélène, mírame.</font>
+
+495
+00:32:16,104 --> 00:32:18,979
+<font face="sans-serif" size="71">Prométemelo.
+Bianca nunca estuvo en tu casa, ¿ok?</font>
+
+496
+00:32:19,562 --> 00:32:22,021
+<font face="sans-serif" size="71">- Ok. Pero ¿no me puedes explicar?
+-No, no puedo.</font>
+
+497
+00:32:22,687 --> 00:32:25,604
+<font face="sans-serif" size="71">Me metiste en un lío, Hélène.</font>
+
+498
+00:32:25,687 --> 00:32:27,562
+<font face="sans-serif" size="71">No lo puedo creer.</font>
+
+499
+00:32:32,729 --> 00:32:33,771
+<font face="sans-serif" size="71">¡Beso!</font>
+
+500
+00:32:36,229 --> 00:32:37,812
+<font face="sans-serif" size="71">Qué tonta soy.</font>
+
+501
+00:32:59,646 --> 00:33:02,146
+<font face="sans-serif" size="71">Disculpen niños,
+¿no vieron un perro?</font>
+
+502
+00:33:02,604 --> 00:33:03,521
+<font face="sans-serif" size="71">¡No!</font>
+
+503
+00:33:13,437 --> 00:33:14,771
+<font face="sans-serif" size="71">Mi amor, ¿cómo estás?</font>
+
+504
+00:33:14,854 --> 00:33:15,812
+<font face="sans-serif" size="71">¿Dónde estás?</font>
+
+505
+00:33:17,521 --> 00:33:20,062
+<font face="sans-serif" size="71">Dando una vuelta por el barrio,
+por si la veo.</font>
+
+506
+00:33:20,146 --> 00:33:21,729
+<font face="sans-serif" size="71">¿Pegaste los carteles?</font>
+
+507
+00:33:22,646 --> 00:33:23,687
+<font face="sans-serif" size="71">Sí, todos.</font>
+
+508
+00:33:23,771 --> 00:33:27,396
+<font face="sans-serif" size="71">Perfecto. Trataré de llegar
+lo más temprano posible hoy.</font>
+
+509
+00:33:27,479 --> 00:33:28,521
+<font face="sans-serif" size="71">Ok.</font>
+
+510
+00:33:28,604 --> 00:33:29,854
+<font face="sans-serif" size="71">Te dejo, tengo una reunión.</font>
+
+511
+00:33:29,937 --> 00:33:31,437
+<font face="sans-serif" size="71">Ok. Nos vemos más tarde.</font>
+
+512
+00:33:31,937 --> 00:33:32,937
+<font face="sans-serif" size="71">Te amo.</font>
+
+513
+00:33:42,437 --> 00:33:43,979
+<font face="sans-serif" size="71">¡Disculpe, señora!</font>
+
+514
+00:33:50,646 --> 00:33:53,312
+<font face="sans-serif" size="71">Le dejo mi número, por si la ve.</font>
+
+515
+00:34:13,395 --> 00:34:14,979
+<font face="sans-serif" size="71">¿Dónde estabas?
+¿Por qué no contestas?</font>
+
+516
+00:34:15,062 --> 00:34:16,979
+<font face="sans-serif" size="71">Perdón,
+la busqué por todas partes.</font>
+
+517
+00:34:17,062 --> 00:34:18,895
+<font face="sans-serif" size="71">¿Y los carteles?
+¿Por qué no los pegaste?</font>
+
+518
+00:34:18,979 --> 00:34:20,854
+<font face="sans-serif" size="71">¿Me explicas?
+No hay ni uno en todo el barrio.</font>
+
+519
+00:34:22,479 --> 00:34:25,354
+<font face="sans-serif" size="71">Dime la verdad.
+¿Qué le hiciste a mi perra?</font>
+
+520
+00:34:25,437 --> 00:34:26,354
+<font face="sans-serif" size="71">Nada.</font>
+
+521
+00:34:26,437 --> 00:34:28,645
+<font face="sans-serif" size="71">Tienes un problema con Bianca.
+Estás celosa.</font>
+
+522
+00:34:28,729 --> 00:34:30,645
+<font face="sans-serif" size="71">Hiciste todo
+para que se escapara. ¡Dime!</font>
+
+523
+00:34:30,729 --> 00:34:32,395
+<font face="sans-serif" size="71">- ¡No!
+- Admítelo.</font>
+
+524
+00:34:32,479 --> 00:34:34,895
+<font face="sans-serif" size="71">No, la amo,
+me encanta cómo se quieren.</font>
+
+525
+00:34:34,979 --> 00:34:37,145
+<font face="sans-serif" size="71">¿Entonces por qué
+no pegaste los carteles?</font>
+
+526
+00:34:39,645 --> 00:34:42,354
+<font face="sans-serif" size="71">¿Podemos entrar?
+Quisiera tomar un poco de agua.</font>
+
+527
+00:34:52,354 --> 00:34:54,145
+<font face="sans-serif" size="71">Escúchame, por favor.</font>
+
+528
+00:34:54,229 --> 00:34:57,687
+<font face="sans-serif" size="71">Fue mi culpa.
+Debí habértelo dicho antes.</font>
+
+529
+00:34:57,771 --> 00:34:59,187
+<font face="sans-serif" size="71">Creo que tengo un problema.</font>
+
+530
+00:34:59,812 --> 00:35:00,896
+<font face="sans-serif" size="71">¿Un problema?</font>
+
+531
+00:35:01,812 --> 00:35:02,771
+<font face="sans-serif" size="71">Sí, yo...</font>
+
+532
+00:35:03,271 --> 00:35:04,854
+<font face="sans-serif" size="71">- Soy...
+- ¿Eres qué?</font>
+
+533
+00:35:08,062 --> 00:35:11,229
+<font face="sans-serif" size="71">Perdón, es difícil de decir.
+Creo que...</font>
+
+534
+00:35:12,187 --> 00:35:13,896
+<font face="sans-serif" size="71">Creo que estoy enferma.</font>
+
+535
+00:35:15,146 --> 00:35:16,604
+<font face="sans-serif" size="71">¿Cómo que enferma?</font>
+
+536
+00:35:18,396 --> 00:35:21,562
+<font face="sans-serif" size="71">Me da mucho miedo contártelo,
+te va a parecer...</font>
+
+537
+00:35:21,896 --> 00:35:23,187
+<font face="sans-serif" size="71">completamente...</font>
+
+538
+00:35:24,771 --> 00:35:27,187
+<font face="sans-serif" size="71">- Es un poco...
+- No me digas que...</font>
+
+539
+00:35:28,062 --> 00:35:29,729
+<font face="sans-serif" size="71">No me digas que tienes...</font>
+
+540
+00:35:29,812 --> 00:35:30,854
+<font face="sans-serif" size="71">¿Qué cosa?</font>
+
+541
+00:35:31,646 --> 00:35:33,729
+<font face="sans-serif" size="71">No me digas que tienes cáncer.</font>
+
+542
+00:35:34,937 --> 00:35:37,562
+<font face="sans-serif" size="71">Puede ser.
+Tal vez un pequeño cáncer.</font>
+
+543
+00:35:38,187 --> 00:35:41,062
+<font face="sans-serif" size="71">Pero no estamos 100% seguros.</font>
+
+544
+00:35:41,146 --> 00:35:43,021
+<font face="sans-serif" size="71">¿Qué significa
+un pequeño cáncer?</font>
+
+545
+00:35:43,104 --> 00:35:44,521
+<font face="sans-serif" size="71">No, pero...</font>
+
+546
+00:35:44,604 --> 00:35:47,854
+<font face="sans-serif" size="71">No mi amor, tú no, no ahora…</font>
+
+547
+00:35:51,396 --> 00:35:52,604
+<font face="sans-serif" size="71">¡No, Lisa!</font>
+
+548
+00:35:53,271 --> 00:35:55,187
+<font face="sans-serif" size="71">No te preocupes, cariño.</font>
+
+549
+00:35:55,271 --> 00:35:58,354
+<font face="sans-serif" size="71">Estoy contigo. Los dos juntos.
+Vamos a luchar.</font>
+
+550
+00:35:58,437 --> 00:35:59,396
+<font face="sans-serif" size="71">Sí.</font>
+
+551
+00:35:59,479 --> 00:36:01,854
+<font face="sans-serif" size="71">- Estoy contigo.
+- No te preocupes, ¿de acuerdo?</font>
+
+552
+00:36:01,937 --> 00:36:03,646
+<font face="sans-serif" size="71">- Tú eres mi ángel.
+- Sí.</font>
+
+553
+00:36:09,479 --> 00:36:11,146
+<font face="sans-serif" size="71">No te preocupes mi amor.</font>
+
+554
+00:36:11,937 --> 00:36:13,146
+<font face="sans-serif" size="71">No llores.</font>
+
+555
+00:36:13,937 --> 00:36:15,354
+<font face="sans-serif" size="71">Bueno...</font>
+
+556
+00:36:15,437 --> 00:36:17,271
+<font face="sans-serif" size="71">Sí... llora.</font>
+
+557
+00:36:32,062 --> 00:36:33,604
+<font face="sans-serif" size="71">Anda, ven.</font>
+
+558
+00:36:34,854 --> 00:36:36,187
+<font face="sans-serif" size="71">Está bien.</font>
+
+559
+00:36:37,062 --> 00:36:38,479
+<font face="sans-serif" size="71">¿Tienes un cigarro?</font>
+
+560
+00:36:38,562 --> 00:36:40,479
+<font face="sans-serif" size="71">Ya no fumas, basta.</font>
+
+561
+00:36:41,437 --> 00:36:43,354
+<font face="sans-serif" size="71">Vamos, no te preocupes.</font>
+
+562
+00:36:44,521 --> 00:36:46,354
+<font face="sans-serif" size="71">¿No lo podemos posponer?</font>
+
+563
+00:36:46,437 --> 00:36:48,437
+<font face="sans-serif" size="71">Es aquí junto. Basta.</font>
+
+564
+00:36:48,854 --> 00:36:50,104
+<font face="sans-serif" size="71">Vamos.</font>
+
+565
+00:36:50,187 --> 00:36:51,354
+<font face="sans-serif" size="71">Está bien.</font>
+
+566
+00:36:56,937 --> 00:36:58,104
+<font face="sans-serif" size="71">¡Por fin!</font>
+
+567
+00:36:58,187 --> 00:36:59,312
+<font face="sans-serif" size="71">¡Hola!</font>
+
+568
+00:36:59,396 --> 00:37:00,354
+<font face="sans-serif" size="71">Mi hermana.</font>
+
+569
+00:37:01,021 --> 00:37:03,146
+<font face="sans-serif" size="71">Hola. Mélanie. Encantada.</font>
+
+570
+00:37:03,229 --> 00:37:05,354
+<font face="sans-serif" size="71">Igualmente. Jean.</font>
+
+571
+00:37:05,437 --> 00:37:07,062
+<font face="sans-serif" size="71">Sí, me lo imaginé.</font>
+
+572
+00:37:10,646 --> 00:37:12,812
+<font face="sans-serif" size="71">Nos saludamos de beso, ¿no?</font>
+
+573
+00:37:16,812 --> 00:37:17,771
+<font face="sans-serif" size="71">Pues ven.</font>
+
+574
+00:37:18,771 --> 00:37:20,062
+<font face="sans-serif" size="71">Hola.</font>
+
+575
+00:37:20,146 --> 00:37:21,562
+<font face="sans-serif" size="71">- ¿Cómo estás?
+- Bien ¿y tú?</font>
+
+576
+00:37:21,646 --> 00:37:22,479
+<font face="sans-serif" size="71">Bien.</font>
+
+577
+00:37:22,937 --> 00:37:24,229
+<font face="sans-serif" size="71">SOROFILIA</font>
+
+578
+00:37:24,312 --> 00:37:26,479
+<font face="sans-serif" size="71">EXCITARSE CON LA HERMANA
+DEL SER AMADO</font>
+
+579
+00:37:26,854 --> 00:37:29,771
+<font face="sans-serif" size="71">Sophie nos dijo que trabaja
+para una publicación.</font>
+
+580
+00:37:29,854 --> 00:37:31,437
+<font face="sans-serif" size="71">¡Nada fácil en esta era digital!</font>
+
+581
+00:37:32,312 --> 00:37:34,104
+<font face="sans-serif" size="71">¿Qué publicación es?</font>
+
+582
+00:37:34,521 --> 00:37:35,812
+<font face="sans-serif" size="71">Sí, en efecto.</font>
+
+583
+00:37:37,896 --> 00:37:40,396
+<font face="sans-serif" size="71">Jean vivió cuatro años en Londres.</font>
+
+584
+00:37:41,146 --> 00:37:44,396
+<font face="sans-serif" size="71">¡Qué ciudad tan maravillosa!
+Me encanta su energía.</font>
+
+585
+00:37:46,187 --> 00:37:49,479
+<font face="sans-serif" size="71">- ¿No fue muy difícil regresar?
+- No, tomé el tren Eurostar.</font>
+
+586
+00:37:52,771 --> 00:37:55,187
+<font face="sans-serif" size="71">O sea, hice bien en regresar</font>
+
+587
+00:37:55,271 --> 00:37:57,896
+<font face="sans-serif" size="71">porque encontré el amor en París.</font>
+
+588
+00:37:57,979 --> 00:37:58,896
+<font face="sans-serif" size="71">Mi amor.</font>
+
+589
+00:37:58,979 --> 00:38:02,229
+<font face="sans-serif" size="71">Nos da gusto conocerlo pensábamos
+que no nos quería conocer.</font>
+
+590
+00:38:02,312 --> 00:38:03,187
+<font face="sans-serif" size="71">¡Mamá!</font>
+
+591
+00:38:03,271 --> 00:38:05,729
+<font face="sans-serif" size="71">- O que no existías.
+- ¡Papá!</font>
+
+592
+00:38:05,812 --> 00:38:08,562
+<font face="sans-serif" size="71">No, está bien. Tienen razón.</font>
+
+593
+00:38:08,646 --> 00:38:11,437
+<font face="sans-serif" size="71">Con mi trabajo
+no he podido estar aquí.</font>
+
+594
+00:38:11,521 --> 00:38:15,562
+<font face="sans-serif" size="71">En todo caso, todo lo que tiene que ver
+con Sophie me importa mucho.</font>
+
+595
+00:38:16,729 --> 00:38:17,729
+<font face="sans-serif" size="71">Ustedes.</font>
+
+596
+00:38:19,021 --> 00:38:20,521
+<font face="sans-serif" size="71">Sus padres.</font>
+
+597
+00:38:21,354 --> 00:38:22,354
+<font face="sans-serif" size="71">Su herma...</font>
+
+598
+00:38:23,354 --> 00:38:24,354
+<font face="sans-serif" size="71">Su herma...</font>
+
+599
+00:38:25,604 --> 00:38:26,854
+<font face="sans-serif" size="71">Tu hermana.</font>
+
+600
+00:38:27,771 --> 00:38:31,396
+<font face="sans-serif" size="71">Son muy importantes.
+Todo el tiempo habla de ustedes.</font>
+
+601
+00:38:31,854 --> 00:38:33,104
+<font face="sans-serif" size="71">Pues es mutuo.</font>
+
+602
+00:38:33,187 --> 00:38:34,562
+<font face="sans-serif" size="71">Siempre
+"Jean esto, Jean lo otro."</font>
+
+603
+00:38:34,646 --> 00:38:36,437
+<font face="sans-serif" size="71">Ah sí, sabemos todo de ti.</font>
+
+604
+00:38:36,521 --> 00:38:37,396
+<font face="sans-serif" size="71">Yo también.</font>
+
+605
+00:38:37,979 --> 00:38:39,729
+<font face="sans-serif" size="71">Por ejemplo, sé que…</font>
+
+606
+00:38:40,396 --> 00:38:43,062
+<font face="sans-serif" size="71">Que a Mélanie le gusta montar
+a caballo los domingos.</font>
+
+607
+00:38:45,562 --> 00:38:47,062
+<font face="sans-serif" size="71">Bañarse dos veces al día.</font>
+
+608
+00:38:48,312 --> 00:38:51,604
+<font face="sans-serif" size="71">Que su color favorito es el morado.</font>
+
+609
+00:38:52,187 --> 00:38:53,354
+<font face="sans-serif" size="71">Que...</font>
+
+610
+00:38:53,937 --> 00:38:56,104
+<font face="sans-serif" size="71">su película favorita es...</font>
+
+611
+00:38:56,187 --> 00:38:57,896
+<font face="sans-serif" size="71">"Las Señoritas de Rochefort".</font>
+
+612
+00:38:57,979 --> 00:39:01,104
+<font face="sans-serif" size="71">Sé que cuando era niña,
+le encantaba que la peinaran de coletas</font>
+
+613
+00:39:01,187 --> 00:39:03,437
+<font face="sans-serif" size="71">y que tuvo un accidente de esquí
+en Méribel,</font>
+
+614
+00:39:03,521 --> 00:39:05,896
+<font face="sans-serif" size="71">en el invierno de 2002,
+el 12 de febrero, creo.</font>
+
+615
+00:39:05,979 --> 00:39:07,854
+<font face="sans-serif" size="71">Y fue ahí cuando
+se fracturó el fémur.</font>
+
+616
+00:39:14,062 --> 00:39:16,312
+<font face="sans-serif" size="71">¿Ven? Hablo mucho de ustedes.</font>
+
+617
+00:39:19,937 --> 00:39:22,521
+<font face="sans-serif" size="71">¿Me pueden indicar
+dónde está el baño, por favor?</font>
+
+618
+00:39:23,104 --> 00:39:25,896
+<font face="sans-serif" size="71">Al fondo a la izquierda.
+¡Como los ingleses!</font>
+
+619
+00:39:35,937 --> 00:39:37,354
+<font face="sans-serif" size="71">Nunca lo he visto así.</font>
+
+620
+00:39:37,437 --> 00:39:40,979
+<font face="sans-serif" size="71">Es normal, es estresante
+conocer a los suegros.</font>
+
+621
+00:39:41,062 --> 00:39:42,646
+<font face="sans-serif" size="71">Es hasta peor que un examen.</font>
+
+622
+00:39:42,729 --> 00:39:45,604
+<font face="sans-serif" size="71">Ya se los conté. La familia
+de tu papá fue horrible conmigo.</font>
+
+623
+00:39:45,687 --> 00:39:46,646
+<font face="sans-serif" size="71">Basta.</font>
+
+624
+00:39:46,729 --> 00:39:48,812
+<font face="sans-serif" size="71">¿Me vas a decir
+que tu mamá era simpática?</font>
+
+625
+00:39:48,896 --> 00:39:50,646
+<font face="sans-serif" size="71">Descanse en paz,
+tu mamá era una mala mujer.</font>
+
+626
+00:39:50,729 --> 00:39:52,187
+<font face="sans-serif" size="71">Era una mujer recatada.</font>
+
+627
+00:39:52,271 --> 00:39:54,812
+<font face="sans-serif" size="71">Bueno, ¡no se van a pelear ahora!</font>
+
+628
+00:39:58,187 --> 00:40:00,396
+<font face="sans-serif" size="71">Bueno, es súper simpático.</font>
+
+629
+00:40:02,562 --> 00:40:03,562
+<font face="sans-serif" size="71">Es maravilloso.</font>
+
+630
+00:40:13,146 --> 00:40:14,729
+<font face="sans-serif" size="71">¿Estás bien, mi amor?</font>
+
+631
+00:40:16,104 --> 00:40:16,979
+<font face="sans-serif" size="71">¿Jean?</font>
+
+632
+00:40:21,062 --> 00:40:22,021
+<font face="sans-serif" size="71">¿Jean?</font>
+
+633
+00:40:22,104 --> 00:40:23,854
+<font face="sans-serif" size="71">Sí, estoy bien.</font>
+
+634
+00:40:23,937 --> 00:40:25,521
+<font face="sans-serif" size="71">Todo bien.</font>
+
+635
+00:40:29,021 --> 00:40:30,062
+<font face="sans-serif" size="71">¿Qué pasa?</font>
+
+636
+00:40:31,271 --> 00:40:34,146
+<font face="sans-serif" size="71">Debo haber comido
+algo en mal estado. Me siento mal.</font>
+
+637
+00:40:34,229 --> 00:40:35,896
+<font face="sans-serif" size="71">¿Te quieres ir a casa?</font>
+
+638
+00:40:35,979 --> 00:40:37,354
+<font face="sans-serif" size="71">No, estaré bien.</font>
+
+639
+00:40:38,521 --> 00:40:40,354
+<font face="sans-serif" size="71">Te adoraron, ¿sabes?</font>
+
+640
+00:40:40,437 --> 00:40:43,937
+<font face="sans-serif" size="71">Y me conmueve que te acuerdes
+de las cosas que te cuento.</font>
+
+641
+00:40:44,021 --> 00:40:46,771
+<font face="sans-serif" size="71">Impresionaste a mi hermana
+con tu letanía.</font>
+
+642
+00:40:46,854 --> 00:40:49,604
+<font face="sans-serif" size="71">- ¿Se impresionó?
+- Uy, sí. Muchísimo.</font>
+
+643
+00:41:00,062 --> 00:41:02,354
+<font face="sans-serif" size="71">¿Podemos hablar de algo rápido?</font>
+
+644
+00:41:04,562 --> 00:41:05,646
+<font face="sans-serif" size="71">¿Estás bien?</font>
+
+645
+00:41:05,729 --> 00:41:07,979
+<font face="sans-serif" size="71">Sí, sí, te escucho.</font>
+
+646
+00:41:08,062 --> 00:41:11,979
+<font face="sans-serif" size="71">Es para los 35 años de Sophie
+le quiero organizar una fiesta sorpresa.</font>
+
+647
+00:41:12,062 --> 00:41:15,021
+<font face="sans-serif" size="71">Voy a necesitar de tu ayuda.
+Conseguí tu número.</font>
+
+648
+00:41:15,104 --> 00:41:19,146
+<font face="sans-serif" size="71">¿Te parece si nos vemos en la semana
+para tomar un café y hablar de eso?</font>
+
+649
+00:41:19,229 --> 00:41:20,437
+<font face="sans-serif" size="71">¿Un café esta semana?</font>
+
+650
+00:41:20,812 --> 00:41:21,896
+<font face="sans-serif" size="71">Sí.</font>
+
+651
+00:41:21,979 --> 00:41:25,104
+<font face="sans-serif" size="71">O la próxima si quieres,
+pero hay que apurarnos.</font>
+
+652
+00:41:25,187 --> 00:41:27,062
+<font face="sans-serif" size="71">Esta semana no es posible.</font>
+
+653
+00:41:27,146 --> 00:41:30,354
+<font face="sans-serif" size="71">No, no puedo.
+Tengo mucho trabajo esta semana.</font>
+
+654
+00:41:30,437 --> 00:41:33,521
+<font face="sans-serif" size="71">Esta semana, la próxima semana...
+¿No podemos hacerlo por email?</font>
+
+655
+00:41:33,979 --> 00:41:38,646
+<font face="sans-serif" size="71">Te doy mi correo y lo hacemos
+así, más rápido, ¿te parece?</font>
+
+656
+00:41:38,729 --> 00:41:39,687
+<font face="sans-serif" size="71">¿Un café por correo?</font>
+
+657
+00:41:44,312 --> 00:41:46,604
+<font face="sans-serif" size="71">- Ok. Si prefieres.
+- Sí, prefiero.</font>
+
+658
+00:41:46,687 --> 00:41:49,271
+<font face="sans-serif" size="71">¿Qué tanto se cuentan ustedes dos?</font>
+
+659
+00:41:49,354 --> 00:41:51,687
+<font face="sans-serif" size="71">Nada. Nada de nada.</font>
+
+660
+00:41:52,646 --> 00:41:54,687
+<font face="sans-serif" size="71">Vamos a tomar café
+en la sala. ¿Vienen?</font>
+
+661
+00:41:54,771 --> 00:41:55,896
+<font face="sans-serif" size="71">Sí.</font>
+
+662
+00:42:02,854 --> 00:42:05,062
+<font face="sans-serif" size="71">Tu cuñada volvió a llamar.
+¿Qué le digo?</font>
+
+663
+00:42:06,229 --> 00:42:07,687
+<font face="sans-serif" size="71">Dile que no estoy.</font>
+
+664
+00:42:07,771 --> 00:42:10,604
+<font face="sans-serif" size="71">Ya entendí que no estabas,
+y creo que ella también.</font>
+
+665
+00:42:10,687 --> 00:42:13,354
+<font face="sans-serif" size="71">Esto es como de tercero de primaria.
+Y tengo otras cosas que hacer.</font>
+
+666
+00:42:13,437 --> 00:42:15,021
+<font face="sans-serif" size="71">Ok, ok. Ya sé.</font>
+
+667
+00:42:39,146 --> 00:42:40,562
+<font face="sans-serif" size="71">¡Qué original!</font>
+
+668
+00:42:42,062 --> 00:42:44,146
+<font face="sans-serif" size="71">Me gusta tener citas aquí.</font>
+
+669
+00:42:44,771 --> 00:42:45,937
+<font face="sans-serif" size="71">¿Ah sí?</font>
+
+670
+00:42:46,937 --> 00:42:49,521
+<font face="sans-serif" size="71">Sí, no es pretencioso.</font>
+
+671
+00:42:52,812 --> 00:42:55,187
+<font face="sans-serif" size="71">¿Nunca me vas a voltear a ver
+cuando me hables?</font>
+
+672
+00:42:57,771 --> 00:42:58,771
+<font face="sans-serif" size="71">Perdón.</font>
+
+673
+00:43:00,312 --> 00:43:02,354
+<font face="sans-serif" size="71">¿Quieres tomar algo?
+¿Comer algo?</font>
+
+674
+00:43:02,437 --> 00:43:03,687
+<font face="sans-serif" size="71">No, gracias.</font>
+
+675
+00:43:05,354 --> 00:43:08,771
+<font face="sans-serif" size="71">Bueno, dejemos
+de darle vueltas al asunto.</font>
+
+676
+00:43:09,937 --> 00:43:12,396
+<font face="sans-serif" size="71">Te mandé tres emails, diez mensajes.</font>
+
+677
+00:43:12,771 --> 00:43:16,729
+<font face="sans-serif" size="71">Tengo que pasar por tu asistente
+para hablar contigo.</font>
+
+678
+00:43:16,812 --> 00:43:20,146
+<font face="sans-serif" size="71">Solo necesito algunas direcciones
+y que te ocupes de ella ese día.</font>
+
+679
+00:43:20,229 --> 00:43:23,021
+<font face="sans-serif" size="71">Francamente,
+no entiendo tu actitud.</font>
+
+680
+00:43:23,771 --> 00:43:25,562
+<font face="sans-serif" size="71">¿O hice algo que te molestó?</font>
+
+681
+00:43:25,646 --> 00:43:28,771
+<font face="sans-serif" size="71">No, no. Imposible.</font>
+
+682
+00:43:30,521 --> 00:43:34,562
+<font face="sans-serif" size="71">Mi hermana no deja de decirme
+lo maravilloso que eres, pero la verdad</font>
+
+683
+00:43:34,646 --> 00:43:36,687
+<font face="sans-serif" size="71">siento que habla de otra persona.</font>
+
+684
+00:43:38,604 --> 00:43:40,437
+<font face="sans-serif" size="71">¿Quieres que te diga la verdad?</font>
+
+685
+00:43:40,521 --> 00:43:44,437
+<font face="sans-serif" size="71">No, no. Me encanta perder mi tiempo
+para comer comida rápida.</font>
+
+686
+00:43:50,521 --> 00:43:51,646
+<font face="sans-serif" size="71">Yo...</font>
+
+687
+00:43:54,812 --> 00:43:56,479
+<font face="sans-serif" size="71">- Yo...
+- Yo...</font>
+
+688
+00:43:56,896 --> 00:43:58,312
+<font face="sans-serif" size="71">¿"Yo" qué?</font>
+
+689
+00:43:58,396 --> 00:44:00,271
+<font face="sans-serif" size="71">¿Puedes decir
+una frase completa, por favor?</font>
+
+690
+00:44:00,354 --> 00:44:03,562
+<font face="sans-serif" size="71">¡Qué pesado! Parece que te da una embolia
+con cada palabra.</font>
+
+691
+00:44:07,271 --> 00:44:08,979
+<font face="sans-serif" size="71">Hace unos meses,</font>
+
+692
+00:44:10,271 --> 00:44:12,646
+<font face="sans-serif" size="71">al principio de nuestra relación,</font>
+
+693
+00:44:14,396 --> 00:44:16,812
+<font face="sans-serif" size="71">Sophie me mostró una foto tuya.</font>
+
+694
+00:44:16,896 --> 00:44:18,687
+<font face="sans-serif" size="71">Me quedé en shock.</font>
+
+695
+00:44:20,521 --> 00:44:23,396
+<font face="sans-serif" size="71">Estaba muy feliz con tu hermana.</font>
+
+696
+00:44:24,479 --> 00:44:27,521
+<font face="sans-serif" size="71">No entendía por qué me sentía así.</font>
+
+697
+00:44:31,479 --> 00:44:32,521
+<font face="sans-serif" size="71">¿Estás juzgándome?</font>
+
+698
+00:44:34,479 --> 00:44:35,812
+<font face="sans-serif" size="71">Adelante, continua.</font>
+
+699
+00:44:36,146 --> 00:44:38,521
+<font face="sans-serif" size="71">Quería ver más fotos tuyas.</font>
+
+700
+00:44:39,354 --> 00:44:43,229
+<font face="sans-serif" size="71">Muchas fotos. Así que
+busqué tu perfil de Instagram.</font>
+
+701
+00:44:43,854 --> 00:44:46,396
+<font face="sans-serif" size="71">Y lo vi por horas y horas y horas.</font>
+
+702
+00:44:47,562 --> 00:44:49,354
+<font face="sans-serif" size="71">¡Y listo!</font>
+
+703
+00:44:50,271 --> 00:44:53,146
+<font face="sans-serif" size="71">Es por eso que no quería
+que nos viéramos.</font>
+
+704
+00:44:55,521 --> 00:44:57,562
+<font face="sans-serif" size="71">Te pedí que nos viéramos aquí</font>
+
+705
+00:44:57,646 --> 00:45:00,437
+<font face="sans-serif" size="71">porque pensé que eso
+calmaría mis sentimientos.</font>
+
+706
+00:45:02,187 --> 00:45:03,396
+<font face="sans-serif" size="71">Pero…</font>
+
+707
+00:45:06,896 --> 00:45:09,479
+<font face="sans-serif" size="71">Pero es una locura,
+incluso bajo esta luz de neón,</font>
+
+708
+00:45:10,021 --> 00:45:11,396
+<font face="sans-serif" size="71">estás radiante.</font>
+
+709
+00:45:15,146 --> 00:45:16,854
+<font face="sans-serif" size="71">Eres un enfermo.</font>
+
+710
+00:45:17,396 --> 00:45:19,687
+<font face="sans-serif" size="71">¿Te das cuenta
+de lo que me estás diciendo?</font>
+
+711
+00:45:20,562 --> 00:45:22,437
+<font face="sans-serif" size="71">¡Qué tipo más retorcido!</font>
+
+712
+00:45:22,521 --> 00:45:24,479
+<font face="sans-serif" size="71">¡O qué tipo más estúpido!</font>
+
+713
+00:45:24,562 --> 00:45:26,729
+<font face="sans-serif" size="71">Mi hermana está loca por ti,
+se muere por casarse contigo</font>
+
+714
+00:45:26,812 --> 00:45:28,854
+<font face="sans-serif" size="71">¿y tú me sales
+con una declaración de amor?</font>
+
+715
+00:45:28,937 --> 00:45:30,437
+<font face="sans-serif" size="71">¡No lo puedo creer!</font>
+
+716
+00:45:31,812 --> 00:45:34,354
+<font face="sans-serif" size="71">¿Y ahora yo qué hago con esto,
+pedazo de idiota?</font>
+
+717
+00:45:34,937 --> 00:45:35,937
+<font face="sans-serif" size="71">¿Qué hago?</font>
+
+718
+00:45:36,021 --> 00:45:38,479
+<font face="sans-serif" size="71">¿Le digo a mi hermana
+que eres un enfermo?</font>
+
+719
+00:45:38,562 --> 00:45:40,604
+<font face="sans-serif" size="71">¿Qué hago? Estás...</font>
+
+720
+00:45:40,687 --> 00:45:42,729
+<font face="sans-serif" size="71">¡Necesitas ayuda profesional!</font>
+
+721
+00:45:50,521 --> 00:45:51,479
+<font face="sans-serif" size="71">¡Mélanie!</font>
+
+722
+00:45:54,187 --> 00:45:56,021
+<font face="sans-serif" size="71">Es más fuerte que yo.
+No es mi culpa.</font>
+
+723
+00:45:56,104 --> 00:45:58,396
+<font face="sans-serif" size="71">¡Cállate!
+No te creo ni una palabra.</font>
+
+724
+00:45:58,479 --> 00:46:00,021
+<font face="sans-serif" size="71">Estoy enamorado de ti.</font>
+
+725
+00:46:00,396 --> 00:46:01,812
+<font face="sans-serif" size="71">¡Eso es imposible!</font>
+
+726
+00:46:02,521 --> 00:46:03,979
+<font face="sans-serif" size="71">Deja a mi hermana entonces,
+si ya no la quieres.</font>
+
+727
+00:46:04,062 --> 00:46:06,312
+<font face="sans-serif" size="71">La dejaría por ti
+en este mismo instante.</font>
+
+728
+00:46:06,396 --> 00:46:08,021
+<font face="sans-serif" size="71">¡Pero no por mí!</font>
+
+729
+00:46:44,896 --> 00:46:47,396
+<font face="sans-serif" size="71">- ¿Qué haces aquí?
+- ¿Qué hago aquí? ¿Es broma?</font>
+
+730
+00:46:49,354 --> 00:46:51,229
+<font face="sans-serif" size="71">¿Ya viste cómo está mi hermana?</font>
+
+731
+00:46:51,729 --> 00:46:53,979
+<font face="sans-serif" size="71">¿Qué querías que hiciera?
+Me dijiste que la dejara.</font>
+
+732
+00:46:54,062 --> 00:46:55,979
+<font face="sans-serif" size="71">¿Qué? Yo nunca te dije eso.</font>
+
+733
+00:46:56,062 --> 00:46:58,979
+<font face="sans-serif" size="71">Me dijiste que fuera congruente
+con mis sentimientos.</font>
+
+734
+00:46:59,937 --> 00:47:01,562
+<font face="sans-serif" size="71">Basta con eso.</font>
+
+735
+00:47:03,854 --> 00:47:06,354
+<font face="sans-serif" size="71">No puedo luchar
+contra mis sentimientos.</font>
+
+736
+00:47:07,562 --> 00:47:09,437
+<font face="sans-serif" size="71">Eres la mujer de mi vida.</font>
+
+737
+00:47:10,396 --> 00:47:13,646
+<font face="sans-serif" size="71">Si tú no sientes lo mismo
+pues entonces...</font>
+
+738
+00:47:13,979 --> 00:47:15,354
+<font face="sans-serif" size="71">Prefiero que te vayas.</font>
+
+739
+00:47:18,687 --> 00:47:20,354
+<font face="sans-serif" size="71">Vete por favor.</font>
+
+740
+00:47:20,437 --> 00:47:21,646
+<font face="sans-serif" size="71">Por favor.</font>
+
+741
+00:47:23,104 --> 00:47:25,312
+<font face="sans-serif" size="71">Ya sé que no tiene sentido.</font>
+
+742
+00:47:26,729 --> 00:47:29,687
+<font face="sans-serif" size="71">Es la primera vez
+que siento algo así.</font>
+
+743
+00:47:30,271 --> 00:47:32,104
+<font face="sans-serif" size="71">¿Qué quieres que haga?</font>
+
+744
+00:47:32,604 --> 00:47:35,479
+<font face="sans-serif" size="71">Que siga viviendo
+con el corazón ahogado.</font>
+
+745
+00:47:37,646 --> 00:47:39,687
+<font face="sans-serif" size="71">¿Con el corazón ahogado?</font>
+
+746
+00:47:40,396 --> 00:47:41,812
+<font face="sans-serif" size="71">No sé que…</font>
+
+747
+00:47:42,979 --> 00:47:45,771
+<font face="sans-serif" size="71">Perdón, Mélanie. Perdón.</font>
+
+748
+00:47:46,521 --> 00:47:48,312
+<font face="sans-serif" size="71">Lo siento. Perdóname.</font>
+
+749
+00:48:00,521 --> 00:48:01,729
+<font face="sans-serif" size="71">Te hice un té.</font>
+
+750
+00:48:03,771 --> 00:48:04,979
+<font face="sans-serif" size="71">Gracias, querido.</font>
+
+751
+00:48:05,479 --> 00:48:07,229
+<font face="sans-serif" size="71">- ¿Está dormido?
+- Sí.</font>
+
+752
+00:48:07,729 --> 00:48:10,062
+<font face="sans-serif" size="71">Estas últimas semanas
+han sido difíciles.</font>
+
+753
+00:48:10,146 --> 00:48:11,104
+<font face="sans-serif" size="71">Es normal.</font>
+
+754
+00:48:11,562 --> 00:48:13,021
+<font face="sans-serif" size="71">Con tantos cambios.</font>
+
+755
+00:48:13,354 --> 00:48:15,437
+<font face="sans-serif" size="71">Estoy seguro
+que pronto se acostumbrará.</font>
+
+756
+00:48:15,521 --> 00:48:17,146
+<font face="sans-serif" size="71">Pero qué lindo está.</font>
+
+757
+00:48:17,229 --> 00:48:19,104
+<font face="sans-serif" size="71">Se parece a ti sonriendo.</font>
+
+758
+00:48:19,187 --> 00:48:20,604
+<font face="sans-serif" size="71">Es tan lindo.</font>
+
+759
+00:48:22,479 --> 00:48:23,979
+<font face="sans-serif" size="71">Lo adoro.</font>
+
+760
+00:48:24,729 --> 00:48:26,021
+<font face="sans-serif" size="71">Disculpa.</font>
+
+761
+00:48:30,396 --> 00:48:31,396
+<font face="sans-serif" size="71">¿Mamá?</font>
+
+762
+00:48:33,229 --> 00:48:34,229
+<font face="sans-serif" size="71">¿Qué?</font>
+
+763
+00:48:43,104 --> 00:48:44,104
+<font face="sans-serif" size="71">Adelante.</font>
+
+764
+00:48:46,271 --> 00:48:49,729
+<font face="sans-serif" size="71">Primero, permítanme expresarles
+a ambas mis sinceras condolencias.</font>
+
+765
+00:48:52,687 --> 00:48:53,854
+<font face="sans-serif" size="71">Bueno...</font>
+
+766
+00:48:54,729 --> 00:48:58,229
+<font face="sans-serif" size="71">La situación es un poco singular.</font>
+
+767
+00:48:58,312 --> 00:49:01,187
+<font face="sans-serif" size="71">Su padre dejó
+instrucciones muy precisas.</font>
+
+768
+00:49:02,771 --> 00:49:06,771
+<font face="sans-serif" size="71">Y una carta para entregarles,
+obligatoriamente, antes de su entierro.</font>
+
+769
+00:49:21,812 --> 00:49:23,646
+<font face="sans-serif" size="71">Pero esto es imposible,
+debe haber un error.</font>
+
+770
+00:49:25,021 --> 00:49:26,187
+<font face="sans-serif" size="71">Es una broma.</font>
+
+771
+00:49:26,937 --> 00:49:27,896
+<font face="sans-serif" size="71">No.</font>
+
+772
+00:49:28,937 --> 00:49:31,771
+<font face="sans-serif" size="71">Desafortunadamente,
+sucede muy seguido que...</font>
+
+773
+00:49:31,854 --> 00:49:35,146
+<font face="sans-serif" size="71">un hombre espere el momento
+de su muerte para revelar sus secretos.</font>
+
+774
+00:49:38,104 --> 00:49:39,562
+<font face="sans-serif" size="71">¿Quién es esta mujer?</font>
+
+775
+00:49:40,437 --> 00:49:43,479
+<font face="sans-serif" size="71">De nuevo,
+entiendo perfectamente...</font>
+
+776
+00:49:43,562 --> 00:49:45,312
+<font face="sans-serif" size="71">lo delicado
+que es esto para ustedes.</font>
+
+777
+00:49:45,771 --> 00:49:49,021
+<font face="sans-serif" size="71">Pero es su padre,
+y esta fue su última voluntad.</font>
+
+778
+00:49:49,104 --> 00:49:52,771
+<font face="sans-serif" size="71">Él hubiera querido que la invitaran
+y en especial a su hija.</font>
+
+779
+00:49:53,729 --> 00:49:54,729
+<font face="sans-serif" size="71">¿Su?</font>
+
+780
+00:49:56,354 --> 00:49:58,187
+<font face="sans-serif" size="71">Su hermana, Camille.</font>
+
+781
+00:49:58,979 --> 00:50:01,604
+<font face="sans-serif" size="71">Bueno, su media hermana,
+si prefieren.</font>
+
+782
+00:50:18,646 --> 00:50:20,604
+<font face="sans-serif" size="71">De verdad, me hizo de todo.</font>
+
+783
+00:50:21,687 --> 00:50:24,229
+<font face="sans-serif" size="71">Pero al menos se me hizo
+verlas juntas de nuevo.</font>
+
+784
+00:50:25,187 --> 00:50:26,562
+<font face="sans-serif" size="71">Eso me da gusto.</font>
+
+785
+00:50:27,687 --> 00:50:30,604
+<font face="sans-serif" size="71">Las dejo, chicas.
+Las veo en el cementerio.</font>
+
+786
+00:50:30,687 --> 00:50:32,062
+<font face="sans-serif" size="71">Sí, mamá.</font>
+
+787
+00:50:38,146 --> 00:50:40,979
+<font face="sans-serif" size="71">Fue una linda ceremonia
+a pesar de todo.</font>
+
+788
+00:50:41,562 --> 00:50:42,604
+<font face="sans-serif" size="71">Sí.</font>
+
+789
+00:50:44,812 --> 00:50:46,437
+<font face="sans-serif" size="71">¿Hablaste con ella?</font>
+
+790
+00:50:46,937 --> 00:50:48,229
+<font face="sans-serif" size="71">¿Con quién?</font>
+
+791
+00:50:49,229 --> 00:50:51,021
+<font face="sans-serif" size="71">Con nuestra hermana.</font>
+
+792
+00:50:53,229 --> 00:50:54,604
+<font face="sans-serif" size="71">Sí, un poco.</font>
+
+793
+00:51:15,021 --> 00:51:17,604
+<font face="sans-serif" size="71">De acuerdo
+con su familia y amigos,</font>
+
+794
+00:51:17,687 --> 00:51:20,896
+<font face="sans-serif" size="71">Dominique
+era la amabilidad encarnada.</font>
+
+795
+00:51:21,812 --> 00:51:24,562
+<font face="sans-serif" size="71">Siempre dispuesto
+a escuchar a los demás.</font>
+
+796
+00:51:25,271 --> 00:51:28,479
+<font face="sans-serif" size="71">El primero del salón
+en Ciencias Políticas,</font>
+
+797
+00:51:28,937 --> 00:51:31,854
+<font face="sans-serif" size="71">nunca presumió de sus conocimientos,</font>
+
+798
+00:51:32,562 --> 00:51:34,021
+<font face="sans-serif" size="71">o de sus títulos.</font>
+
+799
+00:51:35,146 --> 00:51:38,021
+<font face="sans-serif" size="71">Viajero incansable, se sentía pleno</font>
+
+800
+00:51:38,104 --> 00:51:40,521
+<font face="sans-serif" size="71">en las planicies canadienses</font>
+
+801
+00:51:40,604 --> 00:51:42,854
+<font face="sans-serif" size="71">o en la pampa argentina.</font>
+
+802
+00:51:44,562 --> 00:51:47,187
+<font face="sans-serif" size="71">Ahora se embarca
+en un nuevo viaje.</font>
+
+803
+00:51:47,979 --> 00:51:50,896
+<font face="sans-serif" size="71">Un viaje que emprende</font>
+
+804
+00:51:51,271 --> 00:51:53,479
+<font face="sans-serif" size="71">demasiado temprano...</font>
+
+805
+00:51:55,896 --> 00:51:58,104
+<font face="sans-serif" size="71">Vámonos.
+Tengo muchas ganas.</font>
+
+806
+00:51:59,562 --> 00:52:00,396
+<font face="sans-serif" size="71">Yo también.</font>
+
+807
+00:52:24,562 --> 00:52:26,396
+<font face="sans-serif" size="71">THANATOFILIA</font>
+
+808
+00:52:26,479 --> 00:52:29,479
+<font face="sans-serif" size="71">EXCITARSE CON LA MUERTE</font>
+
+809
+00:52:35,479 --> 00:52:37,229
+<font face="sans-serif" size="71">¡Estuvo delicioso!</font>
+
+810
+00:52:38,312 --> 00:52:39,854
+<font face="sans-serif" size="71">Sí, amor.</font>
+
+811
+00:52:40,854 --> 00:52:42,521
+<font face="sans-serif" size="71">La elegía del padre</font>
+
+812
+00:52:42,604 --> 00:52:44,562
+<font face="sans-serif" size="71">me puso en un estado…</font>
+
+813
+00:52:44,646 --> 00:52:45,812
+<font face="sans-serif" size="71">A mí también.</font>
+
+814
+00:52:46,437 --> 00:52:49,437
+<font face="sans-serif" size="71">Una embolia a los 50 años,
+no era de esperarse.</font>
+
+815
+00:52:49,521 --> 00:52:51,354
+<font face="sans-serif" size="71">Ya ves los Pilates...</font>
+
+816
+00:53:23,562 --> 00:53:24,896
+<font face="sans-serif" size="71">¿Nadie todavía?</font>
+
+817
+00:53:27,479 --> 00:53:28,937
+<font face="sans-serif" size="71">OBITUARIOS</font>
+
+818
+00:53:30,354 --> 00:53:32,937
+<font face="sans-serif" size="71">¿Y tu primo Paolo?
+¿Tienes noticias?</font>
+
+819
+00:53:33,021 --> 00:53:34,021
+<font face="sans-serif" size="71">Sí.</font>
+
+820
+00:53:34,354 --> 00:53:37,187
+<font face="sans-serif" size="71">Era solo una neumonía,
+se está recuperando.</font>
+
+821
+00:53:41,521 --> 00:53:42,604
+<font face="sans-serif" size="71">Ven.</font>
+
+822
+00:53:43,687 --> 00:53:45,146
+<font face="sans-serif" size="71">Ven, cerca de mí.</font>
+
+823
+00:53:48,521 --> 00:53:51,187
+<font face="sans-serif" size="71">Pero hoy, por primera vez,</font>
+
+824
+00:53:51,271 --> 00:53:54,437
+<font face="sans-serif" size="71">la Reina ordenó que pusieran
+la bandera a media hasta</font>
+
+825
+00:53:54,521 --> 00:53:56,021
+<font face="sans-serif" size="71">en el palacio de Buckingham.</font>
+
+826
+00:53:56,104 --> 00:53:56,937
+<font face="sans-serif" size="71">¿Ves?</font>
+
+827
+00:53:57,562 --> 00:53:58,854
+<font face="sans-serif" size="71">Todas esas flores.</font>
+
+828
+00:54:01,146 --> 00:54:02,271
+<font face="sans-serif" size="71">Tanto amor.</font>
+
+829
+00:54:04,396 --> 00:54:05,521
+<font face="sans-serif" size="71">Tan joven.</font>
+
+830
+00:54:06,646 --> 00:54:07,812
+<font face="sans-serif" size="71">Tan hermosa.</font>
+
+831
+00:54:10,896 --> 00:54:12,979
+<font face="sans-serif" size="71">Un accidente es...</font>
+
+832
+00:54:15,896 --> 00:54:17,229
+<font face="sans-serif" size="71">Es horrible...</font>
+
+833
+00:54:21,437 --> 00:54:22,396
+<font face="sans-serif" size="71">Porque...</font>
+
+834
+00:54:23,854 --> 00:54:25,479
+<font face="sans-serif" size="71">Es horrible, pero...</font>
+
+835
+00:54:26,812 --> 00:54:28,062
+<font face="sans-serif" size="71">Un accidente...</font>
+
+836
+00:54:29,312 --> 00:54:31,604
+<font face="sans-serif" size="71">De alguien que quieres tanto...</font>
+
+837
+00:54:34,562 --> 00:54:36,021
+<font face="sans-serif" size="71">Marie, basta.</font>
+
+838
+00:54:36,104 --> 00:54:37,021
+<font face="sans-serif" size="71">¿Qué?</font>
+
+839
+00:54:38,854 --> 00:54:41,312
+<font face="sans-serif" size="71">Te conozco perfectamente.
+Estás fingiendo.</font>
+
+840
+00:54:42,021 --> 00:54:43,937
+<font face="sans-serif" size="71">- No.
+- Sí.</font>
+
+841
+00:54:44,479 --> 00:54:46,437
+<font face="sans-serif" size="71">Lo finges para darme gusto.</font>
+
+842
+00:54:46,854 --> 00:54:48,979
+<font face="sans-serif" size="71">¿Crees que no lo veo?</font>
+
+843
+00:54:49,062 --> 00:54:52,104
+<font face="sans-serif" size="71">No es lo mismo si es gente
+que no conocemos. Lo sabes bien.</font>
+
+844
+00:54:52,437 --> 00:54:54,896
+<font face="sans-serif" size="71">Bueno, entonces ven,
+vamos a ver a Richard.</font>
+
+845
+00:55:24,021 --> 00:55:25,562
+<font face="sans-serif" size="71">Hola, chicas.</font>
+
+846
+00:55:26,021 --> 00:55:27,854
+<font face="sans-serif" size="71">Te hicimos una tarta.</font>
+
+847
+00:55:28,646 --> 00:55:30,937
+<font face="sans-serif" size="71">- ¡Qué lindas!
+- Es normal.</font>
+
+848
+00:55:31,562 --> 00:55:33,812
+<font face="sans-serif" size="71">Hay que apoyarse entre vecinos.</font>
+
+849
+00:55:35,687 --> 00:55:36,812
+<font face="sans-serif" size="71">Gracias.</font>
+
+850
+00:55:38,521 --> 00:55:40,104
+<font face="sans-serif" size="71">¿Cómo estás?</font>
+
+851
+00:55:40,437 --> 00:55:44,979
+<font face="sans-serif" size="71">Acabo de regresar de la Unidad
+de Cuidados Paliativos.</font>
+
+852
+00:55:45,771 --> 00:55:48,187
+<font face="sans-serif" size="71">Y no lo puedo creer.</font>
+
+853
+00:55:48,271 --> 00:55:49,354
+<font face="sans-serif" size="71">Richard,</font>
+
+854
+00:55:49,687 --> 00:55:50,646
+<font face="sans-serif" size="71">aquí estamos.</font>
+
+855
+00:55:50,729 --> 00:55:53,396
+<font face="sans-serif" size="71">Es un auténtico milagro.</font>
+
+856
+00:55:54,187 --> 00:55:55,812
+<font face="sans-serif" size="71">Los médicos dicen que se salvó.</font>
+
+857
+00:55:57,729 --> 00:55:58,854
+<font face="sans-serif" size="71">Sí.</font>
+
+858
+00:55:58,937 --> 00:56:00,104
+<font face="sans-serif" size="71">¿Estás seguro?</font>
+
+859
+00:56:00,187 --> 00:56:01,937
+<font face="sans-serif" size="71">El oncólogo</font>
+
+860
+00:56:02,021 --> 00:56:06,104
+<font face="sans-serif" size="71">dice que nunca habían visto algo así,
+la tasa de supervivencia es de 1%.</font>
+
+861
+00:56:07,146 --> 00:56:08,271
+<font face="sans-serif" size="71">¿Uno por ciento?</font>
+
+862
+00:56:08,354 --> 00:56:11,021
+<font face="sans-serif" size="71">Dicen que es un auténtico milagro.</font>
+
+863
+00:56:11,896 --> 00:56:13,604
+<font face="sans-serif" size="71">Sus intenciones son admirables,</font>
+
+864
+00:56:13,687 --> 00:56:15,729
+<font face="sans-serif" size="71">pero deben saber
+que puede ser muy duro.</font>
+
+865
+00:56:17,021 --> 00:56:18,604
+<font face="sans-serif" size="71">Estamos listas.</font>
+
+866
+00:56:19,104 --> 00:56:21,896
+<font face="sans-serif" size="71">Tenemos la fortuna
+de tener tiempo libre,</font>
+
+867
+00:56:22,354 --> 00:56:24,021
+<font face="sans-serif" size="71">buena salud y dinero de sobra.</font>
+
+868
+00:56:24,646 --> 00:56:28,146
+<font face="sans-serif" size="71">Debo decirles que la presencia
+de voluntarios puede resultar muy útil</font>
+
+869
+00:56:28,229 --> 00:56:31,062
+<font face="sans-serif" size="71">cuando la familia ya no está
+o que se han ido.</font>
+
+870
+00:56:31,521 --> 00:56:34,104
+<font face="sans-serif" size="71">No saben cuánta gente huye</font>
+
+871
+00:56:34,187 --> 00:56:36,604
+<font face="sans-serif" size="71">con solo escuchar
+la palabra “enfermedad”.</font>
+
+872
+00:56:36,687 --> 00:56:38,146
+<font face="sans-serif" size="71">Sin mencionar “muerte”.</font>
+
+873
+00:56:38,729 --> 00:56:40,937
+<font face="sans-serif" size="71">“La muerte es un traje
+que todos vestiremos".</font>
+
+874
+00:56:43,187 --> 00:56:44,729
+<font face="sans-serif" size="71">Es un proverbio africano.</font>
+
+875
+00:56:47,604 --> 00:56:49,021
+<font face="sans-serif" size="71">Bueno...</font>
+
+876
+00:56:49,104 --> 00:56:52,687
+<font face="sans-serif" size="71">si hubiera más gente como ustedes,
+este país estaría mucho mejor.</font>
+
+877
+00:56:53,562 --> 00:56:55,104
+<font face="sans-serif" size="71">Gracias, de parte de ellos.</font>
+
+878
+00:56:55,187 --> 00:56:56,937
+<font face="sans-serif" size="71">Gracias, de parte de nosotras.</font>
+
+879
+00:56:57,437 --> 00:57:01,187
+<font face="sans-serif" size="71">“Todos los hombres
+están condenados a muerte,</font>
+
+880
+00:57:01,271 --> 00:57:04,604
+<font face="sans-serif" size="71">pero el momento de la ejecución
+es desconocido.</font>
+
+881
+00:57:07,771 --> 00:57:09,604
+<font face="sans-serif" size="71">Dicen que no es nada.</font>
+
+882
+00:57:10,146 --> 00:57:11,896
+<font face="sans-serif" size="71">Que no se sufre.</font>
+
+883
+00:57:12,646 --> 00:57:14,771
+<font face="sans-serif" size="71">Que se va uno en paz.</font>
+
+884
+00:57:15,521 --> 00:57:17,854
+<font face="sans-serif" size="71">Que la muerte de esta manera</font>
+
+885
+00:57:17,937 --> 00:57:19,729
+<font face="sans-serif" size="71">es muy sencilla."</font>
+
+886
+00:57:20,729 --> 00:57:22,104
+<font face="sans-serif" size="71">¿Cremación?</font>
+
+887
+00:57:22,771 --> 00:57:24,062
+<font face="sans-serif" size="71">¿Está seguro?</font>
+
+888
+00:57:24,896 --> 00:57:29,062
+<font face="sans-serif" size="71">No olvide que sus seres queridos
+querrán tener un lugar para reunirse.</font>
+
+889
+00:57:57,771 --> 00:57:59,937
+<font face="sans-serif" size="71">DESFIBRILADOR</font>
+
+890
+00:58:05,187 --> 00:58:06,812
+<font face="sans-serif" size="71">¿Sra. Massaud?</font>
+
+891
+00:58:16,229 --> 00:58:17,562
+<font face="sans-serif" size="71">¿Sra. Massaud?</font>
+
+892
+00:58:25,354 --> 00:58:26,604
+<font face="sans-serif" size="71">¿Una urna?</font>
+
+893
+00:58:27,312 --> 00:58:28,854
+<font face="sans-serif" size="71">Es un poco triste.</font>
+
+894
+00:58:30,229 --> 00:58:33,479
+<font face="sans-serif" size="71">Tuvo una hermosa vida,
+merece una bonita despedida</font>
+
+895
+00:58:33,562 --> 00:58:35,312
+<font face="sans-serif" size="71">con un hermoso funeral.</font>
+
+896
+00:58:46,271 --> 00:58:48,937
+<font face="sans-serif" size="71">Al parecer fueron
+al funeral de la Sra. Santini.</font>
+
+897
+00:58:50,229 --> 00:58:52,146
+<font face="sans-serif" size="71">Está bien involucrarse,</font>
+
+898
+00:58:52,229 --> 00:58:55,021
+<font face="sans-serif" size="71">pero hay que saber
+guardar cierta distancia.</font>
+
+899
+00:58:55,104 --> 00:58:57,604
+<font face="sans-serif" size="71">No involucrarse
+tanto emocionalmente.</font>
+
+900
+00:58:57,687 --> 00:59:00,437
+<font face="sans-serif" size="71">No pueden hacerse cargo
+del dolor de cada familia.</font>
+
+901
+00:59:01,979 --> 00:59:04,229
+<font face="sans-serif" size="71">Su compromiso es admirable,</font>
+
+902
+00:59:05,146 --> 00:59:07,354
+<font face="sans-serif" size="71">pero también deben cuidarse.</font>
+
+903
+00:59:08,646 --> 00:59:11,062
+<font face="sans-serif" size="71">Tal vez este no sea el mejor lugar.</font>
+
+904
+00:59:11,146 --> 00:59:13,562
+<font face="sans-serif" size="71">Vamos a dónde sean
+más jóvenes, más populares.</font>
+
+905
+00:59:13,937 --> 00:59:16,354
+<font face="sans-serif" size="71">¡No con los niños,
+tampoco estamos locas!</font>
+
+906
+00:59:16,437 --> 00:59:17,354
+<font face="sans-serif" size="71">¡No!</font>
+
+907
+00:59:18,812 --> 00:59:21,437
+<font face="sans-serif" size="71">No sé... los accidentes de coche.</font>
+
+908
+00:59:22,521 --> 00:59:25,437
+<font face="sans-serif" size="71">Ahí las familias ni siquiera están
+tristes, se sienten aliviadas.</font>
+
+909
+00:59:25,521 --> 00:59:26,812
+<font face="sans-serif" size="71">Es verdad.</font>
+
+910
+00:59:26,896 --> 00:59:30,062
+<font face="sans-serif" size="71">De por sí, el año pasado con el virus
+no pudimos ir a ningún entierro.</font>
+
+911
+00:59:30,146 --> 00:59:31,437
+<font face="sans-serif" size="71">Ni me lo digas.</font>
+
+912
+00:59:32,437 --> 00:59:37,271
+<font face="sans-serif" size="71">¿Tal vez deberíamos acercarnos
+más a los comunitarios?</font>
+
+913
+00:59:37,896 --> 00:59:39,187
+<font face="sans-serif" size="71">Tienes razón.</font>
+
+914
+00:59:39,771 --> 00:59:41,854
+<font face="sans-serif" size="71">Nos perdimos los tailandeses.</font>
+
+915
+00:59:41,937 --> 00:59:46,312
+<font face="sans-serif" size="71">Sus ceremonias son siempre
+muy bien organizadas, muy efusivas.</font>
+
+916
+00:59:46,396 --> 00:59:47,437
+<font face="sans-serif" size="71">De ensueño.</font>
+
+917
+00:59:47,521 --> 00:59:48,521
+<font face="sans-serif" size="71">Hola, chicas.</font>
+
+918
+00:59:51,146 --> 00:59:54,479
+<font face="sans-serif" size="71">- Tienen cara de funeral.
+- Qué chistoso.</font>
+
+919
+00:59:54,562 --> 00:59:56,521
+<font face="sans-serif" size="71">Sí, es bueno bajarle al drama.</font>
+
+920
+00:59:56,604 --> 01:00:00,854
+<font face="sans-serif" size="71">- Steve, buena suerte con el concurso.
+- ¿Qué concurso?</font>
+
+921
+01:00:02,021 --> 01:00:03,396
+<font face="sans-serif" size="71">¿No lo saben?</font>
+
+922
+01:00:04,187 --> 01:00:07,812
+<font face="sans-serif" size="71">Steve es finalista del premio
+al enfermero más sexy.</font>
+
+923
+01:00:07,896 --> 01:00:08,854
+<font face="sans-serif" size="71">¡No!</font>
+
+924
+01:00:08,937 --> 01:00:11,979
+<font face="sans-serif" size="71">No sé ni quién me inscribió.
+Pero lo hago por una buena causa.</font>
+
+925
+01:00:12,062 --> 01:00:14,354
+<font face="sans-serif" size="71">Necesitamos remodelar aquí
+y si puedo ayudar.</font>
+
+926
+01:00:15,229 --> 01:00:18,729
+<font face="sans-serif" size="71">Me voy a ver a la Sra. Asiram.
+Seguramente es su última noche.</font>
+
+927
+01:00:19,104 --> 01:00:20,312
+<font face="sans-serif" size="71">La voy a acompañar.</font>
+
+928
+01:00:20,979 --> 01:00:22,354
+<font face="sans-serif" size="71">¿Su última noche?</font>
+
+929
+01:00:22,437 --> 01:00:23,771
+<font face="sans-serif" size="71">Me temo que sí.</font>
+
+930
+01:00:24,646 --> 01:00:26,354
+<font face="sans-serif" size="71">Adiós, tortolitas.</font>
+
+931
+01:00:29,021 --> 01:00:30,479
+<font face="sans-serif" size="71">Adiós.</font>
+
+932
+01:00:30,937 --> 01:00:32,437
+<font face="sans-serif" size="71">Espera, voy contigo.</font>
+
+933
+01:00:34,187 --> 01:00:35,937
+<font face="sans-serif" size="71">Qué lindo.</font>
+
+934
+01:00:42,062 --> 01:00:43,646
+<font face="sans-serif" size="71">¿Ya viste?</font>
+
+935
+01:00:43,729 --> 01:00:47,521
+<font face="sans-serif" size="71">Steve tiene 20 mil seguidores
+en su perfil.</font>
+
+936
+01:00:48,437 --> 01:00:51,146
+<font face="sans-serif" size="71">Es increíble
+como le gusta a la gente.</font>
+
+937
+01:00:51,812 --> 01:00:53,437
+<font face="sans-serif" size="71">Es único.</font>
+
+938
+01:00:54,771 --> 01:00:58,354
+<font face="sans-serif" size="71">Se va a hacer famoso,
+nuestro pequeño enfermero.</font>
+
+939
+01:01:00,437 --> 01:01:02,062
+<font face="sans-serif" size="71">Eres hermosa.</font>
+
+940
+01:01:02,604 --> 01:01:04,062
+<font face="sans-serif" size="71">Demasiado hermosa para mí.</font>
+
+941
+01:01:34,604 --> 01:01:35,646
+<font face="sans-serif" size="71">Bravo.</font>
+
+942
+01:01:35,729 --> 01:01:36,937
+<font face="sans-serif" size="71">Felicidades.</font>
+
+943
+01:01:37,021 --> 01:01:39,187
+<font face="sans-serif" size="71">Gracias, pero fue
+un esfuerzo colectivo.</font>
+
+944
+01:01:39,271 --> 01:01:41,312
+<font face="sans-serif" size="71">- ¿Te puedo dar un beso?
+- Claro.</font>
+
+945
+01:01:44,021 --> 01:01:45,229
+<font face="sans-serif" size="71">Aquí tienes, campeón.</font>
+
+946
+01:01:45,312 --> 01:01:48,937
+<font face="sans-serif" size="71">Qué lindas, pero le prometí
+a mi abuela que iría verla. Voy y vengo.</font>
+
+947
+01:01:49,021 --> 01:01:51,271
+<font face="sans-serif" size="71">Vamos, brinda con nosotras.</font>
+
+948
+01:01:51,354 --> 01:01:53,146
+<font face="sans-serif" size="71">Tal vez no estemos cuando regreses.</font>
+
+949
+01:01:53,229 --> 01:01:54,271
+<font face="sans-serif" size="71">Está bien.</font>
+
+950
+01:02:04,896 --> 01:02:06,771
+<font face="sans-serif" size="71">Gracias, ahora debo irme.</font>
+
+951
+01:02:24,062 --> 01:02:26,271
+<font face="sans-serif" size="71">Su atención, por favor.</font>
+
+952
+01:02:26,687 --> 01:02:27,854
+<font face="sans-serif" size="71">Es horrible.</font>
+
+953
+01:02:28,604 --> 01:02:29,562
+<font face="sans-serif" size="71">Steve...</font>
+
+954
+01:02:30,187 --> 01:02:33,604
+<font face="sans-serif" size="71">Nuestro Steve tuvo
+un accidente de motocicleta.</font>
+
+955
+01:02:34,896 --> 01:02:36,646
+<font face="sans-serif" size="71">Murió al instante.</font>
+
+956
+01:02:55,062 --> 01:02:57,562
+<font face="sans-serif" size="71">Feliz cumpleaños, mi amor.</font>
+
+957
+01:03:13,021 --> 01:03:14,854
+<font face="sans-serif" size="71">Espera un segundo. Ok.</font>
+
+958
+01:03:16,396 --> 01:03:17,812
+<font face="sans-serif" size="71">Despacio, despacio.</font>
+
+959
+01:03:19,604 --> 01:03:22,104
+<font face="sans-serif" size="71">¡Feliz cumpleaños, Clément!</font>
+
+960
+01:03:26,979 --> 01:03:28,937
+<font face="sans-serif" size="71">Están locos, ustedes. Locos.</font>
+
+961
+01:03:29,021 --> 01:03:31,687
+<font face="sans-serif" size="71">¡No le soples! Mejor fúmatelo.</font>
+
+962
+01:03:31,771 --> 01:03:33,354
+<font face="sans-serif" size="71">Ah ok, ya veo.</font>
+
+963
+01:03:33,937 --> 01:03:35,521
+<font face="sans-serif" size="71">¡Eso!</font>
+
+964
+01:03:40,354 --> 01:03:43,812
+<font face="sans-serif" size="71">Estaba de fiesta en casa de unos amigos,
+estábamos acabando de cenar,</font>
+
+965
+01:03:43,896 --> 01:03:45,562
+<font face="sans-serif" size="71">no habíamos comido ni el postre</font>
+
+966
+01:03:45,646 --> 01:03:49,146
+<font face="sans-serif" size="71">y la chica, así sin más, me ve
+y me dice que está un poco caliente.</font>
+
+967
+01:03:49,854 --> 01:03:51,437
+<font face="sans-serif" size="71">Te lo juro.</font>
+
+968
+01:03:51,521 --> 01:03:54,937
+<font face="sans-serif" size="71">También habíamos bebido bastante
+y las cosas se salieron de control.</font>
+
+969
+01:03:55,021 --> 01:03:56,271
+<font face="sans-serif" size="71">Y era una amiga tuya, ¿no?</font>
+
+970
+01:03:56,354 --> 01:04:00,396
+<font face="sans-serif" size="71">Sí, eso está un poco fuerte,
+las conozco a ambas desde la primaria.</font>
+
+971
+01:04:00,896 --> 01:04:02,979
+<font face="sans-serif" size="71">¿Entonces tuvieron una pequeña orgía?</font>
+
+972
+01:04:03,062 --> 01:04:05,729
+<font face="sans-serif" size="71">Pues sí.
+Una pequeña orgía improvisada…</font>
+
+973
+01:04:05,812 --> 01:04:08,687
+<font face="sans-serif" size="71">Así se empieza a vivir juntos, ¿no?</font>
+
+974
+01:04:10,479 --> 01:04:11,646
+<font face="sans-serif" size="71">Espera, espera.</font>
+
+975
+01:04:11,729 --> 01:04:13,271
+<font face="sans-serif" size="71">La semana pasada,</font>
+
+976
+01:04:13,354 --> 01:04:16,229
+<font face="sans-serif" size="71">yo tuve una cita de Tinder.
+Nos encontramos, nos va muy bien.</font>
+
+977
+01:04:16,312 --> 01:04:19,062
+<font face="sans-serif" size="71">Platicamos, nos reímos, súper
+buena onda, chistoso y todo.</font>
+
+978
+01:04:19,146 --> 01:04:22,104
+<font face="sans-serif" size="71">Así que me voy a su casa con él.
+Así que ahí estamos,</font>
+
+979
+01:04:22,187 --> 01:04:26,104
+<font face="sans-serif" size="71">me sirve un trago, platicamos un poco
+¿y saben qué me dijo?</font>
+
+980
+01:04:26,187 --> 01:04:29,312
+<font face="sans-serif" size="71">Que tiene un compañero de casa,
+y que está en el cuarto de al lado.</font>
+
+981
+01:04:29,396 --> 01:04:33,146
+<font face="sans-serif" size="71">Era obvio, me di cuenta
+lo que me quiso decir, pero…</font>
+
+982
+01:04:33,229 --> 01:04:34,562
+<font face="sans-serif" size="71">¿Y entonces? ¿Qué hiciste?</font>
+
+983
+01:04:35,271 --> 01:04:37,937
+<font face="sans-serif" size="71">Lo que pasa en Tinder,
+se queda en Tinder.</font>
+
+984
+01:04:38,479 --> 01:04:40,396
+<font face="sans-serif" size="71">¡Ay, por favor! ¡Cuenta!</font>
+
+985
+01:04:40,479 --> 01:04:43,271
+<font face="sans-serif" size="71">- ¿Te acostaste con los dos?
+- No, no es mi estilo.</font>
+
+986
+01:04:43,354 --> 01:04:46,562
+<font face="sans-serif" size="71">Pero si lo piensas, la verdad,</font>
+
+987
+01:04:46,896 --> 01:04:48,062
+<font face="sans-serif" size="71">dos chicas,</font>
+
+988
+01:04:48,646 --> 01:04:50,604
+<font face="sans-serif" size="71">o sea, dos chicas y un chico.</font>
+
+989
+01:04:50,687 --> 01:04:53,062
+<font face="sans-serif" size="71">Eso sí es interesante.
+No diría que no.</font>
+
+990
+01:04:53,146 --> 01:04:56,062
+<font face="sans-serif" size="71">Tú tan tranquila, dices frente a todos
+que te quieres echar a mi chico.</font>
+
+991
+01:04:56,146 --> 01:04:59,354
+<font face="sans-serif" size="71">No, a los dos les dije. A los dos.
+Pero la verdad,</font>
+
+992
+01:04:59,437 --> 01:05:02,312
+<font face="sans-serif" size="71">la verdad de la verdad…</font>
+
+993
+01:05:02,396 --> 01:05:03,521
+<font face="sans-serif" size="71">Sobre todo a ti.</font>
+
+994
+01:05:04,271 --> 01:05:06,104
+<font face="sans-serif" size="71">Y lo sostengo hasta el final.</font>
+
+995
+01:05:06,187 --> 01:05:08,396
+<font face="sans-serif" size="71">Pues si quieren les presto un cuarto.</font>
+
+996
+01:05:08,479 --> 01:05:12,104
+<font face="sans-serif" size="71">Las fantasías se realizan
+en caliente. ¡Háganlo!</font>
+
+997
+01:05:12,187 --> 01:05:13,729
+<font face="sans-serif" size="71">Eso no va a ser posible.</font>
+
+998
+01:05:13,812 --> 01:05:15,187
+<font face="sans-serif" size="71">¿Qué? ¿No les gusto?</font>
+
+999
+01:05:15,646 --> 01:05:17,271
+<font face="sans-serif" size="71">No, no es por eso.</font>
+
+1000
+01:05:17,354 --> 01:05:19,562
+<font face="sans-serif" size="71">¿Entonces por qué? ¿Qué es?</font>
+
+1001
+01:05:21,062 --> 01:05:24,896
+<font face="sans-serif" size="71">- ¿Nos perdimos de un episodio?
+- ¡Shirine es guapísima, háganlo!</font>
+
+1002
+01:05:24,979 --> 01:05:26,771
+<font face="sans-serif" size="71">¿Entonces cuál es el problema?</font>
+
+1003
+01:05:27,312 --> 01:05:29,104
+<font face="sans-serif" size="71">Pasa algo de verdad.</font>
+
+1004
+01:05:29,771 --> 01:05:30,729
+<font face="sans-serif" size="71">Pero ¿qué pasa?</font>
+
+1005
+01:05:30,812 --> 01:05:31,937
+<font face="sans-serif" size="71">Hay algo.</font>
+
+1006
+01:05:32,021 --> 01:05:33,771
+<font face="sans-serif" size="71">Dejamos todo tipo de relación sexual.</font>
+
+1007
+01:05:34,187 --> 01:05:35,062
+<font face="sans-serif" size="71">¿Qué?</font>
+
+1008
+01:05:35,521 --> 01:05:37,271
+<font face="sans-serif" size="71">¡Qué pretexto de mierda!</font>
+
+1009
+01:05:37,604 --> 01:05:39,062
+<font face="sans-serif" size="71">Esas son tonterías.</font>
+
+1010
+01:05:39,146 --> 01:05:40,354
+<font face="sans-serif" size="71">Es verdad, somos…</font>
+
+1011
+01:05:40,437 --> 01:05:42,521
+<font face="sans-serif" size="71">- ¿Tú dejaste el sexo?
+- Sí.</font>
+
+1012
+01:05:42,604 --> 01:05:43,646
+<font face="sans-serif" size="71">Somos abstemios.</font>
+
+1013
+01:05:44,896 --> 01:05:46,312
+<font face="sans-serif" size="71">No es cierto.</font>
+
+1014
+01:05:47,437 --> 01:05:49,437
+<font face="sans-serif" size="71">- No es posible.
+- Pues sí.</font>
+
+1015
+01:05:49,521 --> 01:05:52,604
+<font face="sans-serif" size="71">¿Ya se volvieron católicos?
+¿No sexo antes del matrimonio?</font>
+
+1016
+01:05:52,687 --> 01:05:56,062
+<font face="sans-serif" size="71">No, no tiene nada que ver
+con religión o moralidad.</font>
+
+1017
+01:05:56,437 --> 01:05:59,312
+<font face="sans-serif" size="71">Lo acaban de decir ustedes,
+ahora todos cogen con todos.</font>
+
+1018
+01:05:59,396 --> 01:06:02,271
+<font face="sans-serif" size="71">El sexo ya no tiene valor,
+no tiene sentido.</font>
+
+1019
+01:06:02,354 --> 01:06:03,687
+<font face="sans-serif" size="71">¡Nunca dijimos eso!</font>
+
+1020
+01:06:06,271 --> 01:06:07,604
+<font face="sans-serif" size="71">Sí, un poquito.</font>
+
+1021
+01:06:07,687 --> 01:06:09,854
+<font face="sans-serif" size="71">Nuestra fantasía es una pareja
+que dura mucho tiempo.</font>
+
+1022
+01:06:09,937 --> 01:06:13,062
+<font face="sans-serif" size="71">¡La mía también! ¡Pero no veo
+cómo la abstención ayuda para eso!</font>
+
+1023
+01:06:13,146 --> 01:06:16,021
+<font face="sans-serif" size="71">Pero tus relaciones nunca duran
+mucho tiempo, querida.</font>
+
+1024
+01:06:18,979 --> 01:06:20,687
+<font face="sans-serif" size="71">Pero eso no es lo importante.</font>
+
+1025
+01:06:20,771 --> 01:06:23,146
+<font face="sans-serif" size="71">La verdad es que a nosotros
+nos gusta, nos excita.</font>
+
+1026
+01:06:23,521 --> 01:06:25,729
+<font face="sans-serif" size="71">Encontramos un placer que es...</font>
+
+1027
+01:06:26,104 --> 01:06:27,687
+<font face="sans-serif" size="71">Que es una locura.</font>
+
+1028
+01:06:29,396 --> 01:06:31,437
+<font face="sans-serif" size="71">¿Pero qué placer?
+Si no hay nada.</font>
+
+1029
+01:06:31,521 --> 01:06:33,646
+<font face="sans-serif" size="71">Pues el placer de no hacer el amor.</font>
+
+1030
+01:06:34,771 --> 01:06:36,729
+<font face="sans-serif" size="71">Entonces quiere decir que</font>
+
+1031
+01:06:36,812 --> 01:06:39,812
+<font face="sans-serif" size="71">en dos años, no han...</font>
+
+1032
+01:06:39,896 --> 01:06:41,146
+<font face="sans-serif" size="71">Nada de nada.</font>
+
+1033
+01:06:41,229 --> 01:06:43,104
+<font face="sans-serif" size="71">No. Hace un año, más o menos.</font>
+
+1034
+01:06:43,187 --> 01:06:44,562
+<font face="sans-serif" size="71">- ¿Un año?
+- Sí.</font>
+
+1035
+01:06:44,646 --> 01:06:46,521
+<font face="sans-serif" size="71">¿Pero qué es?
+¿Una revelación mística?</font>
+
+1036
+01:06:46,604 --> 01:06:48,604
+<font face="sans-serif" size="71">No, de hecho,
+viene de un asunto</font>
+
+1037
+01:06:48,687 --> 01:06:53,687
+<font face="sans-serif" size="71">en el que tratamos de hacer
+el amor, pero sin tocarnos.</font>
+
+1038
+01:06:54,312 --> 01:06:58,062
+<font face="sans-serif" size="71">Y vimos muchos videos
+sobre el tantrismo y esas cosas.</font>
+
+1039
+01:06:58,396 --> 01:07:01,771
+<font face="sans-serif" size="71">Pero chicos, el tantrismo es
+para calentarse. ¡No para enfriarse!</font>
+
+1040
+01:07:02,396 --> 01:07:04,812
+<font face="sans-serif" size="71">Sí, pero esto
+es una prolongación de eso.</font>
+
+1041
+01:07:04,896 --> 01:07:06,729
+<font face="sans-serif" size="71">De seguro cada uno
+busca sexo por su lado.</font>
+
+1042
+01:07:06,812 --> 01:07:08,187
+<font face="sans-serif" size="71">¡Para nada! ¡Somos fieles!</font>
+
+1043
+01:07:08,271 --> 01:07:09,812
+<font face="sans-serif" size="71">- ¿Son fieles?
+- ¡Sí!</font>
+
+1044
+01:07:09,896 --> 01:07:12,104
+<font face="sans-serif" size="71">Entonces son fieles en “no coger”.</font>
+
+1045
+01:07:14,771 --> 01:07:16,062
+<font face="sans-serif" size="71">Exacto.</font>
+
+1046
+01:07:16,146 --> 01:07:18,021
+<font face="sans-serif" size="71">Te dije que no entenderían.</font>
+
+1047
+01:07:19,229 --> 01:07:22,562
+<font face="sans-serif" size="71">Admitan que es algo raro.
+¿De dónde viene todo esto?</font>
+
+1048
+01:07:22,646 --> 01:07:25,812
+<font face="sans-serif" size="71">No más raro que tus acostones,
+la verdad.</font>
+
+1049
+01:07:27,271 --> 01:07:29,396
+<font face="sans-serif" size="71">Perdón, pero ¡qué desperdicio!</font>
+
+1050
+01:07:29,479 --> 01:07:32,646
+<font face="sans-serif" size="71">Mírense, están guapísimos los dos
+y nadie aprovecha.</font>
+
+1051
+01:07:32,729 --> 01:07:34,687
+<font face="sans-serif" size="71">Sí, nosotros aprovechamos.</font>
+
+1052
+01:08:22,895 --> 01:08:24,812
+<font face="sans-serif" size="71">¿Te quieres ir a casa?</font>
+
+1053
+01:08:24,895 --> 01:08:26,562
+<font face="sans-serif" size="71">Tengo muchas ganas.</font>
+
+1054
+01:08:27,687 --> 01:08:29,104
+<font face="sans-serif" size="71">Yo también.</font>
+
+1055
+01:08:31,312 --> 01:08:33,354
+<font face="sans-serif" size="71">Tengo muchas ganas de...</font>
+
+1056
+01:08:33,437 --> 01:08:35,395
+<font face="sans-serif" size="71">de no hacerte el amor.</font>
+
+1057
+01:08:48,312 --> 01:08:49,854
+<font face="sans-serif" size="71">HYPOFILIA</font>
+
+1058
+01:08:49,937 --> 01:08:52,437
+<font face="sans-serif" size="71">EXCITARSE CON NO HACER EL AMOR</font>
+
+1059
+01:09:10,729 --> 01:09:13,729
+<font face="sans-serif" size="71">Eres el primero
+que me hace realmente feliz.</font>
+
+1060
+01:09:13,812 --> 01:09:14,854
+<font face="sans-serif" size="71">¿Sabías eso?</font>
+
+1061
+01:09:16,145 --> 01:09:17,729
+<font face="sans-serif" size="71">Tú a mí también.</font>
+
+1062
+01:09:18,104 --> 01:09:19,229
+<font face="sans-serif" size="71">Muchísimo.</font>
+
+1063
+01:09:23,687 --> 01:09:26,562
+<font face="sans-serif" size="71">- Si te hartas, me lo dirías, ¿cierto?
+- Por supuesto.</font>
+
+1064
+01:09:26,645 --> 01:09:30,229
+<font face="sans-serif" size="71">Pero no va a suceder. Se destruiría
+todo lo que hemos construido.</font>
+
+1065
+01:09:31,270 --> 01:09:33,020
+<font face="sans-serif" size="71">Estoy totalmente de acuerdo.</font>
+
+1066
+01:09:36,312 --> 01:09:38,812
+<font face="sans-serif" size="71">Sabes, soñé que volvíamos
+a hacer el amor.</font>
+
+1067
+01:09:39,437 --> 01:09:41,145
+<font face="sans-serif" size="71">- ¿De veras?
+- Sí.</font>
+
+1068
+01:09:41,229 --> 01:09:42,604
+<font face="sans-serif" size="71">¿Y cómo estuvo?</font>
+
+1069
+01:09:42,687 --> 01:09:45,229
+<font face="sans-serif" size="71">La verdad, eras un mal polvo.</font>
+
+1070
+01:09:45,312 --> 01:09:46,395
+<font face="sans-serif" size="71">¡Cabrón!</font>
+
+1071
+01:10:25,604 --> 01:10:27,771
+<font face="sans-serif" size="71">¡Nunca paran, qué fastidio!</font>
+
+1072
+01:10:28,604 --> 01:10:30,729
+<font face="sans-serif" size="71">Así se equilibra lo nuestro.</font>
+
+1073
+01:10:36,062 --> 01:10:38,187
+<font face="sans-serif" size="71">Seguro le está haciendo sexo oral.</font>
+
+1074
+01:10:39,562 --> 01:10:40,729
+<font face="sans-serif" size="71">Pobrecita.</font>
+
+1075
+01:10:43,396 --> 01:10:46,354
+<font face="sans-serif" size="71">Tal vez no.
+¿A lo mejor de perrito?</font>
+
+1076
+01:10:47,562 --> 01:10:48,437
+<font face="sans-serif" size="71">No.</font>
+
+1077
+01:10:49,104 --> 01:10:50,562
+<font face="sans-serif" size="71">No, es el misionero.</font>
+
+1078
+01:10:50,646 --> 01:10:51,937
+<font face="sans-serif" size="71">- ¿En serio?
+- Sí.</font>
+
+1079
+01:10:52,021 --> 01:10:53,937
+<font face="sans-serif" size="71">Vas a ver, va a ser rapidito.</font>
+
+1080
+01:10:57,229 --> 01:10:58,562
+<font face="sans-serif" size="71">¡Ah, sí!</font>
+
+1081
+01:10:59,479 --> 01:11:01,104
+<font face="sans-serif" size="71">Eres buena.</font>
+
+1082
+01:11:03,271 --> 01:11:05,104
+<font face="sans-serif" size="71">Cada vez es más y más corto, ¿no?</font>
+
+1083
+01:11:05,187 --> 01:11:07,271
+<font face="sans-serif" size="71">Yo creo que ella está frustrada.</font>
+
+1084
+01:11:07,354 --> 01:11:09,771
+<font face="sans-serif" size="71">No sé, ya ni siquiera hablan.</font>
+
+1085
+01:11:09,854 --> 01:11:11,437
+<font face="sans-serif" size="71">Qué deprimente.</font>
+
+1086
+01:11:11,937 --> 01:11:13,896
+<font face="sans-serif" size="71">Les doy un mes más, a lo mucho.</font>
+
+1087
+01:11:14,687 --> 01:11:17,437
+<font face="sans-serif" size="71">Si no, ella va a conocer
+a alguien en el trabajo. Sí.</font>
+
+1088
+01:11:17,521 --> 01:11:20,812
+<font face="sans-serif" size="71">Totalmente del estilo de cogerse
+al de Recursos Humanos,</font>
+
+1089
+01:11:20,896 --> 01:11:23,062
+<font face="sans-serif" size="71">tipo un Mathieu o un Fred.</font>
+
+1090
+01:11:24,062 --> 01:11:25,229
+<font face="sans-serif" size="71">Seguro.</font>
+
+1091
+01:11:31,979 --> 01:11:34,437
+<font face="sans-serif" size="71">- Buenas noches.
+- Buenas noches.</font>
+
+1092
+01:11:34,521 --> 01:11:36,479
+<font face="sans-serif" size="71">- Te amo.
+- Te amo.</font>
+
+1093
+01:11:41,771 --> 01:11:43,896
+<font face="sans-serif" size="71">Es mucho mejor
+verlo en pantalla grande.</font>
+
+1094
+01:11:43,979 --> 01:11:45,146
+<font face="sans-serif" size="71">Sí, completamente.</font>
+
+1095
+01:11:45,229 --> 01:11:49,312
+<font face="sans-serif" size="71">Y él, es maravilloso cómo pasa
+de un género al otro, tan fácil.</font>
+
+1096
+01:11:50,979 --> 01:11:54,396
+<font face="sans-serif" size="71">Y todo sucede en sus miradas,
+la intensidad de sus deseos.</font>
+
+1097
+01:11:54,479 --> 01:11:56,437
+<font face="sans-serif" size="71">- Me parece magnífico.
+- Sí que lo es.</font>
+
+1098
+01:11:56,521 --> 01:11:58,354
+<font face="sans-serif" size="71">Es Clément, están en el Lion’s.</font>
+
+1099
+01:11:58,437 --> 01:12:00,021
+<font face="sans-serif" size="71">- Pues ¡vamos!
+- No, no...</font>
+
+1100
+01:12:00,104 --> 01:12:01,021
+<font face="sans-serif" size="71">¡Anda, cariño!</font>
+
+1101
+01:12:01,104 --> 01:12:03,687
+<font face="sans-serif" size="71">No, mañana me levanto temprano,
+tengo trabajo.</font>
+
+1102
+01:12:03,771 --> 01:12:05,354
+<font face="sans-serif" size="71">Solo un trago, un ratito.</font>
+
+1103
+01:12:05,896 --> 01:12:08,104
+<font face="sans-serif" size="71">Bueno, está bien,
+pero un ratito nada más.</font>
+
+1104
+01:13:02,479 --> 01:13:03,562
+<font face="sans-serif" size="71">¡Adiós!</font>
+
+1105
+01:13:05,562 --> 01:13:07,229
+<font face="sans-serif" size="71">¡Adiós, amigos!</font>
+
+1106
+01:13:08,229 --> 01:13:09,896
+<font face="sans-serif" size="71">¡Adiós, amigos!</font>
+
+1107
+01:13:10,354 --> 01:13:12,771
+<font face="sans-serif" size="71">Espera, ¿por qué nos vamos?</font>
+
+1108
+01:13:15,271 --> 01:13:17,354
+<font face="sans-serif" size="71">Vamos a tomar una cerveza.</font>
+
+1109
+01:13:17,437 --> 01:13:19,396
+<font face="sans-serif" size="71">- No, no.
+- ¡Gané, gané!</font>
+
+1110
+01:13:19,479 --> 01:13:20,479
+<font face="sans-serif" size="71">¡No!</font>
+
+1111
+01:13:20,562 --> 01:13:22,437
+<font face="sans-serif" size="71">Anda, vamos a tomarnos
+una cervecita.</font>
+
+1112
+01:13:22,521 --> 01:13:23,521
+<font face="sans-serif" size="71">Vámonos.</font>
+
+1113
+01:13:23,604 --> 01:13:25,021
+<font face="sans-serif" size="71">Vámonos a la casa.</font>
+
+1114
+01:13:27,229 --> 01:13:28,437
+<font face="sans-serif" size="71">¡Mi amor!</font>
+
+1115
+01:13:32,229 --> 01:13:34,937
+<font face="sans-serif" size="71">Se parece mucho a donde vivimos.</font>
+
+1116
+01:13:35,021 --> 01:13:36,312
+<font face="sans-serif" size="71">- ¿Te parece?
+- Sí.</font>
+
+1117
+01:13:36,396 --> 01:13:37,354
+<font face="sans-serif" size="71">¿Ah sí?</font>
+
+1118
+01:13:38,271 --> 01:13:41,479
+<font face="sans-serif" size="71">- La verdad sería práctico.
+- Sí, es cierto.</font>
+
+1119
+01:13:45,312 --> 01:13:46,812
+<font face="sans-serif" size="71">Espera, ¿qué haces?</font>
+
+1120
+01:13:47,229 --> 01:13:48,312
+<font face="sans-serif" size="71">No lo sé.</font>
+
+1121
+01:13:48,812 --> 01:13:50,229
+<font face="sans-serif" size="71">Yo no hice nada.</font>
+
+1122
+01:13:55,062 --> 01:13:56,354
+<font face="sans-serif" size="71">Tengo mucho calor.</font>
+
+1123
+01:13:57,146 --> 01:13:58,187
+<font face="sans-serif" size="71">Tengo calor.</font>
+
+1124
+01:13:58,271 --> 01:13:59,729
+<font face="sans-serif" size="71">Quítate la chaqueta.</font>
+
+1125
+01:14:03,604 --> 01:14:06,271
+<font face="sans-serif" size="71">- Hace mucho calor.
+- Qué hermosa eres, mi ángel.</font>
+
+1126
+01:14:06,354 --> 01:14:07,396
+<font face="sans-serif" size="71">Tú también.</font>
+
+1127
+01:14:09,437 --> 01:14:11,021
+<font face="sans-serif" size="71">Te amo, mi amor.</font>
+
+1128
+01:14:13,729 --> 01:14:15,979
+<font face="sans-serif" size="71">- Yo también tengo calor.
+- Tú también.</font>
+
+1129
+01:14:16,062 --> 01:14:17,854
+<font face="sans-serif" size="71">- Quítatela.
+- Tengo calor.</font>
+
+1130
+01:14:17,937 --> 01:14:19,562
+<font face="sans-serif" size="71">Quítatela, quítatela…</font>
+
+1131
+01:14:35,229 --> 01:14:36,479
+<font face="sans-serif" size="71">¿Qué?</font>
+
+1132
+01:14:55,771 --> 01:14:58,021
+<font face="sans-serif" size="71">Vamos, depravados,
+fuera de aquí.</font>
+
+1133
+01:14:58,521 --> 01:14:59,604
+<font face="sans-serif" size="71">Gracias, gracias.</font>
+
+1134
+01:14:59,687 --> 01:15:01,562
+<font face="sans-serif" size="71">De verdad, muchas gracias.</font>
+
+1135
+01:15:01,646 --> 01:15:04,271
+<font face="sans-serif" size="71">De verdad tenemos
+a la mejor policía en Francia.</font>
+
+1136
+01:15:04,354 --> 01:15:05,687
+<font face="sans-serif" size="71">¿Están hablando en serio?</font>
+
+1137
+01:15:05,771 --> 01:15:08,896
+<font face="sans-serif" size="71">Sí, en serio. Nosotros somos abstemios
+sexuales y ustedes nos salvaron.</font>
+
+1138
+01:15:08,979 --> 01:15:10,687
+<font face="sans-serif" size="71">Sí, justo a tiempo...</font>
+
+1139
+01:15:10,771 --> 01:15:12,187
+<font face="sans-serif" size="71">¿Qué estás haciendo?</font>
+
+1140
+01:15:12,271 --> 01:15:15,104
+<font face="sans-serif" size="71">Los vamos a multar
+por exhibicionismo público.</font>
+
+1141
+01:15:15,187 --> 01:15:16,521
+<font face="sans-serif" size="71">¿Le agrego más cargos?</font>
+
+1142
+01:15:16,604 --> 01:15:18,187
+<font face="sans-serif" size="71">- No lo entienden.
+-¿Qué no entendemos?</font>
+
+1143
+01:15:18,271 --> 01:15:20,562
+<font face="sans-serif" size="71">Gracias a ustedes,
+no tuvimos relaciones.</font>
+
+1144
+01:15:20,646 --> 01:15:24,021
+<font face="sans-serif" size="71">¡Suficiente con todo esto!
+Tú vete con tu novio.</font>
+
+1145
+01:15:25,104 --> 01:15:27,229
+<font face="sans-serif" size="71">Les queremos agradecer,
+¡eso no es un delito!</font>
+
+1146
+01:15:27,312 --> 01:15:29,937
+<font face="sans-serif" size="71">“Abstinencia sexual”.
+Lo que me faltaba por escuchar.</font>
+
+1147
+01:15:30,021 --> 01:15:31,104
+<font face="sans-serif" size="71">¡Enfermos!</font>
+
+1148
+01:15:45,729 --> 01:15:48,021
+<font face="sans-serif" size="71">¡Timothée! ¡Ya van tres veces!</font>
+
+1149
+01:15:48,687 --> 01:15:49,937
+<font face="sans-serif" size="71">¡Pero yo no fui!</font>
+
+1150
+01:15:51,687 --> 01:15:54,062
+<font face="sans-serif" size="71">Repasemos los números romanos.</font>
+
+1151
+01:15:54,771 --> 01:15:57,771
+<font face="sans-serif" size="71">¿Quién me dice a qué corresponde la X?</font>
+
+1152
+01:16:00,187 --> 01:16:01,146
+<font face="sans-serif" size="71">¿Alexandre?</font>
+
+1153
+01:16:02,396 --> 01:16:04,729
+<font face="sans-serif" size="71">¿Quién viene a recogerte?
+¿Tu papá o tu mamá?</font>
+
+1154
+01:16:04,812 --> 01:16:07,062
+<font face="sans-serif" size="71">- No lo sé.
+- ¿No lo sabes?</font>
+
+1155
+01:16:07,146 --> 01:16:09,354
+<font face="sans-serif" size="71">¿No te interesa saber
+quién viene por ti?</font>
+
+1156
+01:16:09,437 --> 01:16:13,562
+<font face="sans-serif" size="71">Eres muy dispersa Louise.
+Así no te va a ir bien en la vida.</font>
+
+1157
+01:16:15,521 --> 01:16:18,312
+<font face="sans-serif" size="71">Perdón, disculpe,
+tuve un contratiempo.</font>
+
+1158
+01:16:18,396 --> 01:16:21,979
+<font face="sans-serif" size="71">Todos tenemos contratiempos y hoy
+las señoras de servicio no vienen.</font>
+
+1159
+01:16:22,062 --> 01:16:25,229
+<font face="sans-serif" size="71">No pasa nada, pero para la próxima
+dígale quién viene a recogerla.</font>
+
+1160
+01:16:25,312 --> 01:16:27,979
+<font face="sans-serif" size="71">Porque así, toda perdida,
+va a ser alguien inestable.</font>
+
+1161
+01:16:28,062 --> 01:16:29,687
+<font face="sans-serif" size="71">Nos vemos el lunes, Louise.</font>
+
+1162
+01:16:41,062 --> 01:16:43,187
+<font face="sans-serif" size="71">Lo siento, la mamá no llegaba.</font>
+
+1163
+01:16:43,271 --> 01:16:47,146
+<font face="sans-serif" size="71">¡Sí, qué lata! Ya no tenemos
+ni una hora antes de que regrese.</font>
+
+1164
+01:16:47,229 --> 01:16:50,896
+<font face="sans-serif" size="71">Bueno, vamos. Podemos hacer
+muchas cosas en 45 minutos.</font>
+
+1165
+01:16:51,312 --> 01:16:53,437
+<font face="sans-serif" size="71">No, espera,
+ya no estamos a cuadro.</font>
+
+1166
+01:16:53,521 --> 01:16:56,104
+<font face="sans-serif" size="71">Está bien, cálmate Tarantino.</font>
+
+1167
+01:16:56,187 --> 01:16:57,396
+<font face="sans-serif" size="71">Mira, hay
+una segunda cámara.</font>
+
+1168
+01:16:57,479 --> 01:16:58,354
+<font face="sans-serif" size="71">¿De verdad?</font>
+
+1169
+01:16:58,437 --> 01:17:01,312
+<font face="sans-serif" size="71">¿Tú crees que la gente
+se va a excitar con una toma fija?</font>
+
+1170
+01:17:01,396 --> 01:17:02,521
+<font face="sans-serif" size="71">¿Qué gente?</font>
+
+1171
+01:17:03,854 --> 01:17:05,312
+<font face="sans-serif" size="71">Pues la gente en internet.</font>
+
+1172
+01:17:06,562 --> 01:17:09,479
+<font face="sans-serif" size="71">¿Estás hablando en serio?
+Pensé que era una broma.</font>
+
+1173
+01:17:09,562 --> 01:17:11,854
+<font face="sans-serif" size="71">Te dije que no me molestaba
+que nos filmáramos.</font>
+
+1174
+01:17:11,937 --> 01:17:13,687
+<font face="sans-serif" size="71">¡Pero no para hacer porno,
+no soy exhibicionista!</font>
+
+1175
+01:17:13,771 --> 01:17:15,854
+<font face="sans-serif" size="71">¿Y en el club de swingers?</font>
+
+1176
+01:17:16,687 --> 01:17:18,979
+<font face="sans-serif" size="71">Bueno, eso no tiene
+nada que ver.</font>
+
+1177
+01:17:19,062 --> 01:17:20,146
+<font face="sans-serif" size="71">No.</font>
+
+1178
+01:17:22,396 --> 01:17:23,312
+<font face="sans-serif" size="71">Ok.</font>
+
+1179
+01:17:26,104 --> 01:17:28,146
+<font face="sans-serif" size="71">- ¿De verdad estás enojado?
+- No.</font>
+
+1180
+01:17:28,229 --> 01:17:31,146
+<font face="sans-serif" size="71">Piénsalo un poco.
+¿Te imaginas las consecuencias?</font>
+
+1181
+01:17:31,229 --> 01:17:34,354
+<font face="sans-serif" size="71">La escuela, nuestros niños...
+¡es obvio!</font>
+
+1182
+01:17:34,729 --> 01:17:38,021
+<font face="sans-serif" size="71">Hay tantos videos en línea,
+que nadie se va a dar cuenta.</font>
+
+1183
+01:17:39,354 --> 01:17:40,521
+<font face="sans-serif" size="71">Además, me excita.</font>
+
+1184
+01:17:40,604 --> 01:17:42,229
+<font face="sans-serif" size="71">Ya sé que te excita.</font>
+
+1185
+01:17:42,312 --> 01:17:44,604
+<font face="sans-serif" size="71">Te conozco, viejo perverso.</font>
+
+1186
+01:17:44,687 --> 01:17:46,687
+<font face="sans-serif" size="71">Pero para mí, es no.</font>
+
+1187
+01:17:47,771 --> 01:17:50,271
+<font face="sans-serif" size="71">Bueno, está bien. Hagámoslo,
+pero solo para nosotros.</font>
+
+1188
+01:17:51,187 --> 01:17:52,146
+<font face="sans-serif" size="71">¿Lo prometes?</font>
+
+1189
+01:17:52,646 --> 01:17:54,271
+<font face="sans-serif" size="71">Te lo juro, mi amor.</font>
+
+1190
+01:17:58,729 --> 01:18:00,062
+<font face="sans-serif" size="71">"Rec".</font>
+
+1191
+01:18:01,729 --> 01:18:03,021
+<font face="sans-serif" size="71">Ven…</font>
+
+1192
+01:18:03,104 --> 01:18:04,354
+<font face="sans-serif" size="71">ven aquí.</font>
+
+1193
+01:18:08,812 --> 01:18:09,854
+<font face="sans-serif" size="71">Ven.</font>
+
+1194
+01:18:11,521 --> 01:18:14,271
+<font face="sans-serif" size="71">Voltea a ver la cámara
+de vez en cuando.</font>
+
+1195
+01:18:14,896 --> 01:18:16,396
+<font face="sans-serif" size="71">No tanto, no tanto.</font>
+
+1196
+01:18:16,479 --> 01:18:18,312
+<font face="sans-serif" size="71">- Ok.
+- Eso es.</font>
+
+1197
+01:18:19,771 --> 01:18:21,771
+<font face="sans-serif" size="71">AUTAGONISTOFILIA</font>
+
+1198
+01:18:21,854 --> 01:18:25,021
+<font face="sans-serif" size="71">EXCITARSE CON SER OBSERVADO
+AL HACER EL AMOR</font>
+
+1199
+01:18:27,937 --> 01:18:29,354
+<font face="sans-serif" size="71">¡No está mal!</font>
+
+1200
+01:18:30,687 --> 01:18:33,104
+<font face="sans-serif" size="71">Y ahí mira, me subo,
+y me veo en otro plano.</font>
+
+1201
+01:18:33,187 --> 01:18:35,271
+<font face="sans-serif" size="71">- ¡Es muy excitante, la verdad!
+- Sí.</font>
+
+1202
+01:18:35,354 --> 01:18:37,437
+<font face="sans-serif" size="71">Es una locura
+que no lo hayamos hecho antes.</font>
+
+1203
+01:18:37,521 --> 01:18:38,771
+<font face="sans-serif" size="71">Mira qué bien te ves ahí.</font>
+
+1204
+01:18:38,854 --> 01:18:39,979
+<font face="sans-serif" size="71">Te lo había dicho.</font>
+
+1205
+01:18:40,062 --> 01:18:42,896
+<font face="sans-serif" size="71">Espera, espera.
+Déjame enseñarte algo. Es un sitio.</font>
+
+1206
+01:18:42,979 --> 01:18:43,812
+<font face="sans-serif" size="71">Sí.</font>
+
+1207
+01:18:43,896 --> 01:18:45,521
+<font face="sans-serif" size="71">Se llama "HomeSex".</font>
+
+1208
+01:18:46,021 --> 01:18:49,562
+<font face="sans-serif" size="71">Mira. Y son parejas,
+que se divierten como nosotros.</font>
+
+1209
+01:18:49,646 --> 01:18:50,771
+<font face="sans-serif" size="71">Mira.</font>
+
+1210
+01:18:50,854 --> 01:18:52,062
+<font face="sans-serif" size="71">Esta, por ejemplo.</font>
+
+1211
+01:18:54,021 --> 01:18:57,187
+<font face="sans-serif" size="71">¡Qué feas medias de red!
+Parece mi abuela.</font>
+
+1212
+01:18:57,271 --> 01:19:00,312
+<font face="sans-serif" size="71">Sí, claramente
+ella no tiene tu elegancia.</font>
+
+1213
+01:19:00,854 --> 01:19:02,729
+<font face="sans-serif" size="71">Serías un éxito.</font>
+
+1214
+01:19:03,437 --> 01:19:06,021
+<font face="sans-serif" size="71">¿Otra vez?
+¡Ya para con eso!</font>
+
+1215
+01:19:07,479 --> 01:19:11,187
+<font face="sans-serif" size="71">Ok. Por fin tengo un proyecto
+que me apasiona y...</font>
+
+1216
+01:19:11,271 --> 01:19:12,937
+<font face="sans-serif" size="71">¿A esto le llamas proyecto?</font>
+
+1217
+01:19:13,021 --> 01:19:15,937
+<font face="sans-serif" size="71">Perdón, pero esto es
+una fantasía, no un proyecto.</font>
+
+1218
+01:19:17,104 --> 01:19:18,521
+<font face="sans-serif" size="71">Bueno, olvidémoslo.</font>
+
+1219
+01:19:19,312 --> 01:19:21,604
+<font face="sans-serif" size="71">Tenía ideas de dirección,</font>
+
+1220
+01:19:22,729 --> 01:19:24,812
+<font face="sans-serif" size="71">de guiones
+y movimientos de cámara.</font>
+
+1221
+01:19:24,896 --> 01:19:27,021
+<font face="sans-serif" size="71">Estoy segura, querido.</font>
+
+1222
+01:19:27,104 --> 01:19:29,271
+<font face="sans-serif" size="71">Sé que tienes mucho talento.</font>
+
+1223
+01:19:29,896 --> 01:19:31,396
+<font face="sans-serif" size="71">- ¿En serio?
+- Sí.</font>
+
+1224
+01:19:31,479 --> 01:19:34,896
+<font face="sans-serif" size="71">Cuando veo cómo retocaste
+las fotos de la boda de mi primo,</font>
+
+1225
+01:19:34,979 --> 01:19:36,812
+<font face="sans-serif" size="71">hiciste milagros.</font>
+
+1226
+01:19:37,312 --> 01:19:39,437
+<font face="sans-serif" size="71">Pero seamos sensatos,
+¿de acuerdo?</font>
+
+1227
+01:19:39,521 --> 01:19:40,562
+<font face="sans-serif" size="71">Sí.</font>
+
+1228
+01:19:40,646 --> 01:19:41,771
+<font face="sans-serif" size="71">Está bien.</font>
+
+1229
+01:19:41,854 --> 01:19:42,687
+<font face="sans-serif" size="71">Ya entendí.</font>
+
+1230
+01:19:44,146 --> 01:19:47,687
+<font face="sans-serif" size="71">Pero si quieres, yo estoy
+dispuesta a hacer más videos,</font>
+
+1231
+01:19:47,771 --> 01:19:49,354
+<font face="sans-serif" size="71">pero sólo para nosotros, ¿eh?</font>
+
+1232
+01:19:54,354 --> 01:19:57,979
+<font face="sans-serif" size="71">¿Quieres ir el sábado al Nefertiti?
+Es noche de orgía.</font>
+
+1233
+01:19:58,562 --> 01:19:59,687
+<font face="sans-serif" size="71">Ok.</font>
+
+1234
+01:19:59,771 --> 01:20:01,646
+<font face="sans-serif" size="71">Nos vamos a divertir.</font>
+
+1235
+01:20:03,479 --> 01:20:05,021
+<font face="sans-serif" size="71">Estoy cansado.</font>
+
+1236
+01:20:45,896 --> 01:20:46,979
+<font face="sans-serif" size="71">Mierda.</font>
+
+1237
+01:20:47,396 --> 01:20:48,521
+<font face="sans-serif" size="71">Mierda.</font>
+
+1238
+01:20:48,604 --> 01:20:50,104
+<font face="sans-serif" size="71">Mierda.</font>
+
+1239
+01:20:50,437 --> 01:20:52,937
+<font face="sans-serif" size="71">Mierda. Mierda.</font>
+
+1240
+01:20:53,021 --> 01:20:55,479
+<font face="sans-serif" size="71">¿Dónde rayos está
+el pendejo de Francisco?</font>
+
+1241
+01:20:55,562 --> 01:20:57,521
+<font face="sans-serif" size="71">Francisco,
+¿dónde está ese pendejo?</font>
+
+1242
+01:20:57,854 --> 01:20:59,146
+<font face="sans-serif" size="71">Sí...</font>
+
+1243
+01:20:59,229 --> 01:21:01,396
+<font face="sans-serif" size="71">Sí... Vamos, vamos…</font>
+
+1244
+01:21:01,479 --> 01:21:03,771
+<font face="sans-serif" size="71">Sí, Francisco, es Jérémy.</font>
+
+1245
+01:21:04,146 --> 01:21:05,437
+<font face="sans-serif" size="71">Jérémy Michel, sí.</font>
+
+1246
+01:21:05,521 --> 01:21:07,187
+<font face="sans-serif" size="71">Bien ¿y tú... y usted, y usted?</font>
+
+1247
+01:21:07,729 --> 01:21:10,896
+<font face="sans-serif" size="71">Escuche, Jérémy, quería...
+¡Francisco, disculpe!</font>
+
+1248
+01:21:10,979 --> 01:21:14,187
+<font face="sans-serif" size="71">Quería saber
+si recibió mi último email.</font>
+
+1249
+01:21:14,729 --> 01:21:16,521
+<font face="sans-serif" size="71">Hubo un error, verá…</font>
+
+1250
+01:21:16,604 --> 01:21:21,437
+<font face="sans-serif" size="71">Tal vez sea un virus o tal vez un spam.
+En fin, debe borrarlo.</font>
+
+1251
+01:21:21,896 --> 01:21:22,896
+<font face="sans-serif" size="71">Sí.</font>
+
+1252
+01:21:22,979 --> 01:21:24,562
+<font face="sans-serif" size="71">Eso es, sí.</font>
+
+1253
+01:21:24,646 --> 01:21:26,854
+<font face="sans-serif" size="71">¡No, no abra el video!</font>
+
+1254
+01:21:26,937 --> 01:21:30,562
+<font face="sans-serif" size="71">No abra el video.
+Bórrelo definitivamente.</font>
+
+1255
+01:21:31,729 --> 01:21:33,854
+<font face="sans-serif" size="71">Cuento con usted, Francisco.</font>
+
+1256
+01:21:34,396 --> 01:21:35,604
+<font face="sans-serif" size="71">Gracias.</font>
+
+1257
+01:21:43,646 --> 01:21:46,771
+<font face="sans-serif" size="71">Cariño, llama a tu hermana,
+dile que vamos a cenar.</font>
+
+1258
+01:21:58,562 --> 01:22:00,104
+<font face="sans-serif" size="71">¡NACE UNA ESTRELLA PORNO!</font>
+
+1259
+01:22:00,187 --> 01:22:01,896
+<font face="sans-serif" size="71">DESPUÉS DE LA CLASE</font>
+
+1260
+01:22:12,687 --> 01:22:16,187
+<font face="sans-serif" size="71">Sí, hola. ¿Francisco? Es Jérémy.
+¡Jérémy Michel!</font>
+
+1261
+01:22:16,271 --> 01:22:18,979
+<font face="sans-serif" size="71">¿Cómo pudo hacerme esto?
+¡Es imperdonable!</font>
+
+1262
+01:22:19,062 --> 01:22:22,479
+<font face="sans-serif" size="71">¿De qué? ¡Pues del video!
+Debía borrarlo y ¡está en línea!</font>
+
+1263
+01:22:22,562 --> 01:22:24,646
+<font face="sans-serif" size="71">¡Ahora estoy en un problema!</font>
+
+1264
+01:22:26,896 --> 01:22:29,562
+<font face="sans-serif" size="71">No sé cómo le va a hacer</font>
+
+1265
+01:22:29,646 --> 01:22:31,687
+<font face="sans-serif" size="71">¡pero elimínelo!</font>
+
+1266
+01:22:31,771 --> 01:22:32,896
+<font face="sans-serif" size="71">¡Jérémy!</font>
+
+1267
+01:22:33,479 --> 01:22:35,312
+<font face="sans-serif" size="71">¿Qué haces?
+Te estamos esperando.</font>
+
+1268
+01:22:35,396 --> 01:22:37,062
+<font face="sans-serif" size="71">- Sí, ya voy.
+- Ok.</font>
+
+1269
+01:22:38,479 --> 01:22:40,687
+<font face="sans-serif" size="71">¿Y ahora qué hago, Francisco?</font>
+
+1270
+01:22:40,771 --> 01:22:43,437
+<font face="sans-serif" size="71">Estoy jodido, ¿me oye?
+¡Jodido!</font>
+
+1271
+01:22:44,437 --> 01:22:45,646
+<font face="sans-serif" size="71">Sí, claro.</font>
+
+1272
+01:22:46,521 --> 01:22:48,354
+<font face="sans-serif" size="71">Estás loca,
+¿por qué le hablas así?</font>
+
+1273
+01:22:48,437 --> 01:22:50,146
+<font face="sans-serif" size="71">- No, tú apestas.
+- Sí.</font>
+
+1274
+01:22:50,229 --> 01:22:51,812
+<font face="sans-serif" size="71">- Querido, ¿estás bien?
+- Sí.</font>
+
+1275
+01:22:51,896 --> 01:22:53,687
+<font face="sans-serif" size="71">- Estás pálido.
+-¿Ah, sí?</font>
+
+1276
+01:22:53,771 --> 01:22:55,687
+<font face="sans-serif" size="71">Y eso que aún no ha comido nada.</font>
+
+1277
+01:22:55,771 --> 01:22:58,729
+<font face="sans-serif" size="71">- ¿Con quién hablabas?
+- Con nadie, era del trabajo.</font>
+
+1278
+01:22:58,812 --> 01:23:00,396
+<font face="sans-serif" size="71">- ¿Tienes un trabajo?
+- Sí.</font>
+
+1279
+01:23:00,479 --> 01:23:02,229
+<font face="sans-serif" size="71">Sabes muy bien
+que papá es fotógrafo.</font>
+
+1280
+01:23:02,312 --> 01:23:03,312
+<font face="sans-serif" size="71">Así es.</font>
+
+1281
+01:23:03,396 --> 01:23:05,021
+<font face="sans-serif" size="71">¿A eso le llamas trabajo?</font>
+
+1282
+01:23:05,104 --> 01:23:06,229
+<font face="sans-serif" size="71">¡Noémie!</font>
+
+1283
+01:23:06,312 --> 01:23:07,187
+<font face="sans-serif" size="71">Basta.</font>
+
+1284
+01:23:11,979 --> 01:23:15,021
+<font face="sans-serif" size="71">No olvides que es nuestra noche.</font>
+
+1285
+01:23:17,354 --> 01:23:20,937
+<font face="sans-serif" size="71">Mamá, ¿te das cuenta de que hablamos
+mejor inglés que ustedes?</font>
+
+1286
+01:23:21,021 --> 01:23:24,562
+<font face="sans-serif" size="71">Si quieren coger, avísanos y Hugo
+y yo nos quedamos en nuestro cuarto.</font>
+
+1287
+01:23:24,646 --> 01:23:28,646
+<font face="sans-serif" size="71">¡Noémie, no hables así!
+¿“Coger” a tus papás?</font>
+
+1288
+01:23:28,729 --> 01:23:30,062
+<font face="sans-serif" size="71">Sólo te pido</font>
+
+1289
+01:23:30,146 --> 01:23:32,937
+<font face="sans-serif" size="71">que no seas sarcástica.</font>
+
+1290
+01:23:33,021 --> 01:23:35,104
+<font face="sans-serif" size="71">No me gusta para nada.</font>
+
+1291
+01:23:36,521 --> 01:23:38,312
+<font face="sans-serif" size="71">No nos hables así.</font>
+
+1292
+01:23:38,979 --> 01:23:40,604
+<font face="sans-serif" size="71">¿Mamá? Teléfono.</font>
+
+1293
+01:23:41,021 --> 01:23:42,687
+<font face="sans-serif" size="71">¿Qué con el teléfono?</font>
+
+1294
+01:23:47,812 --> 01:23:50,187
+<font face="sans-serif" size="71">Número desconocido. Odio eso.</font>
+
+1295
+01:23:52,771 --> 01:23:54,312
+<font face="sans-serif" size="71">No me siento bien.</font>
+
+1296
+01:23:55,646 --> 01:23:57,187
+<font face="sans-serif" size="71">Me voy a la cama.</font>
+
+1297
+01:23:57,271 --> 01:23:58,854
+<font face="sans-serif" size="71">¡No, no esta noche!</font>
+
+1298
+01:24:00,229 --> 01:24:01,979
+<font face="sans-serif" size="71">Hasta mañana, niños.</font>
+
+1299
+01:24:03,562 --> 01:24:07,104
+<font face="sans-serif" size="71">Los mandé a llamar
+porque Timothée está muy agitado</font>
+
+1300
+01:24:07,187 --> 01:24:09,062
+<font face="sans-serif" size="71">y sus calificaciones
+han disminuido.</font>
+
+1301
+01:24:09,146 --> 01:24:11,771
+<font face="sans-serif" size="71">Quería saber si pasó algo
+en casa que pudiera</font>
+
+1302
+01:24:11,854 --> 01:24:13,687
+<font face="sans-serif" size="71">explicar este comportamiento.</font>
+
+1303
+01:24:13,771 --> 01:24:16,146
+<font face="sans-serif" size="71">- No, nada en especial.
+- ¿No?</font>
+
+1304
+01:24:17,104 --> 01:24:20,437
+<font face="sans-serif" size="71">Bueno… la muerte
+de su hámster Croquette.</font>
+
+1305
+01:24:20,521 --> 01:24:22,062
+<font face="sans-serif" size="71">- Lo amaba.
+- Sí.</font>
+
+1306
+01:24:22,146 --> 01:24:23,896
+<font face="sans-serif" size="71">Aunque le haya cortado una pata.</font>
+
+1307
+01:24:23,979 --> 01:24:25,354
+<font face="sans-serif" size="71">¿Le cortó una pata?</font>
+
+1308
+01:24:25,437 --> 01:24:27,396
+<font face="sans-serif" size="71">Sí, le cortó una pata.</font>
+
+1309
+01:24:27,479 --> 01:24:30,521
+<font face="sans-serif" size="71">Pero era un experimento.
+No lo hizo con mala intención.</font>
+
+1310
+01:24:31,271 --> 01:24:34,687
+<font face="sans-serif" size="71">Sí, bueno, pero…
+Hay reglas que se deben respetar.</font>
+
+1311
+01:24:35,271 --> 01:24:37,687
+<font face="sans-serif" size="71">¿Tal vez podemos darle una nalgadita?</font>
+
+1312
+01:24:38,229 --> 01:24:39,479
+<font face="sans-serif" size="71">No, no para nada.</font>
+
+1313
+01:24:39,562 --> 01:24:42,729
+<font face="sans-serif" size="71">Estoy hablando de disciplina
+pero nunca de violencia.</font>
+
+1314
+01:24:42,812 --> 01:24:46,437
+<font face="sans-serif" size="71">No, pero entonces alguna práctica
+que le gustaría compartir.</font>
+
+1315
+01:24:47,187 --> 01:24:48,187
+<font face="sans-serif" size="71">¿No?</font>
+
+1316
+01:24:51,687 --> 01:24:52,771
+<font face="sans-serif" size="71">Patrick…</font>
+
+1317
+01:24:57,646 --> 01:24:59,562
+<font face="sans-serif" size="71">Disculpen,</font>
+
+1318
+01:24:59,646 --> 01:25:02,771
+<font face="sans-serif" size="71">no quise ofenderlos, ni sermonearlos.</font>
+
+1319
+01:25:02,854 --> 01:25:05,979
+<font face="sans-serif" size="71">¿Sermonearnos?
+Conocemos bien sus valores morales.</font>
+
+1320
+01:25:06,062 --> 01:25:07,687
+<font face="sans-serif" size="71">Esto es el colmo. Vámonos.</font>
+
+1321
+01:25:07,771 --> 01:25:09,521
+<font face="sans-serif" size="71">Disculpe. ¡Patrick!</font>
+
+1322
+01:25:11,479 --> 01:25:14,104
+<font face="sans-serif" size="71">¡Patrick!
+¿Qué mosca te picó?</font>
+
+1323
+01:25:14,896 --> 01:25:17,812
+<font face="sans-serif" size="71">- ¿Por qué le hablaste así?
+- Te lo explicaré más tarde.</font>
+
+1324
+01:25:30,062 --> 01:25:31,646
+<font face="sans-serif" size="71">Jérémy, soy yo.</font>
+
+1325
+01:25:32,437 --> 01:25:36,687
+<font face="sans-serif" size="71">El papá de un alumno acaba
+de hacer unas alusiones muy claras.</font>
+
+1326
+01:25:38,187 --> 01:25:40,104
+<font face="sans-serif" size="71">Jérémy, dime la verdad.</font>
+
+1327
+01:25:41,646 --> 01:25:42,854
+<font face="sans-serif" size="71">¿Qué?</font>
+
+1328
+01:25:43,812 --> 01:25:45,312
+<font face="sans-serif" size="71">¡No lo puedo creer!</font>
+
+1329
+01:25:47,021 --> 01:25:50,354
+<font face="sans-serif" size="71">Ven a buscarme ahora mismo.
+Ni loca voy en autobús.</font>
+
+1330
+01:26:20,479 --> 01:26:22,354
+<font face="sans-serif" size="71">¡Arranca inmediatamente
+tu coche de mierda!</font>
+
+1331
+01:26:22,437 --> 01:26:24,354
+<font face="sans-serif" size="71">Te juro que te lo quería decir.
+No fue mi culpa.</font>
+
+1332
+01:26:24,437 --> 01:26:25,896
+<font face="sans-serif" size="71">¡No me quieras ver la cara!</font>
+
+1333
+01:26:25,979 --> 01:26:27,771
+<font face="sans-serif" size="71">Te lo juro por los niños,
+me equivoqué de botón.</font>
+
+1334
+01:26:27,854 --> 01:26:31,062
+<font face="sans-serif" size="71">¡Voy a perder mi trabajo!
+¿Es eso lo que querías? ¡Bravo!</font>
+
+1335
+01:26:31,146 --> 01:26:32,479
+<font face="sans-serif" size="71">¡Qué tonto eres!</font>
+
+1336
+01:26:33,104 --> 01:26:36,479
+<font face="sans-serif" size="71">- ¡Me muero de la vergüenza!
+- Te juro que traté de quitarlo.</font>
+
+1337
+01:26:36,562 --> 01:26:39,521
+<font face="sans-serif" size="71">Pero se pasó a un servidor en Nigeria.
+Ya no hay nada que hacer.</font>
+
+1338
+01:26:39,604 --> 01:26:41,146
+<font face="sans-serif" size="71">¿Un servidor en Nigeria?</font>
+
+1339
+01:26:41,229 --> 01:26:43,312
+<font face="sans-serif" size="71">¡Mentiroso! Eso te excita.</font>
+
+1340
+01:26:43,396 --> 01:26:46,354
+<font face="sans-serif" size="71">Es una de tus fantasías.
+¡Es lo único que te importa!</font>
+
+1341
+01:26:46,437 --> 01:26:48,437
+<font face="sans-serif" size="71">¡Y yo había dicho que no, carajo!</font>
+
+1342
+01:26:48,521 --> 01:26:50,146
+<font face="sans-serif" size="71">¿Acaso pensaste en los niños?</font>
+
+1343
+01:26:50,229 --> 01:26:53,146
+<font face="sans-serif" size="71">Por supuesto.
+Pero los niños son fuertes.</font>
+
+1344
+01:26:53,229 --> 01:26:54,312
+<font face="sans-serif" size="71">¿Ah, sí?</font>
+
+1345
+01:26:54,396 --> 01:26:56,062
+<font face="sans-serif" size="71">Les dimos el gusto
+por la libertad a ellos.</font>
+
+1346
+01:26:56,146 --> 01:26:57,812
+<font face="sans-serif" size="71">¿El gusto por la libertad?</font>
+
+1347
+01:26:57,896 --> 01:27:01,271
+<font face="sans-serif" size="71">La libertad no es ver a su mamá
+haciéndolo “de perrito”.</font>
+
+1348
+01:27:02,312 --> 01:27:03,979
+<font face="sans-serif" size="71">No puedo ni verte la cara.
+Detén el auto aquí.</font>
+
+1349
+01:27:04,062 --> 01:27:05,229
+<font face="sans-serif" size="71">Detén el auto.</font>
+
+1350
+01:27:05,312 --> 01:27:07,437
+<font face="sans-serif" size="71">- ¡Me quiero bajar!
+- Ok, de acuerdo.</font>
+
+1351
+01:27:07,896 --> 01:27:10,562
+<font face="sans-serif" size="71">Nunca te voy a perdonar,
+Jérémy. Nunca.</font>
+
+1352
+01:27:11,021 --> 01:27:12,021
+<font face="sans-serif" size="71">Te odio.</font>
+
+1353
+01:27:12,604 --> 01:27:13,937
+<font face="sans-serif" size="71">¿A dónde vas?</font>
+
+1354
+01:27:28,396 --> 01:27:30,021
+<font face="sans-serif" size="71">¿Dónde está mamá?</font>
+
+1355
+01:27:30,104 --> 01:27:31,521
+<font face="sans-serif" size="71">No lo sé.</font>
+
+1356
+01:27:32,021 --> 01:27:35,021
+<font face="sans-serif" size="71">Ha de estar muy molesta.
+Pero se entiende.</font>
+
+1357
+01:27:36,062 --> 01:27:39,604
+<font face="sans-serif" size="71">Está bien, todo se va a arreglar.
+Es cuestión de días.</font>
+
+1358
+01:27:39,687 --> 01:27:40,646
+<font face="sans-serif" size="71">¿Días?</font>
+
+1359
+01:27:41,062 --> 01:27:45,229
+<font face="sans-serif" size="71">No te das cuenta, hoy me
+molestaron con eso todo el día.</font>
+
+1360
+01:27:45,312 --> 01:27:47,771
+<font face="sans-serif" size="71">¿En serio?
+¿Se enteraron en la secundaria?</font>
+
+1361
+01:27:47,854 --> 01:27:48,812
+<font face="sans-serif" size="71">Sí.</font>
+
+1362
+01:27:49,729 --> 01:27:51,771
+<font face="sans-serif" size="71">Tiene más de 100K.</font>
+
+1363
+01:27:51,854 --> 01:27:52,812
+<font face="sans-serif" size="71">¿100 qué?</font>
+
+1364
+01:27:52,896 --> 01:27:55,937
+<font face="sans-serif" size="71">Sí, papá. 100,000 personas
+te vieron el pito.</font>
+
+1365
+01:27:56,021 --> 01:28:00,271
+<font face="sans-serif" size="71">Lo siento, niños. Fue un error.
+Y ahora ustedes lo están pagando.</font>
+
+1366
+01:28:00,354 --> 01:28:01,896
+<font face="sans-serif" size="71">Está bien, no te preocupes.</font>
+
+1367
+01:28:01,979 --> 01:28:04,187
+<font face="sans-serif" size="71">Además tiene muchos
+comentarios simpáticos.</font>
+
+1368
+01:28:04,271 --> 01:28:06,604
+<font face="sans-serif" size="71">Mira, hasta preguntan
+si mamá es una profesional.</font>
+
+1369
+01:28:06,687 --> 01:28:08,646
+<font face="sans-serif" size="71">¿Estás loca o qué?</font>
+
+1370
+01:28:08,729 --> 01:28:09,687
+<font face="sans-serif" size="71">¡Por favor!</font>
+
+1371
+01:28:12,646 --> 01:28:15,479
+<font face="sans-serif" size="71">Olvídalo.
+Yo ya no regreso a la escuela.</font>
+
+1372
+01:28:17,771 --> 01:28:18,812
+<font face="sans-serif" size="71">Hugo…</font>
+
+1373
+01:28:26,021 --> 01:28:27,854
+<font face="sans-serif" size="71">¿Me pasas el gruyère, por favor?</font>
+
+1374
+01:28:31,854 --> 01:28:33,146
+<font face="sans-serif" size="71">Gracias.</font>
+
+1375
+01:28:36,646 --> 01:28:38,687
+<font face="sans-serif" size="71">A mí me pareció
+que lo haces muy bien.</font>
+
+1376
+01:28:38,771 --> 01:28:39,604
+<font face="sans-serif" size="71">Basta.</font>
+
+1377
+01:28:52,021 --> 01:28:53,354
+<font face="sans-serif" size="71">¿Señora?</font>
+
+1378
+01:28:53,437 --> 01:28:54,687
+<font face="sans-serif" size="71">Gracias.</font>
+
+1379
+01:29:05,021 --> 01:29:06,312
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+1380
+01:29:06,812 --> 01:29:08,604
+<font face="sans-serif" size="71">¿No la molesto?</font>
+
+1381
+01:29:09,646 --> 01:29:10,646
+<font face="sans-serif" size="71">No.</font>
+
+1382
+01:29:10,729 --> 01:29:12,062
+<font face="sans-serif" size="71">¿Nos conocemos?</font>
+
+1383
+01:29:13,354 --> 01:29:15,437
+<font face="sans-serif" size="71">Yo la reconozco a usted.</font>
+
+1384
+01:29:16,646 --> 01:29:20,146
+<font face="sans-serif" size="71">Sólo quería decirle que vi su video...</font>
+
+1385
+01:29:20,687 --> 01:29:21,771
+<font face="sans-serif" size="71">¡Ay, no!</font>
+
+1386
+01:29:21,854 --> 01:29:24,479
+<font face="sans-serif" size="71">Y me conmovió mucho.</font>
+
+1387
+01:29:24,562 --> 01:29:25,646
+<font face="sans-serif" size="71">¿Conmovió?</font>
+
+1388
+01:29:26,146 --> 01:29:27,146
+<font face="sans-serif" size="71">Sí.</font>
+
+1389
+01:29:27,229 --> 01:29:30,479
+<font face="sans-serif" size="71">Hay que ser muy libre
+para hacer eso.</font>
+
+1390
+01:29:31,354 --> 01:29:34,312
+<font face="sans-serif" size="71">Sobre todo en una ciudad pequeña
+como la nuestra.</font>
+
+1391
+01:29:34,396 --> 01:29:37,396
+<font face="sans-serif" size="71">Liberarse de la mirada de los demás,</font>
+
+1392
+01:29:37,937 --> 01:29:40,479
+<font face="sans-serif" size="71">me parece admirable.</font>
+
+1393
+01:29:42,646 --> 01:29:46,771
+<font face="sans-serif" size="71">Hubiera preferido
+destacar en otro ámbito,</font>
+
+1394
+01:29:46,854 --> 01:29:48,896
+<font face="sans-serif" size="71">como cirugía molecular,
+por ejemplo.</font>
+
+1395
+01:29:50,854 --> 01:29:55,521
+<font face="sans-serif" size="71">Así que mi esposo y yo, nos inspiramos
+para hacer un pequeño video.</font>
+
+1396
+01:29:56,396 --> 01:29:58,062
+<font face="sans-serif" size="71">¡No lo hagan!</font>
+
+1397
+01:29:58,146 --> 01:30:00,854
+<font face="sans-serif" size="71">¡Piensen en las consecuencias!
+¡No lo hagan!</font>
+
+1398
+01:30:00,937 --> 01:30:04,521
+<font face="sans-serif" size="71">¡Al diablo las consecuencias!
+Solo se vive una vez.</font>
+
+1399
+01:30:05,146 --> 01:30:08,479
+<font face="sans-serif" size="71">Y vivimos con miedo
+de que los demás nos juzguen.</font>
+
+1400
+01:30:11,229 --> 01:30:12,604
+<font face="sans-serif" size="71">Así que, gracias.</font>
+
+1401
+01:30:13,646 --> 01:30:15,646
+<font face="sans-serif" size="71">Mil gracias.</font>
+
+1402
+01:30:16,646 --> 01:30:17,687
+<font face="sans-serif" size="71">Con gusto.</font>
+
+1403
+01:30:18,062 --> 01:30:20,479
+<font face="sans-serif" size="71">¿Me puedo tomar una foto con usted?</font>
+
+1404
+01:30:21,229 --> 01:30:22,562
+<font face="sans-serif" size="71">Sí.</font>
+
+1405
+01:30:23,354 --> 01:30:25,312
+<font face="sans-serif" size="71">- ¿Puedo?
+- Sí.</font>
+
+1406
+01:30:30,229 --> 01:30:31,187
+<font face="sans-serif" size="71">Listo.</font>
+
+1407
+01:30:31,271 --> 01:30:34,062
+<font face="sans-serif" size="71">Muchas gracias.
+Buenas noches.</font>
+
+1408
+01:30:43,104 --> 01:30:44,687
+<font face="sans-serif" size="71">Hoy hice mi primera selfie.</font>
+
+1409
+01:30:44,771 --> 01:30:46,604
+<font face="sans-serif" size="71">Mi amor, volviste.</font>
+
+1410
+01:30:47,604 --> 01:30:48,979
+<font face="sans-serif" size="71">Perdón, perdón.</font>
+
+1411
+01:30:49,062 --> 01:30:50,687
+<font face="sans-serif" size="71">Todo gracias a mi culo.</font>
+
+1412
+01:30:51,021 --> 01:30:52,771
+<font face="sans-serif" size="71">Me siento terrible.</font>
+
+1413
+01:30:52,854 --> 01:30:56,354
+<font face="sans-serif" size="71">La dirección de la escuela me llamó,
+seguro me van a despedir.</font>
+
+1414
+01:30:56,437 --> 01:30:58,271
+<font face="sans-serif" size="71">No, amor, no te van a despedir.</font>
+
+1415
+01:30:58,354 --> 01:31:00,687
+<font face="sans-serif" size="71">Los llamaré y explicaré
+que todo fue mi culpa.</font>
+
+1416
+01:31:00,771 --> 01:31:02,354
+<font face="sans-serif" size="71">¿Qué va a ser de nosotros?</font>
+
+1417
+01:31:03,271 --> 01:31:05,187
+<font face="sans-serif" size="71">- No me siento bien.
+- Acuéstate.</font>
+
+1418
+01:31:05,854 --> 01:31:07,687
+<font face="sans-serif" size="71">Te traigo un poco de agua.</font>
+
+1419
+01:31:09,729 --> 01:31:13,771
+<font face="sans-serif" size="71">Y pensar que la señora
+me dijo que soy admirable.</font>
+
+1420
+01:31:13,854 --> 01:31:15,521
+<font face="sans-serif" size="71">¿Qué dices, mi amor?</font>
+
+1421
+01:31:15,604 --> 01:31:18,312
+<font face="sans-serif" size="71">La señora en el bar. Me dijo...</font>
+
+1422
+01:31:18,729 --> 01:31:22,562
+<font face="sans-serif" size="71">"Me parece admirable."
+¡Sí, cómo no!</font>
+
+1423
+01:31:22,646 --> 01:31:25,021
+<font face="sans-serif" size="71">Pero puedo entenderlo.</font>
+
+1424
+01:31:25,521 --> 01:31:27,729
+<font face="sans-serif" size="71">Los niños me hablaron
+de comentarios…</font>
+
+1425
+01:31:27,812 --> 01:31:29,354
+<font face="sans-serif" size="71">¿Les dijiste a los niños?</font>
+
+1426
+01:31:29,437 --> 01:31:32,687
+<font face="sans-serif" size="71">¡Qué horror! ¡Nunca los podré
+volver a ver a la cara!</font>
+
+1427
+01:31:32,771 --> 01:31:34,604
+<font face="sans-serif" size="71">Cálmate querida.</font>
+
+1428
+01:31:34,687 --> 01:31:37,146
+<font face="sans-serif" size="71">Los niños entenderán.
+Les explicaremos.</font>
+
+1429
+01:31:37,229 --> 01:31:39,146
+<font face="sans-serif" size="71">¿Qué van a entender?</font>
+
+1430
+01:31:39,229 --> 01:31:42,479
+<font face="sans-serif" size="71">Que nos amamos
+y lo demostramos.</font>
+
+1431
+01:31:42,896 --> 01:31:47,812
+<font face="sans-serif" size="71">Tal vez no somos padres ejemplares,
+pero al menos les inculcamos eso.</font>
+
+1432
+01:31:48,812 --> 01:31:49,687
+<font face="sans-serif" size="71">Anda,</font>
+
+1433
+01:31:50,271 --> 01:31:52,854
+<font face="sans-serif" size="71">toma agua, te voy a enseñar algo.</font>
+
+1434
+01:31:52,937 --> 01:31:54,646
+<font face="sans-serif" size="71">¿Qué me vas a enseñar ahora?</font>
+
+1435
+01:31:54,729 --> 01:31:55,562
+<font face="sans-serif" size="71">Mira.</font>
+
+1436
+01:31:59,229 --> 01:32:01,104
+<font face="sans-serif" size="71">Mira los comentarios.</font>
+
+1437
+01:32:01,187 --> 01:32:03,437
+<font face="sans-serif" size="71">- ¿Los comentarios?
+- Sí, mira.</font>
+
+1438
+01:32:03,521 --> 01:32:05,312
+<font face="sans-serif" size="71">A ver, uno cualquiera.</font>
+
+1439
+01:32:05,396 --> 01:32:07,896
+<font face="sans-serif" size="71">“Sí que le echa ganas la señora."</font>
+
+1440
+01:32:07,979 --> 01:32:09,521
+<font face="sans-serif" size="71">- ¿Yo?
+- Sí, tú.</font>
+
+1441
+01:32:11,396 --> 01:32:14,104
+<font face="sans-serif" size="71">"Chúpamela, MILF.
+Estás bien buena."</font>
+
+1442
+01:32:14,437 --> 01:32:16,479
+<font face="sans-serif" size="71">Estás bien buena, mi amor.</font>
+
+1443
+01:32:21,479 --> 01:32:23,271
+<font face="sans-serif" size="71">“¡Es una tremenda cougar!"</font>
+
+1444
+01:32:23,354 --> 01:32:25,562
+<font face="sans-serif" size="71">¡Lleno de faltas de ortografía!</font>
+
+1445
+01:32:25,646 --> 01:32:28,562
+<font face="sans-serif" size="71">Pero a la gente le gusta,
+eso es lo importante.</font>
+
+1446
+01:32:28,646 --> 01:32:30,979
+<font face="sans-serif" size="71">Y mira, las categorías.</font>
+
+1447
+01:32:31,312 --> 01:32:35,062
+<font face="sans-serif" size="71">Mira: "Cornudo", "Trillizas",
+"Pinzas de ropa".</font>
+
+1448
+01:32:35,146 --> 01:32:37,479
+<font face="sans-serif" size="71">"Vómito".
+¿A la gente le gusta el vómito?</font>
+
+1449
+01:32:37,562 --> 01:32:40,271
+<font face="sans-serif" size="71">¿Te fijas? Lo nuestro
+no es nada junto a eso.</font>
+
+1450
+01:32:40,646 --> 01:32:41,979
+<font face="sans-serif" size="71">Somos recatados.</font>
+
+1451
+01:32:42,062 --> 01:32:45,771
+<font face="sans-serif" size="71">No sé si recatados,
+pero estamos jodidos.</font>
+
+1452
+01:32:46,396 --> 01:32:50,562
+<font face="sans-serif" size="71">Según lo estipula el Artículo 43
+del 17 de enero de 1986.</font>
+
+1453
+01:32:50,646 --> 01:32:52,896
+<font face="sans-serif" size="71">La suspensión de funciones</font>
+
+1454
+01:32:52,979 --> 01:32:55,562
+<font face="sans-serif" size="71">es una medida preventiva
+de protección.</font>
+
+1455
+01:32:55,646 --> 01:32:58,937
+<font face="sans-serif" size="71">Permite cesar a la persona
+de sus funciones</font>
+
+1456
+01:32:59,021 --> 01:33:02,896
+<font face="sans-serif" size="71">si cometió una falta grave
+o infringió la ley.</font>
+
+1457
+01:33:04,146 --> 01:33:06,979
+<font face="sans-serif" size="71">Al participar
+en una actividad pornográfica,</font>
+
+1458
+01:33:07,062 --> 01:33:10,812
+<font face="sans-serif" size="71">usted entra
+en esta última categoría, Sra. Michel.</font>
+
+1459
+01:33:12,062 --> 01:33:15,771
+<font face="sans-serif" size="71">Les reitero,
+que no fue mi intención.</font>
+
+1460
+01:33:16,979 --> 01:33:20,104
+<font face="sans-serif" size="71">Mi esposo y yo hacemos estos
+videos para nosotros únicamente.</font>
+
+1461
+01:33:20,479 --> 01:33:24,396
+<font face="sans-serif" size="71">¿Cómo podemos creerle?
+En el video en cuestión,</font>
+
+1462
+01:33:24,479 --> 01:33:27,229
+<font face="sans-serif" size="71">se le puede ver
+mirando directamente a la cámara</font>
+
+1463
+01:33:27,312 --> 01:33:29,021
+<font face="sans-serif" size="71">mientras practica una felación.</font>
+
+1464
+01:33:29,521 --> 01:33:32,812
+<font face="sans-serif" size="71">Sabía muy bien
+que este video sería visto.</font>
+
+1465
+01:33:33,229 --> 01:33:35,937
+<font face="sans-serif" size="71">Sí, por mi marido y yo.</font>
+
+1466
+01:33:36,687 --> 01:33:39,812
+<font face="sans-serif" size="71">¿Debo recordarle que es usted
+una profesora de escuela?</font>
+
+1467
+01:33:47,646 --> 01:33:49,812
+<font face="sans-serif" size="71">¿Tiene algo más que agregar?</font>
+
+1468
+01:33:53,187 --> 01:33:55,521
+<font face="sans-serif" size="71">Me porté muy mal.</font>
+
+1469
+01:33:56,479 --> 01:33:59,229
+<font face="sans-serif" size="71">Entonces considera
+que merece un castigo.</font>
+
+1470
+01:34:00,312 --> 01:34:01,854
+<font face="sans-serif" size="71">Me temo que sí.</font>
+
+1471
+01:34:01,937 --> 01:34:04,896
+<font face="sans-serif" size="71">Señora, por favor,
+acérquese al estrado.</font>
+
+1472
+01:34:04,979 --> 01:34:05,854
+<font face="sans-serif" size="71">¡No!</font>
+
+1473
+01:34:06,396 --> 01:34:08,979
+<font face="sans-serif" size="71">¡No! ¡Ya está en el estrado!</font>
+
+1474
+01:34:09,396 --> 01:34:11,979
+<font face="sans-serif" size="71">- "¡Venga a mi estrado!"
+- Perdón.</font>
+
+1475
+01:34:12,062 --> 01:34:15,437
+<font face="sans-serif" size="71">¿Entiendes lo que estás actuando?
+¡No es tan difícil!</font>
+
+1476
+01:34:15,937 --> 01:34:19,229
+<font face="sans-serif" size="71">Sí, porque yo no me puedo venir,
+si dices "al".</font>
+
+1477
+01:34:19,312 --> 01:34:20,479
+<font face="sans-serif" size="71">¡Pero claro!</font>
+
+1478
+01:34:21,896 --> 01:34:23,146
+<font face="sans-serif" size="71">JP, otra vez.</font>
+
+1479
+01:34:23,229 --> 01:34:25,896
+<font face="sans-serif" size="71">Lo demás estuvo muy bien.
+JP, vuelve a empezar.</font>
+
+1480
+01:34:28,146 --> 01:34:30,979
+<font face="sans-serif" size="71">Venga a mi estrado.</font>
+
+1481
+01:34:31,604 --> 01:34:32,646
+<font face="sans-serif" size="71">Eso es.</font>
+
+1482
+01:34:33,062 --> 01:34:35,104
+<font face="sans-serif" size="71">Pauline, entra a cuadro.</font>
+
+1483
+01:34:35,812 --> 01:34:38,729
+<font face="sans-serif" size="71">Entra a cuadro, Pauline.</font>
+
+1484
+01:34:39,146 --> 01:34:40,729
+<font face="sans-serif" size="71">Excelente, Marius.</font>
+
+1485
+01:34:40,812 --> 01:34:42,312
+<font face="sans-serif" size="71">Muy bien, sí.</font>
+
+1486
+01:34:42,729 --> 01:34:45,646
+<font face="sans-serif" size="71">Cariño, ahora puedes
+chupársela a Marius.</font>
+
+1487
+01:34:46,354 --> 01:34:48,146
+<font face="sans-serif" size="71">Eso, cariño, ahora mírame.</font>
+
+1488
+01:34:50,437 --> 01:34:54,021
+<font face="sans-serif" size="71">Gracias por recibirnos en el set.
+Sabemos que están muy ocupados.</font>
+
+1489
+01:34:54,104 --> 01:34:55,437
+<font face="sans-serif" size="71">Con gusto, Aurélie.</font>
+
+1490
+01:34:55,521 --> 01:34:57,771
+<font face="sans-serif" size="71">A mi esposa y a mí
+nos encanta su programa.</font>
+
+1491
+01:34:57,854 --> 01:35:01,104
+<font face="sans-serif" size="71">Las demostraciones de solidaridad
+desde que la despidieron</font>
+
+1492
+01:35:01,187 --> 01:35:02,771
+<font face="sans-serif" size="71">han suscitado mucha controversia.</font>
+
+1493
+01:35:02,854 --> 01:35:05,021
+<font face="sans-serif" size="71">Y al mismo tiempo
+fueron totalmente inesperadas.</font>
+
+1494
+01:35:05,104 --> 01:35:06,229
+<font face="sans-serif" size="71">¿Cómo lo han vivido?</font>
+
+1495
+01:35:07,146 --> 01:35:10,271
+<font face="sans-serif" size="71">Se dice mucho que los franceses
+son conservadores,</font>
+
+1496
+01:35:10,354 --> 01:35:14,271
+<font face="sans-serif" size="71">pero hemos podido ver que,
+han mostrado tener una mente abierta.</font>
+
+1497
+01:35:14,354 --> 01:35:17,521
+<font face="sans-serif" size="71">Mi esposo y yo solo
+podemos decir “Gracias”.</font>
+
+1498
+01:35:17,604 --> 01:35:21,646
+<font face="sans-serif" size="71">A raíz de su salto a la fama
+entiendo que crearon una plataforma</font>
+
+1499
+01:35:21,729 --> 01:35:24,354
+<font face="sans-serif" size="71">accesible desde 20 países,
+si no me equivoco.</font>
+
+1500
+01:35:24,437 --> 01:35:25,437
+<font face="sans-serif" size="71">25.</font>
+
+1501
+01:35:25,521 --> 01:35:28,521
+<font face="sans-serif" size="71">Veinticinco países.
+Pero me imagino que no fue fácil.</font>
+
+1502
+01:35:28,604 --> 01:35:31,104
+<font face="sans-serif" size="71">Tienen hijos.
+¿Cómo han vivido ellos todo esto?</font>
+
+1503
+01:35:33,104 --> 01:35:38,021
+<font face="sans-serif" size="71">Sí, así es. Hemos pasado
+por momentos complicados.</font>
+
+1504
+01:35:38,104 --> 01:35:39,437
+<font face="sans-serif" size="71">Pero...</font>
+
+1505
+01:35:39,521 --> 01:35:43,604
+<font face="sans-serif" size="71">Tenemos mucha y muy buena
+comunicación con nuestros hijos.</font>
+
+1506
+01:35:43,687 --> 01:35:47,104
+<font face="sans-serif" size="71">Jamás lo hubiéramos hecho
+sin su aprobación.</font>
+
+1507
+01:35:47,187 --> 01:35:50,021
+<font face="sans-serif" size="71">Es verdad que la situación
+es poco convencional,</font>
+
+1508
+01:35:50,104 --> 01:35:52,021
+<font face="sans-serif" size="71">pero ellos nos apoyan, así que…</font>
+
+1509
+01:35:52,104 --> 01:35:53,687
+<font face="sans-serif" size="71">Sí, ellos no tienen problema.</font>
+
+1510
+01:35:53,771 --> 01:35:55,812
+<font face="sans-serif" size="71">Disculpen, ¿podemos cortar un momento?</font>
+
+1511
+01:35:55,896 --> 01:35:57,354
+<font face="sans-serif" size="71">Tengo una llamada, de China.</font>
+
+1512
+01:35:57,437 --> 01:35:58,812
+<font face="sans-serif" size="71">- ¿En serio?
+- Sí.</font>
+
+1513
+01:35:58,896 --> 01:36:00,021
+<font face="sans-serif" size="71">Debo contestar.</font>
+
+1514
+01:36:00,104 --> 01:36:02,021
+<font face="sans-serif" size="71">Sí, esperaba su llamada.</font>
+
+1515
+01:36:03,187 --> 01:36:04,896
+<font face="sans-serif" size="71">Tomemos un descanso.</font>
+
+1516
+01:36:14,479 --> 01:36:15,896
+<font face="sans-serif" size="71">¿Y usted, Aurélie?</font>
+
+1517
+01:36:16,646 --> 01:36:18,312
+<font face="sans-serif" size="71">¿Puedo hacerle una pregunta?</font>
+
+1518
+01:36:18,396 --> 01:36:19,562
+<font face="sans-serif" size="71">Sí, claro.</font>
+
+1519
+01:36:20,312 --> 01:36:22,479
+<font face="sans-serif" size="71">¿Cuál es su fantasía?</font>
+
+1520
+01:36:22,937 --> 01:36:24,937
+<font face="sans-serif" size="71">- ¿Mi fantasía?
+- Sí.</font>
+
+1521
+01:36:28,104 --> 01:36:31,437
+<font face="sans-serif" size="71">No se avergüence.
+A mí puede contarme todo.</font>
