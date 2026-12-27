@@ -406,38 +406,42 @@
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e10.srt",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-27T07:15:30.396Z",
+      "updatedAt": "2026-12-27T07:17:02.558Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
           "season_number": 2,
           "episodes": [
             {
-              "episode_number": 2,
+              "episode_number": 1,
               "title": "Caído",
               "duration": "45 min",
               "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e02.srt",
               "url": "https://streamtape.com/e/q7bPOBoqk2sz9Me",
               "servers": [
                 {
+                  "server": "Streamtape",
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/q7bPOBoqk2sz9Me"
                 },
                 {
+                  "server": "VOE",
                   "name": "VOE",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/zceqzmmcusp1"
                 },
                 {
+                  "server": "Pixeldrain",
                   "name": "Pixeldrain",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/SKjBM23o"
                 },
                 {
+                  "server": "BurstCloud",
                   "name": "BurstCloud",
                   "quality": "1080p",
                   "format": "MP4",
@@ -446,31 +450,35 @@
               ]
             },
             {
-              "episode_number": 3,
+              "episode_number": 2,
               "title": "Vive libre y muere",
               "duration": "45 min",
               "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e03.srt",
               "url": "https://streamtape.com/e/O2zvo9K4KzUZ8gw",
               "servers": [
                 {
+                  "server": "Streamtape",
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/O2zvo9K4KzUZ8gw"
                 },
                 {
+                  "server": "VOE",
                   "name": "VOE",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/r93ojodkpy9b"
                 },
                 {
+                  "server": "Pixeldrain",
                   "name": "Pixeldrain",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/MbV7amUL"
                 },
                 {
+                  "server": "BurstCloud",
                   "name": "BurstCloud",
                   "quality": "1080p",
                   "format": "MP4",
@@ -479,31 +487,35 @@
               ]
             },
             {
-              "episode_number": 4,
+              "episode_number": 3,
               "title": "Sangre joven",
               "duration": "45 min",
               "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e04.srt",
               "url": "https://streamtape.com/e/RkPl29yZxvFB1P",
               "servers": [
                 {
+                  "server": "Streamtape",
                   "name": "Streamtape",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://streamtape.com/e/RkPl29yZxvFB1P"
                 },
                 {
+                  "server": "VOE",
                   "name": "VOE",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://voe.sx/e/b4cvhsbzjgfz"
                 },
                 {
+                  "server": "Pixeldrain",
                   "name": "Pixeldrain",
                   "quality": "1080p",
                   "format": "MP4",
                   "url": "https://pixeldrain.com/u/cwaNP5E2"
                 },
                 {
+                  "server": "BurstCloud",
                   "name": "BurstCloud",
                   "quality": "1080p",
                   "format": "MP4",
