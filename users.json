@@ -455,5 +455,23 @@
         "last_seen": 1798377726371
       }
     ]
+  },
+  {
+    "email": "povedabrandon83@gmail.com",
+    "name": "ViridMaster",
+    "password_salt": "f5a5f2fe1716f74add6994c062df8fba",
+    "password_hash": "717ff9d6625e3fc70c279b89b67673f60796ccca0187b5f66208ed880f532f18",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798380152091,
+    "devices": [
+      {
+        "device_id": "33ab1b80d0d2f0f1",
+        "device_name": "23073RPBFL",
+        "last_seen": 1798380152091
+      }
+    ]
   }
 ]
