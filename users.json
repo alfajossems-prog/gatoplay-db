@@ -329,5 +329,23 @@
       }
     ],
     "tier": "standard"
+  },
+  {
+    "email": "otros762@gmail.com",
+    "name": "Diego",
+    "password_salt": "2dc728c1ed863d8c296acfcf4f102312",
+    "password_hash": "7a7da04eb9016d76e50c30d9b4d908eac0264d59bf115e06435626d30e3018fd",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798367985501,
+    "devices": [
+      {
+        "device_id": "176f7720163fcdac",
+        "device_name": "SM-A245M",
+        "last_seen": 1798367985501
+      }
+    ]
   }
 ]
