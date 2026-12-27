@@ -1,0 +1,52 @@
+1
+00:02:43,705 --> 00:02:45,248
+<font face="sans-serif" size="71">NETFLIX PRESENTA</font>
+
+2
+00:08:10,490 --> 00:08:13,118
+<font face="sans-serif" size="71">¡OFRÉZCASE DE VOLUNTARIO!</font>
+
+3
+00:09:08,798 --> 00:09:10,842
+<font face="sans-serif" size="71">REPRODUCIR</font>
+
+4
+00:21:53,145 --> 00:21:55,022
+<font face="sans-serif" size="71">PEDRUSCO PERFORA MURO</font>
+
+5
+00:21:55,105 --> 00:22:00,152
+<font face="sans-serif" size="71">ROCA GIGANTE DESTRUYE CASA FAMILIAR</font>
+
+6
+00:23:54,767 --> 00:23:58,812
+<font face="sans-serif" size="71">TROLLS Y OTRAS CRIATURAS PELIGROSAS</font>
+
+7
+00:26:34,301 --> 00:26:35,427
+<font face="sans-serif" size="71">AHLBERG APESTA</font>
+
+8
+00:26:35,511 --> 00:26:36,595
+<font face="sans-serif" size="71">¡NO MÁS PATRULLA!</font>
+
+9
+00:26:36,678 --> 00:26:38,472
+<font face="sans-serif" size="71">DETENGAN A LA PATRULLA</font>
+
+10
+00:28:10,022 --> 00:28:12,649
+<font face="sans-serif" size="71">BIBLIOTECA</font>
+
+11
+00:46:22,363 --> 00:46:24,031
+<font face="sans-serif" size="71">CAPITÁN E. AHLBERG</font>
+
+12
+01:22:18,434 --> 01:22:20,269
+<font face="sans-serif" size="71">EN MEMORIA
+DE TERRY O'REILLEY Y KEVIN KOCVAR</font>
+
+13
+01:22:20,352 --> 01:22:25,357
+<font face="sans-serif" size="71">Subtítulos: Celeste Sudera</font>
