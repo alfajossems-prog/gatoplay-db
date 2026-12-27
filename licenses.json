@@ -1,7 +1,7 @@
 [
   {
     "code": "GP-8JSY-Y2DL",
-    "note": "BOT_PROMO",
+    "note": "BOT_PROMO (promo_1) · povedabrandon83@gmail.com",
     "tier": "standard",
     "status": "active",
     "days": 30,
@@ -10,7 +10,12 @@
     "email": "",
     "created_by": "GatoPlay",
     "created_at": "2026-12-27T07:07:54.393Z",
-    "expires_at": ""
+    "expires_at": "",
+    "bound_email": "povedabrandon83@gmail.com",
+    "bound_device_id": "33ab1b80d0d2f0f1",
+    "bound_tg_id": "5265046080",
+    "promo_campaign_id": "promo_1",
+    "assigned_at": 1798380168616
   },
   {
     "code": "GP-5N66-7UV7",
