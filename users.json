@@ -365,5 +365,23 @@
         "last_seen": 1798368883189
       }
     ]
+  },
+  {
+    "email": "javiert1979@gmail.com",
+    "name": "Javiert1979",
+    "password_salt": "c06b6a1e7488606b845d2a04104235e4",
+    "password_hash": "4292941b19a8cde9069eaea41a32f1b08241266d7306d3c4f4e4346203c0fd5e",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798375762427,
+    "devices": [
+      {
+        "device_id": "821f97c3dad8f775",
+        "device_name": "DEL-LX9",
+        "last_seen": 1798375762427
+      }
+    ]
   }
 ]
