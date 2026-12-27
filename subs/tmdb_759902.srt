@@ -1,0 +1,2819 @@
+1
+00:01:58,005 --> 00:01:58,973
+<font face="sans-serif" size="71">Anne...</font>
+
+2
+00:02:05,146 --> 00:02:06,180
+<font face="sans-serif" size="71">Anne, responde.</font>
+
+3
+00:02:10,718 --> 00:02:11,685
+<font face="sans-serif" size="71">¿Anne?</font>
+
+4
+00:02:13,154 --> 00:02:14,188
+<font face="sans-serif" size="71">Aquí estoy. Dime.</font>
+
+5
+00:02:15,422 --> 00:02:16,924
+<font face="sans-serif" size="71">Pregúntale a Cully si tiene un muelle de suspensión</font>
+
+6
+00:02:16,991 --> 00:02:18,492
+<font face="sans-serif" size="71">para Gryphon. Se me acaba de romper uno.</font>
+
+7
+00:02:19,793 --> 00:02:20,794
+<font face="sans-serif" size="71">Muelle de suspensión. Entendido.</font>
+
+8
+00:02:21,829 --> 00:02:23,097
+<font face="sans-serif" size="71">Muelle de suspensión Gryphon.</font>
+
+9
+00:02:23,164 --> 00:02:25,399
+<font face="sans-serif" size="71">Si no le dices Gryphon, te dará un Lancer.</font>
+
+10
+00:02:26,834 --> 00:02:27,835
+<font face="sans-serif" size="71">¿Algo más?</font>
+
+11
+00:02:28,936 --> 00:02:29,970
+<font face="sans-serif" size="71">Eso es todo. Cambio y fuera.</font>
+
+12
+00:02:57,998 --> 00:02:59,033
+<font face="sans-serif" size="71">¿Un zorro?</font>
+
+13
+00:03:04,405 --> 00:03:05,439
+<font face="sans-serif" size="71">¿Un mapache?</font>
+
+14
+00:03:32,700 --> 00:03:33,734
+<font face="sans-serif" size="71">¿Dónde está el resto?</font>
+
+15
+00:03:39,173 --> 00:03:40,174
+<font face="sans-serif" size="71">Regresó.</font>
+
+16
+00:04:34,495 --> 00:04:38,098
+<font face="sans-serif" size="71">Diez zorros por once, 110.</font>
+
+17
+00:04:38,165 --> 00:04:41,268
+<font face="sans-serif" size="71">¿Once? Estaban a 20 en junio, que era temporada baja.</font>
+
+18
+00:04:41,702 --> 00:04:44,138
+<font face="sans-serif" size="71">No se vendieron. Dudo que se vendan a 11 ahora.</font>
+
+19
+00:04:44,204 --> 00:04:46,307
+<font face="sans-serif" size="71">Ya no acepto ni mapaches ni ratas almizcleras.</font>
+
+20
+00:04:47,541 --> 00:04:48,575
+<font face="sans-serif" size="71">¿Cuánto pagas por el castor?</font>
+
+21
+00:04:49,243 --> 00:04:50,244
+<font face="sans-serif" size="71">Ocho.</font>
+
+22
+00:04:55,282 --> 00:04:56,650
+<font face="sans-serif" size="71">¿Hay algo que no bajó?</font>
+
+23
+00:04:56,717 --> 00:04:58,152
+<font face="sans-serif" size="71">El visón y la marta subieron.</font>
+
+24
+00:04:58,552 --> 00:05:00,888
+<font face="sans-serif" size="71">El lobo está en 175. El glotón, en 300.</font>
+
+25
+00:05:04,725 --> 00:05:07,528
+<font face="sans-serif" size="71">Veo que no tienes suficiente para todo esto.</font>
+
+26
+00:05:09,563 --> 00:05:11,298
+<font face="sans-serif" size="71">Tendrás que ver qué es lo que más necesitas.</font>
+
+27
+00:05:13,267 --> 00:05:14,501
+<font face="sans-serif" size="71">Necesito un muelle de suspensión.</font>
+
+28
+00:05:15,436 --> 00:05:16,437
+<font face="sans-serif" size="71">Gryphon.</font>
+
+29
+00:05:17,971 --> 00:05:19,073
+<font face="sans-serif" size="71">SE VENDE</font>
+
+30
+00:05:20,874 --> 00:05:22,176
+<font face="sans-serif" size="71">ALMACÉN GREENWAY</font>
+
+31
+00:07:07,481 --> 00:07:10,884
+<font face="sans-serif" size="71">Debes tener mucho cuidado. Solo debes cortar la piel.</font>
+
+32
+00:07:10,951 --> 00:07:14,822
+<font face="sans-serif" size="71">No debes rebanar los órganos ni perforar el estómago.</font>
+
+33
+00:07:14,888 --> 00:07:17,591
+<font face="sans-serif" size="71">Porque ensuciarías todo y echarías a perder la carne.</font>
+
+34
+00:07:40,113 --> 00:07:42,349
+<font face="sans-serif" size="71">Cada animal del bosque tiene suficiente cerebro</font>
+
+35
+00:07:42,416 --> 00:07:44,251
+<font face="sans-serif" size="71">para curtir su propia piel.</font>
+
+36
+00:07:47,020 --> 00:07:48,455
+<font face="sans-serif" size="71">-Excepto uno. -El alce.</font>
+
+37
+00:08:02,135 --> 00:08:03,403
+<font face="sans-serif" size="71">Doscientos en un insulto.</font>
+
+38
+00:08:03,904 --> 00:08:05,672
+<font face="sans-serif" size="71">Tuve que limitar nuestras provisiones.</font>
+
+39
+00:08:05,739 --> 00:08:06,874
+<font face="sans-serif" size="71">No pude traer comida.</font>
+
+40
+00:08:07,741 --> 00:08:09,743
+<font face="sans-serif" size="71">Tengo que regresar la semana próxima con castóreo.</font>
+
+41
+00:08:10,944 --> 00:08:11,845
+<font face="sans-serif" size="71">Es la temporada.</font>
+
+42
+00:08:12,946 --> 00:08:14,681
+<font face="sans-serif" size="71">La gente no necesita pieles hasta que hace frío.</font>
+
+43
+00:08:15,315 --> 00:08:17,451
+<font face="sans-serif" size="71">Los precios son un cuarto de lo que eran hace dos años.</font>
+
+44
+00:08:17,518 --> 00:08:18,785
+<font face="sans-serif" size="71">Y los costos se han casi duplicado.</font>
+
+45
+00:08:19,953 --> 00:08:20,988
+<font face="sans-serif" size="71">Si las ratas almizcleras no valen nada,</font>
+
+46
+00:08:21,054 --> 00:08:21,989
+<font face="sans-serif" size="71">dejaré de ponerles trampas.</font>
+
+47
+00:08:22,523 --> 00:08:25,125
+<font face="sans-serif" size="71">Pondré más trampas para martas río abajo.</font>
+
+48
+00:08:27,094 --> 00:08:28,095
+<font face="sans-serif" size="71">El castóreo se mantiene.</font>
+
+49
+00:08:29,096 --> 00:08:30,097
+<font face="sans-serif" size="71">Los castores valen la pena.</font>
+
+50
+00:08:31,765 --> 00:08:32,733
+<font face="sans-serif" size="71">Quítalas de la mesa.</font>
+
+51
+00:08:34,167 --> 00:08:35,936
+<font face="sans-serif" size="71">-Debo seguir trabajando. -No mientras comemos.</font>
+
+52
+00:08:43,577 --> 00:08:45,212
+<font face="sans-serif" size="71">¿Cariño, cómo estuvo tu día?</font>
+
+53
+00:08:47,214 --> 00:08:48,549
+<font face="sans-serif" size="71">Papá me dejó hacer todo.</font>
+
+54
+00:08:49,216 --> 00:08:51,518
+<font face="sans-serif" size="71">Encontré un bicho raro cubierto de pelo anaranjado.</font>
+
+55
+00:08:52,019 --> 00:08:53,253
+<font face="sans-serif" size="71">¿Un bicho con pelo anaranjado?</font>
+
+56
+00:08:53,320 --> 00:08:54,354
+<font face="sans-serif" size="71">Sí, Tova se lo comió.</font>
+
+57
+00:08:54,821 --> 00:08:55,789
+<font face="sans-serif" size="71">¿De qué especie era?</font>
+
+58
+00:08:56,857 --> 00:08:57,891
+<font face="sans-serif" size="71">¿Le preguntaste a tu papá?</font>
+
+59
+00:08:58,926 --> 00:08:59,993
+<font face="sans-serif" size="71">Nunca supe su nombre.</font>
+
+60
+00:09:01,595 --> 00:09:03,163
+<font face="sans-serif" size="71">"Bicho con pelo anaranjado" está bien.</font>
+
+61
+00:09:05,599 --> 00:09:06,500
+<font face="sans-serif" size="71">El lobo regresó.</font>
+
+62
+00:09:07,501 --> 00:09:09,036
+<font face="sans-serif" size="71">Se comió un mapache y dejó la garra.</font>
+
+63
+00:09:09,469 --> 00:09:10,437
+<font face="sans-serif" size="71">La pata trasera.</font>
+
+64
+00:09:15,642 --> 00:09:16,677
+<font face="sans-serif" size="71">¿No ibas a decírmelo?</font>
+
+65
+00:09:18,312 --> 00:09:19,513
+<font face="sans-serif" size="71">No quería que te preocuparas.</font>
+
+66
+00:09:23,951 --> 00:09:25,385
+<font face="sans-serif" size="71">Renee, lleva tu comida a tu habitación.</font>
+
+67
+00:09:25,452 --> 00:09:26,887
+<font face="sans-serif" size="71">¿No puedo simplemente taparme los oídos?</font>
+
+68
+00:09:26,954 --> 00:09:27,988
+<font face="sans-serif" size="71">Haz lo que te digo, por favor.</font>
+
+69
+00:09:28,655 --> 00:09:29,690
+<font face="sans-serif" size="71">No tardaremos mucho.</font>
+
+70
+00:09:30,591 --> 00:09:31,558
+<font face="sans-serif" size="71">Ve.</font>
+
+71
+00:09:40,701 --> 00:09:42,603
+<font face="sans-serif" size="71">¿Ibas a ponernos en peligro sin siquiera advertirnos?</font>
+
+72
+00:09:42,669 --> 00:09:43,670
+<font face="sans-serif" size="71">No hay ningún peligro.</font>
+
+73
+00:09:45,906 --> 00:09:47,641
+<font face="sans-serif" size="71">Es solo un lobo hambriento que busca comida fácil.</font>
+
+74
+00:09:47,708 --> 00:09:48,642
+<font face="sans-serif" size="71">Es el mismo.</font>
+
+75
+00:09:52,579 --> 00:09:53,747
+<font face="sans-serif" size="71">Algo lo hizo regresar.</font>
+
+76
+00:09:55,048 --> 00:09:56,650
+<font face="sans-serif" size="71">El alimento o su hembra.</font>
+
+77
+00:09:56,717 --> 00:09:59,152
+<font face="sans-serif" size="71">Si descubro lo que lo atrae, puedo atraparlo.</font>
+
+78
+00:09:59,219 --> 00:10:00,487
+<font face="sans-serif" size="71">Nosotros le atraemos.</font>
+
+79
+00:10:01,722 --> 00:10:02,856
+<font face="sans-serif" size="71">Sabe dónde están las trampas.</font>
+
+80
+00:10:02,923 --> 00:10:04,858
+<font face="sans-serif" size="71">Somos su provisión de alimento constante.</font>
+
+81
+00:10:09,429 --> 00:10:10,964
+<font face="sans-serif" size="71">Haremos la denuncia esta vez.</font>
+
+82
+00:10:15,369 --> 00:10:17,037
+<font face="sans-serif" size="71">¿La policía pesquera hará lo que yo no puedo?</font>
+
+83
+00:10:18,505 --> 00:10:19,606
+<font face="sans-serif" size="71">Tal vez puedan atraparlo.</font>
+
+84
+00:10:23,343 --> 00:10:24,611
+<font face="sans-serif" size="71">No huimos de nuestros problemas.</font>
+
+85
+00:10:26,213 --> 00:10:28,448
+<font face="sans-serif" size="71">Les llevamos nuestros problemas y ellos nos traen los suyos.</font>
+
+86
+00:10:28,515 --> 00:10:30,784
+<font face="sans-serif" size="71">Al menos tengo una buena razón para temerle al lobo.</font>
+
+87
+00:10:30,851 --> 00:10:32,386
+<font face="sans-serif" size="71">-Tú le temes a la gente. -Ya basta.</font>
+
+88
+00:10:39,059 --> 00:10:40,093
+<font face="sans-serif" size="71">Saldré mañana por la mañana.</font>
+
+89
+00:10:41,061 --> 00:10:42,663
+<font face="sans-serif" size="71">Si anda por ahí, lo atraparé.</font>
+
+90
+00:10:43,630 --> 00:10:45,032
+<font face="sans-serif" size="71">No es solo el lobo.</font>
+
+91
+00:10:45,599 --> 00:10:48,101
+<font face="sans-serif" size="71">El jardín está acabado y no podemos comprar comida.</font>
+
+92
+00:10:48,168 --> 00:10:49,236
+<font face="sans-serif" size="71">La temporada se termina</font>
+
+93
+00:10:49,302 --> 00:10:50,637
+<font face="sans-serif" size="71">y no tenemos dinero para el invierno.</font>
+
+94
+00:10:50,704 --> 00:10:51,772
+<font face="sans-serif" size="71">¿Qué pasará si no lo solucionamos</font>
+
+95
+00:10:51,838 --> 00:10:52,906
+<font face="sans-serif" size="71">antes de que llegue el frío?</font>
+
+96
+00:10:56,176 --> 00:10:57,277
+<font face="sans-serif" size="71">¿Cuál es el fin de todo esto?</font>
+
+97
+00:11:00,747 --> 00:11:01,882
+<font face="sans-serif" size="71">Di lo que tengas que decir.</font>
+
+98
+00:11:08,922 --> 00:11:10,057
+<font face="sans-serif" size="71">SE VENDE</font>
+
+99
+00:11:12,325 --> 00:11:13,660
+<font face="sans-serif" size="71">Solo piénsalo.</font>
+
+100
+00:11:14,861 --> 00:11:16,329
+<font face="sans-serif" size="71">No tenemos dinero para comprar alimento.</font>
+
+101
+00:11:18,131 --> 00:11:19,599
+<font face="sans-serif" size="71">¿Y vamos a comprar una casa en la ciudad?</font>
+
+102
+00:11:20,133 --> 00:11:22,002
+<font face="sans-serif" size="71">Kearney no es una ciudad, ni siquiera es un pueblo.</font>
+
+103
+00:11:22,402 --> 00:11:25,038
+<font face="sans-serif" size="71">Pero tiene escuela y queda cerca de la línea de trampas.</font>
+
+104
+00:11:26,239 --> 00:11:28,575
+<font face="sans-serif" size="71">Tú podrías hablar con un banco. Yo podría conseguir un empleo.</font>
+
+105
+00:11:32,479 --> 00:11:33,580
+<font face="sans-serif" size="71">Ha estado encerrada mucho tiempo.</font>
+
+106
+00:11:33,647 --> 00:11:34,915
+<font face="sans-serif" size="71">Pensará que la estamos castigando.</font>
+
+107
+00:11:36,883 --> 00:11:38,118
+<font face="sans-serif" size="71">-Hablaremos de esto luego. -Bien.</font>
+
+108
+00:11:41,955 --> 00:11:44,558
+<font face="sans-serif" size="71">"Estaba dominado por el surgimiento de la vida.</font>
+
+109
+00:11:45,058 --> 00:11:46,860
+<font face="sans-serif" size="71">El maremoto del ser.</font>
+
+110
+00:11:46,927 --> 00:11:50,764
+<font face="sans-serif" size="71">La alegría de cada músculo, articulación y tendón.</font>
+
+111
+00:11:50,831 --> 00:11:52,833
+<font face="sans-serif" size="71">Era todo lo que no era la muerte.</font>
+
+112
+00:11:53,834 --> 00:11:55,535
+<font face="sans-serif" size="71">Radiante y desenfrenada".</font>
+
+113
+00:11:56,803 --> 00:11:58,638
+<font face="sans-serif" size="71">¿Mamá, qué significa "desenfrenada"?</font>
+
+114
+00:11:58,705 --> 00:12:00,006
+<font face="sans-serif" size="71">No estoy segura.</font>
+
+115
+00:12:01,108 --> 00:12:02,676
+<font face="sans-serif" size="71">Ya está. Ve a prepararte para ir a la cama.</font>
+
+116
+00:12:17,290 --> 00:12:18,391
+<font face="sans-serif" size="71">Esta vida es muy dura.</font>
+
+117
+00:12:21,228 --> 00:12:22,229
+<font face="sans-serif" size="71">La vida es dura.</font>
+
+118
+00:12:22,963 --> 00:12:24,464
+<font face="sans-serif" size="71">-En todas partes. -Esta es más dura.</font>
+
+119
+00:12:26,333 --> 00:12:27,801
+<font face="sans-serif" size="71">Tú la elegiste y va contigo.</font>
+
+120
+00:12:29,836 --> 00:12:31,705
+<font face="sans-serif" size="71">Yo la elegí cuando te elegí a ti.</font>
+
+121
+00:12:34,074 --> 00:12:35,208
+<font face="sans-serif" size="71">Y va conmigo.</font>
+
+122
+00:12:38,879 --> 00:12:40,313
+<font face="sans-serif" size="71">Renee nunca tuvo opción.</font>
+
+123
+00:12:44,951 --> 00:12:47,187
+<font face="sans-serif" size="71">Debería estar en la escuela. Preocupada</font>
+
+124
+00:12:48,188 --> 00:12:49,589
+<font face="sans-serif" size="71">por las matemáticas y los muchachos.</font>
+
+125
+00:12:50,824 --> 00:12:51,925
+<font face="sans-serif" size="71">No por los lobos.</font>
+
+126
+00:12:52,726 --> 00:12:54,027
+<font face="sans-serif" size="71">Ella no le teme al lobo.</font>
+
+127
+00:12:55,162 --> 00:12:56,096
+<font face="sans-serif" size="71">Tú sí.</font>
+
+128
+00:12:58,565 --> 00:13:00,100
+<font face="sans-serif" size="71">Yo no terminé la escuela.</font>
+
+129
+00:13:01,535 --> 00:13:02,569
+<font face="sans-serif" size="71">¿Eso me hace débil?</font>
+
+130
+00:13:03,303 --> 00:13:05,272
+<font face="sans-serif" size="71">No se trata de ser débil o fuerte.</font>
+
+131
+00:13:06,640 --> 00:13:08,675
+<font face="sans-serif" size="71">La gente ya no vive así.</font>
+
+132
+00:13:11,444 --> 00:13:14,181
+<font face="sans-serif" size="71">Siento como que el mundo nos ha dejado atrás.</font>
+
+133
+00:13:16,516 --> 00:13:18,451
+<font face="sans-serif" size="71">Ya no queda otra generación.</font>
+
+134
+00:13:21,154 --> 00:13:22,422
+<font face="sans-serif" size="71">Queda si nosotros la creamos.</font>
+
+135
+00:13:27,194 --> 00:13:28,361
+<font face="sans-serif" size="71">Esta es nuestra vida.</font>
+
+136
+00:13:29,963 --> 00:13:31,331
+<font face="sans-serif" size="71">Este es nuestro hogar.</font>
+
+137
+00:13:32,199 --> 00:13:35,335
+<font face="sans-serif" size="71">Nada nos echa de nuestro hogar. O de nuestra vida.</font>
+
+138
+00:13:36,937 --> 00:13:38,238
+<font face="sans-serif" size="71">Ni siquiera tú.</font>
+
+139
+00:13:54,387 --> 00:13:55,322
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+140
+00:15:39,059 --> 00:15:39,993
+<font face="sans-serif" size="71">Hoy no.</font>
+
+141
+00:15:41,027 --> 00:15:42,362
+<font face="sans-serif" size="71">Quédate en casa y ayuda a tu madre con las tareas.</font>
+
+142
+00:15:42,429 --> 00:15:44,230
+<font face="sans-serif" size="71">-Quiero ayudarte a atraparlo. -Eres demasiado joven.</font>
+
+143
+00:15:44,631 --> 00:15:45,832
+<font face="sans-serif" size="71">Primero debes acostumbrarte a los animales que corren.</font>
+
+144
+00:15:45,899 --> 00:15:47,434
+<font face="sans-serif" size="71">Luego podrás cazar a los que persiguen.</font>
+
+145
+00:15:47,500 --> 00:15:49,369
+<font face="sans-serif" size="71">El abuelo te llevó a cazar lobos a los ocho años.</font>
+
+146
+00:15:49,436 --> 00:15:50,737
+<font face="sans-serif" size="71">Yo tengo casi 13.</font>
+
+147
+00:15:50,804 --> 00:15:52,639
+<font face="sans-serif" size="71">Yo era el doble de cruel. Me llevó la mitad de tiempo.</font>
+
+148
+00:15:53,039 --> 00:15:55,141
+<font face="sans-serif" size="71">No tengo por qué ser cruel, soy inteligente.</font>
+
+149
+00:16:01,348 --> 00:16:02,782
+<font face="sans-serif" size="71">Bueno, puedes ayudar a poner la carnada.</font>
+
+150
+00:16:02,849 --> 00:16:04,684
+<font face="sans-serif" size="71">Pero si hay huellas frescas, regresas por donde viniste.</font>
+
+151
+00:16:04,751 --> 00:16:05,752
+<font face="sans-serif" size="71">Sin hacer preguntas.</font>
+
+152
+00:16:07,520 --> 00:16:09,656
+<font face="sans-serif" size="71">Tova se queda aquí. Toma tu rifle.</font>
+
+153
+00:16:41,888 --> 00:16:43,223
+<font face="sans-serif" size="71">¿Joe, estás ahí?</font>
+
+154
+00:16:44,224 --> 00:16:45,325
+<font face="sans-serif" size="71">Aquí estoy, adelante.</font>
+
+155
+00:16:46,159 --> 00:16:47,027
+<font face="sans-serif" size="71">¿Renee está contigo?</font>
+
+156
+00:16:48,061 --> 00:16:48,962
+<font face="sans-serif" size="71">Sí, está poniendo la carnada.</font>
+
+157
+00:16:50,096 --> 00:16:51,831
+<font face="sans-serif" size="71">La enviaré de regreso si se torna una cacería.</font>
+
+158
+00:16:53,666 --> 00:16:54,768
+<font face="sans-serif" size="71">¿Es una situación segura?</font>
+
+159
+00:16:56,136 --> 00:16:57,404
+<font face="sans-serif" size="71">Vamos contra el viento.</font>
+
+160
+00:16:57,470 --> 00:16:59,239
+<font face="sans-serif" size="71">Si toma el mismo camino de regreso, estará bien.</font>
+
+161
+00:16:59,305 --> 00:17:00,407
+<font face="sans-serif" size="71">Tiene el rifle.</font>
+
+162
+00:17:02,909 --> 00:17:03,943
+<font face="sans-serif" size="71">No pongas esa cara.</font>
+
+163
+00:17:04,711 --> 00:17:05,845
+<font face="sans-serif" size="71">Sé lo que hago.</font>
+
+164
+00:17:07,147 --> 00:17:08,114
+<font face="sans-serif" size="71">No deberíamos hablar por el radio.</font>
+
+165
+00:17:08,481 --> 00:17:09,783
+<font face="sans-serif" size="71">El ruido es tan fuerte</font>
+
+166
+00:17:09,849 --> 00:17:11,251
+<font face="sans-serif" size="71">que nos oirá a dos kilómetro de distancia.</font>
+
+167
+00:17:14,454 --> 00:17:15,688
+<font face="sans-serif" size="71">Cambio y fuera.</font>
+
+168
+00:17:21,461 --> 00:17:22,729
+<font face="sans-serif" size="71">Creo que es caca de lobo.</font>
+
+169
+00:17:23,930 --> 00:17:24,931
+<font face="sans-serif" size="71">Ven aquí.</font>
+
+170
+00:17:30,103 --> 00:17:31,771
+<font face="sans-serif" size="71">Quiero que te frotes esto por todo el cuerpo.</font>
+
+171
+00:17:32,639 --> 00:17:33,740
+<font face="sans-serif" size="71">Ponte bastante.</font>
+
+172
+00:17:34,674 --> 00:17:35,608
+<font face="sans-serif" size="71">Mírame.</font>
+
+173
+00:17:37,410 --> 00:17:39,579
+<font face="sans-serif" size="71">Si quieres atrapar a un lobo, debes ser más lista que él.</font>
+
+174
+00:17:42,248 --> 00:17:44,751
+<font face="sans-serif" size="71">El maldito siempre está buscando trampas.</font>
+
+175
+00:17:49,355 --> 00:17:50,557
+<font face="sans-serif" size="71">Debes tener mucho cuidado.</font>
+
+176
+00:17:51,958 --> 00:17:52,926
+<font face="sans-serif" size="71">Esto es para tu aliento.</font>
+
+177
+00:17:56,696 --> 00:17:58,331
+<font face="sans-serif" size="71">¿Sí? Vamos.</font>
+
+178
+00:18:02,769 --> 00:18:04,037
+<font face="sans-serif" size="71">Sin la manada,</font>
+
+179
+00:18:04,704 --> 00:18:06,773
+<font face="sans-serif" size="71">un lobo solitario no busca la presa habitual.</font>
+
+180
+00:18:07,707 --> 00:18:10,076
+<font face="sans-serif" size="71">Vas tras el animal viejo, joven,</font>
+
+181
+00:18:10,877 --> 00:18:11,978
+<font face="sans-serif" size="71">enfermo, moribundo.</font>
+
+182
+00:18:12,979 --> 00:18:14,481
+<font face="sans-serif" size="71">Hay que darle lo que él quiere.</font>
+
+183
+00:18:17,117 --> 00:18:18,418
+<font face="sans-serif" size="71">Cuando retrocedas,</font>
+
+184
+00:18:18,485 --> 00:18:20,420
+<font face="sans-serif" size="71">no pises fuerte.</font>
+
+185
+00:18:21,888 --> 00:18:22,822
+<font face="sans-serif" size="71">Así es como no rompes.</font>
+
+186
+00:18:26,693 --> 00:18:27,827
+<font face="sans-serif" size="71">¿Qué pasa?</font>
+
+187
+00:18:36,603 --> 00:18:37,670
+<font face="sans-serif" size="71">¿Es él?</font>
+
+188
+00:18:40,940 --> 00:18:41,908
+<font face="sans-serif" size="71">Vete a casa.</font>
+
+189
+00:18:44,110 --> 00:18:45,945
+<font face="sans-serif" size="71">Mantén tu rifle cerca, no te apartes del camino.</font>
+
+190
+00:18:48,148 --> 00:18:50,984
+<font face="sans-serif" size="71">Si ves u oyes algo, no corras.</font>
+
+191
+00:18:51,985 --> 00:18:53,019
+<font face="sans-serif" size="71">Dispara al aire.</font>
+
+192
+00:18:53,686 --> 00:18:55,188
+<font face="sans-serif" size="71">Lo que sea seguirá su camino.</font>
+
+193
+00:18:56,890 --> 00:18:58,024
+<font face="sans-serif" size="71">¿Qué debes hacer si ves algo?</font>
+
+194
+00:18:59,492 --> 00:19:00,894
+<font face="sans-serif" size="71">-No debo correr. -Bien.</font>
+
+195
+00:19:01,661 --> 00:19:02,695
+<font face="sans-serif" size="71">Sí.</font>
+
+196
+00:19:04,397 --> 00:19:06,399
+<font face="sans-serif" size="71">Dile a mamá que llegaré a casa después del anochecer.</font>
+
+197
+00:19:07,000 --> 00:19:08,001
+<font face="sans-serif" size="71">Ve.</font>
+
+198
+00:26:26,572 --> 00:26:27,540
+<font face="sans-serif" size="71">Hola.</font>
+
+199
+00:26:30,610 --> 00:26:31,577
+<font face="sans-serif" size="71">Hola.</font>
+
+200
+00:26:45,124 --> 00:26:46,225
+<font face="sans-serif" size="71">¿Oye?</font>
+
+201
+00:28:13,512 --> 00:28:14,547
+<font face="sans-serif" size="71">¿No te gusta la comida?</font>
+
+202
+00:28:18,884 --> 00:28:20,119
+<font face="sans-serif" size="71">Comí en el bosque.</font>
+
+203
+00:28:34,066 --> 00:28:35,401
+<font face="sans-serif" size="71">Renee dice que oyó un disparo.</font>
+
+204
+00:28:38,938 --> 00:28:39,939
+<font face="sans-serif" size="71">Pensé que había oído algo.</font>
+
+205
+00:28:44,043 --> 00:28:45,010
+<font face="sans-serif" size="71">¿Y?</font>
+
+206
+00:28:48,347 --> 00:28:49,381
+<font face="sans-serif" size="71">Me equivoqué.</font>
+
+207
+00:28:51,150 --> 00:28:53,719
+<font face="sans-serif" size="71">"En lo profundo del bosque, había un llamado.</font>
+
+208
+00:28:53,786 --> 00:28:56,489
+<font face="sans-serif" size="71">Y cada vez que lo oía,</font>
+
+209
+00:28:57,356 --> 00:29:00,626
+<font face="sans-serif" size="71">misteriosamente excitante y seductor,</font>
+
+210
+00:29:00,693 --> 00:29:02,528
+<font face="sans-serif" size="71">se sentía obligado a darle la espalda</font>
+
+211
+00:29:03,062 --> 00:29:05,564
+<font face="sans-serif" size="71">al fuego y a la tierra abatida a su alrededor,</font>
+
+212
+00:29:06,031 --> 00:29:08,000
+<font face="sans-serif" size="71">y a sumergirse en el bosque.</font>
+
+213
+00:29:08,367 --> 00:29:09,602
+<font face="sans-serif" size="71">Más y más.</font>
+
+214
+00:29:10,035 --> 00:29:11,871
+<font face="sans-serif" size="71">No sabía dónde ni por qué.</font>
+
+215
+00:29:11,937 --> 00:29:13,773
+<font face="sans-serif" size="71">Ni se preguntaba dónde o por qué.</font>
+
+216
+00:29:14,406 --> 00:29:16,575
+<font face="sans-serif" size="71">El llamado sonaba imp..."</font>
+
+217
+00:29:18,711 --> 00:29:19,512
+<font face="sans-serif" size="71">¿Imperiosamente?</font>
+
+218
+00:29:20,679 --> 00:29:23,315
+<font face="sans-serif" size="71">"...el llamado sonaba imperiosamente".</font>
+
+219
+00:30:04,323 --> 00:30:06,458
+<font face="sans-serif" size="71">Él necesita mostrarse una vez y todo acabará.</font>
+
+220
+00:30:09,895 --> 00:30:11,130
+<font face="sans-serif" size="71">Lo sé.</font>
+
+221
+00:30:12,631 --> 00:30:13,833
+<font face="sans-serif" size="71">Hasta mañana.</font>
+
+222
+00:30:16,635 --> 00:30:17,636
+<font face="sans-serif" size="71">Hasta mañana.</font>
+
+223
+00:31:10,923 --> 00:31:11,957
+<font face="sans-serif" size="71">¿Estás ahí?</font>
+
+224
+00:31:18,964 --> 00:31:20,032
+<font face="sans-serif" size="71">¿Estás ahí?</font>
+
+225
+00:31:27,806 --> 00:31:29,408
+<font face="sans-serif" size="71">Joe, ¿estás ahí?</font>
+
+226
+00:31:43,055 --> 00:31:44,056
+<font face="sans-serif" size="71">Estoy aquí.</font>
+
+227
+00:31:48,527 --> 00:31:49,528
+<font face="sans-serif" size="71">¿Alguna señal de él?</font>
+
+228
+00:31:53,399 --> 00:31:54,366
+<font face="sans-serif" size="71">No.</font>
+
+229
+00:31:58,003 --> 00:32:00,406
+<font face="sans-serif" size="71">Me quedaré aquí toda la noche si es necesario.</font>
+
+230
+00:32:01,607 --> 00:32:03,208
+<font face="sans-serif" size="71">Tal vez esté fuera de alcance.</font>
+
+231
+00:32:05,144 --> 00:32:06,545
+<font face="sans-serif" size="71">Lo revisaré por la mañana.</font>
+
+232
+00:32:10,683 --> 00:32:12,318
+<font face="sans-serif" size="71">Prométeme que me avisarás cuando lo atrapes.</font>
+
+233
+00:32:18,123 --> 00:32:19,091
+<font face="sans-serif" size="71">Tan pronto como lo sepa.</font>
+
+234
+00:32:22,094 --> 00:32:24,129
+<font face="sans-serif" size="71">Mientras tanto, no te alejes de la cabaña.</font>
+
+235
+00:32:26,065 --> 00:32:28,300
+<font face="sans-serif" size="71">Si vas a algún lado, lleva el rifle, ¿de acuerdo?</font>
+
+236
+00:32:30,636 --> 00:32:32,304
+<font face="sans-serif" size="71">Dijiste que no había nada de qué preocuparse.</font>
+
+237
+00:32:39,311 --> 00:32:41,480
+<font face="sans-serif" size="71">Para estar seguros. Cambio y fuera.</font>
+
+238
+00:33:29,762 --> 00:33:31,196
+<font face="sans-serif" size="71">Mamá, ¡tengo cinco!</font>
+
+239
+00:33:33,132 --> 00:33:35,300
+<font face="sans-serif" size="71">Solo te faltan dos para alcanzar el récord de tu papá.</font>
+
+240
+00:33:35,367 --> 00:33:36,735
+<font face="sans-serif" size="71">Pronto vencerás a papá.</font>
+
+241
+00:33:37,169 --> 00:33:38,504
+<font face="sans-serif" size="71">No, nunca lo venceré.</font>
+
+242
+00:33:39,671 --> 00:33:41,040
+<font face="sans-serif" size="71">Ni siquiera necesita una plana.</font>
+
+243
+00:33:41,807 --> 00:33:43,208
+<font face="sans-serif" size="71">Puede hacerlo con cualquiera.</font>
+
+244
+00:33:46,879 --> 00:33:48,147
+<font face="sans-serif" size="71">Mamá, ¿dónde está Tova?</font>
+
+245
+00:33:48,547 --> 00:33:50,716
+<font face="sans-serif" size="71">No puede andar lejos. Estaba aquí conmigo.</font>
+
+246
+00:33:53,385 --> 00:33:54,353
+<font face="sans-serif" size="71">¿Tova?</font>
+
+247
+00:33:58,657 --> 00:33:59,625
+<font face="sans-serif" size="71">¿Tova?</font>
+
+248
+00:34:09,802 --> 00:34:10,969
+<font face="sans-serif" size="71">Renee, ponte detrás de mí.</font>
+
+249
+00:34:44,903 --> 00:34:46,171
+<font face="sans-serif" size="71">Mamá, Tova aún está ahí afuera.</font>
+
+250
+00:34:46,839 --> 00:34:47,973
+<font face="sans-serif" size="71">Aún está ahí afuera. ¡Tova!</font>
+
+251
+00:34:48,674 --> 00:34:50,242
+<font face="sans-serif" size="71">Por favor, tenemos que regresar allá.</font>
+
+252
+00:34:50,309 --> 00:34:51,376
+<font face="sans-serif" size="71">Lo matará.</font>
+
+253
+00:34:51,443 --> 00:34:53,745
+<font face="sans-serif" size="71">De acuerdo. Yo iré a buscar a Tova.</font>
+
+254
+00:34:53,812 --> 00:34:56,348
+<font face="sans-serif" size="71">Bien, yo iré a ver. Trae los cartuchos.</font>
+
+255
+00:35:09,828 --> 00:35:11,363
+<font face="sans-serif" size="71">-¿Tova? -¡Tova!</font>
+
+256
+00:35:11,430 --> 00:35:12,631
+<font face="sans-serif" size="71">Métete adentro. Cierra la puerta.</font>
+
+257
+00:35:25,444 --> 00:35:26,445
+<font face="sans-serif" size="71">¿Tova?</font>
+
+258
+00:35:34,286 --> 00:35:35,287
+<font face="sans-serif" size="71">¿Tova?</font>
+
+259
+00:35:40,192 --> 00:35:41,226
+<font face="sans-serif" size="71">Tova, ven.</font>
+
+260
+00:36:53,131 --> 00:36:54,399
+<font face="sans-serif" size="71">Estoy preocupada por Tova.</font>
+
+261
+00:36:55,300 --> 00:36:56,602
+<font face="sans-serif" size="71">Sabe cómo cuidarse.</font>
+
+262
+00:36:57,636 --> 00:36:58,804
+<font face="sans-serif" size="71">No de los lobos.</font>
+
+263
+00:37:00,872 --> 00:37:02,474
+<font face="sans-serif" size="71">Papá dijo que los lobos odian a los perros.</font>
+
+264
+00:37:05,244 --> 00:37:06,945
+<font face="sans-serif" size="71">Lo buscaremos mañana cuando tu papá regrese.</font>
+
+265
+00:37:09,081 --> 00:37:11,016
+<font face="sans-serif" size="71">También estoy preocupada por papá.</font>
+
+266
+00:37:12,384 --> 00:37:13,852
+<font face="sans-serif" size="71">Renee, no tienes nada de qué preocuparte.</font>
+
+267
+00:37:14,419 --> 00:37:16,255
+<font face="sans-serif" size="71">-Él está bien. -¿Cómo lo sabes?</font>
+
+268
+00:37:16,688 --> 00:37:17,723
+<font face="sans-serif" size="71">Porque conozco a tu papá.</font>
+
+269
+00:37:19,024 --> 00:37:21,326
+<font face="sans-serif" size="71">Es más fuerte que cualquier animal del bosque.</font>
+
+270
+00:37:22,828 --> 00:37:25,731
+<font face="sans-serif" size="71">No le tiene miedo al lobo y nosotras tampoco, ¿cierto?</font>
+
+271
+00:37:28,533 --> 00:37:29,434
+<font face="sans-serif" size="71">Cierto.</font>
+
+272
+00:37:30,068 --> 00:37:31,403
+<font face="sans-serif" size="71">Buenas noches, cariño.</font>
+
+273
+00:37:35,974 --> 00:37:37,943
+<font face="sans-serif" size="71">Espero que regrese a casa mientras estamos durmiendo.</font>
+
+274
+00:38:05,637 --> 00:38:06,672
+<font face="sans-serif" size="71">¿Joe?</font>
+
+275
+00:38:12,010 --> 00:38:13,545
+<font face="sans-serif" size="71">Joseph, ¿estás ahí?</font>
+
+276
+00:38:27,125 --> 00:38:29,094
+<font face="sans-serif" size="71">Uno, dos,</font>
+
+277
+00:38:29,861 --> 00:38:31,797
+<font face="sans-serif" size="71">tres, cinco,</font>
+
+278
+00:38:33,031 --> 00:38:35,867
+<font face="sans-serif" size="71">siete, once,</font>
+
+279
+00:38:36,735 --> 00:38:38,036
+<font face="sans-serif" size="71">diecisiete...</font>
+
+280
+00:38:38,103 --> 00:38:39,204
+<font face="sans-serif" size="71">Trece.</font>
+
+281
+00:38:39,271 --> 00:38:41,807
+<font face="sans-serif" size="71">Trece, diecisiete,</font>
+
+282
+00:38:42,741 --> 00:38:43,875
+<font face="sans-serif" size="71">diecinueve...</font>
+
+283
+00:38:48,680 --> 00:38:49,848
+<font face="sans-serif" size="71">Tenemos que ir a buscar comida.</font>
+
+284
+00:38:58,156 --> 00:38:59,524
+<font face="sans-serif" size="71">Oye, por ahí no.</font>
+
+285
+00:39:00,926 --> 00:39:01,893
+<font face="sans-serif" size="71">Revisaremos la de arriba.</font>
+
+286
+00:39:03,161 --> 00:39:04,696
+<font face="sans-serif" size="71">Las trampas más cercanas están junto al río.</font>
+
+287
+00:39:05,197 --> 00:39:07,065
+<font face="sans-serif" size="71">Papá podrá revisarlas cuando regrese.</font>
+
+288
+00:39:09,735 --> 00:39:10,702
+<font face="sans-serif" size="71">Vamos.</font>
+
+289
+00:39:35,694 --> 00:39:36,728
+<font face="sans-serif" size="71">¿Qué pasa?</font>
+
+290
+00:40:00,385 --> 00:40:01,420
+<font face="sans-serif" size="71">Es el lobo.</font>
+
+291
+00:40:12,664 --> 00:40:13,765
+<font face="sans-serif" size="71">¿Qué es esto?</font>
+
+292
+00:40:17,235 --> 00:40:18,203
+<font face="sans-serif" size="71">Es un anillo.</font>
+
+293
+00:40:21,006 --> 00:40:22,407
+<font face="sans-serif" size="71">¿El lobo se comió un anillo?</font>
+
+294
+00:40:26,244 --> 00:40:27,279
+<font face="sans-serif" size="71">Supongo que sí.</font>
+
+295
+00:40:29,815 --> 00:40:30,982
+<font face="sans-serif" size="71">¿De dónde lo sacó?</font>
+
+296
+00:40:35,187 --> 00:40:36,555
+<font face="sans-serif" size="71">Daremos una paseo en la camioneta.</font>
+
+297
+00:40:54,773 --> 00:40:56,741
+<font face="sans-serif" size="71">TWO SISTERS - DEPARTAMENTO DE CONSERVACIÓN MUNICIPAL</font>
+
+298
+00:41:00,946 --> 00:41:01,947
+<font face="sans-serif" size="71">Un momento.</font>
+
+299
+00:41:03,782 --> 00:41:04,749
+<font face="sans-serif" size="71">Sí.</font>
+
+300
+00:41:05,484 --> 00:41:06,585
+<font face="sans-serif" size="71">Sí, la escucho.</font>
+
+301
+00:41:08,620 --> 00:41:11,456
+<font face="sans-serif" size="71">Señora, puedo ayudarla pero va a tener que calmarse.</font>
+
+302
+00:41:12,657 --> 00:41:14,125
+<font face="sans-serif" size="71">Sí, la...</font>
+
+303
+00:41:15,660 --> 00:41:16,628
+<font face="sans-serif" size="71">Sí.</font>
+
+304
+00:41:19,831 --> 00:41:21,900
+<font face="sans-serif" size="71">Señora, le enviaremos a alguien si nos da la dirección.</font>
+
+305
+00:41:24,202 --> 00:41:25,170
+<font face="sans-serif" size="71">De acuerdo.</font>
+
+306
+00:41:26,905 --> 00:41:28,173
+<font face="sans-serif" size="71">Bien, le enviaremos...</font>
+
+307
+00:41:31,743 --> 00:41:32,611
+<font face="sans-serif" size="71">Qué bien.</font>
+
+308
+00:41:33,111 --> 00:41:35,046
+<font face="sans-serif" size="71">-¿A quién le toca? -Yo hice el último.</font>
+
+309
+00:41:36,281 --> 00:41:37,148
+<font face="sans-serif" size="71">Podemos cambiarlo.</font>
+
+310
+00:41:38,016 --> 00:41:39,384
+<font face="sans-serif" size="71">Podemos cambiarlo cuando es mi turno.</font>
+
+311
+00:41:40,051 --> 00:41:41,286
+<font face="sans-serif" size="71">Wilton 86.</font>
+
+312
+00:41:41,353 --> 00:41:43,421
+<font face="sans-serif" size="71">Yo iría de inmediato. No parece muy paciente.</font>
+
+313
+00:41:47,492 --> 00:41:48,894
+<font face="sans-serif" size="71">No olvides llevar el teléfono satelital.</font>
+
+314
+00:41:49,594 --> 00:41:50,729
+<font face="sans-serif" size="71">La señal ahí es muy mala.</font>
+
+315
+00:41:51,129 --> 00:41:52,898
+<font face="sans-serif" size="71">Me gusta el almuerzo que trajiste.</font>
+
+316
+00:41:55,667 --> 00:41:56,701
+<font face="sans-serif" size="71">Que te diviertas.</font>
+
+317
+00:42:06,011 --> 00:42:09,781
+<font face="sans-serif" size="71">¡Cielos! Estoy viendo un oso muerto en estos momentos.</font>
+
+318
+00:42:09,848 --> 00:42:11,616
+<font face="sans-serif" size="71">Se veía más grande en cuatro patas.</font>
+
+319
+00:42:12,651 --> 00:42:14,553
+<font face="sans-serif" size="71">Huele a...</font>
+
+320
+00:42:15,720 --> 00:42:16,788
+<font face="sans-serif" size="71">¿Oso muerto?</font>
+
+321
+00:42:16,855 --> 00:42:18,189
+<font face="sans-serif" size="71">Esta cosa no funciona, Greg.</font>
+
+322
+00:42:18,256 --> 00:42:20,458
+<font face="sans-serif" size="71">Es la señal, no el teléfono, cariño.</font>
+
+323
+00:42:20,525 --> 00:42:21,927
+<font face="sans-serif" size="71">Usa la línea fija.</font>
+
+324
+00:42:21,993 --> 00:42:24,029
+<font face="sans-serif" size="71">No me digas nada. ¡Aún me tiemblan las manos!</font>
+
+325
+00:42:24,095 --> 00:42:25,630
+<font face="sans-serif" size="71">-¿Es una multa? -La ley dice...</font>
+
+326
+00:42:25,697 --> 00:42:27,198
+<font face="sans-serif" size="71">-¿Me está haciendo una multa? -La basura debe tener candado.</font>
+
+327
+00:42:27,265 --> 00:42:29,467
+<font face="sans-serif" size="71">¿Te está haciendo una multa? ¿Una multa por qué?</font>
+
+328
+00:42:29,968 --> 00:42:31,236
+<font face="sans-serif" size="71">¿Quinientos dólares?</font>
+
+329
+00:42:31,303 --> 00:42:32,571
+<font face="sans-serif" size="71">¿Sabe lo que significa "habituado"?</font>
+
+330
+00:42:33,939 --> 00:42:35,206
+<font face="sans-serif" size="71">Es cuando un animal pierde su aversión natural</font>
+
+331
+00:42:35,273 --> 00:42:36,174
+<font face="sans-serif" size="71">por los humanos.</font>
+
+332
+00:42:36,775 --> 00:42:38,877
+<font face="sans-serif" size="71">Malo por los animales. Malo para los humanos.</font>
+
+333
+00:42:39,744 --> 00:42:41,112
+<font face="sans-serif" size="71">Compre botes de basura adecuados.</font>
+
+334
+00:42:43,048 --> 00:42:45,784
+<font face="sans-serif" size="71">Oiga, gracias por venir.</font>
+
+335
+00:42:51,156 --> 00:42:52,257
+<font face="sans-serif" size="71">"Gracias por venir".</font>
+
+336
+00:42:52,757 --> 00:42:55,193
+<font face="sans-serif" size="71">"Greg, dile que somos vegetarianos".</font>
+
+337
+00:43:37,235 --> 00:43:38,903
+<font face="sans-serif" size="71">No le estoy entendiendo.</font>
+
+338
+00:43:38,970 --> 00:43:39,871
+<font face="sans-serif" size="71">¿Qué parte?</font>
+
+339
+00:43:40,505 --> 00:43:41,973
+<font face="sans-serif" size="71">Eso que dijo que vive en el bosque.</font>
+
+340
+00:43:42,040 --> 00:43:43,308
+<font face="sans-serif" size="71">¿Es su domicilio permanente?</font>
+
+341
+00:43:43,375 --> 00:43:44,676
+<font face="sans-serif" size="71">En verano y en otoño.</font>
+
+342
+00:43:44,743 --> 00:43:46,478
+<font face="sans-serif" size="71">Tenemos una cabaña de invierno 95 km al norte.</font>
+
+343
+00:43:49,848 --> 00:43:53,218
+<font face="sans-serif" size="71">Su esposo salió a cazar ayer y no sabe nada de él.</font>
+
+344
+00:43:53,652 --> 00:43:55,153
+<font face="sans-serif" size="71">¿Alguna vez se ha ido tanto tiempo?</font>
+
+345
+00:43:55,220 --> 00:43:56,721
+<font face="sans-serif" size="71">Siempre se comunica por radio.</font>
+
+346
+00:43:57,055 --> 00:43:58,289
+<font face="sans-serif" size="71">Treinta y seis horas no es mucho tiempo</font>
+
+347
+00:43:58,356 --> 00:43:59,491
+<font face="sans-serif" size="71">para un viaje de caza.</font>
+
+348
+00:43:59,557 --> 00:44:01,626
+<font face="sans-serif" size="71">La señal se pierde muy seguido en el bosque.</font>
+
+349
+00:44:01,693 --> 00:44:04,763
+<font face="sans-serif" size="71">¿Tienen permiso para vivir ahí? Son tierras federales.</font>
+
+350
+00:44:04,829 --> 00:44:06,131
+<font face="sans-serif" size="71">La propiedad es de mi esposo.</font>
+
+351
+00:44:06,197 --> 00:44:08,199
+<font face="sans-serif" size="71">Ha estado en la familia durante tres generaciones.</font>
+
+352
+00:44:08,266 --> 00:44:10,201
+<font face="sans-serif" size="71">Según la ley de Gestión de Tierras, no.</font>
+
+353
+00:44:11,770 --> 00:44:12,737
+<font face="sans-serif" size="71">¿Qué significa eso?</font>
+
+354
+00:44:13,171 --> 00:44:15,006
+<font face="sans-serif" size="71">Significa que está fuera de nuestra jurisdicción.</font>
+
+355
+00:44:15,073 --> 00:44:16,174
+<font face="sans-serif" size="71">Esta no es una oficina federal.</font>
+
+356
+00:44:16,841 --> 00:44:19,144
+<font face="sans-serif" size="71">Si hace una denuncia por persona desaparecida,</font>
+
+357
+00:44:20,045 --> 00:44:21,780
+<font face="sans-serif" size="71">habrá una investigación sobre su vivienda.</font>
+
+358
+00:44:21,846 --> 00:44:25,083
+<font face="sans-serif" size="71">Su hijo está en el auto. ¿Está segura de querer hacerlo?</font>
+
+359
+00:44:26,785 --> 00:44:27,852
+<font face="sans-serif" size="71">¿Qué hay del lobo?</font>
+
+360
+00:44:28,553 --> 00:44:30,622
+<font face="sans-serif" size="71">Pasó cerca del pueblo. Es otra cosa.</font>
+
+361
+00:44:30,689 --> 00:44:32,824
+<font face="sans-serif" size="71">No se puede culpar a un lobo por ser lobo.</font>
+
+362
+00:44:33,658 --> 00:44:35,293
+<font face="sans-serif" size="71">En especial, si hace lo que se espera que haga.</font>
+
+363
+00:44:36,394 --> 00:44:38,430
+<font face="sans-serif" size="71">Técnicamente, él tiene más derechos que ella.</font>
+
+364
+00:44:38,863 --> 00:44:40,699
+<font face="sans-serif" size="71">Este no es un lobo como cualquier otro.</font>
+
+365
+00:44:40,765 --> 00:44:43,268
+<font face="sans-serif" size="71">Lo tuve frente a mis narices, tan cerca como está usted de mí.</font>
+
+366
+00:44:43,334 --> 00:44:45,704
+<font face="sans-serif" size="71">¿Le salía espuma por la boca, estaba rabioso?</font>
+
+367
+00:44:45,770 --> 00:44:47,138
+<font face="sans-serif" size="71">No estaba rabioso, era</font>
+
+368
+00:44:51,276 --> 00:44:52,310
+<font face="sans-serif" size="71">malvado.</font>
+
+369
+00:44:54,913 --> 00:44:56,081
+<font face="sans-serif" size="71">Un lobo malvado.</font>
+
+370
+00:44:56,147 --> 00:44:58,049
+<font face="sans-serif" size="71">-No me cree. -No es eso.</font>
+
+371
+00:44:59,551 --> 00:45:01,352
+<font face="sans-serif" size="71">Como ella dice, somos una oficina municipal.</font>
+
+372
+00:45:02,220 --> 00:45:03,588
+<font face="sans-serif" size="71">Entonces no harán nada.</font>
+
+373
+00:45:03,655 --> 00:45:04,723
+<font face="sans-serif" size="71">¿Qué podemos hacer?</font>
+
+374
+00:45:04,789 --> 00:45:06,291
+<font face="sans-serif" size="71">Los lobos son autóctonos de la zona.</font>
+
+375
+00:45:06,357 --> 00:45:08,426
+<font face="sans-serif" size="71">Le aconsejo que espere a que regrese su esposo</font>
+
+376
+00:45:08,493 --> 00:45:09,761
+<font face="sans-serif" size="71">y se mude del bosque con su familia.</font>
+
+377
+00:45:10,295 --> 00:45:11,362
+<font face="sans-serif" size="71">Gracias por su tiempo.</font>
+
+378
+00:45:11,730 --> 00:45:13,665
+<font face="sans-serif" size="71">Oiga, no quiero quedar como el malo de película...</font>
+
+379
+00:45:15,066 --> 00:45:16,267
+<font face="sans-serif" size="71">No sé qué puedo hacer por usted.</font>
+
+380
+00:45:20,705 --> 00:45:21,706
+<font face="sans-serif" size="71">¿Tiene comida?</font>
+
+381
+00:45:38,757 --> 00:45:39,791
+<font face="sans-serif" size="71">Vamos.</font>
+
+382
+00:45:50,401 --> 00:45:52,337
+<font face="sans-serif" size="71">Entra y comienza con tus tareas. Yo ya voy.</font>
+
+383
+00:45:53,037 --> 00:45:54,105
+<font face="sans-serif" size="71">¿Adónde vas?</font>
+
+384
+00:45:54,172 --> 00:45:55,406
+<font face="sans-serif" size="71">Solo echaré un vistazo. No me tardo.</font>
+
+385
+00:47:17,856 --> 00:47:19,791
+<font face="sans-serif" size="71">-Es solo un bebé. -Lo sé.</font>
+
+386
+00:47:21,092 --> 00:47:22,794
+<font face="sans-serif" size="71">Se supone que no debemos cazar a los bebés.</font>
+
+387
+00:47:22,861 --> 00:47:25,430
+<font face="sans-serif" size="71">Fue un accidente. Pensé que era...</font>
+
+388
+00:47:28,499 --> 00:47:30,401
+<font face="sans-serif" size="71">No tiene sentido dejar que una buena carne se pudra.</font>
+
+389
+00:47:30,768 --> 00:47:31,736
+<font face="sans-serif" size="71">¿Lo comeremos?</font>
+
+390
+00:47:32,337 --> 00:47:33,438
+<font face="sans-serif" size="71">Tenemos que comer algo.</font>
+
+391
+00:47:35,707 --> 00:47:37,642
+<font face="sans-serif" size="71">Nunca he despellejado un ciervo.</font>
+
+392
+00:47:38,176 --> 00:47:39,978
+<font face="sans-serif" size="71">Pero tú siempre observas cuando tu papá lo hace.</font>
+
+393
+00:47:41,980 --> 00:47:43,381
+<font face="sans-serif" size="71">¿Crees que podrías enseñarme?</font>
+
+394
+00:47:50,255 --> 00:47:51,623
+<font face="sans-serif" size="71">-Sostén esto fuerte. -Bien.</font>
+
+395
+00:47:52,790 --> 00:47:55,860
+<font face="sans-serif" size="71">Debes cortar la piel desde la pata trasera</font>
+
+396
+00:47:56,327 --> 00:47:57,195
+<font face="sans-serif" size="71">hacia las costillas.</font>
+
+397
+00:47:57,562 --> 00:47:58,696
+<font face="sans-serif" size="71">No cortes muy profundo</font>
+
+398
+00:47:58,763 --> 00:48:00,732
+<font face="sans-serif" size="71">porque puedes perforar el estómago.</font>
+
+399
+00:48:07,038 --> 00:48:08,273
+<font face="sans-serif" size="71">Ya está bien.</font>
+
+400
+00:48:09,207 --> 00:48:10,275
+<font face="sans-serif" size="71">Y ahora...</font>
+
+401
+00:48:10,742 --> 00:48:12,844
+<font face="sans-serif" size="71">Sigues hacia adentro</font>
+
+402
+00:48:14,045 --> 00:48:15,079
+<font face="sans-serif" size="71">y tiras.</font>
+
+403
+00:48:19,918 --> 00:48:21,019
+<font face="sans-serif" size="71">Bien, ahora lo despellejaremos.</font>
+
+404
+00:48:21,419 --> 00:48:23,788
+<font face="sans-serif" size="71">Tomas esta punta y tiras bien fuerte.</font>
+
+405
+00:48:25,089 --> 00:48:26,524
+<font face="sans-serif" size="71">Pero debes cortar mientras lo haces.</font>
+
+406
+00:48:46,544 --> 00:48:48,079
+<font face="sans-serif" size="71">Come. Siempre comemos ciervo.</font>
+
+407
+00:48:49,747 --> 00:48:51,282
+<font face="sans-serif" size="71">No puedo dejar de pensar en él.</font>
+
+408
+00:48:51,783 --> 00:48:53,418
+<font face="sans-serif" size="71">Mi cerebro sabe que es un bebé.</font>
+
+409
+00:48:53,484 --> 00:48:55,586
+<font face="sans-serif" size="71">No es un bebé. Es comida, es carne.</font>
+
+410
+00:48:56,254 --> 00:48:57,255
+<font face="sans-serif" size="71">Come, por favor.</font>
+
+411
+00:49:38,296 --> 00:49:39,464
+<font face="sans-serif" size="71">Joe, ¿estás ahí?</font>
+
+412
+00:49:44,602 --> 00:49:46,170
+<font face="sans-serif" size="71">Joseph, ¿me oyes?</font>
+
+413
+00:49:50,942 --> 00:49:51,943
+<font face="sans-serif" size="71">Joe, responde.</font>
+
+414
+00:49:53,678 --> 00:49:54,645
+<font face="sans-serif" size="71">¡Joseph!</font>
+
+415
+00:50:19,771 --> 00:50:20,938
+<font face="sans-serif" size="71">Mamá, despierta.</font>
+
+416
+00:50:21,005 --> 00:50:22,206
+<font face="sans-serif" size="71">Tova regreso. Está afuera.</font>
+
+417
+00:50:22,273 --> 00:50:23,608
+<font face="sans-serif" size="71">-¿Qué? -Vamos. Sé qué es él.</font>
+
+418
+00:50:23,674 --> 00:50:24,842
+<font face="sans-serif" size="71">-Lo oí aullar. -Cariño...</font>
+
+419
+00:50:24,909 --> 00:50:27,345
+<font face="sans-serif" size="71">No, por favor. Es Tova. Sé que es él. Ven.</font>
+
+420
+00:50:27,912 --> 00:50:28,813
+<font face="sans-serif" size="71">Vamos.</font>
+
+421
+00:50:41,626 --> 00:50:42,693
+<font face="sans-serif" size="71">No oigo nada.</font>
+
+422
+00:50:43,161 --> 00:50:44,695
+<font face="sans-serif" size="71">Yo lo oí. Sé que así fue.</font>
+
+423
+00:50:45,897 --> 00:50:46,964
+<font face="sans-serif" size="71">No es Tova.</font>
+
+424
+00:50:48,166 --> 00:50:49,033
+<font face="sans-serif" size="71">Lo siento, cariño.</font>
+
+425
+00:50:49,567 --> 00:50:51,269
+<font face="sans-serif" size="71">Aquí no hay nada. Estabas soñando.</font>
+
+426
+00:50:51,836 --> 00:50:53,371
+<font face="sans-serif" size="71">No estaba soñando. Lo oí.</font>
+
+427
+00:50:53,838 --> 00:50:55,907
+<font face="sans-serif" size="71">Parecía herido. Por favor, mamá.</font>
+
+428
+00:50:55,973 --> 00:50:56,941
+<font face="sans-serif" size="71">Renee, por favor.</font>
+
+429
+00:50:59,977 --> 00:51:01,412
+<font face="sans-serif" size="71">Ahí está. ¿Lo oíste?</font>
+
+430
+00:51:04,649 --> 00:51:05,483
+<font face="sans-serif" size="71">Joe...</font>
+
+431
+00:51:06,150 --> 00:51:07,318
+<font face="sans-serif" size="71">Ese no era Tova.</font>
+
+432
+00:51:08,319 --> 00:51:09,654
+<font face="sans-serif" size="71">Quédate adentro. Regresaré enseguida.</font>
+
+433
+00:51:09,720 --> 00:51:10,955
+<font face="sans-serif" size="71">Mamá, es el lobo.</font>
+
+434
+00:51:11,856 --> 00:51:12,824
+<font face="sans-serif" size="71">¿Joe?</font>
+
+435
+00:51:17,161 --> 00:51:18,196
+<font face="sans-serif" size="71">¿Joseph?</font>
+
+436
+00:51:21,966 --> 00:51:23,134
+<font face="sans-serif" size="71">Joe, ¿dónde estás?</font>
+
+437
+00:51:25,937 --> 00:51:26,904
+<font face="sans-serif" size="71">Aquí.</font>
+
+438
+00:51:30,374 --> 00:51:31,309
+<font face="sans-serif" size="71">¡Aquí!</font>
+
+439
+00:51:31,876 --> 00:51:32,743
+<font face="sans-serif" size="71">Aquí.</font>
+
+440
+00:51:46,557 --> 00:51:47,892
+<font face="sans-serif" size="71">-Mamá, ¿qué era? -Vamos.</font>
+
+441
+00:51:49,193 --> 00:51:50,595
+<font face="sans-serif" size="71">Quédate aquí hasta que venga por ti.</font>
+
+442
+00:51:50,661 --> 00:51:52,763
+<font face="sans-serif" size="71">¿Me entiendes? Di que me entiendes.</font>
+
+443
+00:51:52,830 --> 00:51:53,798
+<font face="sans-serif" size="71">Te entiendo.</font>
+
+444
+00:55:34,485 --> 00:55:35,820
+<font face="sans-serif" size="71">¡Mamá! ¡Mamá!</font>
+
+445
+00:55:35,886 --> 00:55:37,221
+<font face="sans-serif" size="71">-Agua. -Despertó.</font>
+
+446
+00:55:40,825 --> 00:55:41,826
+<font face="sans-serif" size="71">Por favor.</font>
+
+447
+00:55:43,494 --> 00:55:44,562
+<font face="sans-serif" size="71">Agua.</font>
+
+448
+00:55:45,863 --> 00:55:46,964
+<font face="sans-serif" size="71">Por favor.</font>
+
+449
+00:55:53,104 --> 00:55:54,138
+<font face="sans-serif" size="71">Por favor.</font>
+
+450
+00:55:56,941 --> 00:55:57,908
+<font face="sans-serif" size="71">Agua.</font>
+
+451
+00:56:07,118 --> 00:56:09,153
+<font face="sans-serif" size="71">Está bien. Ven. Siéntate.</font>
+
+452
+00:56:20,264 --> 00:56:21,198
+<font face="sans-serif" size="71">¿Quién es?</font>
+
+453
+00:56:21,799 --> 00:56:23,501
+<font face="sans-serif" size="71">Lo encontré en el bosque anoche.</font>
+
+454
+00:56:23,567 --> 00:56:24,769
+<font face="sans-serif" size="71">No tiene identificación.</font>
+
+455
+00:56:25,603 --> 00:56:27,037
+<font face="sans-serif" size="71">¿Qué identificación?</font>
+
+456
+00:56:29,540 --> 00:56:31,142
+<font face="sans-serif" size="71">La gente del pueblo porta una tarjeta</font>
+
+457
+00:56:31,208 --> 00:56:32,143
+<font face="sans-serif" size="71">que dice quiénes son.</font>
+
+458
+00:56:40,117 --> 00:56:41,919
+<font face="sans-serif" size="71">-¿Él no tiene ninguna? -No.</font>
+
+459
+00:56:44,522 --> 00:56:45,556
+<font face="sans-serif" size="71">¿Qué le pasó?</font>
+
+460
+00:56:46,624 --> 00:56:47,758
+<font face="sans-serif" size="71">Tiene una herida en la pierna.</font>
+
+461
+00:56:49,794 --> 00:56:51,162
+<font face="sans-serif" size="71">¿Lo mordió el lobo?</font>
+
+462
+00:56:52,730 --> 00:56:53,764
+<font face="sans-serif" size="71">Eso parece.</font>
+
+463
+00:56:56,133 --> 00:56:56,934
+<font face="sans-serif" size="71">Es un desconocido.</font>
+
+464
+00:56:58,135 --> 00:56:59,737
+<font face="sans-serif" size="71">Papá dice que no debemos confiar en los desconocidos.</font>
+
+465
+00:56:59,804 --> 00:57:02,673
+<font face="sans-serif" size="71">No importa lo que diga papá. Él no está aquí. No podemos...</font>
+
+466
+00:57:08,045 --> 00:57:09,013
+<font face="sans-serif" size="71">Lo ayudamos</font>
+
+467
+00:57:09,713 --> 00:57:11,949
+<font face="sans-serif" size="71">porque es lo que hay que hacer cuando alguien necesita ayuda.</font>
+
+468
+00:57:12,483 --> 00:57:14,084
+<font face="sans-serif" size="71">Si tu papá estuviera aquí, haría lo mismo.</font>
+
+469
+00:58:03,567 --> 00:58:04,969
+<font face="sans-serif" size="71">-No vas a creer esto. -¿Qué?</font>
+
+470
+00:58:05,603 --> 00:58:07,771
+<font face="sans-serif" size="71">-¿Otra llamada por un oso? -¿De veras?</font>
+
+471
+00:58:08,772 --> 00:58:09,807
+<font face="sans-serif" size="71">¿Dónde?</font>
+
+472
+00:58:10,941 --> 00:58:12,443
+<font face="sans-serif" size="71">-¡No! -Sí.</font>
+
+473
+00:58:12,510 --> 00:58:14,044
+<font face="sans-serif" size="71">-¿De nuevo? -Sí.</font>
+
+474
+00:58:15,112 --> 00:58:16,013
+<font face="sans-serif" size="71">¡Malditos yupis!</font>
+
+475
+00:58:16,881 --> 00:58:18,682
+<font face="sans-serif" size="71">Piensan que las leyes no deben aplicarse</font>
+
+476
+00:58:18,749 --> 00:58:20,084
+<font face="sans-serif" size="71">hasta que las necesitan.</font>
+
+477
+00:58:22,119 --> 00:58:24,188
+<font face="sans-serif" size="71">-¿Aún quieres lanzar una moneda? -No, yo iré.</font>
+
+478
+00:58:25,055 --> 00:58:27,024
+<font face="sans-serif" size="71">Levanté un zorrillo en la carretera y debo botarlo.</font>
+
+479
+00:58:27,858 --> 00:58:29,426
+<font face="sans-serif" size="71">Gracias a Dios. Pensé que era tu almuerzo.</font>
+
+480
+00:58:30,794 --> 00:58:31,962
+<font face="sans-serif" size="71">Le diré a Barb que dijiste eso.</font>
+
+481
+00:58:33,030 --> 00:58:35,132
+<font face="sans-serif" size="71">-Nos vemos. -Olvidas algo.</font>
+
+482
+00:58:36,834 --> 00:58:38,502
+<font face="sans-serif" size="71">Sí, el teléfono satelital.</font>
+
+483
+00:58:41,572 --> 00:58:43,140
+<font face="sans-serif" size="71">-Bueno, nos vemos. -Adiós.</font>
+
+484
+00:58:49,079 --> 00:58:50,114
+<font face="sans-serif" size="71">El oso ya se fue.</font>
+
+485
+00:58:50,180 --> 00:58:51,715
+<font face="sans-serif" size="71">-¿Qué? -No puede estar lejos.</font>
+
+486
+00:58:51,782 --> 00:58:53,317
+<font face="sans-serif" size="71">No está en su propiedad ni en tierras privadas.</font>
+
+487
+00:58:53,384 --> 00:58:54,718
+<font face="sans-serif" size="71">¿Y qué hacemos si regresa?</font>
+
+488
+00:58:54,785 --> 00:58:56,086
+<font face="sans-serif" size="71">Era la madre o el padre, amigo.</font>
+
+489
+00:59:29,720 --> 00:59:30,754
+<font face="sans-serif" size="71">¿Hola?</font>
+
+490
+00:59:50,040 --> 00:59:51,008
+<font face="sans-serif" size="71">¿Hola?</font>
+
+491
+00:59:56,413 --> 00:59:57,414
+<font face="sans-serif" size="71">¿Hola?</font>
+
+492
+01:00:33,851 --> 01:00:34,918
+<font face="sans-serif" size="71">¿Dónde estoy?</font>
+
+493
+01:00:35,919 --> 01:00:37,021
+<font face="sans-serif" size="71">Esta es nuestra casa.</font>
+
+494
+01:00:38,288 --> 01:00:40,290
+<font face="sans-serif" size="71">Te traje anoche. Te daré un poco de agua.</font>
+
+495
+01:00:44,495 --> 01:00:45,996
+<font face="sans-serif" size="71">-No recuerdo... -No muevas la pierna.</font>
+
+496
+01:00:48,465 --> 01:00:49,466
+<font face="sans-serif" size="71">Pues...</font>
+
+497
+01:00:50,467 --> 01:00:51,468
+<font face="sans-serif" size="71">Tranquilo.</font>
+
+498
+01:00:52,036 --> 01:00:52,970
+<font face="sans-serif" size="71">Toma.</font>
+
+499
+01:00:54,138 --> 01:00:55,406
+<font face="sans-serif" size="71">¿No recuerdas lo que pasó anoche?</font>
+
+500
+01:00:57,408 --> 01:00:58,342
+<font face="sans-serif" size="71">No.</font>
+
+501
+01:00:59,943 --> 01:01:01,011
+<font face="sans-serif" size="71">Fui</font>
+
+502
+01:01:01,879 --> 01:01:03,047
+<font face="sans-serif" size="71">atacado.</font>
+
+503
+01:01:03,113 --> 01:01:04,948
+<font face="sans-serif" size="71">Hay un lobo. Nos ha estado acechando.</font>
+
+504
+01:01:05,582 --> 01:01:07,151
+<font face="sans-serif" size="71">Casi nos atacó hace dos días.</font>
+
+505
+01:01:08,752 --> 01:01:11,255
+<font face="sans-serif" size="71">Algo debe haberlo asustado antes de terminar contigo.</font>
+
+506
+01:01:11,321 --> 01:01:13,057
+<font face="sans-serif" size="71">Tengo la esperanza de que haya sido mi esposo.</font>
+
+507
+01:01:13,724 --> 01:01:14,858
+<font face="sans-serif" size="71">¿Tu esposo?</font>
+
+508
+01:01:15,492 --> 01:01:18,195
+<font face="sans-serif" size="71">Joseph. Me llamo Anne.</font>
+
+509
+01:01:19,730 --> 01:01:20,864
+<font face="sans-serif" size="71">Y ella es nuestra hija, Renee.</font>
+
+510
+01:01:21,699 --> 01:01:22,733
+<font face="sans-serif" size="71">Lou.</font>
+
+511
+01:01:23,434 --> 01:01:24,535
+<font face="sans-serif" size="71">Encantado, Anne.</font>
+
+512
+01:01:26,770 --> 01:01:28,439
+<font face="sans-serif" size="71">Creo que me salvaste la vida.</font>
+
+513
+01:01:29,339 --> 01:01:30,340
+<font face="sans-serif" size="71">Muchas gracias.</font>
+
+514
+01:01:37,748 --> 01:01:39,249
+<font face="sans-serif" size="71">Debe haber hecho mucho frío ahí afuera.</font>
+
+515
+01:01:40,350 --> 01:01:41,952
+<font face="sans-serif" size="71">Me sorprende no haber muerto de hipotermia.</font>
+
+516
+01:01:43,787 --> 01:01:44,955
+<font face="sans-serif" size="71">¿Qué te trae por aquí?</font>
+
+517
+01:01:47,558 --> 01:01:48,592
+<font face="sans-serif" size="71">¿Qué quieres decir?</font>
+
+518
+01:01:49,159 --> 01:01:50,694
+<font face="sans-serif" size="71">Bueno...</font>
+
+519
+01:01:51,695 --> 01:01:53,464
+<font face="sans-serif" size="71">Nunca hay mucha gente por aquí.</font>
+
+520
+01:01:55,065 --> 01:01:56,500
+<font face="sans-serif" size="71">No, claro que no.</font>
+
+521
+01:01:57,735 --> 01:01:59,269
+<font face="sans-serif" size="71">Eso es lo que lo hace tan especial.</font>
+
+522
+01:02:00,938 --> 01:02:01,872
+<font face="sans-serif" size="71">Soy fotógrafo.</font>
+
+523
+01:02:03,006 --> 01:02:04,408
+<font face="sans-serif" size="71">Iba hacia la cascada.</font>
+
+524
+01:02:06,076 --> 01:02:07,177
+<font face="sans-serif" size="71">Y mi auto</font>
+
+525
+01:02:08,312 --> 01:02:09,246
+<font face="sans-serif" size="71">se descompuso.</font>
+
+526
+01:02:11,148 --> 01:02:12,349
+<font face="sans-serif" size="71">Quería volver caminando.</font>
+
+527
+01:02:13,350 --> 01:02:14,551
+<font face="sans-serif" size="71">Eso fue...</font>
+
+528
+01:02:15,819 --> 01:02:18,288
+<font face="sans-serif" size="71">Qué tonto. No sé en qué estaba pensando.</font>
+
+529
+01:02:20,023 --> 01:02:21,291
+<font face="sans-serif" size="71">Oscureció rápido.</font>
+
+530
+01:02:21,792 --> 01:02:23,127
+<font face="sans-serif" size="71">Y se puso frío también.</font>
+
+531
+01:02:23,994 --> 01:02:25,229
+<font face="sans-serif" size="71">Oí un sonido.</font>
+
+532
+01:02:27,931 --> 01:02:29,566
+<font face="sans-serif" size="71">Oí un sonido.</font>
+
+533
+01:02:30,734 --> 01:02:31,802
+<font face="sans-serif" size="71">Pensé que venían a auxiliarme.</font>
+
+534
+01:02:33,837 --> 01:02:35,472
+<font face="sans-serif" size="71">Tal vez era un lobo. No sé.</font>
+
+535
+01:02:37,608 --> 01:02:39,009
+<font face="sans-serif" size="71">Es lo último que recuerdo.</font>
+
+536
+01:02:39,576 --> 01:02:40,511
+<font face="sans-serif" size="71">Debo haberme desmayado.</font>
+
+537
+01:02:41,912 --> 01:02:42,946
+<font face="sans-serif" size="71">Estamos aquí.</font>
+
+538
+01:02:43,814 --> 01:02:45,115
+<font face="sans-serif" size="71">La carretera está aquí.</font>
+
+539
+01:02:45,182 --> 01:02:46,750
+<font face="sans-serif" size="71">Tenemos una camioneta estacionada por aquí.</font>
+
+540
+01:02:47,317 --> 01:02:49,486
+<font face="sans-serif" size="71">Si podemos llegar hasta ahí, podremos conseguirte ayuda.</font>
+
+541
+01:02:49,853 --> 01:02:51,488
+<font face="sans-serif" size="71">¿Vas a salir?</font>
+
+542
+01:02:52,356 --> 01:02:53,490
+<font face="sans-serif" size="71">¿Y si aún anda por ahí?</font>
+
+543
+01:02:54,324 --> 01:02:55,225
+<font face="sans-serif" size="71">Debes ir al hospital.</font>
+
+544
+01:02:56,026 --> 01:02:58,095
+<font face="sans-serif" size="71">La herida se infectará. Y te dolerá mucho</font>
+
+545
+01:02:58,162 --> 01:02:59,797
+<font face="sans-serif" size="71">cuando se vaya el efecto de la inyección que te di.</font>
+
+546
+01:02:59,863 --> 01:03:02,099
+<font face="sans-serif" size="71">Sí, claro. Entiendo.</font>
+
+547
+01:03:03,000 --> 01:03:05,602
+<font face="sans-serif" size="71">Esa cosa también te atacó a ti, ¿verdad?</font>
+
+548
+01:03:07,137 --> 01:03:10,474
+<font face="sans-serif" size="71">Seré un blanco fácil ahí afuera. Mírame. No puedo defenderme.</font>
+
+549
+01:03:10,541 --> 01:03:12,442
+<font face="sans-serif" size="71">Apenas si puedo sentarme derecho.</font>
+
+550
+01:03:18,515 --> 01:03:19,750
+<font face="sans-serif" size="71">Ven. Necesito tu ayuda.</font>
+
+551
+01:03:27,157 --> 01:03:28,492
+<font face="sans-serif" size="71">Esto no me parece bien.</font>
+
+552
+01:03:31,929 --> 01:03:33,297
+<font face="sans-serif" size="71">No, no me subiré a esa cosa.</font>
+
+553
+01:03:33,797 --> 01:03:35,399
+<font face="sans-serif" size="71">Es la única manera de llegar a la carretera.</font>
+
+554
+01:03:35,933 --> 01:03:37,668
+<font face="sans-serif" size="71">Míralo. Es demasiado pequeño.</font>
+
+555
+01:03:38,202 --> 01:03:39,203
+<font face="sans-serif" size="71">Me saldré por los costados.</font>
+
+556
+01:03:40,204 --> 01:03:41,238
+<font face="sans-serif" size="71">No son para trasladar personas.</font>
+
+557
+01:03:41,305 --> 01:03:42,673
+<font face="sans-serif" size="71">Así es como te traje hasta aquí.</font>
+
+558
+01:03:43,106 --> 01:03:44,041
+<font face="sans-serif" size="71">Cierra la puerta, Renee.</font>
+
+559
+01:03:45,209 --> 01:03:47,911
+<font face="sans-serif" size="71">No creo estar listo para esto.</font>
+
+560
+01:03:47,978 --> 01:03:49,313
+<font face="sans-serif" size="71">Bien, vamos. Ayúdame con esto.</font>
+
+561
+01:03:52,082 --> 01:03:53,650
+<font face="sans-serif" size="71">¿Lo llevarás hasta la carretera?</font>
+
+562
+01:03:54,251 --> 01:03:56,520
+<font face="sans-serif" size="71">No soy tan fuerte. Tendrás que ayudarme.</font>
+
+563
+01:03:56,587 --> 01:03:57,454
+<font face="sans-serif" size="71">Empuja de atrás.</font>
+
+564
+01:03:57,821 --> 01:03:59,089
+<font face="sans-serif" size="71">Me duele mucho.</font>
+
+565
+01:03:59,156 --> 01:04:00,591
+<font face="sans-serif" size="71">Lo siento. Es la única forma de llegar hasta ahí.</font>
+
+566
+01:04:00,657 --> 01:04:03,827
+<font face="sans-serif" size="71">Hazme caso. Esto no va a funcionar.</font>
+
+567
+01:04:03,894 --> 01:04:07,231
+<font face="sans-serif" size="71">¿Estás lista, Renee? Tres, dos, uno, empuja.</font>
+
+568
+01:04:07,931 --> 01:04:10,167
+<font face="sans-serif" size="71">-Me resbalo. -Clava los talones, Renee.</font>
+
+569
+01:04:11,034 --> 01:04:11,969
+<font face="sans-serif" size="71">Detente, por favor.</font>
+
+570
+01:04:12,336 --> 01:04:14,338
+<font face="sans-serif" size="71">Mamá, Lou quiere detenerse. Le duele.</font>
+
+571
+01:04:14,404 --> 01:04:15,739
+<font face="sans-serif" size="71">Está bien. Sigue.</font>
+
+572
+01:04:15,806 --> 01:04:17,908
+<font face="sans-serif" size="71">¡Por amor de Dios! Detente, por favor.</font>
+
+573
+01:04:17,975 --> 01:04:19,109
+<font face="sans-serif" size="71">Mamá, el lobo lo oirá.</font>
+
+574
+01:04:19,176 --> 01:04:20,310
+<font face="sans-serif" size="71">-Grita muy fuerte. -¡Detente!</font>
+
+575
+01:04:20,978 --> 01:04:23,113
+<font face="sans-serif" size="71">El lobo lo oirá. Grita muy fuerte.</font>
+
+576
+01:04:24,781 --> 01:04:26,750
+<font face="sans-serif" size="71">Lo siento, no puedo.</font>
+
+577
+01:04:27,618 --> 01:04:29,686
+<font face="sans-serif" size="71">No puedo. Me duele mucho.</font>
+
+578
+01:04:31,154 --> 01:04:33,090
+<font face="sans-serif" size="71">-Lo siento. -No quiero ir allá.</font>
+
+579
+01:04:38,195 --> 01:04:39,763
+<font face="sans-serif" size="71">-Acuéstenme en el piso. -En el piso, no.</font>
+
+580
+01:04:39,830 --> 01:04:41,665
+<font face="sans-serif" size="71">Llevémoslo a mi habitación. Trae la manta, Renee.</font>
+
+581
+01:04:42,566 --> 01:04:44,801
+<font face="sans-serif" size="71">Lo siento. Lamento mucho todo esto.</font>
+
+582
+01:04:46,169 --> 01:04:48,672
+<font face="sans-serif" size="71">Gracias. Muchas gracias.</font>
+
+583
+01:04:50,741 --> 01:04:52,175
+<font face="sans-serif" size="71">Solo necesito un poco de tiempo.</font>
+
+584
+01:04:52,242 --> 01:04:53,810
+<font face="sans-serif" size="71">Todo será más fácil cuando regrese mi esposo.</font>
+
+585
+01:04:53,877 --> 01:04:54,878
+<font face="sans-serif" size="71">Te lo prometo.</font>
+
+586
+01:04:56,513 --> 01:04:57,481
+<font face="sans-serif" size="71">Estarás bien.</font>
+
+587
+01:04:58,315 --> 01:04:59,483
+<font face="sans-serif" size="71">Todos estaremos bien.</font>
+
+588
+01:05:00,584 --> 01:05:01,652
+<font face="sans-serif" size="71">Descansa.</font>
+
+589
+01:05:14,398 --> 01:05:16,934
+<font face="sans-serif" size="71">Reúne todas las trampas y cepos que encuentres.</font>
+
+590
+01:05:17,000 --> 01:05:18,001
+<font face="sans-serif" size="71">Toda clase de armas.</font>
+
+591
+01:05:19,836 --> 01:05:21,438
+<font face="sans-serif" size="71">Debes empezar a pensar como tu papá.</font>
+
+592
+01:05:25,375 --> 01:05:26,610
+<font face="sans-serif" size="71">Son todas las trampas que tenemos.</font>
+
+593
+01:05:29,579 --> 01:05:30,414
+<font face="sans-serif" size="71">No son suficientes.</font>
+
+594
+01:05:31,315 --> 01:05:33,350
+<font face="sans-serif" size="71">Así es como mi abuelo solía hacerlo.</font>
+
+595
+01:05:33,417 --> 01:05:34,551
+<font face="sans-serif" size="71">También era cazador.</font>
+
+596
+01:05:35,686 --> 01:05:37,521
+<font face="sans-serif" size="71">El lobo trata de comer la carne.</font>
+
+597
+01:05:38,989 --> 01:05:41,325
+<font face="sans-serif" size="71">Pero cuando lame la hoja, siente su propia sangre.</font>
+
+598
+01:05:44,294 --> 01:05:48,832
+<font face="sans-serif" size="71">Y sigue lamiendo. Más y más.</font>
+
+599
+01:05:49,666 --> 01:05:51,034
+<font face="sans-serif" size="71">Papá dice que no debemos usar veneno.</font>
+
+600
+01:05:51,468 --> 01:05:53,203
+<font face="sans-serif" size="71">Si él estuviera aquí, no tendríamos que hacerlo.</font>
+
+601
+01:05:53,770 --> 01:05:55,072
+<font face="sans-serif" size="71">Debemos protegernos.</font>
+
+602
+01:05:55,138 --> 01:05:56,406
+<font face="sans-serif" size="71">Si no le hacemos daño al lobo,</font>
+
+603
+01:05:56,473 --> 01:05:58,041
+<font face="sans-serif" size="71">él seguirá tratando de hacernos daño a nosotras.</font>
+
+604
+01:05:58,375 --> 01:06:00,844
+<font face="sans-serif" size="71">¿Qué pasará si regresa Tova y se lo come él?</font>
+
+605
+01:06:04,481 --> 01:06:05,482
+<font face="sans-serif" size="71">No lo hará.</font>
+
+606
+01:06:09,152 --> 01:06:10,287
+<font face="sans-serif" size="71">Ya no me quedan más.</font>
+
+607
+01:06:15,759 --> 01:06:17,394
+<font face="sans-serif" size="71">¿Qué más te enseñó tu papá sobre los lobos?</font>
+
+608
+01:06:19,396 --> 01:06:20,931
+<font face="sans-serif" size="71">Odian el humo y el fuego.</font>
+
+609
+01:06:24,101 --> 01:06:26,803
+<font face="sans-serif" size="71">Entonces tendremos humo y fuego.</font>
+
+610
+01:06:38,048 --> 01:06:41,318
+<font face="sans-serif" size="71">Orion. Hotel. Foxtrot. 248.</font>
+
+611
+01:06:44,521 --> 01:06:46,123
+<font face="sans-serif" size="71">Así es. Un Chrysler.</font>
+
+612
+01:06:48,692 --> 01:06:50,093
+<font face="sans-serif" size="71">Probablemente, dos días. Tal vez más.</font>
+
+613
+01:06:52,996 --> 01:06:53,997
+<font face="sans-serif" size="71">Bien. No hay problema.</font>
+
+614
+01:06:55,098 --> 01:06:56,900
+<font face="sans-serif" size="71">Gracias. Usted también.</font>
+
+615
+01:07:05,242 --> 01:07:07,310
+<font face="sans-serif" size="71">Por favor, no te lo lleves hasta que hayamos terminado.</font>
+
+616
+01:07:09,012 --> 01:07:10,180
+<font face="sans-serif" size="71">¿Dónde dijo que lo encontró?</font>
+
+617
+01:07:11,448 --> 01:07:12,416
+<font face="sans-serif" size="71">No lo recuerdo.</font>
+
+618
+01:07:13,016 --> 01:07:14,451
+<font face="sans-serif" size="71">Debe ser en los sectores seis o siete.</font>
+
+619
+01:07:14,518 --> 01:07:15,986
+<font face="sans-serif" size="71">Queda a solo 20 minutos de la Interlagos.</font>
+
+620
+01:07:16,053 --> 01:07:17,054
+<font face="sans-serif" size="71">¡La Interlagos!</font>
+
+621
+01:07:21,058 --> 01:07:22,759
+<font face="sans-serif" size="71">Veo que las ruedas giran. ¿Qué significa eso?</font>
+
+622
+01:07:24,061 --> 01:07:25,495
+<font face="sans-serif" size="71">Hay algo sobre esa señora...</font>
+
+623
+01:07:26,863 --> 01:07:28,365
+<font face="sans-serif" size="71">Para mí, el lobo es el menor de sus problemas.</font>
+
+624
+01:07:28,832 --> 01:07:30,133
+<font face="sans-serif" size="71">¿Te imaginas viviendo en el bosque?</font>
+
+625
+01:07:30,200 --> 01:07:31,635
+<font face="sans-serif" size="71">¿En forma permanente? ¿Con una criatura?</font>
+
+626
+01:07:31,968 --> 01:07:32,836
+<font face="sans-serif" size="71">Precisamente.</font>
+
+627
+01:07:33,403 --> 01:07:35,038
+<font face="sans-serif" size="71">Ha vivido allí por mucho tiempo.</font>
+
+628
+01:07:36,673 --> 01:07:38,408
+<font face="sans-serif" size="71">No parece ser de las que se asustan fácilmente.</font>
+
+629
+01:07:39,709 --> 01:07:41,545
+<font face="sans-serif" size="71">¿De dónde sacaría el lobo ese viejo anillo barato?</font>
+
+630
+01:07:47,117 --> 01:07:48,952
+<font face="sans-serif" size="71">DESAPARECIDA - NANCY BELL</font>
+
+631
+01:07:54,291 --> 01:07:56,159
+<font face="sans-serif" size="71">Tal vez venía con algo que tenía rico sabor.</font>
+
+632
+01:07:57,360 --> 01:07:58,328
+<font face="sans-serif" size="71">¿Como un dedo?</font>
+
+633
+01:08:01,965 --> 01:08:03,400
+<font face="sans-serif" size="71">-Iré a ver. -¿Adónde?</font>
+
+634
+01:08:03,733 --> 01:08:04,568
+<font face="sans-serif" size="71">Revisaré ese auto.</font>
+
+635
+01:08:05,335 --> 01:08:07,170
+<font face="sans-serif" size="71">Nos queda una hora. Ya estamos por cerrar.</font>
+
+636
+01:08:07,237 --> 01:08:08,371
+<font face="sans-serif" size="71">¿Por qué no esperas hasta mañana?</font>
+
+637
+01:08:08,438 --> 01:08:09,573
+<font face="sans-serif" size="71">Tengo curiosidad. Si no lo hago,</font>
+
+638
+01:08:09,639 --> 01:08:11,108
+<font face="sans-serif" size="71">me quedaré pensando en eso toda la noche.</font>
+
+639
+01:08:15,445 --> 01:08:16,680
+<font face="sans-serif" size="71">-El teléfono satelital. -Bien.</font>
+
+640
+01:10:00,283 --> 01:10:01,918
+<font face="sans-serif" size="71">¿Lucy?</font>
+
+641
+01:10:03,453 --> 01:10:04,487
+<font face="sans-serif" size="71">¿Me copias?</font>
+
+642
+01:10:06,223 --> 01:10:07,190
+<font face="sans-serif" size="71">¿Lucy?</font>
+
+643
+01:10:09,226 --> 01:10:11,861
+<font face="sans-serif" size="71">¡Cielo santo!</font>
+
+644
+01:11:41,851 --> 01:11:44,387
+<font face="sans-serif" size="71">¿Estás ahí, Danny? Responde si estás ahí.</font>
+
+645
+01:11:45,288 --> 01:11:46,756
+<font face="sans-serif" size="71">Vamos, Danny.</font>
+
+646
+01:11:46,823 --> 01:11:48,258
+<font face="sans-serif" size="71">Espero que no te hayas vuelto a quedar dormido ahí.</font>
+
+647
+01:11:48,758 --> 01:11:49,659
+<font face="sans-serif" size="71">Despierta.</font>
+
+648
+01:11:50,060 --> 01:11:51,261
+<font face="sans-serif" size="71">-Despierta. -¿Danny?</font>
+
+649
+01:11:54,698 --> 01:11:55,598
+<font face="sans-serif" size="71">¿Danny?</font>
+
+650
+01:11:55,932 --> 01:11:57,233
+<font face="sans-serif" size="71">Hola, Lucy. Habla Barb.</font>
+
+651
+01:11:57,300 --> 01:11:59,235
+<font face="sans-serif" size="71">Me quedé dormida esperando a Danny anoche.</font>
+
+652
+01:11:59,302 --> 01:12:01,771
+<font face="sans-serif" size="71">No vino a casa ni llamó.</font>
+
+653
+01:12:01,838 --> 01:12:03,573
+<font face="sans-serif" size="71">¿Le dices que me llame cuando llegue? Gracias.</font>
+
+654
+01:14:31,154 --> 01:14:32,655
+<font face="sans-serif" size="71">Joe, por favor. Respóndeme.</font>
+
+655
+01:14:37,827 --> 01:14:40,563
+<font face="sans-serif" size="71">Ayúdame, por favor. No puedo hacer esto sola.</font>
+
+656
+01:14:51,808 --> 01:14:52,742
+<font face="sans-serif" size="71">¿Joe?</font>
+
+657
+01:14:56,779 --> 01:14:57,747
+<font face="sans-serif" size="71">¡Joe!</font>
+
+658
+01:14:59,716 --> 01:15:00,783
+<font face="sans-serif" size="71">¡Joe!</font>
+
+659
+01:16:06,349 --> 01:16:07,517
+<font face="sans-serif" size="71">¿Danny?</font>
+
+660
+01:16:11,220 --> 01:16:12,155
+<font face="sans-serif" size="71">¿Danny?</font>
+
+661
+01:16:15,124 --> 01:16:16,092
+<font face="sans-serif" size="71">¿Danny?</font>
+
+662
+01:16:46,155 --> 01:16:47,123
+<font face="sans-serif" size="71">¿Danny?</font>
+
+663
+01:17:00,570 --> 01:17:01,604
+<font face="sans-serif" size="71">¿Danny?</font>
+
+664
+01:17:16,986 --> 01:17:17,954
+<font face="sans-serif" size="71">¡Rayos!</font>
+
+665
+01:17:19,255 --> 01:17:20,657
+<font face="sans-serif" size="71">¿Danny? ¡Cielos!</font>
+
+666
+01:17:21,724 --> 01:17:22,892
+<font face="sans-serif" size="71">-¡Por Dios! ¡Danny! -No.</font>
+
+667
+01:17:24,293 --> 01:17:25,428
+<font face="sans-serif" size="71">-¿Qué? -No.</font>
+
+668
+01:17:26,896 --> 01:17:29,232
+<font face="sans-serif" size="71">-Bien, escúchame. -Dile a Barb que la amo.</font>
+
+669
+01:17:29,298 --> 01:17:31,834
+<font face="sans-serif" size="71">Escúchame. Iré a buscar ayuda.</font>
+
+670
+01:17:31,901 --> 01:17:33,736
+<font face="sans-serif" size="71">-No te duermas. -Dile a Barb...</font>
+
+671
+01:17:33,803 --> 01:17:34,937
+<font face="sans-serif" size="71">Se lo dirás tú mismo.</font>
+
+672
+01:19:47,637 --> 01:19:48,671
+<font face="sans-serif" size="71">¿Renee?</font>
+
+673
+01:19:53,643 --> 01:19:54,844
+<font face="sans-serif" size="71">¿Renee?</font>
+
+674
+01:20:12,562 --> 01:20:13,529
+<font face="sans-serif" size="71">¡Mamá!</font>
+
+675
+01:20:15,431 --> 01:20:18,768
+<font face="sans-serif" size="71">¡Suéltala! ¡Déjala! ¡Por favor!</font>
+
+676
+01:20:19,468 --> 01:20:20,736
+<font face="sans-serif" size="71">¡Ya basta!</font>
+
+677
+01:20:54,770 --> 01:20:56,405
+<font face="sans-serif" size="71">Sí, ahora estoy mejor.</font>
+
+678
+01:20:59,342 --> 01:21:00,743
+<font face="sans-serif" size="71">Ahora estoy mucho mejor.</font>
+
+679
+01:21:14,357 --> 01:21:15,458
+<font face="sans-serif" size="71">¿Oye?</font>
+
+680
+01:21:17,426 --> 01:21:18,761
+<font face="sans-serif" size="71">Necesito las llaves de tu camioneta.</font>
+
+681
+01:21:19,896 --> 01:21:20,963
+<font face="sans-serif" size="71">Debo llegar a mi auto</font>
+
+682
+01:21:21,030 --> 01:21:22,198
+<font face="sans-serif" size="71">antes de que alguien lo encuentre.</font>
+
+683
+01:21:22,732 --> 01:21:23,699
+<font face="sans-serif" size="71">¿Dónde están las llaves?</font>
+
+684
+01:21:24,233 --> 01:21:25,034
+<font face="sans-serif" size="71">Renee...</font>
+
+685
+01:21:25,568 --> 01:21:27,370
+<font face="sans-serif" size="71">No te preocupes por ella. La niña está bien.</font>
+
+686
+01:21:28,471 --> 01:21:29,772
+<font face="sans-serif" size="71">Dime dónde están las llaves.</font>
+
+687
+01:21:29,839 --> 01:21:31,774
+<font face="sans-serif" size="71">-Renee... -Te llevaré con Renee.</font>
+
+688
+01:21:32,909 --> 01:21:34,510
+<font face="sans-serif" size="71">Pero tú deberás ir primero.</font>
+
+689
+01:21:35,444 --> 01:21:36,545
+<font face="sans-serif" size="71">Tú irás primero.</font>
+
+690
+01:21:37,914 --> 01:21:39,315
+<font face="sans-serif" size="71">-Las llaves. -Renee...</font>
+
+691
+01:21:49,258 --> 01:21:50,259
+<font face="sans-serif" size="71">¿Aquí?</font>
+
+692
+01:21:55,197 --> 01:21:56,565
+<font face="sans-serif" size="71">¿Dónde está Renee?</font>
+
+693
+01:21:56,632 --> 01:21:57,767
+<font face="sans-serif" size="71">Nos vamos entendiendo.</font>
+
+694
+01:21:59,502 --> 01:22:00,703
+<font face="sans-serif" size="71">¿Dónde está Renee?</font>
+
+695
+01:22:03,673 --> 01:22:05,007
+<font face="sans-serif" size="71">No quería que esto pasara.</font>
+
+696
+01:22:07,209 --> 01:22:08,477
+<font face="sans-serif" size="71">Si por mí fuera,</font>
+
+697
+01:22:09,645 --> 01:22:11,147
+<font face="sans-serif" size="71">nuestros caminos nunca se habrían cruzado.</font>
+
+698
+01:22:13,616 --> 01:22:15,551
+<font face="sans-serif" size="71">Pero tu esposo quería cazar al lobo.</font>
+
+699
+01:22:18,454 --> 01:22:19,622
+<font face="sans-serif" size="71">¿Es eso lo que te dijo?</font>
+
+700
+01:22:30,967 --> 01:22:32,068
+<font face="sans-serif" size="71">Quiero saber quién hizo esto.</font>
+
+701
+01:22:32,134 --> 01:22:33,202
+<font face="sans-serif" size="71">Tenemos un rastro de sangre.</font>
+
+702
+01:24:15,704 --> 01:24:16,705
+<font face="sans-serif" size="71">Mírame.</font>
+
+703
+01:24:19,041 --> 01:24:20,176
+<font face="sans-serif" size="71">¡Mírame!</font>
+
+704
+01:25:44,126 --> 01:25:45,227
+<font face="sans-serif" size="71">Hay humo por aquí.</font>
+
+705
+01:25:49,565 --> 01:25:50,566
+<font face="sans-serif" size="71">Humo...</font>
