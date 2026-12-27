@@ -1,0 +1,4398 @@
+1
+00:00:04,963 --> 00:00:06,882
+<i>Anteriormente en</i>
+Dexter: Resurrection...
+
+2
+00:00:07,007 --> 00:00:09,009
+- ¿Estás viva?
+- Quiero volver a mis raíces,
+
+3
+00:00:09,176 --> 00:00:12,887
+a muertes con propósito.
+¿Y quién mejor para ayudarme?
+
+4
+00:00:12,888 --> 00:00:14,473
+¿Entonces es cierto lo que dice?
+
+5
+00:00:14,598 --> 00:00:16,265
+Parecías disfrutar tener un socio.
+
+6
+00:00:16,391 --> 00:00:18,352
+Un socio habría sido
+alguien a mi nivel.
+
+7
+00:00:18,477 --> 00:00:19,478
+<i>Alguien como tú.</i>
+
+8
+00:00:19,686 --> 00:00:20,854
+¿Puedo?
+
+9
+00:00:22,564 --> 00:00:25,192
+¿Creíste que alguna vez
+te dejaría salirte con la tuya?
+
+10
+00:00:25,317 --> 00:00:26,318
+Lo sabía.
+
+11
+00:00:27,402 --> 00:00:29,237
+<i>Regla final del Código.</i>
+
+12
+00:00:29,238 --> 00:00:31,323
+No te involucres emocionalmente.
+
+13
+00:00:31,448 --> 00:00:32,741
+Si te vuelvo a ver,
+
+14
+00:00:33,033 --> 00:00:36,203
+me aseguraré de que te unas a Mia
+en su último lugar de descanso.
+
+15
+00:00:37,287 --> 00:00:38,538
+¡Creo que encontré algo!
+
+16
+00:00:38,539 --> 00:00:40,499
+Ponlo en la caja fuerte
+de mi camioneta.
+
+17
+00:00:41,291 --> 00:00:42,416
+<i>Nicky "Nueve-Dedos".</i>
+
+18
+00:00:42,417 --> 00:00:45,962
+Salió de esta maldita estación
+porque el casquillo de bala
+
+19
+00:00:45,963 --> 00:00:47,881
+<i>con su huella digital
+ha desaparecido.</i>
+
+20
+00:00:48,006 --> 00:00:50,758
+<i>Último miembro vivo
+del Club de Asesinos de Prater.</i>
+
+21
+00:00:50,759 --> 00:00:53,929
+<i>Aquí está, no más cerca de la cárcel
+que hace años.</i>
+
+22
+00:00:54,263 --> 00:00:57,099
+<i>Le dije a Harrison que llevaría
+al Destripador a la NYPD.</i>
+
+23
+00:00:57,224 --> 00:00:59,851
+Tu dulce ángel cumpliría 40 hoy.
+
+24
+00:00:59,977 --> 00:01:00,894
+<i>Me llamó otra vez.</i>
+
+25
+00:01:01,061 --> 00:01:03,688
+En el cumpleaños de mi hija muerta.
+
+26
+00:01:03,689 --> 00:01:05,524
+Ya no trabajo
+el caso del Destripador.
+
+27
+00:01:07,317 --> 00:01:08,902
+Esto es por Rachel.
+
+28
+00:01:09,778 --> 00:01:11,405
+¿No puedes hacer nada bien?
+
+29
+00:01:13,198 --> 00:01:15,284
+<i>Esto es su culpa, ¿saben?</i>
+
+30
+00:01:15,409 --> 00:01:18,787
+Atrapen al verdadero asesino
+de la hija de este pobre hombre,
+
+31
+00:01:18,912 --> 00:01:20,872
+en vez de andar
+publicando mi nombre.
+
+32
+00:01:20,998 --> 00:01:22,707
+A partir de mañana, Donald Framt
+
+33
+00:01:22,708 --> 00:01:25,167
+tendrá protección policial
+las 24 horas.
+
+34
+00:01:25,168 --> 00:01:26,336
+Te estoy asignando.
+
+35
+00:01:26,461 --> 00:01:28,755
+Parece que los asesinos
+en serie están ganando.
+
+36
+00:01:29,047 --> 00:01:32,259
+Eres la única persona que puede
+detener a estos monstruos.
+
+37
+00:01:32,384 --> 00:01:33,719
+Elimina al Destripador.
+
+38
+00:01:33,885 --> 00:01:37,014
+¿Has estado prestando atención
+a lo que pasa ahí fuera?
+
+39
+00:01:37,514 --> 00:01:39,891
+A nadie le importa.
+
+40
+00:01:40,559 --> 00:01:43,061
+Este es el Asesino
+de los Cinco Distritos.
+
+41
+00:02:00,912 --> 00:02:05,417
+DEXTER: RESURRECCIÓN
+
+42
+00:03:33,004 --> 00:03:36,633
+'ATAQUE DE PÁNICO'
+
+43
+00:03:38,009 --> 00:03:40,595
+<i>Este es el Asesino
+de los Cinco Distritos.</i>
+
+44
+00:03:40,721 --> 00:03:43,098
+{\an8}<i>Desde que la NYPD
+falló en notificarles</i>
+
+45
+00:03:43,223 --> 00:03:45,308
+{\an8}<i>de mi amenaza del metro,</i>
+
+46
+00:03:45,475 --> 00:03:47,936
+{\an8}<i>fallaron en evitar
+que matara a alguien</i>
+
+47
+00:03:48,061 --> 00:03:51,440
+{\an8}<i>en un vagón del metro
+el mismo día que dije que lo haría.</i>
+
+48
+00:03:51,982 --> 00:03:54,067
+{\an8}<i>Ahora les hablo directamente.</i>
+
+49
+00:03:54,484 --> 00:03:57,070
+{\an8}<i>La NYPD no puede salvarlos.</i>
+
+50
+00:03:57,320 --> 00:03:59,614
+{\an8}<i>Dios no puede salvarlos.</i>
+
+51
+00:03:59,740 --> 00:04:01,283
+{\an8}<i>Esto es lo que pasará.</i>
+
+52
+00:04:01,450 --> 00:04:03,118
+{\an8}<i>Alguien en la ciudad de Nueva York</i>
+
+53
+00:04:03,243 --> 00:04:06,455
+{\an8}<i>morirá en una iglesia
+este domingo.</i>
+
+54
+00:04:06,580 --> 00:04:08,790
+{\an8}<i>Créanme cuando les digo</i>
+
+55
+00:04:08,915 --> 00:04:10,208
+{\an8}<i>que esto es real.</i>
+
+56
+00:04:10,584 --> 00:04:11,752
+{\an8}<i>Del</i> The New York Times,
+
+57
+00:04:11,877 --> 00:04:14,754
+{\an8}<i>soy Michael Barbaro,
+y esto es</i> The Daily.
+
+58
+00:04:14,755 --> 00:04:16,464
+{\an8}Hoy me acompañan en el estudio
+
+59
+00:04:16,589 --> 00:04:19,425
+{\an8}la teniente detective
+de Homicidios Claudette Wallace
+
+60
+00:04:19,426 --> 00:04:22,053
+{\an8}y el sargento detective Melvin Oliva.
+
+61
+00:04:22,179 --> 00:04:23,972
+{\an8}Gracias a ambos por hacer tiempo
+
+62
+00:04:24,097 --> 00:04:27,309
+{\an8}durante lo que sé que es
+una búsqueda muy ocupada y difícil
+
+63
+00:04:27,434 --> 00:04:29,519
+del Asesino de los Cinco Distritos.
+Gracias.
+
+64
+00:04:29,686 --> 00:04:31,313
+Es un placer estar aquí, Michael.
+
+65
+00:04:31,438 --> 00:04:34,191
+{\an8}Tras la última amenaza
+del Asesino de los Cinco Distritos,
+
+66
+00:04:34,316 --> 00:04:35,901
+{\an8}que es muy específica,
+
+67
+00:04:36,026 --> 00:04:39,738
+{\an8}¿qué precauciones
+está tomando la NYPD?
+
+68
+00:04:39,863 --> 00:04:42,741
+{\an8}Les pedimos a todos los neoyorquinos
+que así lo decidan,
+
+69
+00:04:42,866 --> 00:04:44,826
+{\an8}que oren desde casa este domingo.
+
+70
+00:04:44,951 --> 00:04:46,495
+{\an8}Trabajamos con las iglesias
+
+71
+00:04:46,620 --> 00:04:48,580
+para transmitir
+sus servicios en línea.
+
+72
+00:04:48,747 --> 00:04:50,332
+El consejo es "quédense en casa".
+
+73
+00:04:50,457 --> 00:04:52,209
+¿Cuál es su razonamiento de por qué
+
+74
+00:04:52,334 --> 00:04:54,961
+el Asesino de los Cinco Distritos
+hace esto?
+
+75
+00:04:55,378 --> 00:04:57,631
+Para crear terror en la ciudad.
+
+76
+00:04:58,048 --> 00:04:59,132
+Entiendo eso.
+
+77
+00:04:59,257 --> 00:05:01,718
+- Pero ¿por qué?
+- El Asesino de los Cinco Distritos
+
+78
+00:05:01,843 --> 00:05:04,554
+padece una distorsión cognitiva
+en la que él es la víctima
+
+79
+00:05:04,679 --> 00:05:06,223
+de un entorno hostil.
+
+80
+00:05:06,348 --> 00:05:08,600
+Vaya. Dice que el Asesino
+de los Cinco Distritos
+
+81
+00:05:08,767 --> 00:05:11,186
+cree que de algún modo
+él es la víctima.
+
+82
+00:05:11,311 --> 00:05:13,230
+¿Puede aclarar eso
+para nuestros oyentes?
+
+83
+00:05:13,355 --> 00:05:14,481
+- Sí...
+- Yo puedo.
+
+84
+00:05:14,606 --> 00:05:15,941
+Significa que es un maldito
+
+85
+00:05:16,066 --> 00:05:17,150
+<i>psicópata.</i>
+
+86
+00:05:17,275 --> 00:05:18,568
+<i>Muy conciso.</i>
+
+87
+00:05:21,571 --> 00:05:22,781
+Horrible.
+
+88
+00:05:22,906 --> 00:05:24,866
+¿Puedes creer a este monstruo?
+
+89
+00:05:24,991 --> 00:05:28,119
+Le disparó a una mujer indefensa,
+tiró a un hombre de un edificio,
+
+90
+00:05:28,245 --> 00:05:31,164
+y envenenó a un indigente
+en el metro.
+
+91
+00:05:32,666 --> 00:05:34,209
+Solo ha matado a tres personas,
+
+92
+00:05:34,334 --> 00:05:36,503
+y tiene a la ciudad
+completamente sometida.
+
+93
+00:05:37,295 --> 00:05:38,672
+Bueno...
+
+94
+00:05:38,922 --> 00:05:40,173
+Dios es más fuerte.
+
+95
+00:05:40,549 --> 00:05:42,008
+Él nos protegerá.
+
+96
+00:05:42,133 --> 00:05:43,677
+<i>No estoy tan seguro.</i>
+
+97
+00:05:45,178 --> 00:05:47,305
+<i>Me encantaría eliminar al FBK ya.</i>
+
+98
+00:05:47,472 --> 00:05:50,809
+<i>Pero el Destripador de Nueva York es
+el siguiente paciente en mi mesa.</i>
+
+99
+00:05:57,148 --> 00:05:58,358
+Entonces...
+
+100
+00:05:58,567 --> 00:06:00,986
+¿qué pasó con Mia?
+
+101
+00:06:06,950 --> 00:06:08,243
+Tenías razón.
+
+102
+00:06:09,786 --> 00:06:10,871
+¿Qué, rompieron?
+
+103
+00:06:10,996 --> 00:06:12,497
+Nunca fuimos...
+
+104
+00:06:15,333 --> 00:06:17,627
+Digamos que tuve que ponerle fin.
+
+105
+00:06:22,048 --> 00:06:23,216
+¿Cómo, eh...?
+
+106
+00:06:23,341 --> 00:06:26,094
+¿Cómo supiste que no iba a funcionar?
+
+107
+00:06:27,262 --> 00:06:31,099
+Cuando una mujer intenta matarte,
+no es buena señal.
+
+108
+00:06:33,393 --> 00:06:34,686
+Y para empeorar las cosas,
+
+109
+00:06:34,811 --> 00:06:36,479
+Charley la envió a hacerlo.
+
+110
+00:06:37,480 --> 00:06:39,399
+Mierda, papá.
+
+111
+00:06:41,026 --> 00:06:43,194
+Supongo que tenía razón
+con ella también.
+
+112
+00:06:43,570 --> 00:06:45,405
+No lo discuto.
+
+113
+00:06:45,780 --> 00:06:47,741
+Charley huyó del país.
+
+114
+00:06:47,866 --> 00:06:49,242
+Lo dejé muy claro:
+
+115
+00:06:49,367 --> 00:06:51,202
+si la vuelvo a ver, está muerta.
+
+116
+00:06:55,957 --> 00:06:57,167
+En realidad...
+
+117
+00:06:57,292 --> 00:06:58,960
+estoy saliendo con alguien.
+
+118
+00:07:00,170 --> 00:07:02,047
+Mi compañera.
+
+119
+00:07:03,423 --> 00:07:04,799
+¿Compañera, o sea...?
+
+120
+00:07:04,925 --> 00:07:08,303
+Papá, compañera,
+o sea mi supervisora.
+
+121
+00:07:08,803 --> 00:07:10,138
+O sea, del trabajo.
+
+122
+00:07:16,144 --> 00:07:19,356
+Salir con una compañera de trabajo
+puede complicar la vida laboral.
+
+123
+00:07:20,440 --> 00:07:22,067
+Sí, no, es...
+
+124
+00:07:22,192 --> 00:07:25,153
+es que es todavía temprano.
+
+125
+00:07:25,528 --> 00:07:26,613
+Pero, eh...
+
+126
+00:07:27,614 --> 00:07:30,367
+Sí, últimamente me ha estado
+ignorando un poco.
+
+127
+00:07:32,160 --> 00:07:33,662
+Solo no quiero arruinarlo.
+
+128
+00:07:34,287 --> 00:07:36,081
+<i>¿Harrison de verdad
+me está pidiendo</i>
+
+129
+00:07:36,206 --> 00:07:38,333
+<i>consejos de relaciones?</i>
+
+130
+00:07:38,458 --> 00:07:42,253
+Bueno, lo mejor es ser
+lo más honesto posible sobre ti...
+
+131
+00:07:44,381 --> 00:07:47,008
+y tus intenciones.
+
+132
+00:07:49,052 --> 00:07:51,346
+¿Cuándo verás a tu compañera?
+
+133
+00:07:51,596 --> 00:07:52,722
+Hoy.
+
+134
+00:07:54,015 --> 00:07:56,851
+Turno de ocho horas en el maldito
+operativo del Destripador.
+
+135
+00:07:57,894 --> 00:08:01,606
+Apesta estar atrapado
+protegiendo a ese viejo imbécil
+
+136
+00:08:01,731 --> 00:08:04,484
+mientras el FBK aterroriza
+activamente la ciudad.
+
+137
+00:08:05,026 --> 00:08:06,736
+Eso podría no ser tan malo.
+
+138
+00:08:06,861 --> 00:08:09,280
+Quizá podrías hacerte
+de la vista gorda mientras...
+
+139
+00:08:10,323 --> 00:08:12,409
+Red hace desaparecer al Destripador.
+
+140
+00:08:12,534 --> 00:08:14,661
+Bueno, sí, sería genial.
+
+141
+00:08:14,786 --> 00:08:17,455
+Pero si desaparece en mi turno,
+estoy jodido.
+
+142
+00:08:17,580 --> 00:08:19,249
+No dejaré que eso pase.
+
+143
+00:08:21,376 --> 00:08:23,252
+Podría simplemente
+hacerme su amigo,
+
+144
+00:08:23,253 --> 00:08:25,754
+conocer su rutina. Y luego...
+
+145
+00:08:25,755 --> 00:08:28,008
+eliminarlo durante el turno de otro.
+
+146
+00:08:29,801 --> 00:08:31,094
+¿Y Claudette?
+
+147
+00:08:31,344 --> 00:08:32,761
+O sea, si desaparece,
+
+148
+00:08:32,886 --> 00:08:34,806
+ella nunca tendrá un cierre.
+
+149
+00:08:34,931 --> 00:08:36,474
+Harrison.
+
+150
+00:08:39,811 --> 00:08:41,395
+Tengo una elección.
+
+151
+00:08:42,230 --> 00:08:43,857
+Puedo acabar con un asesino
+
+152
+00:08:43,982 --> 00:08:46,943
+que sigue atormentando
+a las familias de sus víctimas
+
+153
+00:08:47,068 --> 00:08:48,820
+hasta llevarlas al suicidio.
+
+154
+00:08:48,945 --> 00:08:50,697
+O puedo...
+
+155
+00:08:50,822 --> 00:08:52,824
+proteger el ego de Claudette.
+
+156
+00:09:02,500 --> 00:09:04,044
+Oh, sí.
+
+157
+00:09:07,088 --> 00:09:08,798
+Maldita basura.
+
+158
+00:09:10,675 --> 00:09:12,260
+Te mandé un mensaje el otro día.
+
+159
+00:09:12,844 --> 00:09:14,846
+No me respondiste.
+
+160
+00:09:15,013 --> 00:09:16,473
+¿Todo está bien?
+
+161
+00:09:17,515 --> 00:09:18,892
+No quiero hablar de eso.
+
+162
+00:09:24,981 --> 00:09:26,274
+Bueno, me gustas.
+
+163
+00:09:27,442 --> 00:09:29,069
+Y me importa si estás bien.
+
+164
+00:09:29,402 --> 00:09:30,820
+Así que...
+
+165
+00:09:30,945 --> 00:09:32,322
+si alguna vez algo anda mal,
+
+166
+00:09:32,697 --> 00:09:34,949
+conmigo o con otra cosa...
+
+167
+00:09:35,909 --> 00:09:37,410
+solo avísame.
+
+168
+00:09:39,245 --> 00:09:42,123
+Estoy pasando por cosas familiares.
+No es por ti.
+
+169
+00:09:49,547 --> 00:09:51,299
+PAPÁ
+ESTOY AQUÍ.
+
+170
+00:09:57,806 --> 00:09:59,682
+Hace mucho calor aquí.
+
+171
+00:10:01,184 --> 00:10:02,769
+Vamos a ese puesto de limonada.
+
+172
+00:10:02,894 --> 00:10:04,521
+Tenemos que vigilar a Framt.
+
+173
+00:10:06,189 --> 00:10:08,608
+Veremos perfectamente bien
+al bastardo desde allá.
+
+174
+00:10:08,733 --> 00:10:10,610
+Déjame comprarte una limonada.
+
+175
+00:10:12,821 --> 00:10:14,531
+Eres muy persuasivo.
+
+176
+00:10:14,656 --> 00:10:15,782
+Vamos.
+
+177
+00:10:15,949 --> 00:10:17,075
+Lo sé.
+
+178
+00:10:18,284 --> 00:10:19,577
+<i>Gracias, Harrison.</i>
+
+179
+00:10:21,079 --> 00:10:23,081
+<i>El Destripador sigue cazando.</i>
+
+180
+00:10:23,331 --> 00:10:25,625
+<i>Aunque no pueda matar a nadie.</i>
+
+181
+00:10:31,422 --> 00:10:33,424
+Oh, mira eso. Tenemos un intruso.
+
+182
+00:10:34,801 --> 00:10:36,511
+No parece amenazante.
+
+183
+00:10:37,178 --> 00:10:39,222
+Framt siempre habla con extraños.
+
+184
+00:10:39,347 --> 00:10:41,391
+Sí, sobre todo si son
+jóvenes y mujeres.
+
+185
+00:10:41,516 --> 00:10:43,184
+Es un cerdo.
+
+186
+00:10:47,188 --> 00:10:48,648
+¿Observando aves?
+
+187
+00:10:53,570 --> 00:10:54,487
+Nos conocemos.
+
+188
+00:10:54,821 --> 00:10:57,157
+Sí, el club de <i>striptease</i>
+la semana pasada.
+
+189
+00:10:58,616 --> 00:11:01,161
+Y... ¿esto qué es?
+
+190
+00:11:02,287 --> 00:11:03,288
+¿Me estás acosando?
+
+191
+00:11:03,746 --> 00:11:04,873
+Sí.
+
+192
+00:11:06,583 --> 00:11:08,418
+Tenemos un amigo en común.
+
+193
+00:11:09,294 --> 00:11:10,295
+Leon Prater.
+
+194
+00:11:11,254 --> 00:11:13,423
+No sé de qué estás hablando.
+
+195
+00:11:16,885 --> 00:11:18,887
+Soy un individuo
+de mentalidad similar.
+
+196
+00:11:24,601 --> 00:11:25,852
+¿Quién eres?
+
+197
+00:11:27,437 --> 00:11:28,605
+Me llamo Red.
+
+198
+00:11:28,813 --> 00:11:30,899
+Pero quizá me conozcas
+de hace unos años,
+
+199
+00:11:31,024 --> 00:11:33,651
+cuando todos los medios
+me llamaban
+
+200
+00:11:33,776 --> 00:11:36,404
+el Pasajero Oscuro.
+
+201
+00:11:38,239 --> 00:11:39,699
+- Dos, por favor.
+- Claro.
+
+202
+00:11:42,493 --> 00:11:44,913
+Estuve en la última reunión
+de nuestro amigo
+
+203
+00:11:45,038 --> 00:11:47,332
+antes de que matara al policía
+y desapareciera.
+
+204
+00:11:47,498 --> 00:11:50,627
+¿Por qué no mencionaste nada
+de esto en el club, Red?
+
+205
+00:11:51,336 --> 00:11:52,754
+La verdad...
+
+206
+00:11:54,380 --> 00:11:55,715
+me paralicé.
+
+207
+00:11:56,716 --> 00:11:58,509
+Estaba deslumbrado.
+No todos los días
+
+208
+00:11:58,635 --> 00:12:00,595
+ves a uno de tus héroes
+cara a cara.
+
+209
+00:12:00,720 --> 00:12:02,555
+Ah, pero así es.
+
+210
+00:12:02,680 --> 00:12:05,934
+Cada mañana
+cuando me miro al espejo.
+
+211
+00:12:09,562 --> 00:12:11,689
+Es lo que más extraño
+de las cenas de Prater:
+
+212
+00:12:11,856 --> 00:12:14,859
+poder reír con alguien que tiene...
+
+213
+00:12:14,984 --> 00:12:16,903
+intereses similares.
+
+214
+00:12:17,946 --> 00:12:20,073
+Yo también disfrutaba esa parte.
+
+215
+00:12:21,741 --> 00:12:26,412
+Sería un honor
+escuchar historias de guerra de...
+
+216
+00:12:27,038 --> 00:12:28,289
+semejante leyenda.
+
+217
+00:12:32,418 --> 00:12:33,544
+Aquí no.
+
+218
+00:12:34,545 --> 00:12:38,299
+Tengo a este gran equipo,
+los mejores de Nueva York,
+
+219
+00:12:38,424 --> 00:12:39,759
+parecen niños, siguiéndome.
+
+220
+00:12:40,134 --> 00:12:41,803
+Cómo te han estado acosando...
+
+221
+00:12:41,928 --> 00:12:44,305
+No, esa es mi escolta privada.
+
+222
+00:12:45,014 --> 00:12:47,225
+Después de que ese imbécil
+me disparara,
+
+223
+00:12:47,350 --> 00:12:50,770
+obligué a los policías a protegerme.
+
+224
+00:12:50,937 --> 00:12:52,313
+¿Te están protegiendo?
+
+225
+00:12:52,981 --> 00:12:54,607
+Eso es genial.
+
+226
+00:13:03,449 --> 00:13:05,451
+Ven a mi casa mañana.
+
+227
+00:13:05,952 --> 00:13:07,495
+Usa la puerta trasera.
+
+228
+00:13:07,620 --> 00:13:10,248
+No hay rampa atrás,
+así que nadie vigila.
+
+229
+00:13:10,373 --> 00:13:11,582
+Sí. Entendido.
+
+230
+00:13:12,750 --> 00:13:16,421
+Voy a adivinar, ya sabes dónde vivo.
+
+231
+00:13:17,088 --> 00:13:18,006
+Culpable.
+
+232
+00:13:23,928 --> 00:13:24,887
+Ah, sí.
+
+233
+00:13:26,597 --> 00:13:28,391
+¡Oh, Dios!
+
+234
+00:13:28,683 --> 00:13:31,019
+Me encanta el verano.
+
+235
+00:13:32,145 --> 00:13:35,398
+Salen todas las criaturas bonitas.
+
+236
+00:13:35,690 --> 00:13:37,942
+<i>Seré la última criatura que veas.</i>
+
+237
+00:13:38,860 --> 00:13:40,737
+<i>Y no será bonito.</i>
+
+238
+00:13:42,155 --> 00:13:43,281
+Ah, sí.
+
+239
+00:13:47,368 --> 00:13:50,538
+La Iglesia católica acordó cerrar
+en toda la ciudad.
+
+240
+00:13:51,789 --> 00:13:53,082
+¿Cómo van en otros lados?
+
+241
+00:13:53,207 --> 00:13:56,586
+Todavía tenemos resistencia
+de algunas otras denominaciones.
+
+242
+00:13:56,711 --> 00:14:00,798
+Algunos aceptan mover sus servicios
+dominicales a estacionamientos.
+
+243
+00:14:01,007 --> 00:14:03,259
+- ¿Creen que eso baste?
+- No.
+
+244
+00:14:03,384 --> 00:14:05,303
+Al FBK le gustan
+los juegos de palabras.
+
+245
+00:14:05,428 --> 00:14:07,554
+Después de Broadway, no voy a apostar
+
+246
+00:14:07,555 --> 00:14:10,683
+sobre lo que un psicópata
+considera un lugar de culto.
+
+247
+00:14:10,850 --> 00:14:13,310
+Para aquellos empeñados
+en reunirse en persona,
+
+248
+00:14:13,311 --> 00:14:15,854
+estamos coordinando
+una fuerte presencia policial.
+
+249
+00:14:15,855 --> 00:14:19,567
+Hay miles de iglesias
+en los cinco distritos.
+
+250
+00:14:19,692 --> 00:14:21,569
+Debe haber algo mejor
+que podamos hacer.
+
+251
+00:14:22,028 --> 00:14:23,905
+Sí. Atraparlo antes del domingo.
+
+252
+00:14:25,990 --> 00:14:28,826
+He estado trabajando en determinar
+un patrón en los sitios.
+
+253
+00:14:28,951 --> 00:14:31,329
+El FBK atacó en el juego
+de los Mets, en Broadway,
+
+254
+00:14:31,454 --> 00:14:32,955
+el metro, y ahora una iglesia.
+
+255
+00:14:33,081 --> 00:14:34,665
+¿Lugares icónicos de Nueva York?
+
+256
+00:14:34,791 --> 00:14:38,002
+También lugares donde se reúnen
+grandes cantidades de gente.
+
+257
+00:14:38,169 --> 00:14:40,630
+Quiere incitar el máximo terror.
+
+258
+00:14:40,755 --> 00:14:43,215
+También hice
+que una lingüista forense analizara
+
+259
+00:14:43,216 --> 00:14:45,258
+las grabaciones de voz del asesino.
+
+260
+00:14:45,259 --> 00:14:48,721
+Por la vocalización de la L,
+la ausencia de sonidos róticos,
+
+261
+00:14:48,846 --> 00:14:51,724
+y la hipercorrección
+al pronunciar ciertas vocales,
+
+262
+00:14:51,849 --> 00:14:53,351
+sus patrones de habla sugieren
+
+263
+00:14:53,476 --> 00:14:56,020
+que lo más probable es
+que creciera en el Medio Oeste.
+
+264
+00:14:56,145 --> 00:14:58,523
+Lingüísticamente,
+no es nativo de Nueva York.
+
+265
+00:14:58,648 --> 00:15:01,317
+Entonces, un recién llegado
+que odia la ciudad.
+
+266
+00:15:02,318 --> 00:15:04,445
+Eso no reduce mucho la lista.
+
+267
+00:15:04,570 --> 00:15:06,572
+Eso es categóricamente incorrecto.
+
+268
+00:15:06,697 --> 00:15:09,992
+El 48.3 %
+de la población de la ciudad
+
+269
+00:15:10,118 --> 00:15:11,828
+es nativa del estado de Nueva York.
+
+270
+00:15:11,953 --> 00:15:15,832
+Sabiendo esto,
+se eliminan 4 250 400 personas.
+
+271
+00:15:15,957 --> 00:15:18,292
+Esa no es
+una cantidad insignificante.
+
+272
+00:15:20,795 --> 00:15:24,090
+Avísame cuando reduzcas
+los otros cuatro millones.
+
+273
+00:15:24,257 --> 00:15:25,341
+Cielos.
+
+274
+00:15:29,303 --> 00:15:33,182
+<i>A Harrison solo le quedan unas horas
+en su turno de protección.</i>
+
+275
+00:15:34,851 --> 00:15:37,937
+<i>Suficiente para mi visita
+a domicilio con el Destripador.</i>
+
+276
+00:15:40,314 --> 00:15:41,274
+¡Dexter!
+
+277
+00:15:41,441 --> 00:15:43,192
+¡Justo a tiempo!
+
+278
+00:15:43,317 --> 00:15:45,778
+Dime, ¿ya lo pensaste?
+
+279
+00:15:46,696 --> 00:15:48,448
+El grupo de hombres
+de mi iglesia.
+
+280
+00:15:48,573 --> 00:15:49,740
+La comida compartida.
+
+281
+00:15:49,866 --> 00:15:51,409
+Nos reunimos mañana.
+
+282
+00:15:51,534 --> 00:15:52,577
+¿Te unirás?
+
+283
+00:15:52,702 --> 00:15:53,870
+Lo siento.
+
+284
+00:15:53,995 --> 00:15:55,955
+- Estoy muy ocupado...
+- <i>Acechando.</i>
+
+285
+00:15:56,080 --> 00:15:57,081
+...trabajando.
+
+286
+00:15:58,082 --> 00:16:00,918
+Bueno, si cambias de opinión,
+la reunión será arriba.
+
+287
+00:16:01,043 --> 00:16:03,546
+Tuvimos que moverla
+con todas las iglesias cerradas.
+
+288
+00:16:03,671 --> 00:16:06,674
+Ayuda meditar en la bondad
+y las Escrituras
+
+289
+00:16:06,799 --> 00:16:08,468
+en estos tiempos oscuros.
+
+290
+00:16:08,593 --> 00:16:10,052
+Claro.
+
+291
+00:16:10,178 --> 00:16:12,096
+De todos modos,
+te guardaré un plato.
+
+292
+00:16:12,221 --> 00:16:13,264
+Gracias.
+
+293
+00:16:14,223 --> 00:16:16,434
+Perdón, tengo un viaje esperando.
+
+294
+00:16:17,101 --> 00:16:18,603
+¿Por qué no lo dijiste?
+
+295
+00:16:18,728 --> 00:16:19,729
+¡Apúrate!
+
+296
+00:16:22,190 --> 00:16:25,818
+<i>Sería agradable disfrutar un rato
+de la bondad de Blessing.</i>
+
+297
+00:16:26,277 --> 00:16:30,198
+<i>Pero ahora tengo una cita
+con el mismísimo diablo.</i>
+
+298
+00:16:45,254 --> 00:16:47,590
+¿Cuánto más va a seguir
+tocando eso?
+
+299
+00:16:48,007 --> 00:16:50,843
+Bueno, nos está provocando.
+Presume lo culpable que es.
+
+300
+00:16:50,968 --> 00:16:52,762
+Orgulloso de asesinar impunemente.
+
+301
+00:16:55,056 --> 00:16:57,517
+- Entonces... ¿todo el día?
+- Sí.
+
+302
+00:17:02,313 --> 00:17:03,814
+<i>"Jack el Destripador".</i>
+
+303
+00:17:03,940 --> 00:17:06,025
+<i>Roba una canción
+sobre otro asesino</i>
+
+304
+00:17:06,192 --> 00:17:07,984
+<i>para hacerse un himno.</i>
+
+305
+00:17:09,487 --> 00:17:12,448
+<i>Me pregunto si alguien alguna vez
+hará un himno sobre mí.</i>
+
+306
+00:17:12,781 --> 00:17:15,409
+<i>El Carnicero
+El Canicero de la Bahía</i>
+
+307
+00:17:22,083 --> 00:17:23,626
+{\an8}IRÉ A LA PUERTA TRASERA.
+
+308
+00:17:33,261 --> 00:17:35,513
+¡Red! ¡Entra!
+
+309
+00:17:42,061 --> 00:17:44,230
+No le prestes atención a la música.
+
+310
+00:17:44,605 --> 00:17:46,732
+He estado torturando
+a los policías con ella.
+
+311
+00:17:48,067 --> 00:17:49,819
+Sí, seguro funciona.
+
+312
+00:18:02,748 --> 00:18:04,500
+Ya no uso esas.
+
+313
+00:18:05,668 --> 00:18:08,129
+Mudé toda mi vida abajo
+después de mi accidente.
+
+314
+00:18:08,421 --> 00:18:11,716
+No he visto
+el segundo piso en 20 años.
+
+315
+00:18:12,216 --> 00:18:14,468
+- ¿Algo de tomar?
+- No diría que no.
+
+316
+00:18:14,594 --> 00:18:16,596
+Adelante. Sírvete.
+Está en el refrigerador.
+
+317
+00:18:18,889 --> 00:18:20,933
+Tráeme una también.
+
+318
+00:18:22,059 --> 00:18:23,144
+Aquí tienes.
+
+319
+00:18:24,103 --> 00:18:25,521
+Siéntate, siéntate, siéntate.
+
+320
+00:18:28,357 --> 00:18:30,234
+¿Sabes? Te busqué.
+
+321
+00:18:31,027 --> 00:18:34,405
+Tuviste una buena racha
+en la prensa, ¿eh?
+
+322
+00:18:34,780 --> 00:18:36,949
+¿La cabeza
+en el asiento del pasajero?
+
+323
+00:18:37,700 --> 00:18:39,243
+Buen detalle.
+
+324
+00:18:41,662 --> 00:18:42,997
+Salud.
+
+325
+00:18:48,711 --> 00:18:51,922
+Pero no has salido en las noticias
+en estos años.
+
+326
+00:18:53,257 --> 00:18:54,508
+¿Te tomaste un descanso?
+
+327
+00:18:56,677 --> 00:18:59,764
+Me asusté un poco cuando la policía
+halló la bóveda de Prater.
+
+328
+00:18:59,889 --> 00:19:02,016
+Le di uno de mis trofeos.
+
+329
+00:19:02,850 --> 00:19:04,769
+Pensé que lo mejor era
+mantenerme oculto.
+
+330
+00:19:04,894 --> 00:19:06,020
+¿Viste el mío?
+
+331
+00:19:06,228 --> 00:19:08,105
+- ¿El gancho?
+- Claro.
+
+332
+00:19:08,230 --> 00:19:10,024
+Prater lo tenía
+en un lugar de honor.
+
+333
+00:19:11,484 --> 00:19:13,235
+Era el del Destripador
+de Nueva York.
+
+334
+00:19:15,154 --> 00:19:16,906
+Ni siquiera era el gancho real.
+
+335
+00:19:18,449 --> 00:19:22,370
+Prater me pagó 200 000
+por una imitación.
+
+336
+00:19:24,246 --> 00:19:25,247
+Qué listo.
+
+337
+00:19:25,539 --> 00:19:27,958
+Ah, ese rico de mierda
+nunca pudo entender.
+
+338
+00:19:28,084 --> 00:19:31,420
+Las herramientas de nuestro oficio
+no son recuerdos.
+
+339
+00:19:31,545 --> 00:19:34,173
+Son parte de nosotros.
+
+340
+00:19:34,632 --> 00:19:36,008
+Como un miembro.
+
+341
+00:19:36,384 --> 00:19:37,385
+Exacto.
+
+342
+00:19:38,135 --> 00:19:42,098
+¿Crees que entregaría eso
+voluntariamente?
+
+343
+00:19:42,223 --> 00:19:44,433
+No. No.
+
+344
+00:19:44,684 --> 00:19:47,186
+Mi gancho está a salvo.
+
+345
+00:19:48,396 --> 00:19:51,816
+Aunque no pueda usarlo.
+
+346
+00:19:52,858 --> 00:19:54,151
+¿Cómo has aguantado tanto?
+
+347
+00:19:54,276 --> 00:19:55,528
+Veinte años.
+
+348
+00:19:56,696 --> 00:19:58,155
+¿No te dan ganas?
+
+349
+00:20:00,241 --> 00:20:01,992
+Todo el tiempo.
+
+350
+00:20:07,623 --> 00:20:09,333
+¿Puedo mostrarte algo?
+
+351
+00:20:09,750 --> 00:20:10,876
+Claro.
+
+352
+00:20:30,229 --> 00:20:31,856
+Te va a encantar.
+
+353
+00:20:47,621 --> 00:20:48,831
+Prende ese interruptor.
+
+354
+00:20:51,834 --> 00:20:56,172
+Hice que mi contratista
+construyera esto tras mi accidente.
+
+355
+00:20:58,466 --> 00:21:01,093
+Los policías han registrado mi casa
+un millón de veces.
+
+356
+00:21:01,218 --> 00:21:03,262
+Nunca encontraron esto.
+
+357
+00:21:03,387 --> 00:21:05,222
+Es brillante.
+
+358
+00:21:06,140 --> 00:21:09,477
+Si supieran las cosas
+que tengo escondidas.
+
+359
+00:21:09,685 --> 00:21:11,479
+<i>¿Qué tiene escondido?</i>
+
+360
+00:21:11,604 --> 00:21:12,897
+Espera aquí.
+
+361
+00:21:30,206 --> 00:21:32,500
+¡Este es el Destripador!
+
+362
+00:21:35,628 --> 00:21:37,922
+Llamas a los familiares
+de tus víctimas.
+
+363
+00:21:38,047 --> 00:21:39,173
+Así es.
+
+364
+00:21:39,882 --> 00:21:43,260
+En lo que sería
+el cumpleaños de su hijita.
+
+365
+00:21:43,385 --> 00:21:45,721
+O el aniversario
+del día de su muerte.
+
+366
+00:21:45,846 --> 00:21:48,641
+O... cuando simplemente me aburro.
+
+367
+00:21:50,059 --> 00:21:50,935
+Tengo los nombres
+
+368
+00:21:51,060 --> 00:21:54,688
+y cumpleaños de cada lindura aquí.
+
+369
+00:21:54,814 --> 00:21:57,650
+Y los números de teléfono
+de sus familiares.
+
+370
+00:21:57,775 --> 00:22:00,653
+Nada como recordar
+los buenos tiempos.
+
+371
+00:22:00,778 --> 00:22:03,405
+Rascar la vieja comezón de asesinar.
+
+372
+00:22:07,326 --> 00:22:09,745
+Aquí vamos. 17 de junio.
+
+373
+00:22:09,870 --> 00:22:11,330
+Rachel McCormick.
+
+374
+00:22:11,455 --> 00:22:13,624
+Ahora, esto, esto es bueno.
+
+375
+00:22:13,749 --> 00:22:14,875
+Llamé a su papi, Sam,
+
+376
+00:22:15,000 --> 00:22:17,086
+Dios, varias veces, de hecho.
+
+377
+00:22:18,420 --> 00:22:19,463
+Adivina qué.
+
+378
+00:22:19,588 --> 00:22:21,340
+Es el imbécil que intentó matarme.
+
+379
+00:22:21,507 --> 00:22:22,633
+Terrible puntería.
+
+380
+00:22:22,758 --> 00:22:24,093
+Cuando falló en eliminarme,
+
+381
+00:22:24,218 --> 00:22:26,887
+fue a la tumba de Rachel
+y se disparó en el pecho.
+
+382
+00:22:27,054 --> 00:22:28,722
+Esa vez no falló.
+
+383
+00:22:30,307 --> 00:22:32,810
+Tengo que empezar a llamar
+a la exesposa ahora.
+
+384
+00:22:33,769 --> 00:22:34,895
+Oh, bueno.
+
+385
+00:22:35,062 --> 00:22:36,522
+<i>¿Este es mi futuro?</i>
+
+386
+00:22:36,647 --> 00:22:38,816
+<i>¿Un exasesino patético y solitario,</i>
+
+387
+00:22:38,941 --> 00:22:40,234
+<i>sin colmillos ni poder,</i>
+
+388
+00:22:40,359 --> 00:22:42,862
+<i>mirando mis muestras de sangre,</i>
+
+389
+00:22:42,987 --> 00:22:45,114
+<i>reviviendo los viejos tiempos?</i>
+
+390
+00:22:45,823 --> 00:22:47,741
+De verdad lo extrañas, ¿no?
+
+391
+00:22:48,492 --> 00:22:49,410
+Sí.
+
+392
+00:22:50,828 --> 00:22:53,080
+Pero mira el lado bueno.
+
+393
+00:22:53,414 --> 00:22:54,665
+Si no fuera por mí,
+
+394
+00:22:54,790 --> 00:22:56,709
+el pobre Sam...
+
+395
+00:22:57,001 --> 00:22:58,627
+probablemente seguiría vivo,
+
+396
+00:22:58,752 --> 00:23:00,963
+aburriendo a todos.
+
+397
+00:23:01,338 --> 00:23:03,382
+En cierto modo,
+fue una muerte piadosa.
+
+398
+00:23:04,884 --> 00:23:06,510
+Pero, Don...
+
+399
+00:23:08,387 --> 00:23:11,849
+¿y si pudieras matar otra vez?
+A la vieja usanza del Destripador.
+
+400
+00:23:13,225 --> 00:23:14,101
+¿Cómo dices?
+
+401
+00:23:14,226 --> 00:23:15,311
+<i>Aquí viene el anzuelo.</i>
+
+402
+00:23:15,436 --> 00:23:17,146
+Podría encontrarte una chica,
+
+403
+00:23:17,271 --> 00:23:19,189
+traerla aquí, y...
+
+404
+00:23:19,648 --> 00:23:21,525
+verte hacer lo tuyo.
+
+405
+00:23:21,901 --> 00:23:22,818
+Estás bromeando.
+
+406
+00:23:22,985 --> 00:23:24,570
+- <i>Lo estoy.</i>
+- No.
+
+407
+00:23:25,362 --> 00:23:26,405
+No sería muy difícil.
+
+408
+00:23:26,530 --> 00:23:28,949
+Podría noquearla, meterla por atrás.
+
+409
+00:23:29,074 --> 00:23:30,868
+Los policías no sabrían nada.
+
+410
+00:23:30,993 --> 00:23:33,329
+¿Harías eso por mí?
+
+411
+00:23:33,454 --> 00:23:35,414
+Sería un honor.
+
+412
+00:23:35,581 --> 00:23:37,082
+<i>Verte morir.</i>
+
+413
+00:23:38,042 --> 00:23:38,918
+¿Cuándo?
+
+414
+00:23:39,043 --> 00:23:40,044
+Pronto.
+
+415
+00:23:41,253 --> 00:23:43,380
+Me caes bien, Red.
+
+416
+00:23:43,505 --> 00:23:45,132
+Oye.
+
+417
+00:23:45,424 --> 00:23:48,427
+¿Ves a esa policía joven afuera?
+
+418
+00:23:49,428 --> 00:23:51,722
+Sería muy agradable abrirla, ¿eh?
+
+419
+00:23:54,683 --> 00:23:56,393
+<i>Nunca tendrás la oportunidad.</i>
+
+420
+00:23:56,560 --> 00:23:59,896
+<i>¿Quiénes son ellos para decidir
+si las iglesias cierran o no?</i>
+
+421
+00:23:59,897 --> 00:24:01,982
+<i>Esto es un asunto
+de seguridad pública.</i>
+
+422
+00:24:02,441 --> 00:24:03,734
+<i>Las autoridades trabajan</i>
+
+423
+00:24:03,859 --> 00:24:05,819
+<i>para mantener cuerpos
+fuera de la morgue.</i>
+
+424
+00:24:06,362 --> 00:24:10,574
+<i>Si las congregaciones abren,
+deja blancos fáciles para el FBK.</i>
+
+425
+00:24:10,699 --> 00:24:12,326
+<i>Depende de los fieles,</i>
+
+426
+00:24:12,451 --> 00:24:13,786
+<i>si quieren asumir...</i>
+
+427
+00:24:13,911 --> 00:24:15,663
+Da miedo, ¿no?
+
+428
+00:24:16,413 --> 00:24:17,748
+¿Qué, ese loco?
+
+429
+00:24:17,873 --> 00:24:19,917
+No me da miedo para nada.
+
+430
+00:24:20,042 --> 00:24:21,168
+¿Ah, sí?
+
+431
+00:24:21,961 --> 00:24:24,630
+Claro, dicen que las probabilidades
+de que te maten
+
+432
+00:24:24,755 --> 00:24:27,132
+siguen siendo bajas, pero...
+
+433
+00:24:27,257 --> 00:24:28,842
+he vivido aquí toda mi vida
+
+434
+00:24:28,968 --> 00:24:31,762
+y nunca había tenido tanto
+miedo de caminar sola a casa.
+
+435
+00:24:33,722 --> 00:24:34,682
+Soy Bree.
+
+436
+00:24:35,057 --> 00:24:36,475
+Bree Reeves.
+
+437
+00:24:36,809 --> 00:24:38,143
+Lucas.
+
+438
+00:24:39,561 --> 00:24:41,397
+¿También eres de aquí, Lucas?
+
+439
+00:24:42,272 --> 00:24:44,858
+Crecí en St. Louis,
+pero me mudé a la ciudad
+
+440
+00:24:44,984 --> 00:24:47,236
+hace unos diez años,
+después de la universidad.
+
+441
+00:24:50,114 --> 00:24:51,865
+¿Qué sabemos de este tipo?
+
+442
+00:24:52,491 --> 00:24:54,368
+¿El Asesino de los Cinco Distritos?
+
+443
+00:24:55,494 --> 00:25:00,124
+Bueno, dicen que ataca
+a personas al azar.
+
+444
+00:25:01,750 --> 00:25:03,419
+Es una locura pensar que
+
+445
+00:25:03,544 --> 00:25:06,422
+un extraño podría
+decidir acabar contigo.
+
+446
+00:25:06,547 --> 00:25:09,550
+Sin ningún tipo de razón.
+
+447
+00:25:11,135 --> 00:25:12,886
+Bueno, seguro tiene alguna razón.
+
+448
+00:25:13,721 --> 00:25:16,265
+Entonces eso
+lo hace aún más aterrador.
+
+449
+00:25:16,390 --> 00:25:18,892
+En esta ciudad, la gente
+ni siquiera lo notaría.
+
+450
+00:25:19,018 --> 00:25:20,978
+Como en este bar,
+
+451
+00:25:21,103 --> 00:25:24,481
+la gente te pasaría por encima
+para no derramar su bebida.
+
+452
+00:25:25,691 --> 00:25:28,068
+Bueno, es el tema del asesino, ¿no?
+
+453
+00:25:28,193 --> 00:25:29,778
+"¿A nadie le importa?".
+
+454
+00:25:29,903 --> 00:25:32,865
+Bueno... ¿y se equivoca?
+
+455
+00:25:35,993 --> 00:25:37,077
+¿Sabes?
+
+456
+00:25:37,202 --> 00:25:40,956
+No tendría tanto miedo
+si me acompañaras a casa.
+
+457
+00:25:45,836 --> 00:25:47,921
+Estoy casado. Eh...
+
+458
+00:25:48,964 --> 00:25:51,383
+Perdón, no quería
+darte una idea equivocada.
+
+459
+00:25:54,887 --> 00:25:56,221
+Está bien.
+
+460
+00:25:56,346 --> 00:25:59,767
+Pero hay muchos chicos en este bar
+que aceptarían tu oferta.
+
+461
+00:26:00,601 --> 00:26:03,228
+Las probabilidades son bajas,
+pero no son cero, ¿verdad?
+
+462
+00:26:04,855 --> 00:26:07,483
+Oh, ahí está mi esposa llamando.
+
+463
+00:26:09,401 --> 00:26:11,153
+Encantado de conocerte, Bree Reeves.
+
+464
+00:26:12,279 --> 00:26:13,864
+Mantente a salvo allá afuera.
+
+465
+00:26:24,750 --> 00:26:26,502
+NOCHE DE TRIVIA
+JUEGA, BUENOS PREMIOS
+
+466
+00:26:33,092 --> 00:26:36,845
+<i>Hola, cariño.
+No hemos coincidido.</i>
+
+467
+00:26:37,221 --> 00:26:39,014
+<i>Estoy trabajando
+hasta tarde otra vez,</i>
+
+468
+00:26:39,139 --> 00:26:42,518
+<i>así que déjame
+algunas sobras si puedes.</i>
+
+469
+00:26:43,977 --> 00:26:45,771
+<i>Dios, no puedo esperar
+a llegar a casa</i>
+
+470
+00:26:45,896 --> 00:26:48,732
+<i>y desmayarme
+frente a la tele contigo.</i>
+
+471
+00:26:48,857 --> 00:26:50,025
+<i>Te amo.</i>
+
+472
+00:27:07,084 --> 00:27:09,419
+- ¿Querías verme?
+- Sí. Cierra la puerta.
+
+473
+00:27:13,132 --> 00:27:15,092
+Por favor, ignora mi apariencia.
+
+474
+00:27:15,217 --> 00:27:17,386
+Acabo de volver
+del funeral de Sam McCormick,
+
+475
+00:27:17,511 --> 00:27:19,471
+y mi respuesta al duelo es tardía.
+
+476
+00:27:20,180 --> 00:27:21,181
+Oh, lo siento.
+
+477
+00:27:22,182 --> 00:27:25,018
+Su pérdida
+debe haber sido muy dura.
+
+478
+00:27:25,144 --> 00:27:26,937
+Me alegra
+que pudieras ir al servicio.
+
+479
+00:27:27,062 --> 00:27:29,857
+La familia tuvo que hacer
+una vigilia en su casa.
+
+480
+00:27:29,982 --> 00:27:33,068
+Claro. Nada de iglesias.
+
+481
+00:27:34,111 --> 00:27:36,155
+Sin embargo, fue
+un recordatorio del dolor
+
+482
+00:27:36,280 --> 00:27:38,699
+que Donald Framt sigue causando.
+
+483
+00:27:39,908 --> 00:27:41,034
+Entonces...
+
+484
+00:27:42,619 --> 00:27:45,539
+¿qué pasó durante
+tu turno de protección?
+
+485
+00:27:46,123 --> 00:27:48,208
+Estuvo bastante tranquilo.
+
+486
+00:27:48,834 --> 00:27:50,752
+¿Así que no hubo
+eventos de ningún tipo?
+
+487
+00:27:51,587 --> 00:27:52,796
+No realmente.
+
+488
+00:27:53,380 --> 00:27:56,925
+¿Sin visitas? ¿Sin paquetes?
+¿Sin llamadas que pudieras escuchar?
+
+489
+00:27:57,551 --> 00:27:59,094
+Nada que yo viera.
+
+490
+00:27:59,344 --> 00:28:01,138
+Entonces dime qué sí viste.
+
+491
+00:28:02,264 --> 00:28:04,308
+Framt salió de su casa una vez.
+
+492
+00:28:04,433 --> 00:28:05,809
+Para ir al parque.
+
+493
+00:28:06,393 --> 00:28:08,312
+¿Se reunió con alguien?
+
+494
+00:28:12,065 --> 00:28:13,275
+No.
+
+495
+00:28:14,234 --> 00:28:19,323
+Estaba mirando a un grupo
+de universitarias tomando sol.
+
+496
+00:28:19,448 --> 00:28:22,659
+Incluso cuando no puede matar,
+sigue acechando a su presa.
+
+497
+00:28:24,161 --> 00:28:25,746
+¿Cuánto tiempo?
+
+498
+00:28:26,496 --> 00:28:27,998
+¿45 minutos? ¿Una hora?
+
+499
+00:28:28,498 --> 00:28:30,334
+¿45 minutos o una hora? ¿Cuál?
+
+500
+00:28:30,918 --> 00:28:33,337
+No, no recuerdo exactamente.
+
+501
+00:28:33,462 --> 00:28:36,298
+Es lo que
+te encargaron hacer, oficial.
+
+502
+00:28:47,226 --> 00:28:49,853
+Mañana llevarás un registro.
+
+503
+00:28:57,986 --> 00:29:00,239
+{\an8}EN MEMORIA DE
+
+504
+00:29:02,449 --> 00:29:04,201
+¿Qué pasa
+si nunca atrapamos a Framt?
+
+505
+00:29:05,786 --> 00:29:09,748
+¿Si muere o desaparece antes
+de que tengamos la oportunidad
+
+506
+00:29:09,873 --> 00:29:11,500
+de probar que es el Destripador?
+
+507
+00:29:12,793 --> 00:29:15,379
+Entonces, el trabajo de mi vida
+habrá sido un fracaso.
+
+508
+00:29:16,630 --> 00:29:18,548
+Por eso no puede pasar.
+
+509
+00:29:18,715 --> 00:29:20,092
+Y por eso te necesito.
+
+510
+00:29:21,677 --> 00:29:24,012
+Hay pruebas por ahí, estoy segura.
+
+511
+00:29:43,198 --> 00:29:46,201
+Ahora que el Destripador
+cree que soy su nuevo mejor amigo,
+
+512
+00:29:46,410 --> 00:29:49,371
+puedo acercarme, provocarlo.
+
+513
+00:29:49,579 --> 00:29:51,373
+No me verá venir.
+
+514
+00:29:51,498 --> 00:29:55,085
+Eres bueno para camuflarte
+entre asesinos en serie.
+
+515
+00:29:56,253 --> 00:29:58,046
+Mata lo que conoces, ¿verdad?
+
+516
+00:29:58,422 --> 00:30:00,173
+Debería afilar estos primero.
+
+517
+00:30:00,299 --> 00:30:02,801
+El Destripador
+merece un trato especial.
+
+518
+00:30:02,968 --> 00:30:07,306
+Todos los lujos.
+Plástico fresco. Sierra nueva.
+
+519
+00:30:07,556 --> 00:30:10,726
+Puedes usar su cuarto secreto
+de la escalera como cuarto de matar.
+
+520
+00:30:11,810 --> 00:30:14,646
+Cuando la policía finalmente
+haga una revisión en unos días,
+
+521
+00:30:14,813 --> 00:30:16,231
+pensarán que se escabulló.
+
+522
+00:30:17,065 --> 00:30:19,401
+El fin de una leyenda de Nueva York.
+
+523
+00:30:19,526 --> 00:30:22,029
+Y Harrison no tiene
+que involucrarse en nada.
+
+524
+00:30:24,281 --> 00:30:25,240
+Un segundo.
+
+525
+00:30:26,533 --> 00:30:27,993
+Sí, un segundo.
+
+526
+00:30:37,919 --> 00:30:39,421
+Blessing, ¿qué pasa?
+
+527
+00:30:39,546 --> 00:30:40,547
+Lo siento mucho.
+
+528
+00:30:40,672 --> 00:30:43,884
+¿Recuerdas ese estudio bíblico
+y la comida compartida que mencioné?
+
+529
+00:30:44,009 --> 00:30:46,219
+- Sí.
+- Por el cierre de nuestra iglesia...
+
+530
+00:30:46,345 --> 00:30:48,180
+Lo del Asesino
+de los Cinco Distritos.
+
+531
+00:30:48,305 --> 00:30:50,349
+...mi esposa invitó
+a su grupo de mujeres.
+
+532
+00:30:50,474 --> 00:30:52,184
+Arriba. A nuestra casa.
+
+533
+00:30:52,309 --> 00:30:55,145
+¿Te importaría
+si hacemos nuestra reunión aquí?
+
+534
+00:30:55,729 --> 00:30:58,231
+Puedes quedarte con las sobras.
+
+535
+00:30:58,357 --> 00:30:59,358
+Claro.
+
+536
+00:31:00,734 --> 00:31:02,194
+- Hola. Hola.
+- Hola.
+
+537
+00:31:02,319 --> 00:31:05,655
+- Hola.
+- Hola, ¿qué tal? Hola.
+
+538
+00:31:05,781 --> 00:31:07,449
+- Huele bien.
+- Gracias.
+
+539
+00:31:07,574 --> 00:31:08,450
+- Hola.
+- Hola.
+
+540
+00:31:09,659 --> 00:31:10,660
+Bienvenidos.
+
+541
+00:31:11,411 --> 00:31:16,249
+Y uno de mis hombres poderosos
+favoritos era Shamgar.
+
+542
+00:31:16,958 --> 00:31:20,212
+Solo tiene un versículo,
+pero en ese versículo
+
+543
+00:31:20,337 --> 00:31:22,339
+¡da un golpe fuerte!
+
+544
+00:31:22,464 --> 00:31:26,301
+En Jueces 3:31, dice:
+
+545
+00:31:26,426 --> 00:31:30,055
+"Después de Aod,
+vino Shamgar, hijo de Anat...".
+
+546
+00:31:30,472 --> 00:31:33,725
+<i>¿Anat? Y yo pensaba
+que Dexter era un nombre difícil.</i>
+
+547
+00:31:33,850 --> 00:31:38,730
+"...quien mató a 600 filisteos
+con una aguijada de buey".
+
+548
+00:31:38,855 --> 00:31:42,526
+<i>¿Qué es una aguijada de buey,
+¿cabría en mi funda de cuchillos?</i>
+
+549
+00:31:42,651 --> 00:31:44,861
+"Él también salvó a Israel".
+
+550
+00:31:45,862 --> 00:31:48,323
+Una persona
+puede marcar la diferencia.
+
+551
+00:31:48,448 --> 00:31:50,117
+¿Matar a 600 personas?
+
+552
+00:31:50,242 --> 00:31:52,369
+Suena un poco a asesino en serie.
+
+553
+00:31:54,663 --> 00:31:57,165
+Pero ¿cómo vende la Biblia
+a este tipo como el bueno?
+
+554
+00:31:57,541 --> 00:32:00,877
+Digo, no sé mucho
+de la Biblia, pero sé
+
+555
+00:32:01,628 --> 00:32:04,214
+que uno de los Diez Mandamientos
+es "No matarás".
+
+556
+00:32:04,381 --> 00:32:05,966
+La Biblia está llena de historias
+
+557
+00:32:06,133 --> 00:32:07,968
+de hombres de acción
+que fueron héroes.
+
+558
+00:32:08,176 --> 00:32:10,011
+Sansón mató a miles.
+
+559
+00:32:10,137 --> 00:32:12,055
+Con la quijada de un burro.
+
+560
+00:32:12,305 --> 00:32:15,517
+Y el rey David,
+el único hombre en la Biblia
+
+561
+00:32:15,642 --> 00:32:18,019
+llamado "un hombre comparable
+al corazón de Dios",
+
+562
+00:32:18,145 --> 00:32:20,480
+mató a decenas de miles.
+
+563
+00:32:21,857 --> 00:32:23,275
+Suena muy emocionante.
+
+564
+00:32:23,733 --> 00:32:27,404
+Estos hombres podían matar
+y llevar la carga
+
+565
+00:32:27,696 --> 00:32:28,947
+de toda esa muerte
+
+566
+00:32:29,114 --> 00:32:31,116
+para que otros pudieran salvarse.
+
+567
+00:32:32,117 --> 00:32:34,619
+Nunca supe que la Biblia
+tenía historias así.
+
+568
+00:32:34,953 --> 00:32:36,580
+¡Lo tiene todo!
+
+569
+00:32:36,705 --> 00:32:39,082
+Por eso nos encanta hablar de ella.
+
+570
+00:32:42,043 --> 00:32:44,296
+Hola. ¿Qué pasa?
+
+571
+00:32:44,421 --> 00:32:46,339
+Estudio bíblico.
+
+572
+00:32:46,465 --> 00:32:47,507
+¿Qué?
+
+573
+00:32:47,632 --> 00:32:49,926
+- ¡Harrison, ah!
+- Hola.
+
+574
+00:32:50,177 --> 00:32:54,431
+Hola. Tu maravilloso padre
+nos permitió reunirnos aquí.
+
+575
+00:32:54,681 --> 00:32:56,349
+Ha sido un invitado bien recibido
+
+576
+00:32:56,475 --> 00:32:58,560
+y espero que pueda
+acompañarnos otra vez.
+
+577
+00:32:58,685 --> 00:32:59,936
+Vámonos.
+
+578
+00:33:00,103 --> 00:33:03,899
+Hora de que este padre
+pase tiempo con su hijo.
+
+579
+00:33:04,524 --> 00:33:06,359
+Déjenlo, yo me encargo.
+
+580
+00:33:06,485 --> 00:33:08,695
+No toques esas sobras.
+
+581
+00:33:08,820 --> 00:33:10,113
+- Está bien.
+- Gracias.
+
+582
+00:33:14,659 --> 00:33:16,328
+Estudio bíblico.
+
+583
+00:33:16,912 --> 00:33:19,956
+¿Es esto parte
+de la crisis de mediana edad?
+
+584
+00:33:21,082 --> 00:33:24,127
+Blessing necesitaba un lugar.
+Solo estoy ayudando a un amigo.
+
+585
+00:33:26,338 --> 00:33:28,215
+¿Qué pasó con el Destripador?
+
+586
+00:33:28,340 --> 00:33:32,385
+Bueno, le encanta Red.
+
+587
+00:33:33,553 --> 00:33:34,888
+No sé cómo lo haces.
+
+588
+00:33:35,305 --> 00:33:39,017
+Me mostró un cuarto secreto
+que tiene bajo las escaleras.
+
+589
+00:33:39,267 --> 00:33:40,894
+Como un...
+
+590
+00:33:41,019 --> 00:33:43,188
+Harry Potter enfermizo.
+
+591
+00:33:44,648 --> 00:33:46,566
+Supongo.
+
+592
+00:33:46,983 --> 00:33:50,278
+Me mostró este modulador de voz
+que usa para sus llamadas,
+
+593
+00:33:50,403 --> 00:33:52,739
+un registro
+con los cumpleaños de sus víctimas,
+
+594
+00:33:52,864 --> 00:33:56,076
+números de sus familias,
+registros de sus llamadas.
+
+595
+00:33:56,201 --> 00:33:57,994
+Eso es enorme.
+
+596
+00:33:58,578 --> 00:34:00,080
+No diría "enorme".
+
+597
+00:34:01,081 --> 00:34:04,834
+Es un delito menor Clase A
+bajo la ley de Nueva York. Acoso.
+
+598
+00:34:06,336 --> 00:34:07,963
+Lo queremos por asesinato.
+
+599
+00:34:09,755 --> 00:34:11,382
+¿Había algo más en el cuarto?
+
+600
+00:34:11,675 --> 00:34:13,426
+No me dejó entrar.
+
+601
+00:34:13,552 --> 00:34:17,680
+Pero dijo que nunca le dio
+su gancho real a Prater.
+
+602
+00:34:17,681 --> 00:34:19,974
+Eso sería evidencia
+bastante incriminatoria.
+
+603
+00:34:19,975 --> 00:34:21,393
+Si está ahí.
+
+604
+00:34:22,601 --> 00:34:25,188
+¿Cómo se les pasó ese cuarto
+a la policía?
+
+605
+00:34:25,313 --> 00:34:27,482
+Tuvieron múltiples órdenes de cateo.
+
+606
+00:34:27,607 --> 00:34:29,484
+Sí, es bastante ingenioso,
+en realidad.
+
+607
+00:34:29,609 --> 00:34:32,654
+Tiene un interruptor oculto
+dentro de un gabinete.
+
+608
+00:34:32,779 --> 00:34:35,364
+Luego giras la perilla
+arriba en el poste
+
+609
+00:34:35,489 --> 00:34:38,118
+al pie de las escaleras,
+y las escaleras se elevan,
+
+610
+00:34:38,284 --> 00:34:41,913
+revelando una rampa
+al cuarto oculto debajo.
+
+611
+00:34:42,956 --> 00:34:45,166
+Ansío ver muerto a ese hijo de puta.
+
+612
+00:34:46,501 --> 00:34:47,585
+Sí.
+
+613
+00:34:49,087 --> 00:34:50,797
+Si quieres...
+
+614
+00:34:50,922 --> 00:34:53,216
+una mano con algo de eso...
+
+615
+00:34:53,341 --> 00:34:55,844
+De ninguna manera.
+Yo me encargo. Puedo...
+
+616
+00:34:57,262 --> 00:34:59,431
+llevar la carga de todo.
+
+617
+00:35:00,557 --> 00:35:03,560
+Espero terminarlo esta noche
+cuando salgas de tu turno.
+
+618
+00:35:03,935 --> 00:35:05,687
+Damas y caballeros,
+tenemos un empate
+
+619
+00:35:05,812 --> 00:35:07,314
+entre dos de nuestros equipos.
+
+620
+00:35:07,439 --> 00:35:09,399
+Los Mentirosos Desatados
+
+621
+00:35:11,109 --> 00:35:13,403
+y Se Acabó el Chicle.
+
+622
+00:35:14,404 --> 00:35:15,947
+Para el desempate...
+
+623
+00:35:18,950 --> 00:35:22,621
+"¿Cuál es la frase célebre
+de Peter Finch
+
+624
+00:35:22,746 --> 00:35:26,124
+en la película de 1976,
+<i>Poder que mata?".</i>
+
+625
+00:35:27,542 --> 00:35:30,253
+"¡Estoy muy furioso
+y no voy a soportarlo más!".
+
+626
+00:35:30,879 --> 00:35:31,755
+Eso es correcto.
+
+627
+00:35:31,880 --> 00:35:35,383
+¡Punto para los Mentirosos Desatados!
+
+628
+00:35:35,508 --> 00:35:37,344
+Eso es increíble, amigo.
+
+629
+00:35:37,469 --> 00:35:39,095
+- Voy al baño.
+- Sí.
+
+630
+00:35:39,220 --> 00:35:42,182
+Felicidades a los Mentirosos.
+
+631
+00:35:42,349 --> 00:35:44,184
+Chicos, tenemos
+una pregunta más aquí.
+
+632
+00:36:00,909 --> 00:36:02,202
+Queso amarillo derretido.
+
+633
+00:36:02,327 --> 00:36:03,328
+Eso es correcto.
+
+634
+00:36:04,954 --> 00:36:07,457
+Felicidades a todos los equipos
+por venir esta noche.
+
+635
+00:36:07,624 --> 00:36:10,585
+En especial, al tercer lugar,
+los Noctámbulos.
+
+636
+00:36:14,214 --> 00:36:15,173
+Chicos.
+
+637
+00:36:15,882 --> 00:36:17,884
+Vamos, chicos, está en las reglas.
+
+638
+00:36:18,009 --> 00:36:20,136
+- No se permiten celulares.
+- ¿Qué mierda?
+
+639
+00:36:49,582 --> 00:36:52,961
+¿Sabes qué hacía el padre Alfaro
+antes de que lo encontraras?
+
+640
+00:36:53,753 --> 00:36:57,924
+Estaba atendiendo llamadas
+de feligreses todo el fin de semana.
+
+641
+00:36:58,049 --> 00:36:59,467
+¿Hay algo en la oficina
+
+642
+00:36:59,592 --> 00:37:02,303
+que parezca manipulado?
+¿La puerta?
+
+643
+00:37:02,637 --> 00:37:03,596
+¿La ventana?
+
+644
+00:37:03,722 --> 00:37:05,640
+No que yo notara.
+
+645
+00:37:05,765 --> 00:37:08,143
+Pero el padre Alfaro
+no cerraba las puertas.
+
+646
+00:37:09,436 --> 00:37:12,564
+Siempre estaba disponible
+para quien lo necesitara.
+
+647
+00:37:14,649 --> 00:37:17,026
+Vamos a necesitar
+una lista de feligreses
+
+648
+00:37:17,152 --> 00:37:18,278
+de la congregación.
+
+649
+00:37:18,611 --> 00:37:20,071
+¡Melvin!
+
+650
+00:37:22,407 --> 00:37:24,075
+Si me disculpa, hermana.
+
+651
+00:37:30,498 --> 00:37:32,292
+¿Salpicaduras del ataque?
+
+652
+00:37:37,088 --> 00:37:38,548
+¿Salpicaduras del ataque?
+
+653
+00:37:40,842 --> 00:37:42,260
+No está claro.
+
+654
+00:37:42,427 --> 00:37:43,470
+¿Y el versículo?
+
+655
+00:37:45,305 --> 00:37:47,474
+"Fui establecido desde la eternidad,
+
+656
+00:37:47,599 --> 00:37:51,352
+desde el principio,
+antes que existiera la Tierra".
+
+657
+00:37:53,646 --> 00:37:54,731
+¿Qué significa?
+
+658
+00:38:01,905 --> 00:38:03,698
+<i>Olvida la aguijada de buey.</i>
+
+659
+00:38:06,284 --> 00:38:09,454
+<i>Shamgar podría haber hecho
+un gran daño con esto.</i>
+
+660
+00:38:12,165 --> 00:38:15,001
+<i>Solo lo mejor para el Destripador.</i>
+
+661
+00:38:22,342 --> 00:38:23,927
+- Hola, amigo.
+<i>- ¿Tienes un minuto?</i>
+
+662
+00:38:24,052 --> 00:38:25,345
+<i>No creerás lo que averigüé</i>
+
+663
+00:38:25,512 --> 00:38:27,972
+<i>sobre las muestras de sangre
+de James Doakes.</i>
+
+664
+00:38:29,599 --> 00:38:30,892
+¿Por qué no vienes?
+
+665
+00:38:31,017 --> 00:38:33,436
+<i>Está bien, genial. Llego en 20.</i>
+
+666
+00:38:38,191 --> 00:38:40,944
+Podríamos trabajar en la escena
+del crimen en esa iglesia.
+
+667
+00:38:41,110 --> 00:38:42,821
+Y hacer algo de verdad.
+
+668
+00:38:42,946 --> 00:38:45,782
+Pero somos la seguridad personal
+de un asesino misógino
+
+669
+00:38:45,907 --> 00:38:48,243
+con un fetiche
+por los intestinos femeninos.
+
+670
+00:38:49,494 --> 00:38:50,870
+Qué chiste.
+
+671
+00:38:52,288 --> 00:38:53,873
+Apenas tocaste tu comida.
+
+672
+00:38:54,874 --> 00:38:56,543
+Perdí el apetito.
+
+673
+00:38:59,712 --> 00:39:02,715
+Te vi hablando
+con la detective Wallace anoche.
+
+674
+00:39:02,841 --> 00:39:04,133
+¿De qué se trató?
+
+675
+00:39:05,176 --> 00:39:06,344
+¿Por qué?
+
+676
+00:39:07,428 --> 00:39:10,223
+Bueno, soy tu oficial supervisora,
+y no sabía sobre eso.
+
+677
+00:39:10,849 --> 00:39:12,392
+¿Hay algo que quieras compartir?
+
+678
+00:39:14,644 --> 00:39:16,563
+Creo que es mejor que no.
+
+679
+00:39:16,771 --> 00:39:18,231
+¿Por qué, fue sobre mí?
+
+680
+00:39:19,274 --> 00:39:20,567
+No.
+
+681
+00:39:23,403 --> 00:39:25,655
+Me pidió que vigilara a Framt.
+
+682
+00:39:25,780 --> 00:39:28,366
+Qu le diga lo que veo y escucho.
+
+683
+00:39:28,533 --> 00:39:30,660
+Cualquier cosa
+que pueda ayudar al caso.
+
+684
+00:39:31,369 --> 00:39:33,079
+¿Por qué no me lo pidió a mí?
+
+685
+00:39:34,873 --> 00:39:38,585
+Quizá porque soy el chico nuevo
+y tú eres la hija del capitán.
+
+686
+00:39:39,127 --> 00:39:42,213
+Creí que la teniente Wallace
+ya no tenía el caso del Destripador.
+
+687
+00:39:42,881 --> 00:39:46,009
+Sí, aún sigue. Ese es el problema.
+
+688
+00:39:46,885 --> 00:39:49,345
+¿Sabes del tipo que se mató
+en la tumba de su hija?
+
+689
+00:39:49,679 --> 00:39:51,347
+Su funeral fue ayer.
+
+690
+00:39:52,599 --> 00:39:54,350
+Framt lo empujó al límite.
+
+691
+00:39:58,354 --> 00:40:00,606
+La evidencia
+que necesitamos para encerrarlo
+
+692
+00:40:00,607 --> 00:40:02,108
+está quizá en esa maldita casa.
+
+693
+00:40:03,651 --> 00:40:05,403
+Pero aquí estamos, afuera.
+
+694
+00:40:05,528 --> 00:40:07,614
+Somos inútiles.
+
+695
+00:40:07,739 --> 00:40:09,532
+No me hice policía para esto.
+
+696
+00:40:10,658 --> 00:40:12,285
+Para hacer cosas como esta.
+
+697
+00:40:16,706 --> 00:40:18,416
+¿Y si hiciéramos algo diferente?
+
+698
+00:40:19,459 --> 00:40:21,544
+La próxima vez que salga,
+
+699
+00:40:21,669 --> 00:40:23,838
+tú lo sigues y yo entro.
+
+700
+00:40:23,963 --> 00:40:25,256
+- ¿Qué?
+- Tendré cuidado.
+
+701
+00:40:25,381 --> 00:40:26,883
+Solo para echar un vistazo.
+
+702
+00:40:27,008 --> 00:40:30,178
+Si hay algo sospechoso
+que parezca evidencia, lo reportamos.
+
+703
+00:40:30,470 --> 00:40:33,056
+Los policías han estado en su casa
+tantas veces antes.
+
+704
+00:40:33,181 --> 00:40:34,641
+Vale la pena otro vistazo.
+
+705
+00:40:34,766 --> 00:40:37,602
+Framt se ha vuelto arrogante
+con la edad.
+
+706
+00:40:37,977 --> 00:40:39,187
+¿Qué tenemos que perder?
+
+707
+00:40:39,312 --> 00:40:42,065
+- Si descubren que violamos la ley...
+- No lo harán.
+
+708
+00:40:45,360 --> 00:40:47,654
+A veces hay que hacer lo incorrecto
+
+709
+00:40:47,779 --> 00:40:49,322
+por la razón correcta.
+
+710
+00:41:06,881 --> 00:41:09,801
+¡Vamos, niños! ¡Vamos!
+
+711
+00:41:09,926 --> 00:41:12,428
+A la mierda. Yo lo seguiré,
+te llamo cuando vuelva.
+
+712
+00:41:27,735 --> 00:41:28,820
+Muy bien.
+
+713
+00:42:08,401 --> 00:42:09,360
+<i>Tiene</i>
+
+714
+00:42:09,485 --> 00:42:11,904
+un interruptor oculto
+dentro de un gabinete.
+
+715
+00:42:23,499 --> 00:42:26,377
+Giras la perilla del poste
+al pie de las escaleras,
+
+716
+00:42:26,502 --> 00:42:28,379
+y las escaleras se elevan.
+
+717
+00:43:48,543 --> 00:43:49,919
+Asqueroso.
+
+718
+00:44:04,517 --> 00:44:05,977
+Mierda.
+
+719
+00:44:17,530 --> 00:44:19,240
+¿Dónde está tu maldito gancho?
+
+720
+00:44:47,268 --> 00:44:49,187
+¿Me da un momento, oficial?
+
+721
+00:44:50,188 --> 00:44:51,564
+¿Qué haces aquí?
+
+722
+00:44:52,815 --> 00:44:54,567
+¿Dónde está el casquillo?
+
+723
+00:45:10,666 --> 00:45:12,210
+Lo tiré al Hudson.
+
+724
+00:45:13,252 --> 00:45:14,879
+Está hecho.
+
+725
+00:45:16,214 --> 00:45:17,465
+Buena chica.
+
+726
+00:45:49,872 --> 00:45:50,957
+Oh, mier...
+
+727
+00:45:53,125 --> 00:45:54,001
+¿Sí?
+
+728
+00:45:54,418 --> 00:45:55,378
+Lo perdí.
+
+729
+00:45:55,503 --> 00:45:56,963
+- ¿Qué?
+- <i>Lo siento.</i>
+
+730
+00:45:57,088 --> 00:45:58,631
+<i>- Me distraje...</i>
+- ¿Cuándo se fue?
+
+731
+00:45:58,756 --> 00:46:00,341
+- No sé.
+- <i>¿Cómo que no sabes?</i>
+
+732
+00:46:00,466 --> 00:46:02,051
+No sé.
+
+733
+00:46:02,176 --> 00:46:04,053
+Fue una idea estúpida.
+
+734
+00:46:04,178 --> 00:46:06,472
+Está bien. Voy a salir.
+
+735
+00:46:06,597 --> 00:46:08,683
+Bien. Seguiré buscándolo.
+
+736
+00:46:44,885 --> 00:46:45,970
+Mierda.
+
+737
+00:48:11,013 --> 00:48:13,474
+Entonces,
+¿qué tiene que ver Baltimore
+
+738
+00:48:13,599 --> 00:48:16,560
+con las muestras de sangre
+del Carnicero de la Bahía?
+
+739
+00:48:16,685 --> 00:48:19,438
+Debía averiguar por qué
+en la bóveda de asesinos de Prater
+
+740
+00:48:19,563 --> 00:48:22,525
+estaba la placa de James Doakes,
+el Carnicero de Bahía Harbor,
+
+741
+00:48:22,650 --> 00:48:24,443
+pero ningún trofeo que la acompañara.
+
+742
+00:48:24,568 --> 00:48:27,947
+No hay mención de eso en el registro
+de evidencia de la NYPD.
+
+743
+00:48:28,072 --> 00:48:29,073
+Nunca lo tuvieron.
+
+744
+00:48:29,198 --> 00:48:30,366
+Extraño.
+
+745
+00:48:30,491 --> 00:48:32,618
+Sí, no tiene sentido, ¿verdad?
+
+746
+00:48:32,743 --> 00:48:35,246
+Así que me puse a pensar,
+¿qué, Prater se lo llevó?
+
+747
+00:48:35,371 --> 00:48:37,581
+Pero acababa de matar a Batista,
+un expolicía,
+
+748
+00:48:37,706 --> 00:48:39,750
+así que salió de ahí
+lo más rápido posible,
+
+749
+00:48:39,875 --> 00:48:42,128
+así que no me lo creo.
+Pero no podía resolverlo.
+
+750
+00:48:42,253 --> 00:48:44,004
+O sea, ¿dónde mierda
+está ese trofeo?
+
+751
+00:48:44,505 --> 00:48:46,549
+<i>En mi apartamento,
+detrás de la estantería,</i>
+
+752
+00:48:46,674 --> 00:48:48,551
+<i>en esa pequeña caja
+dentro de la pared.</i>
+
+753
+00:48:48,676 --> 00:48:50,094
+Hice lo que me ha funcionado
+
+754
+00:48:50,219 --> 00:48:52,388
+y seguí el fondo de sobornos
+de Prater.
+
+755
+00:48:53,639 --> 00:48:56,392
+Y eso te llevó a Baltimore.
+
+756
+00:48:56,892 --> 00:48:58,269
+Sí.
+
+757
+00:48:58,477 --> 00:49:01,981
+A un exagente del FBI
+con problemas de juego
+
+758
+00:49:02,148 --> 00:49:06,152
+que fue despedido
+por venderle cosas a Prater.
+
+759
+00:49:06,277 --> 00:49:07,778
+¿Sabes qué vendió?
+
+760
+00:49:07,903 --> 00:49:10,239
+Las muestras de sangre
+del Carnicero de la Bahía.
+
+761
+00:49:11,240 --> 00:49:12,825
+Oh, vaya.
+
+762
+00:49:12,950 --> 00:49:14,618
+Sí.
+
+763
+00:49:14,743 --> 00:49:18,205
+Y creo que quizá mi enfoque
+ha estado mal.
+
+764
+00:49:18,330 --> 00:49:23,586
+O sea, esas muestras de sangre
+quizá son el trofeo que faltaba.
+
+765
+00:49:23,711 --> 00:49:25,337
+Quizá todo esto tiene más que ver
+
+766
+00:49:25,463 --> 00:49:28,048
+con el Carnicero de la Bahía
+de lo que pensé.
+
+767
+00:49:28,215 --> 00:49:30,176
+Recuerdo que LaGuerta
+tenía esa teoría,
+
+768
+00:49:30,593 --> 00:49:33,095
+que Doakes
+no era el Carnicero de la Bahía.
+
+769
+00:49:35,055 --> 00:49:39,101
+¿Estás diciendo
+que tenía razón sobre mí?
+
+770
+00:49:40,186 --> 00:49:42,313
+¿Que yo soy el Carnicero de la Bahía?
+
+771
+00:49:44,773 --> 00:49:47,067
+Claro que no, amigo.
+Digo, vamos.
+
+772
+00:49:47,234 --> 00:49:50,654
+He conocido chicas exploradoras
+más malas que tú.
+
+773
+00:49:51,947 --> 00:49:54,366
+<i>Ahí está el Quinn
+que conozco y quiero.</i>
+
+774
+00:49:54,492 --> 00:49:56,535
+Pero quizá
+estaba medio en lo correcto.
+
+775
+00:49:56,660 --> 00:49:58,412
+Mira, sé que no eres el asesino,
+
+776
+00:49:58,829 --> 00:50:00,748
+pero ¿y si Doakes tampoco lo era?
+
+777
+00:50:01,207 --> 00:50:03,501
+Nunca lo conocí. ¿Cómo era?
+
+778
+00:50:03,626 --> 00:50:04,877
+No era simpático.
+
+779
+00:50:05,085 --> 00:50:06,962
+¿Puedes decirme un poco más? ¿O...?
+
+780
+00:50:08,631 --> 00:50:10,883
+Siempre estaba enojado.
+
+781
+00:50:11,008 --> 00:50:12,635
+Listo para explotar.
+
+782
+00:50:12,760 --> 00:50:15,763
+Bueno, era Fuerzas Especiales,
+así que tenía las habilidades.
+
+783
+00:50:16,305 --> 00:50:17,306
+Él, eh...
+
+784
+00:50:19,183 --> 00:50:20,309
+me atacó.
+
+785
+00:50:20,434 --> 00:50:22,019
+¡Ay! Mierda.
+
+786
+00:50:25,523 --> 00:50:27,983
+Me dio una paliza
+en medio de Miami Metro.
+
+787
+00:50:28,108 --> 00:50:31,111
+Batista tuvo que quitármelo
+de encima. Fue humillante.
+
+788
+00:50:32,238 --> 00:50:34,240
+Sí. Probablemente él sea el tipo.
+
+789
+00:50:35,157 --> 00:50:37,660
+Pero todavía tengo que considerar
+todas las opciones.
+
+790
+00:50:38,744 --> 00:50:41,121
+¿Quizá Batista
+estaba pensando como LaGuerta?
+
+791
+00:50:41,288 --> 00:50:42,998
+Y esos asesinos visitaban a Prater,
+
+792
+00:50:43,123 --> 00:50:45,501
+quizá el verdadero Carnicero
+estuvo ahí esa noche.
+
+793
+00:50:49,588 --> 00:50:51,215
+- Tengo que...
+- Sí.
+
+794
+00:50:51,590 --> 00:50:52,466
+Hola.
+
+795
+00:50:52,591 --> 00:50:54,760
+Oye, papá, necesito tu ayuda.
+
+796
+00:50:54,885 --> 00:50:56,345
+Bien, ¿qué pasa?
+
+797
+00:50:56,470 --> 00:50:58,013
+<i>Me metí a la casa de Framt,</i>
+
+798
+00:50:58,180 --> 00:50:59,431
+<i>y justo llegó a casa,</i>
+
+799
+00:50:59,557 --> 00:51:00,808
+<i>y yo... no hay salida.</i>
+
+800
+00:51:00,933 --> 00:51:01,976
+Cálmate.
+
+801
+00:51:03,519 --> 00:51:07,356
+Bien. Harrison perdió su billetera,
+y su placa está dentro.
+
+802
+00:51:07,481 --> 00:51:09,233
+Está entrando en pánico un poco.
+
+803
+00:51:09,358 --> 00:51:11,443
+Ya pasé por eso. Me voy.
+Ve a ser Superpapá.
+
+804
+00:51:12,027 --> 00:51:14,113
+- Gracias.
+- Sí.
+
+805
+00:51:17,741 --> 00:51:19,410
+¿Te metiste a su casa?
+
+806
+00:51:19,535 --> 00:51:21,287
+Solo... quería encontrar su gancho.
+
+807
+00:51:21,412 --> 00:51:23,706
+Y fui abajo a su cuarto secreto...
+
+808
+00:51:23,831 --> 00:51:26,333
+Hijo, eres policía.
+No puedes hacer eso.
+
+809
+00:51:26,458 --> 00:51:28,877
+Papá, no necesito una lección
+sobre lo legal ahora.
+
+810
+00:51:29,503 --> 00:51:30,963
+Bueno, ¿encontraste algo?
+
+811
+00:51:31,088 --> 00:51:33,299
+No, yo... Pero acaba de llegar.
+
+812
+00:51:33,424 --> 00:51:35,175
+Llegó a casa
+y estoy atrapado arriba,
+
+813
+00:51:35,301 --> 00:51:36,969
+y todas las ventanas tienen clavos.
+
+814
+00:51:37,636 --> 00:51:40,681
+Está bien, solo quédate ahí.
+Quédate callado.
+
+815
+00:51:40,848 --> 00:51:42,516
+Te sacaré.
+
+816
+00:51:44,935 --> 00:51:47,605
+Mierda. Oh, Dios.
+
+817
+00:51:54,320 --> 00:51:56,614
+- Sí. ¿Sí?
+- <i>Hola, Don.</i>
+
+818
+00:51:56,739 --> 00:51:57,781
+Soy Red.
+
+819
+00:51:58,532 --> 00:52:00,534
+Tengo algo que mostrarte.
+Te va a gustar.
+
+820
+00:52:00,659 --> 00:52:03,037
+¿Y si nos vemos
+en ese restaurante calle abajo?
+
+821
+00:52:03,203 --> 00:52:06,665
+No creo.
+Tomé mis pastillas muy tarde,
+
+822
+00:52:06,790 --> 00:52:09,084
+y ahora tengo tantos gases
+como una vaca vieja.
+
+823
+00:52:10,586 --> 00:52:12,671
+¿Por qué no vienes?
+
+824
+00:52:13,714 --> 00:52:15,633
+Bien, estaré ahí pronto.
+
+825
+00:52:15,924 --> 00:52:17,509
+Bien.
+
+826
+00:52:21,388 --> 00:52:24,307
+DESDE LA ETERNIDAD, FUI UNGIDA,
+ANTES DEL COMIENZO DE LA TIERRA.
+
+827
+00:52:24,308 --> 00:52:26,976
+El consenso entre
+los expertos religiosos de Columbia
+
+828
+00:52:26,977 --> 00:52:28,562
+y el Union Theological Seminary
+
+829
+00:52:28,771 --> 00:52:31,273
+es que el versículo trata
+sobre la sabiduría divina.
+
+830
+00:52:31,398 --> 00:52:34,401
+Honestamente, suena como
+una tontería narcisista común.
+
+831
+00:52:35,444 --> 00:52:37,279
+Si esa mancha de sangre
+es deliberada,
+
+832
+00:52:37,404 --> 00:52:38,781
+¿qué intenta decirnos?
+
+833
+00:52:40,240 --> 00:52:42,576
+Quizá intenta engañarnos otra vez
+
+834
+00:52:42,701 --> 00:52:45,120
+haciéndonos enfocar
+en la vaguedad de las palabras.
+
+835
+00:52:45,245 --> 00:52:48,332
+O es un intento patético
+de un perdedor
+
+836
+00:52:48,457 --> 00:52:50,918
+por parecer mítico.
+
+837
+00:52:52,795 --> 00:52:56,048
+Lo que está claro ahora es su motivo.
+
+838
+00:52:58,258 --> 00:52:59,968
+"Él murió por tus pecados".
+
+839
+00:53:01,220 --> 00:53:03,764
+El Asesino de los Cinco
+Distritos lo decía en serio.
+
+840
+00:53:03,889 --> 00:53:06,058
+Está castigando a la ciudad
+por agraviarlo.
+
+841
+00:53:06,183 --> 00:53:07,810
+Esto es sobre venganza.
+
+842
+00:53:08,268 --> 00:53:09,645
+¿Venganza de qué?
+
+843
+00:53:14,233 --> 00:53:15,150
+Framt está aquí.
+
+844
+00:53:15,275 --> 00:53:16,860
+Mierda. Lo siento.
+
+845
+00:53:16,985 --> 00:53:18,779
+- Tienes que irte de aquí.
+<i>- Pero, tú...</i>
+
+846
+00:53:18,904 --> 00:53:22,199
+No, tiene caso que ambos seamos
+castigados si esto sale mal. Solo...
+
+847
+00:53:22,950 --> 00:53:25,911
+Tengo un plan. Vete. Sal de aquí.
+
+848
+00:53:27,079 --> 00:53:28,747
+- <i>Vete.</i>
+- Está bien.
+
+849
+00:53:39,425 --> 00:53:41,051
+¡La puerta está abierta!
+
+850
+00:53:47,182 --> 00:53:48,475
+Red.
+
+851
+00:53:48,809 --> 00:53:50,728
+Oye, llegaste rápido.
+
+852
+00:53:51,729 --> 00:53:52,813
+Entonces,
+
+853
+00:53:52,938 --> 00:53:57,192
+¿qué es esa cosa importante
+que tenías que decirme, eh?
+
+854
+00:53:57,317 --> 00:54:01,572
+No quería decir nada por teléfono,
+pero te encontré una chica.
+
+855
+00:54:03,574 --> 00:54:07,244
+Trabaja en un club de <i>striptease</i>,
+en Queens.
+
+856
+00:54:09,079 --> 00:54:11,290
+¿Seguro que no quieres
+ir a verla?
+
+857
+00:54:12,040 --> 00:54:13,417
+Ojalá pudiera.
+
+858
+00:54:13,542 --> 00:54:15,127
+Con esta medicación,
+
+859
+00:54:15,586 --> 00:54:19,173
+debo tener el baño cerca
+la próxima hora.
+
+860
+00:54:19,506 --> 00:54:22,426
+Estaba a punto de disfrutar
+un sándwich de tocino y tomate
+
+861
+00:54:22,551 --> 00:54:24,595
+en mi restaurante favorito
+
+862
+00:54:24,720 --> 00:54:27,306
+cuando me di cuenta
+de que dejé mis pastillas en casa.
+
+863
+00:54:27,431 --> 00:54:30,017
+Tuve que apurarme y volver.
+Ah, trágico.
+
+864
+00:54:31,894 --> 00:54:33,979
+Oye, Red, te presento
+
+865
+00:54:36,064 --> 00:54:38,025
+la SIG Sauer.
+
+866
+00:54:38,233 --> 00:54:39,818
+<i>Genial, ahora está armado.</i>
+
+867
+00:54:39,943 --> 00:54:41,987
+Tuve que empezar a portar
+un arma de nuevo.
+
+868
+00:54:42,112 --> 00:54:43,864
+No se puede ser demasiado cuidadoso.
+
+869
+00:54:44,406 --> 00:54:45,949
+Te entiendo.
+
+870
+00:54:46,784 --> 00:54:49,578
+Entonces, cuéntame de esta chica.
+
+871
+00:54:50,120 --> 00:54:52,289
+Ya que mencionas el almuerzo,
+tengo hambre.
+
+872
+00:54:52,414 --> 00:54:55,250
+- ¿Tienes algo de comer?
+- Ve a hacerte un sándwich.
+
+873
+00:54:56,335 --> 00:54:57,211
+¿Por aquí?
+
+874
+00:54:57,419 --> 00:54:59,046
+Bueno, el lugar no es tan grande.
+
+875
+00:55:00,047 --> 00:55:01,048
+Claro.
+
+876
+00:55:10,349 --> 00:55:11,934
+¿Tienes mayonesa?
+
+877
+00:55:12,059 --> 00:55:14,144
+La tienes enfrente.
+
+878
+00:55:15,312 --> 00:55:16,814
+No la veo.
+
+879
+00:55:16,939 --> 00:55:18,440
+Ah, espera.
+
+880
+00:55:31,954 --> 00:55:33,038
+¿Qué mierda?
+
+881
+00:55:48,136 --> 00:55:49,388
+¿Hola?
+
+882
+00:55:49,680 --> 00:55:50,722
+¿Qué estás...?
+
+883
+00:55:53,308 --> 00:55:55,352
+Las ratas pueden ser un problema
+en verano.
+
+884
+00:55:56,687 --> 00:55:58,146
+No tengo ratas.
+
+885
+00:56:00,649 --> 00:56:04,027
+Don, ¿eres tú?
+
+886
+00:56:04,194 --> 00:56:05,571
+Buen uniforme.
+
+887
+00:56:05,863 --> 00:56:08,490
+- ¿Qué?
+- La foto de aquí.
+
+888
+00:56:08,615 --> 00:56:10,826
+Oh, eso.
+
+889
+00:56:10,951 --> 00:56:12,202
+Oh, sí.
+
+890
+00:56:13,328 --> 00:56:14,997
+Eso fue en...
+
+891
+00:56:16,290 --> 00:56:17,833
+en el 99.
+
+892
+00:56:18,750 --> 00:56:21,252
+Acabábamos de terminar
+una renovación importante
+
+893
+00:56:21,253 --> 00:56:23,796
+de las líneas 4, 5 y 6 del centro.
+
+894
+00:56:23,797 --> 00:56:25,841
+Debes conocer
+el sistema de metro muy bien.
+
+895
+00:56:26,091 --> 00:56:27,718
+Por supuesto.
+
+896
+00:56:27,843 --> 00:56:31,096
+En esa época, podía llegar
+a cualquier lugar bajo tierra.
+
+897
+00:56:31,221 --> 00:56:33,432
+Túneles de trenes,
+canales de alcantarillado.
+
+898
+00:56:33,724 --> 00:56:35,976
+Es un mundo completamente
+diferente ahí abajo.
+
+899
+00:56:36,101 --> 00:56:37,185
+Mi mundo.
+
+900
+00:56:37,769 --> 00:56:40,314
+Los policías
+nunca pudieron descubrirlo.
+
+901
+00:56:41,189 --> 00:56:42,691
+En realidad...
+
+902
+00:56:43,483 --> 00:56:46,695
+¿quieres saber la verdadera razón
+por la que sonrío en esa foto?
+
+903
+00:56:46,820 --> 00:56:49,114
+Unas horas antes,
+acababa de matar a una chica.
+
+904
+00:56:49,239 --> 00:56:50,532
+¿En serio?
+
+905
+00:56:50,657 --> 00:56:51,700
+- Sí.
+- Cuéntame.
+
+906
+00:56:51,825 --> 00:56:54,077
+Oh, fue todo un regalo.
+
+907
+00:56:54,202 --> 00:56:56,622
+Se llamaba Vicky Lawson.
+
+908
+00:56:56,872 --> 00:56:58,790
+Me llamó la atención
+al bajar del tren 6
+
+909
+00:56:58,916 --> 00:57:00,667
+después de que terminé un turno.
+
+910
+00:57:00,792 --> 00:57:03,211
+Pelo oscuro, labios rojos.
+
+911
+00:57:05,464 --> 00:57:07,382
+Solo tenía que abrirla.
+
+912
+00:57:08,425 --> 00:57:09,968
+<i>Tenía la música a todo volumen.</i>
+
+913
+00:57:11,470 --> 00:57:14,556
+<i>Tuve que tocar fuerte
+para que me oyera.</i>
+
+914
+00:57:18,060 --> 00:57:19,019
+<i>Ella corrió.</i>
+
+915
+00:57:19,269 --> 00:57:20,729
+Llevaba esta camiseta pequeña
+
+916
+00:57:20,854 --> 00:57:22,356
+<i>- que mostraba su vientre.</i>
+- No.
+
+917
+00:57:22,689 --> 00:57:24,358
+Madura para mi gancho.
+
+918
+00:57:26,985 --> 00:57:30,113
+{\an8}¿Sabes lo que se siente
+cuando el gancho toca esa piel?
+
+919
+00:57:30,238 --> 00:57:31,782
+{\an8}Es como, eh,
+
+920
+00:57:31,907 --> 00:57:35,410
+cortar un pastel de cumpleaños
+lleno de mermelada de frambuesa.
+
+921
+00:57:35,535 --> 00:57:37,663
+<i>Sus intestinos se retorcieron</i>
+
+922
+00:57:37,788 --> 00:57:41,750
+como un manojo
+de serpientes de jardín rosadas.
+
+923
+00:57:43,210 --> 00:57:45,128
+Oh, era una chica muy sana.
+
+924
+00:57:46,713 --> 00:57:48,966
+Siguen vivas
+cuando empiezo a trabajar en ellas.
+
+925
+00:57:49,716 --> 00:57:52,928
+De hecho, eso era
+lo que sonaba en el tocadiscos.
+
+926
+00:57:53,053 --> 00:57:55,097
+La sangre salpicó el vinilo
+así que seguía
+
+927
+00:57:55,222 --> 00:57:57,307
+<i>saltando una y otra y otra vez.</i>
+
+928
+00:57:57,432 --> 00:58:00,394
+<i>"Sobreviviendo, sobreviviendo".</i>
+
+929
+00:58:00,519 --> 00:58:01,853
+"Sobreviviendo".
+
+930
+00:58:05,107 --> 00:58:06,650
+La mejor parte, la mejor parte.
+
+931
+00:58:07,609 --> 00:58:08,986
+Al salir,
+
+932
+00:58:09,444 --> 00:58:12,239
+me crucé con esta policía novata
+en la escalera.
+
+933
+00:58:13,740 --> 00:58:14,992
+Adivina qué.
+
+934
+00:58:15,117 --> 00:58:16,994
+Es la misma perra detective
+
+935
+00:58:17,119 --> 00:58:19,496
+que lleva mi caso ahora: Wallace.
+
+936
+00:58:19,788 --> 00:58:21,331
+¿Cuáles son las probabilidades?
+
+937
+00:58:38,473 --> 00:58:41,393
+Después de eso,
+me escabullí por una alcantarilla.
+
+938
+00:58:42,394 --> 00:58:45,939
+A medio camino del centro,
+antes de que empezaran a buscarme.
+
+939
+00:58:48,108 --> 00:58:49,317
+Inteligente.
+
+940
+00:58:51,945 --> 00:58:54,031
+Escabullirte tan rápido.
+
+941
+00:58:54,531 --> 00:58:56,658
+Así lo hice.
+
+942
+00:58:56,783 --> 00:58:59,369
+Oh, eran buenos tiempos.
+
+943
+00:58:59,494 --> 00:59:01,246
+Buenos tiempos.
+
+944
+00:59:07,502 --> 00:59:08,462
+Oye.
+
+945
+00:59:09,921 --> 00:59:11,048
+Oh, no.
+
+946
+00:59:15,927 --> 00:59:17,471
+¿Quieres saber un secreto?
+
+947
+00:59:17,596 --> 00:59:18,513
+Claro.
+
+948
+00:59:19,139 --> 00:59:21,224
+Tengo mi propio pequeño escondite.
+
+949
+00:59:21,600 --> 00:59:23,143
+¿El de debajo de las escaleras?
+
+950
+00:59:23,268 --> 00:59:24,394
+No, no, no, no. Ese no.
+
+951
+00:59:24,519 --> 00:59:26,063
+No, no, no.
+
+952
+00:59:26,188 --> 00:59:28,148
+Hablo de lo bueno.
+
+953
+00:59:28,273 --> 00:59:30,901
+Mi gancho. Mi traje de trabajo.
+
+954
+00:59:31,026 --> 00:59:33,612
+En un lugar
+que solo yo puedo encontrar.
+
+955
+00:59:33,779 --> 00:59:35,322
+- ¿Dónde está?
+- Oh, sí.
+
+956
+00:59:35,447 --> 00:59:37,783
+Claro que te gustaría saberlo, ¿no?
+
+957
+00:59:41,703 --> 00:59:44,498
+¿Sabes? Me siento
+un poco mejor ahora.
+
+958
+00:59:45,165 --> 00:59:48,919
+Entonces, ¿quieres mostrarme
+a esta chica o qué?
+
+959
+00:59:50,462 --> 00:59:53,632
+Después de escuchar tu historia,
+no creo que ella sea la adecuada.
+
+960
+00:59:54,716 --> 00:59:57,427
+Si vamos a hacer esto,
+quiero asegurarme de que encuentres
+
+961
+00:59:57,552 --> 00:59:59,304
+exactamente a la chica correcta.
+
+962
+01:00:00,388 --> 01:00:02,224
+Tiene que valer la pena.
+
+963
+01:00:05,936 --> 01:00:07,395
+Qué rico.
+
+964
+01:00:15,112 --> 01:00:15,987
+Papá.
+
+965
+01:00:16,947 --> 01:00:17,989
+Hijo.
+
+966
+01:00:21,326 --> 01:00:23,954
+- ¿En qué estabas pensando?
+- No sé, no sé. Solo... yo...
+
+967
+01:00:24,079 --> 01:00:25,205
+Al escucharlo hablar...
+
+968
+01:00:25,747 --> 01:00:27,916
+Todas las cosas malvadas
+que decía, yo...
+
+969
+01:00:28,917 --> 01:00:30,377
+Quería acabarlo.
+
+970
+01:00:31,711 --> 01:00:33,505
+Oye, esto es mi culpa.
+
+971
+01:00:33,922 --> 01:00:35,841
+Te dejé acercarte
+demasiado a mi mundo.
+
+972
+01:00:35,966 --> 01:00:37,926
+Ese no es tu lugar.
+
+973
+01:00:38,510 --> 01:00:40,428
+No voy a matar al Destripador.
+
+974
+01:00:40,679 --> 01:00:41,555
+¿Qué?
+
+975
+01:00:42,597 --> 01:00:44,599
+Dijo que tiene evidencia
+de sus asesinatos
+
+976
+01:00:44,724 --> 01:00:47,060
+encerrada en algún lugar.
+Voy a encontrarla.
+
+977
+01:00:47,686 --> 01:00:49,938
+Y tú se la vas a dar a tus jefes.
+
+978
+01:00:50,981 --> 01:00:52,399
+Lo sacaremos de las calles.
+
+979
+01:00:52,524 --> 01:00:54,025
+De manera legal.
+
+980
+01:00:54,359 --> 01:00:55,318
+¿De verdad?
+
+981
+01:01:00,240 --> 01:01:01,199
+Ven, vámonos.
+
+982
+01:01:01,324 --> 01:01:02,325
+Sí.
+
+983
+01:01:07,164 --> 01:01:08,874
+<i>"Él murió por tus pecados".</i>
+
+984
+01:01:09,124 --> 01:01:12,460
+<i>Eso dice el video más reciente
+del Asesino de los Cinco Distritos,</i>
+
+985
+01:01:12,586 --> 01:01:16,089
+<i>después de cobrar otra víctima
+un domingo marcado por el miedo.</i>
+
+986
+01:01:16,256 --> 01:01:17,591
+<i>Ya son cuatro.</i>
+
+987
+01:01:17,841 --> 01:01:20,302
+<i>El FBK ya ha abusado
+de su visita.</i>
+
+988
+01:01:20,760 --> 01:01:22,262
+<i>Tiene que irse.</i>
+
+989
+01:01:23,722 --> 01:01:24,931
+<i>Pero necesito...</i>
+
+990
+01:01:26,099 --> 01:01:27,309
+<i>ayuda.</i>
+
+991
+01:01:59,174 --> 01:02:02,469
+<i>Después de Brian Moser
+vino Dexter, hijo de Harry.</i>
+
+992
+01:02:03,094 --> 01:02:05,722
+<i>Derribó a unos 172 asesinos</i>
+
+993
+01:02:05,889 --> 01:02:08,058
+<i>con... bueno...</i>
+
+994
+01:02:08,683 --> 01:02:10,518
+<i>un surtido de armas.</i>
+
+995
+01:02:12,646 --> 01:02:14,564
+<i>No sé si estás ahí fuera, Dios.</i>
+
+996
+01:02:15,440 --> 01:02:16,775
+<i>Pero este soy yo...</i>
+
+997
+01:02:17,859 --> 01:02:19,819
+<i>dispuesto a llevar la carga.</i>
+
+998
+01:02:20,487 --> 01:02:23,198
+<i>Como ese tipo Shamgar
+con Israel.</i>
+
+999
+01:02:23,573 --> 01:02:25,784
+<i>Estoy dispuesto a salvar Nueva York.</i>
+
+1000
+01:02:26,493 --> 01:02:27,535
+<i>Dame una oportunidad</i>
+
+1001
+01:02:27,661 --> 01:02:29,496
+<i>con el Asesino
+de los Cinco Distritos.</i>
+
+1002
+01:02:30,288 --> 01:02:31,915
+<i>Si me aceptas.</i>
+
+1003
+01:02:36,586 --> 01:02:39,464
+Traducción y subtítulos
+por Macias Group International
