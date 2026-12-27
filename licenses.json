@@ -1,5 +1,18 @@
 [
   {
+    "code": "GP-ZEU6-EP6E",
+    "note": "VENTA_STD_3M",
+    "tier": "standard",
+    "status": "active",
+    "days": 90,
+    "is_promo": false,
+    "device_id": "",
+    "email": "",
+    "created_by": "GatoPlay",
+    "created_at": "2026-12-27T06:26:16.151Z",
+    "expires_at": "2027-03-27T06:26:16.151Z"
+  },
+  {
     "code": "GP-M6F6-STAM",
     "note": "BOT_PROMO",
     "tier": "standard",
