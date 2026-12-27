@@ -397,22 +397,23 @@
     {
       "id": "tmdb_259909",
       "type": "series",
-      "title": "Manoos",
-      "year": "1939",
+      "title": "Dexter: Resurrección",
+      "year": "2025",
       "quality": "1080p",
       "language": "LATINO",
-      "rating": "5.9",
+      "rating": "8.6",
       "featured": false,
       "genres": [
-        "Romance",
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "subtitle": "https://raw.githubusercontent.com/alfajossems-prog/gatoplay-db/main/subs/tmdb_259909_s02e10.srt",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-27T07:23:17.900Z",
+      "updatedAt": "2026-12-27T07:24:32.161Z",
       "updatedBy": "GatoPlay",
       "seasons": [
         {
