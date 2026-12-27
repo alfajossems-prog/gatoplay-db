@@ -3,6 +3,18 @@
     {
       "campaign_id": "promo_1",
       "tier": "standard",
+      "email": "povedabrandon83@gmail.com",
+      "device_id": "33ab1b80d0d2f0f1",
+      "tg_user_id": "5265046080",
+      "tg_username": "ViridMaster",
+      "code": "GP-8JSY-Y2DL",
+      "days": 30,
+      "claimed_at": 1798380169789,
+      "redeemed_at": 0
+    },
+    {
+      "campaign_id": "promo_1",
+      "tier": "standard",
       "email": "proprono36@gmail.com",
       "device_id": "e78c09929b22b71a",
       "tg_user_id": "662097841",
@@ -24,14 +36,5 @@
       "redeemed_at": 1797032211627
     }
   ],
-  "pending": {
-    "d1f3ad3efd2e4f671f": {
-      "email": "povedabrandon83@gmail.com",
-      "device_id": "33ab1b80d0d2f0f1",
-      "user_name": "ViridMaster",
-      "campaign_id": "promo_1",
-      "created_at": 1798380154779,
-      "exp": 1798381954779
-    }
-  }
+  "pending": {}
 }
