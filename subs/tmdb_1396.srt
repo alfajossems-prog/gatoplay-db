@@ -1,1923 +1,2606 @@
 1
-00:00:19,478 --> 00:00:21,939
-¿Estás bien?
+00:01:08,151 --> 00:01:10,028
+¡Ay, Dios mío!
 
 2
-00:01:14,700 --> 00:01:17,369
-DOCE HORAS ANTES
+00:01:10,195 --> 00:01:11,780
+¡Santo cielo!
 
 3
-00:01:54,364 --> 00:01:56,241
--Nos salvó la vida.
--Es verdad.
+00:01:14,991 --> 00:01:16,826
+Diablos.
 
 4
-00:01:56,408 --> 00:01:59,036
-No podemos agradecérselo
-lo suficiente.
+00:01:23,917 --> 00:01:26,336
+Dios, Dios.
 
 5
-00:01:59,202 --> 00:02:01,121
-Juraba que nos habían
-dicho sur...
+00:01:26,503 --> 00:01:29,339
+Dios. Piensa, piensa.
 
 6
-00:02:01,330 --> 00:02:03,874
-...pero nos salimos
-de la vía principal...
+00:02:03,957 --> 00:02:06,167
+Vamos. Vamos.
 
 7
-00:02:04,041 --> 00:02:07,044
-...intenté leer el mapa mientras
-conducía, una estupidez...
+00:02:06,543 --> 00:02:08,211
+Vamos.
 
 8
-00:02:07,210 --> 00:02:10,213
-...y de repente,
-estábamos en esa zanja.
+00:02:13,049 --> 00:02:15,218
+Me llamo Walter H. White.
 
 9
-00:02:10,380 --> 00:02:12,924
-Sí, como, ¿qué demonios?
+00:02:15,385 --> 00:02:20,890
+Vivo en Niagara Royal Lane 308,
+Alburquerque, Nuevo México 87104.
 
 10
-00:02:13,091 --> 00:02:16,803
-Sí, y mi taza café.
-¿Café? ¿Mi taza de café?
+00:02:21,057 --> 00:02:24,936
+<i>A las entidades policiales: no</i>
+<i>estoy admitiendo crimen alguno.</i>
 
 11
-00:02:16,970 --> 00:02:20,766
-Se me derramó encima
-del pantalón. Qué pesadilla.
+00:02:25,103 --> 00:02:28,064
+<i>Le estoy hablando a mi familia.</i>
 
 12
-00:02:20,932 --> 00:02:23,894
-Si ve nuestro GPS. Increíble.
+00:02:34,779 --> 00:02:39,200
+<i>Skyler,</i>
+<i>eres el amor de mi vida.</i>
 
 13
-00:02:38,283 --> 00:02:40,077
-Solo...
+00:02:39,367 --> 00:02:41,369
+<i>Espero que lo sepas.</i>
 
 14
-00:02:46,583 --> 00:02:51,296
-Como dije, no podríamos
-estarle más agradecidos.
+00:02:42,745 --> 00:02:47,083
+<i>Walter Junior,</i>
+<i>tú eres mi muchachote.</i>
 
 15
-00:03:06,269 --> 00:03:08,271
-¿Podemos tirarlos aquí?
+00:02:47,417 --> 00:02:52,046
+<i>Habrá... habrá unas cosas...</i>
 
 16
-00:03:08,438 --> 00:03:10,273
-¿Y que alguien los encuentre?
+00:02:52,213 --> 00:02:56,759
+<i>Cosas que descubrirán sobre mí</i>
+<i>en los próximos días.</i>
 
 17
-00:03:10,440 --> 00:03:11,525
-¿Luego qué?
+00:02:56,926 --> 00:03:02,432
+<i>Solo quiero que sepan</i>
+<i>que por feas que se vean,</i>
 
 18
-00:03:11,692 --> 00:03:14,193
-La gente nos ha visto.
+00:03:02,599 --> 00:03:05,268
+<i>las hice con el corazón</i>
+<i>puesto en ustedes.</i>
 
 19
-00:03:19,991 --> 00:03:21,535
-Va a ahogarlo.
+00:03:11,274 --> 00:03:13,026
+<i>Adiós.</i>
 
 20
-00:03:21,702 --> 00:03:24,454
-No voy a ahogarlo.
-No se va a ahogar.
+00:03:56,152 --> 00:04:01,157
+BREAKING BAD: LA PRIMERA TEMPORADA
 
 21
-00:03:24,621 --> 00:03:26,957
-Seamos positivos,
-¿de acuerdo?
+00:04:02,158 --> 00:04:04,827
+PRINCIPIO DEL FIN
 
 22
-00:03:27,124 --> 00:03:28,792
-Voy a arreglar este desastre.
+00:04:08,873 --> 00:04:11,459
+TRES SEMANAS ANTES
 
 23
-00:03:28,959 --> 00:03:30,794
-Arranca.
+00:05:01,384 --> 00:05:03,636
+PREMIO NOBEL
+POR RADIOGRAFÍA DE PROTONES
 
 24
-00:03:31,336 --> 00:03:33,338
-¡Maldita sea! ¿Ve? Lo ahogó.
+00:05:12,770 --> 00:05:14,856
+<i>...dinero frente al panel</i>
+<i>a principios de este año.</i>
 
 25
-00:03:33,505 --> 00:03:34,840
-Está bien.
+00:05:15,023 --> 00:05:16,524
+Feliz cumpleaños.
 
 26
-00:03:35,006 --> 00:03:38,552
-Está bien. ¿Sabes qué?
-El tráiler va a arrancar.
+00:05:19,027 --> 00:05:20,194
+Mira eso.
 
 27
-00:03:38,719 --> 00:03:40,387
-Va a arrancar ahora.
+00:05:21,070 --> 00:05:23,531
+Eso aunque no lo creas,
+es tocineta vegetal.
 
 28
-00:03:40,554 --> 00:03:43,056
-Arrancará,
-e iremos hasta tu casa.
+00:05:23,698 --> 00:05:25,533
+No afecta el colesterol
 
 29
-00:03:43,223 --> 00:03:44,307
--¿Mi casa?
--Sí, tu casa.
+00:05:25,700 --> 00:05:28,286
+y no sentirás la diferencia.
 
 30
-00:03:44,474 --> 00:03:47,060
-Vamos a estacionarlo
-allí esta noche.
+00:05:29,162 --> 00:05:30,913
+¿A qué hora piensas llegar hoy?
 
 31
-00:03:47,227 --> 00:03:49,646
--Y mañana...
--¡No mi casa!
+00:05:31,080 --> 00:05:32,248
+Como siempre.
 
 32
-00:03:49,813 --> 00:03:53,442
-¡Sí! Maldición. Cállate.
+00:05:32,415 --> 00:05:34,542
+No quiero que hoy te exploten.
 
 33
-00:04:04,995 --> 00:04:08,540
-Después que arreglemos
-este asunto...
+00:05:34,709 --> 00:05:38,588
+Te pagan hasta las cinco,
+trabaja hasta esa hora y no más.
 
 34
-00:04:08,999 --> 00:04:10,834
-...nos separaremos.
+00:05:40,089 --> 00:05:41,591
+Hola.
 
 35
-00:04:11,001 --> 00:04:13,837
-Nuestras vidas
-jamás volverán a cruzarse.
+00:05:42,383 --> 00:05:44,427
+-Feliz cumpleaños.
+-Gracias.
 
 36
-00:04:14,004 --> 00:04:16,339
-Y no le contaremos esto a nadie.
+00:05:44,594 --> 00:05:46,471
+Te retrasaste... de nuevo.
 
 37
-00:04:16,506 --> 00:04:18,341
-¿Entendido?
+00:05:46,679 --> 00:05:49,265
+No había agua caliente...
+de nuevo.
 
 38
-00:04:20,886 --> 00:04:22,679
-¿Puedo hablar ahora?
+00:05:49,432 --> 00:05:51,309
+Te tengo una fácil solución:
 
 39
-00:04:23,680 --> 00:04:28,185
-¡Perfecto!
-Y es como si lo dijera dos veces.
+00:05:51,476 --> 00:05:56,105
+Te levantas temprano,
+y eres el primero en bañarte.
 
 40
-00:04:31,271 --> 00:04:34,024
-De acuerdo.
+00:05:56,272 --> 00:05:57,899
+Yo tengo una idea.
 
 41
-00:04:34,191 --> 00:04:36,026
-Muy bien.
+00:05:59,984 --> 00:06:03,321
+Compren un calentador nuevo.
 
 42
-00:04:41,531 --> 00:04:42,991
-¡Sí! ¡Sí!
+00:06:03,946 --> 00:06:08,284
+¿Qué tal esa idea, que he repetido
+miles de millones de veces?
 
 43
-00:04:48,038 --> 00:04:50,248
-Eso. Muy bien. Muy bien.
+00:06:10,745 --> 00:06:13,289
+-¿Tomaste la equinácea?
+-Sí.
 
 44
-00:04:50,707 --> 00:04:51,875
-Gracias.
+00:06:13,456 --> 00:06:15,416
+Creo que estoy mejor.
 
 45
-00:05:11,603 --> 00:05:13,522
-Demonios.
+00:06:15,583 --> 00:06:18,086
+¿Qué rayos es esto?
 
 46
-00:05:21,530 --> 00:05:24,616
-BREAKING BAD:
-LA PRIMERA TEMPORADA
+00:06:18,252 --> 00:06:19,462
+-¡Oye!
+-Tocineta vegetal.
 
 47
-00:05:24,866 --> 00:05:27,410
-El Gato en la Bolsa...
+00:06:19,629 --> 00:06:22,507
+Supongo que
+para cuidarnos del colesterol.
 
 48
-00:05:40,423 --> 00:05:42,259
-¿Walt?
+00:06:22,715 --> 00:06:26,427
+Yo no. Quiero la tocineta de verdad.
+No esta imitación.
 
 49
-00:05:44,427 --> 00:05:46,596
-¿Vas a salir?
+00:06:26,594 --> 00:06:28,221
+Lo siento. Cómetela.
 
 50
-00:05:55,021 --> 00:05:57,482
-Sí, en realidad.
+00:06:29,222 --> 00:06:33,851
+-Esto huele a curitas.
+-Lo siento. Cómetela.
 
 51
-00:06:09,286 --> 00:06:12,122
-¿Quieren oír algo gracioso?
+00:06:39,357 --> 00:06:43,277
+-¿Y cómo se siente ser viejo?
+-¿Cómo se siente ser un sabelotodo?
 
 52
-00:06:14,124 --> 00:06:16,877
-El jueves tuvimos
-un encuentro de profesores...
-
-53
-00:06:17,043 --> 00:06:20,714
-...y el tema era las fotos
-de los graduandos...
-
-54
-00:06:20,922 --> 00:06:23,508
-...e iniciamos una nueva costumbre
-el año pasado...
-
-55
-00:06:23,675 --> 00:06:26,636
-...permitiéndoles a los graduandos
-tomarse las fotos...
-
-56
-00:06:26,803 --> 00:06:29,014
-...con el fotógrafo de su preferencia.
-
-57
-00:06:29,180 --> 00:06:31,641
-Y no necesariamente...
-
-58
-00:06:31,808 --> 00:06:34,519
-...con el que contrate la escuela.
-Así que...
-
-59
-00:06:35,937 --> 00:06:39,357
-Bueno, como decía,
-algunas de las chicas...
-
-60
-00:06:39,524 --> 00:06:44,654
-...fueron a un sitio
-de fotos glamorosas.
-
-61
-00:06:44,821 --> 00:06:48,241
-Se las tomaron,
-y ahora nos trajeron esas fotos.
-
-62
-00:06:48,450 --> 00:06:50,368
-Joan Everman,
-tú la conoces...
-
-63
-00:06:50,535 --> 00:06:52,662
-...tuvo que revisar esas fotos
-y las rechazó...
-
-64
-00:06:52,829 --> 00:06:56,541
-...porque enseñaban
-el entreseno.
-
-65
-00:07:00,045 --> 00:07:02,505
-¿Quieres más panqueques,
-mi amor?
-
-66
-00:07:02,714 --> 00:07:04,674
-No. Estoy bien.
-
-67
-00:07:04,841 --> 00:07:06,009
-Bien.
-
-68
-00:07:06,176 --> 00:07:10,555
-Incluso las jovencitas
-de poco seno tienen entreseno.
-
-69
-00:07:10,722 --> 00:07:16,895
-Parece que es por un nuevo tipo
-de sostén, o algo.
-
-70
-00:07:17,354 --> 00:07:18,730
-El Wonderbra.
-
-71
-00:07:19,856 --> 00:07:22,025
-Es el Wonderbra.
-
-72
-00:07:22,275 --> 00:07:23,777
-¿Sí?
-
-73
-00:07:24,527 --> 00:07:26,571
-De acuerdo.
-
-74
-00:07:30,116 --> 00:07:33,453
-<i>Hola, has llamado a Walt,</i>
-<i>Skyler y Walter hijo.</i>
-
-75
-00:07:33,620 --> 00:07:37,040
-<i>No podemos atender.</i>
-<i>Por favor, deja tu mensaje.</i>
-
-76
-00:07:37,207 --> 00:07:40,585
-<i>Hola, señor White.</i>
-<i>Llamamos de ATT.</i>
-
-77
-00:07:40,752 --> 00:07:43,880
-<i>¿Está contento con su actual</i>
-<i>servicio de larga distancia?</i>
-
-78
-00:07:44,047 --> 00:07:47,133
-<i>Porque si no, me encantaría...</i>
-
-79
-00:07:47,300 --> 00:07:49,552
-<i>...hablarle lo antes posible...</i>
-
-80
-00:07:49,719 --> 00:07:51,596
-Hola, hola.
-Habla Walter White.
-
-81
-00:07:51,763 --> 00:07:53,807
-Dijo que estaba
-prácticamente muerto.
-
-82
-00:07:54,015 --> 00:07:55,642
-Que moriría enseguida.
-
-83
-00:07:55,809 --> 00:07:59,104
-Escuche, estoy desayunando
-con mi familia...
-
-84
-00:07:59,270 --> 00:08:02,232
-...y no me gustan estas llamadas
-de mercadeo.
-
-85
-00:08:02,399 --> 00:08:04,818
-<i>¡Qué lastima! ¿Adivine qué?</i>
-
-86
-00:08:05,026 --> 00:08:06,236
-<i>¡Todavía no está muerto!</i>
-
-87
-00:08:06,403 --> 00:08:08,113
-Apoyé la oreja contra el tráiler...
-
-88
-00:08:08,279 --> 00:08:11,324
-...y lo oí dando vueltas.
-
-89
-00:08:11,533 --> 00:08:14,786
-Creo que está despierto
-e intenta desatarse.
-
-90
-00:08:14,953 --> 00:08:17,122
-<i>¿Dónde está?</i>
-<i>¡Estoy volviéndome loco!</i>
-
-91
-00:08:17,288 --> 00:08:20,083
--Cálmate.
-<i>-¿Va a ayudarme a arreglar esto?</i>
-
-92
-00:08:20,250 --> 00:08:23,336
--Tenemos cabos sueltos.
--¡Cálmate!
-
-93
-00:08:23,545 --> 00:08:25,130
-Iré para allá después de clases.
-
-94
-00:08:25,296 --> 00:08:27,424
-<i>¿Después de clases?</i>
-<i>¡No me mienta!</i>
-
-95
-00:08:27,674 --> 00:08:29,592
-¡No vaya!
-Diga que está enfermo.
-
-96
-00:08:30,093 --> 00:08:32,429
-Escuche, no me conviene.
-
-97
-00:08:32,595 --> 00:08:34,264
-No estoy interesado.
-
-98
-00:08:34,431 --> 00:08:37,767
-Y le agradeceré
-que no vuelva a llamar.
-
-99
-00:08:37,934 --> 00:08:41,479
-Demonios.
-Esa gente es muy irritante.
-
-100
-00:08:45,608 --> 00:08:49,112
--Que tengas un buen día, cariño.
--Tú también, mamá.
-
-101
-00:08:49,279 --> 00:08:50,989
-Adiós, cariño.
-
-102
-00:08:55,618 --> 00:08:57,954
--Conduce con cuidado.
--Seguro.
-
-103
-00:09:09,841 --> 00:09:15,138
-<i>1, 4, 8, 3 al 3 al 3 al 6 al 9.</i>
-<i>Representando a la ABQ.</i>
-
-104
-00:09:15,305 --> 00:09:18,975
-<i>¿Qué pasa, perra?</i>
-<i>Déjalo tras el tono.</i>
-
-105
-00:09:33,990 --> 00:09:37,827
-Entonces, el término "quiral"...
-
-106
-00:09:37,994 --> 00:09:41,331
-...viene de la palabra griega
-"mano".
-
-107
-00:09:41,915 --> 00:09:47,504
-La idea es que, al igual que
-la mano izquierda y la derecha...
-
-108
-00:09:47,670 --> 00:09:52,175
-...son imágenes espejo la una de la
-otra, ¿sí? Idénticas, pero opuestas...
-
-109
-00:09:52,509 --> 00:09:55,220
-...también dos compuestos
-orgánicos pueden ser...
-
-110
-00:09:55,386 --> 00:09:59,182
-...imágenes espejo el uno del otro...
-
-111
-00:09:59,349 --> 00:10:01,351
-...a nivel molecular.
-
-112
-00:10:01,518 --> 00:10:05,188
-Pero, aunque parezcan iguales...
-
-113
-00:10:06,439 --> 00:10:08,691
-...no siempre se comportan
-de igual forma.
-
-114
-00:10:08,858 --> 00:10:11,027
-Por ejemplo...
-
-115
-00:10:13,696 --> 00:10:15,448
-Por ejemplo.
-
-116
-00:10:17,242 --> 00:10:19,786
-Lo siento. Por ejemplo...
-
-117
-00:10:19,953 --> 00:10:21,538
-...la Talidomida.
-
-118
-00:10:21,704 --> 00:10:26,459
-El isómero derecho
-de la droga Talidomida...
-
-119
-00:10:26,668 --> 00:10:28,586
-...es un buen medicamento...
-
-120
-00:10:28,753 --> 00:10:31,714
-...para la mujer embarazada
-ya que evita las náuseas.
-
-121
-00:10:31,881 --> 00:10:35,593
-Pero si por error se le da
-a la misma mujer embarazada...
-
-122
-00:10:35,760 --> 00:10:40,140
-...el isómero izquierdo
-de la Talidomida...
-
-123
-00:10:40,306 --> 00:10:45,979
-...su niño nacerá
-con horribles defectos físicos.
-
-124
-00:10:47,063 --> 00:10:50,567
-Que fue lo que ocurrió,
-exactamente, en los años 50.
-
-125
-00:10:50,733 --> 00:10:56,906
-Así pues, quiral,
-quiralidad: imágenes espejo.
-
-126
-00:10:57,073 --> 00:11:01,619
-Activo, inactivo.
-Bueno, malo.
-
-127
-00:11:04,956 --> 00:11:06,332
-Eso.
-
-128
-00:11:06,499 --> 00:11:09,335
--¿Sí, Ben?
--¿Esto va para el asesinato?
-
-129
-00:11:12,255 --> 00:11:13,339
-¿Qué?
-
-130
-00:11:13,506 --> 00:11:15,967
-¿Esto va para el examen?
-
-131
-00:11:19,262 --> 00:11:22,098
-La quiralidad. No, no.
-Bueno, tal vez. Tal vez.
-
-132
-00:11:22,265 --> 00:11:26,477
-Sí, pero prepararlo
-para el examen...
-
-133
-00:11:26,644 --> 00:11:28,938
-...no hace daño.
-
-134
-00:11:29,105 --> 00:11:31,357
-El conocimiento es poder.
-
-135
-00:11:43,453 --> 00:11:46,789
-ÁCIDO FLUORHÍDRICO
-
-136
-00:12:46,808 --> 00:12:49,435
-Ay, no. Ay, no.
-
-137
-00:12:56,943 --> 00:12:58,861
-Esto no es bueno.
-No es bueno.
-
-138
-00:13:17,463 --> 00:13:19,382
-¿Qué...?
-
-139
-00:13:39,485 --> 00:13:42,655
-¡Oye! ¡Oye!
-
-140
-00:13:42,864 --> 00:13:44,657
-¡Oye, tú!
-Escucha.
-
-141
-00:13:44,866 --> 00:13:46,576
-¡No, no, no!
-
-142
-00:13:50,747 --> 00:13:52,081
-¡Dios!
-
-143
-00:14:18,316 --> 00:14:19,859
-FinderSpyder
-Directorio Telefónico Inverso
-
-144
-00:14:22,320 --> 00:14:23,363
-Productos de Rastreo
-
-145
-00:14:37,001 --> 00:14:38,378
-Bien.
-
-146
-00:14:51,516 --> 00:14:54,394
-INTERESES GENERALES:
-¡MQQF, MQQF, MQQF, MQQF!
-
-147
-00:14:54,560 --> 00:14:56,521
-¿MQQF?
-
-148
-00:14:57,188 --> 00:14:59,023
-¿Qué es una MQQF?
-
-149
-00:14:59,190 --> 00:15:01,275
-EDUCACIÓN:
-Escuela Secundaria J.P. Wynne
-
-150
-00:15:01,442 --> 00:15:03,236
-Las CALLES, ¡TÚ!
-
-151
-00:15:18,876 --> 00:15:20,628
-¿Y ahora qué?
-
-152
-00:15:24,382 --> 00:15:26,384
-¿Qué hay del otro,
-el del tráiler?
-
-153
-00:15:26,551 --> 00:15:28,302
-¿Está...?
-
-154
-00:15:28,469 --> 00:15:29,637
--¿Estás seguro?
--Sí.
-
-155
-00:15:29,846 --> 00:15:31,389
-¿Del todo?
-
-156
-00:15:31,556 --> 00:15:34,225
--¡Vea por sí mismo!
--Buena idea.
-
-157
-00:15:34,392 --> 00:15:36,602
-¡Antes que ese
-también deambule por las calles!
-
-158
-00:15:36,769 --> 00:15:39,230
--¿Sabe qué? Estoy harto...
--¡Basta!
-
-159
-00:15:39,397 --> 00:15:40,773
-Solo...
-
-160
-00:15:40,940 --> 00:15:43,776
-Háblame del que está abajo.
-
-161
-00:15:44,277 --> 00:15:47,447
-Vamos. Algo. Empieza
-al menos por su nombre.
-
-162
-00:15:47,613 --> 00:15:48,948
-Krazy-8.
-
-163
-00:15:49,115 --> 00:15:51,742
-¿Krazy-8?
-¿Qué demonios significa eso?
-
-164
-00:15:51,909 --> 00:15:56,581
-No lo sé, ¿está bien? Es como...
-Como Krazy-8. No sé.
-
-165
-00:15:56,747 --> 00:15:59,667
-¿Y sueles trabajar con él?
-
-166
-00:15:59,876 --> 00:16:01,836
-No, no tanto con él.
-
-167
-00:16:02,003 --> 00:16:04,755
--Con su primo, principalmente.
--¿Su primo?
-
-168
-00:16:04,922 --> 00:16:07,758
--El que está en el tráiler.
--De acuerdo.
-
-169
-00:16:07,925 --> 00:16:10,470
-Krazy-8 está a un nivel superior.
-
-170
-00:16:10,636 --> 00:16:12,138
-¿Un nivel superior?
-
-171
-00:16:12,305 --> 00:16:15,975
-Sí. Son rangos de la calle.
-Más alto.
-
-172
-00:16:16,142 --> 00:16:19,020
-Usted sabe que hay un Starbucks
-en cada esquina, ¿no?
-
-173
-00:16:19,187 --> 00:16:22,857
-Krazy-8 es el que le vende
-los granos a Starbucks.
-
-174
-00:16:23,024 --> 00:16:24,650
-O sea, es distribuidor.
-
-175
-00:16:26,444 --> 00:16:30,281
-¿Él es como...?
-
-176
-00:16:30,448 --> 00:16:35,036
-En otras palabras, ¿qué reputación
-tiene en cuanto a la violencia?
-
-177
-00:16:35,703 --> 00:16:40,458
-Bueno, intentó matarnos
-a los dos, ayer. Ahí lo tiene.
-
-178
-00:16:40,625 --> 00:16:43,961
-Lo que intento decir es que
-él es distribuidor, ¿no?
-
-179
-00:16:44,128 --> 00:16:47,632
-Es un negociador,
-un hombre de negocios.
-
-180
-00:16:47,798 --> 00:16:50,009
-Por tanto, podría reaccionar...
-
-181
-00:16:50,176 --> 00:16:53,971
-...guiado por intereses mutuos, ¿no?
-
-182
-00:16:54,639 --> 00:16:55,681
-¿Qué?
-
-183
-00:16:55,848 --> 00:17:00,561
-¿Lo crees capaz
-de escuchar razones?
-
-184
-00:17:01,646 --> 00:17:04,482
-¿Qué clase de razones?
-Algo como: "Querido Krazy-8...
-
-185
-00:17:04,649 --> 00:17:08,361
-...si te dejo ir, ¿prometes no volver
-y matar a toda mi familia...
-
-186
-00:17:08,528 --> 00:17:10,905
-...con corbatas colombianas?"
-¿Habla de esas razones?
-
-187
-00:17:11,072 --> 00:17:14,867
-No, no tengo grandes esperanzas
-en lo que a eso se refiere.
-
-188
-00:17:21,165 --> 00:17:22,875
-¿Qué fue eso?
-
-189
-00:17:23,501 --> 00:17:25,044
-¿Qué fue qué?
-
-190
-00:17:32,385 --> 00:17:34,053
-Hay que atarlo.
-
-191
-00:17:34,220 --> 00:17:37,014
--¿Por qué no lo hicimos?
--Cielos.
-
-192
-00:17:37,181 --> 00:17:40,851
--Porque estaba inconsciente.
--¿Y si lo estaba fingiendo?
-
-193
-00:17:41,018 --> 00:17:45,356
-Si fuera yo, estaría
-haciéndome el inconsciente.
-
-194
-00:17:45,565 --> 00:17:50,027
-Y cuando no hubiera moros
-en la costa, estaría buscando armas.
-
-195
-00:17:50,194 --> 00:17:52,363
-Esperando para atacar.
-
-196
-00:18:16,304 --> 00:18:17,722
-Si fuera yo...
-
-197
-00:18:17,888 --> 00:18:20,433
-...y no pudiera
-encontrar un arma decente...
-
-198
-00:18:20,600 --> 00:18:24,270
-...me tumbaría
-y esperaría mi momento.
-
-199
-00:19:17,490 --> 00:19:20,451
-¿Ahora qué vamos a hacer?
-
-200
-00:19:24,205 --> 00:19:30,961
-Sigues preguntándome eso, como
-si pensaras que tengo una respuesta.
-
-201
-00:19:31,587 --> 00:19:34,006
--¡Tiene que hacer algo!
--¡Tenemos!
-
-202
-00:19:34,173 --> 00:19:37,468
-Tenemos que hacer algo,
-y acepto sugerencias.
-
-203
-00:19:37,635 --> 00:19:40,137
-Todo esto fue idea suya.
-
-204
-00:19:40,304 --> 00:19:42,139
-¡No te atrevas
-a echarme la culpa!
-
-205
-00:19:42,306 --> 00:19:45,643
-¡Tú trajiste a estos tipos!
-Es responsabilidad tuya.
-
-206
-00:19:45,810 --> 00:19:48,145
-Como si le hubiese rogado
-que cocinara metanfetaminas.
-
-207
-00:19:48,312 --> 00:19:52,733
-"Tipo más nerd que conozco,
-¿quiere cocinar cristal?" ¡Por favor!
-
-208
-00:19:52,900 --> 00:19:54,652
-Se lo pediría
-a mi abuelita de pañal...
-
-209
-00:19:54,819 --> 00:19:57,613
-...pero su silla de ruedas
-no cabe en el tráiler.
-
-210
-00:20:03,828 --> 00:20:06,831
-¿Qué hay del gas fosfato?
-
-211
-00:20:06,997 --> 00:20:09,500
-La fosfina. ¿Qué pasa?
-
-212
-00:20:09,667 --> 00:20:12,336
-¿Todavía puede matarlo?
-
-213
-00:20:12,503 --> 00:20:15,047
-¿Con una reacción tardía o algo?
-
-214
-00:20:17,758 --> 00:20:18,843
-No lo sé.
-
-215
-00:20:19,009 --> 00:20:21,512
-¿No es usted el científico?
-
-216
-00:20:21,679 --> 00:20:26,016
-No es el problema que
-necesita atención inmediata.
-
-217
-00:20:26,183 --> 00:20:29,603
-Tenemos un cadáver en el tráiler,
-y afuera hace calor.
-
-218
-00:20:29,770 --> 00:20:31,063
-¿Entiendes?
-
-219
-00:20:31,230 --> 00:20:34,525
-Y tenemos que hacer algo pronto...
-
-220
-00:20:34,692 --> 00:20:36,944
-...de manera
-que nadie lo encuentre.
-
-221
-00:20:37,153 --> 00:20:41,949
-La última parte es muy,
-muy importante.
-
-222
-00:20:42,408 --> 00:20:47,079
-Por lo tanto, a mí me parece...
-
-223
-00:20:47,246 --> 00:20:52,877
-...que lo mejor sería
-la descomposición química.
-
-224
-00:20:56,213 --> 00:20:59,175
-Disolverlo en un potente ácido.
-
-225
-00:21:05,890 --> 00:21:08,726
-Caray, eso es enfermizo.
-
-226
-00:21:09,727 --> 00:21:12,897
-No lo dirá en serio.
-
-227
-00:21:15,065 --> 00:21:16,817
-¿Lo dice en serio?
-
-228
-00:21:23,783 --> 00:21:25,743
-¿Quién va a hacer eso?
-
-229
-00:21:25,910 --> 00:21:27,828
-¡Y no me mire a mí!
-
-230
-00:21:30,331 --> 00:21:32,249
-Creo que lo haremos juntos.
-
-231
-00:21:32,416 --> 00:21:35,586
-No, señor White. No soy bueno
-con los cadáveres.
-
-232
-00:21:36,253 --> 00:21:41,008
-Estamos en esto
-mitad y mitad, ¿de acuerdo?
-
-233
-00:21:43,511 --> 00:21:49,099
-Creo que el camino
-más justo será...
-
-234
-00:21:49,266 --> 00:21:54,271
-...que uno de nosotros se encargue
-del tema del cadáver...
-
-235
-00:21:54,438 --> 00:22:00,778
-...y el otro se encargue del tema
-de Krazy-8.
-
-236
-00:22:07,868 --> 00:22:11,372
-En una situación como esta, no creo
-que sea mala idea simplemente...
-
-237
-00:22:11,539 --> 00:22:16,001
-...lanzar una moneda.
-
-238
-00:22:23,759 --> 00:22:27,388
--¿Cara o sello?
--Yo haré lo del ácido, ¿bien?
-
-239
-00:22:27,972 --> 00:22:30,348
-¿Cara o sello?
-
-240
-00:22:38,482 --> 00:22:41,318
-Cara. Cara.
-
-241
-00:22:58,919 --> 00:23:01,088
-¿Dos de tres?
-
-242
-00:23:17,730 --> 00:23:23,027
-<i>1, 4, 8, 3 al 3 al 3 al 6 al 9.</i>
-<i>Representando a la ABQ.</i>
-
-243
-00:23:23,235 --> 00:23:26,864
-<i>¿Qué hay, perra?</i>
-<i>Déjalo tras el tono.</i>
-
-244
-00:23:27,740 --> 00:23:30,576
-<i>Señor White, soy yo, conteste.</i>
-
-245
-00:23:30,743 --> 00:23:33,495
-<i>Tengo una pregunta</i>
-<i>sobre el contenedor.</i>
-
-246
-00:23:34,455 --> 00:23:37,499
-<i>¡Hola, señor White!</i>
-<i>Conteste.</i>
-
-247
-00:23:37,666 --> 00:23:40,002
--¿Sí?
--¿Qué tipo de plástico?
-
-248
-00:23:40,169 --> 00:23:43,255
-<i>Polietileno.</i>
-
-249
-00:23:43,839 --> 00:23:45,758
-¿Cómo iba a saberlo?
-
-250
-00:23:45,925 --> 00:23:47,425
-Porque te lo dije.
-
-251
-00:23:47,593 --> 00:23:54,308
-Busca en el fondo un triángulo...
-
-252
-00:23:54,475 --> 00:23:56,769
-...con las letras LDPE estampadas.
-
-253
-00:23:56,977 --> 00:23:58,854
-<i>Está moldeado en el plástico.</i>
-
-254
-00:23:59,021 --> 00:24:01,565
-Sí. LDPE. Bien, lo tengo.
-
-255
-00:24:01,774 --> 00:24:06,070
-No sé, esto no se ve resistente.
-
-256
-00:24:06,278 --> 00:24:08,781
-Cualquier ácido lo atravesaría.
-
-257
-00:24:09,281 --> 00:24:11,449
--El fluorhídrico no.
--¿Por qué no?
-
-258
-00:24:13,702 --> 00:24:17,957
-Oye, tú te has saltado,
-burlado...
-
-259
-00:24:18,123 --> 00:24:21,877
-...o masturbado en cada lección
-que he dado.
-
-260
-00:24:22,044 --> 00:24:25,297
-Por mí, tu educación
-en química se acabó.
-
-261
-00:24:25,589 --> 00:24:28,968
-De acuerdo.
-Sea un imbécil al respeto.
-
-262
-00:24:30,678 --> 00:24:35,683
-¿Ha hecho la cosa?
-
-263
-00:24:40,187 --> 00:24:43,899
-Ya sabes, me estoy preparando.
-
-264
-00:24:47,319 --> 00:24:51,156
-¿Sabe qué?
-Apuesto a que no se despierta.
-
-265
-00:24:52,157 --> 00:24:55,244
-Ni si lo lleva al hospital
-inmediatamente.
-
-266
-00:24:56,120 --> 00:24:58,706
-Ahora, si fuera yo,
-lo intentaría y pensaría...
-
-267
-00:24:58,872 --> 00:25:02,543
-...que le hago un favor.
-
-268
-00:25:47,629 --> 00:25:49,381
-Sí.
-
-269
-00:27:14,716 --> 00:27:16,468
-¿Quién anda ahí?
-
-270
-00:27:20,472 --> 00:27:23,225
-No juegues conmigo.
-¿Quién anda ahí?
-
-271
-00:27:27,479 --> 00:27:29,898
-Te veo.
-
-272
-00:27:33,068 --> 00:27:34,361
-¿Qué vas a hacer?
-
-273
-00:27:36,029 --> 00:27:37,114
-Oye.
-
-274
-00:27:38,574 --> 00:27:39,992
-¡Oye!
-
-275
-00:27:44,788 --> 00:27:46,498
-Oye.
-
-276
-00:27:47,124 --> 00:27:49,251
-Necesito agua.
-
-277
-00:27:50,210 --> 00:27:52,171
-Oye, hola.
-
-278
-00:27:53,422 --> 00:27:55,924
-Un poco de agua, por favor.
-
-279
-00:27:58,010 --> 00:27:59,720
-Por favor.
-
-280
-00:29:14,169 --> 00:29:16,171
-¿No te gusta la corteza?
-
-281
-00:29:27,933 --> 00:29:29,184
-¿Dónde está mi primo,
-Emilio?
-
-282
-00:29:34,314 --> 00:29:36,108
-¿Está muerto?
-
-283
-00:29:59,881 --> 00:30:02,175
-Soy un cobarde.
-
-284
-00:31:29,721 --> 00:31:34,434
-¡Oiga, señor White!
-¿Señor White?
-
-285
-00:31:35,394 --> 00:31:36,561
-Demonios.
-
-286
-00:31:40,232 --> 00:31:44,236
-¿Está fumando hierba?
-¡Santo cielo!
-
-287
-00:31:44,736 --> 00:31:47,155
-Un momento...
-¿Es mi hierba?
-
-288
-00:31:48,657 --> 00:31:52,786
-¿Qué demonios, amigo? Sí, sí, haga
-como si esta fuera su casa.
-
-289
-00:31:56,456 --> 00:32:00,252
--¿Qué compraste finalmente?
--Nada.
-
-290
-00:32:01,753 --> 00:32:05,799
-No hay contenedores lo bastante
-grandes como para un cadáver.
-
-291
-00:32:07,175 --> 00:32:10,720
-Pudiste haber comprado
-dos contenedores.
-
-292
-00:32:10,887 --> 00:32:14,766
-Y entonces...
-
-293
-00:32:15,142 --> 00:32:17,561
-...las piernas en uno,
-el torso en otro.
-
-294
-00:32:17,769 --> 00:32:20,564
-Por el cielo.
-
-295
-00:32:20,939 --> 00:32:24,151
-¿Y usted podría
-besarme el trasero?
-
-296
-00:32:32,409 --> 00:32:34,369
-Entonces...
-
-297
-00:32:35,620 --> 00:32:37,581
-...¿cómo le fue?
-
-298
-00:32:44,838 --> 00:32:48,258
--¿No lo hizo?
--Todavía.
-
-299
-00:32:48,425 --> 00:32:52,137
-¡Dios mío!
-
-300
-00:32:53,513 --> 00:32:56,308
-Maldita sea. Tengo que irme.
-
-301
-00:32:56,475 --> 00:32:59,394
-¿Qué? ¡No, no!
-¡Vuelva aquí!
-
-302
-00:32:59,561 --> 00:33:03,023
--Lo siento, mañana. Lo prometo.
--¿Mañana?
-
-303
-00:33:03,231 --> 00:33:05,317
-Tengo cita con el médico.
-Debo irme.
-
-304
-00:33:05,484 --> 00:33:08,904
-No te acerques a él.
-Está despierto.
-
-305
-00:33:11,740 --> 00:33:14,493
-¡Tiramos una moneda!
-
-306
-00:33:16,119 --> 00:33:18,538
-¡Tiramos una moneda!
-
-307
-00:33:23,835 --> 00:33:26,129
-¿Todo va bien?
-
-308
-00:33:26,421 --> 00:33:30,884
-Muy bien. Yo diría
-que vamos excelentemente.
-
-309
-00:33:33,470 --> 00:33:39,434
-¡Miren esa carita!
-¡Sonríe!
-
-310
-00:33:43,104 --> 00:33:45,690
-¿Quién lo quiere saber?
-
-311
-00:33:49,277 --> 00:33:51,154
-Es...
-
-312
-00:33:52,572 --> 00:33:53,657
-Sí.
-
-313
-00:33:53,865 --> 00:33:56,743
--Una niña.
--¿Una niña?
-
-314
-00:33:56,910 --> 00:33:59,996
--¿Está segura?
--Bastante segura.
-
-315
-00:34:03,875 --> 00:34:06,836
-¿Puedo decirte
-que es lo que yo deseaba?
-
-316
-00:34:07,003 --> 00:34:08,713
--¿Sí?
--Sí.
-
-317
-00:34:08,922 --> 00:34:11,925
-Recuerda que lo dijiste
-cuando empiece a tener citas.
-
-318
-00:34:13,134 --> 00:34:16,721
-Se ve fabulosa. Déjenme ver
-si tienen el examen de azúcar.
-
-319
-00:34:16,888 --> 00:34:20,433
-Vuelvo enseguida.
-
-320
-00:34:47,419 --> 00:34:49,713
-¿Quién es Jesse Pinkman?
-
-321
-00:34:56,469 --> 00:35:00,348
--¿Jesse...?
--Jesse Pinkman.
-
-322
-00:35:01,808 --> 00:35:04,728
-Llamó esta mañana.
-
-323
-00:35:04,936 --> 00:35:07,689
-Walt, no lo niegues, por favor.
-
-324
-00:35:07,856 --> 00:35:11,443
-Dice en su página MyShout
-que estudió en Wynne.
-
-325
-00:35:11,610 --> 00:35:14,487
--¿Fue alumno tuyo?
--Sí.
-
-326
-00:35:14,654 --> 00:35:18,241
-No es nadie.
-
-327
-00:35:19,534 --> 00:35:23,997
-¿Qué tiene que ver contigo?
-¿Por qué llama? ¿Qué secreto...
-
-328
-00:35:24,164 --> 00:35:29,044
-...pareces ocultar
-con ese drogadicto quemado?
-
-329
-00:35:31,713 --> 00:35:35,467
-Anoche no llegaste a casa
-hasta las 2:00 a.m. No me dijiste...
-
-330
-00:35:35,675 --> 00:35:41,139
-...dónde estuviste, te pasaste
-toda la noche en el baño, Walt.
-
-331
-00:35:41,348 --> 00:35:47,228
-Dime qué te pasa.
-¿No crees que debo saberlo?
-
-332
-00:35:50,523 --> 00:35:53,526
-¿Qué tienes
-con Jesse Pinkman?
-
-333
-00:35:58,073 --> 00:36:00,617
-Me vende hierba.
-
-334
-00:36:03,078 --> 00:36:07,999
--¿Te vende hierba?
--Marihuana, sí.
-
-335
-00:36:08,166 --> 00:36:12,712
-No mucha.
-Es decir, no sé.
-
-336
-00:36:14,089 --> 00:36:16,424
-Pero me gusta.
-
-337
-00:36:16,591 --> 00:36:21,513
-¿Te has vuelto loco?
-¿Qué, tienes 16 años?
-
-338
-00:36:21,680 --> 00:36:26,893
-Tu cuñado es agente de la DEA.
-¿Qué te pasa?
-
-339
-00:36:27,310 --> 00:36:31,022
-Mira, Skyler...
-
-340
-00:36:34,359 --> 00:36:38,905
-...es solo que no he sido
-el mismo últimamente.
-
-341
-00:36:39,656 --> 00:36:44,160
--¿Sí? Gracias por darte cuenta.
--No he sido el mismo últimamente...
-
-342
-00:36:44,327 --> 00:36:46,454
-...pero te quiero.
-
-343
-00:36:47,038 --> 00:36:52,377
-Nada ha cambiado en eso
-y nada lo hará cambiar.
-
-344
-00:36:52,585 --> 00:36:55,588
-Pero ahora, lo que necesito...
-
-345
-00:36:55,755 --> 00:37:00,051
-...es que me dejes en paz.
-
-346
-00:37:03,096 --> 00:37:07,100
-¿Puedes hacerlo?
-¿Lo harás por mí, cariño?
-
-347
-00:37:07,267 --> 00:37:12,731
-¿Podrás, por favor,
-por esta vez, dejarme tranquilo?
-
-348
-00:37:13,273 --> 00:37:14,774
-Ya sabes.
-
-349
-00:37:15,108 --> 00:37:19,446
-Te lo agradecería.
-De verdad que sí.
-
-350
-00:37:39,299 --> 00:37:40,675
-¡Basta!
-
-351
-00:37:51,686 --> 00:37:54,981
-Terminaremos en 15 minutos.
-
-352
-00:38:44,739 --> 00:38:47,617
-Es solo carne. Eso es todo.
-Un trozo de carne.
-
-353
-00:38:54,249 --> 00:38:56,709
-¡Dios mío!
-
-354
-00:39:00,672 --> 00:39:02,340
-Está bien, está bien.
-
-355
-00:39:02,549 --> 00:39:06,886
-Tranquilo, tranquilo.
-Todo está bien.
-
-356
-00:39:07,053 --> 00:39:12,225
-Todo bien.
-Es solo un trozo de carne.
-
-357
-00:39:34,581 --> 00:39:35,748
-¡Disculpe!
-
-358
-00:39:37,208 --> 00:39:42,797
-Disculpa. Tú. Sí, tú.
-¿Puedo hablar contigo?
-
-359
-00:39:45,633 --> 00:39:47,677
-¡Es propiedad privada!
-
-360
-00:39:47,886 --> 00:39:50,680
--Solo un minuto. Quiero hablarte.
--No, no me interesa. Salga.
-
-361
-00:39:50,889 --> 00:39:54,934
-¡No me toques! ¡No me toques!
-
-362
-00:39:55,143 --> 00:39:57,228
-Bien. Está bien.
-Nada de tocar. Sin tocar.
-
-363
-00:39:57,395 --> 00:40:00,106
-Señora, lo que usted venda,
-no me interesa, tú.
-
-364
-00:40:00,273 --> 00:40:06,988
-Mi nombre es Skyler White, tú.
-Mi esposo es Walter White, ¿tú?
-
-365
-00:40:08,406 --> 00:40:10,116
-Me lo contó todo.
-
-366
-00:40:10,783 --> 00:40:13,328
--¿En serio?
--Así es.
-
-367
-00:40:13,620 --> 00:40:19,792
-Y, Jesse, ¿sabes?
-Mi cuñado es agente de la DEA...
-
-368
-00:40:19,959 --> 00:40:25,840
-...y no dudaré en llamarlo,
-si tengo que hacerlo. ¿Entendido?
-
-369
-00:40:26,633 --> 00:40:30,136
-Esta es tu primera
-y única advertencia.
-
-370
-00:40:30,345 --> 00:40:34,390
-No le vendas más marihuana
-a mi esposo.
-
-371
-00:40:36,559 --> 00:40:40,521
--Está bien.
--No llames a mi casa otra vez.
-
-372
-00:40:40,688 --> 00:40:45,234
-Aléjate de él.
-O lo lamentarás.
-
-373
-00:40:46,527 --> 00:40:50,782
--¿Me entendiste?
--Sí, eso creo.
-
-374
-00:40:50,949 --> 00:40:54,702
-No más marihuana.
-Puedo entenderlo.
-
-375
-00:40:55,161 --> 00:40:58,247
-Puedes entenderlo.
-Fantástico.
-
-376
-00:41:09,050 --> 00:41:12,178
-No es de mi incumbencia,
-pero deberías buscar...
-
-377
-00:41:12,345 --> 00:41:14,347
-...otro tipo de trabajo.
-
-378
-00:41:14,931 --> 00:41:16,557
-De acuerdo.
-
-379
-00:42:10,403 --> 00:42:14,157
-Sí, sí, sí.
-Vamos a tu casa.
-
-380
-00:42:15,116 --> 00:42:21,497
-Tiene mucho sentido. Vamos a echar
-a perder a tu casa...
-
-381
-00:42:21,664 --> 00:42:26,461
-...para que no quieras dormir una
-noche más allá. Claro, ¿por qué no?
-
-382
-00:42:31,299 --> 00:42:34,802
-¿Y qué tal si envío
-a la psicópata de mi esposa...
-
-383
-00:42:34,969 --> 00:42:37,764
-...para fastidiarte y amenazarte?
-
-384
-00:42:37,930 --> 00:42:39,891
-Sería divertidísimo.
-
-385
-00:42:40,058 --> 00:42:42,393
-Y el asesino en el sótano...
-
-386
-00:42:42,560 --> 00:42:45,688
-...que es de toda
-mi responsabilidad...
-
-387
-00:42:45,855 --> 00:42:49,108
-...dejémoslo vivir allá abajo.
-
-388
-00:42:49,275 --> 00:42:54,864
-Y, no sé, asegúrate
-de darle de comer, tres veces al día.
-
-389
-00:42:56,449 --> 00:43:01,120
-Claro, ¿por qué no? Eso sería
-fantástico. Gracias por la oportunidad.
-
-390
-00:43:01,579 --> 00:43:06,000
-Siempre soñé con,
-no sé, disolver cuerpos.
-
-391
-00:43:29,190 --> 00:43:31,651
-¿Tiene un hermano en la DEA?
-
-392
-00:43:35,822 --> 00:43:37,156
--¿Qué?
--Dijo que...
-
-393
-00:43:37,323 --> 00:43:42,036
-...solo daría una vuelta. ¿Sí o no?
-¿Tiene un hermano en la DEA?
-
-394
-00:43:42,662 --> 00:43:46,874
--Cuñado.
--Eso me tranquiliza.
-
-395
-00:43:47,083 --> 00:43:48,251
-¿De dónde sacaste eso?
-
-396
-00:43:48,835 --> 00:43:52,338
-Su mujer me lo dijo, cuando
-vino a meterse en mis asuntos.
-
-397
-00:43:52,672 --> 00:43:56,425
-Sí. Así fue. Casi me atrapa
-moviendo a Emilio.
-
-398
-00:43:57,426 --> 00:43:59,720
-Bien que lleva usted
-los pantalones en la familia.
-
-399
-00:44:00,263 --> 00:44:02,974
-¿Y por qué le dijo
-que yo le vendía marihuana?
-
-400
-00:44:04,559 --> 00:44:06,978
-Porque, de alguna manera,
-me pareció preferible...
-
-401
-00:44:07,145 --> 00:44:11,607
-...a decirle que hago metanfetaminas
-y que maté a un hombre.
-
-402
-00:44:20,199 --> 00:44:21,659
-¿Es eso lo que creo?
-
-403
-00:44:21,868 --> 00:44:25,538
-Sí, me fumé una bola. ¿Y qué?
-Mi casa, mis normas.
-
-404
-00:44:26,122 --> 00:44:28,040
-No, no, no.
-No me venga con eso.
-
-405
-00:44:28,207 --> 00:44:32,753
-Hice mi parte. Me ocupé de Emilio,
-mientras que usted...
-
-406
-00:44:32,920 --> 00:44:35,423
-...aún se decide.
-
-407
-00:44:35,590 --> 00:44:37,550
-Yo tengo el verdadero
-trabajo horrible.
-
-408
-00:44:37,717 --> 00:44:39,802
-¿Quiere hablar de horrible?
-
-409
-00:44:39,969 --> 00:44:44,140
-Intente subir 90 kilogramos
-de hediondez por las escaleras.
-
-410
-00:44:44,307 --> 00:44:46,559
-Apenas pude llegar a la bañera.
-
-411
-00:44:47,018 --> 00:44:50,188
-¿Bañera? ¿Cómo que la bañera?
-
-412
-00:44:50,396 --> 00:44:52,982
-¡Esa es otra!
-¿Para qué mandarme...
-
-413
-00:44:53,149 --> 00:44:55,484
-...a buscar un estúpido
-contenedor de plástico...
-
-414
-00:44:55,651 --> 00:44:57,904
-...cuando tengo una bañera
-ideal para el trabajo?
-
-415
-00:45:01,616 --> 00:45:04,076
-¡Santo cielo!
-
-416
-00:45:04,827 --> 00:45:06,787
-Oiga. ¡Oiga!
-
-417
-00:46:01,467 --> 00:46:05,054
-Perdona, ¿qué me preguntaste?
-¡Ah, sí!
-
-418
-00:46:05,221 --> 00:46:09,475
-Ese estúpido contenedor de
-plástico que te pedí compraras.
-
-419
-00:46:09,642 --> 00:46:13,271
-El ácido fluorhídrico
-no se come el plástico.
-
-420
-00:46:13,479 --> 00:46:19,986
-Sin embargo, disuelve metal,
-piedra, cristal, cerámica.
-
-421
-00:46:20,152 --> 00:46:22,321
-Fue por eso.
-
-422
-00:46:39,171 --> 00:46:41,299
-Muy bien, aquí vamos.
-
-423
-00:46:48,180 --> 00:46:50,016
+00:06:44,153 --> 00:06:45,822
 Muy bien.
 
+53
+00:06:47,448 --> 00:06:49,117
+Cómete la tocineta.
+
+54
+00:07:08,177 --> 00:07:09,887
+-¿Estás listo?
+-Sí, estoy bien.
+
+55
+00:07:10,054 --> 00:07:13,015
+-Bien, te veo en la casa.
+-Está bien, nos vemos.
+
+56
+00:07:16,686 --> 00:07:18,396
+Química.
+
+57
+00:07:18,563 --> 00:07:21,315
+¿Es el estudio de qué?
+
+58
+00:07:22,650 --> 00:07:24,193
+¿Nadie?
+
+59
+00:07:25,528 --> 00:07:26,904
+Ben.
+
+60
+00:07:27,071 --> 00:07:29,866
+-Químicos.
+-Químicos.
+
+61
+00:07:30,032 --> 00:07:32,410
+No.
+
+62
+00:07:32,577 --> 00:07:35,037
+La química es...
+
+63
+00:07:35,204 --> 00:07:40,418
+Técnicamente, la química es
+el estudio de la materia.
+
+64
+00:07:40,585 --> 00:07:43,713
+Pero yo prefiero verla
+como el estudio de los cambios.
+
+65
+00:07:43,880 --> 00:07:46,549
+Analicen esto:
+
+66
+00:07:46,716 --> 00:07:48,259
+Los electrones...
+
+67
+00:07:48,426 --> 00:07:50,011
+...cambian...
+
+68
+00:07:50,720 --> 00:07:52,180
+...su nivel de energía.
+
+69
+00:07:52,346 --> 00:07:54,223
+Las moléculas...
+
+70
+00:07:54,390 --> 00:07:57,226
+...cambian sus enlaces.
+
+71
+00:07:57,810 --> 00:08:02,523
+Los elementos se combinan
+y se transforman en compuestos.
+
+72
+00:08:02,732 --> 00:08:05,401
+Eso es la vida misma, ¿verdad?
+
+73
+00:08:05,568 --> 00:08:08,196
+Es la constante, el ciclo:
+
+74
+00:08:08,362 --> 00:08:13,242
+Solución, disolución,
+una y otra vez.
+
+75
+00:08:13,409 --> 00:08:18,414
+Es crecimiento, descomposición,
+y luego, transformación.
+
+76
+00:08:20,833 --> 00:08:24,420
+Es realmente fascinante.
+
+77
+00:08:29,884 --> 00:08:31,385
+¡Chad!
+
+78
+00:08:32,720 --> 00:08:34,972
+¿Tu mesa tiene algún
+desperfecto?
+
+79
+00:08:37,600 --> 00:08:40,728
+Bien, los enlaces iónicos.
+
+80
+00:08:49,654 --> 00:08:51,614
+¿Terminaste?
+
+81
+00:08:53,866 --> 00:08:57,453
+Enlaces iónicos,
+Capítulo VI.
+
+82
+00:09:08,881 --> 00:09:11,467
+Uno, dos, tres son 10,
+y 10 son 20.
+
+83
+00:09:11,634 --> 00:09:12,635
+Aquí tiene su recibo.
+
+84
+00:09:12,802 --> 00:09:15,179
+Dele esto al que lavó su auto.
+
+85
+00:09:15,388 --> 00:09:17,640
+Gracias. Vuelva por aquí.
+
+86
+00:09:29,068 --> 00:09:32,196
+No viene. Dice que renuncia.
+
+87
+00:09:32,822 --> 00:09:34,365
+Yo atenderé la caja.
+
+88
+00:09:34,865 --> 00:09:37,326
+Bogdan, no.
+Ya hablamos de eso.
+
+89
+00:09:37,493 --> 00:09:39,996
+Me falta personal, Walter.
+¿Qué voy a hacer?
+
+90
+00:09:42,873 --> 00:09:44,584
+Walter...
+
+91
+00:09:46,002 --> 00:09:48,004
+¿Qué voy a hacer?
+
+92
+00:10:08,065 --> 00:10:10,401
+Hola, Sr. White.
+
+93
+00:10:11,193 --> 00:10:15,072
+-Haga brillar esas llantas, ¿no?
+-Dios mío.
+
+94
+00:10:15,239 --> 00:10:17,783
+No vas a creer quién
+está lavando el auto de Chad.
+
+95
+00:10:17,992 --> 00:10:19,869
+Sr. White.
+
+96
+00:10:20,036 --> 00:10:21,203
+De Química.
+
+97
+00:10:41,140 --> 00:10:43,184
+¡Sorpresa!
+
+98
+00:10:43,726 --> 00:10:45,102
+¡Feliz cumpleaños, Papá!
+
+99
+00:10:45,269 --> 00:10:47,480
+¡Feliz cumpleaños!
+
+100
+00:10:48,731 --> 00:10:52,526
+-Qué tarde has llegado.
+-¡Feliz cumpleaños!
+
+101
+00:10:52,693 --> 00:10:57,573
+En serio, Skyler,
+no tienes nada de barriga.
+
+102
+00:10:57,740 --> 00:10:59,492
+Te ves maravillosa.
+
+103
+00:10:59,659 --> 00:11:03,496
+-No se le nota nada, ¿verdad?
+-Se le nota un poquito.
+
+104
+00:11:04,580 --> 00:11:07,249
+Carmen, ella es Marie,
+mi hermana.
+
+105
+00:11:07,416 --> 00:11:09,585
+-Un placer conocerte.
+-Hola.
+
+106
+00:11:10,795 --> 00:11:13,672
+Glock .22,
+ésta es la que llevo a diario.
+
+107
+00:11:13,839 --> 00:11:16,675
+A menos que estés hablando
+de balas reforzadas
+
+108
+00:11:16,842 --> 00:11:18,469
+olvídate de las 9mm.
+
+109
+00:11:18,636 --> 00:11:21,472
+Una vez vi una rebotar
+de un parabrisas.
+
+110
+00:11:21,639 --> 00:11:23,599
+-Porque tú estabas disparando.
+-Oye.
+
+111
+00:11:24,308 --> 00:11:27,311
+Si vas a llevar un arma,
+tiene que ser potente.
+
+112
+00:11:27,478 --> 00:11:29,271
+Calibre .40.
+
+113
+00:11:30,106 --> 00:11:31,732
+-Es fantástica.
+-¿Verdad que sí?
+
+114
+00:11:31,899 --> 00:11:35,861
+-Sí. Papá, ven a ver esto.
+-Ya la veo.
+
+115
+00:11:36,028 --> 00:11:38,447
+-¡Vamos, tómala!
+-Tómala, Walt.
+
+116
+00:11:40,408 --> 00:11:44,370
+-Es pesada.
+-Por eso contratan a hombres.
+
+117
+00:11:45,621 --> 00:11:47,081
+No va a morderte.
+
+118
+00:11:47,248 --> 00:11:50,835
+Te pareces a Keith Richards
+con un vaso de leche en la mano.
+
+119
+00:11:52,211 --> 00:11:54,797
+Oye, Walt.
+¡Oigan, vengan todos!
+
+120
+00:11:54,964 --> 00:11:58,801
+¡Vamos a brindar por mi cuñado!
+Ven acá.
+
+121
+00:11:59,260 --> 00:12:03,347
+Walt, tienes un cerebro enorme
+del tamaño de Wisconsin.
+
+122
+00:12:03,514 --> 00:12:05,891
+Pero no lo tomaremos
+en tu contra.
+
+123
+00:12:06,684 --> 00:12:08,436
+Porque tienes un corazón noble.
+
+124
+00:12:08,644 --> 00:12:11,147
+Porque tienes un corazón noble.
+Todos te queremos.
+
+125
+00:12:11,313 --> 00:12:13,899
+¡Señores, por Walt!
+¡Nastrovia!
+
+126
+00:12:18,988 --> 00:12:21,157
+Rayos. Pongan el canal 3.
+
+127
+00:12:22,825 --> 00:12:24,118
+INCAUTACIÓN DE LABORATORIO
+
+128
+00:12:24,285 --> 00:12:26,871
+<i>Detuvimos a tres individuos</i>
+<i>y los dejamos encarcelados.</i>
+
+129
+00:12:27,079 --> 00:12:29,665
+<i>Me enorgullece decir</i>
+<i>que el profesionalismo</i>
+
+130
+00:12:29,832 --> 00:12:33,127
+<i>de mis compañeros</i>
+<i>de Alburquerque</i>
+
+131
+00:12:33,294 --> 00:12:37,673
+<i>permitió retirar de las calles</i>
+<i>una gran cantidad de metanfetamina.</i>
+
+132
+00:12:37,840 --> 00:12:39,675
+-<i>¿Hubo disparos?</i>
+-<i>No, señora.</i>
+
+133
+00:12:39,842 --> 00:12:41,886
+<i>Los tomamos por sorpresa.</i>
+
+134
+00:12:42,094 --> 00:12:44,680
+Caray, la televisión
+sí que te añade cuatro kilos.
+
+135
+00:12:44,889 --> 00:12:46,015
+¿Cuatro kilos?
+
+136
+00:12:46,182 --> 00:12:48,851
+Siéntense aquí, los dos.
+
+137
+00:12:49,018 --> 00:12:51,103
+-¡Hank!
+-¿Qué pasa?
+
+138
+00:12:51,687 --> 00:12:53,981
+Perdona, tú no lo viste.
+
+139
+00:12:54,398 --> 00:12:55,649
+Encantador.
+
+140
+00:12:55,816 --> 00:12:59,820
+<i>...claro que es una operación</i>
+<i>en curso, bien organizada...</i>
+
+141
+00:12:59,987 --> 00:13:02,531
+-¿Cuánto hay ahí?
+-Unos $700 mil.
+
+142
+00:13:02,698 --> 00:13:03,991
+Fue una buena redada.
+
+143
+00:13:04,158 --> 00:13:07,036
+<i>Es un día de fiesta</i>
+<i>para Alburquerque</i>
+
+144
+00:13:07,203 --> 00:13:10,039
+<i>haber logrado mellar así</i>
+<i>el tráfico local de drogas.</i>
+
+145
+00:13:10,206 --> 00:13:13,334
+Pero esa cantidad de efectivo
+es poco común, ¿no?
+
+146
+00:13:14,126 --> 00:13:19,006
+Es la cifra mayor incautada. Es dinero
+fácil. Hasta que los atrapamos.
+
+147
+00:13:19,507 --> 00:13:22,259
+Walter, tú solo dime
+y te llevo conmigo a una redada.
+
+148
+00:13:22,426 --> 00:13:24,762
+Ver una redada
+de un laboratorio de metanfetamina.
+
+149
+00:13:24,929 --> 00:13:26,889
+Así le pones pimienta a tu vida.
+
+150
+00:13:27,515 --> 00:13:29,725
+Sí, un día de estos.
+
+151
+00:13:38,526 --> 00:13:40,277
+¿Cuál es?
+
+152
+00:13:40,444 --> 00:13:44,740
+El jarro faux-Lalique
+que compré en Super-Swap.
+
+153
+00:13:49,745 --> 00:13:50,746
+¿Cómo va?
+
+154
+00:13:50,913 --> 00:13:55,167
+Bueno, estoy dentro del margen
+y me quedan dos minutos.
+
+155
+00:14:02,174 --> 00:14:03,926
+¿Qué pasa?
+
+156
+00:14:04,093 --> 00:14:06,470
+Dime tú, cumpleañero.
+
+157
+00:14:09,056 --> 00:14:11,809
+¿Qué pasa con el sábado?
+
+158
+00:14:12,476 --> 00:14:15,312
+Lavado de auto.
+Bogdan dice que me necesita.
+
+159
+00:14:15,479 --> 00:14:19,817
+-¿Hasta qué hora? ¿Mediodía?
+-Probablemente 2.
+
+160
+00:14:19,984 --> 00:14:22,444
+¿Y después de eso?
+
+161
+00:14:24,071 --> 00:14:25,739
+De hecho...
+
+162
+00:14:26,448 --> 00:14:30,911
+...quería ir a Los Alamos.
+Tienen esta...
+
+163
+00:14:31,078 --> 00:14:34,915
+El Centro de Visitas
+tiene una exhibición que es...
+
+164
+00:14:35,082 --> 00:14:37,835
+-¿No vas a pintar?
+-No, voy a pintar.
+
+165
+00:14:38,627 --> 00:14:40,963
+Es solo que esta...
+
+166
+00:14:41,130 --> 00:14:46,510
+Sabes, esta exhibición de fotos
+del Mars-rover son...
+
+167
+00:14:46,844 --> 00:14:50,139
+El detalle es considerado
+impresionante.
+
+168
+00:14:50,306 --> 00:14:52,975
+Realmente necesito
+que pintes en algún momento.
+
+169
+00:14:53,142 --> 00:14:55,311
+Mientras más pronto
+esa pieza esté lista...
+
+170
+00:14:55,477 --> 00:14:56,478
+Lo sé.
+
+171
+00:14:56,645 --> 00:14:59,815
+Lo haría yo misma, pero
+tú no me quieres sobre la escalera.
+
+172
+00:14:59,982 --> 00:15:02,359
+-Pintaré.
+-Está bien.
+
+173
+00:15:05,362 --> 00:15:08,490
+-¿Qué ocurre allá abajo?
+-No, es...
+
+174
+00:15:08,657 --> 00:15:10,826
+¿Se durmió?
+
+175
+00:15:11,827 --> 00:15:14,455
+No pasa nada. Él solo...
+
+176
+00:15:14,622 --> 00:15:17,791
+Tú sabes. Tienes que tener cuidado
+con el bebé y...
+
+177
+00:15:17,958 --> 00:15:21,211
+No te preocupes por el bebé,
+esto es para ti.
+
+178
+00:15:21,378 --> 00:15:25,507
+Solo lo estás haciendo tú esta noche.
+
+179
+00:15:25,841 --> 00:15:28,761
+Cierra tus ojos
+
+180
+00:15:29,053 --> 00:15:31,764
+relájate y deja que...
+
+181
+00:15:34,516 --> 00:15:37,186
+-Cierra tus ojos.
+-Está bien.
+
+182
+00:15:37,561 --> 00:15:39,271
+Muy bien.
+
+183
+00:15:40,773 --> 00:15:42,524
+Ahí lo tienes.
+
+184
+00:15:42,816 --> 00:15:44,401
+Así es.
+
+185
+00:15:44,818 --> 00:15:46,904
+Eso es.
+
+186
+00:15:47,196 --> 00:15:49,823
+Así se hace.
+
+187
+00:15:49,990 --> 00:15:52,034
+Sigue así.
+
+188
+00:15:52,368 --> 00:15:54,536
+Sigue así.
+
+189
+00:15:55,037 --> 00:15:57,539
+Sigue así.
+
+190
+00:15:58,040 --> 00:16:02,378
+Sigue... ¡Sí! Cincuenta y seis.
+
+191
+00:16:52,928 --> 00:16:56,390
+Esto es vergonzoso.
+Estoy bien, de verdad.
+
+192
+00:16:57,224 --> 00:16:58,934
+Es solo un virus que anda por ahí.
+
+193
+00:16:59,101 --> 00:17:01,478
+Primero fue mi esposa, luego mi hijo,
+y ahora yo.
+
+194
+00:17:01,645 --> 00:17:05,983
+Es solo... es solo un resfriado.
+
+195
+00:17:06,150 --> 00:17:07,943
+Puede que tenga
+el nivel de azúcar bajo.
+
+196
+00:17:08,110 --> 00:17:11,447
+No tomé un buen desayuno hoy.
+En serio.
+
+197
+00:17:11,613 --> 00:17:14,616
+Oye, ¿me puedes hacer un favor?
+¿Puedes...
+
+198
+00:17:14,783 --> 00:17:16,785
+...dejarme en algún lugar?
+
+199
+00:17:18,287 --> 00:17:20,080
+No, lo siento.
+
+200
+00:17:20,789 --> 00:17:23,292
+Es solo que no tengo
+muy buen seguro.
+
+201
+00:17:23,459 --> 00:17:25,294
+Puede tomar aire para mí.
+
+202
+00:17:31,800 --> 00:17:34,136
+¿No hay nadie a quien
+quiera contactar?
+
+203
+00:17:34,303 --> 00:17:36,513
+No. Dios, no.
+
+204
+00:17:36,680 --> 00:17:38,932
+Inclínese para adelante por favor.
+
+205
+00:17:41,769 --> 00:17:46,398
+-¿Sr. White, fuma?
+-No, nunca.
+
+206
+00:17:48,108 --> 00:17:49,401
+¿Por qué preguntas?
+
+207
+00:18:29,191 --> 00:18:31,026
+Sr. White...
+
+208
+00:18:31,860 --> 00:18:33,695
+¡Sr. White...!
+
+209
+00:18:34,863 --> 00:18:36,073
+¿Sí?
+
+210
+00:18:37,366 --> 00:18:39,451
+¿Ha entendido
+lo que acabo de decirle?
+
+211
+00:18:40,369 --> 00:18:41,662
+Sí.
+
+212
+00:18:41,829 --> 00:18:44,665
+Cáncer de pulmón, inoperable.
+
+213
+00:18:46,458 --> 00:18:51,547
+Perdone, pero tengo que estar
+seguro de que entendió bien.
+
+214
+00:18:52,005 --> 00:18:58,011
+En el mejor de los casos, con quimioterapia,
+podría vivir unos dos años más.
+
+215
+00:18:59,555 --> 00:19:01,390
+Es que...
+
+216
+00:19:01,557 --> 00:19:04,226
+...tiene una mancha
+de mostaza en...
+
+217
+00:19:05,894 --> 00:19:08,730
+...tiene mostaza ahí, ahí mismo.
+
+218
+00:19:08,897 --> 00:19:10,524
+Justo ahí.
+
+219
+00:19:19,616 --> 00:19:21,577
+Mi registro muestra que lo pagué
+
+220
+00:19:21,743 --> 00:19:24,746
+y realmente no creo que
+debamos alguna multa por...
+
+221
+00:19:24,997 --> 00:19:30,085
+Muy bien. Verificaré con
+el banco y la oficina postal.
+
+222
+00:19:30,252 --> 00:19:32,546
+Quizá se perdió en el correo.
+
+223
+00:19:32,713 --> 00:19:35,757
+Sí, lo revisaremos. Muy bien.
+
+224
+00:19:35,924 --> 00:19:37,092
+Gracias.
+
+225
+00:19:40,095 --> 00:19:41,763
+Hola.
+
+226
+00:19:41,930 --> 00:19:43,515
+Hola.
+
+227
+00:19:46,101 --> 00:19:49,438
+¿Usaste la tarjeta MasterCard el mes pasado?
+
+228
+00:19:49,605 --> 00:19:52,649
+¿Gastaste $15,88 en Staples?
+
+229
+00:19:58,614 --> 00:20:00,532
+Necesitábamos papel
+para la impresora.
+
+230
+00:20:01,241 --> 00:20:04,286
+Walt, la MasterCard
+es la que nunca usamos.
+
+231
+00:20:05,287 --> 00:20:06,747
+Está bien.
+
+232
+00:20:07,331 --> 00:20:10,417
+¿Y qué tal te fue hoy?
+
+233
+00:20:11,627 --> 00:20:13,420
+Oh, ya sabes.
+
+234
+00:20:14,546 --> 00:20:16,548
+No sé, me fue...
+
+235
+00:20:19,176 --> 00:20:20,677
+...bien.
+
+236
+00:20:47,788 --> 00:20:50,165
+Oye, Walter.
+
+237
+00:20:50,332 --> 00:20:51,833
+Walter.
+
+238
+00:20:52,000 --> 00:20:55,671
+¡Walter! Me falta personal.
+Hace falta que laves unos autos.
+
+239
+00:20:55,837 --> 00:20:56,964
+-Vamos.
+-¿Qué?
+
+240
+00:20:57,130 --> 00:20:59,174
+Hace falta
+que laves unos autos.
+
+241
+00:20:59,341 --> 00:21:01,677
+¿Vienes a trabajar
+o a contemplar el cielo?
+
+242
+00:21:01,843 --> 00:21:03,804
+Vamos. Anda.
+
+243
+00:21:05,639 --> 00:21:07,140
+Vamos, hombre.
+
+244
+00:21:07,307 --> 00:21:08,809
+Hazlo tú, Bogdan.
+
+245
+00:21:08,976 --> 00:21:12,813
+-¿Qué?
+-¡Dije que lo hagan tú y tus cejas!
+
+246
+00:21:17,526 --> 00:21:19,486
+¡Lava esto!
+
+247
+00:22:20,714 --> 00:22:23,967
+Hola, Hank, es Walt.
+
+248
+00:22:24,176 --> 00:22:26,762
+No te desperté, ¿no?
+
+249
+00:22:26,928 --> 00:22:29,264
+Qué bueno.
+
+250
+00:22:29,431 --> 00:22:32,976
+No, no pasa nada.
+Es que he estado...
+
+251
+00:22:33,185 --> 00:22:39,232
+He estado pensando en tu oferta de dejarme
+acompañarlos en una redada.
+
+252
+00:22:39,775 --> 00:22:41,777
+Es la última casa a la derecha.
+¿La ves?
+
+253
+00:22:41,943 --> 00:22:43,945
+No la de dos pisos,
+la que está al lado.
+
+254
+00:22:44,112 --> 00:22:46,990
+No sé, ¿cómo se llama eso?
+
+255
+00:22:47,199 --> 00:22:49,910
+-¿Verde?
+-Salvia.
+
+256
+00:22:50,327 --> 00:22:51,620
+"¿Salvia?"
+
+257
+00:22:51,787 --> 00:22:54,122
+¿Trabajas en Pottery Barn? Jesús.
+
+258
+00:22:54,289 --> 00:22:56,458
+Salvia. Esa es la palabra.
+
+259
+00:22:56,625 --> 00:22:59,628
+No es mi culpa que la única palabra
+que se saben es verde.
+
+260
+00:22:59,795 --> 00:23:02,798
+"Arrogante". Me se esa.
+¿Qué te parece?
+
+261
+00:23:03,465 --> 00:23:05,926
+De todas maneras, es la color salvia.
+¿La ven?
+
+262
+00:23:06,134 --> 00:23:08,637
+¿Cómo saben
+que es un laboratorio?
+
+263
+00:23:08,804 --> 00:23:10,138
+Nuestro soplón.
+
+264
+00:23:10,305 --> 00:23:12,891
+Nuestro informante nos dijo
+que el tal capitán Cook,
+
+265
+00:23:13,058 --> 00:23:14,768
+le hace honor a su nombre
+en esa casa:
+
+266
+00:23:14,935 --> 00:23:18,980
+Siempre le añade a la mezcla
+un toque de chile en polvo.
+
+267
+00:23:19,147 --> 00:23:22,109
+Qué exuberantes
+son estos mexicanos.
+
+268
+00:23:22,275 --> 00:23:24,486
+No, Cook es nombre de blanco.
+
+269
+00:23:24,653 --> 00:23:25,821
+Y de drogadicto.
+
+270
+00:23:25,987 --> 00:23:27,989
+¿Sí? Te diré algo.
+
+271
+00:23:28,156 --> 00:23:30,700
+¿Sí? Te apuesto 20 dólares
+a que es mexicano.
+
+272
+00:23:30,867 --> 00:23:33,245
+-Está bien.
+-Aceptado.
+
+273
+00:23:35,038 --> 00:23:37,624
+Vamos, vamos. vamos.
+
+274
+00:23:41,002 --> 00:23:43,672
+Pasó el autobús escolar.
+Luz verde.
+
+275
+00:23:43,839 --> 00:23:45,507
+<i>Entendido.</i>
+
+276
+00:23:53,140 --> 00:23:55,559
+Obsérvanos, hacer esto los asusta.
+
+277
+00:23:59,062 --> 00:24:00,397
+¡Andando, andando!
+
+278
+00:24:11,199 --> 00:24:12,868
+Esos laboratorios son delicados.
+
+279
+00:24:13,034 --> 00:24:15,370
+Si mezclas mal, sale gas mostaza.
+
+280
+00:24:15,537 --> 00:24:17,581
+Gas fosfeno.
+
+281
+00:24:18,373 --> 00:24:20,542
+-Diría yo.
+-Sí, exacto.
+
+282
+00:24:20,709 --> 00:24:23,336
+Lo respiras y te mata.
+Por eso llevan caretas.
+
+283
+00:25:11,635 --> 00:25:13,970
+<i>Casa limpia.</i>
+<i>Un sospechoso detenido.</i>
+
+284
+00:25:14,137 --> 00:25:15,388
+Entendido.
+
+285
+00:25:15,597 --> 00:25:18,934
+¿El sospechoso será latino?
+
+286
+00:25:19,100 --> 00:25:22,103
+<i>Según su licencia de conducir</i>
+<i>es Emilio Koyama.</i>
+
+287
+00:25:22,270 --> 00:25:26,608
+-¡Asiático! Págame.
+-Oye, se llama Emilio.
+
+288
+00:25:26,775 --> 00:25:28,443
+Es 50% mexicano.
+
+289
+00:25:28,610 --> 00:25:31,446
+Mira, te voy a devolver 10 dólares.
+
+290
+00:25:32,906 --> 00:25:34,074
+Alégrate, Gomey.
+
+291
+00:25:34,241 --> 00:25:36,451
+-Todavía les queda J-Lo.
+-Hank...
+
+292
+00:25:37,452 --> 00:25:41,790
+¿Podría entrar
+a ver el laboratorio?
+
+293
+00:25:45,627 --> 00:25:48,838
+Sí. Mira, nosotros entramos...
+
+294
+00:25:49,005 --> 00:25:51,007
+...primero y revisamos.
+
+295
+00:25:51,174 --> 00:25:53,969
+Aguarda aquí un minuto.
+Vamos, Frank.
+
+296
+00:26:13,822 --> 00:26:15,282
+¡Cielos!
+
+297
+00:26:23,707 --> 00:26:24,833
+Caramba...
+
+298
+00:26:32,340 --> 00:26:33,675
+¡Santo cielo!
+
+299
+00:26:35,677 --> 00:26:37,178
+¿Pinkman?
+
+300
+00:26:52,152 --> 00:26:53,987
+EL CAPITÁN
+
+301
+00:26:54,154 --> 00:26:55,655
+<i>Capitán.</i>
+
+302
+00:27:33,485 --> 00:27:37,781
+Oye, soy yo y vengo solo.
+
+303
+00:27:43,787 --> 00:27:44,829
+¿Cómo me encontró?
+
+304
+00:27:44,996 --> 00:27:47,791
+Todavía tenemos tu expediente
+en los archivos.
+
+305
+00:27:51,044 --> 00:27:54,255
+Tu tía es la dueña
+de esta casa, ¿no?
+
+306
+00:27:54,422 --> 00:27:55,590
+Yo soy el dueño.
+
+307
+00:27:59,135 --> 00:28:00,762
+Oye, no te están buscando.
+
+308
+00:28:00,929 --> 00:28:02,722
+¿A qué vino?
+
+309
+00:28:02,889 --> 00:28:05,100
+Por curiosidad.
+
+310
+00:28:05,725 --> 00:28:08,228
+Sinceramente,
+nunca te vi gran potencial,
+
+311
+00:28:09,062 --> 00:28:11,106
+¿pero metanfetamina?
+
+312
+00:28:12,774 --> 00:28:14,943
+Jamás se me ocurrió.
+
+313
+00:28:16,277 --> 00:28:19,781
+-Da mucho dinero, ¿no?
+-No sé de qué me habla.
+
+314
+00:28:19,948 --> 00:28:21,741
+-¿No?
+-Ni idea.
+
+315
+00:28:23,827 --> 00:28:25,620
+¿El capitán Cook?
+
+316
+00:28:26,079 --> 00:28:27,956
+¿Ese no eres tú?
+
+317
+00:28:33,920 --> 00:28:35,839
+Ya te dije que nadie te busca.
+
+318
+00:28:36,047 --> 00:28:40,093
+No sé qué creerá que hace aquí,
+Sr. White.
+
+319
+00:28:40,260 --> 00:28:46,099
+Pero si vino a hablarme de tomar
+el camino de Jesús, de entregarme...
+
+320
+00:28:46,266 --> 00:28:49,144
+-Realmente no.
+-Hace mucho que dejé el liceo.
+
+321
+00:28:49,310 --> 00:28:53,815
+Y usted no es el maestro redentor,
+así que nada de discursitos.
+
+322
+00:28:53,982 --> 00:28:55,817
+Un discursito breve.
+
+323
+00:28:56,151 --> 00:28:59,446
+Hoy perdiste a tu socio,
+¿cómo se llama?
+
+324
+00:29:00,572 --> 00:29:02,198
+Emilio.
+
+325
+00:29:03,158 --> 00:29:05,660
+Emilio irá a la cárcel.
+
+326
+00:29:07,162 --> 00:29:10,832
+La DEA se llevó tu dinero
+y tu laboratorio.
+
+327
+00:29:12,000 --> 00:29:13,626
+No tienes nada.
+
+328
+00:29:13,793 --> 00:29:15,378
+Volviste al punto de partida.
+
+329
+00:29:16,171 --> 00:29:18,298
+Pero tú conoces el negocio.
+
+330
+00:29:19,299 --> 00:29:21,718
+Y yo, la química.
+
+331
+00:29:24,679 --> 00:29:29,350
+Estaba pensando, que quizás
+tú y yo podríamos asociarnos.
+
+332
+00:29:40,695 --> 00:29:44,365
+¿Usted quiere hacer cristales
+de metanfetamina?
+
+333
+00:29:45,700 --> 00:29:47,076
+¿Usted?
+
+334
+00:29:47,243 --> 00:29:50,747
+¿Usted y yo?
+
+335
+00:29:50,914 --> 00:29:52,499
+Así es.
+
+336
+00:29:55,210 --> 00:29:59,631
+O bien es eso,
+o te entrego a las autoridades.
+
+337
+00:30:10,016 --> 00:30:12,560
+-¿Qué diablos es esto?
+-No tengo idea.
+
+338
+00:30:12,727 --> 00:30:14,896
+Lo describí como un mosaico
+de arte folclórico.
+
+339
+00:30:15,063 --> 00:30:17,690
+-¿Y alguien lo compró?
+-Sí, un tipo en Minneapolis.
+
+340
+00:30:17,857 --> 00:30:20,276
+Catorce dólares más envío. Sí.
+
+341
+00:30:20,443 --> 00:30:23,446
+A este paso, en 50 o 60 años
+serás rica.
+
+342
+00:30:24,572 --> 00:30:28,701
+-¿Cómo va la novela?
+-No es una novela, de hecho...
+
+343
+00:30:28,868 --> 00:30:30,411
+¿No estás escribiendo
+una novela?
+
+344
+00:30:30,578 --> 00:30:32,705
+-Me dijiste que sí.
+-No. Cuentos cortos.
+
+345
+00:30:32,872 --> 00:30:35,416
+Dije que si tuviese suficientes
+cuentos buenos
+
+346
+00:30:35,583 --> 00:30:37,418
+quizás intentaría...
+
+347
+00:30:38,419 --> 00:30:40,088
+...publicar otra colección.
+
+348
+00:30:40,255 --> 00:30:42,799
+Esos no vendieron.
+
+349
+00:30:43,424 --> 00:30:46,886
+Pensé que una novela
+sería más fácil de vender.
+
+350
+00:30:47,053 --> 00:30:49,556
+Sí, bueno, quizás.
+
+351
+00:30:50,265 --> 00:30:53,101
+Si quieres que lea algo,
+te puedo dar mi opinión.
+
+352
+00:30:55,478 --> 00:30:56,938
+No.
+
+353
+00:30:58,606 --> 00:31:02,610
+Digo, no estoy en un estado donde pueda...
+
+354
+00:31:03,069 --> 00:31:06,489
+-No.
+-Es solo un ofrecimiento.
+
+355
+00:31:07,782 --> 00:31:11,327
+-¿Qué le ocurre a Walt?
+-¿Qué quieres decir? Está bien.
+
+356
+00:31:11,494 --> 00:31:13,454
+Él se ve...
+
+357
+00:31:13,621 --> 00:31:15,582
+...no sé. Más callado
+de lo acostumbrado.
+
+358
+00:31:16,457 --> 00:31:18,293
+Cumplir 50 es muy importante.
+
+359
+00:31:18,459 --> 00:31:22,213
+Estoy segura de que no quiero
+llegar a los 40.
+
+360
+00:31:23,631 --> 00:31:25,925
+Tú vas a ser una vieja loca.
+
+361
+00:31:30,305 --> 00:31:33,808
+-Es una crisis de mediana edad.
+-No. Él es callado.
+
+362
+00:31:34,976 --> 00:31:37,979
+-¿Cómo está el sexo?
+-Marie, por Dios.
+
+363
+00:31:38,479 --> 00:31:39,939
+Supongo que tengo mi respuesta.
+
+364
+00:32:22,649 --> 00:32:23,900
+¿No vas a ayudar?
+
+365
+00:32:32,450 --> 00:32:34,744
+Mira esto.
+
+366
+00:32:34,911 --> 00:32:39,582
+Un frasco de recuperación estilo Kjeldahl
+de 800 ml. Es una pieza que no abunda.
+
+367
+00:32:39,749 --> 00:32:42,543
+Tenemos el instrumental habitual,
+vasos de precipitados,
+
+368
+00:32:42,710 --> 00:32:46,673
+un matraz de Erlenmeyer,
+pero he aquí la <i>pièce de résistance</i>:
+
+369
+00:32:46,839 --> 00:32:51,469
+Un frasco de fondo redondo,
+termorresistente, y de 5000 ml.
+
+370
+00:32:54,472 --> 00:32:57,266
+Yo cocino en uno de esos,
+uno grande.
+
+371
+00:32:58,768 --> 00:33:00,353
+¿De estos?
+
+372
+00:33:00,979 --> 00:33:04,232
+Esto es un matraz aforado,
+no es para cocinar.
+
+373
+00:33:04,399 --> 00:33:07,443
+-Sí, yo lo hago.
+-No debes.
+
+374
+00:33:07,610 --> 00:33:11,489
+Este frasco se usa para hacer mezclas
+generales y la valoración de sustancias.
+
+375
+00:33:11,656 --> 00:33:14,492
+No se coloca al fuego.
+
+376
+00:33:14,659 --> 00:33:16,577
+Para eso está el frasco
+termorresistente.
+
+377
+00:33:16,744 --> 00:33:19,080
+¿No aprendiste nada conmigo
+en Química?
+
+378
+00:33:19,247 --> 00:33:22,333
+No, me reprobaste,
+¿no te acuerdas?
+
+379
+00:33:22,500 --> 00:33:24,794
+-Con razón.
+-Idiota.
+
+380
+00:33:24,961 --> 00:33:28,464
+Y te diré otra cosa.
+Esto no es química.
+
+381
+00:33:28,631 --> 00:33:30,633
+Es un arte.
+
+382
+00:33:30,800 --> 00:33:32,427
+Cocinar es un arte.
+
+383
+00:33:32,593 --> 00:33:35,680
+Y que yo hago es de lo mejor,
+así que no quieras enseñarme.
+
+384
+00:33:35,888 --> 00:33:38,349
+La metanfetamina
+que haces es basura.
+
+385
+00:33:38,516 --> 00:33:40,601
+Vi tus instalaciones: ridículas.
+
+386
+00:33:40,768 --> 00:33:43,438
+Tú y yo no haremos basura.
+
+387
+00:33:43,604 --> 00:33:47,275
+Produciremos un producto
+químicamente puro y estable,
+
+388
+00:33:47,442 --> 00:33:48,776
+sin adulteraciones.
+
+389
+00:33:48,943 --> 00:33:52,780
+-Nada de trampas, y sin chile.
+-El chile es mi sello.
+
+390
+00:33:52,947 --> 00:33:54,157
+¡Ya no!
+
+391
+00:33:55,450 --> 00:33:58,369
+Sí, bueno, ya veremos.
+
+392
+00:33:58,536 --> 00:34:01,039
+-¿Qué rayos es esto?
+-Batas de protección.
+
+393
+00:34:01,205 --> 00:34:04,709
+También tendremos
+una unidad de emergencia.
+
+394
+00:34:04,917 --> 00:34:07,545
+Estos químicos y sus vapores
+son tóxicos.
+
+395
+00:34:07,712 --> 00:34:09,380
+En caso de que no lo supieras.
+
+396
+00:34:09,547 --> 00:34:12,800
+Si tú quieres, vístete de marica.
+Yo no lo haré.
+
+397
+00:34:18,056 --> 00:34:23,061
+Oye, todo esto no puede estar
+aquí más de 24 horas.
+
+398
+00:34:23,227 --> 00:34:26,481
+-¿No vamos a prepararla aquí?
+-No, no vamos a prepararla aquí.
+
+399
+00:34:26,647 --> 00:34:29,650
+Ésta es mi casa.
+No ensucio mi hogar.
+
+400
+00:34:29,817 --> 00:34:33,154
+-Bien, ¿dónde vamos a trabajar?
+-Dímelo tú.
+
+401
+00:34:33,321 --> 00:34:36,991
+Es tu idea . Si lo quieres hacer
+hazlo en tu casa.
+
+402
+00:34:37,575 --> 00:34:40,870
+No, tampoco lo creía.
+
+403
+00:34:42,538 --> 00:34:43,998
+Bueno...
+
+404
+00:34:44,665 --> 00:34:48,002
+¿Y si alquilamos un depósito?
+
+405
+00:34:48,169 --> 00:34:51,005
+Uno de esos garajes anaranjados,
+y trabajamos ahí.
+
+406
+00:34:51,172 --> 00:34:55,009
+No. Conocen esa técnica. Tienen
+perros que nos detectarían.
+
+407
+00:34:56,761 --> 00:34:59,680
+Nos hace falta una casa rodante.
+
+408
+00:35:00,681 --> 00:35:02,225
+¿Un Winnebago?
+
+409
+00:35:04,602 --> 00:35:06,020
+Sí.
+
+410
+00:35:07,772 --> 00:35:12,443
+Conozco a uno que quiere vender
+el suyo. Lo usó para ir a acampar.
+
+411
+00:35:12,610 --> 00:35:15,029
+Pero para un laboratorio de meta,
+sería lo mejor.
+
+412
+00:35:15,196 --> 00:35:18,366
+Podríamos irnos a parajes recónditos.
+
+413
+00:35:19,200 --> 00:35:20,701
+Sería fácil evadirse.
+
+414
+00:35:24,789 --> 00:35:26,541
+BANCO DE CRÉDITO
+
+415
+00:35:48,229 --> 00:35:51,732
+Aquí no hay ni 7 mil dólares.
+El tipo quiere 85 mil dólares.
+
+416
+00:35:51,899 --> 00:35:54,777
+Ése es todo el dinero que tengo
+en este mundo.
+
+417
+00:35:55,069 --> 00:35:57,446
+Tú eres traficante de drogas:
+negocia.
+
+418
+00:35:59,073 --> 00:36:01,576
+No te pareces en nada
+al profesor que yo recuerdo.
+
+419
+00:36:01,742 --> 00:36:04,579
+-Digo, en nada.
+-Sí, bien, me tengo que ir.
+
+420
+00:36:04,745 --> 00:36:06,164
+Espérate.
+
+421
+00:36:07,540 --> 00:36:10,793
+¿Por qué estás haciendo todo esto?
+Dime la verdad.
+
+422
+00:36:11,544 --> 00:36:15,256
+-¿Por qué lo haces tú?
+-Por el dinero, sobre todo.
+
+423
+00:36:16,591 --> 00:36:20,511
+-Ahí tienes.
+-¡No, por favor!
+
 424
-00:46:55,438 --> 00:46:57,356
-Aquí vamos.
+00:36:20,678 --> 00:36:23,181
+¿Un tipo tan recto como tú,
+
+425
+00:36:23,347 --> 00:36:26,642
+como de cuántos, 60 años,
+de pronto se convierte en un criminal?
+
+426
+00:36:27,101 --> 00:36:29,270
+-Son 50 años.
+-¡Es raro!
+
+427
+00:36:29,437 --> 00:36:31,606
+La cuenta no da.
+
+428
+00:36:31,772 --> 00:36:34,442
+Mira, si te has vuelto loco o algo,
+
+429
+00:36:34,609 --> 00:36:38,446
+digo, si estás loco o deprimido,
+
+430
+00:36:38,613 --> 00:36:40,781
+y es solo un decir.
+
+431
+00:36:41,782 --> 00:36:43,701
+Yo necesito saberlo.
+
+432
+00:36:43,868 --> 00:36:46,120
+¿Está bien? Porque me afecta.
+
+433
+00:36:51,792 --> 00:36:53,961
+Estoy despierto.
+
+434
+00:36:57,965 --> 00:36:58,966
+¿Qué?
+
+435
+00:37:02,970 --> 00:37:04,138
+Compra la casa rodante.
+
+436
+00:37:06,140 --> 00:37:08,142
+Comenzamos mañana.
+
+437
+00:37:13,648 --> 00:37:15,608
+¿Cómo te va?
+
+438
+00:37:15,983 --> 00:37:18,027
+Perfectamente.
+
+439
+00:37:24,242 --> 00:37:26,661
+¿Quieres que entre
+tu papá o yo?
+
+440
+00:37:28,496 --> 00:37:30,665
+Papá.
+
+441
+00:37:46,430 --> 00:37:49,225
+¿Qué tal te queda en la cintura,
+te aprieta?
+
+442
+00:37:49,392 --> 00:37:51,686
+Si te aprieta, no lo lleves.
+
+443
+00:37:51,852 --> 00:37:55,106
+Están... bárbaros.
+
+444
+00:37:55,273 --> 00:37:57,942
+¿No querrás otro modelo...
+
+445
+00:37:58,150 --> 00:37:59,902
+¿Cómo los jeans ajustados?
+
+446
+00:38:00,069 --> 00:38:02,697
+Se llevan mucho. Los chicos
+de patineta los usan.
+
+447
+00:38:03,239 --> 00:38:06,450
+-¿Parece que ando en patineta?
+-Está bien.
+
+448
+00:38:06,659 --> 00:38:09,704
+Mamita, mi pantaloncito
+de niño grande.
+
+449
+00:38:11,414 --> 00:38:15,209
+Mami, ¿me cierras el pantalón
+de niño grande?
+
+450
+00:38:20,881 --> 00:38:21,966
+-No.
+-¿Qué?
+
+451
+00:38:24,093 --> 00:38:26,554
+-No.
+-¡Walt!
+
+452
+00:38:29,307 --> 00:38:31,183
+-¿Qué tiene?
+-Ni idea.
+
+453
+00:38:32,601 --> 00:38:34,729
+Ni siquiera los mires.
+
+454
+00:38:34,895 --> 00:38:37,898
+-Son unos imbéciles.
+-Claro.
+
+455
+00:38:41,277 --> 00:38:44,405
+Creo que esos te quedan bien.
+
+456
+00:38:44,572 --> 00:38:47,408
+Y si te gustan, llévalos.
+Está bien.
+
+457
+00:38:47,575 --> 00:38:50,494
+Espérame aquí. Ya vuelvo.
+
+458
+00:38:50,703 --> 00:38:51,746
+Bien.
+
+459
+00:38:52,246 --> 00:38:56,751
+Mami, creo que me enredé con
+mis pantalones de gente grande.
+
+460
+00:39:04,091 --> 00:39:07,261
+-¿Qué hace?
+-¿Qué te pasa, jefe, se te hace difícil andar?
+
+461
+00:39:07,595 --> 00:39:10,222
+¡Quíteseme de encima!
+
+462
+00:39:13,601 --> 00:39:15,102
+Voy a reventarte.
+
+463
+00:39:15,269 --> 00:39:17,521
+Tendrás una sola oportunidad,
+aprovéchala.
+
+464
+00:39:17,938 --> 00:39:20,274
+¿Estás esperando
+que tus novias te ayuden?
+
+465
+00:39:20,441 --> 00:39:23,444
+Dale, aprovecha
+tu oportunidad. ¡Dale!
+
+466
+00:39:24,612 --> 00:39:25,780
+¡Vamos!
+
+467
+00:39:26,280 --> 00:39:28,449
+-¡Vamos!
+-¡Vámonos!
+
+468
+00:39:31,535 --> 00:39:33,120
+Loco.
+
+469
+00:40:08,739 --> 00:40:11,242
+Sí, no hay más que vacas.
+
+470
+00:40:11,409 --> 00:40:14,745
+Hay una casa de vacas, grande,
+como a 3 kilómetros,
+
+471
+00:40:14,912 --> 00:40:17,456
+pero no veo a nadie.
+
+472
+00:40:17,706 --> 00:40:22,211
+-¿Una "casa de vacas"?
+-Sí, donde viven.
+
+473
+00:40:22,378 --> 00:40:23,629
+Las vacas.
+
+474
+00:40:24,880 --> 00:40:28,926
+Bueno, como sea.
+Sí, cocinemos aquí.
+
+475
+00:40:30,970 --> 00:40:32,721
+Casa de vacas.
+
+476
+00:40:33,389 --> 00:40:34,640
+Qué Dios me ayude.
+
+477
+00:40:46,735 --> 00:40:50,906
+-¿Qué haces?
+-Es mi ropa limpia.
+
+478
+00:40:51,657 --> 00:40:54,160
+No puedo llegar a casa
+oliendo a esto.
+
+479
+00:40:54,368 --> 00:40:56,912
+Claro que puedes.
+Yo llego así.
+
+480
+00:40:57,746 --> 00:41:02,668
+Esos... no te los vas a quitar,
+¿no?
+
+481
+00:41:11,010 --> 00:41:13,512
+Vamos el tiempo avanza.
+
+482
+00:41:14,263 --> 00:41:16,265
+Santo cielo.
+
+483
+00:41:23,772 --> 00:41:26,442
+Te ves muy bien.
+
+484
+00:41:26,609 --> 00:41:29,945
+Tú podrías ser uno de los
+mayores "homo" del mundo.
+
+485
+00:41:30,112 --> 00:41:32,490
+Cállate y ayúdame.
+
+486
+00:41:32,948 --> 00:41:35,284
+Sí, sí.
+
+487
+00:41:35,451 --> 00:41:39,997
+-Así, nene, así.
+-¡Apaga eso!
+
+488
+00:42:46,522 --> 00:42:48,857
+Esto es grado cristal.
+
+489
+00:42:49,692 --> 00:42:55,072
+Aquí hay cristales
+de cinco y ocho centímetros.
+
+490
+00:42:55,239 --> 00:42:56,865
+Esto es cristal puro.
+
+491
+00:42:58,576 --> 00:43:00,786
+Eres un maldito artista.
+
+492
+00:43:01,370 --> 00:43:04,081
+¡Esto es arte, Sr. White!
+
+493
+00:43:04,582 --> 00:43:06,709
+En verdad, es química básica.
+
+494
+00:43:06,875 --> 00:43:09,628
+Pero, gracias, Jesse,
+me alegra que sea aceptable.
+
+495
+00:43:09,795 --> 00:43:12,590
+¿Aceptable? Usted es el "chef".
+
+496
+00:43:12,881 --> 00:43:15,551
+Todo adicto de aquí a Tombuctú
+querrá probar esto.
+
+497
+00:43:17,052 --> 00:43:22,016
+-Tengo que probarla.
+-No, no.
+
+498
+00:43:22,558 --> 00:43:24,935
+Nosotros la vendemos,
+no la consumimos.
+
+499
+00:43:26,228 --> 00:43:27,896
+¿Desde cuándo?
+
+500
+00:43:28,731 --> 00:43:31,233
+Ha visto demasiados episodios
+de "Miami Vice".
+
+501
+00:43:31,400 --> 00:43:32,610
+No será así.
+
+502
+00:43:36,655 --> 00:43:39,575
+¿Y ahora qué?
+
+503
+00:43:41,410 --> 00:43:42,620
+¿Cómo seguimos adelante?
+
+504
+00:43:46,749 --> 00:43:48,917
+Mañana preparamos más.
+
+505
+00:43:50,044 --> 00:43:54,006
+Mientras tanto, sé justo
+con quién hablar.
+
+506
+00:43:56,258 --> 00:43:57,926
+Agárralo, vamos.
+
+507
+00:44:03,932 --> 00:44:07,102
+Oye, hola. ¿Cómo andas,
+Kraze, mi amigo?
+
+508
+00:44:09,355 --> 00:44:13,567
+Oye, tienes otro perro,
+qué bien, viejo.
+
+509
+00:44:13,859 --> 00:44:15,778
+¿Cómo se llama?
+
+510
+00:44:16,779 --> 00:44:20,783
+Tuve un perro así,
+excepto que era el doble de grande.
+
+511
+00:44:20,949 --> 00:44:22,618
+Súper pura raza.
+
+512
+00:44:22,785 --> 00:44:26,330
+Yo lo enseñaría a ir directo
+a las nueces.
+
+513
+00:44:26,497 --> 00:44:28,624
+Cállate y muéstrame el dinero.
+
+514
+00:44:28,791 --> 00:44:30,292
+No vine a comprar, ése.
+
+515
+00:44:31,293 --> 00:44:32,961
+Vine a vender.
+
+516
+00:44:42,012 --> 00:44:45,641
+Dime que no es lo mejor
+que has visto en tu vida.
+
+517
+00:44:46,600 --> 00:44:48,977
+Adelante, pruébala.
+
+518
+00:44:49,144 --> 00:44:51,730
+Hola, perrito, ¿cómo estás?
+
+519
+00:44:52,481 --> 00:44:54,608
+Santo cielo.
+
+520
+00:44:55,317 --> 00:44:58,112
+¡Sí! ¿Ves lo que te dije?
+
+521
+00:44:58,904 --> 00:45:00,656
+-Está bien.
+-¿Está bien?
+
+522
+00:45:00,823 --> 00:45:02,658
+"¿Está bien?" Claro que lo está.
+
+523
+00:45:02,825 --> 00:45:06,120
+-Entonces qué, ¿volviste al negocio?
+-Claro que sí.
+
+524
+00:45:06,370 --> 00:45:09,832
+Y con sed de venganza.
+El Pájaro Loco tiene que vivir.
+
+525
+00:45:09,998 --> 00:45:12,751
+Tu primo ahora no está, y...
+
+526
+00:45:13,502 --> 00:45:16,213
+Mira, mi amigo,
+en cuanto a eso...
+
+527
+00:45:17,840 --> 00:45:20,342
+Me destrozó
+que capturaran a Emilio.
+
+528
+00:45:21,009 --> 00:45:23,011
+Ese tipo es como un hermano.
+
+529
+00:45:23,345 --> 00:45:26,223
+-¿Está bien, has hablado con él?
+-Sí, he hablado con él.
+
+530
+00:45:26,515 --> 00:45:30,519
+Dice con cuando llegó la DEA,
+tú estabas echándote a una vecina.
+
+531
+00:45:30,686 --> 00:45:35,023
+Ya sabes, tuve suerte un par
+de veces. No sé, hombre.
+
+532
+00:45:35,357 --> 00:45:36,900
+Emilio...
+
+533
+00:45:39,027 --> 00:45:41,405
+Él cree que tal vez
+tú lo vendiste.
+
+534
+00:45:41,947 --> 00:45:45,033
+¡Oye, eso es puro cuento!
+
+535
+00:45:45,868 --> 00:45:47,953
+¡Es puro cuento, Krazy!
+
+536
+00:45:48,162 --> 00:45:50,789
+¡Debería entrarle a patadas
+por solo pensarlo!
+
+537
+00:45:51,373 --> 00:45:53,876
+La próxima vez que hables
+con Emilio,
+
+538
+00:45:54,042 --> 00:45:55,711
+díselo de mi parte.
+
+539
+00:45:59,882 --> 00:46:02,926
+Díselo tú mismo.
+Lo soltaron hoy bajo fianza.
+
+540
+00:46:03,093 --> 00:46:06,054
+¡Dale, éntrame a patadas!
+
+541
+00:46:06,221 --> 00:46:07,764
+Oye, escucha...
+
+542
+00:46:10,893 --> 00:46:12,895
+¿De dónde sacaste esto?
+
+543
+00:46:14,730 --> 00:46:17,566
+Yo sé que tú no la hiciste,
+idiota.
+
+544
+00:46:46,637 --> 00:46:50,849
+Hola, hombre. ¿Eres nudista?
+
+545
+00:46:52,809 --> 00:46:56,146
+Has estado cocinando
+un producto de primera.
+
+546
+00:46:56,313 --> 00:46:57,981
+¿No quieres trabajar para mí?
+
+547
+00:46:59,775 --> 00:47:02,444
+Te lo vendería...
+
+548
+00:47:02,945 --> 00:47:04,321
+por el precio adecuado.
+
+549
+00:47:15,332 --> 00:47:17,459
+Estás aquí solo, ¿no?
+
+550
+00:47:25,008 --> 00:47:29,137
+Yo te conozco.
+Él estaba cuando me atraparon.
+
+551
+00:47:29,304 --> 00:47:31,306
+-Es de la DEA.
+-¡No!
+
+552
+00:47:32,015 --> 00:47:34,560
+Y trabaja con este soplón.
+
+553
+00:47:34,977 --> 00:47:36,311
+¡Corra, Sr. White!
+
+554
+00:47:46,655 --> 00:47:48,198
+Vamos a matarlos a los dos.
+
+555
+00:47:55,664 --> 00:47:57,666
+¿Realmente cocinaste ese montón?
+
+556
+00:47:59,793 --> 00:48:02,337
+-Sí.
+-Eres un artista.
+
+557
+00:48:04,172 --> 00:48:06,883
+-Es una lástima.
+-Espera.
+
+558
+00:48:07,050 --> 00:48:08,510
+Un momento, espera.
+
+559
+00:48:09,177 --> 00:48:13,849
+Escúchame.
+Te enseñaré a preparar mi receta.
+
+560
+00:48:14,016 --> 00:48:16,184
+¿Qué dices?
+¿Quieres cocinar como yo?
+
+561
+00:48:19,521 --> 00:48:21,523
+Nos perdonas la vida a los dos...
+
+562
+00:48:22,733 --> 00:48:26,403
+Y yo te enseño.
+
+563
+00:48:55,891 --> 00:48:57,893
+Apaga el cigarrillo.
+
+564
+00:49:00,646 --> 00:49:02,064
+Por favor...
+
+565
+00:49:39,601 --> 00:49:41,103
+FÓSFORO ROJO
+
+566
+00:49:45,524 --> 00:49:48,985
+Muévete, socio.
+No tenemos todo el día.
+
+567
+00:49:51,697 --> 00:49:53,115
+Está bien.
+
+568
+00:52:18,093 --> 00:52:19,594
+¡Dios mío!
+
+569
+00:54:04,407 --> 00:54:06,034
+¿Qué pasó?
+
+570
+00:54:08,703 --> 00:54:11,289
+Oye, ¿qué les hiciste?
+
+571
+00:54:13,208 --> 00:54:16,962
+El fósforo rojo, en presencia de
+humedad y acelerado por el calor,
+
+572
+00:54:17,170 --> 00:54:19,547
+produce anhídrido fosfórico.
+
+573
+00:54:20,548 --> 00:54:22,550
+Gas fosfeno.
+
+574
+00:54:22,926 --> 00:54:25,095
+Lo respiras una sola vez y...
+
+575
+00:54:49,744 --> 00:54:51,413
+Tenemos que...
+
+576
+00:54:53,415 --> 00:54:56,710
+Hay que limpiar esto.
+
+577
+00:55:43,965 --> 00:55:45,759
+¿Dónde estabas?
+
+578
+00:55:54,059 --> 00:55:55,685
+Walt...
+
+579
+00:55:58,313 --> 00:56:00,815
+No sé qué te pasa
+últimamente, pero...
+
+580
+00:56:00,982 --> 00:56:03,735
+Nada, cariño. Estoy bien.
+
+581
+00:56:03,902 --> 00:56:08,156
+Pero, sea lo que sea,
+esto te digo:
+
+582
+00:56:08,698 --> 00:56:11,993
+No me gusta tu silencio.
+
+583
+00:56:13,328 --> 00:56:16,331
+Lo peor que puedes hacer
+es alejarme de ti.
+
+584
+00:57:02,377 --> 00:57:04,129
+¡Walt!
+
+585
+00:57:06,548 --> 00:57:11,052
+Walt, ¿eres tú?
