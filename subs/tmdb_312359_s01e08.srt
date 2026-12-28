@@ -1,0 +1,1167 @@
+1
+00:02:01,030 --> 00:02:03,830
+<font face="Trebuchet MS" size="24">VENGANZA "F"</font>
+
+2
+00:02:10,050 --> 00:02:13,550
+<font face="Trebuchet MS" size="24">Bienvenido, Frieza-sama.</font>
+
+3
+00:02:18,140 --> 00:02:19,100
+<font face="Trebuchet MS" size="24">¿Quién eres?</font>
+
+4
+00:02:19,220 --> 00:02:21,350
+<font face="Trebuchet MS" size="24">Soy Sorbet.</font>
+
+5
+00:02:21,480 --> 00:02:24,810
+<font face="Trebuchet MS" size="24">Era el oficial al mando
+de la tercera región estelar.</font>
+
+6
+00:02:24,940 --> 00:02:29,920
+<font face="Trebuchet MS" size="24">Estuve dirigiendo su ejército en su lugar.</font>
+
+7
+00:02:42,660 --> 00:02:46,120
+<font face="Trebuchet MS" size="24">Parece que de verdad reviví, ¿no?</font>
+
+8
+00:02:46,250 --> 00:02:51,250
+<font face="Trebuchet MS" size="24">Sí. Gracias a las Esferas del Dragón
+y a nuestro nuevo aparato regenerador.</font>
+
+9
+00:02:51,380 --> 00:02:56,300
+<font face="Trebuchet MS" size="24">No pudimos encontrar a los namekusein,
+así que Tagoma y yo fuimos a la Tierra</font>
+
+10
+00:02:56,430 --> 00:02:58,970
+<font face="Trebuchet MS" size="24">a usar las suyas.</font>
+
+11
+00:02:59,100 --> 00:03:01,180
+<font face="Trebuchet MS" size="24">Yo soy Tagoma.</font>
+
+12
+00:03:01,310 --> 00:03:05,230
+<font face="Trebuchet MS" size="24">Me honra haber ayudado en su resurrección.</font>
+
+13
+00:03:05,350 --> 00:03:07,330
+<font face="Trebuchet MS" size="24">Buen trabajo.</font>
+
+14
+00:03:07,420 --> 00:03:09,110
+<font face="Trebuchet MS" size="24">Tagoma es un excelente guerrero,</font>
+
+15
+00:03:09,230 --> 00:03:14,630
+<font face="Trebuchet MS" size="24">al nivel de Zarbon-sama y Dodoria-sama.</font>
+
+16
+00:03:14,720 --> 00:03:20,630
+<font face="Trebuchet MS" size="24">Aun así, parece que les tomó
+mucho tiempo revivirme, ¿no?</font>
+
+17
+00:03:20,720 --> 00:03:22,720
+<font face="Trebuchet MS" size="24">¡Me disculpo!</font>
+
+18
+00:03:22,990 --> 00:03:26,080
+<font face="Trebuchet MS" size="24">Nos tomó mucho tiempo tener todo listo.</font>
+
+19
+00:03:26,210 --> 00:03:28,540
+<font face="Trebuchet MS" size="24">El infierno de la Tierra</font>
+
+20
+00:03:28,670 --> 00:03:30,880
+<font face="Trebuchet MS" size="24">era un lugar terrible.</font>
+
+21
+00:03:33,210 --> 00:03:36,050
+<font face="Trebuchet MS" size="24">¡De verdad era un infierno!</font>
+
+22
+00:03:36,170 --> 00:03:39,090
+<font face="Trebuchet MS" size="24">Nos alegra que pudiera salir.</font>
+
+23
+00:03:40,100 --> 00:03:46,940
+<font face="Trebuchet MS" size="24">¿Seguro que no me revivieron
+porque tenían problemas sin mí?</font>
+
+24
+00:03:47,060 --> 00:03:50,770
+<font face="Trebuchet MS" size="24">No, en absoluto.</font>
+
+25
+00:03:50,900 --> 00:03:51,860
+<font face="Trebuchet MS" size="24">¿Y papá?</font>
+
+26
+00:03:51,980 --> 00:03:54,530
+<font face="Trebuchet MS" size="24">Solo pudimos revivirlo a usted.</font>
+
+27
+00:03:54,650 --> 00:03:57,490
+<font face="Trebuchet MS" size="24">Pensábamos revivir a su padre
+la próxima vez.</font>
+
+28
+00:03:57,610 --> 00:04:00,160
+<font face="Trebuchet MS" size="24">No es necesario revivir a papá.</font>
+
+29
+00:04:00,280 --> 00:04:02,670
+<font face="Trebuchet MS" size="24">Solo va a estar dando órdenes.</font>
+
+30
+00:04:02,760 --> 00:04:06,250
+<font face="Trebuchet MS" size="24">Sí, entendido.</font>
+
+31
+00:04:07,660 --> 00:04:10,250
+<font face="Trebuchet MS" size="24">Creo que estoy algo oxidado.</font>
+
+32
+00:04:10,880 --> 00:04:14,460
+<font face="Trebuchet MS" size="24">Tardaré un tiempo en cumplir mi venganza.</font>
+
+33
+00:04:14,590 --> 00:04:16,550
+<font face="Trebuchet MS" size="24">¿Su venganza?</font>
+
+34
+00:04:16,670 --> 00:04:18,510
+<font face="Trebuchet MS" size="24">¡Claro!</font>
+
+35
+00:04:18,630 --> 00:04:23,350
+<font face="Trebuchet MS" size="24">¡Si no acabo con los saiyajins
+que me hicieron esto,</font>
+
+36
+00:04:23,470 --> 00:04:26,140
+<font face="Trebuchet MS" size="24">nunca podré descansar en paz!</font>
+
+37
+00:04:26,850 --> 00:04:28,480
+<font face="Trebuchet MS" size="24">Perdone si me extralimito,</font>
+
+38
+00:04:28,600 --> 00:04:31,810
+<font face="Trebuchet MS" size="24">pero ¿no sería mejor ignorarlos?</font>
+
+39
+00:04:31,940 --> 00:04:33,730
+<font face="Trebuchet MS" size="24">En su lugar, deberíamos…</font>
+
+40
+00:04:42,320 --> 00:04:44,280
+<font face="Trebuchet MS" size="24">¿Cómo esperan
+que la mayor fuerza del universo</font>
+
+41
+00:04:44,410 --> 00:04:47,870
+<font face="Trebuchet MS" size="24">haga su trabajo si les temen
+a unos simples saiyajins?</font>
+
+42
+00:04:54,000 --> 00:04:56,590
+<font face="Trebuchet MS" size="24">No necesito debiluchos.</font>
+
+43
+00:05:07,700 --> 00:05:08,770
+<font face="Trebuchet MS" size="24">Frieza-sama,</font>
+
+44
+00:05:09,000 --> 00:05:10,640
+<font face="Trebuchet MS" size="24">debe decirle algo.</font>
+
+45
+00:05:10,770 --> 00:05:15,230
+<font face="Trebuchet MS" size="24">El saiyajin llamado Son Goku
+ahora es mucho más…</font>
+
+46
+00:05:26,830 --> 00:05:28,330
+<font face="Trebuchet MS" size="24">¡Oigan!</font>
+
+47
+00:05:28,950 --> 00:05:31,330
+<font face="Trebuchet MS" size="24">Su ki se escapa a su alrededor.</font>
+
+48
+00:05:31,460 --> 00:05:35,840
+<font face="Trebuchet MS" size="24">Deben mantener su ki en su interior
+para que su oponente no lo sienta.</font>
+
+49
+00:05:48,060 --> 00:05:51,100
+<font face="Trebuchet MS" size="24"><i>¿Qué? ¿Ahora es mucho más fuerte?</i></font>
+
+50
+00:05:51,230 --> 00:05:53,730
+<font face="Trebuchet MS" size="24">Me temo que sí.</font>
+
+51
+00:05:55,960 --> 00:05:58,610
+<font face="Trebuchet MS" size="24">Me lo imaginaba.</font>
+
+52
+00:05:58,730 --> 00:06:02,360
+<font face="Trebuchet MS" size="24">Solo necesito hacerme aún más fuerte.</font>
+
+53
+00:06:02,490 --> 00:06:05,700
+<font face="Trebuchet MS" size="24">Incluso derrotó a Majin Boo.</font>
+
+54
+00:06:05,820 --> 00:06:07,410
+<font face="Trebuchet MS" size="24">¿A Majin Boo?</font>
+
+55
+00:06:08,160 --> 00:06:12,830
+<font face="Trebuchet MS" size="24">Papá dijo que no podía tocar a Majin Boo
+ni a Beerus, el Dios de la Destrucción.</font>
+
+56
+00:06:12,960 --> 00:06:14,420
+<font face="Trebuchet MS" size="24">¿Hablas de ese Majin Boo?</font>
+
+57
+00:06:14,540 --> 00:06:15,710
+<font face="Trebuchet MS" size="24">Sí.</font>
+
+58
+00:06:15,830 --> 00:06:19,050
+<font face="Trebuchet MS" size="24">Eso es más de lo que esperaba.</font>
+
+59
+00:06:19,170 --> 00:06:21,800
+<font face="Trebuchet MS" size="24">Pero podría ser muy divertido.</font>
+
+60
+00:06:21,920 --> 00:06:25,140
+<font face="Trebuchet MS" size="24">¿Divertido?</font>
+
+61
+00:06:25,260 --> 00:06:28,810
+<font face="Trebuchet MS" size="24">Después de todo, nací siendo un prodigio.</font>
+
+62
+00:06:28,930 --> 00:06:34,670
+<font face="Trebuchet MS" size="24">Nunca entrené en mi vida,
+pues no tuve razón para eso.</font>
+
+63
+00:06:36,400 --> 00:06:38,360
+<font face="Trebuchet MS" size="24">Entonces, ¿qué pasaría</font>
+
+64
+00:06:38,980 --> 00:06:43,950
+<font face="Trebuchet MS" size="24">si entrenara y llevara
+mis habilidades al límite?</font>
+
+65
+00:06:52,200 --> 00:06:54,460
+<font face="Trebuchet MS" size="24">Según mis cálculos,</font>
+
+66
+00:06:54,580 --> 00:06:57,580
+<font face="Trebuchet MS" size="24">si entrenara duro por cuatro meses,</font>
+
+67
+00:06:57,710 --> 00:07:01,090
+<font face="Trebuchet MS" size="24">podría superar a esos insectos.</font>
+
+68
+00:07:02,670 --> 00:07:05,430
+<font face="Trebuchet MS" size="24"><i>¡En cuatro meses más será muy divertido!</i></font>
+
+69
+00:07:45,510 --> 00:07:48,260
+<font face="Trebuchet MS" size="24">Esta es la casa de Bulma, ¿verdad?</font>
+
+70
+00:07:48,390 --> 00:07:51,050
+<font face="Trebuchet MS" size="24">Sí. ¿Necesitas a mi mamá?</font>
+
+71
+00:07:51,180 --> 00:07:52,180
+<font face="Trebuchet MS" size="24">¿Mamá?</font>
+
+72
+00:07:52,310 --> 00:07:56,270
+<font face="Trebuchet MS" size="24">Qué sorpresa. ¿Bulma es una madre?</font>
+
+73
+00:07:57,140 --> 00:07:58,230
+<font face="Trebuchet MS" size="24">¡No es momento para eso!</font>
+
+74
+00:07:59,480 --> 00:08:05,380
+<font face="Trebuchet MS" size="24">Soy el protector superélite
+de la paz en la galaxia.</font>
+
+75
+00:08:05,610 --> 00:08:09,200
+<font face="Trebuchet MS" size="24">¡Jaco,
+patrullero de la Patrulla Galactica!</font>
+
+76
+00:08:12,140 --> 00:08:15,160
+<font face="Trebuchet MS" size="24"><i>Un tipo extraño llegó del espacio.</i></font>
+
+77
+00:08:15,290 --> 00:08:19,000
+<font face="Trebuchet MS" size="24"><i>Jaco, quien se hace llamar
+"el superélite elegido".</i></font>
+
+78
+00:08:19,270 --> 00:08:22,420
+<font face="Trebuchet MS" size="24"><i>Es un extraterrestre
+que visitó la Tierra en una misión</i></font>
+
+79
+00:08:22,540 --> 00:08:27,260
+<font face="Trebuchet MS" size="24"><i>y que Bulma conoció cuando era más joven.</i></font>
+
+80
+00:08:29,220 --> 00:08:31,800
+<font face="Trebuchet MS" size="24">¡Es Jaco! ¡Cuánto tiempo!</font>
+
+81
+00:08:31,930 --> 00:08:36,270
+<font face="Trebuchet MS" size="24">Trunks dijo que había venido "Wacko",
+así que no sabía quién era.</font>
+
+82
+00:08:36,910 --> 00:08:38,640
+<font face="Trebuchet MS" size="24">¡No soy Wacko, soy Jaco!</font>
+
+83
+00:08:39,270 --> 00:08:42,230
+<font face="Trebuchet MS" size="24">¡Oigan, no toquen mi equipo
+de superélite sin mi permiso!</font>
+
+84
+00:08:43,880 --> 00:08:45,440
+<font face="Trebuchet MS" size="24">¿Qué pasa? ¿Necesitas algo?</font>
+
+85
+00:08:45,570 --> 00:08:49,280
+<font face="Trebuchet MS" size="24">¿Es cierto que eres amiga
+del hombre que venció a Frieza?</font>
+
+86
+00:08:49,400 --> 00:08:52,410
+<font face="Trebuchet MS" size="24">Sí. Bueno, hubo dos que lo vencieron.</font>
+
+87
+00:08:52,530 --> 00:08:54,490
+<font face="Trebuchet MS" size="24">Uno es mi hijo, Trunks.</font>
+
+88
+00:08:54,620 --> 00:08:55,580
+<font face="Trebuchet MS" size="24">¿Qué?</font>
+
+89
+00:08:56,660 --> 00:08:59,500
+<font face="Trebuchet MS" size="24">¿Dices que ese niño venció a Frieza?</font>
+
+90
+00:08:59,620 --> 00:09:01,370
+<font face="Trebuchet MS" size="24">No este Trunks.</font>
+
+91
+00:09:01,500 --> 00:09:06,070
+<font face="Trebuchet MS" size="24"><i>Para ser exactos, ese Trunks vino
+del futuro en una máquina del tiempo.</i></font>
+
+92
+00:09:06,710 --> 00:09:08,300
+<font face="Trebuchet MS" size="24">¿Del futuro?</font>
+
+93
+00:09:08,420 --> 00:09:10,550
+<font face="Trebuchet MS" size="24">¿Cómo puedes decirlo así?</font>
+
+94
+00:09:10,680 --> 00:09:13,550
+<font face="Trebuchet MS" size="24">Manipular el tiempo es un delito
+en las leyes galácticas.</font>
+
+95
+00:09:13,680 --> 00:09:15,830
+<font face="Trebuchet MS" size="24">Si se enteran,
+lo exiliarán a algún planeta lejano.</font>
+
+96
+00:09:16,060 --> 00:09:18,020
+<font face="Trebuchet MS" size="24">Nunca había oído hablar de esas leyes.</font>
+
+97
+00:09:18,140 --> 00:09:22,170
+<font face="Trebuchet MS" size="24">Pero aunque fuera del futuro,
+no puedo creer que venciera a Frieza.</font>
+
+98
+00:09:22,440 --> 00:09:25,080
+<font face="Trebuchet MS" size="24">Tu hijo es increíble para ser terrícola.</font>
+
+99
+00:09:25,170 --> 00:09:28,940
+<font face="Trebuchet MS" size="24">Tanto Trunks como su amigo Goten-kun
+son mitad saiyajins.</font>
+
+100
+00:09:30,650 --> 00:09:32,340
+<font face="Trebuchet MS" size="24">¿Saiyajin?</font>
+
+101
+00:09:32,950 --> 00:09:35,100
+<font face="Trebuchet MS" size="24">¿Saiyajins del planeta Vegeta?</font>
+
+102
+00:09:35,280 --> 00:09:37,590
+<font face="Trebuchet MS" size="24">¿La raza guerrera de los saiyajins?</font>
+
+103
+00:09:37,680 --> 00:09:40,500
+<font face="Trebuchet MS" size="24">Entonces, ¿tu esposo es un saiyajin?</font>
+
+104
+00:09:41,120 --> 00:09:42,580
+<font face="Trebuchet MS" size="24">Claro.</font>
+
+105
+00:09:42,710 --> 00:09:44,330
+<font face="Trebuchet MS" size="24">¿Claro?</font>
+
+106
+00:09:44,460 --> 00:09:48,420
+<font face="Trebuchet MS" size="24">No sabía que los saiyajins
+se habían establecido en la Tierra.</font>
+
+107
+00:09:54,300 --> 00:09:55,970
+<font face="Trebuchet MS" size="24">Esto será malo.</font>
+
+108
+00:09:56,100 --> 00:09:58,640
+<font face="Trebuchet MS" size="24">No, esa ley sigue vigente.</font>
+
+109
+00:09:58,770 --> 00:10:03,190
+<font face="Trebuchet MS" size="24">Entonces, ¿por qué viniste?</font>
+
+110
+00:10:03,310 --> 00:10:06,790
+<font face="Trebuchet MS" size="24">Como decía, vine a ver
+al que venció a Frieza.</font>
+
+111
+00:10:06,880 --> 00:10:09,110
+<font face="Trebuchet MS" size="24">Aparte de tu hijo, ¿quién es el otro?</font>
+
+112
+00:10:09,230 --> 00:10:11,440
+<font face="Trebuchet MS" size="24">Mi amigo, Son-kun.</font>
+
+113
+00:10:11,570 --> 00:10:14,700
+<font face="Trebuchet MS" size="24">Tráelo ahora. Debo decirle algo.</font>
+
+114
+00:10:14,820 --> 00:10:17,080
+<font face="Trebuchet MS" size="24">Eso será difícil.</font>
+
+115
+00:10:17,260 --> 00:10:20,540
+<font face="Trebuchet MS" size="24">Está con mi esposo
+en el planeta de Beerus-sama.</font>
+
+116
+00:10:20,660 --> 00:10:22,290
+<font face="Trebuchet MS" size="24">¿Beerus-sama?</font>
+
+117
+00:10:22,410 --> 00:10:23,960
+<font face="Trebuchet MS" size="24">El Dios de la Destrucción.</font>
+
+118
+00:10:24,080 --> 00:10:27,810
+<font face="Trebuchet MS" size="24">Eso es imposible. Beerus es un mito.</font>
+
+119
+00:10:27,900 --> 00:10:29,980
+<font face="Trebuchet MS" size="24">Puedes creer lo que quieras.</font>
+
+120
+00:10:30,170 --> 00:10:32,880
+<font face="Trebuchet MS" size="24">No tengo tiempo para tonterias.</font>
+
+121
+00:10:33,010 --> 00:10:37,740
+<font face="Trebuchet MS" size="24">¡Frieza revivió
+y viene a la Tierra con mil soldados!</font>
+
+122
+00:10:38,950 --> 00:10:39,910
+<font face="Trebuchet MS" size="24">¿Qué?</font>
+
+123
+00:10:40,140 --> 00:10:43,600
+<font face="Trebuchet MS" size="24">Parece que revivió hace cuatro meses.</font>
+
+124
+00:10:43,730 --> 00:10:47,190
+<font face="Trebuchet MS" size="24">Su ejército ha recuperado fuerzas
+y es igual de poderoso que antes.</font>
+
+125
+00:10:48,670 --> 00:10:50,650
+<font face="Trebuchet MS" size="24">¿Dices que revivió?</font>
+
+126
+00:10:51,420 --> 00:10:52,820
+<font face="Trebuchet MS" size="24">- ¿En serio?
+- En serio.</font>
+
+127
+00:10:54,150 --> 00:10:56,610
+<font face="Trebuchet MS" size="24">- ¿Y viene con mil soldados?
+- Sí.</font>
+
+128
+00:10:56,740 --> 00:11:00,670
+<font face="Trebuchet MS" size="24">¡Debiste decir eso antes!</font>
+
+129
+00:11:00,760 --> 00:11:03,200
+<font face="Trebuchet MS" size="24">Que quede claro que me iré pronto.</font>
+
+130
+00:11:03,330 --> 00:11:05,830
+<font face="Trebuchet MS" size="24">No quiero morir aún.</font>
+
+131
+00:11:05,960 --> 00:11:07,540
+<font face="Trebuchet MS" size="24">¡Whis-san!</font>
+
+132
+00:11:07,670 --> 00:11:12,510
+<font face="Trebuchet MS" size="24">Es un parfait de fresas casero y especial.</font>
+
+133
+00:11:12,630 --> 00:11:15,340
+<font face="Trebuchet MS" size="24">¡Si lo quieres, avísame!</font>
+
+134
+00:11:15,470 --> 00:11:17,760
+<font face="Trebuchet MS" size="24">¡Ven rápido o se derretirá!</font>
+
+135
+00:11:17,890 --> 00:11:19,850
+<font face="Trebuchet MS" size="24">¿Qué estás haciendo?</font>
+
+136
+00:11:19,970 --> 00:11:23,240
+<font face="Trebuchet MS" size="24">Jaco, ¿cuándo llegarán
+Frieza y sus hombres?</font>
+
+137
+00:11:23,330 --> 00:11:24,640
+<font face="Trebuchet MS" size="24">Dentro de una hora.</font>
+
+138
+00:11:25,520 --> 00:11:28,290
+<font face="Trebuchet MS" size="24">¡Idiota! ¡Es muy pronto!</font>
+
+139
+00:11:28,380 --> 00:11:30,360
+<font face="Trebuchet MS" size="24">¿Qué? ¿Frieza?</font>
+
+140
+00:11:30,980 --> 00:11:32,940
+<font face="Trebuchet MS" size="24">¿Qué? ¿Dentro de una hora?</font>
+
+141
+00:11:33,070 --> 00:11:36,910
+<font face="Trebuchet MS" size="24">No creí que volvería a ponerme este traje.</font>
+
+142
+00:11:39,200 --> 00:11:43,580
+<font face="Trebuchet MS" size="24">El mismo oponente no podría
+matarme dos veces, ¿verdad?</font>
+
+143
+00:11:44,120 --> 00:11:45,680
+<font face="Trebuchet MS" size="24">Yo también voy.</font>
+
+144
+00:11:45,770 --> 00:11:48,290
+<font face="Trebuchet MS" size="24">Mi poder de pelea
+es mayor que el de ustedes.</font>
+
+145
+00:11:48,920 --> 00:11:51,960
+<font face="Trebuchet MS" size="24">No, yo iré. Tú quédate a proteger a Maron.</font>
+
+146
+00:11:55,800 --> 00:12:00,680
+<font face="Trebuchet MS" size="24">¿Están Son Goku
+y Vegeta en el planeta de Beerus?</font>
+
+147
+00:12:00,800 --> 00:12:03,060
+<font face="Trebuchet MS" size="24">Espero que lleguen pronto.</font>
+
+148
+00:12:04,310 --> 00:12:05,500
+<font face="Trebuchet MS" size="24">¡Bien!</font>
+
+149
+00:12:08,000 --> 00:12:08,980
+<font face="Trebuchet MS" size="24">Me voy.</font>
+
+150
+00:12:09,520 --> 00:12:11,360
+<font face="Trebuchet MS" size="24">Ten lista la cena para cuando vuelva.</font>
+
+151
+00:12:17,820 --> 00:12:19,210
+<font face="Trebuchet MS" size="24">Es genial…</font>
+
+152
+00:12:19,300 --> 00:12:23,920
+<font face="Trebuchet MS" size="24">Dicen que son muchos soldados,
+así que parece que tendré que pelear.</font>
+
+153
+00:12:24,010 --> 00:12:25,220
+<font face="Trebuchet MS" size="24">¡Kuririn!</font>
+
+154
+00:12:25,500 --> 00:12:26,910
+<font face="Trebuchet MS" size="24">¡Tien Shinhan!</font>
+
+155
+00:12:29,670 --> 00:12:31,000
+<font face="Trebuchet MS" size="24">¡Gohan! ¡Piccolo!</font>
+
+156
+00:12:31,130 --> 00:12:33,380
+<font face="Trebuchet MS" size="24">¡Qué recuerdos me trae tu cabeza!</font>
+
+157
+00:12:34,000 --> 00:12:35,980
+<font face="Trebuchet MS" size="24">Pero ¿estás seguro de esto?</font>
+
+158
+00:12:36,260 --> 00:12:38,470
+<font face="Trebuchet MS" size="24">Tu hija acaba de nacer.</font>
+
+159
+00:12:38,590 --> 00:12:40,550
+<font face="Trebuchet MS" size="24">Podría decirte lo mismo.</font>
+
+160
+00:12:42,510 --> 00:12:43,850
+<font face="Trebuchet MS" size="24">¡Aquí viene!</font>
+
+161
+00:12:43,970 --> 00:12:44,930
+<font face="Trebuchet MS" size="24">¡Es enorme!</font>
+
+162
+00:12:45,430 --> 00:12:48,270
+<font face="Trebuchet MS" size="24">¿Ese es el ki de Frieza?</font>
+
+163
+00:12:48,390 --> 00:12:49,980
+<font face="Trebuchet MS" size="24"><i>Demonios…</i></font>
+
+164
+00:12:51,980 --> 00:12:53,190
+<font face="Trebuchet MS" size="24">Por cierto,</font>
+
+165
+00:12:53,310 --> 00:12:58,440
+<font face="Trebuchet MS" size="24">entiendo que no encuentran a Son Goku,
+uno de los saiyajins que me vencieron.</font>
+
+166
+00:12:58,570 --> 00:13:02,070
+<font face="Trebuchet MS" size="24">Hemos buscado por todos lados,
+pero no lo hemos encontrado.</font>
+
+167
+00:13:02,200 --> 00:13:04,080
+<font face="Trebuchet MS" size="24">Bueno, así está bien.</font>
+
+168
+00:13:08,620 --> 00:13:10,460
+<font face="Trebuchet MS" size="24">Parece que llegaron.</font>
+
+169
+00:13:21,400 --> 00:13:28,100
+<font face="Trebuchet MS" size="24">¡Es hora de que empiece
+mi divertida venganza!</font>
+
+170
+00:13:45,320 --> 00:13:47,540
+<font face="Trebuchet MS" size="24">Dejé a Chaoz atrás. Lo siento.</font>
+
+171
+00:13:48,160 --> 00:13:52,750
+<font face="Trebuchet MS" size="24">Bulma-san nos pidió
+que no le dijéramos a Goten y Trunks-kun.</font>
+
+172
+00:13:52,870 --> 00:13:54,880
+<font face="Trebuchet MS" size="24">- ¿Dónde está Boo?
+- Pues…</font>
+
+173
+00:13:55,000 --> 00:13:59,100
+<font face="Trebuchet MS" size="24"><i>Parece que cuando se duerme,
+no despierta por mucho tiempo.</i></font>
+
+174
+00:13:59,190 --> 00:14:01,350
+<font face="Trebuchet MS" size="24">Eso no me lo esperaba.</font>
+
+175
+00:14:01,440 --> 00:14:02,930
+<font face="Trebuchet MS" size="24">Entonces, solo somos cinco.</font>
+
+176
+00:14:03,680 --> 00:14:08,010
+<font face="Trebuchet MS" size="24">Tenemos los Senzu que me dio Karin-sama.
+Me pregunto si bastarán.</font>
+
+177
+00:14:08,640 --> 00:14:12,270
+<font face="Trebuchet MS" size="24">Gohan, ¿has seguido
+con tu entrenamiento de artes marciales?</font>
+
+178
+00:14:12,390 --> 00:14:13,600
+<font face="Trebuchet MS" size="24">No, lo siento.</font>
+
+179
+00:14:13,730 --> 00:14:17,110
+<font face="Trebuchet MS" size="24">Creo que puedo convertirme
+en Super Saiyajin.</font>
+
+180
+00:14:21,070 --> 00:14:22,650
+<font face="Trebuchet MS" size="24">¡Gohan-kun!</font>
+
+181
+00:14:22,780 --> 00:14:23,860
+<font face="Trebuchet MS" size="24">¿Bulma-san?</font>
+
+182
+00:14:23,990 --> 00:14:25,820
+<font face="Trebuchet MS" size="24">¿Por qué viniste?</font>
+
+183
+00:14:25,950 --> 00:14:28,950
+<font face="Trebuchet MS" size="24">No pude comunicarme con Son-kun o Vegeta,</font>
+
+184
+00:14:29,080 --> 00:14:31,980
+<font face="Trebuchet MS" size="24">y tuve que venir a decírselo.</font>
+
+185
+00:14:32,500 --> 00:14:36,250
+<font face="Trebuchet MS" size="24">Jaco, baja de ahí y ayuda a pelear.</font>
+
+186
+00:14:36,380 --> 00:14:38,750
+<font face="Trebuchet MS" size="24">No. Te dije que solo te traería.</font>
+
+187
+00:14:38,980 --> 00:14:42,630
+<font face="Trebuchet MS" size="24">¿Qué? ¿No se supone que eres
+un patrullero galáctico de superélite?</font>
+
+188
+00:14:42,760 --> 00:14:45,760
+<font face="Trebuchet MS" size="24">Entonces, estaré a cargo del enemigo.</font>
+
+189
+00:14:45,890 --> 00:14:47,390
+<font face="Trebuchet MS" size="24">¿Quién es él?</font>
+
+190
+00:14:47,510 --> 00:14:51,270
+<font face="Trebuchet MS" size="24">No lo sé.
+Bulma-san tiene muchos amigos raros.</font>
+
+191
+00:15:33,720 --> 00:15:38,190
+<font face="Trebuchet MS" size="24">¡Vaya la Patrulla Galáctica
+y el namekusein de aquella vez!</font>
+
+192
+00:15:38,310 --> 00:15:40,520
+<font face="Trebuchet MS" size="24">¿Para qué viniste a la Tierra?</font>
+
+193
+00:15:40,650 --> 00:15:44,360
+<font face="Trebuchet MS" size="24">¿No es obvio? Vine a vengarme.</font>
+
+194
+00:15:44,550 --> 00:15:46,820
+<font face="Trebuchet MS" size="24">¿Son Goku no ha llegado?</font>
+
+195
+00:15:47,450 --> 00:15:49,410
+<font face="Trebuchet MS" size="24">¡Pronto vendrá! ¡Espera y verás!</font>
+
+196
+00:15:50,370 --> 00:15:55,370
+<font face="Trebuchet MS" size="24">Eres tú. Recuerdo haberte matado.</font>
+
+197
+00:15:56,910 --> 00:16:00,330
+<font face="Trebuchet MS" size="24">¿También te revivieron
+con las Esferas del Dragón?</font>
+
+198
+00:16:00,460 --> 00:16:02,800
+<font face="Trebuchet MS" size="24">No importa cuántas veces vuelvas,</font>
+
+199
+00:16:02,920 --> 00:16:07,880
+<font face="Trebuchet MS" size="24">solo tengo que matarte de nuevo.</font>
+
+200
+00:16:08,010 --> 00:16:12,970
+<font face="Trebuchet MS" size="24">Son Goku estará consternado
+si cuando llegue encuentra</font>
+
+201
+00:16:13,100 --> 00:16:16,600
+<font face="Trebuchet MS" size="24">a todos sus amigos muertos.</font>
+
+202
+00:16:16,830 --> 00:16:20,520
+<font face="Trebuchet MS" size="24">¡Hablas demasiado
+para ser un monstruo regenerado!</font>
+
+203
+00:16:20,650 --> 00:16:24,480
+<font face="Trebuchet MS" size="24">¡Gohan-kun, patéale el trasero!</font>
+
+204
+00:16:34,490 --> 00:16:39,710
+<font face="Trebuchet MS" size="24">Su poder aumentó tanto
+que podría ser otra persona…</font>
+
+205
+00:16:40,330 --> 00:16:41,290
+<font face="Trebuchet MS" size="24">¿Qué?</font>
+
+206
+00:16:46,050 --> 00:16:51,260
+<font face="Trebuchet MS" size="24">¿Frieza-san?
+Son-kun fue a un lugar muy lejano.</font>
+
+207
+00:16:51,390 --> 00:16:54,600
+<font face="Trebuchet MS" size="24">Espere un poco más, por favor.</font>
+
+208
+00:16:55,620 --> 00:16:59,690
+<font face="Trebuchet MS" size="24">Ya esperé mucho tiempo por este momento.</font>
+
+209
+00:16:59,810 --> 00:17:01,230
+<font face="Trebuchet MS" size="24">Muy bien.</font>
+
+210
+00:17:01,350 --> 00:17:02,440
+<font face="Trebuchet MS" size="24">Esperaré…</font>
+
+211
+00:17:03,650 --> 00:17:06,610
+<font face="Trebuchet MS" size="24">otros diez segundos.</font>
+
+212
+00:17:06,880 --> 00:17:07,840
+<font face="Trebuchet MS" size="24">¿Diez segundos?</font>
+
+213
+00:17:07,930 --> 00:17:11,450
+<font face="Trebuchet MS" size="24">¿Qué? ¡Tacaño!</font>
+
+214
+00:17:11,570 --> 00:17:13,910
+<font face="Trebuchet MS" size="24">Uno, dos…</font>
+
+215
+00:17:19,640 --> 00:17:21,290
+<font face="Trebuchet MS" size="24">Ocho, nueve…</font>
+
+216
+00:17:22,500 --> 00:17:23,750
+<font face="Trebuchet MS" size="24">diez.</font>
+
+217
+00:17:23,880 --> 00:17:25,210
+<font face="Trebuchet MS" size="24">¡Ataquen!</font>
+
+218
+00:17:25,340 --> 00:17:27,050
+<font face="Trebuchet MS" size="24">¡No dejen vivo a ninguno!</font>
+
+219
+00:17:30,840 --> 00:17:32,470
+<font face="Trebuchet MS" size="24">¡Vamos!</font>
+
+220
+00:17:33,140 --> 00:17:35,810
+<font face="Trebuchet MS" size="24">Cada uno debe vencer…</font>
+
+221
+00:17:36,030 --> 00:17:38,140
+<font face="Trebuchet MS" size="24">a unos 170 de soldados.</font>
+
+222
+00:17:38,270 --> 00:17:41,560
+<font face="Trebuchet MS" size="24">Aguanten hasta que Goku y Vegeta regresen.</font>
+
+223
+00:17:43,230 --> 00:17:44,440
+<font face="Trebuchet MS" size="24">¡Vamos!</font>
+
+224
+00:17:45,980 --> 00:17:50,280
+<font face="Trebuchet MS" size="24">Parece que nos espera un espectáculo
+muy cruel, ¿verdad, Frieza-sama?</font>
+
+225
+00:17:51,050 --> 00:17:52,910
+<font face="Trebuchet MS" size="24">Eso ya lo veremos.</font>
+
+226
+00:18:05,500 --> 00:18:06,460
+<font face="Trebuchet MS" size="24">¿Qué?</font>
+
+227
+00:18:06,550 --> 00:18:09,050
+<font face="Trebuchet MS" size="24">Eso no es nada raro.</font>
+
+228
+00:18:09,670 --> 00:18:14,470
+<font face="Trebuchet MS" size="24">El ejército actual solo cuenta
+con soldados de segunda.</font>
+
+229
+00:18:20,640 --> 00:18:24,600
+<font face="Trebuchet MS" size="24">¡Whis-san! ¡Ven, por favor!</font>
+
+230
+00:18:24,730 --> 00:18:26,690
+<font face="Trebuchet MS" size="24">Sigo sin entender.</font>
+
+231
+00:18:34,160 --> 00:18:35,990
+<font face="Trebuchet MS" size="24">Ese hombre me parece conocido.</font>
+
+232
+00:18:39,580 --> 00:18:44,290
+<font face="Trebuchet MS" size="24">Es aquel hijo de Son Goku.</font>
+
+233
+00:18:44,850 --> 00:18:48,960
+<font face="Trebuchet MS" size="24">Parece que al crecer se convirtió
+en alguien amable como su padre.</font>
+
+234
+00:18:49,090 --> 00:18:51,300
+<font face="Trebuchet MS" size="24">A pesar de su poder,</font>
+
+235
+00:18:51,420 --> 00:18:55,130
+<font face="Trebuchet MS" size="24">no quiere matar a nadie.</font>
+
+236
+00:18:55,260 --> 00:18:58,550
+<font face="Trebuchet MS" size="24">Es un hombre de carácter noble.</font>
+
+237
+00:18:59,180 --> 00:19:02,290
+<font face="Trebuchet MS" size="24">¡Me dan ganas de vomitar!</font>
+
+238
+00:19:18,200 --> 00:19:20,530
+<font face="Trebuchet MS" size="24">No puedo dejar que me supere.</font>
+
+239
+00:19:21,160 --> 00:19:25,410
+<font face="Trebuchet MS" size="24">¡La técnica secreta de la escuela
+Kamesennin, directamente de su creador!</font>
+
+240
+00:19:25,540 --> 00:19:30,670
+<font face="Trebuchet MS" size="24">Ka… me… ha… me…</font>
+
+241
+00:19:31,210 --> 00:19:33,210
+<font face="Trebuchet MS" size="24">¡ha!</font>
+
+242
+00:19:35,720 --> 00:19:36,680
+<font face="Trebuchet MS" size="24">¿Eh?</font>
+
+243
+00:19:36,800 --> 00:19:38,760
+<font face="Trebuchet MS" size="24">¡Kikoho!</font>
+
+244
+00:19:43,270 --> 00:19:44,770
+<font face="Trebuchet MS" size="24">¡Oye, cuidado!</font>
+
+245
+00:19:53,280 --> 00:19:54,360
+<font face="Trebuchet MS" size="24">¡Tiempo!</font>
+
+246
+00:19:58,200 --> 00:19:59,320
+<font face="Trebuchet MS" size="24">Aún no terminas, ¿no?</font>
+
+247
+00:20:00,910 --> 00:20:03,870
+<font face="Trebuchet MS" size="24">Es más rápido hacer
+que intercambien golpes</font>
+
+248
+00:20:03,990 --> 00:20:08,250
+<font face="Trebuchet MS" size="24">que dedicar tiempo a entrenarlos, ¿verdad?</font>
+
+249
+00:20:09,960 --> 00:20:11,960
+<font face="Trebuchet MS" size="24">Se han hecho muy fuertes.</font>
+
+250
+00:20:12,590 --> 00:20:15,170
+<font face="Trebuchet MS" size="24">¿Qué tal? ¿Peleamos?</font>
+
+251
+00:20:18,450 --> 00:20:20,720
+<font face="Trebuchet MS" size="24">¡Oho! ¡Increíble!</font>
+
+252
+00:20:22,430 --> 00:20:25,430
+<font face="Trebuchet MS" size="24">Pero parece que está
+muy preocupada por alguna razón.</font>
+
+253
+00:20:25,560 --> 00:20:26,700
+<font face="Trebuchet MS" size="24"><i>¿Bulma-san?</i></font>
+
+254
+00:20:27,890 --> 00:20:30,060
+<font face="Trebuchet MS" size="24">¿Por qué tardaste tanto en venir?</font>
+
+255
+00:20:30,190 --> 00:20:33,730
+<font face="Trebuchet MS" size="24">¡Diles a Vegeta y a Son-kun
+que vengan de inmediato!</font>
+
+256
+00:20:33,860 --> 00:20:36,490
+<font face="Trebuchet MS" size="24">- ¿Con quién está hablando?
+- ¡Escucha bien!</font>
+
+257
+00:20:36,610 --> 00:20:39,280
+<font face="Trebuchet MS" size="24">¡El idiota de Frieza resucitó!</font>
+
+258
+00:20:39,410 --> 00:20:41,880
+<font face="Trebuchet MS" size="24">¡La Tierra está en problemas!</font>
+
+259
+00:20:41,970 --> 00:20:43,240
+<font face="Trebuchet MS" size="24">¿Frieza?</font>
+
+260
+00:20:43,870 --> 00:20:45,200
+<font face="Trebuchet MS" size="24">¿Cómo es posible?</font>
+
+261
+00:20:45,720 --> 00:20:47,410
+<font face="Trebuchet MS" size="24">¿El idiota?</font>
+
+262
+00:20:47,540 --> 00:20:51,040
+<font face="Trebuchet MS" size="24">¡De acuerdo!
+Le diré a Whis-san que nos lleve.</font>
+
+263
+00:20:51,170 --> 00:20:54,630
+<font face="Trebuchet MS" size="24">Tardaremos unos 35 minutos en llegar.</font>
+
+264
+00:20:54,750 --> 00:20:58,590
+<font face="Trebuchet MS" size="24"><i>¿Debemos esperar 35 minutos
+en estas condiciones?</i></font>
+
+265
+00:20:58,720 --> 00:20:59,930
+<font face="Trebuchet MS" size="24">¡Shisami!</font>
+
+266
+00:21:02,300 --> 00:21:06,270
+<font face="Trebuchet MS" size="24">Si no me equivoco, tienes el poder
+de la teletransportación, ¿no?</font>
+
+267
+00:21:06,390 --> 00:21:07,850
+<font face="Trebuchet MS" size="24">Pero…</font>
+
+268
+00:21:08,480 --> 00:21:11,690
+<font face="Trebuchet MS" size="24"><i>La Tierra está muy lejos,
+y no localizo el ki de nadie.</i></font>
+
+269
+00:21:20,950 --> 00:21:23,450
+<font face="Trebuchet MS" size="24">¡Soy el guerrero más fuerte
+del Ejército de Frieza!</font>
+
+270
+00:21:24,280 --> 00:21:27,200
+<font face="Trebuchet MS" size="24">Un debilucho como tú no podría…</font>
+
+271
+00:21:27,330 --> 00:21:28,290
+<font face="Trebuchet MS" size="24">¿Eh? ¿Qué?</font>
+
+272
+00:21:29,410 --> 00:21:30,370
+<font face="Trebuchet MS" size="24">Maldito…</font>
+
+273
+00:21:36,670 --> 00:21:38,260
+<font face="Trebuchet MS" size="24">¿Un Super Saiyajin?</font>
+
+274
+00:23:11,390 --> 00:23:12,640
+<font face="Trebuchet MS" size="24">PRÓXIMO EPISODIO</font>
+
+275
+00:23:12,850 --> 00:23:15,600
+<font face="Trebuchet MS" size="24">CHOQUE "F"</font>
