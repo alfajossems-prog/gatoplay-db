@@ -1,0 +1,5590 @@
+1
+00:00:01,392 --> 00:00:02,643
+<i>Lo tengo de nuevo.</i>
+
+2
+00:00:03,061 --> 00:00:04,395
+<i>Soy 17-siete.</i>
+
+3
+00:00:04,854 --> 00:00:06,898
+<i>Confirmado, el objeto está inmóvil.</i>
+
+4
+00:00:08,107 --> 00:00:10,860
+<i>Está a 4 km de mi nariz ahora.</i>
+
+5
+00:00:11,819 --> 00:00:13,112
+<i>Está a 5182 metros.</i>
+
+6
+00:00:13,738 --> 00:00:16,199
+<i>Recibido, Tom,
+no pude captar qué era.</i>
+
+7
+00:00:16,282 --> 00:00:17,575
+<i>¿No lo viste?</i>
+
+8
+00:00:17,658 --> 00:00:19,827
+<i>- Confirmado.
+</i>- Muy bien, voy a dar la vuelta.
+
+9
+00:00:48,606 --> 00:00:49,649
+Bien.
+
+10
+00:00:59,784 --> 00:01:00,868
+Los sigo.
+
+11
+00:01:00,952 --> 00:01:01,953
+Nos vemos en el pueblo.
+
+12
+00:01:02,036 --> 00:01:02,954
+Tú invitas.
+
+13
+00:01:19,637 --> 00:01:21,222
+Detectamos actividad.
+
+14
+00:01:21,305 --> 00:01:22,306
+<i>El área está despejada.</i>
+
+15
+00:01:22,390 --> 00:01:23,641
+Pasa a cooperativo.
+
+16
+00:01:31,983 --> 00:01:34,610
+- Captamos tres.
+- <i>¿Todas las camionetas responden?</i>
+
+17
+00:01:34,736 --> 00:01:36,237
+Permiso para enviar refuerzos.
+
+18
+00:01:37,029 --> 00:01:37,864
+<i>Concedido.</i>
+
+19
+00:01:37,947 --> 00:01:39,699
+Enviando refuerzos al sector tres,
+
+20
+00:01:39,782 --> 00:01:41,117
+las unidades se acercan rápido.
+
+21
+00:02:05,099 --> 00:02:06,476
+Dios, ¿están bien?
+
+22
+00:02:07,852 --> 00:02:08,853
+¿Están bien?
+
+23
+00:02:10,646 --> 00:02:13,024
+Confirmado, actividad pesada en el rango.
+
+24
+00:02:13,107 --> 00:02:15,068
+En espera de los sistemas
+de la línea inferior,
+
+25
+00:02:15,151 --> 00:02:16,360
+activando los de arriba.
+
+26
+00:02:18,738 --> 00:02:19,906
+Está bien.
+
+27
+00:02:34,253 --> 00:02:35,129
+¡Debemos movernos!
+
+28
+00:02:35,213 --> 00:02:38,508
+Repito, ¡vayan a los sistemas
+de la línea superior!
+
+29
+00:03:55,918 --> 00:03:59,422
+LA PRESENCIA
+
+30
+00:04:07,638 --> 00:04:10,850
+EL PRESENTE
+
+31
+00:04:54,727 --> 00:04:56,729
+EDIFICIO DE TECNOLOGÍA
+
+32
+00:05:22,213 --> 00:05:23,131
+Hola, es tu turno.
+
+33
+00:05:33,516 --> 00:05:35,143
+USUARIO
+CONTRASEÑA
+
+34
+00:05:37,812 --> 00:05:38,813
+CONSOLA DE NAVEGACIÓN DEL SATÉLITE
+
+35
+00:05:38,896 --> 00:05:41,482
+Puede o no estar encriptado.
+
+36
+00:05:42,525 --> 00:05:44,068
+Nunca me detuvo antes.
+
+37
+00:05:46,237 --> 00:05:49,949
+836, 14.5.
+
+38
+00:05:50,408 --> 00:05:51,701
+No, eso es Júpiter.
+
+39
+00:05:52,994 --> 00:05:54,454
+No está en Leo.
+
+40
+00:06:01,919 --> 00:06:02,920
+Lo encontré.
+
+41
+00:06:04,255 --> 00:06:07,258
+Demasiado rápido.
+
+42
+00:06:08,968 --> 00:06:13,139
+185442.8 por 21.2 y 20.2 negativos.
+
+43
+00:06:13,222 --> 00:06:14,432
+Estaba delante de Plutón.
+
+44
+00:06:15,391 --> 00:06:16,517
+Es impresionante.
+
+45
+00:06:17,435 --> 00:06:18,478
+Excepto que no soy yo.
+
+46
+00:06:18,770 --> 00:06:19,687
+¿Qué?
+
+47
+00:06:19,771 --> 00:06:20,938
+Aguarda.
+
+48
+00:06:24,233 --> 00:06:25,443
+¿Qué están haciendo?
+
+49
+00:06:25,651 --> 00:06:27,278
+Es esa señal de Canadá.
+
+50
+00:06:28,571 --> 00:06:29,447
+¿En serio?
+
+51
+00:06:32,283 --> 00:06:34,243
+- ¿No eres tú?
+- Sí, es la señal
+
+52
+00:06:34,327 --> 00:06:35,828
+desde Canadá que te conté.
+
+53
+00:06:35,912 --> 00:06:36,871
+La recibimos,
+
+54
+00:06:36,954 --> 00:06:38,915
+pero no hay satélites en tierra allí.
+
+55
+00:06:40,500 --> 00:06:42,043
+Es un juego que tenemos:
+
+56
+00:06:42,126 --> 00:06:44,087
+hago un archivo de audio, lo envío
+
+57
+00:06:44,170 --> 00:06:45,088
+y él trata de encontrarlo.
+
+58
+00:06:45,171 --> 00:06:46,756
+Él hace uno y viceversa.
+
+59
+00:06:47,340 --> 00:06:49,300
+- Estamos empatados.
+- Voy ganando por uno.
+
+60
+00:06:50,259 --> 00:06:52,762
+- ¿Usando nuestros satélites?
+- Sí.
+
+61
+00:06:53,387 --> 00:06:55,181
+Sí, ahí tampoco veo nada.
+
+62
+00:06:56,724 --> 00:06:59,185
+- ¿Lo enviamos desde Cassini?
+- Claro.
+
+63
+00:07:02,647 --> 00:07:05,024
+Contactando a E. T.,
+por favor, llama a casa.
+
+64
+00:07:05,108 --> 00:07:07,193
+E. T., ¿llamas a casa?
+
+65
+00:07:07,276 --> 00:07:09,362
+- Llamando a Beck y a Isaac.
+- ¿Qué?
+
+66
+00:07:12,281 --> 00:07:13,116
+Hecho.
+
+67
+00:07:14,200 --> 00:07:16,327
+PELIGRO
+NITRÓGENO LÍQUIDO
+
+68
+00:07:39,267 --> 00:07:40,893
+RECIBIENDO DATOS
+
+69
+00:07:45,606 --> 00:07:47,775
+¡DATOS RECIBIDOS!
+
+70
+00:08:08,087 --> 00:08:09,255
+LOCALIZAR
+
+71
+00:08:11,799 --> 00:08:13,718
+ORIGEN DESCONOCIDO
+
+72
+00:08:24,937 --> 00:08:27,607
+<i>En Ciencia aprendí
+que se necesitan 10 músculos para sonreír,</i>
+
+73
+00:08:29,025 --> 00:08:30,193
+<i>y solo seis para fruncir el ceño.</i>
+
+74
+00:08:31,736 --> 00:08:33,237
+<i>¿Por qué no te retractas?</i>
+
+75
+00:08:34,489 --> 00:08:35,740
+No puedo retractarme.
+
+76
+00:08:36,199 --> 00:08:37,450
+Nunca es tarde.
+
+77
+00:08:39,660 --> 00:08:41,037
+Tal vez es muy pronto.
+
+78
+00:08:41,496 --> 00:08:42,622
+¿Qué quieres decir?
+
+79
+00:08:43,331 --> 00:08:46,292
+Que probablemente necesito tiempo.
+
+80
+00:08:46,375 --> 00:08:47,627
+Creo que llegaré a ese punto,
+
+81
+00:08:47,710 --> 00:08:49,670
+pero ahora tengo otras cosas en mente.
+
+82
+00:08:50,254 --> 00:08:51,089
+¿Como qué?
+
+83
+00:08:55,259 --> 00:08:56,094
+Mira.
+
+84
+00:08:57,178 --> 00:08:59,097
+Parece que te estás curando físicamente.
+
+85
+00:09:00,181 --> 00:09:03,434
+Quiero que intentes algo,
+ya que te gusta usar tu cámara.
+
+86
+00:09:04,435 --> 00:09:06,229
+Sería saludable
+
+87
+00:09:06,312 --> 00:09:08,022
+que llevaras un diario en video.
+
+88
+00:09:08,815 --> 00:09:11,275
+Solo cinco minutos al día,
+
+89
+00:09:11,359 --> 00:09:13,611
+solo tú y tu cámara.
+
+90
+00:09:13,694 --> 00:09:16,322
+Puedes decir lo que quieras,
+lo que sientas.
+
+91
+00:09:16,406 --> 00:09:17,573
+¿Un diario?
+
+92
+00:09:18,074 --> 00:09:19,409
+Lo sé, suena tonto.
+
+93
+00:09:19,700 --> 00:09:23,913
+Pero hay estudios que prueban
+su eficacia para la autocuración.
+
+94
+00:09:24,747 --> 00:09:26,082
+Es otra forma de sacar
+
+95
+00:09:26,165 --> 00:09:28,209
+tus sentimientos personales,
+
+96
+00:09:29,085 --> 00:09:30,336
+aclarar tu mente.
+
+97
+00:09:36,384 --> 00:09:39,429
+Hola a todos. Soy Isaac Cypress,
+registro número 46.
+
+98
+00:09:39,512 --> 00:09:41,139
+Faltan 30 años luz más.
+
+99
+00:09:41,472 --> 00:09:42,723
+Quién sabe si encontraremos algo,
+
+100
+00:09:42,807 --> 00:09:44,767
+pero estoy orgulloso
+de representar a la Tierra
+
+101
+00:09:44,851 --> 00:09:46,394
+y a la humanidad.
+
+102
+00:09:46,686 --> 00:09:48,563
+Y nunca sé qué decir.
+
+103
+00:09:50,398 --> 00:09:51,607
+No sé con quién estoy hablando,
+
+104
+00:09:51,691 --> 00:09:53,109
+si alguien verá esto alguna vez,
+
+105
+00:09:54,402 --> 00:09:55,445
+lo que hay ahí afuera.
+
+106
+00:09:56,779 --> 00:09:58,114
+Mamá, te quiero.
+
+107
+00:09:59,449 --> 00:10:00,742
+Darryl, lo siento.
+
+108
+00:10:01,242 --> 00:10:02,160
+Seis mil millones de años luz
+
+109
+00:10:02,243 --> 00:10:04,620
+cambian mucho tu perspectiva de todo.
+
+110
+00:10:06,122 --> 00:10:07,081
+Papá, me preguntaba
+
+111
+00:10:07,165 --> 00:10:09,459
+si entraríamos a otra dimensión.
+
+112
+00:10:10,126 --> 00:10:11,461
+Una en la que sigas vivo.
+
+113
+00:10:14,964 --> 00:10:16,758
+Pensé en lo que te diría
+
+114
+00:10:16,841 --> 00:10:18,217
+si volviera a verte.
+
+115
+00:10:19,260 --> 00:10:20,595
+Si sabrías quién soy,
+
+116
+00:10:20,678 --> 00:10:23,097
+si esa versión tuya sabría quién soy.
+
+117
+00:10:27,226 --> 00:10:28,811
+Y...
+
+118
+00:10:31,814 --> 00:10:33,649
+es raro no tenerte cerca.
+
+119
+00:10:39,322 --> 00:10:41,115
+Vean, llegué a la cima.
+
+120
+00:10:42,700 --> 00:10:45,703
+Me tomó dos horas,
+así que pararé esto, para bajar.
+
+121
+00:10:46,746 --> 00:10:48,164
+Ojalá haya chicas lindas
+
+122
+00:10:48,247 --> 00:10:49,499
+y nadie raro.
+
+123
+00:10:50,500 --> 00:10:53,002
+Si hay alguna camioneta,
+bajaré el pulgar.
+
+124
+00:11:20,780 --> 00:11:22,281
+<i>La presentación será dada por...</i>
+
+125
+00:11:22,365 --> 00:11:23,616
+<i>Hemos hecho muchos progresos</i>
+
+126
+00:11:23,699 --> 00:11:25,535
+<i>en nuestro proyecto Millennium II.</i>
+
+127
+00:11:25,618 --> 00:11:27,245
+No quiero presumir, pero es
+
+128
+00:11:27,328 --> 00:11:29,580
+lo más grande
+desde el pan en rebanadas,
+
+129
+00:11:29,956 --> 00:11:32,667
+si el pan en rebanadas pudiese
+llevar humanos a Marte,
+
+130
+00:11:32,750 --> 00:11:38,256
+así que estoy muy entusiasmado.
+
+131
+00:16:31,299 --> 00:16:33,634
+<i>Apareció un meteorito
+con un rastro de humo</i>
+
+132
+00:16:33,718 --> 00:16:36,137
+<i>en el cielo de Los Ángeles ayer,</i>
+
+133
+00:16:36,220 --> 00:16:38,681
+<i>y el profesor Gary Ballmer
+de California cree</i>
+
+134
+00:16:38,765 --> 00:16:40,433
+<i>que la roca espacial</i>
+
+135
+00:16:40,516 --> 00:16:43,561
+<i>vino del cinturón de asteroides
+entre Marte y Júpiter.</i>
+
+136
+00:16:43,644 --> 00:16:47,148
+<i>No se sabe el lugar exacto del impacto...</i>
+
+137
+00:16:47,231 --> 00:16:48,608
+Todos a sus puestos.
+
+138
+00:16:48,691 --> 00:16:51,694
+Tenemos dos días para recolectar
+todas las muestras que podamos...
+
+139
+00:16:51,778 --> 00:16:52,653
+¿Dónde está Isaac?
+
+140
+00:16:54,197 --> 00:16:55,865
+No lo vimos en todo el día.
+
+141
+00:16:58,534 --> 00:16:59,702
+<i>Los meteorólogos de la UCLA</i>
+
+142
+00:16:59,786 --> 00:17:02,538
+<i>dicen que un suceso como este
+es extremadamente raro.</i>
+
+143
+00:17:08,044 --> 00:17:10,880
+TRES DÍAS DESPUÉS
+
+144
+00:17:58,344 --> 00:18:02,014
+REBOBINAR - PARAR - REPRODUCIR
+
+145
+00:21:52,912 --> 00:21:55,206
+<i>Tienes síntomas de deshidratación,</i>
+
+146
+00:21:55,289 --> 00:21:58,000
+así que te recomiendo
+descansar unos días
+
+147
+00:21:58,084 --> 00:21:59,419
+y tomar mucha agua.
+
+148
+00:21:59,919 --> 00:22:02,839
+Sin embargo, la radiografía del brazo
+
+149
+00:22:03,297 --> 00:22:06,092
+revela algo muy extraño.
+
+150
+00:22:07,135 --> 00:22:09,137
+Parece tener una fractura.
+
+151
+00:22:09,554 --> 00:22:12,640
+Perfectamente recta y muy delgada.
+
+152
+00:22:13,391 --> 00:22:17,562
+Y en un ángulo recto
+casi perfecto de lado a lado.
+
+153
+00:22:20,356 --> 00:22:23,401
+Ahora... Esta es una fractura normal.
+
+154
+00:22:24,152 --> 00:22:25,820
+¿Lo ves? Es imperfecta.
+
+155
+00:22:26,529 --> 00:22:28,197
+Muy distinta a la tuya.
+
+156
+00:22:28,281 --> 00:22:30,742
+¿Nunca te habías fracturado el brazo?
+
+157
+00:22:31,325 --> 00:22:32,201
+No.
+
+158
+00:22:34,537 --> 00:22:36,330
+Pareciera como si hubiera sido
+
+159
+00:22:36,998 --> 00:22:39,167
+perfectamente cortado transversalmente.
+
+160
+00:22:39,876 --> 00:22:40,710
+Déjame ver.
+
+161
+00:22:47,175 --> 00:22:50,344
+Increíble. No hay
+ninguna señal de tejido cicatrizado.
+
+162
+00:22:51,053 --> 00:22:52,180
+Está perfectamente curado.
+
+163
+00:22:53,306 --> 00:22:54,140
+Te diré algo.
+
+164
+00:22:55,308 --> 00:22:57,351
+Vamos a revisar los rayos X un poco más
+
+165
+00:22:58,061 --> 00:22:59,896
+y te llamaré la semana que viene.
+
+166
+00:23:17,246 --> 00:23:18,164
+¿Estás ocupado?
+
+167
+00:23:21,334 --> 00:23:22,251
+¿Beck?
+
+168
+00:23:27,882 --> 00:23:30,176
+Isaac, ¿qué pasa? ¿Dónde estuviste?
+
+169
+00:23:30,885 --> 00:23:32,303
+Mark te buscó por todas partes.
+
+170
+00:23:33,054 --> 00:23:34,097
+¿Tienes un minuto?
+
+171
+00:23:34,430 --> 00:23:35,598
+Quiero mostrarte algo.
+
+172
+00:23:37,517 --> 00:23:38,393
+Claro.
+
+173
+00:24:21,936 --> 00:24:22,979
+¿Qué?
+
+174
+00:24:26,607 --> 00:24:28,151
+Mira, se fue.
+
+175
+00:24:29,610 --> 00:24:30,737
+¿Qué, el vaso?
+
+176
+00:24:33,114 --> 00:24:34,157
+Sí, el vaso.
+
+177
+00:24:38,619 --> 00:24:39,495
+¿Este vaso?
+
+178
+00:24:42,206 --> 00:24:43,332
+¿Estás bien?
+
+179
+00:24:44,667 --> 00:24:45,835
+¿No viste eso?
+
+180
+00:24:46,586 --> 00:24:49,130
+¿Ver qué? Lo miraste fijo cinco minutos
+
+181
+00:24:49,213 --> 00:24:50,965
+y después... no sé qué fue eso.
+
+182
+00:24:51,048 --> 00:24:52,383
+No, desapareció.
+
+183
+00:24:52,717 --> 00:24:53,968
+¿No lo viste?
+
+184
+00:24:55,511 --> 00:24:56,721
+¿Lo dices en serio?
+
+185
+00:25:03,352 --> 00:25:04,645
+Bueno.
+
+186
+00:25:05,688 --> 00:25:07,607
+Quiero mostrarte otra cosa.
+
+187
+00:25:21,621 --> 00:25:22,914
+¿Qué es eso?
+
+188
+00:25:22,997 --> 00:25:24,165
+Eso fue el sábado.
+
+189
+00:25:24,665 --> 00:25:26,000
+Salí a caminar.
+
+190
+00:25:26,209 --> 00:25:27,585
+Dices que esto es real.
+
+191
+00:25:29,545 --> 00:25:31,130
+Me crees, ¿no?
+
+192
+00:25:31,214 --> 00:25:33,591
+Es muy loco.
+
+193
+00:25:34,133 --> 00:25:37,095
+Con todo lo que pasa ahora,
+con el meteoro.
+
+194
+00:25:38,054 --> 00:25:40,056
+¿Dónde estuviste los últimos días?
+
+195
+00:25:40,723 --> 00:25:41,766
+¿Ayer?
+
+196
+00:25:42,266 --> 00:25:44,894
+- Sí, ayer, antes de ayer.
+- Salí a caminar.
+
+197
+00:25:45,144 --> 00:25:46,229
+No.
+
+198
+00:25:46,562 --> 00:25:47,397
+Eso fue el sábado.
+
+199
+00:25:48,064 --> 00:25:49,232
+Amigo, es miércoles.
+
+200
+00:25:49,649 --> 00:25:51,442
+Faltaste al trabajo toda la semana.
+
+201
+00:25:52,318 --> 00:25:54,529
+Anoche obtuve
+más información de las muestras.
+
+202
+00:25:56,280 --> 00:25:57,240
+Hola, Isaac.
+
+203
+00:26:02,203 --> 00:26:03,037
+Bien.
+
+204
+00:26:04,080 --> 00:26:05,998
+El nivel de pH del suelo
+está en un siete neutro.
+
+205
+00:26:06,374 --> 00:26:08,209
+¿Aún no hay señales?
+
+206
+00:26:08,292 --> 00:26:09,335
+No, aún no.
+
+207
+00:26:09,419 --> 00:26:12,547
+Tiene que haber trozos
+en el cráter en algún lugar.
+
+208
+00:26:12,630 --> 00:26:14,215
+No tiene sentido.
+
+209
+00:26:14,799 --> 00:26:17,218
+Tampoco hay níquel-hierro en el suelo.
+
+210
+00:26:17,301 --> 00:26:18,678
+A menos que hubiera elementos nativos
+
+211
+00:26:18,761 --> 00:26:20,179
+con más complejidad química,
+
+212
+00:26:20,263 --> 00:26:22,223
+no hay evidencia de un meteorito.
+
+213
+00:26:22,306 --> 00:26:24,392
+Debería haber habido escombros.
+
+214
+00:26:24,475 --> 00:26:26,769
+Las grabaciones de la cámara
+de seguridad no son buenas.
+
+215
+00:26:27,395 --> 00:26:29,230
+Los escombros se habrían quemado.
+
+216
+00:26:29,480 --> 00:26:32,358
+Las mejores grabaciones
+son las de celular.
+
+217
+00:26:32,442 --> 00:26:33,568
+¿La grabación de Barelli?
+
+218
+00:26:33,651 --> 00:26:35,737
+No, otra persona
+lo publicó en la revista Ciencia.
+
+219
+00:26:35,820 --> 00:26:37,822
+- ¿En serio?
+- Sí, lo buscaré.
+
+220
+00:26:38,114 --> 00:26:39,240
+- Mostrémoselo.
+- Ahora no podemos.
+
+221
+00:26:39,323 --> 00:26:41,701
+Estuve tratando
+de que publicaran nuestras fotos.
+
+222
+00:26:41,784 --> 00:26:44,328
+Su sitio recibe millones
+de visitas por día.
+
+223
+00:26:44,579 --> 00:26:45,705
+Sí, pasó solo un día
+
+224
+00:26:45,788 --> 00:26:46,873
+y ya están en un millón.
+
+225
+00:26:46,956 --> 00:26:48,124
+Lo sé.
+
+226
+00:26:54,172 --> 00:26:56,340
+- ¿Adónde va?
+- No lo sé.
+
+227
+00:27:14,275 --> 00:27:15,568
+RENDERIZANDO COMPOSICIÓN - 1 DE 1
+
+228
+00:27:17,236 --> 00:27:18,071
+REVISTA CIENCIA
+
+229
+00:27:19,405 --> 00:27:20,782
+ENVIAR
+
+230
+00:27:24,911 --> 00:27:25,912
+PROYECTO
+NOTICIAS
+
+231
+00:27:26,287 --> 00:27:27,538
+ABDUCCIÓN EXTRATERRESTRE
+
+232
+00:27:30,041 --> 00:27:31,209
+ENVIAR
+
+233
+00:27:39,509 --> 00:27:40,802
+¡CARGA COMPLETA!
+
+234
+00:27:52,313 --> 00:27:53,689
+108 VISITAS
+
+235
+00:27:54,440 --> 00:27:56,359
+- ¿Recibiste el enlace que te envié?
+- No.
+
+236
+00:27:56,442 --> 00:27:57,819
+Debes ver el video.
+
+237
+00:27:57,902 --> 00:28:00,780
+Un tipo dice que lo abdujeron
+extraterrestres, tiene un video.
+
+238
+00:28:00,863 --> 00:28:02,740
+Es raro, pero parece legítimo.
+
+239
+00:28:14,669 --> 00:28:17,547
+- ¿Hola?
+<i>- ¿Hablo con Isaac Cypress?</i>
+
+240
+00:28:17,797 --> 00:28:18,798
+Sí, soy yo.
+
+241
+00:28:18,881 --> 00:28:22,009
+Soy Christine Schafer de KFLA.
+
+242
+00:28:25,555 --> 00:28:26,472
+Hola, Christine.
+
+243
+00:28:26,556 --> 00:28:30,935
+Vi el video que publicaste
+y me intriga mucho.
+
+244
+00:28:31,018 --> 00:28:33,604
+<i>Me preguntaba si estarías disponible</i>
+
+245
+00:28:33,688 --> 00:28:35,356
+para pasar por el canal
+
+246
+00:28:35,440 --> 00:28:37,024
+y hacer una nota.
+
+247
+00:28:42,488 --> 00:28:43,865
+REVISTA CIENCIA
+
+248
+00:28:44,157 --> 00:28:46,409
+875.120 VISITAS
+
+249
+00:28:53,916 --> 00:28:54,959
+¿HISTORIA DE EXTRATERRESTRES?
+
+250
+00:28:55,042 --> 00:28:57,420
+¿DISPONIBLE PARA UNA ENTREVISTA?
+¡HOLA DESDE CANAL 9!
+
+251
+00:28:57,503 --> 00:28:58,713
+EXTRATERRESTRE REAL
+
+252
+00:28:59,380 --> 00:29:00,590
+471 COMENTARIOS
+
+253
+00:29:02,049 --> 00:29:03,426
+¿QUÉ RAYOS?
+
+254
+00:29:03,593 --> 00:29:04,886
+EL VIDEO MÁS LEGÍTIMO QUE VI.
+
+255
+00:29:05,178 --> 00:29:06,846
+LOS EXTRATERRESTRES SON REALES
+
+256
+00:29:10,016 --> 00:29:11,184
+LO MÁS FALSO QUE VI JAMÁS.
+
+257
+00:29:12,518 --> 00:29:13,853
+PATÉTICO.
+
+258
+00:29:16,439 --> 00:29:18,024
+BUEN INTENTO.
+
+259
+00:29:18,149 --> 00:29:19,192
+TÍRATE DE UN PUENTE, POR FAVOR
+
+260
+00:29:25,114 --> 00:29:27,033
+- ¿Hola?
+<i>- ¿Isaac?</i>
+
+261
+00:29:27,116 --> 00:29:28,159
+Sí.
+
+262
+00:29:28,242 --> 00:29:31,037
+<i>Soy Darren Meyers
+de un </i>blog <i>de medios en línea.</i>
+
+263
+00:29:31,120 --> 00:29:32,413
+<i>Nos gustaría entrevistarte.</i>
+
+264
+00:29:32,497 --> 00:29:35,124
+Sí, claro. Debo irme,
+llego tarde al trabajo.
+
+265
+00:29:35,208 --> 00:29:36,042
+¿Puedo llamarte luego?
+
+266
+00:29:36,125 --> 00:29:38,127
+<i>Claro, te doy mi teléfono.</i>
+
+267
+00:29:50,973 --> 00:29:52,016
+<i>Hola, Isaac.</i>
+
+268
+00:29:52,100 --> 00:29:53,976
+<i>Soy Vince Price del </i>Daily Band.
+
+269
+00:29:54,060 --> 00:29:54,936
+<i>Vi tu video y quería saber</i>
+
+270
+00:29:55,019 --> 00:29:57,397
+<i>si te interesaría publicar un artículo...</i>
+
+271
+00:30:03,236 --> 00:30:04,529
+LOS EXTRATERRESTRES EXISTEN
+
+272
+00:30:21,629 --> 00:30:24,298
+Cuando estemos en el aire,
+te presentaré
+
+273
+00:30:24,382 --> 00:30:25,925
+y será como lo discutimos.
+
+274
+00:30:26,008 --> 00:30:30,054
+<i>Cinco, cuatro, tres, dos...</i>
+
+275
+00:30:31,347 --> 00:30:34,642
+Buenas tardes.
+Estoy con el residente local Isaac Cypress
+
+276
+00:30:34,726 --> 00:30:36,394
+cuya historia nos llegó ayer
+
+277
+00:30:36,477 --> 00:30:39,480
+en un video viral
+de una abducción extraterrestre.
+
+278
+00:30:39,564 --> 00:30:41,941
+Isaac dice haber sido abducido
+
+279
+00:30:42,024 --> 00:30:44,485
+y aquí está el video que dice que prueba
+
+280
+00:30:44,569 --> 00:30:45,653
+el incidente.
+
+281
+00:30:57,540 --> 00:31:00,960
+Isaac, ¿puedes contarnos
+lo que pasó esa tarde?
+
+282
+00:31:03,004 --> 00:31:06,007
+Estaba terminando una caminata y...
+
+283
+00:31:06,632 --> 00:31:07,842
+estaba muy lejos de la carretera.
+
+284
+00:31:07,925 --> 00:31:10,678
+Y oí un ruido del lado derecho.
+
+285
+00:31:10,762 --> 00:31:12,013
+Miré y vi algo
+
+286
+00:31:12,096 --> 00:31:13,514
+que salía de los arbustos.
+
+287
+00:31:14,640 --> 00:31:18,519
+Y ahí fue cuando me miró fijo.
+
+288
+00:31:18,603 --> 00:31:20,480
+Me quedé parado sin saber qué hacer.
+
+289
+00:31:20,563 --> 00:31:21,606
+Me sentí paralizado.
+
+290
+00:31:21,689 --> 00:31:24,692
+Cuando se fue,
+pude moverme otra vez.
+
+291
+00:31:24,817 --> 00:31:26,778
+Lo primero
+que se me ocurrió fue correr.
+
+292
+00:31:27,612 --> 00:31:30,948
+Corrí tan rápido como pude
+en la dirección opuesta.
+
+293
+00:31:31,616 --> 00:31:34,702
+Y mientras corría, oí un ruido,
+
+294
+00:31:34,786 --> 00:31:36,370
+era como una máquina.
+
+295
+00:31:36,829 --> 00:31:39,332
+Pero no había nada allí, y...
+
+296
+00:31:42,043 --> 00:31:44,003
+De repente, mi cuerpo se sacudió.
+
+297
+00:31:44,128 --> 00:31:45,630
+Sentí como si me hubieran atropellado.
+
+298
+00:31:45,713 --> 00:31:48,883
+Y supe que algo iba mal,
+
+299
+00:31:48,966 --> 00:31:50,218
+pero no podía moverme
+
+300
+00:31:50,301 --> 00:31:52,386
+y empecé a desmayarme.
+
+301
+00:31:53,596 --> 00:31:54,514
+Y lo siguiente que recuerdo
+
+302
+00:31:54,597 --> 00:31:56,808
+es despertarme en un lugar diferente.
+
+303
+00:31:57,225 --> 00:31:58,101
+Vaya.
+
+304
+00:31:59,435 --> 00:32:03,898
+¿No crees que fue conveniente
+
+305
+00:32:03,981 --> 00:32:05,775
+que tuvieras una cámara?
+
+306
+00:32:06,442 --> 00:32:08,486
+¿Que pudieras filmarlo?
+
+307
+00:32:10,571 --> 00:32:14,033
+Pues no, al principio
+me estaba grabando a mí mismo...
+
+308
+00:32:14,158 --> 00:32:16,077
+¿Es algo que la gente hace o...?
+
+309
+00:32:17,036 --> 00:32:19,789
+¿Por qué te filmabas?
+
+310
+00:32:26,379 --> 00:32:28,840
+Estaba empezando a hacerlo.
+
+311
+00:32:28,923 --> 00:32:32,468
+Era terapéutico
+y era como un experimento para mí.
+
+312
+00:32:33,136 --> 00:32:34,178
+No es algo anormal,
+
+313
+00:32:34,262 --> 00:32:35,555
+quería hacerlo.
+
+314
+00:32:36,180 --> 00:32:37,348
+Es interesante.
+
+315
+00:32:37,765 --> 00:32:41,728
+Así que tienes
+una Licenciatura en Matemáticas.
+
+316
+00:32:41,811 --> 00:32:44,397
+Y actualmente trabajas
+como ingeniero informático
+
+317
+00:32:44,480 --> 00:32:46,190
+para JPL, ¿no?
+
+318
+00:32:46,691 --> 00:32:51,487
+¿Es posible que hayas creado este video
+
+319
+00:32:51,571 --> 00:32:52,905
+en tu computadora?
+
+320
+00:32:56,701 --> 00:32:57,869
+No es un invento.
+
+321
+00:32:57,994 --> 00:32:59,078
+Me pasó de verdad.
+
+322
+00:32:59,162 --> 00:33:00,163
+No es falso.
+
+323
+00:33:00,246 --> 00:33:02,498
+- Esto me pasó de verdad.
+- Bueno.
+
+324
+00:33:02,582 --> 00:33:05,084
+Sin duda, es una historia interesante.
+
+325
+00:33:05,168 --> 00:33:06,961
+Gracias, Isaac, por tu tiempo.
+
+326
+00:33:07,503 --> 00:33:10,757
+¿Será una historia real de abducción
+
+327
+00:33:10,840 --> 00:33:12,091
+o solo otro engaño?
+
+328
+00:33:12,175 --> 00:33:13,551
+Decídanlo ustedes.
+
+329
+00:33:16,929 --> 00:33:18,347
+y dígannos qué piensan.
+
+330
+00:33:19,891 --> 00:33:21,559
+Sí, ¿terminamos? Fantástico.
+
+331
+00:33:21,642 --> 00:33:22,810
+Genial, muchas gracias.
+
+332
+00:33:24,854 --> 00:33:26,647
+¿Qué sigue? ¿Tienes mis hojas?
+
+333
+00:33:30,068 --> 00:33:31,903
+<i>Trascendió de la noche a la mañana.</i>
+
+334
+00:33:31,986 --> 00:33:34,113
+Un tipo publicó un video
+
+335
+00:33:34,197 --> 00:33:36,699
+afirmando que fue abducido.
+
+336
+00:33:36,783 --> 00:33:39,577
+<i>Personalmente, no veo pruebas</i>
+
+337
+00:33:39,660 --> 00:33:40,870
+<i>de que esto sea real.</i>
+
+338
+00:33:40,953 --> 00:33:42,789
+Tranquilamente puede ser falso.
+
+339
+00:33:42,872 --> 00:33:44,957
+Pero por algo está en los titulares.
+
+340
+00:33:45,041 --> 00:33:46,459
+Está muy bien hecho.
+
+341
+00:33:46,542 --> 00:33:48,836
+<i>Debemos notar algunas cosas.</i>
+
+342
+00:33:48,920 --> 00:33:52,173
+<i>Su mayor sostén es que coincide</i>
+
+343
+00:33:52,256 --> 00:33:54,675
+<i>con el choque del meteorito
+que ocurrió el mismo día.</i>
+
+344
+00:33:54,759 --> 00:33:57,845
+<i>No hay manera de que un humano normal</i>
+
+345
+00:33:57,929 --> 00:33:59,263
+<i>pueda imitar ese patrón de movimiento.</i>
+
+346
+00:33:59,639 --> 00:34:02,600
+<i>De hecho, hemos hecho
+varias revisiones analíticas.</i>
+
+347
+00:34:02,683 --> 00:34:05,228
+<i>Vamos. En este caso,
+no hay forma de saber,</i>
+
+348
+00:34:05,311 --> 00:34:06,979
+<i>así que no es prueba viable.</i>
+
+349
+00:34:07,063 --> 00:34:09,899
+<i>¡Esto es solo un chico
+llamando la atención!</i>
+
+350
+00:34:09,982 --> 00:34:12,527
+Isaac, ¿puedes contarnos
+qué está pasando?
+
+351
+00:34:12,610 --> 00:34:14,112
+¿Puedes describir lo que viste?
+
+352
+00:34:14,195 --> 00:34:15,863
+¿Por qué tenías una cámara?
+
+353
+00:34:15,947 --> 00:34:19,033
+¿Cómo te hace sentir
+que digan que es falso?
+
+354
+00:34:21,244 --> 00:34:22,829
+<i>Conozcan al hombre que dice</i>
+
+355
+00:34:22,912 --> 00:34:25,957
+<i>haber ayudado a crear el infame video.</i>
+
+356
+00:34:26,040 --> 00:34:28,584
+Nos conocemos de la universidad
+
+357
+00:34:28,709 --> 00:34:31,003
+<i>y aprendimos diferentes programas de 3D</i>
+
+358
+00:34:31,087 --> 00:34:32,922
+<i>para hacer que se vea real.</i>
+
+359
+00:34:33,047 --> 00:34:34,215
+<i>La gente ha buscado</i>
+
+360
+00:34:34,298 --> 00:34:36,843
+<i>a supervisores
+de efectos especiales de Hollywood</i>
+
+361
+00:34:36,926 --> 00:34:38,636
+<i>para que opinen del video.</i>
+
+362
+00:34:38,719 --> 00:34:39,971
+<i>Pues parece bastante real.</i>
+
+363
+00:34:40,054 --> 00:34:43,433
+<i>Si es falso,
+es notablemente sofisticado</i>
+
+364
+00:34:43,516 --> 00:34:44,726
+<i>y está muy bien hecho.</i>
+
+365
+00:34:44,809 --> 00:34:46,936
+<i>Es una mala imagen de CGI, lo siento.</i>
+
+366
+00:34:47,186 --> 00:34:49,397
+<i>Se puede hacer algo así
+con una portátil barata.</i>
+
+367
+00:34:49,480 --> 00:34:51,190
+<i>Parece una animación de aficionados.</i>
+
+368
+00:34:51,274 --> 00:34:52,608
+<i>Parece falso.</i>
+
+369
+00:34:56,195 --> 00:34:59,198
+GENTE ABDUCIDA POR E.T.
+
+370
+00:34:59,365 --> 00:35:00,700
+MÁS DE 4.000.000 RESULTADOS
+
+371
+00:35:03,327 --> 00:35:04,746
+HAS SIDO ABDUCIDO
+
+372
+00:35:05,830 --> 00:35:06,706
+SEÑALES COMUNES
+DE ELEANOR CAMPBELL
+
+373
+00:35:06,831 --> 00:35:07,999
+INSOMNIO CRÓNICO
+
+374
+00:35:08,541 --> 00:35:11,627
+SANGRADO DE NARIZ
+INEXPLICABLE - DOLOR DE BRAZO
+
+375
+00:35:17,425 --> 00:35:19,886
+CÓMO SABER SI HAS SIDO ABDUCIDO
+
+376
+00:35:20,011 --> 00:35:23,347
+VISITA AL MÉDICO
+RAYOS X MOSTRARON UN EXTRAÑO...
+
+377
+00:35:40,615 --> 00:35:42,825
+¿QUIERES QUE NOS ENCONTREMOS?
+
+378
+00:35:52,001 --> 00:35:54,003
+¿ESTÁN AQUÍ?
+
+379
+00:36:39,924 --> 00:36:41,008
+¿Te traigo algo?
+
+380
+00:36:41,968 --> 00:36:44,053
+Sí, café, negro, por favor.
+
+381
+00:36:55,940 --> 00:36:56,899
+¿Sara?
+
+382
+00:36:59,819 --> 00:37:01,362
+- Hola.
+- Hola.
+
+383
+00:37:06,117 --> 00:37:07,076
+¿Te traigo algo?
+
+384
+00:37:07,952 --> 00:37:09,370
+Por ahora estoy bien.
+
+385
+00:37:10,997 --> 00:37:11,914
+Bueno.
+
+386
+00:37:11,998 --> 00:37:13,833
+Avísenme si necesitan algo más.
+
+387
+00:37:17,920 --> 00:37:18,963
+Gracias por venir.
+
+388
+00:37:20,173 --> 00:37:22,341
+Sé que es muy raro
+encontrarse con un extraño.
+
+389
+00:37:25,136 --> 00:37:28,222
+Dijiste que tuviste un encuentro, ¿verdad?
+
+390
+00:37:29,223 --> 00:37:30,141
+¿Qué?
+
+391
+00:37:30,850 --> 00:37:32,769
+Lo que crees que te pasó en el brazo.
+
+392
+00:37:32,852 --> 00:37:34,854
+No digo que nada así haya ocurrido.
+
+393
+00:37:35,271 --> 00:37:38,024
+¿No te pasó nada raro
+antes de notarlo?
+
+394
+00:37:39,442 --> 00:37:42,070
+- No sé de qué hablas.
+- Lo que te pasó en el brazo.
+
+395
+00:37:43,029 --> 00:37:44,280
+Lo mismo que tengo yo.
+
+396
+00:37:45,073 --> 00:37:46,657
+No lo noté hasta después de...
+
+397
+00:37:52,789 --> 00:37:53,664
+Mira.
+
+398
+00:38:07,887 --> 00:38:09,138
+Lo vi.
+
+399
+00:38:10,098 --> 00:38:11,140
+Pero ¿es real?
+
+400
+00:38:12,683 --> 00:38:14,268
+- ¿En serio...?
+- Es real.
+
+401
+00:38:15,395 --> 00:38:17,647
+Sé que es difícil de creer.
+No culpo a la gente.
+
+402
+00:38:19,190 --> 00:38:20,441
+Por eso te busqué.
+
+403
+00:38:25,613 --> 00:38:27,365
+¿Esto pasa de verdad?
+
+404
+00:38:31,536 --> 00:38:33,121
+¿Has visto estas pinturas?
+
+405
+00:38:35,832 --> 00:38:37,625
+Esta es del siglo XV.
+
+406
+00:38:38,835 --> 00:38:40,294
+Algunas de estas pinturas son
+
+407
+00:38:40,378 --> 00:38:42,338
+los primeros registros que hay.
+
+408
+00:38:43,172 --> 00:38:46,050
+Esta es de 1710, de Eric de Gelder.
+
+409
+00:38:46,134 --> 00:38:47,093
+¡Mira!
+
+410
+00:38:47,260 --> 00:38:49,137
+Es como si hubieran estado aquí siempre.
+
+411
+00:38:49,679 --> 00:38:54,183
+En 1899, Nikola Tesla construyó
+una torre de radio gigantesca
+
+412
+00:38:54,267 --> 00:38:57,103
+y recibió señales,
+una secuencia de números.
+
+413
+00:38:57,186 --> 00:38:59,230
+Y estaba convencido de que eran
+comunicaciones extraterrestres.
+
+414
+00:38:59,313 --> 00:39:01,441
+Creía que los números eran
+
+415
+00:39:01,524 --> 00:39:03,192
+un método de comunicación universal.
+
+416
+00:39:04,152 --> 00:39:07,196
+En 1927,
+el ingeniero noruego Jurgen Hawes
+
+417
+00:39:07,321 --> 00:39:09,240
+<i>hacía experimentos
+con señales de radio</i>
+
+418
+00:39:09,323 --> 00:39:10,283
+<i>y las señales</i>
+
+419
+00:39:10,366 --> 00:39:11,951
+<i>le devolvieron un eco</i>
+
+420
+00:39:12,368 --> 00:39:14,245
+segundos después
+de que terminara la transmisión.
+
+421
+00:39:15,163 --> 00:39:16,414
+Nunca pudo explicar por qué.
+
+422
+00:39:17,248 --> 00:39:20,501
+<i>En el Apollo 11, 1969,
+el astronauta Buzz Aldrin dijo en secreto</i>
+
+423
+00:39:20,585 --> 00:39:22,462
+<i>que observaron un objeto por la ventana</i>
+
+424
+00:39:22,628 --> 00:39:24,088
+flotando al lado de ellos.
+
+425
+00:39:24,630 --> 00:39:26,048
+Nunca fue identificado.
+
+426
+00:39:26,674 --> 00:39:29,635
+En 1977, el telescopio de la ciudad
+captó una señal inusual,
+
+427
+00:39:30,011 --> 00:39:32,096
+distintiva de
+una transmisión interestelar.
+
+428
+00:39:32,597 --> 00:39:34,056
+No supieron de dónde venía
+
+429
+00:39:34,140 --> 00:39:34,974
+ni quién la envió.
+
+430
+00:39:35,808 --> 00:39:38,895
+En 1998, en el transbordador espacial
+de la NASA, el <i>Endeavor </i>,
+
+431
+00:39:38,978 --> 00:39:41,439
+lo astronautas fotografiaron
+un objeto negro
+
+432
+00:39:41,981 --> 00:39:43,274
+justo sobre la Tierra.
+
+433
+00:39:43,357 --> 00:39:45,443
+Está todo ahí.
+
+434
+00:39:50,865 --> 00:39:53,367
+¿Supiste de esa abducción de 1979?
+
+435
+00:39:53,951 --> 00:39:55,203
+No, ¿qué pasó?
+
+436
+00:39:56,079 --> 00:39:57,163
+Averiguaré los detalles,
+
+437
+00:39:57,246 --> 00:39:59,165
+pero al tipo lo abdujeron en el bosque.
+
+438
+00:39:59,248 --> 00:40:01,209
+Creo que fue en Alaska.
+
+439
+00:40:02,251 --> 00:40:05,213
+Hubo tres testigos que pasaron
+las pruebas del detector de mentiras.
+
+440
+00:40:06,964 --> 00:40:09,967
+Creo que se llama Carl o Clark.
+
+441
+00:40:10,051 --> 00:40:12,053
+No lo recuerdo,
+tendré que buscarlo, pero...
+
+442
+00:40:12,637 --> 00:40:14,138
+después que contó la historia,
+
+443
+00:40:15,890 --> 00:40:17,141
+desapareció.
+
+444
+00:40:19,685 --> 00:40:22,063
+Sé que lo tengo guardado
+en mi computadora.
+
+445
+00:40:25,775 --> 00:40:26,943
+Este es mi teléfono.
+
+446
+00:40:27,944 --> 00:40:29,028
+Por si quieres
+
+447
+00:40:29,487 --> 00:40:31,948
+hablar o algo, ya sabes.
+
+448
+00:40:32,907 --> 00:40:33,950
+De acuerdo.
+
+449
+00:40:34,784 --> 00:40:36,077
+Genial.
+
+450
+00:40:38,621 --> 00:40:39,497
+Mejor me voy.
+
+451
+00:40:44,419 --> 00:40:45,628
+- Adiós.
+- Adiós.
+
+452
+00:42:12,715 --> 00:42:14,509
+- ¿Hola?
+<i>- Hola, ¿Isaac?</i>
+
+453
+00:42:14,592 --> 00:42:15,551
+Hola, sí.
+
+454
+00:42:16,552 --> 00:42:17,762
+Hola, soy Sara.
+
+455
+00:42:17,845 --> 00:42:19,931
+¿Cómo estás?
+
+456
+00:42:20,515 --> 00:42:21,516
+<i>Bien.</i>
+
+457
+00:42:22,141 --> 00:42:24,727
+Encontré esa historia de la que te hablé.
+
+458
+00:42:24,811 --> 00:42:26,813
+<i>El hombre se llama Carl Miessner.</i>
+
+459
+00:42:27,313 --> 00:42:30,900
+<i>Dice que fue abducido
+en 1979 en Wrangell, Alaska.</i>
+
+460
+00:42:31,401 --> 00:42:32,985
+Él y tres de sus colegas
+
+461
+00:42:33,069 --> 00:42:34,362
+estaban talando
+
+462
+00:42:34,445 --> 00:42:37,573
+<i>- a unos 30 minutos del pueblo.
+</i>- ¿Cómo se llama?
+
+463
+00:42:37,740 --> 00:42:38,783
+Carl Miessner.
+
+464
+00:42:40,952 --> 00:42:44,831
+En su camino de regreso,
+se encontraron con un disco flotante.
+
+465
+00:42:45,415 --> 00:42:47,417
+<i>Vieron cómo una luz azulada le dio a Carl</i>
+
+466
+00:42:47,500 --> 00:42:49,168
+<i>y lo elevó hacia la nave.</i>
+
+467
+00:42:49,961 --> 00:42:51,796
+No veo nada sobre él.
+
+468
+00:42:52,422 --> 00:42:54,132
+Lo encontré en la biblioteca.
+
+469
+00:42:54,215 --> 00:42:56,843
+Tampoco encontré nada en línea.
+Pero escaneé las páginas.
+
+470
+00:42:56,926 --> 00:42:58,553
+- ¿Me las envías?
+<i>- Sí.</i>
+
+471
+00:42:58,636 --> 00:43:01,347
+<i>Isaac Cypress,
+el hombre cuya historia de abducción</i>
+
+472
+00:43:01,431 --> 00:43:04,559
+<i>difundida internacionalmente
+ha sido desacreditada como falsa.</i>
+
+473
+00:43:04,809 --> 00:43:06,227
+<i>Envíame la historia.</i>
+
+474
+00:43:06,310 --> 00:43:07,854
+- Está bien.
+- Adiós.
+
+475
+00:43:07,937 --> 00:43:10,690
+<i>No veo cómo alguien
+puede tomar esto en serio.</i>
+
+476
+00:43:10,773 --> 00:43:12,358
+<i>Honestamente, no sé</i>
+
+477
+00:43:12,442 --> 00:43:14,736
+<i>cómo el video llegó tan lejos.</i>
+
+478
+00:43:15,236 --> 00:43:18,197
+<i>Cada vez vemos más
+la normalización de...</i>
+
+479
+00:43:35,131 --> 00:43:38,718
+ISAAC CYPRESS
+CINTA DE ABDUCCIÓN
+
+480
+00:43:45,475 --> 00:43:47,477
+RENDERIZANDO COMPOSICIÓN - 1 DE 1
+
+481
+00:43:52,732 --> 00:43:54,317
+REPORTE UN OVNI
+CONTACTAR
+
+482
+00:43:54,650 --> 00:43:56,319
+SEDE CENTRAL - AV. VALJEAN 6846
+VAN NUYS, CA 91406
+
+483
+00:44:00,990 --> 00:44:02,408
+DIRECCIÓN POSTAL: LA BÓVEDA SECRETA
+FOLSOM 827, SAN FRANCISCO
+
+484
+00:44:40,863 --> 00:44:42,824
+Déjame ayudarte.
+
+485
+00:44:51,499 --> 00:44:53,209
+- Gracias, amigo.
+- No hay problema.
+
+486
+00:44:54,293 --> 00:44:55,878
+Parece que has trabajado mucho.
+
+487
+00:44:56,587 --> 00:44:57,672
+Son muchos.
+
+488
+00:45:00,258 --> 00:45:01,634
+¿No te...?
+
+489
+00:45:02,510 --> 00:45:04,387
+¿No te conozco de alguna parte?
+
+490
+00:45:06,639 --> 00:45:10,768
+Eres el de las noticias,
+el de la historia de abducción.
+
+491
+00:45:11,894 --> 00:45:13,730
+Sabía que te conocía.
+
+492
+00:45:13,813 --> 00:45:15,690
+- Sí, soy yo.
+- Sí.
+
+493
+00:45:17,066 --> 00:45:19,861
+- Gracias.
+- Espera un segundo.
+
+494
+00:45:20,194 --> 00:45:23,281
+Sé que tu historia recibió mucha atención.
+
+495
+00:45:23,364 --> 00:45:26,909
+No quiero molestarte, soy escritor y...
+
+496
+00:45:27,785 --> 00:45:28,911
+Escribo mi propio <i>blog.</i>
+
+497
+00:45:28,995 --> 00:45:33,082
+Me encantaría ayudarte
+a difundir tu historia.
+
+498
+00:45:33,416 --> 00:45:36,085
+He visto cómo la tergiversó
+la prensa. No es justo.
+
+499
+00:45:37,336 --> 00:45:39,172
+Me encantaría ayudarte,
+difundir tu versión.
+
+500
+00:45:41,048 --> 00:45:43,593
+Piénsalo, sin presión.
+
+501
+00:45:44,802 --> 00:45:46,637
+Te daré mi tarjeta.
+
+502
+00:45:50,641 --> 00:45:52,727
+Toma. Sí, solo piénsalo.
+
+503
+00:45:54,312 --> 00:45:55,271
+Me encantaría ayudar.
+
+504
+00:45:55,354 --> 00:45:58,232
+Que tengas un buen día.
+
+505
+00:45:58,316 --> 00:45:59,400
+Gracias.
+
+506
+00:46:06,699 --> 00:46:09,827
+<i>No veo ninguna razón
+para considerarlo legítimo.</i>
+
+507
+00:46:10,578 --> 00:46:12,580
+<i>Ni siquiera sé por qué sigue en discusión.</i>
+
+508
+00:46:15,625 --> 00:46:18,503
+<i>Es demasiada coincidencia
+y ni siquiera informa a nadie,</i>
+
+509
+00:46:18,628 --> 00:46:20,588
+<i>¿no publica el video en línea?</i>
+
+510
+00:46:20,671 --> 00:46:22,298
+<i>No hay registro,</i>
+
+511
+00:46:22,381 --> 00:46:23,800
+<i>y por eso no veo razón</i>
+
+512
+00:46:23,883 --> 00:46:25,760
+<i>para pensar que es un caso legítimo.</i>
+
+513
+00:46:33,559 --> 00:46:35,645
+KEITH OBBERMAN
+ESCRITOR - PERIODISTA
+
+514
+00:47:15,560 --> 00:47:17,311
+Bueno, adiós.
+
+515
+00:47:19,188 --> 00:47:20,148
+- Hola.
+- Hola.
+
+516
+00:47:20,231 --> 00:47:22,358
+- Busco a Keith Obberman.
+- Obberman.
+
+517
+00:47:23,025 --> 00:47:26,070
+- ¿Cómo te llamas?
+- Isaac Cypress.
+
+518
+00:47:32,702 --> 00:47:33,911
+Hola, Keith.
+
+519
+00:47:34,704 --> 00:47:37,790
+Aquí está Isaac Cypress para verte.
+
+520
+00:47:38,833 --> 00:47:39,709
+Sí.
+
+521
+00:47:40,501 --> 00:47:41,711
+Por supuesto.
+
+522
+00:47:41,836 --> 00:47:43,880
+Lo haré subir. Bien.
+
+523
+00:47:44,630 --> 00:47:45,506
+Bueno.
+
+524
+00:47:46,799 --> 00:47:49,260
+Sr. Cypress, por aquí.
+
+525
+00:48:00,772 --> 00:48:01,647
+Es aquí.
+
+526
+00:48:02,148 --> 00:48:03,316
+Bueno, gracias.
+
+527
+00:48:03,399 --> 00:48:05,526
+Isaac, qué bueno verte.
+
+528
+00:48:05,818 --> 00:48:06,694
+Pasa.
+
+529
+00:48:07,987 --> 00:48:10,031
+Me complace que hayas decidido venir.
+
+530
+00:48:10,156 --> 00:48:11,407
+Por favor, siéntate.
+
+531
+00:48:16,120 --> 00:48:18,498
+Así que, viejo...
+
+532
+00:48:18,581 --> 00:48:21,584
+Los medios se están volviendo locos
+con esto, ¿no?
+
+533
+00:48:22,919 --> 00:48:25,880
+Uno pensaría que aflojarían
+un poco después de ver el video.
+
+534
+00:48:25,963 --> 00:48:28,549
+- Parece que no.
+- ¿Cuántas pruebas más quieren?
+
+535
+00:48:29,759 --> 00:48:31,886
+Estuve pensando
+en cómo publicar tu historia
+
+536
+00:48:31,969 --> 00:48:36,557
+para que sea sólida e innegable.
+
+537
+00:48:37,433 --> 00:48:38,684
+Esto puede sonar loco,
+
+538
+00:48:38,768 --> 00:48:39,685
+pero estaba pensando:
+
+539
+00:48:41,771 --> 00:48:43,731
+¿Has pasado por un detector de mentiras?
+
+540
+00:48:44,107 --> 00:48:45,358
+¿Detector de mentiras?
+
+541
+00:48:45,441 --> 00:48:46,734
+Sí.
+
+542
+00:48:46,818 --> 00:48:48,069
+Una prueba de polígrafo.
+
+543
+00:48:48,236 --> 00:48:51,406
+Mira, si pasas la prueba del detector
+
+544
+00:48:51,489 --> 00:48:52,865
+y publicamos el artículo,
+
+545
+00:48:54,242 --> 00:48:56,077
+estarás parado en tierra firme.
+
+546
+00:48:58,496 --> 00:48:59,747
+Bueno, sí.
+
+547
+00:48:59,831 --> 00:49:00,873
+¿Sí, quieres hacerlo?
+
+548
+00:49:02,083 --> 00:49:02,959
+¿Aquí?
+
+549
+00:49:03,042 --> 00:49:03,918
+Sí.
+
+550
+00:49:04,001 --> 00:49:04,919
+¿Tú puedes hacerlo?
+
+551
+00:49:05,294 --> 00:49:06,421
+Por supuesto.
+
+552
+00:49:06,504 --> 00:49:07,839
+Es bastante fácil.
+
+553
+00:49:07,922 --> 00:49:09,841
+Es pequeño, se conecta a una portátil.
+
+554
+00:49:12,760 --> 00:49:13,928
+¿Qué piensas?
+
+555
+00:49:15,972 --> 00:49:16,931
+Claro.
+
+556
+00:49:17,014 --> 00:49:18,725
+Genial.
+
+557
+00:49:19,100 --> 00:49:20,935
+Bien, ya vuelvo, quédate aquí.
+
+558
+00:49:33,865 --> 00:49:35,032
+Bueno.
+
+559
+00:49:36,909 --> 00:49:38,035
+Aquí está.
+
+560
+00:49:40,496 --> 00:49:43,791
+Tomaremos la prueba
+
+561
+00:49:45,209 --> 00:49:47,628
+del detector
+
+562
+00:49:47,712 --> 00:49:50,673
+y basaremos nuestra historia en ella,
+
+563
+00:49:51,174 --> 00:49:53,259
+para validar el artículo.
+
+564
+00:49:54,051 --> 00:49:56,304
+Y a partir de eso, será irrefutable.
+
+565
+00:49:56,679 --> 00:49:58,765
+Quiero ver cómo lo rebatirán.
+
+566
+00:49:59,807 --> 00:50:02,226
+Ponte estos en las yemas de los dedos.
+
+567
+00:50:02,310 --> 00:50:03,936
+Uno en el índice.
+
+568
+00:50:05,980 --> 00:50:08,691
+Y el otro en el anular.
+
+569
+00:50:10,193 --> 00:50:12,487
+Ahora te haré una serie de preguntas
+
+570
+00:50:12,779 --> 00:50:14,489
+y tú di solo sí o no.
+
+571
+00:50:14,864 --> 00:50:15,698
+Bueno.
+
+572
+00:50:15,782 --> 00:50:17,617
+Las primeras serán muy fáciles.
+
+573
+00:50:17,700 --> 00:50:19,619
+Tengo que calibrar la prueba.
+
+574
+00:50:19,702 --> 00:50:20,620
+Bueno.
+
+575
+00:50:20,703 --> 00:50:21,579
+Bien.
+
+576
+00:50:22,246 --> 00:50:23,539
+Primero,
+
+577
+00:50:24,540 --> 00:50:26,542
+¿te llamas Isaac Cypress?
+
+578
+00:50:27,043 --> 00:50:27,919
+Sí.
+
+579
+00:50:29,295 --> 00:50:31,005
+¿Hoy es viernes?
+
+580
+00:50:31,089 --> 00:50:31,923
+Sí.
+
+581
+00:50:34,258 --> 00:50:35,968
+¿Estamos en Los Ángeles?
+
+582
+00:50:36,052 --> 00:50:36,886
+Sí.
+
+583
+00:50:39,347 --> 00:50:42,225
+¿Pretendes responder
+estas preguntas con sinceridad?
+
+584
+00:50:43,267 --> 00:50:44,102
+Sí.
+
+585
+00:50:45,645 --> 00:50:47,271
+¿Has aparecido en las noticias?
+
+586
+00:50:47,939 --> 00:50:48,773
+Sí.
+
+587
+00:50:50,650 --> 00:50:51,567
+¿Eres humano?
+
+588
+00:50:55,113 --> 00:50:55,988
+Sí.
+
+589
+00:50:58,741 --> 00:50:59,909
+Bien.
+
+590
+00:51:01,244 --> 00:51:02,912
+¿Alguna vez te escapaste de casa?
+
+591
+00:51:07,750 --> 00:51:09,043
+Sí, cuando era chico.
+
+592
+00:51:09,127 --> 00:51:12,130
+- Es solo sí o no, Isaac.
+- Sí.
+
+593
+00:51:14,882 --> 00:51:17,552
+¿Recientemente publicaste
+un video en Internet?
+
+594
+00:51:17,635 --> 00:51:18,469
+Sí.
+
+595
+00:51:20,972 --> 00:51:24,684
+¿Ese video hace afirmaciones falsas
+sobre tu desaparición?
+
+596
+00:51:26,185 --> 00:51:27,019
+No.
+
+597
+00:51:28,688 --> 00:51:29,564
+Bien.
+
+598
+00:51:30,189 --> 00:51:32,024
+¿Recuerdas dónde estuviste
+
+599
+00:51:32,108 --> 00:51:35,319
+el miércoles 6
+y el jueves 7 de la semana pasada?
+
+600
+00:51:39,490 --> 00:51:40,616
+No.
+
+601
+00:51:43,786 --> 00:51:47,331
+¿Tuviste un encuentro
+con un ser extraterrestre?
+
+602
+00:51:52,712 --> 00:51:53,713
+Sí.
+
+603
+00:51:59,635 --> 00:52:00,762
+Dame un segundo.
+
+604
+00:52:12,774 --> 00:52:14,650
+- Señor.
+- Debe venir con nosotros.
+
+605
+00:52:14,734 --> 00:52:15,610
+- Esperen, ¿qué?
+- ¡Señor!
+
+606
+00:52:15,693 --> 00:52:16,819
+Suéltenme.
+
+607
+00:52:16,903 --> 00:52:17,737
+Suéltenme.
+
+608
+00:52:17,820 --> 00:52:18,738
+¡Déjenme!
+
+609
+00:52:19,864 --> 00:52:21,324
+¡Suéltenme!
+
+610
+00:52:38,091 --> 00:52:41,427
+<i>Paciente EO175, al bloque C,</i>
+
+611
+00:52:41,511 --> 00:52:43,888
+<i>está lista la habitación 284.</i>
+
+612
+00:52:43,971 --> 00:52:45,139
+<i>Ingreso concedido.</i>
+
+613
+00:52:45,556 --> 00:52:46,849
+Recobrando la conciencia.
+
+614
+00:52:46,933 --> 00:52:51,604
+Detecto que el paciente IO174
+sigue siendo humanoide.
+
+615
+00:52:53,773 --> 00:52:57,610
+<i>Acceso principal
+a la unidad de control, concedido.</i>
+
+616
+00:52:57,693 --> 00:53:01,114
+<i>Paciente T0175 a la sala de espera C,</i>
+
+617
+00:53:01,197 --> 00:53:04,075
+<i>está lista la habitación número 285.</i>
+
+618
+00:53:04,158 --> 00:53:05,785
+<i>Ingreso concedido.</i>
+
+619
+00:53:05,868 --> 00:53:07,578
+Llegada del paciente confirmada.
+
+620
+00:53:24,554 --> 00:53:26,180
+Paciente asegurado.
+
+621
+00:53:54,333 --> 00:53:55,334
+<i>Hola, Isaac.</i>
+
+622
+00:53:56,961 --> 00:53:58,880
+Soy el agente Graves.
+
+623
+00:54:00,465 --> 00:54:02,091
+Te detuvimos contra tu voluntad
+
+624
+00:54:02,175 --> 00:54:04,802
+porque creemos que tienes información
+
+625
+00:54:04,886 --> 00:54:07,305
+que puede ser valiosa
+para el futuro de la sociedad.
+
+626
+00:54:08,556 --> 00:54:10,725
+<i>No eres el único en esta circunstancia.</i>
+
+627
+00:54:11,559 --> 00:54:13,394
+<i>Ha habido muchos otros en tu situación</i>
+
+628
+00:54:13,478 --> 00:54:14,896
+<i>a los que hemos evaluado.</i>
+
+629
+00:54:15,480 --> 00:54:17,398
+<i>No hay nada que temer.</i>
+
+630
+00:54:19,025 --> 00:54:21,402
+Tendremos que hacer algunas pruebas
+
+631
+00:54:21,486 --> 00:54:24,322
+para determinar
+la magnitud de tu exposición.
+
+632
+00:54:25,406 --> 00:54:27,742
+Solo te pedimos
+que permanezcas obediente
+
+633
+00:54:28,576 --> 00:54:30,495
+<i>y esto saldrá bien para todos.</i>
+
+634
+00:54:33,331 --> 00:54:34,874
+<i>Ejecuten detección de rastreador.</i>
+
+635
+00:54:34,957 --> 00:54:36,125
+Entendido.
+
+636
+00:54:41,506 --> 00:54:44,258
+Detección interna afirmativa.
+
+637
+00:54:44,342 --> 00:54:45,468
+<i>Recibido.</i>
+
+638
+00:54:45,843 --> 00:54:46,928
+<i>Preparen el T1.</i>
+
+639
+00:54:47,011 --> 00:54:48,012
+Entendido.
+
+640
+00:55:05,321 --> 00:55:08,491
+<i>Isaac, necesito que te concentres
+en la balanza en el otro cuarto.</i>
+
+641
+00:55:20,711 --> 00:55:21,838
+¿Algo?
+
+642
+00:55:21,921 --> 00:55:22,922
+Aún no.
+
+643
+00:55:23,339 --> 00:55:24,674
+PESO 00.00 KG
+
+644
+00:55:30,555 --> 00:55:32,014
+Suficiente, vamos con T2.
+
+645
+00:55:39,689 --> 00:55:41,858
+<i>Isaac, necesito
+que te concentres en el agua.</i>
+
+646
+00:55:42,859 --> 00:55:43,860
+¿Dónde está Sara?
+
+647
+00:55:44,360 --> 00:55:46,446
+<i>Ahora necesito
+que te concentres en el agua.</i>
+
+648
+00:55:49,240 --> 00:55:50,116
+¿Dónde estamos?
+
+649
+00:55:51,200 --> 00:55:53,411
+<i>Lo hablaremos cuando hayamos terminado.</i>
+
+650
+00:55:57,957 --> 00:55:58,833
+<i>Ahí está.</i>
+
+651
+00:56:11,637 --> 00:56:12,889
+Bueno.
+
+652
+00:56:19,062 --> 00:56:20,146
+Maldita sea.
+
+653
+00:56:20,438 --> 00:56:22,398
+Bien, a T3.
+
+654
+00:56:44,337 --> 00:56:45,379
+¿Qué es eso?
+
+655
+00:56:46,005 --> 00:56:46,881
+La aguja irá a uno
+
+656
+00:56:46,964 --> 00:56:49,383
+si detecta
+una corriente eléctrica exterior.
+
+657
+00:56:50,176 --> 00:56:51,219
+No es nada.
+
+658
+00:56:54,680 --> 00:56:55,973
+Despejen la habitación.
+
+659
+00:57:00,186 --> 00:57:01,938
+<i>¿Qué sabes de Carl Miessner?</i>
+
+660
+00:57:03,314 --> 00:57:04,732
+No tengo idea quién es.
+
+661
+00:57:05,942 --> 00:57:07,276
+<i>Sabemos que conoces a Carl.</i>
+
+662
+00:57:07,360 --> 00:57:09,612
+<i>Necesito que me digas qué sabes de él.</i>
+
+663
+00:57:10,488 --> 00:57:11,656
+¿Dónde está Sara?
+
+664
+00:57:12,073 --> 00:57:13,616
+<i>Isaac, te lo pediré amablemente.</i>
+
+665
+00:57:14,117 --> 00:57:16,702
+<i>Y debes cooperar
+o esto puede terminar muy mal.</i>
+
+666
+00:57:17,453 --> 00:57:18,329
+¿Dónde estamos?
+
+667
+00:57:20,081 --> 00:57:21,207
+¿Qué sugieren?
+
+668
+00:57:21,999 --> 00:57:25,128
+¿Deambulamos sin rumbo
+por Columbia Británica
+
+669
+00:57:25,253 --> 00:57:26,921
+<i>hasta que lo encontramos accidentalmente?</i>
+
+670
+00:57:32,927 --> 00:57:34,345
+Canadá.
+
+671
+00:57:40,059 --> 00:57:42,478
+Isaac, no te lo preguntaré de nuevo.
+
+672
+00:57:43,521 --> 00:57:45,606
+<i>¿Has estado en contacto con Carl?</i>
+
+673
+00:57:47,233 --> 00:57:48,401
+Dime dónde estoy.
+
+674
+00:57:50,445 --> 00:57:51,446
+Vigílenlo.
+
+675
+00:57:59,537 --> 00:58:02,373
+IO174, asistencia.
+
+676
+00:58:06,753 --> 00:58:09,380
+Violación en habitación 284, bloque C.
+
+677
+00:58:17,388 --> 00:58:21,350
+<i>Violación de seguridad
+en el bloque C, habitación 284.</i>
+
+678
+00:58:21,434 --> 00:58:26,064
+<i>Repito, violación de seguridad
+en el bloque C, habitación 284.</i>
+
+679
+00:58:26,272 --> 00:58:28,691
+<i>Activando clausura de seguridad total.</i>
+
+680
+00:58:30,735 --> 00:58:32,195
+- ¿Qué haces?
+- No lo sé.
+
+681
+00:58:32,278 --> 00:58:33,446
+¡Nos van a atrapar!
+
+682
+00:58:33,529 --> 00:58:34,489
+Vamos.
+
+683
+00:58:35,656 --> 00:58:37,909
+<i>- Toda la seguridad al bloque C.
+</i>- Por aquí.
+
+684
+00:58:37,992 --> 00:58:40,870
+<i>Violación en habitaciones 184 y 185.</i>
+
+685
+00:58:43,331 --> 00:58:46,459
+IO174R, desista.
+
+686
+00:58:46,793 --> 00:58:49,003
+<i>Violación de seguridad en bloque C.</i>
+
+687
+00:58:49,087 --> 00:58:51,881
+<i>Clausura de seguridad total activada.</i>
+
+688
+00:58:56,135 --> 00:58:58,429
+<i>Violación de seguridad en el bloque C.</i>
+
+689
+00:58:58,513 --> 00:59:01,307
+<i>Clausura de seguridad total activada.</i>
+
+690
+00:59:01,390 --> 00:59:03,142
+¡Sigue, sigue!
+
+691
+00:59:06,562 --> 00:59:09,107
+<i>Clausura de seguridad total activada.</i>
+
+692
+00:59:09,190 --> 00:59:10,024
+¿Qué haces?
+
+693
+00:59:10,108 --> 00:59:12,151
+¡No lo sé! Trato de abrir la puerta.
+
+694
+00:59:15,113 --> 00:59:17,323
+<i>Violación de seguridad en el bloque C.</i>
+
+695
+00:59:17,407 --> 00:59:19,492
+<i>Clausura de seguridad total activada.</i>
+
+696
+00:59:19,575 --> 00:59:20,410
+¡Deprisa!
+
+697
+00:59:31,963 --> 00:59:33,965
+BOCINA SONORA
+
+698
+00:59:42,807 --> 00:59:44,475
+Solicitud de acceso de emergencia.
+
+699
+00:59:44,559 --> 00:59:46,310
+<i>Acceso concedido.</i>
+
+700
+00:59:46,394 --> 00:59:48,187
+El acceso no fue concedido.
+
+701
+00:59:48,438 --> 00:59:49,522
+Solicitud de acceso de emergencia.
+
+702
+00:59:49,605 --> 00:59:51,899
+- ¿Qué pasó?
+- Señor, hubo una violación.
+
+703
+00:59:51,983 --> 00:59:54,277
+Entonces ¿por qué diablos
+siguen ahí parados?
+
+704
+01:00:25,058 --> 01:00:27,852
+Quiero vehículos aéreos y terrestres
+patrullando ya.
+
+705
+01:00:27,935 --> 01:00:29,645
+Ambos sujetos tienen dispositivos AT.
+
+706
+01:00:29,729 --> 01:00:32,065
+Supongo que se dirigen
+a Columbia Británica.
+
+707
+01:00:32,815 --> 01:00:35,068
+Es imperativo rastrearlos.
+
+708
+01:00:35,151 --> 01:00:37,361
+Pero más importante es seguirlos.
+
+709
+01:00:38,112 --> 01:00:40,907
+Si los encontramos, encontramos a Carl.
+
+710
+01:00:41,824 --> 01:00:44,494
+<i>Todo el personal repórtese a la central.</i>
+
+711
+01:01:12,146 --> 01:01:13,481
+Ven, probemos aquí.
+
+712
+01:01:14,565 --> 01:01:16,818
+- Veamos si hay alguien aquí.
+- Bueno.
+
+713
+01:01:19,195 --> 01:01:20,154
+¿Hola?
+
+714
+01:01:24,450 --> 01:01:25,785
+¿Hay alguien ahí?
+
+715
+01:01:30,915 --> 01:01:32,417
+No hay nadie ahí.
+
+716
+01:01:32,708 --> 01:01:34,127
+¿Dónde estamos?
+
+717
+01:01:34,210 --> 01:01:35,169
+Creo que en Costa Rica.
+
+718
+01:01:35,253 --> 01:01:36,421
+¿Costa Rica?
+
+719
+01:01:37,922 --> 01:01:39,340
+¿Cuántos días pasaron?
+
+720
+01:01:39,715 --> 01:01:41,175
+Ni siquiera sé qué día es.
+
+721
+01:01:41,968 --> 01:01:44,262
+¿Quién era el agente Graves?
+¿Quién era ese tipo?
+
+722
+01:01:44,929 --> 01:01:46,389
+Tenemos que hablar con Carl.
+
+723
+01:01:46,848 --> 01:01:48,433
+- ¿Cómo?
+- No lo sé.
+
+724
+01:01:48,516 --> 01:01:51,310
+Si tuviera Internet,
+quizá encontraría una forma.
+
+725
+01:01:55,565 --> 01:01:56,524
+¿Hola?
+
+726
+01:01:58,443 --> 01:02:01,696
+¿Sabes si hay Internet por aquí?
+
+727
+01:02:01,779 --> 01:02:04,323
+¿Internet, computadora?
+
+728
+01:02:14,667 --> 01:02:15,626
+¿Por allí?
+
+729
+01:02:15,710 --> 01:02:16,836
+Sí, por allí.
+
+730
+01:02:25,511 --> 01:02:26,345
+¿Un hombre llamado Zed?
+
+731
+01:02:28,806 --> 01:02:31,309
+- ¿Por allí?
+- Sí, por allí.
+
+732
+01:02:49,494 --> 01:02:50,495
+BUSCADOS
+
+733
+01:03:23,653 --> 01:03:24,987
+Estamos buscando a Zed.
+
+734
+01:03:28,783 --> 01:03:30,493
+Gracias.
+
+735
+01:03:38,000 --> 01:03:38,960
+Zed, ¿no?
+
+736
+01:03:40,628 --> 01:03:41,921
+¿Eres Zed?
+
+737
+01:03:43,047 --> 01:03:44,632
+Buscamos información de alguien
+
+738
+01:03:44,715 --> 01:03:46,801
+y la mujer del último pueblo
+nos dio tu nombre.
+
+739
+01:03:46,884 --> 01:03:48,219
+Dijo que podías ayudarnos.
+
+740
+01:03:49,137 --> 01:03:50,179
+¿Cómo te llamas?
+
+741
+01:03:50,930 --> 01:03:52,515
+Yo soy Isaac, ella es Sara.
+
+742
+01:03:53,766 --> 01:03:54,892
+Tu nombre completo.
+
+743
+01:03:56,102 --> 01:03:57,186
+Isaac Cypress.
+
+744
+01:03:59,522 --> 01:04:00,815
+Mira, te digo de antemano
+
+745
+01:04:00,898 --> 01:04:03,151
+que debes ser 100 por ciento
+honesto conmigo.
+
+746
+01:04:03,693 --> 01:04:04,819
+Si me dices algo mal,
+
+747
+01:04:04,902 --> 01:04:06,154
+no podré ayudarte.
+
+748
+01:04:06,487 --> 01:04:07,947
+Así que tienes tu segunda oportunidad.
+
+749
+01:04:08,573 --> 01:04:09,657
+¿Cómo te llamas de verdad?
+
+750
+01:04:11,659 --> 01:04:12,535
+Soy honesto.
+
+751
+01:04:12,618 --> 01:04:14,036
+Me llamo Isaac Cypress.
+
+752
+01:04:22,628 --> 01:04:24,213
+Bueno. Siéntense.
+
+753
+01:04:27,884 --> 01:04:30,261
+Buscamos a un hombre llamado Carl.
+
+754
+01:04:31,596 --> 01:04:33,765
+Debemos irnos.
+
+755
+01:04:33,848 --> 01:04:35,767
+- ¿Qué?
+- Están afuera.
+
+756
+01:04:46,194 --> 01:04:48,446
+¿Llamaron la atención
+de los policías de la ISRP?
+
+757
+01:04:48,946 --> 01:04:50,406
+¿Conoces a esos tipos?
+
+758
+01:04:50,490 --> 01:04:51,532
+Sí, son parte del Programa
+
+759
+01:04:51,616 --> 01:04:53,493
+Internacional de Investigación Espacial.
+
+760
+01:04:53,576 --> 01:04:55,453
+Son una agencia que trabaja para la ONU.
+
+761
+01:04:55,536 --> 01:04:59,832
+Cosas de máximo secreto. Residen
+en instalaciones subterráneas por aquí.
+
+762
+01:04:59,916 --> 01:05:01,167
+Nadie sabe sobre ellos.
+
+763
+01:05:01,375 --> 01:05:03,211
+El ciudadano común no, por lo menos.
+
+764
+01:05:04,170 --> 01:05:07,006
+Yo tengo acceso privilegiado a su red.
+
+765
+01:05:09,217 --> 01:05:10,760
+¿Qué hicieron
+para aparecer en su radar?
+
+766
+01:05:11,552 --> 01:05:12,970
+Aún intentamos descubrirlo.
+
+767
+01:05:13,221 --> 01:05:14,347
+Nos secuestraron.
+
+768
+01:05:15,598 --> 01:05:17,809
+Por eso yo tengo una conexión
+no rastreable.
+
+769
+01:05:27,110 --> 01:05:28,319
+¿Vives aquí atrás?
+
+770
+01:05:28,736 --> 01:05:29,987
+Me mudo mucho.
+
+771
+01:05:30,738 --> 01:05:32,782
+Pero estoy aquí hace unos seis meses.
+
+772
+01:05:33,658 --> 01:05:35,368
+No hay lugar como Costa Rica.
+
+773
+01:06:04,063 --> 01:06:04,939
+Muy bien.
+
+774
+01:06:05,982 --> 01:06:06,816
+Es aquí.
+
+775
+01:06:08,985 --> 01:06:09,861
+¿Ahí arriba?
+
+776
+01:06:13,197 --> 01:06:14,323
+Cuidado dónde pisan.
+
+777
+01:06:33,843 --> 01:06:35,970
+Su nombre es Carl.
+
+778
+01:06:36,053 --> 01:06:37,305
+- ¿Y el apellido?
+- Meissner.
+
+779
+01:06:37,388 --> 01:06:38,556
+Carl Meissner.
+
+780
+01:06:38,639 --> 01:06:40,266
+Oye, cerebrito, relájate.
+
+781
+01:06:41,017 --> 01:06:42,602
+Bueno, sí.
+
+782
+01:06:42,685 --> 01:06:43,770
+Nadie puede rastrearnos aquí,
+
+783
+01:06:43,853 --> 01:06:45,063
+así que descansen un minuto
+
+784
+01:06:45,146 --> 01:06:46,397
+mientras preparo esto.
+
+785
+01:06:58,201 --> 01:07:00,620
+Si no fuéramos fugitivos,
+este sería un lindo lugar para vivir.
+
+786
+01:07:01,454 --> 01:07:02,789
+Vaya, sí.
+
+787
+01:07:03,539 --> 01:07:04,916
+Es increíble.
+
+788
+01:07:05,792 --> 01:07:08,377
+Sabía quién eras
+antes de verte en el café.
+
+789
+01:07:10,505 --> 01:07:12,340
+Vi tu historia en las noticias.
+
+790
+01:07:15,551 --> 01:07:16,844
+Fue estimulante.
+
+791
+01:07:20,306 --> 01:07:21,933
+Nunca me contaste tu historia.
+
+792
+01:07:25,269 --> 01:07:27,438
+Ya no hablo con nadie de eso.
+
+793
+01:07:31,567 --> 01:07:34,445
+Tiene que ver con mi tía y mi tío
+y su cabaña en la montaña.
+
+794
+01:07:35,988 --> 01:07:39,075
+Fueron a ver a sus amigos a la noche
+y me quedé sola.
+
+795
+01:07:41,953 --> 01:07:42,912
+Estaba cansada,
+
+796
+01:07:44,247 --> 01:07:48,709
+recostada y a punto de dormir una siesta
+cuando oí un ruido afuera.
+
+797
+01:07:50,336 --> 01:07:52,088
+Primero pensé que era
+un camión que se detuvo
+
+798
+01:07:52,171 --> 01:07:53,881
+así que fui a ver, pero...
+
+799
+01:07:55,341 --> 01:07:56,843
+el sonido desapareció y...
+
+800
+01:07:59,220 --> 01:08:01,639
+vi algo en el cielo por la ventana.
+
+801
+01:08:03,558 --> 01:08:05,518
+Parecía un avión que no se movía.
+
+802
+01:08:07,019 --> 01:08:10,690
+No sabía qué era
+y no me preocupé mucho
+
+803
+01:08:10,773 --> 01:08:13,317
+así que volví y me dormí.
+
+804
+01:08:15,737 --> 01:08:17,780
+Cuando me desperté, eran las 2:00 a. m.,
+
+805
+01:08:17,864 --> 01:08:19,866
+y pensé que había dormido hasta tarde,
+
+806
+01:08:19,949 --> 01:08:22,493
+pero me sentía tan extraña.
+
+807
+01:08:23,286 --> 01:08:24,537
+Me sentía rara.
+
+808
+01:08:25,830 --> 01:08:27,206
+No me sentía igual.
+
+809
+01:08:32,545 --> 01:08:35,131
+Y cuando vi a mi tía y a mi tío
+a la mañana siguiente,
+
+810
+01:08:36,007 --> 01:08:37,383
+estaban muy asustados.
+
+811
+01:08:40,052 --> 01:08:41,846
+Dijeron que había estado
+desaparecida dos días
+
+812
+01:08:42,764 --> 01:08:45,349
+y que había equipos de rescate buscándome.
+
+813
+01:08:50,188 --> 01:08:52,356
+No tengo recuerdos de lo que pasó, pero...
+
+814
+01:08:53,149 --> 01:08:55,526
+Pero recuerdo haber visto
+ese objeto extraño en el cielo.
+
+815
+01:08:58,279 --> 01:08:59,781
+Pero cuando lo investigué,
+
+816
+01:08:59,864 --> 01:09:02,700
+encontré gente
+que había tenido experiencias similares.
+
+817
+01:09:04,327 --> 01:09:07,246
+Pero cuando lo conté,
+la gente pensó que estaba loca.
+
+818
+01:09:08,790 --> 01:09:09,832
+Conozco ese sentimiento.
+
+819
+01:09:11,292 --> 01:09:12,835
+¿Qué te hizo publicar tu video?
+
+820
+01:09:13,878 --> 01:09:16,047
+Pensé que si lo publicaba,
+lo vería más gente
+
+821
+01:09:16,130 --> 01:09:17,340
+y alguien me creería.
+
+822
+01:09:18,716 --> 01:09:20,551
+El plan me jugó en contra.
+
+823
+01:09:21,052 --> 01:09:22,220
+Sí.
+
+824
+01:09:22,303 --> 01:09:24,138
+La gente decía lo mismo de mí.
+
+825
+01:09:24,931 --> 01:09:27,350
+Dijeron que me había escapado
+y que buscaba atención.
+
+826
+01:09:27,475 --> 01:09:31,270
+Como si fuéramos a inventar
+esas historias para llamar la atención.
+
+827
+01:09:31,354 --> 01:09:34,148
+Sí, porque esa es
+la atención que buscamos.
+
+828
+01:09:42,031 --> 01:09:42,949
+¿Cómo va?
+
+829
+01:09:43,032 --> 01:09:45,660
+No hay registros de él
+en los últimos 30 años.
+
+830
+01:09:45,743 --> 01:09:46,828
+Sabe cómo ocultarse.
+
+831
+01:09:46,911 --> 01:09:47,912
+¿Estás buscando al tipo correcto?
+
+832
+01:09:47,995 --> 01:09:49,205
+Sí, creo que lo tengo.
+
+833
+01:09:49,288 --> 01:09:50,373
+¿Escribiste bien su nombre?
+
+834
+01:09:50,456 --> 01:09:52,291
+¿Afirma haber sido abducido por un ovni?
+
+835
+01:09:52,375 --> 01:09:53,876
+- Es él.
+- ¿Qué más encontraste?
+
+836
+01:09:53,960 --> 01:09:57,004
+Sé que trabajas para la NASA,
+que vives en Bettinger Way 3413,
+
+837
+01:09:57,088 --> 01:09:59,006
+recientemente conseguiste un volvo '97
+
+838
+01:09:59,090 --> 01:10:00,716
+y te gusta coleccionar
+estatuas de perritos.
+
+839
+01:10:00,800 --> 01:10:03,761
+¿Qué? No, no hago eso.
+
+840
+01:10:03,845 --> 01:10:06,222
+Cuando me interrogaron,
+dijeron algo de Columbia Británica
+
+841
+01:10:06,305 --> 01:10:08,099
+cuando hablaban de Carl.
+
+842
+01:10:10,518 --> 01:10:13,020
+¿Ese artículo decía algo de Canadá?
+
+843
+01:10:14,021 --> 01:10:17,191
+Creo que no.
+Solo decía Alaska, donde fue abducido.
+
+844
+01:10:18,109 --> 01:10:20,653
+¿Y comprobaste todos los datos,
+teléfono, dirección...?
+
+845
+01:10:20,737 --> 01:10:21,571
+Todo.
+
+846
+01:10:27,827 --> 01:10:28,828
+Un momento.
+
+847
+01:10:31,038 --> 01:10:32,999
+Abre el archivo JPL del satélite Xavier.
+
+848
+01:10:33,082 --> 01:10:34,792
+- ¿Por qué?
+- Hazlo.
+
+849
+01:10:42,300 --> 01:10:43,217
+¿Qué significa eso?
+
+850
+01:10:43,301 --> 01:10:44,177
+Espera.
+
+851
+01:10:46,512 --> 01:10:47,388
+Ahí, detente.
+
+852
+01:11:00,276 --> 01:11:01,277
+Ahí.
+
+853
+01:11:01,944 --> 01:11:02,820
+Eso es.
+
+854
+01:11:03,946 --> 01:11:05,239
+Usa esas coordenadas de GPS.
+
+855
+01:11:12,371 --> 01:11:13,456
+COLUMBIA BRITÁNICA
+
+856
+01:11:20,254 --> 01:11:21,422
+¿Es eso?
+
+857
+01:11:24,008 --> 01:11:25,384
+Columbia Británica, Canadá.
+
+858
+01:11:26,010 --> 01:11:27,011
+En el medio de la nada.
+
+859
+01:11:27,095 --> 01:11:29,222
+Como a 95 km de un pueblo.
+
+860
+01:11:30,223 --> 01:11:32,100
+Ahí apuntan las coordenadas.
+
+861
+01:11:32,183 --> 01:11:33,643
+La señal de WIFI es fuerte.
+
+862
+01:11:36,896 --> 01:11:38,064
+¿Puedo hablarle?
+
+863
+01:11:38,147 --> 01:11:40,691
+Sí, puedo intentar abrir
+un <i>videochat. </i>Un segundo.
+
+864
+01:11:47,657 --> 01:11:48,741
+ZED LLAMANDO...
+
+865
+01:11:50,910 --> 01:11:52,787
+Está llamando.
+
+866
+01:12:13,349 --> 01:12:14,225
+¿Carl?
+
+867
+01:12:14,308 --> 01:12:15,268
+<i>¿Carl Meissner?</i>
+
+868
+01:12:16,519 --> 01:12:17,437
+¿Qué pasó?
+
+869
+01:12:17,520 --> 01:12:18,855
+Se desconectó.
+
+870
+01:12:18,938 --> 01:12:19,856
+Era él.
+
+871
+01:12:19,939 --> 01:12:21,274
+¿Puedes volver a entrar?
+
+872
+01:12:21,357 --> 01:12:22,275
+Si su computadora sigue encendida,
+
+873
+01:12:22,358 --> 01:12:25,528
+puedo forzar la entrada,
+pero puede ser la última oportunidad.
+
+874
+01:12:25,862 --> 01:12:27,029
+Si la apaga, estamos jodidos.
+
+875
+01:12:27,363 --> 01:12:28,448
+Bueno.
+
+876
+01:12:28,531 --> 01:12:29,532
+Hazlo.
+
+877
+01:12:36,289 --> 01:12:37,373
+ESQUIVANDO...
+
+878
+01:12:39,709 --> 01:12:41,294
+Carl, me llamo Isaac Cypress.
+
+879
+01:12:41,377 --> 01:12:43,379
+<i>Hace siete días fui abducido.</i>
+
+880
+01:12:43,755 --> 01:12:46,090
+Cuando salió mi historia, nadie me creyó.
+
+881
+01:12:46,174 --> 01:12:47,383
+Fui secuestrado
+
+882
+01:12:47,467 --> 01:12:49,010
+por una gente muy secreta
+
+883
+01:12:49,093 --> 01:12:50,344
+de una agencia muy secreta.
+
+884
+01:12:50,428 --> 01:12:51,846
+Dijeron que sabían quién era.
+
+885
+01:12:51,929 --> 01:12:52,847
+No sé qué quieren,
+
+886
+01:12:52,930 --> 01:12:54,515
+pero creo que siguen buscándome.
+
+887
+01:12:54,599 --> 01:12:55,600
+A esta altura, usted es
+
+888
+01:12:55,683 --> 01:12:57,518
+mi única esperanza de saber qué pasa.
+
+889
+01:12:57,602 --> 01:12:59,145
+Trabajo para el Laboratorio
+de Propulsión a Chorro
+
+890
+01:12:59,228 --> 01:13:00,146
+en Pasadena, California.
+
+891
+01:13:00,229 --> 01:13:02,190
+Hace unos meses,
+recibimos señales de audio
+
+892
+01:13:02,273 --> 01:13:05,026
+de uno de nuestros satélites
+desde una ubicación en Canadá.
+
+893
+01:13:05,109 --> 01:13:06,194
+Así es cómo lo encontré.
+
+894
+01:13:06,277 --> 01:13:07,904
+Intercepté su frecuencia
+
+895
+01:13:07,987 --> 01:13:09,322
+y la envié desde uno
+de nuestros satélites
+
+896
+01:13:09,405 --> 01:13:10,490
+sin saber qué era.
+
+897
+01:13:10,573 --> 01:13:12,492
+Esa misma noche,
+recibí una señal de vuelta.
+
+898
+01:13:12,575 --> 01:13:14,035
+Creo que por eso fui abducido.
+
+899
+01:13:14,118 --> 01:13:16,079
+Detente. ¿Qué dices?
+
+900
+01:13:16,954 --> 01:13:18,498
+¿Recibiste una señal?
+
+901
+01:13:18,873 --> 01:13:19,916
+<i>Sí.</i>
+
+902
+01:13:21,084 --> 01:13:23,127
+Tienes que enviármela ahora.
+
+903
+01:13:23,211 --> 01:13:24,378
+De acuerdo.
+
+904
+01:13:24,462 --> 01:13:26,964
+Podemos intentar descargarla y enviársela.
+
+905
+01:13:27,048 --> 01:13:28,257
+Volveremos en línea pronto.
+
+906
+01:13:28,716 --> 01:13:30,301
+¿Puedes entrar al servidor de la NASA?
+
+907
+01:13:33,763 --> 01:13:35,431
+- ¿Ese?
+- Sí.
+
+908
+01:13:35,515 --> 01:13:36,849
+¿Por qué quiere esos datos?
+
+909
+01:13:36,933 --> 01:13:39,477
+Primero pensé que era un fallo
+
+910
+01:13:39,560 --> 01:13:40,603
+o un error del satélite,
+
+911
+01:13:40,686 --> 01:13:42,146
+como un error de no lectura.
+
+912
+01:13:42,688 --> 01:13:44,482
+Pero debe de ser más que eso.
+
+913
+01:13:45,858 --> 01:13:46,818
+¿Como qué?
+
+914
+01:13:47,443 --> 01:13:49,779
+Como ellos.
+
+915
+01:13:54,283 --> 01:13:57,036
+- Parece que terminó la descarga.
+- Bien.
+
+916
+01:13:57,412 --> 01:13:59,080
+¿Listo para volverte a conectar?
+
+917
+01:14:04,502 --> 01:14:06,671
+Hola, Carl, descargamos la señal.
+
+918
+01:14:06,921 --> 01:14:08,047
+¿Puedes enviarla?
+
+919
+01:14:12,176 --> 01:14:13,219
+La enviamos.
+
+920
+01:14:29,777 --> 01:14:31,195
+COPIANDO 1 ELEMENTO DE DATOS
+A LA UNIDAD USB (68 MB)
+
+921
+01:14:43,124 --> 01:14:44,333
+¿Qué hace?
+
+922
+01:15:00,058 --> 01:15:03,478
+<i>Estamos llegando. Jueves, 21 de octubre,</i>
+
+923
+01:15:03,561 --> 01:15:08,816
+<i>4:00 a. m., 48.454709 grados de latitud.</i>
+
+924
+01:15:09,025 --> 01:15:14,572
+<i>Y negativo 123.780212 grados de longitud.</i>
+
+925
+01:15:19,077 --> 01:15:20,453
+Funcionó.
+
+926
+01:15:21,245 --> 01:15:22,580
+Están llegando aquí.
+
+927
+01:15:23,289 --> 01:15:24,707
+En cinco días.
+
+928
+01:15:28,086 --> 01:15:29,462
+Mantengan el perfil bajo.
+
+929
+01:15:29,545 --> 01:15:31,547
+La agencia no parará
+hasta encontrarlos.
+
+930
+01:15:31,631 --> 01:15:32,882
+<i>Desháganse de sus celulares,</i>
+
+931
+01:15:32,965 --> 01:15:34,717
+no hablen con nadie,
+desaparezcan del mapa.
+
+932
+01:15:34,801 --> 01:15:36,427
+Debo irme, suerte.
+
+933
+01:15:36,636 --> 01:15:38,012
+Espere, Carl.
+
+934
+01:15:38,096 --> 01:15:40,765
+Se desconectó de nuevo.
+Tenemos que volver. ¿Puedes?
+
+935
+01:15:44,727 --> 01:15:46,979
+No, apagó, se terminó.
+
+936
+01:15:47,688 --> 01:15:49,148
+Es raro, ¿y ahora?
+
+937
+01:15:49,232 --> 01:15:51,025
+Hay que ir a Canadá a buscarlo.
+
+938
+01:15:51,609 --> 01:15:53,152
+Debemos estar ahí cuando vengan.
+
+939
+01:15:53,236 --> 01:15:54,320
+¿Qué?
+
+940
+01:15:55,196 --> 01:15:56,989
+Sabemos dónde está
+y ellos llegan en cinco días.
+
+941
+01:15:57,073 --> 01:15:57,990
+Debemos ir.
+
+942
+01:15:58,074 --> 01:15:59,158
+No.
+
+943
+01:15:59,492 --> 01:16:01,828
+Es mala idea, es muy peligroso.
+
+944
+01:16:01,911 --> 01:16:03,329
+Es el único que puede ayudarnos.
+
+945
+01:16:03,996 --> 01:16:05,123
+Y si lo que pasó es real,
+
+946
+01:16:05,206 --> 01:16:06,457
+¿tenemos alternativa?
+
+947
+01:16:07,291 --> 01:16:09,585
+Recuerdo lo que fue
+y no quiero volver a pasar por eso.
+
+948
+01:16:09,794 --> 01:16:11,212
+Por favor, Sara.
+
+949
+01:16:11,295 --> 01:16:13,923
+Esto ha estado carcomiéndome.
+No puedo comer ni dormir
+
+950
+01:16:14,006 --> 01:16:15,633
+y no pienso en más nada.
+
+951
+01:16:16,217 --> 01:16:18,094
+Solo puedo imaginar por lo que pasaste.
+
+952
+01:16:18,344 --> 01:16:19,637
+No puedo parar.
+
+953
+01:16:19,720 --> 01:16:21,305
+Tengo muchas preguntas.
+
+954
+01:16:21,639 --> 01:16:24,475
+Y lo que más me aterrorizó
+es el pensamiento recurrente
+
+955
+01:16:24,767 --> 01:16:27,019
+de que nunca pueda dejar esto atrás.
+
+956
+01:16:27,395 --> 01:16:28,730
+Así que tengo que ir.
+
+957
+01:16:29,814 --> 01:16:31,065
+Pero necesito tu ayuda.
+
+958
+01:16:31,983 --> 01:16:33,192
+Por favor, ven.
+
+959
+01:16:37,280 --> 01:16:38,448
+De acuerdo.
+
+960
+01:16:39,657 --> 01:16:40,742
+¿Puedo ir?
+
+961
+01:17:27,538 --> 01:17:29,582
+Cuando lleguemos, déjenme hablar.
+
+962
+01:17:29,665 --> 01:17:32,168
+Será amable con ustedes,
+me debe un favor.
+
+963
+01:17:32,251 --> 01:17:34,504
+Pero cuanto menos sepan de él, mejor.
+
+964
+01:17:43,137 --> 01:17:45,223
+Y nos está mirando, así que muévete.
+
+965
+01:17:48,559 --> 01:17:49,644
+Podemos ir.
+
+966
+01:17:54,565 --> 01:17:56,275
+Abróchense los cinturones.
+
+967
+01:17:56,359 --> 01:17:57,735
+Esto es un poco brusco.
+
+968
+01:17:58,861 --> 01:18:00,446
+Y José es un estudiante.
+
+969
+01:18:00,530 --> 01:18:01,739
+Piloto en entrenamiento.
+
+970
+01:18:05,785 --> 01:18:07,286
+¡Próxima parada, B. C.!
+
+971
+01:18:42,196 --> 01:18:43,906
+Sobre el Pacífico, salieron.
+
+972
+01:18:44,949 --> 01:18:46,451
+Van a Canadá.
+
+973
+01:18:50,455 --> 01:18:51,789
+Que todas las unidades del norte
+
+974
+01:18:51,873 --> 01:18:55,668
+busquen a los sujetos EO175 y IO174.
+
+975
+01:18:55,752 --> 01:18:57,587
+Se dirigen al Territorio del Distrito,
+
+976
+01:18:57,670 --> 01:18:59,589
+incluyendo a todos
+los agentes y androides.
+
+977
+01:18:59,672 --> 01:19:02,925
+También tenemos un rastro
+del sujeto primario IO35.
+
+978
+01:19:03,009 --> 01:19:04,469
+Por favor, esperen, cambio.
+
+979
+01:19:08,681 --> 01:19:11,642
+COLUMBIA BRITÁNICA, CANADÁ
+
+980
+01:19:32,580 --> 01:19:33,456
+¿Encontraste algo?
+
+981
+01:19:33,915 --> 01:19:35,208
+Sí, parece que hay un tren
+
+982
+01:19:35,291 --> 01:19:36,834
+que va al pueblo más cercano.
+
+983
+01:19:36,918 --> 01:19:39,462
+Está a 50 km de su cabaña,
+pero es lo más cerca que hay.
+
+984
+01:19:40,922 --> 01:19:41,923
+Hagámoslo.
+
+985
+01:19:47,512 --> 01:19:51,265
+Sí, parece que está bien.
+Puedo apretar el puño y se siente bien.
+
+986
+01:19:51,349 --> 01:19:52,683
+- Es cuando lo tuerzo...
+- ¿Tuerces la muñeca?
+
+987
+01:19:52,767 --> 01:19:53,851
+Sí.
+
+988
+01:20:02,527 --> 01:20:03,903
+¿Dónde conseguiste ese anillo?
+
+989
+01:20:06,614 --> 01:20:07,740
+Me lo regaló mi tío.
+
+990
+01:20:08,991 --> 01:20:09,992
+Representa el amor.
+
+991
+01:20:10,993 --> 01:20:12,578
+Quería que recordara
+
+992
+01:20:13,287 --> 01:20:14,914
+que sin importar las circunstancias,
+
+993
+01:20:14,997 --> 01:20:16,999
+siempre fui amada.
+
+994
+01:20:19,001 --> 01:20:20,128
+Es un buen recordatorio.
+
+995
+01:20:20,586 --> 01:20:21,796
+A veces lo olvido.
+
+996
+01:20:34,851 --> 01:20:37,770
+Pero no puedes lanzar un cohete desde ahí.
+
+997
+01:20:37,854 --> 01:20:38,855
+Lleva años.
+
+998
+01:20:38,938 --> 01:20:40,815
+Así que eres un científico de cohetes.
+
+999
+01:20:40,898 --> 01:20:43,693
+En realidad los satélites
+son lo difícil de hacer.
+
+1000
+01:20:43,818 --> 01:20:44,902
+Eres un tonto.
+
+1001
+01:20:45,862 --> 01:20:47,488
+Lo que sea, no lo soy.
+
+1002
+01:20:47,989 --> 01:20:49,866
+La ingeniería informática
+requiere mucha concentración,
+
+1003
+01:20:49,949 --> 01:20:53,035
+cálculos precisos y tienes
+que ser muy bueno en matemáticas...
+
+1004
+01:20:54,746 --> 01:20:56,414
+Sí, quizá es un poco tonto.
+
+1005
+01:20:56,497 --> 01:20:58,040
+- Sí.
+- Pero apenas.
+
+1006
+01:21:00,835 --> 01:21:02,670
+- Maldición.
+- ¿Qué?
+
+1007
+01:21:02,754 --> 01:21:04,046
+Nos están siguiendo.
+
+1008
+01:21:04,130 --> 01:21:05,089
+¿Qué?
+
+1009
+01:21:05,173 --> 01:21:07,383
+Los policías de la ISRP
+nos están rastreando.
+
+1010
+01:21:24,400 --> 01:21:26,027
+Rastreadores localizados.
+
+1011
+01:21:29,113 --> 01:21:30,656
+- ¡Tomen, pónganse esto!
+- ¿Qué?
+
+1012
+01:21:30,740 --> 01:21:33,826
+Los androides están programados
+para el reconocimiento facial.
+
+1013
+01:21:34,077 --> 01:21:35,745
+Estas máscaras confundirán sus cámaras.
+
+1014
+01:22:31,092 --> 01:22:33,052
+¡No creo que esté funcionando!
+
+1015
+01:22:33,136 --> 01:22:34,804
+No te muevas.
+
+1016
+01:22:46,315 --> 01:22:47,483
+¡Vamos!
+
+1017
+01:22:50,069 --> 01:22:52,113
+¡Vamos, hay que trepar!
+
+1018
+01:22:53,364 --> 01:22:55,783
+No se han encontrado las identificaciones.
+
+1019
+01:22:55,867 --> 01:22:57,535
+<i>Persigan todos
+los dispositivos de rastreo.</i>
+
+1020
+01:23:02,957 --> 01:23:04,542
+Rastreadores localizados.
+
+1021
+01:23:04,834 --> 01:23:06,252
+Sujetos en el techo.
+
+1022
+01:23:06,919 --> 01:23:09,547
+¡Vamos, sigan corriendo! ¡No paren!
+
+1023
+01:23:09,630 --> 01:23:11,799
+<i>I-4 persiguiendo a los sujetos.</i>
+
+1024
+01:23:12,800 --> 01:23:14,886
+Vamos, tenemos que saltar un vagón.
+
+1025
+01:23:15,219 --> 01:23:16,471
+¡Ahí!
+
+1026
+01:23:17,597 --> 01:23:20,183
+Unidad I-4 ha caído.
+
+1027
+01:23:20,266 --> 01:23:21,934
+<i>Continúe persiguiendo
+los dispositivos de rastreo.</i>
+
+1028
+01:23:22,018 --> 01:23:23,728
+- ¡Vamos!
+- ¡Muy bien, vamos!
+
+1029
+01:23:23,811 --> 01:23:25,480
+Rastreadores localizados.
+
+1030
+01:23:28,316 --> 01:23:29,442
+Oye.
+
+1031
+01:23:36,282 --> 01:23:37,867
+No se lo vio venir.
+
+1032
+01:25:14,130 --> 01:25:15,256
+Gracias.
+
+1033
+01:25:36,235 --> 01:25:37,487
+Ahí está.
+
+1034
+01:26:15,108 --> 01:26:17,944
+- ¿Quiénes son?
+- ¡Carl, soy Isaac!
+
+1035
+01:26:18,403 --> 01:26:19,946
+Del <i>videochat.</i>
+
+1036
+01:26:20,029 --> 01:26:21,447
+Soy el que le dio la señal.
+
+1037
+01:26:22,490 --> 01:26:23,533
+¿Quiénes son ellos?
+
+1038
+01:26:24,200 --> 01:26:26,369
+Ella es Sara. También la abdujeron.
+
+1039
+01:26:26,452 --> 01:26:28,538
+Y él es Zed, nos ayudó a contactarlo.
+
+1040
+01:26:29,414 --> 01:26:30,790
+¿Fueron desactivados?
+
+1041
+01:26:31,165 --> 01:26:32,166
+¿Qué quiere decir?
+
+1042
+01:26:32,542 --> 01:26:33,668
+¿Alguien los sigue?
+
+1043
+01:26:33,793 --> 01:26:35,002
+No, somos solo nosotros.
+
+1044
+01:26:43,928 --> 01:26:45,304
+Oiga, ¿qué pasa?
+
+1045
+01:26:46,180 --> 01:26:47,265
+Espere, ¿qué hace?
+
+1046
+01:26:47,640 --> 01:26:49,434
+- Espere, ¿qué es eso?
+- ¿Quién más?
+
+1047
+01:26:49,517 --> 01:26:50,435
+- ¡Muévete!
+- ¿Qué es eso?
+
+1048
+01:26:50,518 --> 01:26:51,352
+¿Tú?
+
+1049
+01:26:55,523 --> 01:26:57,150
+RASTREO DE UBICACIÓN
+SEÑAL PERDIDA
+
+1050
+01:26:58,985 --> 01:27:00,403
+Están desconectados.
+
+1051
+01:27:00,820 --> 01:27:02,113
+Alguien los desactivó.
+
+1052
+01:27:02,780 --> 01:27:04,365
+Dispositivos de rastreo.
+
+1053
+01:27:04,949 --> 01:27:06,367
+Es lo que tienen en el brazo.
+
+1054
+01:27:06,451 --> 01:27:07,869
+No son los agentes.
+
+1055
+01:27:08,411 --> 01:27:09,579
+Ellos.
+
+1056
+01:27:17,253 --> 01:27:18,880
+Vinieron temprano.
+
+1057
+01:27:18,963 --> 01:27:20,298
+Ellos llegan en dos días.
+
+1058
+01:27:30,224 --> 01:27:32,977
+Después de escapar de la ISRP,
+
+1059
+01:27:33,394 --> 01:27:35,772
+necesitaba encontrar
+una forma de hacer contacto.
+
+1060
+01:27:36,981 --> 01:27:39,192
+Sabía que había instalaciones
+de investigación
+
+1061
+01:27:39,275 --> 01:27:41,069
+tratando de hacer lo que yo quería,
+
+1062
+01:27:41,152 --> 01:27:43,321
+así que compré algunos de sus equipos.
+
+1063
+01:27:43,404 --> 01:27:46,949
+Acumulo estas cosas hace 20 años.
+
+1064
+01:27:48,201 --> 01:27:50,620
+Algunas de mis primeras pruebas
+
+1065
+01:27:51,454 --> 01:27:54,791
+captaron señales, ruidos extraños.
+
+1066
+01:27:56,042 --> 01:27:57,126
+Cosas que no se oyen.
+
+1067
+01:27:59,087 --> 01:28:00,379
+Lo que recibí fue raro.
+
+1068
+01:28:02,048 --> 01:28:03,800
+A lo largo de los años pude...
+
+1069
+01:28:05,009 --> 01:28:09,972
+descubrir una forma
+de decodificar las señales en audio.
+
+1070
+01:28:10,056 --> 01:28:13,017
+Y ese audio, en lenguaje.
+
+1071
+01:28:18,481 --> 01:28:20,149
+Aquí hay algo de lo que capté.
+
+1072
+01:28:40,753 --> 01:28:42,839
+Y esto es en lo que se traduce.
+
+1073
+01:28:45,967 --> 01:28:48,177
+<i>Acercándonos al sistema solar.</i>
+
+1074
+01:28:50,888 --> 01:28:52,390
+<i>Orbitando la Tierra.</i>
+
+1075
+01:28:56,269 --> 01:28:58,855
+<i>Origen humano positivo.</i>
+
+1076
+01:29:00,273 --> 01:29:01,566
+<i>Regresando.</i>
+
+1077
+01:29:03,276 --> 01:29:04,736
+Es solo una parte de lo que tengo.
+
+1078
+01:29:05,236 --> 01:29:06,988
+Hay más en lo que estoy trabajando.
+
+1079
+01:29:08,239 --> 01:29:10,074
+Pero la señal que enviaste
+
+1080
+01:29:12,160 --> 01:29:13,870
+es lo más descriptivo que tengo.
+
+1081
+01:29:14,454 --> 01:29:16,330
+Es la única respuesta que he recibido.
+
+1082
+01:29:17,707 --> 01:29:20,001
+Llevo años intentando
+contactarme con ellos.
+
+1083
+01:29:22,086 --> 01:29:25,965
+Así que si pudiera conseguir
+una señal de audio directa de ellos,
+
+1084
+01:29:26,382 --> 01:29:27,967
+si hiciera contacto de nuevo...
+
+1085
+01:29:28,050 --> 01:29:28,968
+podría potencialmente...
+
+1086
+01:29:29,051 --> 01:29:31,345
+- Sí.
+- ¡Podrías hablar con los extraterrestres!
+
+1087
+01:29:31,929 --> 01:29:32,764
+Sí.
+
+1088
+01:29:32,847 --> 01:29:36,142
+Si no le molesta que pregunte,
+
+1089
+01:29:37,143 --> 01:29:38,227
+¿cómo ocurrió?
+
+1090
+01:29:38,644 --> 01:29:41,022
+- ¿Cómo...?
+- ¿Me abdujeron?
+
+1091
+01:29:45,068 --> 01:29:47,195
+Vaya, ha pasado mucho tiempo.
+
+1092
+01:29:50,323 --> 01:29:51,699
+Fue un jueves.
+
+1093
+01:29:53,034 --> 01:29:56,245
+1979, 7 de noviembre.
+
+1094
+01:29:58,081 --> 01:29:59,332
+El sol empezaba a ponerse.
+
+1095
+01:30:00,416 --> 01:30:04,212
+En los bosques de Alaska,
+ahí es donde trabajábamos.
+
+1096
+01:30:05,046 --> 01:30:07,381
+El día había terminado,
+cargamos la camioneta con madera
+
+1097
+01:30:07,465 --> 01:30:10,593
+para volver al pueblo.
+
+1098
+01:30:13,387 --> 01:30:15,389
+Tres de mis colegas,
+los hermanos Haskell,
+
+1099
+01:30:15,473 --> 01:30:17,767
+se adelantaron en su camioneta.
+
+1100
+01:30:18,267 --> 01:30:20,728
+Y yo subí a la mía para seguirlos.
+
+1101
+01:30:21,479 --> 01:30:24,232
+Una luz azul brillante bajó
+
+1102
+01:30:24,315 --> 01:30:26,567
+y golpeó la camioneta de los hermanos
+delante de mí
+
+1103
+01:30:26,651 --> 01:30:28,277
+y yo clavé los frenos.
+
+1104
+01:30:29,028 --> 01:30:30,613
+Traté de arrancar, pero no encendió,
+
+1105
+01:30:30,696 --> 01:30:32,031
+y corrí hacia el bosque.
+
+1106
+01:30:32,115 --> 01:30:33,241
+No fui lo suficientemente rápido.
+
+1107
+01:30:33,658 --> 01:30:34,534
+Me golpeó.
+
+1108
+01:30:35,827 --> 01:30:37,495
+Me golpeó como un tren de carga.
+
+1109
+01:30:38,579 --> 01:30:40,415
+Todo mi cuerpo se puso rígido.
+
+1110
+01:30:42,625 --> 01:30:43,918
+Estaba paralizado.
+
+1111
+01:30:45,128 --> 01:30:47,922
+Traté de patear, traté de resistirme,
+
+1112
+01:30:49,048 --> 01:30:50,049
+pero no podía moverme.
+
+1113
+01:30:52,385 --> 01:30:56,931
+Mi cuerpo se adormeció, quedó ingrávido.
+
+1114
+01:30:58,099 --> 01:31:00,268
+Como si estuviera conectado al aire.
+
+1115
+01:31:06,733 --> 01:31:08,317
+Es lo último que recuerdo.
+
+1116
+01:31:27,378 --> 01:31:28,504
+¿Qué fue ese ruido?
+
+1117
+01:31:29,714 --> 01:31:31,007
+Parece un trueno.
+
+1118
+01:31:38,723 --> 01:31:39,932
+¿Funciona esto?
+
+1119
+01:31:40,016 --> 01:31:41,059
+Sí.
+
+1120
+01:31:41,851 --> 01:31:44,896
+Ese era el viejo tocadiscos
+de Franklin Roosevelt.
+
+1121
+01:32:01,829 --> 01:32:04,332
+- ¿Puedo?
+- Claro.
+
+1122
+01:33:32,462 --> 01:33:35,047
+Suban las coordenadas
+al control de la instalación.
+
+1123
+01:33:39,260 --> 01:33:41,763
+Este es el agente Graves
+con la anulación de la instalación.
+
+1124
+01:33:41,846 --> 01:33:44,515
+Manden a todas las unidades de búsqueda.
+
+1125
+01:33:44,599 --> 01:33:47,643
+<i>Se reactivó la orden
+de captura del sujeto IO35.</i>
+
+1126
+01:33:47,727 --> 01:33:50,146
+Las coordenadas se están transfiriendo
+al control de la instalación.
+
+1127
+01:33:50,772 --> 01:33:54,734
+Nos reuniremos en el lugar
+a las 1600 horas del jueves.
+
+1128
+01:33:55,359 --> 01:33:56,986
+Todas las fuerzas son requeridas.
+
+1129
+01:34:12,126 --> 01:34:13,711
+¿Interesado en algo?
+
+1130
+01:34:14,587 --> 01:34:17,715
+Tienes un Avalon VT737SP.
+
+1131
+01:34:18,841 --> 01:34:20,426
+David Bowie lo usaba.
+
+1132
+01:34:23,763 --> 01:34:26,349
+¿Cómo pudiste descifrar
+las señales de radio?
+
+1133
+01:34:26,432 --> 01:34:28,476
+¿Escáneres de radio
+de onda corta o qué?
+
+1134
+01:34:28,559 --> 01:34:31,729
+Dispositivo USRP, descifra el lenguaje.
+
+1135
+01:34:31,813 --> 01:34:35,149
+Pero es de código abierto,
+las posibilidades son infinitas.
+
+1136
+01:34:36,234 --> 01:34:38,861
+Se ejecutan los receptores,
+los transmisores y...
+
+1137
+01:34:40,196 --> 01:34:43,741
+Todo está encadenado a él, la única manera
+de captar a larga distancia.
+
+1138
+01:34:43,825 --> 01:34:47,286
+Señales de banda base complejas
+y de baja velocidad.
+
+1139
+01:34:48,955 --> 01:34:50,456
+¿Y te diste cuenta de todo esto solo?
+
+1140
+01:34:50,540 --> 01:34:51,541
+De casi todo.
+
+1141
+01:34:53,543 --> 01:34:54,877
+¿No eras leñador?
+
+1142
+01:34:55,253 --> 01:34:56,546
+Así es.
+
+1143
+01:34:57,463 --> 01:34:59,507
+¿Cómo Paul Bunyan?
+
+1144
+01:35:00,508 --> 01:35:01,384
+Correcto.
+
+1145
+01:35:04,846 --> 01:35:06,222
+Ya sabes lo que dicen.
+
+1146
+01:35:06,973 --> 01:35:09,600
+La necesidad es
+la madre de la invención.
+
+1147
+01:35:11,728 --> 01:35:14,522
+- ¿Puedo jalar esa palanca?
+- No.
+
+1148
+01:35:28,703 --> 01:35:30,413
+¿Estás nervioso?
+
+1149
+01:35:32,749 --> 01:35:34,542
+No, en realidad no.
+
+1150
+01:35:35,501 --> 01:35:36,419
+He estado nervioso.
+
+1151
+01:35:37,754 --> 01:35:39,922
+Es peor cuando te acercas
+a lo que te asusta,
+
+1152
+01:35:40,006 --> 01:35:42,800
+pero no siento eso por alguna razón.
+
+1153
+01:35:45,845 --> 01:35:47,180
+Nos escapamos, ¿no?
+
+1154
+01:35:52,935 --> 01:35:54,896
+¿Recuerdas lo que pasó en la instalación?
+
+1155
+01:35:57,398 --> 01:35:59,275
+¿Cómo me sacaste de mi habitación?
+
+1156
+01:36:01,402 --> 01:36:03,321
+¿O cómo abriste la puerta
+por la que salimos?
+
+1157
+01:36:07,241 --> 01:36:09,911
+Es como si algo nos hubiera cambiado.
+
+1158
+01:36:12,455 --> 01:36:13,706
+Me siento diferente desde entonces.
+
+1159
+01:36:18,461 --> 01:36:19,754
+¿Crees que tenían razón?
+
+1160
+01:36:21,881 --> 01:36:23,049
+¿Los agentes?
+
+1161
+01:36:25,635 --> 01:36:28,471
+¿Fuimos expuestos
+a algo que pudo habernos cambiado?
+
+1162
+01:36:29,347 --> 01:36:30,556
+No lo sé.
+
+1163
+01:36:32,767 --> 01:36:34,018
+Quizá.
+
+1164
+01:36:36,312 --> 01:36:37,522
+Yo también lo sentí.
+
+1165
+01:36:39,732 --> 01:36:40,983
+Sé que algo es diferente.
+
+1166
+01:36:43,486 --> 01:36:45,405
+Sin duda.
+
+1167
+01:36:48,408 --> 01:36:53,496
+Y luego cuando Carl describe
+el tiempo ralentizándose
+
+1168
+01:36:54,956 --> 01:36:57,333
+o el sentimiento
+de que todos estamos conectados,
+
+1169
+01:36:59,836 --> 01:37:01,712
+como si sintiera
+
+1170
+01:37:01,796 --> 01:37:03,297
+que hay algo mal en mí.
+
+1171
+01:37:05,758 --> 01:37:06,926
+¿A quién puedo contárselo?
+
+1172
+01:37:08,803 --> 01:37:09,971
+Lo sé.
+
+1173
+01:37:12,974 --> 01:37:14,684
+Quizá ellos tengan respuestas.
+
+1174
+01:37:28,740 --> 01:37:30,158
+¡Dámelo!
+
+1175
+01:37:32,827 --> 01:37:34,245
+¡No era nada!
+
+1176
+01:37:36,914 --> 01:37:38,207
+Entiendo.
+
+1177
+01:38:26,964 --> 01:38:29,425
+Quiero que estés listo
+para lo que pase mañana.
+
+1178
+01:38:29,801 --> 01:38:30,718
+Podría salir bien o mal.
+
+1179
+01:38:30,802 --> 01:38:33,179
+No hay garantía
+de la seguridad de nadie.
+
+1180
+01:38:33,596 --> 01:38:34,639
+Lo sé.
+
+1181
+01:38:37,767 --> 01:38:39,602
+Por eso debemos estar de acuerdo.
+
+1182
+01:38:39,936 --> 01:38:42,438
+Cuando lleguen,
+tendremos una sola oportunidad.
+
+1183
+01:38:43,064 --> 01:38:44,941
+Por eso debemos hablar de un plan.
+
+1184
+01:39:01,874 --> 01:39:02,959
+¿Isaac?
+
+1185
+01:39:07,880 --> 01:39:09,132
+Deberías dormir.
+
+1186
+01:39:10,633 --> 01:39:11,843
+No puedo dormir.
+
+1187
+01:39:13,469 --> 01:39:14,846
+Mi mente está acelerada.
+
+1188
+01:39:17,974 --> 01:39:20,601
+No había tenido tiempo
+de pensar en todo hasta ahora.
+
+1189
+01:39:25,940 --> 01:39:27,191
+Es mucho para pensar.
+
+1190
+01:39:29,902 --> 01:39:32,155
+Es tan raro que nos haya pasado esto.
+
+1191
+01:39:35,658 --> 01:39:37,076
+Parece un sueño.
+
+1192
+01:39:38,202 --> 01:39:39,370
+Lo sé.
+
+1193
+01:39:50,214 --> 01:39:52,341
+¿Crees que todo pasa por una razón?
+
+1194
+01:39:56,220 --> 01:39:58,556
+¿O todo es una casualidad,
+
+1195
+01:39:59,223 --> 01:40:01,559
+y no hay ningún significado ni propósito?
+
+1196
+01:40:03,603 --> 01:40:05,772
+Es tan raro cómo la vida une a la gente.
+
+1197
+01:40:05,855 --> 01:40:07,982
+Nosotros éramos extraños.
+
+1198
+01:40:10,359 --> 01:40:12,653
+Si no fuera por esto, ni siquiera
+sabríamos de la existencia del otro.
+
+1199
+01:40:16,240 --> 01:40:19,035
+Sé que parece una locura,
+pero a veces lo pienso.
+
+1200
+01:40:26,542 --> 01:40:30,129
+Me alegra haber conocido
+a alguien como tú que entiende las cosas.
+
+1201
+01:40:43,851 --> 01:40:44,727
+Yo también.
+
+1202
+01:40:46,562 --> 01:40:47,647
+Buenas noches.
+
+1203
+01:40:48,022 --> 01:40:49,315
+Buenas noches.
+
+1204
+01:40:52,985 --> 01:40:56,823
+JUEVES 3:55 P. M.
+DÍA DE LA LLEGADA
+
+1205
+01:41:31,357 --> 01:41:32,525
+¿Qué?
+
+1206
+01:41:34,193 --> 01:41:35,486
+¿Sientes eso?
+
+1207
+01:41:46,914 --> 01:41:48,332
+¿Siente eso?
+
+1208
+01:41:50,293 --> 01:41:51,669
+Están cerca.
+
+1209
+01:42:09,729 --> 01:42:10,897
+¡Isaac!
+
+1210
+01:42:11,439 --> 01:42:12,732
+¡Detente!
+
+1211
+01:42:15,318 --> 01:42:16,235
+¿Adónde va?
+
+1212
+01:42:16,319 --> 01:42:17,528
+Maldición, Isaac.
+
+1213
+01:42:17,612 --> 01:42:18,988
+Déjalo.
+
+1214
+01:43:02,323 --> 01:43:04,117
+¿Qué quiere?
+
+1215
+01:43:21,008 --> 01:43:22,301
+¿Por qué nos llevaron?
+
+1216
+01:43:26,931 --> 01:43:29,684
+<i>Hemos conquistado la ciencia,
+la medicina,</i>
+
+1217
+01:43:29,767 --> 01:43:32,311
+<i>la tecnología y el mundo físico.</i>
+
+1218
+01:43:36,149 --> 01:43:38,025
+<i>Buscamos algo más grande,</i>
+
+1219
+01:43:38,109 --> 01:43:40,153
+<i>que supere nuestro entendimiento.</i>
+
+1220
+01:43:44,157 --> 01:43:46,784
+<i>Buscamos el origen del universo,</i>
+
+1221
+01:43:47,869 --> 01:43:50,121
+<i>la existencia más grande concebible.</i>
+
+1222
+01:43:53,916 --> 01:43:55,585
+¿Por qué nosotros?
+
+1223
+01:43:57,712 --> 01:44:01,048
+Digo ¿por qué nosotros?
+
+1224
+01:44:06,012 --> 01:44:09,515
+<i>Estudiamos a los humanos
+porque tienen cantidades conmensurables</i>
+
+1225
+01:44:09,599 --> 01:44:11,893
+<i>de un aura que vive en ellos.</i>
+
+1226
+01:44:15,980 --> 01:44:18,900
+<i>Queremos hacerles una pregunta.</i>
+
+1227
+01:44:26,699 --> 01:44:28,618
+<i>¿Quién es él?</i>
+
+1228
+01:44:53,851 --> 01:44:55,478
+¿Por qué lo busca a él?
+
+1229
+01:44:58,064 --> 01:45:01,442
+<i>Es un vínculo con el origen de todo.</i>
+
+1230
+01:45:04,821 --> 01:45:07,448
+<i>En nuestras observaciones,
+es el más grande</i>
+
+1231
+01:45:07,532 --> 01:45:10,076
+<i>factor común entre los humanos
+con fuertes cantidades</i>
+
+1232
+01:45:10,159 --> 01:45:11,911
+<i>de esa aura.</i>
+
+1233
+01:45:12,578 --> 01:45:13,496
+¿Quién es?
+
+1234
+01:45:15,289 --> 01:45:16,332
+Jesús.
+
+1235
+01:45:24,132 --> 01:45:26,509
+<i>Esto responde a nuestra pregunta.</i>
+
+1236
+01:45:30,805 --> 01:45:33,266
+<i>¿Hemos respondido sus preguntas?</i>
+
+1237
+01:45:35,268 --> 01:45:36,352
+¿Por qué nos duele el brazo?
+
+1238
+01:45:38,521 --> 01:45:39,939
+Desde que nos abdujeron,
+
+1239
+01:45:41,315 --> 01:45:42,900
+sentimos raros los brazos.
+
+1240
+01:46:04,547 --> 01:46:05,882
+<i>Relájate.</i>
+
+1241
+01:46:32,075 --> 01:46:34,827
+<i>Te implantaron dispositivos de rastreo</i>
+
+1242
+01:46:34,911 --> 01:46:36,079
+<i>para nuestros registros.</i>
+
+1243
+01:47:05,858 --> 01:47:07,985
+<i>Isaac, tu lucha por pruebas</i>
+
+1244
+01:47:08,069 --> 01:47:11,489
+<i>es imposible en un mundo
+donde ver es creer.</i>
+
+1245
+01:47:15,284 --> 01:47:19,497
+<i>Nosotros hemos llegado a comprender
+que creer es ver.</i>
+
+1246
+01:47:23,835 --> 01:47:25,795
+<i>Alarma, detector de movimiento.</i>
+
+1247
+01:47:46,899 --> 01:47:49,610
+¡Nos rastrearon! ¡Estamos rodeados!
+
+1248
+01:47:56,451 --> 01:47:59,495
+Carl, necesito que salgas, por favor.
+
+1249
+01:48:10,381 --> 01:48:13,176
+La cabaña está rodeada, sal.
+
+1250
+01:48:19,474 --> 01:48:20,349
+Carl.
+
+1251
+01:48:22,143 --> 01:48:23,186
+¡Carl!
+
+1252
+01:48:26,564 --> 01:48:28,357
+Podemos hacer esto mucho más fácil.
+
+1253
+01:48:29,734 --> 01:48:33,196
+Solo necesito que me digas
+qué le pasó a Ronald Graves.
+
+1254
+01:48:35,782 --> 01:48:39,994
+Te estoy dando una oportunidad
+de salir y hablar de esto.
+
+1255
+01:48:44,916 --> 01:48:45,875
+¡Bien!
+
+1256
+01:48:47,168 --> 01:48:50,254
+Como quieras.
+¡Tienes un minuto para salir!
+
+1257
+01:48:59,764 --> 01:49:03,101
+¡William! Toma a tu gente y vete.
+
+1258
+01:49:04,310 --> 01:49:05,686
+Ya te dije que no sé qué le pasó
+
+1259
+01:49:05,770 --> 01:49:08,064
+a tu padre.
+¡No tengo nada para decirte!
+
+1260
+01:49:08,147 --> 01:49:09,482
+¿Vas a jugar esa carta de nuevo?
+
+1261
+01:49:10,274 --> 01:49:12,110
+Porque ya oí esto.
+
+1262
+01:49:12,318 --> 01:49:14,112
+¡Buscas respuestas que nadie tiene!
+
+1263
+01:49:14,987 --> 01:49:16,322
+¡Nadie vio lo que pasó!
+
+1264
+01:49:16,406 --> 01:49:17,782
+Te dije la verdad.
+
+1265
+01:49:18,282 --> 01:49:20,326
+No. Tú sabes qué le pasó.
+
+1266
+01:49:21,702 --> 01:49:23,871
+Eres el único que reprobó el examen.
+
+1267
+01:49:24,705 --> 01:49:25,665
+¿Por qué no volvió?
+
+1268
+01:49:25,748 --> 01:49:28,626
+¡Nadie pudo haberlo predicho!
+
+1269
+01:49:28,709 --> 01:49:31,045
+Estaban todos en la camioneta
+cuando los busqué.
+
+1270
+01:49:32,964 --> 01:49:36,175
+- ¡Carl!
+- Es la última vez que vi a tu padre.
+
+1271
+01:49:36,259 --> 01:49:37,844
+- Carl, vuelve adentro.
+- Carl, venga.
+
+1272
+01:49:37,927 --> 01:49:39,512
+Y si no puedes aceptarlo,
+
+1273
+01:49:39,595 --> 01:49:42,515
+- no tengo nada más que decir.
+- Es mentira.
+
+1274
+01:49:49,355 --> 01:49:50,273
+Dispárenle.
+
+1275
+01:49:52,608 --> 01:49:54,360
+¡Carl!
+
+1276
+01:49:54,444 --> 01:49:55,528
+¡No, Sara!
+
+1277
+01:49:55,611 --> 01:49:56,446
+Maldición.
+
+1278
+01:49:57,238 --> 01:49:58,823
+Ahí están los otros.
+
+1279
+01:49:59,282 --> 01:50:00,158
+Carl.
+
+1280
+01:50:02,118 --> 01:50:04,412
+Sara, ¿qué haces? ¡Vuelve aquí!
+
+1281
+01:50:04,495 --> 01:50:05,371
+Carl.
+
+1282
+01:50:05,955 --> 01:50:07,206
+¡Sara, regresa adentro!
+
+1283
+01:50:07,290 --> 01:50:09,041
+¿Ves lo que pasa cuando no obedeces?
+
+1284
+01:50:09,459 --> 01:50:10,835
+Es muy fácil para nosotros.
+
+1285
+01:50:13,713 --> 01:50:15,089
+¿Qué le pasa?
+
+1286
+01:50:15,965 --> 01:50:17,425
+¡Sara!
+
+1287
+01:50:22,847 --> 01:50:23,848
+Bueno, ella también.
+
+1288
+01:50:25,266 --> 01:50:26,476
+¡Sara!
+
+1289
+01:50:29,145 --> 01:50:30,396
+¡Basta, apúrese!
+
+1290
+01:50:35,985 --> 01:50:39,489
+Isaac, debes salir.
+Esto no se ve bien para ti.
+
+1291
+01:50:40,364 --> 01:50:42,283
+Tu plan se está desmoronando.
+
+1292
+01:50:45,953 --> 01:50:47,163
+<i>Isaac.</i>
+
+1293
+01:50:48,331 --> 01:50:50,083
+<i>Usa tus sentidos.</i>
+
+1294
+01:50:51,209 --> 01:50:52,627
+<i>Concéntrate.</i>
+
+1295
+01:51:10,853 --> 01:51:12,146
+<i>¡Fuego!</i>
+
+1296
+01:52:48,951 --> 01:52:50,203
+¿Adónde fueron?
+
+1297
+01:52:57,251 --> 01:52:58,419
+¿Dónde están?
+
+1298
+01:52:59,629 --> 01:53:00,671
+¿Qué pasó?
+
+1299
+01:53:23,027 --> 01:53:24,070
+¿Qué pasó?
+
+1300
+01:54:56,913 --> 01:54:58,915
+SEIS MESES DESPUÉS
+
+1301
+01:55:00,166 --> 01:55:02,293
+<i>Cómo escapamos de la cabaña ese día</i>
+
+1302
+01:55:02,376 --> 01:55:05,588
+<i>no es algo que pueda tener sentido
+para una persona normal.</i>
+
+1303
+01:55:06,047 --> 01:55:07,965
+<i>Aún estoy aprendiendo.</i>
+
+1304
+01:55:09,467 --> 01:55:12,220
+<i>Pero Sara tenía razón. Algo nos cambió.</i>
+
+1305
+01:55:13,971 --> 01:55:16,057
+<i>Pero lo que puedo decir es que al final,</i>
+
+1306
+01:55:16,140 --> 01:55:17,725
+<i>conocí a una chica
+de la que me enamoré.</i>
+
+1307
+01:55:22,438 --> 01:55:23,815
+¿Alguna vez te rompiste un hueso?
+
+1308
+01:55:25,066 --> 01:55:26,609
+Sí.
+
+1309
+01:55:26,692 --> 01:55:28,444
+¿Sí, cuál?
+
+1310
+01:55:29,195 --> 01:55:30,780
+<i>Nos mudamos lejos.</i>
+
+1311
+01:55:31,656 --> 01:55:32,907
+<i>Emprendimos una vida normal.</i>
+
+1312
+01:55:40,415 --> 01:55:42,125
+<i>Bueno, lo más normal que pudimos.</i>
+
+1313
+01:55:43,501 --> 01:55:46,504
+<i>Zed se asoció con Carl
+y ahora trabajan para Zuma,</i>
+
+1314
+01:55:46,879 --> 01:55:49,173
+<i>una agencia nueva
+de inteligencia clandestina.</i>
+
+1315
+01:55:49,841 --> 01:55:51,426
+<i>Pueden trabajar remotamente.</i>
+
+1316
+01:55:51,509 --> 01:55:53,177
+<i>Están empezando la agencia ellos mismos</i>
+
+1317
+01:55:53,261 --> 01:55:54,387
+<i>y se divierten.</i>
+
+1318
+01:55:56,472 --> 01:55:57,640
+<i>Nos enteramos después</i>
+
+1319
+01:55:57,723 --> 01:55:59,475
+<i>de que Graves fue despedido.</i>
+
+1320
+01:55:59,559 --> 01:56:02,437
+<i>Supongo que hay límites en su área
+y él los traspasó.</i>
+
+1321
+01:56:08,735 --> 01:56:10,445
+Dudo que alguien vea esto,
+
+1322
+01:56:10,778 --> 01:56:12,447
+pero esa es mi historia.
+
+1323
+01:56:13,364 --> 01:56:14,532
+Hasta ahora al menos.
+
+1324
+01:56:14,824 --> 01:56:15,658
+Hasta luego.
+
+1325
+01:59:08,498 --> 01:59:10,500
+LA PRESENCIA
