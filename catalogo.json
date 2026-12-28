@@ -134036,6 +134036,7 @@
               "title": "Principio del fin",
               "duration": "45 min",
               "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952898719",
+              "url": "https://streamtape.com/e/YDblxJP3dofvgvV",
               "servers": [
                 {
                   "name": "Streamtape",
@@ -134068,6 +134069,7 @@
               "title": "El gato en la bolsa",
               "duration": "45 min",
               "subtitle": "https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1952898720",
+              "url": "https://streamtape.com/e/m6Yv14kQZQtbrD1/Breaking_Bad_1T_1x2.mp4",
               "servers": [
                 {
                   "name": "Streamtape",
@@ -134081,7 +134083,7 @@
         }
       ],
       "createdBy": "GatoPlay",
-      "updatedAt": "2026-12-28T12:34:19.000Z",
+      "updatedAt": "2026-12-28T13:03:38.159Z",
       "updatedBy": "GatoPlay",
       "original_title": "Breaking Bad",
       "alt_titles": [
@@ -134120,7 +134122,8 @@
         "Betsy Brandt",
         "Bob Odenkirk",
         "Jonathan Banks"
-      ]
+      ],
+      "logo": "https://image.tmdb.org/t/p/w500/8opNqe6yydrd12HgdEORcrxyDMQ.png"
     },
     {
       "id": "tmdb_2048",
