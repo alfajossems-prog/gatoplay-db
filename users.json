@@ -562,5 +562,23 @@
         "last_seen": 1798418193168
       }
     ]
+  },
+  {
+    "email": "jesusortega95761@gmail.com",
+    "name": "Jesús cristobal",
+    "password_salt": "ecc85363f741022e64b75f3eae191196",
+    "password_hash": "715ab7ff63f5b9f885cfcae4a77742b2cad7e8a504823a978861c7f65e03c049",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798502466041,
+    "devices": [
+      {
+        "device_id": "9f1870c0c7c4c98b",
+        "device_name": "CPH2387",
+        "last_seen": 1798502466041
+      }
+    ]
   }
 ]
