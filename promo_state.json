@@ -36,5 +36,14 @@
       "redeemed_at": 1797032211627
     }
   ],
-  "pending": {}
+  "pending": {
+    "7b1fa15fd964954927": {
+      "email": "jesusortega95761@gmail.com",
+      "device_id": "9f1870c0c7c4c98b",
+      "user_name": "Jesús cristobal",
+      "campaign_id": "promo_1",
+      "created_at": 1798502468783,
+      "exp": 1798504268783
+    }
+  }
 }
