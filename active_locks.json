@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_778256": {
-      "node": "vps",
-      "title": "Un arduo camino",
-      "ts": 1798525659,
-      "ttl": 7200,
-      "at": "2026-12-29T06:27:40Z"
-    },
     "tmdb_776305": {
       "node": "vps",
       "title": "Belle",
