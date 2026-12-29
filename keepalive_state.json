@@ -1,34 +1,34 @@
 {
   "__meta__": {
-    "last_batch_run": 1798513518.4439857,
-    "pd_day": "2026-12-28",
-    "pd_bytes_today": 1404848846,
+    "last_batch_run": 1798558087.603186,
+    "pd_day": "2026-12-29",
+    "pd_bytes_today": 0,
     "last_report_day": "2026-12-28",
     "daily_stats": {
-      "day": "2026-12-28",
-      "batches": 2,
+      "day": "2026-12-29",
+      "batches": 1,
       "pd_ok": 0,
       "pd_bytes": 0,
-      "pd_fresh": 27,
-      "st_ok": 55,
-      "voe_ok": 42,
-      "fail": 23,
+      "pd_fresh": 4,
+      "st_ok": 5,
+      "voe_ok": 38,
+      "fail": 17,
       "dead_titles": [
-        "VOE: Noche De Paz, Noche De Horror",
-        "VOE: El ladrón de joyas",
-        "VOE: Los Simpson S38E13",
-        "VOE: La Casa del Crimen",
-        "VOE: Sin Senos Sí Hay Paraíso S04E14",
-        "VOE: Moana 2",
-        "VOE: Breaking Bad S01E01",
-        "VOE: Sin Senos Sí Hay Paraíso S04E02",
-        "VOE: Un Día Para Morir",
-        "VOE: Stuart no logra salvar el Universo S01E05",
-        "VOE: Stuart no logra salvar el Universo S01E04",
-        "VOE: Nocturno S01E04",
-        "VOE: El último respiro",
-        "VOE: Solo Asesinatos en el Edificio S06E04",
-        "VOE: Sin Senos Sí Hay Paraíso S04E24"
+        "VOE: Sin Senos Sí Hay Paraíso S04E20",
+        "VOE: Los Simpson S36E16",
+        "VOE: Sin Senos Sí Hay Paraíso S04E11",
+        "VOE: Nocturno S01E06",
+        "VOE: La Granja",
+        "VOE: Sin Senos Sí Hay Paraíso S04E09",
+        "VOE: Sin Senos Sí Hay Paraíso S04E05",
+        "VOE: Sin Senos Sí Hay Paraíso S04E30",
+        "VOE: Hope: El primer impacto",
+        "VOE: Sin Senos Sí Hay Paraíso S04E23",
+        "VOE: Treinta días de noche",
+        "VOE: Splice: Experimento Mortal",
+        "VOE: A mi altura 2",
+        "VOE: Sin Senos Sí Hay Paraíso S04E06",
+        "VOE: El Aro: Resurrección"
       ]
     }
   },
@@ -967,7 +967,7 @@
       "entry_id": "tmdb_1515392",
       "title": "Un mal día",
       "server": "VOE",
-      "last_try": 1797199990.29599,
+      "last_try": 1798557884.5916705,
       "last_status": "NOT_FOUND"
     },
     "https://streamtape.com/e/voA9or9MY2f4gRl": {
@@ -14539,6 +14539,557 @@
       "last_try": 1798513518.4232793,
       "last_ok": 1798513518.4232812,
       "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/9n1PJwXB": {
+      "hits": 0,
+      "entry_id": "tmdb_693158",
+      "title": "La Presencia",
+      "server": "Pixeldrain",
+      "last_try": 1798556724.8154263,
+      "last_ok": 1798461330.0,
+      "last_status": "PD_FRESH(1d)"
+    },
+    "https://pixeldrain.com/u/Kwf7jEse": {
+      "hits": 0,
+      "entry_id": "tmdb_823609",
+      "title": "La Familia Monster 2",
+      "server": "Pixeldrain",
+      "last_try": 1798556725.0109072,
+      "last_ok": 1798282640.0,
+      "last_status": "PD_FRESH(3d)"
+    },
+    "https://pixeldrain.com/u/aHeug9Md": {
+      "hits": 0,
+      "entry_id": "tmdb_4513",
+      "title": "Treinta días de noche",
+      "server": "Pixeldrain",
+      "last_try": 1798556725.223521,
+      "last_ok": 1797719757.0,
+      "last_status": "PD_FRESH(9d)"
+    },
+    "https://pixeldrain.com/u/hSwF7BCD": {
+      "hits": 0,
+      "entry_id": "tmdb_43347",
+      "title": "De amor y otras adicciones",
+      "server": "Pixeldrain",
+      "last_try": 1798556725.4371397,
+      "last_ok": 1797650638.0,
+      "last_status": "PD_FRESH(10d)"
+    },
+    "https://streamtape.com/e/R6wLMVM386idgAJ": {
+      "hits": 1,
+      "entry_id": "tmdb_43347",
+      "title": "De amor y otras adicciones",
+      "server": "Streamtape",
+      "last_try": 1798556749.6394641,
+      "last_ok": 1798556749.639466,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/kLdP1aXYkec9Mv": {
+      "hits": 1,
+      "entry_id": "tmdb_4513",
+      "title": "Treinta días de noche",
+      "server": "Streamtape",
+      "last_try": 1798556777.9814265,
+      "last_ok": 1798556777.981428,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/bqaxvYKedgFPe67": {
+      "hits": 1,
+      "entry_id": "tmdb_1339713",
+      "title": "Obsesión",
+      "server": "Streamtape",
+      "last_try": 1798556804.4594004,
+      "last_ok": 1798556804.459402,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/arpdVPA69eixY8R": {
+      "hits": 1,
+      "entry_id": "tmdb_693158",
+      "title": "La Presencia",
+      "server": "Streamtape",
+      "last_try": 1798556832.9403906,
+      "last_ok": 1798556832.9403925,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/pr4RYzaox6TrYkG": {
+      "hits": 1,
+      "entry_id": "tmdb_823609",
+      "title": "La Familia Monster 2",
+      "server": "Streamtape",
+      "last_try": 1798556860.7906964,
+      "last_ok": 1798556860.790698,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/wl4xespuaua3": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E13",
+      "server": "VOE",
+      "last_try": 1798556890.9220743,
+      "last_ok": 1798556890.9220762,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/xq88wxcd72ws": {
+      "hits": 1,
+      "entry_id": "tmdb_765119",
+      "title": "La burbuja",
+      "server": "VOE",
+      "last_try": 1798556919.5992734,
+      "last_ok": 1798556919.5992744,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/bd4lqctmgfbe": {
+      "hits": 1,
+      "entry_id": "tmdb_312359",
+      "title": "Dragon Ball Super: Beerus S01E10",
+      "server": "VOE",
+      "last_try": 1798556948.315039,
+      "last_ok": 1798556948.3150403,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/h0erd1baots9": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E22",
+      "server": "VOE",
+      "last_try": 1798556975.80644,
+      "last_ok": 1798556975.806442,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/cfagcvhixrkf": {
+      "hits": 0,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E20",
+      "server": "VOE",
+      "last_try": 1798556984.2292118,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/mytw1jvd5b34": {
+      "hits": 1,
+      "entry_id": "tmdb_300054",
+      "title": "Baki-Dou: El samurái invencible S01E10",
+      "server": "VOE",
+      "last_try": 1798557013.4780262,
+      "last_ok": 1798557013.4780273,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/jfosyxhm1vxz": {
+      "hits": 1,
+      "entry_id": "tmdb_962192",
+      "title": "Jennifer Lopez: Medio tiempo",
+      "server": "VOE",
+      "last_try": 1798557040.5530927,
+      "last_ok": 1798557040.5530941,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/4vffaetkz9wh": {
+      "hits": 0,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E16",
+      "server": "VOE",
+      "last_try": 1798557050.243604,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/tnheqv30ashz": {
+      "hits": 1,
+      "entry_id": "tmdb_18079",
+      "title": "Nueve reinas",
+      "server": "VOE",
+      "last_try": 1798557078.8987265,
+      "last_ok": 1798557078.8987288,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/toglg5rv1mrn": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E12",
+      "server": "VOE",
+      "last_try": 1798557108.2879555,
+      "last_ok": 1798557108.287957,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/82xvvxucpr6m": {
+      "hits": 1,
+      "entry_id": "tmdb_169917",
+      "title": "Un Paseo por las Tumbas",
+      "server": "VOE",
+      "last_try": 1798557136.792779,
+      "last_ok": 1798557136.792781,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/c1qlbbmrlqem": {
+      "hits": 1,
+      "entry_id": "tmdb_300054",
+      "title": "Baki-Dou: El samurái invencible S01E03",
+      "server": "VOE",
+      "last_try": 1798557163.8820486,
+      "last_ok": 1798557163.8820498,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/xmko3bjpqcsm": {
+      "hits": 1,
+      "entry_id": "tmdb_9766",
+      "title": "Un juego vs. el destino",
+      "server": "VOE",
+      "last_try": 1798557192.0484507,
+      "last_ok": 1798557192.048453,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/hkv7r7citddb": {
+      "hits": 1,
+      "entry_id": "tmdb_288672",
+      "title": "Orgullo y prejuicio S01E04",
+      "server": "VOE",
+      "last_try": 1798557218.8622212,
+      "last_ok": 1798557218.8622231,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/34xy8satflaq": {
+      "hits": 0,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E11",
+      "server": "VOE",
+      "last_try": 1798557226.4851978,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/balzymw4y96p": {
+      "hits": 0,
+      "entry_id": "tmdb_292741",
+      "title": "Nocturno S01E06",
+      "server": "VOE",
+      "last_try": 1798557235.871981,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/fe5qd731k8su": {
+      "hits": 1,
+      "entry_id": "tmdb_331979",
+      "title": "Delirio Mortal S01E01",
+      "server": "VOE",
+      "last_try": 1798557265.6875606,
+      "last_ok": 1798557265.6875627,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/b7uphb5kzldt": {
+      "hits": 1,
+      "entry_id": "tmdb_312359",
+      "title": "Dragon Ball Super: Beerus S01E09",
+      "server": "VOE",
+      "last_try": 1798557292.8142917,
+      "last_ok": 1798557292.8142939,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/7zlh312cirrn": {
+      "hits": 1,
+      "entry_id": "tmdb_578",
+      "title": "Tiburón",
+      "server": "VOE",
+      "last_try": 1798557321.9528737,
+      "last_ok": 1798557321.9528759,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/tpf3lgolx0dx": {
+      "hits": 0,
+      "entry_id": "tmdb_9907",
+      "title": "La Granja",
+      "server": "VOE",
+      "last_try": 1798557329.6187658,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/ygheaucwfnxx": {
+      "hits": 0,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E09",
+      "server": "VOE",
+      "last_try": 1798557338.8502538,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/g2m8ii2nsnah": {
+      "hits": 1,
+      "entry_id": "tmdb_846528",
+      "title": "Campamento en Familia",
+      "server": "VOE",
+      "last_try": 1798557368.0542526,
+      "last_ok": 1798557368.0542548,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/kybgxakew9uu": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E10",
+      "server": "VOE",
+      "last_try": 1798557397.3853064,
+      "last_ok": 1798557397.3853087,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/cy9ahpsnqzw9": {
+      "hits": 0,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E05",
+      "server": "VOE",
+      "last_try": 1798557406.2158885,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/j5eigzzsecqs": {
+      "hits": 1,
+      "entry_id": "tmdb_5994",
+      "title": "Hombre de familia",
+      "server": "VOE",
+      "last_try": 1798557435.3863754,
+      "last_ok": 1798557435.3863769,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/hgncncootkry": {
+      "hits": 0,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E30",
+      "server": "VOE",
+      "last_try": 1798557445.3638227,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/prbrpmqqjhei": {
+      "hits": 1,
+      "entry_id": "tmdb_1064028",
+      "title": "Alice",
+      "server": "VOE",
+      "last_try": 1798557472.83714,
+      "last_ok": 1798557472.8371418,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/pch67vv8eaor": {
+      "hits": 0,
+      "entry_id": "tmdb_1058424",
+      "title": "Hope: El primer impacto",
+      "server": "VOE",
+      "last_try": 1798557479.920345,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/4uv7cllmrlas": {
+      "hits": 0,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E23",
+      "server": "VOE",
+      "last_try": 1798557490.7086132,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/jne58o4k1ena": {
+      "hits": 1,
+      "entry_id": "tmdb_271110",
+      "title": "Capitán América: Civil War",
+      "server": "VOE",
+      "last_try": 1798557518.558256,
+      "last_ok": 1798557518.5582578,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/aoodvilsvebx": {
+      "hits": 0,
+      "entry_id": "tmdb_4513",
+      "title": "Treinta días de noche",
+      "server": "VOE",
+      "last_try": 1798557526.6535962,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/0b6kddtqppfv": {
+      "hits": 1,
+      "entry_id": "tmdb_394723",
+      "title": "El hilo rojo",
+      "server": "VOE",
+      "last_try": 1798557556.1030593,
+      "last_ok": 1798557556.1030612,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/0fnfcfo6a8nw": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E21",
+      "server": "VOE",
+      "last_try": 1798557582.9816108,
+      "last_ok": 1798557582.9816136,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/aawbntliogk6": {
+      "hits": 1,
+      "entry_id": "tmdb_773543",
+      "title": "Juegos Psicológicos",
+      "server": "VOE",
+      "last_try": 1798557610.1359613,
+      "last_ok": 1798557610.1359637,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/g9geuk01nacq": {
+      "hits": 0,
+      "entry_id": "tmdb_37707",
+      "title": "Splice: Experimento Mortal",
+      "server": "VOE",
+      "last_try": 1798557619.6754324,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/7wbugohz6kih": {
+      "hits": 1,
+      "entry_id": "tmdb_990691",
+      "title": "Amor Adulto",
+      "server": "VOE",
+      "last_try": 1798557648.2809546,
+      "last_ok": 1798557648.2809563,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/wbthcxhyrnre": {
+      "hits": 0,
+      "entry_id": "tmdb_772272",
+      "title": "A mi altura 2",
+      "server": "VOE",
+      "last_try": 1798557657.1127493,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/irztmmm0mvfz": {
+      "hits": 1,
+      "entry_id": "tmdb_287620",
+      "title": "Stuart no logra salvar el Universo S01E06",
+      "server": "VOE",
+      "last_try": 1798557684.5354233,
+      "last_ok": 1798557684.5354245,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/zye1p8viya2p": {
+      "hits": 1,
+      "entry_id": "tmdb_1613798",
+      "title": "Venganza",
+      "server": "VOE",
+      "last_try": 1798557713.9169736,
+      "last_ok": 1798557713.916975,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/z8wxkwoyvnai": {
+      "hits": 1,
+      "entry_id": "tmdb_43347",
+      "title": "De amor y otras adicciones",
+      "server": "VOE",
+      "last_try": 1798557742.4203424,
+      "last_ok": 1798557742.4203444,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/cynsp7hzdtna": {
+      "hits": 1,
+      "entry_id": "tmdb_823609",
+      "title": "La Familia Monster 2",
+      "server": "VOE",
+      "last_try": 1798557771.8570185,
+      "last_ok": 1798557771.8570209,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/0ouqw6sbbhjj": {
+      "hits": 0,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E06",
+      "server": "VOE",
+      "last_try": 1798557780.8942707,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/ex3km5l0gwej": {
+      "hits": 1,
+      "entry_id": "tmdb_24428",
+      "title": "Avengers: Los Vengadores",
+      "server": "VOE",
+      "last_try": 1798557809.8632412,
+      "last_ok": 1798557809.8632424,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/yhhk3v1b6zuv": {
+      "hits": 0,
+      "entry_id": "tmdb_767585",
+      "title": "El Aro: Resurrección",
+      "server": "VOE",
+      "last_try": 1798557819.3605173,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/xtqu6xyb8bwv": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E16",
+      "server": "VOE",
+      "last_try": 1798557846.9215887,
+      "last_ok": 1798557846.9215903,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ttmf0o2nscco": {
+      "hits": 1,
+      "entry_id": "tmdb_300054",
+      "title": "Baki-Dou: El samurái invencible S01E07",
+      "server": "VOE",
+      "last_try": 1798557875.2916744,
+      "last_ok": 1798557875.2916758,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/jxgo3odln5mb": {
+      "hits": 1,
+      "entry_id": "tmdb_38321",
+      "title": "Priest - El vengador",
+      "server": "VOE",
+      "last_try": 1798557911.9459527,
+      "last_ok": 1798557911.9459543,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/kyqbnwtuupph": {
+      "hits": 1,
+      "entry_id": "tmdb_1623125",
+      "title": "Una historia de gorilas contada por David Attenborough",
+      "server": "VOE",
+      "last_try": 1798557939.9703767,
+      "last_ok": 1798557939.970378,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/npyro7xpbf6q": {
+      "hits": 1,
+      "entry_id": "tmdb_296867",
+      "title": "El Jeremías",
+      "server": "VOE",
+      "last_try": 1798557967.3599858,
+      "last_ok": 1798557967.359988,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/sze0xb4dujsk": {
+      "hits": 1,
+      "entry_id": "tmdb_287620",
+      "title": "Stuart no logra salvar el Universo S01E08",
+      "server": "VOE",
+      "last_try": 1798557994.1922336,
+      "last_ok": 1798557994.1922355,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/fiwmeptvmtng": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E15",
+      "server": "VOE",
+      "last_try": 1798558022.1270638,
+      "last_ok": 1798558022.1270661,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/jjmerlymqhhn": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E25",
+      "server": "VOE",
+      "last_try": 1798558050.3676198,
+      "last_ok": 1798558050.3676217,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ua7gpguf9vds": {
+      "hits": 1,
+      "entry_id": "tmdb_820067",
+      "title": "Las Quintillizas: La Película",
+      "server": "VOE",
+      "last_try": 1798558078.3817112,
+      "last_ok": 1798558078.3817127,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/g8rzzcntxflt": {
+      "hits": 0,
+      "entry_id": "tmdb_312359",
+      "title": "Dragon Ball Super: Beerus S01E12",
+      "server": "VOE",
+      "last_try": 1798558087.5826259,
+      "last_status": "NOT_FOUND"
     }
   }
 }
