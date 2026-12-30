@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1742458": {
-      "node": "vps",
-      "title": "Confinement",
-      "ts": 1798650095,
-      "ttl": 7200,
-      "at": "2026-12-30T17:01:35Z"
-    },
     "tmdb_69045": {
       "node": "vps",
       "title": "Conserje en Condominio",
