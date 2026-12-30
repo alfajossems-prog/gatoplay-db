@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1409853": {
-      "node": "vps",
-      "title": "Enterrado Vivo",
-      "ts": 1798665549,
-      "ttl": 7200,
-      "at": "2026-12-30T21:19:10Z"
-    },
     "tmdb_1541477": {
       "node": "vps",
       "title": "Nosotros, Pero Un Poco Mejor",
