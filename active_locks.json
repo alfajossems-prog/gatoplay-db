@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1288059": {
-      "node": "vps",
-      "title": "Quiero Tu Sexo",
-      "ts": 1798672240,
-      "ttl": 7200,
-      "at": "2026-12-30T23:10:40Z"
-    },
     "tmdb_1773759": {
       "node": "vps",
       "title": "Solterisima Tambien",
