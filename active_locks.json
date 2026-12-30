@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_69045": {
-      "node": "vps",
-      "title": "Conserje en Condominio",
-      "ts": 1798650582,
-      "ttl": 7200,
-      "at": "2026-12-30T17:09:43Z"
-    },
     "tmdb_11583": {
       "node": "vps",
       "title": "El primer gran asalto al tren",
