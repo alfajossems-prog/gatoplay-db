@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1341138": {
-      "node": "vps",
-      "title": "Relajadas y muy peligrosas",
-      "ts": 1798668911,
-      "ttl": 7200,
-      "at": "2026-12-30T22:15:12Z"
-    },
     "tmdb_192139": {
       "node": "vps",
       "title": "Al filo de la guerra",
