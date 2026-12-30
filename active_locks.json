@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1630420": {
-      "node": "vps",
-      "title": "Policias en Actuación",
-      "ts": 1798666555,
-      "ttl": 7200,
-      "at": "2026-12-30T21:35:55Z"
-    },
     "tmdb_1428990": {
       "node": "vps",
       "title": "Esto no es un simulacro",
