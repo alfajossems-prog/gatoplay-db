@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1513319": {
-      "node": "vps",
-      "title": "Secuestro En Hollywood",
-      "ts": 1798662606,
-      "ttl": 7200,
-      "at": "2026-12-30T20:30:06Z"
-    },
     "tmdb_1570467": {
       "node": "vps",
       "title": "Frecuencia explosiva",
