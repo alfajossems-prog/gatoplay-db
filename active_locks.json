@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1453407": {
-      "node": "vps",
-      "title": "Noche fatídica",
-      "ts": 1798671318,
-      "ttl": 7200,
-      "at": "2026-12-30T22:55:18Z"
-    },
     "tmdb_13460": {
       "node": "vps",
       "title": "Doomsday: El día del juicio",
