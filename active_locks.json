@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_11583": {
-      "node": "vps",
-      "title": "El primer gran asalto al tren",
-      "ts": 1798650895,
-      "ttl": 7200,
-      "at": "2026-12-30T17:14:55Z"
-    },
     "tmdb_10294": {
       "node": "vps",
       "title": "Hotel sin salida",
