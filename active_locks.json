@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_680447": {
-      "node": "vps",
-      "title": "Hurricane: Libre como el Viento",
-      "ts": 1798646403,
-      "ttl": 7200,
-      "at": "2026-12-30T16:00:03Z"
-    },
     "tmdb_1300968": {
       "node": "vps",
       "title": "Los juegos del hambre: Amanecer en la cosecha",
