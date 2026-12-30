@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_681019": {
-      "node": "vps",
-      "title": "Nadie duerme en el bosque esta noche",
-      "ts": 1798656483,
-      "ttl": 7200,
-      "at": "2026-12-30T18:48:03Z"
-    },
     "tmdb_680829": {
       "node": "vps",
       "title": "Master",
