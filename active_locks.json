@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1482547": {
-      "node": "vps",
-      "title": "Cable Mortal",
-      "ts": 1798673661,
-      "ttl": 7200,
-      "at": "2026-12-30T23:34:21Z"
-    },
     "tmdb_843352": {
       "node": "vps",
       "title": "La Leyenda Del Dragon Blanco",
