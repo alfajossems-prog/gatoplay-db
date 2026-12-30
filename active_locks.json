@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1244517": {
-      "node": "vps",
-      "title": "Incautado: La lucha de Amanda Ogle",
-      "ts": 1798668206,
-      "ttl": 7200,
-      "at": "2026-12-30T22:03:26Z"
-    },
     "tmdb_1323244": {
       "node": "vps",
       "title": "La señal del apocalipsis",
