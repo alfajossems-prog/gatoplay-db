@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_676845": {
-      "node": "vps",
-      "title": "Juega Conmigo",
-      "ts": 1798658325,
-      "ttl": 7200,
-      "at": "2026-12-30T19:18:45Z"
-    },
     "tmdb_676859": {
       "node": "vps",
       "title": "Dime cuando tú",
