@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_13460": {
-      "node": "vps",
-      "title": "Doomsday: El día del juicio",
-      "ts": 1798671677,
-      "ttl": 7200,
-      "at": "2026-12-30T23:01:17Z"
-    },
     "tmdb_1288059": {
       "node": "vps",
       "title": "Quiero Tu Sexo",
