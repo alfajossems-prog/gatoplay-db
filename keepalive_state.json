@@ -1,34 +1,34 @@
 {
   "__meta__": {
-    "last_batch_run": 1798558087.603186,
-    "pd_day": "2026-12-29",
-    "pd_bytes_today": 0,
+    "last_batch_run": 1798647858.768656,
+    "pd_day": "2026-12-30",
+    "pd_bytes_today": 303706892,
     "last_report_day": "2026-12-28",
     "daily_stats": {
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "batches": 1,
-      "pd_ok": 0,
-      "pd_bytes": 0,
-      "pd_fresh": 4,
-      "st_ok": 5,
-      "voe_ok": 38,
-      "fail": 17,
+      "pd_ok": 1,
+      "pd_bytes": 303706892,
+      "pd_fresh": 24,
+      "st_ok": 25,
+      "voe_ok": 16,
+      "fail": 18,
       "dead_titles": [
-        "VOE: Sin Senos Sí Hay Paraíso S04E20",
-        "VOE: Los Simpson S36E16",
-        "VOE: Sin Senos Sí Hay Paraíso S04E11",
-        "VOE: Nocturno S01E06",
-        "VOE: La Granja",
-        "VOE: Sin Senos Sí Hay Paraíso S04E09",
-        "VOE: Sin Senos Sí Hay Paraíso S04E05",
-        "VOE: Sin Senos Sí Hay Paraíso S04E30",
-        "VOE: Hope: El primer impacto",
-        "VOE: Sin Senos Sí Hay Paraíso S04E23",
-        "VOE: Treinta días de noche",
-        "VOE: Splice: Experimento Mortal",
-        "VOE: A mi altura 2",
-        "VOE: Sin Senos Sí Hay Paraíso S04E06",
-        "VOE: El Aro: Resurrección"
+        "VOE: La ira de Dios",
+        "VOE: Linternas S01E07",
+        "VOE: Nocturno S01E01",
+        "VOE: Linternas S01E04",
+        "VOE: Linternas S01E03",
+        "VOE: Dos Contra El Hielo",
+        "VOE: Linternas S01E02",
+        "VOE: Solo Asesinatos en el Edificio S06E06",
+        "VOE: El instituto S02E04",
+        "VOE: La Presencia",
+        "VOE: Linternas S01E05",
+        "VOE: Dragon Ball Super: Beerus S01E11",
+        "VOE: Demon Slayer: Kimetsu no Yaiba Castillo infinito",
+        "VOE: Desaparecer Por Completo",
+        "VOE: Danny: La Bestia (Unleashed)"
       ]
     }
   },
@@ -12477,13 +12477,13 @@
       "last_status": "PD_FRESH(14d)"
     },
     "https://pixeldrain.com/u/gBoae9Td": {
-      "hits": 0,
+      "hits": 1,
       "entry_id": "tmdb_299534",
       "title": "Avengers: Endgame Encore",
       "server": "Pixeldrain",
-      "last_try": 1798421163.1649446,
-      "last_ok": 1796005765.0,
-      "last_status": "PD_FRESH(27d)"
+      "last_try": 1798646444.911209,
+      "last_ok": 1798646444.9112153,
+      "last_status": "OK"
     },
     "https://pixeldrain.com/u/fdSBLZAW": {
       "hits": 0,
@@ -14441,7 +14441,7 @@
       "entry_id": "tmdb_292741",
       "title": "Nocturno S01E08",
       "server": "VOE",
-      "last_try": 1798513266.5021517,
+      "last_try": 1798647268.346008,
       "last_status": "ERR:No se encontró stream VOE"
     },
     "https://voe.sx/e/ucoixzrkwogn": {
@@ -15089,6 +15089,727 @@
       "title": "Dragon Ball Super: Beerus S01E12",
       "server": "VOE",
       "last_try": 1798558087.5826259,
+      "last_status": "NOT_FOUND"
+    },
+    "https://pixeldrain.com/u/H58xyJvN": {
+      "hits": 0,
+      "entry_id": "tmdb_1311031",
+      "title": "Demon Slayer: Kimetsu no Yaiba Castillo infinito",
+      "server": "Pixeldrain",
+      "last_try": 1798646419.3130736,
+      "last_ok": 1797016976.0,
+      "last_status": "PD_FRESH(18d)"
+    },
+    "https://pixeldrain.com/u/LYNtq7v7": {
+      "hits": 0,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E04",
+      "server": "Pixeldrain",
+      "last_try": 1798646419.743638,
+      "last_ok": 1797994599.0,
+      "last_status": "PD_FRESH(7d)"
+    },
+    "https://pixeldrain.com/u/yscrwgQc": {
+      "hits": 0,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E01",
+      "server": "Pixeldrain",
+      "last_try": 1798646419.9630582,
+      "last_ok": 1797991052.0,
+      "last_status": "PD_FRESH(7d)"
+    },
+    "https://pixeldrain.com/u/44SZDxgt": {
+      "hits": 0,
+      "entry_id": "tmdb_239523",
+      "title": "Cazador X: La última misión",
+      "server": "Pixeldrain",
+      "last_try": 1798646420.157772,
+      "last_ok": 1797203854.0,
+      "last_status": "PD_FRESH(16d)"
+    },
+    "https://pixeldrain.com/u/CgqHUtYV": {
+      "hits": 0,
+      "entry_id": "tmdb_7347",
+      "title": "Tropa de Élite",
+      "server": "Pixeldrain",
+      "last_try": 1798646420.357095,
+      "last_ok": 1797170328.0,
+      "last_status": "PD_FRESH(17d)"
+    },
+    "https://pixeldrain.com/u/Cft54qPQ": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E07",
+      "server": "Pixeldrain",
+      "last_try": 1798646420.5485072,
+      "last_ok": 1797954317.0,
+      "last_status": "PD_FRESH(8d)"
+    },
+    "https://pixeldrain.com/u/3FfMQRhg": {
+      "hits": 0,
+      "entry_id": "tmdb_1562642",
+      "title": "El Ángel Guardián",
+      "server": "Pixeldrain",
+      "last_try": 1798646420.7834296,
+      "last_ok": 1798434862.0,
+      "last_status": "PD_FRESH(2d)"
+    },
+    "https://pixeldrain.com/u/ExAsHXkt": {
+      "hits": 0,
+      "entry_id": "tmdb_671317",
+      "title": "Desaparecer Por Completo",
+      "server": "Pixeldrain",
+      "last_try": 1798646421.0394273,
+      "last_ok": 1797628316.0,
+      "last_status": "PD_FRESH(11d)"
+    },
+    "https://pixeldrain.com/u/BukQhtpw": {
+      "hits": 0,
+      "entry_id": "tmdb_12556",
+      "title": "Los Fantasmas de mis Ex",
+      "server": "Pixeldrain",
+      "last_try": 1798646421.3089416,
+      "last_ok": 1797284222.0,
+      "last_status": "PD_FRESH(15d)"
+    },
+    "https://pixeldrain.com/u/TbWaCFBP": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E04",
+      "server": "Pixeldrain",
+      "last_try": 1798646421.5132754,
+      "last_ok": 1797937190.0,
+      "last_status": "PD_FRESH(8d)"
+    },
+    "https://pixeldrain.com/u/TEWnJmEn": {
+      "hits": 0,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E05",
+      "server": "Pixeldrain",
+      "last_try": 1798646421.7561,
+      "last_ok": 1797995241.0,
+      "last_status": "PD_FRESH(7d)"
+    },
+    "https://pixeldrain.com/u/jSoGLgG1": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E01",
+      "server": "Pixeldrain",
+      "last_try": 1798646422.0099874,
+      "last_ok": 1797900171.0,
+      "last_status": "PD_FRESH(8d)"
+    },
+    "https://pixeldrain.com/u/mSzrWmM2": {
+      "hits": 0,
+      "entry_id": "tmdb_12",
+      "title": "Buscando a Nemo",
+      "server": "Pixeldrain",
+      "last_try": 1798646422.2345407,
+      "last_ok": 1796860927.0,
+      "last_status": "PD_FRESH(20d)"
+    },
+    "https://pixeldrain.com/u/uURuz9Jd": {
+      "hits": 0,
+      "entry_id": "tmdb_746135",
+      "title": "La última exorcista",
+      "server": "Pixeldrain",
+      "last_try": 1798646422.5091844,
+      "last_ok": 1798412960.0,
+      "last_status": "PD_FRESH(2d)"
+    },
+    "https://pixeldrain.com/u/3zG7qsk6": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E05",
+      "server": "Pixeldrain",
+      "last_try": 1798646422.8500786,
+      "last_ok": 1797947450.0,
+      "last_status": "PD_FRESH(8d)"
+    },
+    "https://pixeldrain.com/u/f3BnDHeZ": {
+      "hits": 0,
+      "entry_id": "tmdb_10027",
+      "title": "Danny: La Bestia (Unleashed)",
+      "server": "Pixeldrain",
+      "last_try": 1798646423.0877879,
+      "last_ok": 1797701191.0,
+      "last_status": "PD_FRESH(10d)"
+    },
+    "https://pixeldrain.com/u/dqwdhoBE": {
+      "hits": 0,
+      "entry_id": "tmdb_700391",
+      "title": "65: Al borde de la extinción",
+      "server": "Pixeldrain",
+      "last_try": 1798646423.4340587,
+      "last_ok": 1798459277.0,
+      "last_status": "PD_FRESH(2d)"
+    },
+    "https://pixeldrain.com/u/87TyvRhB": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E02",
+      "server": "Pixeldrain",
+      "last_try": 1798646423.7155464,
+      "last_ok": 1797935360.0,
+      "last_status": "PD_FRESH(8d)"
+    },
+    "https://pixeldrain.com/u/CBXEnfnw": {
+      "hits": 0,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E03",
+      "server": "Pixeldrain",
+      "last_try": 1798646423.921129,
+      "last_ok": 1797993962.0,
+      "last_status": "PD_FRESH(7d)"
+    },
+    "https://pixeldrain.com/u/QoftvtPT": {
+      "hits": 0,
+      "entry_id": "tmdb_899082",
+      "title": "Harry Potter 20 Aniversario: Regreso a Hogwarts",
+      "server": "Pixeldrain",
+      "last_try": 1798646424.130492,
+      "last_ok": 1797981418.0,
+      "last_status": "PD_FRESH(7d)"
+    },
+    "https://pixeldrain.com/u/3y2zrHWM": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E03",
+      "server": "Pixeldrain",
+      "last_try": 1798646424.3231692,
+      "last_ok": 1797936685.0,
+      "last_status": "PD_FRESH(8d)"
+    },
+    "https://pixeldrain.com/u/V5V5zMu2": {
+      "hits": 0,
+      "entry_id": "tmdb_692969",
+      "title": "El Cadáver",
+      "server": "Pixeldrain",
+      "last_try": 1798646424.6043484,
+      "last_ok": 1798469812.0,
+      "last_status": "PD_FRESH(2d)"
+    },
+    "https://pixeldrain.com/u/5C4rvYU1": {
+      "hits": 0,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E02",
+      "server": "Pixeldrain",
+      "last_try": 1798646424.8404202,
+      "last_ok": 1797993008.0,
+      "last_status": "PD_FRESH(7d)"
+    },
+    "https://pixeldrain.com/u/u7CyyoV9": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E08",
+      "server": "Pixeldrain",
+      "last_try": 1798646425.256095,
+      "last_ok": 1797947994.0,
+      "last_status": "PD_FRESH(8d)"
+    },
+    "https://streamtape.com/e/pj3BvGD72xSr2ko": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E02",
+      "server": "Streamtape",
+      "last_try": 1798646512.6335304,
+      "last_ok": 1798646512.6335337,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/8BqPl4GjJgcovMa": {
+      "hits": 1,
+      "entry_id": "tmdb_12556",
+      "title": "Los Fantasmas de mis Ex",
+      "server": "Streamtape",
+      "last_try": 1798646542.548872,
+      "last_ok": 1798646542.5488734,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ePDBqYqWmXHYgqG": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E05",
+      "server": "Streamtape",
+      "last_try": 1798646570.188682,
+      "last_ok": 1798646570.1886835,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/PyJRbrDM6rH0Pk4": {
+      "hits": 1,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E02",
+      "server": "Streamtape",
+      "last_try": 1798646598.0540962,
+      "last_ok": 1798646598.0540981,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/wgKpAy21krsJR62": {
+      "hits": 1,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E08",
+      "server": "Streamtape",
+      "last_try": 1798646625.7372859,
+      "last_ok": 1798646625.737288,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/q9p17jqBKGIZkp": {
+      "hits": 1,
+      "entry_id": "tmdb_899082",
+      "title": "Harry Potter 20 Aniversario: Regreso a Hogwarts",
+      "server": "Streamtape",
+      "last_try": 1798646653.2999713,
+      "last_ok": 1798646653.299973,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/eA8Ogv4BDwiY4gx": {
+      "hits": 1,
+      "entry_id": "tmdb_4824",
+      "title": "El Chacal",
+      "server": "Streamtape",
+      "last_try": 1798646681.666924,
+      "last_ok": 1798646681.666943,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/A6A24VxM9qCXdYQ": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E03",
+      "server": "Streamtape",
+      "last_try": 1798646710.2204764,
+      "last_ok": 1798646710.2204783,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/gaVwOVXLRPUqwdo": {
+      "hits": 1,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E01",
+      "server": "Streamtape",
+      "last_try": 1798646739.8732355,
+      "last_ok": 1798646739.8732371,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/6jwe2bP8Pdioxg": {
+      "hits": 1,
+      "entry_id": "tmdb_1562642",
+      "title": "El Ángel Guardián",
+      "server": "Streamtape",
+      "last_try": 1798646768.313602,
+      "last_ok": 1798646768.3136044,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/yGA7Bmb0Gai14d3": {
+      "hits": 1,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E03",
+      "server": "Streamtape",
+      "last_try": 1798646796.7531989,
+      "last_ok": 1798646796.753201,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/LV7W1ZKaqbh4J6": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E04",
+      "server": "Streamtape",
+      "last_try": 1798646825.4734797,
+      "last_ok": 1798646825.4734817,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Ok6yGkk2MmHZOjY": {
+      "hits": 1,
+      "entry_id": "tmdb_239523",
+      "title": "Cazador X: La última misión",
+      "server": "Streamtape",
+      "last_try": 1798646852.9554386,
+      "last_ok": 1798646852.9554405,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/AAgrxqjxrouXY2m": {
+      "hits": 1,
+      "entry_id": "tmdb_12",
+      "title": "Buscando a Nemo",
+      "server": "Streamtape",
+      "last_try": 1798646881.2166603,
+      "last_ok": 1798646881.2166622,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/a70AVxrdpMhQWo": {
+      "hits": 1,
+      "entry_id": "tmdb_692969",
+      "title": "El Cadáver",
+      "server": "Streamtape",
+      "last_try": 1798646909.4237676,
+      "last_ok": 1798646909.4237697,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/GGk0Z7kPRLc1vLY": {
+      "hits": 1,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E04",
+      "server": "Streamtape",
+      "last_try": 1798646939.185079,
+      "last_ok": 1798646939.1850805,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/KW4BD2B7QYh0m0O": {
+      "hits": 1,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E05",
+      "server": "Streamtape",
+      "last_try": 1798646968.8162303,
+      "last_ok": 1798646968.8162322,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ad2vK10jaoixj17": {
+      "hits": 1,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E07",
+      "server": "Streamtape",
+      "last_try": 1798646998.8237972,
+      "last_ok": 1798646998.8237996,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/yPLOWWKalzsepo": {
+      "hits": 1,
+      "entry_id": "tmdb_1071585",
+      "title": "M3GAN 2.0",
+      "server": "Streamtape",
+      "last_try": 1798647027.9941642,
+      "last_ok": 1798647027.9941664,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/9qyRJ2Larziab1Z": {
+      "hits": 1,
+      "entry_id": "tmdb_700391",
+      "title": "65: Al borde de la extinción",
+      "server": "Streamtape",
+      "last_try": 1798647057.5500708,
+      "last_ok": 1798647057.5500736,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/vK6j3RMPaVt4p7b": {
+      "hits": 1,
+      "entry_id": "tmdb_7347",
+      "title": "Tropa de Élite",
+      "server": "Streamtape",
+      "last_try": 1798647088.5929499,
+      "last_ok": 1798647088.5929518,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/YWDqqgpjV2cvk9m": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E01",
+      "server": "Streamtape",
+      "last_try": 1798647117.0222528,
+      "last_ok": 1798647117.0222554,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/XABXBdPx2rUDa8l": {
+      "hits": 1,
+      "entry_id": "tmdb_1311031",
+      "title": "Demon Slayer: Kimetsu no Yaiba Castillo infinito",
+      "server": "Streamtape",
+      "last_try": 1798647147.4124177,
+      "last_ok": 1798647147.4124196,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/Ge3DpYZkjWu1wYQ": {
+      "hits": 1,
+      "entry_id": "tmdb_746135",
+      "title": "La última exorcista",
+      "server": "Streamtape",
+      "last_try": 1798647176.6390777,
+      "last_ok": 1798647176.6390803,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/VxW7Jpd1RJsK8Bo": {
+      "hits": 1,
+      "entry_id": "tmdb_671317",
+      "title": "Desaparecer Por Completo",
+      "server": "Streamtape",
+      "last_try": 1798647206.2656527,
+      "last_ok": 1798647206.265655,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/zvxkakapkrdf": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S38E01",
+      "server": "VOE",
+      "last_try": 1798647236.5080311,
+      "last_ok": 1798647236.508033,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/qghp4swm7e4d": {
+      "hits": 1,
+      "entry_id": "tmdb_312359",
+      "title": "Dragon Ball Super: Beerus S01E08",
+      "server": "VOE",
+      "last_try": 1798647298.716546,
+      "last_ok": 1798647298.7165484,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ox5n0ay1ctul": {
+      "hits": 0,
+      "entry_id": "tmdb_880313",
+      "title": "La ira de Dios",
+      "server": "VOE",
+      "last_try": 1798647307.9632425,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/j54qaywjiubm": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E07",
+      "server": "VOE",
+      "last_try": 1798647317.094028,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/jv0ekv7qmftf": {
+      "hits": 0,
+      "entry_id": "tmdb_292741",
+      "title": "Nocturno S01E01",
+      "server": "VOE",
+      "last_try": 1798647327.2350693,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/ilbwcswzjeht": {
+      "hits": 1,
+      "entry_id": "tmdb_331979",
+      "title": "Delirio Mortal S01E02",
+      "server": "VOE",
+      "last_try": 1798647354.4327416,
+      "last_ok": 1798647354.4327445,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/j9rajqeg8c9e": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E04",
+      "server": "VOE",
+      "last_try": 1798647362.9474401,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/uuyvut4negvs": {
+      "hits": 1,
+      "entry_id": "tmdb_739542",
+      "title": "Estados Unidos: La Película",
+      "server": "VOE",
+      "last_try": 1798647390.8413527,
+      "last_ok": 1798647390.8413553,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/vjckh7oerxup": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E03",
+      "server": "VOE",
+      "last_try": 1798647420.959753,
+      "last_ok": 1798647420.9597547,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/enm1yekmqm3h": {
+      "hits": 1,
+      "entry_id": "tmdb_292741",
+      "title": "Nocturno S01E07",
+      "server": "VOE",
+      "last_try": 1798647450.9791996,
+      "last_ok": 1798647450.979202,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/aubjcxf4bode": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E03",
+      "server": "VOE",
+      "last_try": 1798647461.3711498,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/q4yspphzc0ga": {
+      "hits": 0,
+      "entry_id": "tmdb_836009",
+      "title": "Dos Contra El Hielo",
+      "server": "VOE",
+      "last_try": 1798647470.882195,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/yhqekok1fzr6": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E02",
+      "server": "VOE",
+      "last_try": 1798647479.1211438,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/1ofalqttqlqc": {
+      "hits": 1,
+      "entry_id": "tmdb_692969",
+      "title": "El Cadáver",
+      "server": "VOE",
+      "last_try": 1798647507.2326498,
+      "last_ok": 1798647507.2326515,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/daehsnprk4ql": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E02",
+      "server": "VOE",
+      "last_try": 1798647534.9412372,
+      "last_ok": 1798647534.9412396,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/sebsbxvqeonf": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S06E06",
+      "server": "VOE",
+      "last_try": 1798647543.510286,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/x9tgtfbwmb6i": {
+      "hits": 0,
+      "entry_id": "tmdb_253372",
+      "title": "El instituto S02E04",
+      "server": "VOE",
+      "last_try": 1798647552.2240386,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/br4snt3i60un": {
+      "hits": 0,
+      "entry_id": "tmdb_693158",
+      "title": "La Presencia",
+      "server": "VOE",
+      "last_try": 1798647562.4216862,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/rv6lvuzlinvl": {
+      "hits": 0,
+      "entry_id": "tmdb_95350",
+      "title": "Linternas S01E05",
+      "server": "VOE",
+      "last_try": 1798647571.8094747,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/ze4vy57mb3wb": {
+      "hits": 0,
+      "entry_id": "tmdb_312359",
+      "title": "Dragon Ball Super: Beerus S01E11",
+      "server": "VOE",
+      "last_try": 1798647580.6393728,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/zptzsafojb9l": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E05",
+      "server": "VOE",
+      "last_try": 1798647610.6243773,
+      "last_ok": 1798647610.6243792,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/ye615ofx5xdr": {
+      "hits": 1,
+      "entry_id": "tmdb_224372",
+      "title": "El caballero de los Siete Reinos S01E01",
+      "server": "VOE",
+      "last_try": 1798647639.0990844,
+      "last_ok": 1798647639.0990865,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/zoecquzqegf1": {
+      "hits": 1,
+      "entry_id": "tmdb_67335",
+      "title": "Sin Senos Sí Hay Paraíso S04E08",
+      "server": "VOE",
+      "last_try": 1798647666.797233,
+      "last_ok": 1798647666.7972355,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/adhtk70mxqzy": {
+      "hits": 1,
+      "entry_id": "tmdb_292741",
+      "title": "Nocturno S01E03",
+      "server": "VOE",
+      "last_try": 1798647695.9879518,
+      "last_ok": 1798647695.987954,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/g4jezx5bw5no": {
+      "hits": 0,
+      "entry_id": "tmdb_1311031",
+      "title": "Demon Slayer: Kimetsu no Yaiba Castillo infinito",
+      "server": "VOE",
+      "last_try": 1798647704.0655456,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/nyudp5o0pp7o": {
+      "hits": 0,
+      "entry_id": "tmdb_671317",
+      "title": "Desaparecer Por Completo",
+      "server": "VOE",
+      "last_try": 1798647712.7775414,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/owk2t6wflgb0": {
+      "hits": 1,
+      "entry_id": "tmdb_899082",
+      "title": "Harry Potter 20 Aniversario: Regreso a Hogwarts",
+      "server": "VOE",
+      "last_try": 1798647744.0749366,
+      "last_ok": 1798647744.0749388,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/eevep4judqtk": {
+      "hits": 0,
+      "entry_id": "tmdb_10027",
+      "title": "Danny: La Bestia (Unleashed)",
+      "server": "VOE",
+      "last_try": 1798647752.8809996,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/bsumhdq6qyye": {
+      "hits": 1,
+      "entry_id": "tmdb_1562642",
+      "title": "El Ángel Guardián",
+      "server": "VOE",
+      "last_try": 1798647782.1087394,
+      "last_ok": 1798647782.1087415,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/0j4orarmcvqv": {
+      "hits": 0,
+      "entry_id": "tmdb_253372",
+      "title": "El instituto S02E05",
+      "server": "VOE",
+      "last_try": 1798647791.258137,
+      "last_status": "NOT_FOUND"
+    },
+    "https://voe.sx/e/n6hhx4jp9wz6": {
+      "hits": 1,
+      "entry_id": "tmdb_770254",
+      "title": "Animalia en Australia",
+      "server": "VOE",
+      "last_try": 1798647821.1635668,
+      "last_ok": 1798647821.1635692,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/eqknm8ks5swx": {
+      "hits": 1,
+      "entry_id": "tmdb_700391",
+      "title": "65: Al borde de la extinción",
+      "server": "VOE",
+      "last_try": 1798647850.280797,
+      "last_ok": 1798647850.2807992,
+      "last_status": "OK"
+    },
+    "https://voe.sx/e/jaadnkdkb2v1": {
+      "hits": 0,
+      "entry_id": "tmdb_7347",
+      "title": "Tropa de Élite",
+      "server": "VOE",
+      "last_try": 1798647858.745941,
       "last_status": "NOT_FOUND"
     }
   }
