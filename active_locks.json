@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1773759": {
-      "node": "vps",
-      "title": "Solterisima Tambien",
-      "ts": 1798672567,
-      "ttl": 7200,
-      "at": "2026-12-30T23:16:07Z"
-    },
     "tmdb_360551": {
       "node": "vps",
       "title": "Los Sacerdotes",
