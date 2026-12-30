@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1236045": {
-      "node": "vps",
-      "title": "Animales",
-      "ts": 1798669901,
-      "ttl": 7200,
-      "at": "2026-12-30T22:31:41Z"
-    },
     "tmdb_1389172": {
       "node": "vps",
       "title": "En Directo",
