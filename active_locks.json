@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1570467": {
-      "node": "vps",
-      "title": "Frecuencia explosiva",
-      "ts": 1798663171,
-      "ttl": 7200,
-      "at": "2026-12-30T20:39:31Z"
-    },
     "tmdb_1146058": {
       "node": "vps",
       "title": "El Pez Pucheros",
