@@ -13,6 +13,13 @@
       "ts": 1798674193,
       "ttl": 7200,
       "at": "2026-12-30T23:43:13Z"
+    },
+    "tmdb_1750432": {
+      "node": "vps",
+      "title": "Spidey y Los Vengadores: ¡Superequipo Halloween!",
+      "ts": 1798674443,
+      "ttl": 7200,
+      "at": "2026-12-30T23:47:23Z"
     }
   }
 }
