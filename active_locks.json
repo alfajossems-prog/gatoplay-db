@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1397485": {
-      "node": "vps",
-      "title": "Chicas como chicas",
-      "ts": 1798660021,
-      "ttl": 7200,
-      "at": "2026-12-30T19:47:01Z"
-    },
     "tmdb_1378742": {
       "node": "vps",
       "title": "En Ruta de Escape",
