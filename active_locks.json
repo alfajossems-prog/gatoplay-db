@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1281331": {
-      "node": "vps",
-      "title": "El poder de la red",
-      "ts": 1798661952,
-      "ttl": 7200,
-      "at": "2026-12-30T20:19:12Z"
-    },
     "tmdb_1513319": {
       "node": "vps",
       "title": "Secuestro En Hollywood",
