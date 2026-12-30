@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_192139": {
-      "node": "vps",
-      "title": "Al filo de la guerra",
-      "ts": 1798669302,
-      "ttl": 7200,
-      "at": "2026-12-30T22:21:42Z"
-    },
     "tmdb_1236045": {
       "node": "vps",
       "title": "Animales",
