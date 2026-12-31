@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_249070": {
-      "node": "vps",
-      "title": "Hitman: Agente 47",
-      "ts": 1798675829,
-      "ttl": 7200,
-      "at": "2026-12-31T00:10:30Z"
-    },
     "tmdb_1606912": {
       "node": "vps",
       "title": "Volver a los 17",
