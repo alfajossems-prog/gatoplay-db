@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1214684": {
-      "node": "vps",
-      "title": "El beso de la mujer araña",
-      "ts": 1798714116,
-      "ttl": 7200,
-      "at": "2026-12-31T10:48:37Z"
-    },
     "tmdb_1199193": {
       "node": "vps",
       "title": "Sesión fatal",
