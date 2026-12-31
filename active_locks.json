@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1584628": {
-      "node": "vps",
-      "title": "Borrón y Vida Nueva",
-      "ts": 1798712639,
-      "ttl": 7200,
-      "at": "2026-12-31T10:24:00Z"
-    },
     "tmdb_1497970": {
       "node": "vps",
       "title": "Tom y Jerry: La brújula mágica",
