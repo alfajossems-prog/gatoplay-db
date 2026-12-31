@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1199193": {
-      "node": "vps",
-      "title": "Sesión fatal",
-      "ts": 1798714547,
-      "ttl": 7200,
-      "at": "2026-12-31T10:55:47Z"
-    },
     "tmdb_4257": {
       "node": "vps",
       "title": "Scary Movie 4: Descuartizados de miedo",
