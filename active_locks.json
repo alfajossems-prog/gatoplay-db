@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_130853_s02e05": {
-      "node": "vps",
-      "title": "Bad Monkey: Negocios turbios",
-      "ts": 1798734207,
-      "ttl": 7200,
-      "at": "2026-12-31T16:23:27Z"
-    },
     "tmdb_211288_s03e02": {
       "node": "vps",
       "title": "Tracker: Buscador de recompensas",
