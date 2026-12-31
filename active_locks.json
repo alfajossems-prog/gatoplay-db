@@ -1,3 +1,11 @@
 {
-  "locks": {}
+  "locks": {
+    "tmdb_9334": {
+      "node": "vps",
+      "title": "El rey escorpión",
+      "ts": 1798758868,
+      "ttl": 7200,
+      "at": "2026-12-31T23:14:28Z"
+    }
+  }
 }
