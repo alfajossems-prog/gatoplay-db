@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_82992": {
-      "node": "vps",
-      "title": "Rápidos y furiosos 6",
-      "ts": 1798697712,
-      "ttl": 7200,
-      "at": "2026-12-31T06:15:12Z"
-    },
     "tmdb_264999": {
       "node": "vps",
       "title": "Magic Mike XXL",
