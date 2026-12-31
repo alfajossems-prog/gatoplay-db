@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1327881": {
-      "node": "vps",
-      "title": "La Voz de las Sombras",
-      "ts": 1798759787,
-      "ttl": 7200,
-      "at": "2026-12-31T23:29:47Z"
-    },
     "tmdb_1125102": {
       "node": "vps",
       "title": "La Maldición de La Bella Durmiente",
