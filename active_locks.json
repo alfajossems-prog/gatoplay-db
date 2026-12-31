@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1970": {
-      "node": "vps",
-      "title": "La maldición (El Grito)",
-      "ts": 1798725080,
-      "ttl": 7200,
-      "at": "2026-12-31T13:51:20Z"
-    },
     "tmdb_1254754": {
       "node": "vps",
       "title": "¿Quién quiere casarse con un astronauta?",
