@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1679730": {
-      "node": "vps",
-      "title": "La heroína del moño",
-      "ts": 1798694781,
-      "ttl": 7200,
-      "at": "2026-12-31T05:26:21Z"
-    },
     "tmdb_2770": {
       "node": "vps",
       "title": "American Pie 2: Tu segunda vez es mejor",
