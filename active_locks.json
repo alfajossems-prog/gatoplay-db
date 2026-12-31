@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1606912": {
-      "node": "vps",
-      "title": "Volver a los 17",
-      "ts": 1798676400,
-      "ttl": 7200,
-      "at": "2026-12-31T00:20:00Z"
-    },
     "tmdb_1541560": {
       "node": "vps",
       "title": "¡Detengan ese tren!",
