@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1291335": {
-      "node": "vps",
-      "title": "Solo Mio",
-      "ts": 1798707734,
-      "ttl": 7200,
-      "at": "2026-12-31T09:02:14Z"
-    },
     "tmdb_1631485": {
       "node": "vps",
       "title": "Parque Lezama",
