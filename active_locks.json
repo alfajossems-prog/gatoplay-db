@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1175075": {
-      "node": "vps",
-      "title": "Menudas piezas",
-      "ts": 1798720474,
-      "ttl": 7200,
-      "at": "2026-12-31T12:34:35Z"
-    },
     "tmdb_1495013": {
       "node": "vps",
       "title": "El hada de las tinieblas",
