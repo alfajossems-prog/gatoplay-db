@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_443791": {
-      "node": "vps",
-      "title": "Amenaza en lo profundo",
-      "ts": 1798719535,
-      "ttl": 7200,
-      "at": "2026-12-31T12:18:56Z"
-    },
     "tmdb_1147266": {
       "node": "vps",
       "title": "Morirás en 6 horas",
