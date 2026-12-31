@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_280": {
-      "node": "vps",
-      "title": "Terminator 2: El juicio final",
-      "ts": 1798723161,
-      "ttl": 7200,
-      "at": "2026-12-31T13:19:21Z"
-    },
     "tmdb_2123": {
       "node": "vps",
       "title": "Irene, Yo y Mi Otro Yo",
