@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_375366": {
-      "node": "vps",
-      "title": "Melanie: Apocalipsis Zombie",
-      "ts": 1798742973,
-      "ttl": 7200,
-      "at": "2026-12-31T18:49:33Z"
-    },
     "tmdb_1082424": {
       "node": "vps",
       "title": "Jane Austen arruinó mi vida",
