@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_51497": {
-      "node": "vps",
-      "title": "Rápidos y Furiosos: 5in Control",
-      "ts": 1798704503,
-      "ttl": 7200,
-      "at": "2026-12-31T08:08:23Z"
-    },
     "tmdb_681434": {
       "node": "vps",
       "title": "Consejos de un asesino serial retirado",
