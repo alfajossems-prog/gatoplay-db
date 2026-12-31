@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_76163": {
-      "node": "vps",
-      "title": "Los indestructibles 2",
-      "ts": 1798738036,
-      "ttl": 7200,
-      "at": "2026-12-31T17:27:17Z"
-    },
     "tmdb_91586": {
       "node": "vps",
       "title": "La noche del demonio: Capítulo 2",
