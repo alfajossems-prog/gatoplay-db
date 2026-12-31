@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1052558": {
-      "node": "vps",
-      "title": "El demonio que habita en mí",
-      "ts": 1798724598,
-      "ttl": 7200,
-      "at": "2026-12-31T13:43:18Z"
-    },
     "tmdb_1970": {
       "node": "vps",
       "title": "La maldición (El Grito)",
