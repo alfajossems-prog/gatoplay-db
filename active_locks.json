@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1252552": {
-      "node": "vps",
-      "title": "Model House La muerte te da follow",
-      "ts": 1798728495,
-      "ttl": 7200,
-      "at": "2026-12-31T14:48:16Z"
-    },
     "tmdb_746": {
       "node": "vps",
       "title": "El último emperador",
