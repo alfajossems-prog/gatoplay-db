@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_9360": {
-      "node": "vps",
-      "title": "Anaconda",
-      "ts": 1798732793,
-      "ttl": 7200,
-      "at": "2026-12-31T15:59:53Z"
-    },
     "tmdb_5550": {
       "node": "vps",
       "title": "RoboCop 3",
