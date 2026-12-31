@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1763619": {
-      "node": "vps",
-      "title": "Ricos sin dinero",
-      "ts": 1798675245,
-      "ttl": 7200,
-      "at": "2026-12-31T00:00:45Z"
-    },
     "tmdb_249070": {
       "node": "vps",
       "title": "Hitman: Agente 47",
