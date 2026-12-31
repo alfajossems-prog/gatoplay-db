@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_211288_s03e02": {
-      "node": "vps",
-      "title": "Tracker: Buscador de recompensas",
-      "ts": 1798734641,
-      "ttl": 7200,
-      "at": "2026-12-31T16:30:41Z"
-    },
     "tmdb_116135_s02e02": {
       "node": "vps",
       "title": "Vikingos: Valhalla",
