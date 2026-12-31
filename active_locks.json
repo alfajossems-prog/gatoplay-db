@@ -1,11 +1,3 @@
 {
-  "locks": {
-    "tmdb_1131759": {
-      "node": "vps",
-      "title": "Lector omnisciente: La profecía",
-      "ts": 1798691338,
-      "ttl": 7200,
-      "at": "2026-12-31T04:28:58Z"
-    }
-  }
+  "locks": {}
 }
