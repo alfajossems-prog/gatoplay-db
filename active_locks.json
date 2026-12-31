@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_76163": {
-      "node": "vps",
-      "title": "Los indestructibles 2",
-      "ts": 1798748468,
-      "ttl": 7200,
-      "at": "2026-12-31T20:21:08Z"
-    },
     "tmdb_1195518": {
       "node": "vps",
       "title": "Venganza Brutal",
