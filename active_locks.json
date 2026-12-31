@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1082424": {
-      "node": "vps",
-      "title": "Jane Austen arruinó mi vida",
-      "ts": 1798743689,
-      "ttl": 7200,
-      "at": "2026-12-31T19:01:29Z"
-    },
     "tmdb_1339658": {
       "node": "vps",
       "title": "Oh, Hi!",
