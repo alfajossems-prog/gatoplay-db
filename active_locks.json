@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_9683": {
-      "node": "vps",
-      "title": "El chico de la burbuja",
-      "ts": 1798728044,
-      "ttl": 7200,
-      "at": "2026-12-31T14:40:44Z"
-    },
     "tmdb_1252552": {
       "node": "vps",
       "title": "Model House La muerte te da follow",
