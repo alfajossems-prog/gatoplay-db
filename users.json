@@ -598,5 +598,23 @@
         "last_seen": 1798687945999
       }
     ]
+  },
+  {
+    "email": "leoferlee79@gmail.com",
+    "name": "Leo",
+    "password_salt": "0f5908827882cbc47e011440e4897622",
+    "password_hash": "8a8af14abdc9764c179883109f4f5f8cacc28dec4e1ce026f7b4de099d7da31e",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798693205371,
+    "devices": [
+      {
+        "device_id": "59ce8678d2d18402",
+        "device_name": "Z2459",
+        "last_seen": 1798693205371
+      }
+    ]
   }
 ]
