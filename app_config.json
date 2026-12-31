@@ -47,7 +47,7 @@
   "startup_offer_title": "Hazte Premium hoy",
   "startup_offer_desc": "Sin anuncios, calidad Full HD 1080p y 20 descargas offline en 2 dispositivos.",
   "video_promo_enabled": true,
-  "video_promo_min": 10,
+  "video_promo_min": 15,
   "video_promo_title": "Disfruta esta película sin interrupciones",
   "video_promo_sub": "Elimina todos los anuncios y activa Full HD + descargas offline.",
   "startup_offer_image": "",
@@ -87,7 +87,7 @@
       "offline_cache": true
     }
   ],
-  "video_promo_repeat_min": 20,
+  "video_promo_repeat_min": 40,
   "offline_ads_enabled": true,
   "startup_offer_audience": "free",
   "play_smartlink_url": "https://asiafilm.org/4/092631cc91ae513f6782b6ca563cede2",
