@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_14914": {
-      "node": "vps",
-      "title": "Destellos de genio",
-      "ts": 1798747007,
-      "ttl": 7200,
-      "at": "2026-12-31T19:56:48Z"
-    },
     "tmdb_1495": {
       "node": "vps",
       "title": "Cruzada",
