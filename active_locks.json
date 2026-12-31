@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_843352": {
-      "node": "vps",
-      "title": "La Leyenda Del Dragon Blanco",
-      "ts": 1798674193,
-      "ttl": 7200,
-      "at": "2026-12-30T23:43:13Z"
-    },
     "tmdb_9946": {
       "node": "vps",
       "title": "El Día Final",
