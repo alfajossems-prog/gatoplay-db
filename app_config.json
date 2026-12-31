@@ -106,5 +106,8 @@
   ],
   "video_promo_repeat_min": 20,
   "offline_ads_enabled": true,
-  "startup_offer_audience": "free"
+  "startup_offer_audience": "free",
+  "play_smartlink_url": "https://asiafilm.org/4/092631cc91ae513f6782b6ca563cede2",
+  "download_smartlink_url": "https://asiafilm.org/4/092631cc91ae513f6782b6ca563cede2",
+  "pause_banner_url": "https://gatoplay.icu/pause-ad.html"
 }
