@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_24411": {
-      "node": "vps",
-      "title": "Operación Peligrosa",
-      "ts": 1798742677,
-      "ttl": 7200,
-      "at": "2026-12-31T18:44:37Z"
-    },
     "tmdb_375366": {
       "node": "vps",
       "title": "Melanie: Apocalipsis Zombie",
