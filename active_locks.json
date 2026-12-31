@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1232667": {
-      "node": "vps",
-      "title": "Te extraño, te amo",
-      "ts": 1798696099,
-      "ttl": 7200,
-      "at": "2026-12-31T05:48:19Z"
-    },
     "tmdb_1470130": {
       "node": "vps",
       "title": "La asistente de la morgue",
