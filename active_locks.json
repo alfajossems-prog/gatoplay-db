@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1497970": {
-      "node": "vps",
-      "title": "Tom y Jerry: La brújula mágica",
-      "ts": 1798713090,
-      "ttl": 7200,
-      "at": "2026-12-31T10:31:31Z"
-    },
     "tmdb_4256": {
       "node": "vps",
       "title": "Scary Movie 3",
