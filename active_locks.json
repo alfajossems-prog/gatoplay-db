@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1560520": {
-      "node": "vps",
-      "title": "Batman: Knightfall Part 1: Knightfall",
-      "ts": 1798677584,
-      "ttl": 7200,
-      "at": "2026-12-31T00:39:45Z"
-    },
     "tmdb_1517123": {
       "node": "vps",
       "title": "En el camino",
