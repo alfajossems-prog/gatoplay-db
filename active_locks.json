@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_284019": {
-      "node": "vps",
-      "title": "Phineas y Ferb: Misión Marvel",
-      "ts": 1798748070,
-      "ttl": 7200,
-      "at": "2026-12-31T20:14:30Z"
-    },
     "tmdb_76163": {
       "node": "vps",
       "title": "Los indestructibles 2",
