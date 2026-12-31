@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1164892": {
-      "node": "vps",
-      "title": "Rescate final",
-      "ts": 1798721993,
-      "ttl": 7200,
-      "at": "2026-12-31T12:59:53Z"
-    },
     "tmdb_1977": {
       "node": "vps",
       "title": "La maldición 3 (El Grito 3)",
