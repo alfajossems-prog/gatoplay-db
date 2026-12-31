@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_12163": {
-      "node": "vps",
-      "title": "El Luchador",
-      "ts": 1798736969,
-      "ttl": 7200,
-      "at": "2026-12-31T17:09:29Z"
-    },
     "tmdb_1244492": {
       "node": "vps",
       "title": "LOOK BACK: Continúa Dibujando",
