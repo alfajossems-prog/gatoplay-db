@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_746": {
-      "node": "vps",
-      "title": "El último emperador",
-      "ts": 1798728972,
-      "ttl": 7200,
-      "at": "2026-12-31T14:56:12Z"
-    },
     "tmdb_11096": {
       "node": "vps",
       "title": "Mente siniestra",
