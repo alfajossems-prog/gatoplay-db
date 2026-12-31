@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1631485": {
-      "node": "vps",
-      "title": "Parque Lezama",
-      "ts": 1798708283,
-      "ttl": 7200,
-      "at": "2026-12-31T09:11:23Z"
-    },
     "tmdb_1194963": {
       "node": "vps",
       "title": "Noise: Sonidos del más allá",
