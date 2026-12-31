@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1495013": {
-      "node": "vps",
-      "title": "El hada de las tinieblas",
-      "ts": 1798721001,
-      "ttl": 7200,
-      "at": "2026-12-31T12:43:21Z"
-    },
     "tmdb_1975": {
       "node": "vps",
       "title": "La maldición 2",
