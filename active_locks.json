@@ -13,13 +13,6 @@
       "ts": 1798734641,
       "ttl": 7200,
       "at": "2026-12-31T16:30:41Z"
-    },
-    "tmdb_224372_s01e06": {
-      "node": "vps",
-      "title": "El caballero de los Siete Reinos",
-      "ts": 1798735021,
-      "ttl": 7200,
-      "at": "2026-12-31T16:37:01Z"
     }
   }
 }
