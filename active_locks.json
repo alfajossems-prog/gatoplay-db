@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1124566": {
-      "node": "vps",
-      "title": "Valor sentimental",
-      "ts": 1798697313,
-      "ttl": 7200,
-      "at": "2026-12-31T06:08:33Z"
-    },
     "tmdb_82992": {
       "node": "vps",
       "title": "Rápidos y furiosos 6",
