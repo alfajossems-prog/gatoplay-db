@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1244492": {
-      "node": "vps",
-      "title": "LOOK BACK: Continúa Dibujando",
-      "ts": 1798737208,
-      "ttl": 7200,
-      "at": "2026-12-31T17:13:28Z"
-    },
     "tmdb_49018": {
       "node": "vps",
       "title": "La noche del demonio",
