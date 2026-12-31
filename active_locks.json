@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1251683": {
-      "node": "vps",
-      "title": "Contrato de las sombras",
-      "ts": 1798706690,
-      "ttl": 7200,
-      "at": "2026-12-31T08:44:50Z"
-    },
     "tmdb_1323625": {
       "node": "vps",
       "title": "Patrulla Nocturna",
