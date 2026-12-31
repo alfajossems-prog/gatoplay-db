@@ -580,5 +580,23 @@
         "last_seen": 1798502466041
       }
     ]
+  },
+  {
+    "email": "garciasantonio848@gmail.com",
+    "name": "Omega",
+    "password_salt": "63bb34aefd405c24c60c33df3ea9bc47",
+    "password_hash": "faf6b2f9357a4474ab369565524e213554e90d82d99a21170b08af342ebb344d",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798687945999,
+    "devices": [
+      {
+        "device_id": "be6b3e7c04ad8a06",
+        "device_name": "Infinix X6516",
+        "last_seen": 1798687945999
+      }
+    ]
   }
 ]
