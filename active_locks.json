@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_13804": {
-      "node": "vps",
-      "title": "Rápidos y furiosos",
-      "ts": 1798705346,
-      "ttl": 7200,
-      "at": "2026-12-31T08:22:27Z"
-    },
     "tmdb_426284": {
       "node": "vps",
       "title": "La Espada Del Inmortal",
