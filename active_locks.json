@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_626129": {
-      "node": "vps",
-      "title": "La presentadora: Visiones diabólicas",
-      "ts": 1798713685,
-      "ttl": 7200,
-      "at": "2026-12-31T10:41:26Z"
-    },
     "tmdb_1214684": {
       "node": "vps",
       "title": "El beso de la mujer araña",
