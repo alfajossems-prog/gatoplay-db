@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_981314": {
-      "node": "vps",
-      "title": "Invasión Alienígena",
-      "ts": 1798710872,
-      "ttl": 7200,
-      "at": "2026-12-31T09:54:32Z"
-    },
     "tmdb_642781": {
       "node": "vps",
       "title": "El granero Parte 2",
