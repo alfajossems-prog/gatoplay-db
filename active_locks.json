@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_862": {
-      "node": "vps",
-      "title": "Toy Story",
-      "ts": 1798717861,
-      "ttl": 7200,
-      "at": "2026-12-31T11:51:02Z"
-    },
     "tmdb_301528": {
       "node": "vps",
       "title": "Toy Story 4",
