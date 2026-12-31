@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_116135_s02e05": {
-      "node": "vps",
-      "title": "Vikingos: Valhalla",
-      "ts": 1798735920,
-      "ttl": 7200,
-      "at": "2026-12-31T16:52:01Z"
-    },
     "tmdb_116135_s02e06": {
       "node": "vps",
       "title": "Vikingos: Valhalla",
