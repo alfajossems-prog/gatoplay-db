@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_158445": {
-      "node": "vps",
-      "title": "Milagro en la celda 7: El equívoco",
-      "ts": 1798709217,
-      "ttl": 7200,
-      "at": "2026-12-31T09:26:57Z"
-    },
     "tmdb_584": {
       "node": "vps",
       "title": "Más rápido, más furioso",
