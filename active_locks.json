@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_9946": {
-      "node": "vps",
-      "title": "El Día Final",
-      "ts": 1798675014,
-      "ttl": 7200,
-      "at": "2026-12-30T23:56:54Z"
-    },
     "tmdb_1763619": {
       "node": "vps",
       "title": "Ricos sin dinero",
