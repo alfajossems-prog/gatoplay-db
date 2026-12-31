@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_301528": {
-      "node": "vps",
-      "title": "Toy Story 4",
-      "ts": 1798718440,
-      "ttl": 7200,
-      "at": "2026-12-31T12:00:40Z"
-    },
     "tmdb_1419826": {
       "node": "vps",
       "title": "La resistencia invisible",
