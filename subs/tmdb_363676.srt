@@ -1,0 +1,6503 @@
+1
+00:00:03,421 --> 00:00:06,590
+Cactus 1549. Pista cuatro.
+Lista para despegue.
+
+2
+00:00:07,091 --> 00:00:09,510
+Cactus 1549. Listo para despegue.
+
+3
+00:00:26,026 --> 00:00:28,279
+Mayday.  Cactus 1549.
+
+4
+00:00:28,446 --> 00:00:30,948
+Hemos perdido ambos motores.
+
+5
+00:00:35,619 --> 00:00:36,954
+No se encienden ni el uno ni el dos.
+
+6
+00:00:37,121 --> 00:00:40,124
+Cactus 1549, si la conseguimos,
+¿quiere aterrizar en la pista 1-3?
+
+7
+00:00:40,291 --> 00:00:43,794
+Control de salida, podemos hacerlo.
+Regresaremos a LaGuardia.
+
+8
+00:00:59,477 --> 00:01:02,980
+Torre de LaGuardia, Cactus 1549,
+intentamos llegar a la pista 1-3.
+
+9
+00:01:03,147 --> 00:01:04,732
+Sully, estamos muy abajo.
+
+10
+00:01:04,899 --> 00:01:06,400
+Sully, ¡estamos muy abajo!
+
+11
+00:01:06,567 --> 00:01:07,777
+Vamos.
+
+12
+00:01:18,454 --> 00:01:19,497
+Solo un poco más.
+
+13
+00:01:21,165 --> 00:01:22,333
+Vamos.
+
+14
+00:01:29,089 --> 00:01:30,007
+¡Sully!
+
+15
+00:01:30,174 --> 00:01:31,300
+Lorrie, te amo.
+
+16
+00:01:51,987 --> 00:01:55,199
+SULLY: HAZAÑA EN EL HUDSON
+
+17
+00:02:28,399 --> 00:02:30,234
+¿Qué diablos te sucede?
+
+18
+00:03:15,279 --> 00:03:17,406
+Un total de 150 pasajeros a bordo...
+
+19
+00:03:17,573 --> 00:03:18,657
+SOBREVIVIR AL VUELO 1549
+
+20
+00:03:18,824 --> 00:03:20,409
+...tres asistentes de
+vuelo y dos pilotos...
+
+21
+00:03:20,576 --> 00:03:23,454
+...uno de ellos, el de mayor rango,
+usó toda su experiencia...
+
+22
+00:03:23,621 --> 00:03:25,873
+...y combinada con una suerte
+casi milagrosa...
+
+23
+00:03:26,040 --> 00:03:27,917
+...dio un resultado asombroso.
+
+24
+00:03:28,083 --> 00:03:29,877
+Hubo algunos heridos de menor gravedad...
+
+25
+00:03:30,628 --> 00:03:32,129
+...pero todos sobrevivieron.
+
+26
+00:03:32,296 --> 00:03:35,591
+Las primeras imágenes
+del vuelo 1549 de US Airways muestran...
+
+27
+00:03:35,758 --> 00:03:37,384
+Uno cree que va a morir.
+
+28
+00:03:37,551 --> 00:03:38,886
+Eso es lo que crees.
+
+29
+00:03:39,053 --> 00:03:41,472
+Y, luego, por milagro, no mueres.
+
+30
+00:03:42,139 --> 00:03:43,641
+Gracias, Capitán.
+
+31
+00:03:43,974 --> 00:03:46,393
+Gracias.
+
+32
+00:03:57,780 --> 00:03:59,657
+Gracias a todos.
+
+33
+00:03:59,823 --> 00:04:01,909
+Gracias, capitán Sullenberger,
+por haber venido.
+
+34
+00:04:02,076 --> 00:04:04,161
+También queremos presentar
+al primer oficial Skiles.
+
+35
+00:04:04,328 --> 00:04:05,663
+Gracias por haber venido hoy.
+
+36
+00:04:06,580 --> 00:04:07,665
+Nosotros estamos más felices.
+
+37
+00:04:09,625 --> 00:04:12,086
+Llamamos a un Equipo
+de Sistemas de Aeronaves.
+
+38
+00:04:12,252 --> 00:04:13,921
+A uno de Estructuras, de Respuesta...
+
+39
+00:04:14,088 --> 00:04:15,965
+...de Desempeño, de Control Aéreo...
+
+40
+00:04:16,131 --> 00:04:19,093
+...de Animales, de Supervivencia,
+y de Respuesta ante Emergencia.
+
+41
+00:04:19,259 --> 00:04:22,846
+Hoy comenzamos la investigación
+sobre desempeño humano...
+
+42
+00:04:23,013 --> 00:04:25,015
+...en el accidente
+del vuelo 1549 de US Airways.
+
+43
+00:04:25,474 --> 00:04:27,476
+-Amerizaje.
+-¿Perdón?
+
+44
+00:04:27,643 --> 00:04:29,687
+No fue un accidente
+ni un aterrizaje de emergencia.
+
+45
+00:04:30,604 --> 00:04:33,524
+Sabíamos lo que queríamos hacer.
+
+46
+00:04:34,358 --> 00:04:36,485
+No fue un accidente.
+Fue un amerizaje forzoso.
+
+47
+00:04:36,860 --> 00:04:39,488
+¿Por qué no intentó regresar a LaGuardia?
+
+48
+00:04:40,280 --> 00:04:42,992
+No teníamos altitud suficiente.
+
+49
+00:04:43,617 --> 00:04:46,370
+El Hudson era el único lugar
+suficientemente largo, plano...
+
+50
+00:04:46,537 --> 00:04:48,706
+...y ancho como para intentar
+aterrizar sin peligro.
+
+51
+00:04:48,872 --> 00:04:49,873
+Control Aéreo declaró...
+
+52
+00:04:50,040 --> 00:04:53,043
+...que usted dijo que regresaría
+a LaGuardia, pero no fue así.
+
+53
+00:04:54,503 --> 00:04:57,381
+Cuando comencé a girar a la izquierda...
+
+54
+00:04:57,548 --> 00:05:00,050
+...me di cuenta de que no
+podría regresar...
+
+55
+00:05:00,217 --> 00:05:01,969
+...y no me habrían quedado más opciones.
+
+56
+00:05:02,136 --> 00:05:04,221
+Habría sido un error regresar a LaGuardia.
+
+57
+00:05:04,847 --> 00:05:06,640
+Analicemos cómo calculó
+todos esos parámetros.
+
+58
+00:05:06,807 --> 00:05:07,891
+No hubo tiempo para calcular.
+
+59
+00:05:08,559 --> 00:05:11,687
+Tuve que confiar en mi manejo
+de la altitud y la velocidad...
+
+60
+00:05:11,854 --> 00:05:13,897
+...en mis miles de vuelos
+en más de cuatro décadas.
+
+61
+00:05:14,314 --> 00:05:15,524
+Dice que no hizo...
+
+62
+00:05:15,691 --> 00:05:17,151
+Lo calculé a ojo.
+
+63
+00:05:17,651 --> 00:05:19,486
+¿Lo calculó a ojo?
+
+64
+00:05:20,154 --> 00:05:21,321
+Sí.
+
+65
+00:05:21,697 --> 00:05:24,658
+La mejor opción de supervivencia
+de los pasajeros era el río.
+
+66
+00:05:25,409 --> 00:05:26,660
+Podría apostar mi vida.
+
+67
+00:05:26,827 --> 00:05:28,078
+De hecho, lo hice.
+
+68
+00:05:28,579 --> 00:05:30,039
+Y lo volvería a hacer.
+
+69
+00:05:30,205 --> 00:05:31,999
+Los ingenieros aeronáuticos dicen...
+
+70
+00:05:32,166 --> 00:05:34,084
+...que tenía tiempo de regresar
+a la pista.
+
+71
+00:05:36,045 --> 00:05:37,838
+Los ingenieros no son pilotos.
+
+72
+00:05:38,005 --> 00:05:39,590
+Se equivocan.
+
+73
+00:05:40,090 --> 00:05:41,925
+Y no estuvieron ahí.
+
+74
+00:05:42,092 --> 00:05:44,053
+Aun así, analizaremos
+todas las consecuencias...
+
+75
+00:05:44,219 --> 00:05:45,763
+...como parte de la investigación.
+
+76
+00:05:45,929 --> 00:05:48,432
+Las computadoras generarán
+algoritmos de la situación.
+
+77
+00:05:48,599 --> 00:05:51,185
+Producirán simulaciones
+con sus parámetros exactos.
+
+78
+00:05:51,351 --> 00:05:53,228
+La falla de los motores, la altitud.
+
+79
+00:05:53,395 --> 00:05:55,606
+Todo lo que enfrentó al tomar su decisión.
+
+80
+00:05:55,773 --> 00:05:58,108
+Me gustaría presenciar esas simulaciones.
+
+81
+00:05:58,275 --> 00:05:59,610
+Es imposible en una investigación.
+
+82
+00:06:00,235 --> 00:06:02,613
+¿Dijo que fallaron ambos motores
+
+83
+00:06:02,780 --> 00:06:05,074
+debido a varios impactos con aves?
+
+84
+00:06:05,240 --> 00:06:06,909
+Sería la primera vez que ocurre.
+
+85
+00:06:07,618 --> 00:06:09,119
+Jamás ocurre nada...
+
+86
+00:06:09,286 --> 00:06:11,538
+...hasta que ocurre por primera vez.
+
+87
+00:06:14,583 --> 00:06:16,460
+¿Cuántas horas durmió la noche anterior?
+
+88
+00:06:16,627 --> 00:06:18,087
+Ocho horas. Lo suficiente.
+
+89
+00:06:18,253 --> 00:06:19,963
+¿Puede que haya tenido baja el azúcar?
+
+90
+00:06:20,130 --> 00:06:22,925
+Estaba descansado, alerta
+y consciente de mi entorno.
+
+91
+00:06:23,467 --> 00:06:25,302
+¿Cuándo bebió por última vez, Capitán?
+
+92
+00:06:25,469 --> 00:06:26,303
+Hace nueve días.
+
+93
+00:06:26,470 --> 00:06:27,262
+¿Consume drogas?
+
+94
+00:06:27,596 --> 00:06:28,639
+No. Jamás.
+
+95
+00:06:28,806 --> 00:06:30,057
+¿Primer oficial Skiles?
+
+96
+00:06:31,433 --> 00:06:33,227
+No bebo. Jamás lo hice.
+
+97
+00:06:35,604 --> 00:06:39,566
+Capitán, ¿ha tenido problemas
+es casa últimamente?
+
+98
+00:06:41,151 --> 00:06:42,820
+Los mismos que todos.
+
+99
+00:06:42,986 --> 00:06:44,905
+Nada que pudiera afectar mi trabajo.
+
+100
+00:06:49,910 --> 00:06:51,787
+Qué idiotez.
+
+101
+00:06:51,954 --> 00:06:54,998
+¿Por qué buscan errores
+cuando todo acabó bien?
+
+102
+00:06:55,624 --> 00:06:58,168
+No acabó bien para la aerolínea
+y la compañía de seguros.
+
+103
+00:06:58,335 --> 00:07:00,003
+Preparémonos para las consecuencias.
+
+104
+00:07:00,170 --> 00:07:01,505
+Vamos, Mike. ¿Qué van a decir?
+
+105
+00:07:01,672 --> 00:07:03,090
+¿Que no debió salvar a todos?
+
+106
+00:07:03,257 --> 00:07:04,341
+No te lo tomes personal.
+
+107
+00:07:04,508 --> 00:07:05,843
+La NTSB solo hace su trabajo.
+
+108
+00:07:06,009 --> 00:07:08,929
+Una vez que tengan todos los datos,
+se calmarán.
+
+109
+00:07:09,096 --> 00:07:10,180
+Sully...
+
+110
+00:07:10,347 --> 00:07:13,517
+...deberían darte una medalla
+y enviarte de vuelta al trabajo.
+
+111
+00:07:13,684 --> 00:07:15,018
+Disculpe. La casilla está llena.
+
+112
+00:07:15,185 --> 00:07:18,272
+Desde esta mañana que no llamo
+a Lorrie. Todos lo hicieron.
+
+113
+00:07:20,274 --> 00:07:21,942
+No quiero interrumpir,
+pero quiero decir...
+
+114
+00:07:22,109 --> 00:07:23,944
+...que es un honor llevarlo.
+
+115
+00:07:24,361 --> 00:07:25,821
+Gracias.
+
+116
+00:07:25,988 --> 00:07:27,698
+¿Qué pasó durante este año?
+
+117
+00:07:27,865 --> 00:07:29,533
+Bernie Madoff, dos guerras sin fin.
+
+118
+00:07:29,700 --> 00:07:31,535
+Millones de personas
+se quedaron sin trabajo.
+
+119
+00:07:31,702 --> 00:07:33,620
+Y solo en la primeras dos
+semanas de enero.
+
+120
+00:07:34,371 --> 00:07:35,539
+¿Los titulares del viernes?
+
+121
+00:07:35,706 --> 00:07:36,498
+HÉROE DEL HUDSON
+
+122
+00:07:36,665 --> 00:07:37,833
+Esto es maravilloso.
+
+123
+00:07:40,544 --> 00:07:43,213
+Oye, Mike. Y ¿si llevamos al taxista
+como testigo de conducta?
+
+124
+00:07:55,475 --> 00:07:56,518
+¡Al fin!
+
+125
+00:07:56,685 --> 00:07:58,061
+Sí, al fin.
+
+126
+00:07:58,395 --> 00:08:00,731
+La NTSB nos tuvo ocupados.
+
+127
+00:08:01,315 --> 00:08:02,482
+Lo sé.
+
+128
+00:08:03,066 --> 00:08:04,651
+Quería oír tu voz.
+
+129
+00:08:04,818 --> 00:08:06,486
+Oí la voz de todo el mundo.
+
+130
+00:08:06,653 --> 00:08:08,906
+Te sorprendería saber
+cuántos primos tienes.
+
+131
+00:08:09,072 --> 00:08:12,326
+Aquí no me siento como en familia.
+
+132
+00:08:16,747 --> 00:08:18,582
+Aquí también está tranquilo.
+
+133
+00:08:19,750 --> 00:08:23,754
+Los periodistas me preguntan qué piensas.
+
+134
+00:08:23,921 --> 00:08:25,214
+¿Qué les digo?
+
+135
+00:08:25,380 --> 00:08:26,506
+Diles que no puedes hablar.
+
+136
+00:08:26,673 --> 00:08:27,883
+No te oigo.
+
+137
+00:08:28,050 --> 00:08:29,676
+-Lorrie...
+-No te oigo. Llámame.
+
+138
+00:08:29,843 --> 00:08:32,095
+Quiero decirte
+que no tienes que hablar con nadie.
+
+139
+00:08:32,262 --> 00:08:33,931
+No te oigo. Llámame luego.
+
+140
+00:08:34,097 --> 00:08:35,599
+Lorrie, quiero decirte...
+
+141
+00:08:41,605 --> 00:08:44,191
+Oiga, ¡capitán Sully!
+
+142
+00:08:48,612 --> 00:08:49,905
+¿Qué se siente hacer un milagro?
+
+143
+00:08:50,072 --> 00:08:51,114
+Sully, ¡una pregunta!
+
+144
+00:08:51,740 --> 00:08:53,575
+-¿Cómo logró hacer lo imposible?
+-¡Sully!
+
+145
+00:08:53,742 --> 00:08:55,285
+¡Capitán Sully!
+
+146
+00:08:57,120 --> 00:08:58,121
+Disculpen.
+
+147
+00:09:07,965 --> 00:09:10,217
+Quiero llevar por delante
+a la prensa con el auto.
+
+148
+00:09:10,384 --> 00:09:12,552
+Es en defensa propia.
+¿Un jurado me condenaría?
+
+149
+00:09:12,719 --> 00:09:13,971
+Haz lo que tengas que hacer.
+
+150
+00:09:14,137 --> 00:09:17,224
+Lo tomo como un sí.
+La policía vendrá a buscarte.
+
+151
+00:09:17,391 --> 00:09:19,059
+Sullenberger no pudo venir.
+
+152
+00:09:19,226 --> 00:09:22,646
+No puede hablar con los medios
+mientras la NTSB...
+
+153
+00:09:22,813 --> 00:09:24,982
+...lleve a cabo la investigación.
+
+154
+00:09:25,732 --> 00:09:27,567
+Sully, ¿me estás escuchando?
+
+155
+00:09:27,734 --> 00:09:29,820
+Deberíamos hablar más tarde.
+
+156
+00:09:30,779 --> 00:09:32,406
+Cariño, ya es más tarde.
+
+157
+00:09:32,572 --> 00:09:33,991
+Estuve esperando todo el día.
+
+158
+00:09:34,157 --> 00:09:35,325
+¿Te encuentras bien?
+
+159
+00:09:35,492 --> 00:09:37,744
+Sí, solo estoy cansado.
+
+160
+00:09:37,911 --> 00:09:39,454
+¿Cómo están las niñas?
+
+161
+00:09:42,165 --> 00:09:45,502
+Están un poco abrumadas.
+Parece que tú también.
+
+162
+00:09:48,255 --> 00:09:49,923
+Sí, pero se pondrán bien.
+
+163
+00:09:50,090 --> 00:09:51,174
+Es mucho para procesar.
+
+164
+00:09:51,341 --> 00:09:52,509
+Sí, así es.
+
+165
+00:09:52,676 --> 00:09:53,593
+HEROÍSMO EN EL HUDSON
+
+166
+00:09:53,760 --> 00:09:55,846
+Los investigadores querían encontrar
+los motores...
+
+167
+00:09:56,013 --> 00:09:58,348
+El mundo entero habla de ti.
+
+168
+00:09:58,515 --> 00:09:59,850
+De mi Sully.
+
+169
+00:10:00,017 --> 00:10:02,936
+Cielos, no lo puedo creer.
+
+170
+00:10:03,103 --> 00:10:06,106
+Lorrie, debo quedarme más tiempo...
+
+171
+00:10:06,273 --> 00:10:07,941
+...para la investigación de la NTSB.
+
+172
+00:10:08,108 --> 00:10:09,818
+¿Ya te lo dije?
+
+173
+00:10:09,985 --> 00:10:11,778
+Discúlpame si no te lo dije.
+
+174
+00:10:12,529 --> 00:10:14,489
+No tienes que disculparte.
+
+175
+00:10:14,656 --> 00:10:16,491
+Haces lo que tienes que hacer.
+
+176
+00:10:19,036 --> 00:10:21,705
+Quiero decirte que hice lo mejor que pude.
+
+177
+00:10:23,623 --> 00:10:25,542
+Claro que sí.
+
+178
+00:10:25,709 --> 00:10:27,878
+Los salvaste a todos.
+
+179
+00:10:29,880 --> 00:10:32,049
+Deberíamos hablar en la mañana.
+
+180
+00:10:32,215 --> 00:10:33,550
+Estoy cansado.
+
+181
+00:10:33,717 --> 00:10:36,053
+Estoy abrumado por toda la atención.
+
+182
+00:10:39,222 --> 00:10:40,807
+Mañana saldré en televisión.
+
+183
+00:10:40,974 --> 00:10:42,851
+¿Qué me van a preguntar?
+¿Qué voy a decir?
+
+184
+00:10:43,018 --> 00:10:45,062
+Sully, ¿quieres que vaya a acompañarte?
+
+185
+00:10:45,479 --> 00:10:47,189
+No, Lorrie.
+
+186
+00:10:47,731 --> 00:10:49,816
+Gracias, pero las niñas te necesitan.
+
+187
+00:10:50,734 --> 00:10:52,235
+Diles que las quiero.
+
+188
+00:10:53,236 --> 00:10:55,572
+Te amo. Descansa.
+
+189
+00:10:56,198 --> 00:10:57,366
+Sí.
+
+190
+00:10:57,532 --> 00:10:59,910
+Tal vez cuando despierte sea 14 de enero.
+
+191
+00:11:00,077 --> 00:11:01,161
+¿No sería genial?
+
+192
+00:11:03,246 --> 00:11:04,581
+Te amo.
+
+193
+00:11:10,670 --> 00:11:13,840
+¿Por qué el capitán Sullenberger
+tomó esa trascendental decisión...
+
+194
+00:11:14,049 --> 00:11:16,551
+...de convertir el Hudson en una pista?
+
+195
+00:11:16,718 --> 00:11:18,345
+Solo él puede responderlo.
+
+196
+00:11:18,512 --> 00:11:21,932
+Pero ahora sabemos
+que fue una decisión equivocada.
+
+197
+00:11:22,599 --> 00:11:26,395
+Una decisión que puso en riesgo
+la vida de todos a bordo.
+
+198
+00:11:26,561 --> 00:11:30,273
+Mientras una gran parte del país
+lo considera un héroe...
+
+199
+00:11:30,440 --> 00:11:33,443
+...esta nueva información cambiará
+la opinión de todos...
+
+200
+00:11:34,569 --> 00:11:38,073
+...sobre el famoso "Milagro en el Hudson".
+
+201
+00:11:38,240 --> 00:11:43,078
+Sully Sullenberger: ¿Héroe o fraude?
+
+202
+00:12:02,389 --> 00:12:03,974
+-¿Hola?
+-¿Jeff?
+
+203
+00:12:04,141 --> 00:12:05,725
+Lamento llamar tan tarde.
+
+204
+00:12:05,892 --> 00:12:08,228
+Está bien. Aquí tampoco se puede dormir.
+
+205
+00:12:09,396 --> 00:12:12,232
+¿Puedes creer que cobren $5 un chocolate?
+
+206
+00:12:13,483 --> 00:12:15,902
+Llevaría a la aerolínea a la quiebra
+en cuatro bocados.
+
+207
+00:12:17,988 --> 00:12:19,990
+Creí que tal vez querías...
+
+208
+00:12:20,157 --> 00:12:21,116
+¿Hablar?
+
+209
+00:12:21,283 --> 00:12:22,576
+Claro.
+
+210
+00:12:23,994 --> 00:12:25,662
+Vayamos a tomar aire.
+
+211
+00:12:26,663 --> 00:12:27,414
+Perfecto.
+
+212
+00:12:28,290 --> 00:12:30,250
+Bien. Bajo en cinco minutos.
+
+213
+00:12:36,006 --> 00:12:37,757
+¿Disfrutas los temblores?
+
+214
+00:12:38,508 --> 00:12:40,177
+Las pesadillas, la taquicardia.
+
+215
+00:12:40,343 --> 00:12:43,180
+Un poco. El gremio nos ofrece terapia.
+
+216
+00:12:43,805 --> 00:12:45,807
+Sí. ¿Qué van a decir?
+
+217
+00:12:45,974 --> 00:12:47,767
+"Sobrevivieron a un accidente aéreo.
+
+218
+00:12:47,934 --> 00:12:50,312
+"Tal vez tenga algún impacto
+en su vida cotidiana".
+
+219
+00:12:50,770 --> 00:12:53,690
+No me gusta no poder controlar el proceso.
+
+220
+00:12:53,857 --> 00:12:55,859
+-Quiero mi vida de vuelta.
+-Sí.
+
+221
+00:12:56,359 --> 00:12:58,445
+Espero que en seis meses
+nos estemos riendo...
+
+222
+00:12:58,612 --> 00:13:00,697
+...sobre la vez que conocimos
+a David Letterman.
+
+223
+00:13:03,200 --> 00:13:05,160
+¿Saldremos en David Letterman?
+
+224
+00:13:05,327 --> 00:13:07,621
+Sí. Después de la entrevista con la NTSB.
+
+225
+00:13:07,787 --> 00:13:08,705
+Letterman.
+
+226
+00:13:08,872 --> 00:13:10,999
+Presumo que Dave será
+un poco más divertido.
+
+227
+00:13:11,500 --> 00:13:12,667
+Todo esto es irreal.
+
+228
+00:13:13,210 --> 00:13:14,794
+Creo que se me está complicando...
+
+229
+00:13:14,961 --> 00:13:17,714
+...separar la realidad
+de lo que sea que esto es.
+
+230
+00:13:17,881 --> 00:13:19,049
+Sí.
+
+231
+00:13:19,216 --> 00:13:21,384
+Somos dos hombres congelándonos.
+
+232
+00:13:24,012 --> 00:13:25,138
+Sully.
+
+233
+00:13:26,640 --> 00:13:28,558
+No te preocupes. Actuaste muy bien.
+
+234
+00:13:28,725 --> 00:13:30,894
+Lo recordarán mucho tiempo.
+
+235
+00:13:31,061 --> 00:13:32,812
+Lo extraño es lo siguiente.
+
+236
+00:13:32,979 --> 00:13:36,149
+He transportado a millones de pasajeros
+en 40 años de vuelo...
+
+237
+00:13:37,150 --> 00:13:40,654
+...pero, al final, me juzgarán
+por 208 segundos.
+
+238
+00:13:43,907 --> 00:13:46,576
+Vamos. Mañana será un gran día.
+
+239
+00:13:46,743 --> 00:13:50,205
+Las simulaciones mostrarán
+que tenías razón. Recuperaremos las alas.
+
+240
+00:13:50,372 --> 00:13:51,706
+¿Quieres correr?
+
+241
+00:13:51,873 --> 00:13:53,083
+Sí, corramos.
+
+242
+00:13:57,087 --> 00:13:58,672
+Está helando aquí afuera.
+
+243
+00:13:59,089 --> 00:14:02,050
+Era obvio. Era una situación crítica...
+
+244
+00:14:02,926 --> 00:14:06,930
+...perdimos los dos motores
+a baja altitud...
+
+245
+00:14:07,264 --> 00:14:11,059
+...en una de las zonas
+más pobladas del mundo.
+
+246
+00:14:11,768 --> 00:14:14,271
+Pero decidir aterrizar en el Hudson...
+
+247
+00:14:14,437 --> 00:14:16,606
+...era una gran incógnita.
+
+248
+00:14:17,566 --> 00:14:19,401
+Estaba seguro de que podía hacerlo.
+
+249
+00:14:19,776 --> 00:14:20,944
+¿Sí?
+
+250
+00:14:21,361 --> 00:14:22,571
+Sí.
+
+251
+00:14:23,238 --> 00:14:26,241
+¿Cómo se siente
+cuando la gente le dice héroe?
+
+252
+00:14:27,200 --> 00:14:29,452
+No me siento un héroe.
+
+253
+00:14:29,619 --> 00:14:32,956
+Solo soy un hombre que hizo su trabajo.
+
+254
+00:14:33,290 --> 00:14:35,917
+El hombre indicado
+en el momento indicado.
+
+255
+00:14:37,460 --> 00:14:40,797
+¿Hace cuánto tiempo que vuela, 40 años?
+
+256
+00:14:41,423 --> 00:14:43,758
+Cuarenta y dos. Es mi vida.
+
+257
+00:14:44,968 --> 00:14:46,469
+Toda mi vida.
+
+258
+00:14:56,479 --> 00:14:57,981
+Es tu aeronave.
+
+259
+00:14:58,982 --> 00:15:00,483
+Es mi aeronave.
+
+260
+00:15:13,079 --> 00:15:16,499
+Estaré ocupado fumigando
+en el Super Cub el resto del verano.
+
+261
+00:15:16,666 --> 00:15:19,336
+Puedes usar el avión cuando quieras.
+
+262
+00:15:19,502 --> 00:15:21,463
+Aun así, son seis dólares la hora.
+Serán clases.
+
+263
+00:15:22,797 --> 00:15:25,300
+Un piloto nunca deja de aprender.
+
+264
+00:15:25,800 --> 00:15:28,345
+Cometerás errores, como todos.
+Solo aprende de ellos.
+
+265
+00:15:28,511 --> 00:15:29,846
+Sí, señor.
+
+266
+00:15:30,347 --> 00:15:32,849
+Y sin importar lo que pase,
+nunca te olvides...
+
+267
+00:15:33,016 --> 00:15:34,517
+...de volar el avión.
+
+268
+00:15:34,684 --> 00:15:35,685
+Por supuesto, señor.
+
+269
+00:15:37,937 --> 00:15:40,315
+Otra cosa, esto es importante.
+
+270
+00:15:40,482 --> 00:15:41,149
+¿Sí, señor?
+
+271
+00:15:41,316 --> 00:15:42,651
+Puedes sonreír.
+
+272
+00:15:44,319 --> 00:15:45,445
+De acuerdo.
+
+273
+00:15:53,828 --> 00:15:55,997
+Discúlpame por la transpiración.
+
+274
+00:15:56,164 --> 00:15:57,540
+No. Después de lo que hizo...
+
+275
+00:15:57,707 --> 00:15:59,709
+...no pensé que Katie lo intimidaría.
+
+276
+00:15:59,876 --> 00:16:01,127
+No fue por Katie.
+
+277
+00:16:01,294 --> 00:16:04,214
+Fue por las luces y la cámara.
+
+278
+00:16:04,714 --> 00:16:06,049
+Bien. Listo.
+
+279
+00:16:08,218 --> 00:16:10,136
+Es de parte de mi madre.
+
+280
+00:16:10,679 --> 00:16:14,557
+Brenda, dijo que le agradeciera
+y le dijera que es soltera.
+
+281
+00:16:15,058 --> 00:16:17,894
+Agradécele a Brenda,
+pero me esperan en casa.
+
+282
+00:16:18,395 --> 00:16:19,688
+Qué mujer afortunada.
+
+283
+00:16:20,188 --> 00:16:21,481
+Gracias.
+
+284
+00:16:57,267 --> 00:16:58,727
+Sully.
+
+285
+00:16:58,893 --> 00:17:00,770
+¡Sully!
+
+286
+00:17:02,939 --> 00:17:04,691
+Sully, ¿en qué piensas?
+
+287
+00:17:05,275 --> 00:17:07,235
+Estoy aquí parado llamándote.
+
+288
+00:17:08,403 --> 00:17:09,904
+¿Qué te sucede?
+
+289
+00:17:13,074 --> 00:17:15,118
+Tienes que concentrarte.
+
+290
+00:17:15,618 --> 00:17:18,288
+Las exigencias mediáticas continúan.
+
+291
+00:17:18,455 --> 00:17:19,706
+Sí.
+
+292
+00:17:21,583 --> 00:17:25,378
+Larry Rooney se ofreció
+a acompañarte en todo esto.
+
+293
+00:17:26,045 --> 00:17:27,630
+Pensó que necesitarías un amigo.
+
+294
+00:17:27,797 --> 00:17:29,966
+Te llevará a la reunión con la NTSB.
+
+295
+00:17:30,717 --> 00:17:33,303
+Airbus también terminó las simulaciones.
+
+296
+00:17:33,470 --> 00:17:35,430
+Qué bien, eso será útil.
+
+297
+00:17:35,597 --> 00:17:38,475
+Hay algo más. Llamó Arnie Gentile.
+
+298
+00:17:39,142 --> 00:17:40,643
+Tiene los datos del ACARS.
+
+299
+00:17:40,810 --> 00:17:43,146
+El motor izquierdo funcionaba al ralentí.
+
+300
+00:17:43,480 --> 00:17:46,316
+No es posible. Lo escuché detenerse.
+
+301
+00:17:46,483 --> 00:17:48,276
+Fue como detenernos en el aire.
+
+302
+00:17:48,443 --> 00:17:49,486
+Arnie dijo que es posible...
+
+303
+00:17:49,652 --> 00:17:52,822
+...que estuviera en subralentí,
+que podría haber tenido potencia.
+
+304
+00:17:53,656 --> 00:17:56,785
+Solo te informo,
+porque la NTSB ya lo sabe.
+
+305
+00:18:07,253 --> 00:18:08,755
+¿Piensa jubilarse?
+
+306
+00:18:10,298 --> 00:18:11,674
+¿Qué hará ahora?
+
+307
+00:18:12,300 --> 00:18:13,468
+Hagan lugar, por favor.
+
+308
+00:18:13,760 --> 00:18:15,011
+¡Sully! ¡Por aquí!
+
+309
+00:18:16,596 --> 00:18:18,848
+Hola, Larry.
+Qué bueno ver un rostro amigable.
+
+310
+00:18:20,433 --> 00:18:22,143
+Tal vez sea el último que veas hoy.
+
+311
+00:18:24,521 --> 00:18:27,106
+Tiene que ser una broma.
+Ya lo discutimos.
+
+312
+00:18:27,315 --> 00:18:28,858
+Lamento que le moleste...
+
+313
+00:18:29,025 --> 00:18:32,111
+...pero debemos investigar
+cómo un avión acabó en el río Hudson.
+
+314
+00:18:32,278 --> 00:18:33,822
+Sobre el río Hudson.
+
+315
+00:18:38,159 --> 00:18:40,787
+¿No es un poco pronto
+para salir a pescar datos?
+
+316
+00:18:40,954 --> 00:18:43,456
+Buscamos datos, no los pescamos.
+
+317
+00:18:43,623 --> 00:18:45,500
+Este es el dato más importante.
+
+318
+00:18:45,875 --> 00:18:47,544
+Dos hombres saben qué pasó...
+
+319
+00:18:47,710 --> 00:18:48,711
+...y yo soy uno de ellos.
+
+320
+00:18:48,878 --> 00:18:49,963
+Le agradecemos la información.
+
+321
+00:18:51,214 --> 00:18:53,216
+¿Por qué cree que estamos aquí hoy?
+
+322
+00:18:54,801 --> 00:18:57,971
+Es porque el capitán Sullenberger
+no regresó a LaGuardia.
+
+323
+00:18:59,639 --> 00:19:01,391
+Terminé mi entrenamiento en el A320...
+
+324
+00:19:01,558 --> 00:19:04,686
+...y les digo que el único motivo
+por el que el avión funcionó bien...
+
+325
+00:19:04,853 --> 00:19:06,521
+...y podía aterrizar en cualquier parte...
+
+326
+00:19:06,688 --> 00:19:09,190
+...es porque Sullenberger
+usó la unidad de potencia.
+
+327
+00:19:09,357 --> 00:19:11,484
+Solo obedecía el manual.
+
+328
+00:19:11,651 --> 00:19:13,069
+Claro que no.
+
+329
+00:19:13,236 --> 00:19:15,071
+No seguía el procedimiento del manual.
+
+330
+00:19:15,238 --> 00:19:17,407
+Y lo sé porque yo tenía
+el manual en la mano.
+
+331
+00:19:18,074 --> 00:19:20,535
+Encendió la unidad de potencia
+luego de la falla de motor.
+
+332
+00:19:21,369 --> 00:19:24,581
+Según Airbus, ese es
+el paso número 15 de la lista.
+
+333
+00:19:24,747 --> 00:19:26,082
+El número 15.
+
+334
+00:19:26,249 --> 00:19:28,835
+Si hubiera seguido las reglas,
+estaríamos todos muertos.
+
+335
+00:19:31,004 --> 00:19:32,755
+Tal vez esa es la parte que no les gusta.
+
+336
+00:19:32,922 --> 00:19:34,924
+No suelen tener respuestas
+a sus suposiciones.
+
+337
+00:19:36,092 --> 00:19:37,760
+Lo que Jeff dice...
+
+338
+00:19:37,927 --> 00:19:42,098
+...es que sé lo que hace
+y lo que no hace el A320.
+
+339
+00:19:42,265 --> 00:19:46,019
+He leído un sinfín de transcripciones
+de grabaciones de pilotos muertos...
+
+340
+00:19:46,185 --> 00:19:48,771
+...y tengo experiencia
+en investigación de accidentes.
+
+341
+00:19:49,272 --> 00:19:51,274
+No hay duda...
+
+342
+00:19:51,441 --> 00:19:55,612
+...de que usted es un profesional
+talentoso, dedicado y experimentado.
+
+343
+00:19:55,778 --> 00:19:58,281
+Pero todos los vuelos que piloteó
+antes del 15 de enero...
+
+344
+00:19:58,448 --> 00:20:01,784
+...y los accidentes que analizó
+no le competen a esta investigación.
+
+345
+00:20:02,410 --> 00:20:04,954
+Hoy solo nos importa
+el vuelo 1549 de US Airways.
+
+346
+00:20:05,914 --> 00:20:07,457
+Su sindicato fue notificado.
+
+347
+00:20:08,207 --> 00:20:11,252
+La información del ACARS
+reveló que el motor izquierdo...
+
+348
+00:20:11,419 --> 00:20:13,296
+...continuó funcionando
+durante todo el vuelo.
+
+349
+00:20:13,463 --> 00:20:15,048
+Pues los datos del ACARS están mal.
+
+350
+00:20:15,214 --> 00:20:16,883
+Según las pruebas, el motor izquierdo...
+
+351
+00:20:17,050 --> 00:20:20,303
+...estaba al ralentí o subralentí
+luego de chocar contra las aves.
+
+352
+00:20:20,470 --> 00:20:21,804
+Muéstreme el motor izquierdo...
+
+353
+00:20:21,971 --> 00:20:23,806
+...le mostraré aves muertas y una falla.
+
+354
+00:20:23,973 --> 00:20:25,975
+El motor izquierdo se perdió
+en el accidente...
+
+355
+00:20:26,142 --> 00:20:28,227
+...debido al daño provocado
+en el aterrizaje.
+
+356
+00:20:28,394 --> 00:20:30,605
+Pero tocaremos ese tema luego.
+
+357
+00:20:30,772 --> 00:20:33,232
+Supongamos que fue como usted dijo...
+
+358
+00:20:33,816 --> 00:20:36,319
+...falla de ambos motores
+por el impacto de las aves.
+
+359
+00:20:36,486 --> 00:20:39,447
+El peso era de 68.700 kilogramos...
+
+360
+00:20:39,614 --> 00:20:42,617
+...viento y temperatura: nornoroeste, -6º.
+
+361
+00:20:42,784 --> 00:20:45,995
+Velocidad y altitud:
+200 nudos, a 2.818 pies.
+
+362
+00:20:46,829 --> 00:20:48,247
+-¿Están de acuerdo?
+-Sí.
+
+363
+00:20:48,414 --> 00:20:50,458
+Hicimos funcionar
+los algoritmos al mismo tiempo.
+
+364
+00:20:50,625 --> 00:20:55,088
+Y las simulaciones del vuelo 1549
+de US Airways...
+
+365
+00:20:55,254 --> 00:20:57,966
+...muestran que los ingenieros
+aeronáuticos tenían razón.
+
+366
+00:20:58,341 --> 00:21:00,176
+Tenían suficiente altitud y velocidad...
+
+367
+00:21:00,343 --> 00:21:03,805
+...luego del impacto de las aves
+para regresar con éxito a LaGuardia.
+
+368
+00:21:04,806 --> 00:21:05,848
+¿Con éxito?
+
+369
+00:21:06,015 --> 00:21:08,351
+El avión aterrizó en LaGuardia.
+
+370
+00:21:08,810 --> 00:21:09,852
+Intacto.
+
+371
+00:21:10,687 --> 00:21:11,854
+Sin daños.
+
+372
+00:21:12,021 --> 00:21:14,107
+¿Eso se deduce
+de una simulación por computadora?
+
+373
+00:21:14,273 --> 00:21:15,149
+No.
+
+374
+00:21:15,775 --> 00:21:16,651
+De 20.
+
+375
+00:21:16,818 --> 00:21:20,154
+Hubo intentos
+desde las pistas 1-9 de Teterboro...
+
+376
+00:21:20,321 --> 00:21:23,616
+...y de las pistas 2-2 y 1-3 de LaGuardia.
+
+377
+00:21:23,783 --> 00:21:27,286
+Todas las simulaciones
+con los mismos parámetros...
+
+378
+00:21:27,453 --> 00:21:30,873
+...demostraron que era posible
+regresar a LaGuardia.
+
+379
+00:21:31,207 --> 00:21:32,709
+No solo posible, sino probable.
+
+380
+00:21:37,505 --> 00:21:40,008
+¿Alguien necesita
+más evidencia de computadoras?
+
+381
+00:21:42,552 --> 00:21:44,303
+¿Capitán Sullenberger?
+
+382
+00:21:45,513 --> 00:21:46,723
+¿Primer oficial Skiles?
+
+383
+00:21:47,056 --> 00:21:48,683
+Por el momento, no.
+
+384
+00:21:49,642 --> 00:21:53,730
+Me gustaría revisar
+los parámetros que usaron.
+
+385
+00:21:54,647 --> 00:21:56,524
+Se los entregaremos al sindicato.
+
+386
+00:21:56,691 --> 00:21:57,358
+Gracias.
+
+387
+00:21:57,525 --> 00:21:59,485
+Cuando finalice la investigación...
+
+388
+00:21:59,652 --> 00:22:02,405
+...podremos mostrarles las simulaciones.
+
+389
+00:22:02,572 --> 00:22:04,407
+Por el momento, son confidenciales.
+
+390
+00:22:04,574 --> 00:22:06,325
+No podemos arriesgarnos
+a que se filtre nada.
+
+391
+00:22:07,910 --> 00:22:10,246
+La prensa ya ha hablado demasiado.
+
+392
+00:22:14,667 --> 00:22:17,545
+Cuando recopilen
+todas las grabaciones de la cabina...
+
+393
+00:22:17,712 --> 00:22:20,923
+...junto con las transcripciones
+de Control Aéreo y de cabina...
+
+394
+00:22:21,591 --> 00:22:23,092
+...los llamaremos.
+
+395
+00:22:24,552 --> 00:22:26,387
+Gracias, caballeros. Que tengan buen día.
+
+396
+00:22:28,890 --> 00:22:30,058
+Gracias.
+
+397
+00:22:37,440 --> 00:22:38,691
+Están jugando al Pacman.
+
+398
+00:22:38,858 --> 00:22:41,444
+Tú volabas un avión
+lleno de seres humanos.
+
+399
+00:22:42,236 --> 00:22:43,613
+De algún modo...
+
+400
+00:22:43,780 --> 00:22:45,573
+...no es como lo recuerdo.
+
+401
+00:22:46,199 --> 00:22:47,533
+No me parece correcto.
+
+402
+00:22:47,700 --> 00:22:49,702
+Porque no es correcto.
+
+403
+00:22:49,869 --> 00:22:52,413
+Hiciste todo lo que pudiste,
+y fue más que suficiente.
+
+404
+00:22:53,206 --> 00:22:54,624
+Pregúntales a los pasajeros.
+
+405
+00:22:54,791 --> 00:22:57,126
+Pregúntale a tu familia. A la mía.
+
+406
+00:23:21,317 --> 00:23:24,487
+¿Qué fue lo primero que oyó de la cabina?
+
+407
+00:23:24,654 --> 00:23:26,656
+-"Prepárense para el impacto".
+-"Prepárense...".
+
+408
+00:23:27,573 --> 00:23:29,575
+¿Alguna vez había oído eso de la cabina?
+
+409
+00:23:29,742 --> 00:23:30,952
+No, jamás.
+
+410
+00:23:34,247 --> 00:23:37,625
+¿Alguna vez habían oído eso en sus vidas?
+
+411
+00:23:40,837 --> 00:23:42,088
+No lo sé.
+
+412
+00:23:42,630 --> 00:23:44,173
+No lo sé.
+
+413
+00:23:48,094 --> 00:23:50,680
+Podrían quitarme el programa.
+
+414
+00:23:52,431 --> 00:23:54,517
+Jeff estuvo tranquilo y divertido.
+
+415
+00:23:54,684 --> 00:23:56,853
+Él debería encargarse
+de todas las entrevistas.
+
+416
+00:23:57,019 --> 00:23:58,104
+¿Al menos...
+
+417
+00:23:58,271 --> 00:24:00,106
+...te pagan por ir a los medios?
+
+418
+00:24:00,273 --> 00:24:01,816
+Son las noticias, Lorr.
+
+419
+00:24:01,983 --> 00:24:03,526
+No hace falta que paguen.
+
+420
+00:24:03,693 --> 00:24:05,528
+Ojalá el banco opinara lo mismo.
+
+421
+00:24:05,695 --> 00:24:07,113
+¿Por qué? ¿A qué te refieres?
+
+422
+00:24:07,280 --> 00:24:08,531
+Es solo...
+
+423
+00:24:09,365 --> 00:24:11,325
+Recibimos otra notificación...
+
+424
+00:24:11,492 --> 00:24:13,202
+...sobre la propiedad en el condado Butte.
+
+425
+00:24:16,205 --> 00:24:17,456
+Encontraremos un inquilino.
+
+426
+00:24:17,623 --> 00:24:18,791
+Es cuestión de tiempo.
+
+427
+00:24:18,958 --> 00:24:21,836
+Hace nueve meses que dices lo mismo.
+Sigue vacía.
+
+428
+00:24:22,003 --> 00:24:23,546
+La economía va a cambiar.
+
+429
+00:24:24,172 --> 00:24:27,550
+Siento que si perdemos esa propiedad,
+la próxima ficha del dominó...
+
+430
+00:24:27,717 --> 00:24:28,885
+...será la casa.
+
+431
+00:24:29,552 --> 00:24:31,971
+Lorr, no vamos a perder la casa.
+
+432
+00:24:32,138 --> 00:24:33,389
+Discúlpame.
+
+433
+00:24:34,223 --> 00:24:35,224
+Discúlpame.
+
+434
+00:24:35,391 --> 00:24:36,976
+Es que estoy nerviosa...
+
+435
+00:24:37,393 --> 00:24:40,188
+...sola y no duermo bien.
+
+436
+00:24:40,354 --> 00:24:41,230
+Sí, lo sé.
+
+437
+00:24:41,397 --> 00:24:43,566
+Yo tampoco estoy durmiendo bien.
+
+438
+00:24:43,733 --> 00:24:45,568
+Lo siento si te genero más estrés.
+
+439
+00:24:45,735 --> 00:24:48,070
+Prométeme que volverás a volar pronto.
+
+440
+00:24:48,696 --> 00:24:51,574
+No hasta que la NTSB
+termine la investigación.
+
+441
+00:24:52,325 --> 00:24:53,743
+Necesitamos que vueles.
+
+442
+00:24:53,910 --> 00:24:56,871
+Lorr, si esto acaba mal...
+
+443
+00:24:57,038 --> 00:24:58,748
+...mi carrera como experto en seguridad...
+
+444
+00:24:58,915 --> 00:25:02,001
+...terminará siendo un sitio web
+y una tarjeta personal.
+
+445
+00:25:02,168 --> 00:25:04,420
+Me preocupa más tu carrera como piloto.
+
+446
+00:25:08,549 --> 00:25:10,551
+Y ¿si actué mal?
+
+447
+00:25:10,927 --> 00:25:12,595
+¿Qué dices?
+
+448
+00:25:13,429 --> 00:25:16,724
+Y ¿si me equivoqué,
+tan cerca de terminar mi carrera?
+
+449
+00:25:17,892 --> 00:25:21,103
+Y ¿si puse en riesgo
+la vida de los pasajeros?
+
+450
+00:25:21,604 --> 00:25:24,565
+Sully, mira las noticias.
+
+451
+00:25:24,732 --> 00:25:26,275
+Eres un héroe.
+
+452
+00:25:26,442 --> 00:25:29,070
+Todos tendrán que aceptarlo,
+incluso la NTSB.
+
+453
+00:25:30,529 --> 00:25:32,198
+En el peor de los casos...
+
+454
+00:25:32,365 --> 00:25:35,117
+...la NTSB me encontrará culpable.
+
+455
+00:25:35,284 --> 00:25:37,912
+Eso implica jubilación inmediata.
+Sin pensión.
+
+456
+00:25:38,537 --> 00:25:39,622
+El esfuerzo de mi vida en vano.
+
+457
+00:25:39,789 --> 00:25:42,750
+Me estás asustando, Sully.
+¿Qué sucede?
+
+458
+00:25:43,960 --> 00:25:46,963
+Puede que el motor izquierdo
+haya estado en ralentí.
+
+459
+00:25:48,130 --> 00:25:49,799
+Y las simulaciones de Airbus dicen...
+
+460
+00:25:49,966 --> 00:25:52,969
+...que podría haber regresado
+a LaGuardia con seguridad.
+
+461
+00:25:53,469 --> 00:25:55,137
+Pero eso no tiene sentido.
+
+462
+00:25:55,638 --> 00:25:59,600
+No concuerda
+con todo lo que sentí en la cabina.
+
+463
+00:26:00,309 --> 00:26:02,478
+Entonces ¿por qué lo hiciste, Sully?
+
+464
+00:26:03,646 --> 00:26:05,398
+¿Aterrizar sobre el agua?
+
+465
+00:26:06,440 --> 00:26:08,776
+¿Acaso no fue lo más peligroso
+que podrías haber hecho?
+
+466
+00:26:11,988 --> 00:26:14,573
+BIENVENIDOS A LAGUARDIA
+
+467
+00:26:16,075 --> 00:26:18,619
+Buenas tardes, Gursimran.
+
+468
+00:26:20,746 --> 00:26:22,832
+¿Atún y albahaca
+o jamón y queso cheddar?
+
+469
+00:26:22,999 --> 00:26:25,501
+El de atún y albahaca, Sr. Sully.
+Está más fresco.
+
+470
+00:26:29,130 --> 00:26:31,007
+-Gracias.
+-Tenga cuidado allá arriba.
+
+471
+00:26:31,173 --> 00:26:33,175
+Hoy está muy frío.
+
+472
+00:26:33,342 --> 00:26:35,261
+¿Cuándo vendrás a volar conmigo?
+
+473
+00:26:35,845 --> 00:26:38,806
+Cuando la aerolínea vuele a Hyderabad.
+
+474
+00:26:39,140 --> 00:26:42,143
+Hablaré con el presidente.
+Veremos qué se puede hacer.
+
+475
+00:26:44,770 --> 00:26:46,522
+-¡Santo cielo, Diane!
+-¡No!
+
+476
+00:26:46,689 --> 00:26:48,357
+-Es su cumpleaños.
+-¡Vamos! ¡No, mamá!
+
+477
+00:26:48,524 --> 00:26:49,984
+Algo pequeño.
+
+478
+00:26:50,151 --> 00:26:52,361
+Las maletas están llenas
+de regalos para Will.
+
+479
+00:26:52,528 --> 00:26:54,280
+Siempre es lindo llevar
+algo del aeropuerto.
+
+480
+00:26:54,697 --> 00:26:56,449
+Le hace sentir a uno que ha viajado.
+
+481
+00:26:56,615 --> 00:26:58,367
+Mamá, va a cumplir un año.
+
+482
+00:26:58,534 --> 00:27:01,287
+No creo que se dé cuenta
+de dónde vienen sus regalos.
+
+483
+00:27:01,454 --> 00:27:02,872
+Pero yo sí.
+
+484
+00:27:03,039 --> 00:27:04,874
+Tal vez un globo de nieve.
+
+485
+00:27:05,041 --> 00:27:07,543
+Algo que recuerde. Algo de Nueva York.
+
+486
+00:27:07,710 --> 00:27:10,004
+¿Eras así de generosa
+cuando éramos niños?
+
+487
+00:27:10,171 --> 00:27:13,799
+De acuerdo, querida.
+Te compraré uno a ti también.
+
+488
+00:27:15,217 --> 00:27:17,053
+Está bien. Vamos.
+
+489
+00:27:28,731 --> 00:27:30,566
+-Buenas tardes, Sheila.
+-Capitán.
+
+490
+00:27:32,860 --> 00:27:34,153
+-Hola, Donna.
+-Capitán.
+
+491
+00:27:34,320 --> 00:27:36,155
+-Jeff.
+-Hola, Sully. ¿Cómo estás?
+
+492
+00:27:41,077 --> 00:27:42,370
+Oigan, ¡chicos! ¡Jeff!
+
+493
+00:27:42,536 --> 00:27:43,662
+¡No llegaremos!
+
+494
+00:27:43,829 --> 00:27:45,039
+Esperé este viaje durante un año.
+
+495
+00:27:45,206 --> 00:27:47,416
+No perderé el vuelo.
+Nos vemos en la puerta, ¿sí?
+
+496
+00:27:47,583 --> 00:27:49,251
+Nos vemos ahí, tío Robbie.
+
+497
+00:27:51,670 --> 00:27:53,923
+Altímetro verificado. 3-0-2-3.
+
+498
+00:27:54,090 --> 00:27:56,175
+3-0-2-3.
+
+499
+00:27:59,428 --> 00:28:01,347
+Lista de inicio completa.
+
+500
+00:28:04,850 --> 00:28:06,769
+¿Crees que nos dejarán partir?
+
+501
+00:28:07,561 --> 00:28:10,272
+Revisé los últimos informes.
+Está despejado hasta Charlotte.
+
+502
+00:28:12,024 --> 00:28:13,234
+Y luego filetes.
+
+503
+00:28:13,401 --> 00:28:15,027
+En Del Frisco's. Yo invito.
+
+504
+00:28:15,444 --> 00:28:16,695
+Nunca fui ahí.
+
+505
+00:28:17,071 --> 00:28:18,239
+He oído buenos comentarios.
+
+506
+00:28:20,533 --> 00:28:22,118
+El entrecot que hacen te encantará.
+
+507
+00:28:23,411 --> 00:28:24,787
+Prefiero el solomillo.
+
+508
+00:28:25,538 --> 00:28:27,206
+El solomillo que hacen te enamorará.
+
+509
+00:28:28,416 --> 00:28:29,291
+CHARLOTTE
+1549 2:45PM CERRADO
+
+510
+00:28:29,458 --> 00:28:31,794
+Se cerraron las puertas
+del vuelo 1549 a Charlotte...
+
+511
+00:28:31,961 --> 00:28:32,711
+¡Espere!
+
+512
+00:28:32,878 --> 00:28:34,130
+-¡Tú puedes!
+-¡Espere!
+
+513
+00:28:34,797 --> 00:28:35,965
+Hola. Lo siento.
+
+514
+00:28:36,132 --> 00:28:37,883
+Nos envía Spirit.
+
+515
+00:28:38,050 --> 00:28:39,885
+Nos cancelaron el vuelo
+y cambiaron el destino.
+
+516
+00:28:40,052 --> 00:28:41,303
+Ustedes tienen asientos.
+
+517
+00:28:41,470 --> 00:28:42,555
+El vuelo se cerró.
+
+518
+00:28:42,721 --> 00:28:45,224
+Espere, ¿ve al anciano que renguea?
+
+519
+00:28:45,391 --> 00:28:47,601
+Es mi papá. Es una emergencia.
+Tiene que subir.
+
+520
+00:28:47,768 --> 00:28:49,437
+¿Qué clase de emergencia es?
+
+521
+00:28:49,603 --> 00:28:52,148
+-Una emergencia de golf.
+-¿Se canceló el vuelo?
+
+522
+00:28:52,314 --> 00:28:53,774
+Deberían hacerlo.
+
+523
+00:28:54,650 --> 00:28:56,318
+-Identificación.
+-¡Santo cielo!
+
+524
+00:28:56,485 --> 00:28:58,654
+-¿Cuántas personas viajan?
+-Tres. Gracias.
+
+525
+00:28:58,821 --> 00:29:00,448
+No tengo asientos juntos.
+
+526
+00:29:00,614 --> 00:29:02,241
+No hay problema. Viajaré en el ala.
+
+527
+00:29:03,451 --> 00:29:04,785
+Aquí tienen.
+
+528
+00:29:04,952 --> 00:29:06,162
+22A...
+
+529
+00:29:06,328 --> 00:29:07,455
+6A...
+
+530
+00:29:07,830 --> 00:29:08,998
+Y 6C.
+
+531
+00:29:09,165 --> 00:29:10,791
+-Muchas gracias.
+-Gracias.
+
+532
+00:29:10,958 --> 00:29:11,667
+Gracias.
+
+533
+00:29:11,834 --> 00:29:14,003
+-¡Sí! ¡Increíble!
+-Qué bien.
+
+534
+00:29:14,420 --> 00:29:16,964
+-Me echó el ojo.
+-¡Eres todo un galán!
+
+535
+00:29:17,131 --> 00:29:18,257
+-Hola.
+-Bienvenidos a bordo.
+
+536
+00:29:18,424 --> 00:29:19,425
+-¿Cómo está?
+-Pudieron llegar.
+
+537
+00:29:19,592 --> 00:29:20,843
+-Sí, ya lo creo.
+-Bien.
+
+538
+00:29:21,010 --> 00:29:22,178
+-Gracias. Disculpe.
+-¡Gracias!
+
+539
+00:29:22,344 --> 00:29:24,597
+-Fila seis, Jeff.
+-No, ahí va Jimmy.
+
+540
+00:29:24,763 --> 00:29:26,432
+Estuve despierto hasta las 3:00. Dormiré.
+
+541
+00:29:26,599 --> 00:29:27,850
+Puedes dormir aquí.
+
+542
+00:29:28,017 --> 00:29:29,768
+No si no paras de hablar del partido.
+
+543
+00:29:29,935 --> 00:29:31,687
+Pienso usar el hierro siete
+en el hoyo nueve.
+
+544
+00:29:31,854 --> 00:29:33,189
+No. Buenas noches.
+
+545
+00:29:36,025 --> 00:29:37,693
+Lo siento. Disculpe.
+
+546
+00:29:41,030 --> 00:29:42,656
+Permítame. Listo.
+
+547
+00:29:42,823 --> 00:29:44,450
+-Gracias.
+-De nada.
+
+548
+00:29:47,036 --> 00:29:48,496
+Este es el mío.
+
+549
+00:29:48,662 --> 00:29:49,705
+Disculpe.
+
+550
+00:29:49,872 --> 00:29:51,165
+Le gusta tirar todo.
+
+551
+00:29:51,332 --> 00:29:53,334
+Perfecto. A mí me gusta sujetar todo.
+
+552
+00:29:54,210 --> 00:29:55,544
+Hola, amiguito.
+
+553
+00:29:56,086 --> 00:29:57,546
+Te busqué en Google anoche.
+
+554
+00:29:58,047 --> 00:30:01,217
+Leí sobre tu compañía en tu página web.
+
+555
+00:30:02,551 --> 00:30:03,677
+Qué impresionante.
+
+556
+00:30:04,386 --> 00:30:05,346
+Gracias.
+
+557
+00:30:07,056 --> 00:30:10,184
+Yo creía que sabía mentir, pero ¿tú?
+
+558
+00:30:10,976 --> 00:30:12,061
+Eres un profesional.
+
+559
+00:30:12,228 --> 00:30:13,062
+Oye.
+
+560
+00:30:13,229 --> 00:30:14,813
+Estoy bromeando.
+
+561
+00:30:14,980 --> 00:30:16,065
+Tu sitio web hace creer...
+
+562
+00:30:16,232 --> 00:30:18,859
+...que tu consultora tiene
+100 empleados...
+
+563
+00:30:19,026 --> 00:30:22,071
+...y oficinas en tres estados.
+
+564
+00:30:22,238 --> 00:30:23,572
+Pero al seguir investigando...
+
+565
+00:30:23,739 --> 00:30:26,200
+...me di cuenta de que solo eres tú.
+
+566
+00:30:27,076 --> 00:30:28,410
+Tranquilo.
+
+567
+00:30:28,577 --> 00:30:30,496
+Apenas arranco.
+
+568
+00:30:31,163 --> 00:30:32,915
+No suelen acusarme de ser mentiroso.
+
+569
+00:30:33,707 --> 00:30:35,709
+No me malinterpretes. Te estoy halagando.
+
+570
+00:30:35,876 --> 00:30:38,671
+Si me guío por el sitio web,
+te contrataría.
+
+571
+00:30:38,837 --> 00:30:40,839
+Buenas tardes, damas y caballeros.
+
+572
+00:30:41,006 --> 00:30:44,760
+Bienvenidos a bordo del vuelo 1549
+de US Airways, con destino a Charlotte.
+
+573
+00:30:44,927 --> 00:30:48,055
+Lean las instrucciones de seguridad
+frente a ustedes.
+
+574
+00:30:48,222 --> 00:30:50,516
+Explica las características de seguridad
+del avión...
+
+575
+00:30:50,683 --> 00:30:52,268
+...y la ubicación y modo de uso...
+
+576
+00:30:52,434 --> 00:30:53,936
+...de la salida y de los salvavidas.
+
+577
+00:30:54,103 --> 00:30:56,730
+El almohadón del asiento
+sirve para flotar.
+
+578
+00:30:56,897 --> 00:31:00,109
+Rampa de LaGuardia, Cactus 1549.
+Listo para salir de puerta 21.
+
+579
+00:31:00,276 --> 00:31:03,612
+Cactus 1549, puerta 21 lista.
+Ubicación 28, lista para carretear.
+
+580
+00:31:11,287 --> 00:31:13,080
+Por favor, apague eso.
+
+581
+00:31:14,415 --> 00:31:15,874
+Guarde la bandeja.
+
+582
+00:31:32,808 --> 00:31:36,103
+Me encantaría salir de LaGuardia
+a tiempo alguna vez.
+
+583
+00:31:36,645 --> 00:31:39,106
+Ya sabes cómo hacer
+para salir de LaGuardia a tiempo.
+
+584
+00:31:39,273 --> 00:31:40,482
+¿Cómo?
+
+585
+00:31:40,649 --> 00:31:42,067
+Sal desde JFK.
+
+586
+00:31:42,901 --> 00:31:43,944
+Qué graciosa.
+
+587
+00:31:53,495 --> 00:31:55,456
+Revisión de combustible mínimo
+para despegue.
+
+588
+00:31:55,623 --> 00:31:56,624
+Se necesitan 19.000 libras.
+
+589
+00:31:56,790 --> 00:31:58,083
+Tenemos 21.800 a bordo.
+
+590
+00:31:58,250 --> 00:32:01,003
+Se necesitan 19.000.
+Tenemos 21.800 a bordo.
+
+591
+00:32:01,170 --> 00:32:04,173
+Cactus 1549. Pista cuatro.
+Lista para despegue.
+
+592
+00:32:04,840 --> 00:32:06,967
+Cactus 1549. Listo para despegue.
+
+593
+00:32:13,307 --> 00:32:14,808
+Interruptor de despegue.
+
+594
+00:32:14,975 --> 00:32:16,185
+Listo.
+
+595
+00:32:40,000 --> 00:32:41,126
+Velocidad positiva.
+
+596
+00:32:41,710 --> 00:32:42,961
+Tren de aterrizaje arriba.
+
+597
+00:32:43,128 --> 00:32:44,463
+ARRIBA
+ABAJO
+
+598
+00:32:44,630 --> 00:32:45,631
+Tren de aterrizaje arriba.
+
+599
+00:32:56,183 --> 00:32:57,851
+Qué linda vista del Hudson.
+
+600
+00:32:58,644 --> 00:33:01,397
+Nunca me acostumbraré
+a lo hermoso que se ve desde aquí.
+
+601
+00:33:02,231 --> 00:33:04,066
+La vida es más sencilla en el aire.
+
+602
+00:33:04,233 --> 00:33:05,901
+Creo que sí.
+
+603
+00:33:08,445 --> 00:33:09,446
+¡Aves!
+
+604
+00:33:18,080 --> 00:33:19,707
+Carajo.
+
+605
+00:33:20,249 --> 00:33:21,250
+Sí.
+
+606
+00:33:27,673 --> 00:33:29,341
+Creo que solo es turbulencia.
+
+607
+00:33:29,508 --> 00:33:30,759
+Iré a la cabina.
+
+608
+00:33:31,260 --> 00:33:32,428
+¿Qué crees que sucede?
+
+609
+00:33:34,596 --> 00:33:35,597
+Tranquilos.
+
+610
+00:33:36,056 --> 00:33:39,226
+Por favor, déjense los cinturones puestos.
+
+611
+00:33:41,895 --> 00:33:43,564
+Uno está fallando.
+
+612
+00:33:46,024 --> 00:33:48,235
+Ambos están fallando.
+
+613
+00:33:52,740 --> 00:33:53,699
+Comienzo encendido.
+
+614
+00:34:01,206 --> 00:34:02,458
+Santo cielo.
+
+615
+00:34:03,959 --> 00:34:05,127
+Iniciaré la unidad de potencia.
+
+616
+00:34:09,465 --> 00:34:11,300
+Ajústense los cinturones.
+
+617
+00:34:11,467 --> 00:34:13,427
+-Los cinturones.
+-Ajústense los cinturones.
+
+618
+00:34:13,594 --> 00:34:15,429
+Ajústense los cinturones.
+
+619
+00:34:17,806 --> 00:34:19,141
+Cinturones de seguridad.
+
+620
+00:34:23,061 --> 00:34:25,647
+-¿Qué crees que haya sido?
+-Creo que fueron pájaros.
+
+621
+00:34:26,565 --> 00:34:28,567
+-Entonces regresaremos a LaGuardia.
+-Sí.
+
+622
+00:34:29,735 --> 00:34:32,821
+Saca el manual.
+Pérdida de impulso de ambos motores.
+
+623
+00:34:33,322 --> 00:34:35,491
+Mayday.  Aquí Cactus 1549.
+
+624
+00:34:35,657 --> 00:34:36,658
+Impactamos contra aves.
+
+625
+00:34:36,825 --> 00:34:38,660
+Manténgase a 1-5000, Delta 3-3-1.
+
+626
+00:34:38,827 --> 00:34:42,247
+Perdimos impulso de ambos motores.
+Regresaremos a LaGuardia.
+
+627
+00:34:42,414 --> 00:34:44,166
+¿Necesita regresar a LaGuardia?
+
+628
+00:34:44,750 --> 00:34:45,751
+Gire a la izquierda 2-2-0.
+
+629
+00:34:45,918 --> 00:34:46,627
+2-2-0.
+
+630
+00:34:46,794 --> 00:34:48,295
+¿Qué motor perdió?
+
+631
+00:34:48,462 --> 00:34:49,671
+Ambos motores.
+
+632
+00:34:49,838 --> 00:34:50,798
+-Supervisor.
+-¿Sí?
+
+633
+00:34:50,964 --> 00:34:52,341
+Es una emergencia.
+
+634
+00:34:55,010 --> 00:34:55,803
+¿Cuál es el informe?
+
+635
+00:34:55,969 --> 00:34:56,845
+Ambos motores.
+
+636
+00:34:57,012 --> 00:34:58,972
+-¿Qué?
+-Perdieron los dos. No tienen impulso.
+
+637
+00:35:01,683 --> 00:35:02,684
+De acuerdo.
+
+638
+00:35:02,851 --> 00:35:05,354
+Vaya a la pista 1-3 de LaGuardia.
+
+639
+00:35:05,687 --> 00:35:07,981
+Torre, detenga las salidas,
+regreso de emergencia.
+
+640
+00:35:08,148 --> 00:35:09,942
+El 1549 golpeó contra aves.
+
+641
+00:35:10,108 --> 00:35:11,985
+Perdió ambos motores.
+Regresa inmediatamente.
+
+642
+00:35:12,152 --> 00:35:12,986
+¿Qué motor?
+
+643
+00:35:13,153 --> 00:35:15,364
+Dijo que perdió ambos motores.
+
+644
+00:35:16,114 --> 00:35:17,866
+Cactus, si la conseguimos...
+
+645
+00:35:18,033 --> 00:35:19,618
+...¿quiere aterrizar en la pista 1-3?
+
+646
+00:35:21,203 --> 00:35:23,372
+Es imposible.
+Acabaremos en el Hudson.
+
+647
+00:35:25,332 --> 00:35:27,543
+Tengo un A320 que se dirige al río.
+
+648
+00:35:27,709 --> 00:35:29,378
+Cancelen los aterrizajes en LaGuardia.
+
+649
+00:35:29,545 --> 00:35:31,171
+Que la torre quede inactiva.
+
+650
+00:35:31,338 --> 00:35:32,548
+Vamos, muchachos, concéntrense.
+
+651
+00:35:32,714 --> 00:35:33,799
+Y ¿a nuestra derecha?
+
+652
+00:35:33,966 --> 00:35:36,218
+¿Hay algo en Nueva Jersey?
+¿Tal vez en Teterboro?
+
+653
+00:35:36,385 --> 00:35:39,179
+Teterboro, pido una pista.
+Cactus 1549 necesita un aeropuerto.
+
+654
+00:35:39,346 --> 00:35:40,722
+Torre Newark, ¿qué tiene?
+
+655
+00:35:40,889 --> 00:35:42,474
+Tiene la pista 2-9 lista.
+
+656
+00:35:42,641 --> 00:35:44,142
+-¿Es un aterrizaje de emergencia?
+-Sí.
+
+657
+00:35:44,309 --> 00:35:45,060
+Bien, sí.
+
+658
+00:35:45,227 --> 00:35:47,145
+A la derecha,
+tiene el aeropuerto Teterboro.
+
+659
+00:35:51,400 --> 00:35:52,693
+Carajo.
+
+660
+00:35:53,527 --> 00:35:55,237
+Les habla el Capitán.
+
+661
+00:35:55,404 --> 00:35:56,905
+Prepárense para el impacto.
+
+662
+00:35:57,072 --> 00:35:58,240
+Santo cielo.
+
+663
+00:35:58,407 --> 00:35:59,324
+¿Qué?
+
+664
+00:35:59,491 --> 00:36:01,410
+¡Sujétense!
+
+665
+00:36:01,577 --> 00:36:04,079
+¡Cabeza abajo, agáchense!
+
+666
+00:36:04,538 --> 00:36:06,707
+¡Sujétense!
+
+667
+00:36:06,874 --> 00:36:09,334
+¡Cabeza abajo, agáchense!
+
+668
+00:36:09,501 --> 00:36:11,420
+Cactus 1549, gire a la derecha 2-8-0.
+
+669
+00:36:11,587 --> 00:36:13,255
+Aterrice en la pista uno de Teterboro.
+
+670
+00:36:13,422 --> 00:36:14,590
+No será posible.
+
+671
+00:36:14,756 --> 00:36:16,258
+Acabaremos en el Hudson.
+
+672
+00:36:16,425 --> 00:36:18,218
+Disculpe. ¿Puede repetir, Cactus?
+
+673
+00:36:23,390 --> 00:36:25,767
+Cactus 1549, se perdió contacto con radar.
+
+674
+00:36:26,268 --> 00:36:27,728
+KC, ven aquí.
+
+675
+00:36:27,895 --> 00:36:30,939
+También tiene Newark a las dos en punto,
+a siete millas.
+
+676
+00:36:32,608 --> 00:36:34,192
+No vaya al río.
+
+677
+00:36:34,359 --> 00:36:35,944
+-¿Señor?
+-Conéctate.
+
+678
+00:36:39,448 --> 00:36:40,949
+Cactus 1549, si puede...
+
+679
+00:36:41,116 --> 00:36:43,577
+...tiene disponible la
+pista 2-9 de Newark.
+
+680
+00:36:43,744 --> 00:36:45,579
+A las dos en punto, a siete millas.
+
+681
+00:36:46,371 --> 00:36:47,289
+Vamos.
+
+682
+00:36:48,040 --> 00:36:49,416
+Por favor, Dios.
+
+683
+00:36:53,462 --> 00:36:54,713
+Lo siento, Patrick.
+
+684
+00:36:54,880 --> 00:36:57,299
+Se dirige a Newark, lo sé.
+Solo está concentrándose.
+
+685
+00:36:57,466 --> 00:36:58,258
+Patty.
+
+686
+00:36:58,425 --> 00:36:59,801
+Va a comunicarse.
+
+687
+00:36:59,968 --> 00:37:01,720
+Se dirige a Teterboro.
+
+688
+00:37:01,887 --> 00:37:03,805
+Necesitamos otros ojos y oídos.
+
+689
+00:37:04,306 --> 00:37:06,808
+Atención a todas las aeronaves
+cerca de GW.
+
+690
+00:37:08,894 --> 00:37:12,648
+Cuando superemos este obstáculo,
+veremos el buque  Intrepid.
+
+691
+00:37:12,814 --> 00:37:14,733
+Tenemos un A320
+en aterrizaje de emergencia.
+
+692
+00:37:14,900 --> 00:37:18,487
+Cactus 1549 está a nivel bajo
+sobre el Hudson.
+
+693
+00:37:18,654 --> 00:37:22,324
+Aquí helicóptero 1-6-7,
+Mike Tango. Lo veo.
+
+694
+00:37:22,491 --> 00:37:23,992
+Hay un helicóptero que lo ve.
+
+695
+00:37:24,159 --> 00:37:26,078
+Me quedare aquí.
+
+696
+00:37:26,244 --> 00:37:27,746
+Está volando.
+
+697
+00:37:28,622 --> 00:37:30,791
+Se dirige a Newark, a siete millas.
+
+698
+00:37:30,958 --> 00:37:32,501
+Son solo siete millas.
+
+699
+00:37:33,502 --> 00:37:36,672
+Cactus 1549, aquí control de salida.
+
+700
+00:37:36,838 --> 00:37:38,840
+Preparados, ¿me copia?
+
+701
+00:37:39,591 --> 00:37:41,259
+Se va a estrellar.
+
+702
+00:37:42,135 --> 00:37:44,012
+Cactus 1549, ¿me copia?
+
+703
+00:37:44,179 --> 00:37:46,348
+¡Carajo! ¡Se va a estrellar!
+
+704
+00:37:46,515 --> 00:37:48,100
+Se estrellará contra el agua.
+
+705
+00:37:49,476 --> 00:37:51,853
+-KC, toma su lugar.
+-Sí.
+
+706
+00:37:57,150 --> 00:37:58,819
+Vendrán a realizar controles.
+
+707
+00:37:58,986 --> 00:38:02,030
+Análisis de aliento, de orina,
+lo de rutina.
+
+708
+00:38:02,531 --> 00:38:04,491
+Se lo oía muy tranquilo.
+
+709
+00:38:05,534 --> 00:38:07,995
+Cuando mencionó el Hudson, no le creí.
+
+710
+00:38:09,329 --> 00:38:11,206
+No puede ser real.
+
+711
+00:38:12,207 --> 00:38:14,876
+La gente no sobrevive un amerizaje, Henry.
+
+712
+00:38:19,631 --> 00:38:23,552
+Asciende.
+
+713
+00:38:23,719 --> 00:38:25,053
+Vamos a impactar.
+
+714
+00:38:36,023 --> 00:38:37,524
+Será mejor que corte.
+
+715
+00:38:39,067 --> 00:38:40,652
+Lo siento mucho.
+
+716
+00:38:40,819 --> 00:38:41,820
+Te amo.
+
+717
+00:38:43,488 --> 00:38:45,198
+Sí. Tengo que colgar.
+
+718
+00:38:56,043 --> 00:38:58,837
+Acababa de despegar
+del aeropuerto LaGuardia de Nueva York...
+
+719
+00:38:59,004 --> 00:39:00,922
+...con destino a Charlotte,
+Carolina del Norte...
+
+720
+00:39:01,089 --> 00:39:02,924
+...cuando un desastre...
+
+721
+00:39:03,091 --> 00:39:06,094
+...golpeó al vuelo 1549 de US Airways.
+
+722
+00:39:06,428 --> 00:39:10,182
+Se cree que una bandada de pájaros
+golpeó contra ambos motores.
+
+723
+00:39:10,348 --> 00:39:11,725
+El piloto enseguida supo...
+
+724
+00:39:11,892 --> 00:39:13,935
+...que no podría volver al aeropuerto.
+
+725
+00:39:14,102 --> 00:39:16,063
+Con pocas opciones para elegir...
+
+726
+00:39:16,229 --> 00:39:19,191
+...supo que solo podría aterrizar
+en el río Hudson.
+
+727
+00:39:30,952 --> 00:39:33,080
+Pero decidir aterrizar en el Hudson...
+
+728
+00:39:33,246 --> 00:39:35,082
+...era una gran incógnita.
+
+729
+00:39:35,248 --> 00:39:37,209
+¿Ha tenido problemas es casa últimamente?
+
+730
+00:39:37,375 --> 00:39:39,961
+¿Por qué lo hiciste, Sully?
+¿Aterrizar sobre el agua?
+
+731
+00:39:40,128 --> 00:39:42,214
+Hiciste lo que pudiste,
+y fue más que suficiente.
+
+732
+00:39:42,380 --> 00:39:46,051
+Todas las simulaciones mostraron
+que era posible regresar.
+
+733
+00:39:46,218 --> 00:39:48,136
+El motor izquierdo funcionaba al ralentí.
+
+734
+00:39:48,303 --> 00:39:51,973
+Tenían suficiente altitud y velocidad
+para regresar con éxito a LaGuardia.
+
+735
+00:39:52,140 --> 00:39:54,059
+¿No fue lo más peligroso?
+
+736
+00:40:18,333 --> 00:40:20,460
+Aquí Tasty 1-1.
+Aborte prueba de bombardeo.
+
+737
+00:40:20,627 --> 00:40:22,254
+Tengo un problema de vuelo de emergencia.
+
+738
+00:40:22,420 --> 00:40:23,755
+Dos, sígame.
+
+739
+00:40:23,922 --> 00:40:25,966
+Copiado. Dos siguiéndolo.
+
+740
+00:40:26,133 --> 00:40:26,842
+CAPITÁN CHESLEY SULLENBERGER
+
+741
+00:40:27,008 --> 00:40:27,843
+Parece algo de hidráulica.
+
+742
+00:40:28,009 --> 00:40:29,511
+Señor, ¿tendremos que eyectarnos?
+
+743
+00:40:29,678 --> 00:40:32,013
+No, puedo volar.
+Haré una prueba de control.
+
+744
+00:40:32,806 --> 00:40:34,099
+Busca la lista de control.
+
+745
+00:40:34,266 --> 00:40:35,517
+La tenemos, señor.
+
+746
+00:40:35,684 --> 00:40:37,185
+Aumentaré el impulso. Quiero altitud.
+
+747
+00:40:37,352 --> 00:40:38,520
+Sujétate, vamos a ascender.
+
+748
+00:40:42,691 --> 00:40:45,527
+Torre Nellis, aquí Tasty 1-1
+con emergencia de vuelo.
+
+749
+00:40:45,694 --> 00:40:46,653
+Necesitamos descenso recto.
+
+750
+00:40:47,821 --> 00:40:48,864
+Copiado, Tasty 1-1.
+
+751
+00:40:49,030 --> 00:40:51,449
+Gire a la izquierda 2-0-0 a la pista tres.
+
+752
+00:40:51,616 --> 00:40:53,785
+Es imposible. Repito,
+necesito un descenso recto.
+
+753
+00:40:54,202 --> 00:40:56,788
+Bien. Continúe derecho a la pista 2-1.
+
+754
+00:40:56,955 --> 00:40:58,373
+Dos-1, Tasty 1-1.
+
+755
+00:41:01,376 --> 00:41:03,044
+Dos, reduzco velocidad.
+
+756
+00:41:03,211 --> 00:41:05,046
+Realice examen de daños.
+
+757
+00:41:12,220 --> 00:41:14,973
+Uno, luce en buen estado,
+pero sigue largando humo.
+
+758
+00:41:15,140 --> 00:41:17,225
+Copiado, Dos. Me acerco, pista 2-1.
+
+759
+00:41:18,143 --> 00:41:20,395
+Uno, sigo atrás.
+
+760
+00:41:28,695 --> 00:41:31,031
+Veo la pista. ¿Dirección?
+
+761
+00:41:31,198 --> 00:41:33,533
+Hacia 0-2-0. A cinco millas.
+
+762
+00:41:33,825 --> 00:41:35,744
+Bien. Tren de aterrizaje en tres.
+
+763
+00:41:40,415 --> 00:41:42,167
+Tasty 1-1, revise velocidad.
+
+764
+00:41:42,334 --> 00:41:44,169
+Parece que viene con mucha velocidad.
+
+765
+00:41:44,336 --> 00:41:46,087
+Torre, con velocidad mantengo el control.
+
+766
+00:41:46,254 --> 00:41:47,714
+Evito que se detenga.
+
+767
+00:41:51,426 --> 00:41:53,929
+Uno, controle dirección.
+No llegará a la pista.
+
+768
+00:41:54,095 --> 00:41:54,930
+Yo me ocupo.
+
+769
+00:41:55,722 --> 00:41:57,224
+Lo voy a descender.
+
+770
+00:42:14,950 --> 00:42:17,202
+Ese sí que fue un aterrizaje, señor.
+
+771
+00:42:17,369 --> 00:42:19,454
+No creí que lo lograríamos.
+
+772
+00:42:48,733 --> 00:42:50,402
+Comenzaré a cobrarles por esto, ¿sí?
+
+773
+00:42:50,568 --> 00:42:51,319
+Por favor.
+
+774
+00:42:51,486 --> 00:42:52,237
+¿Me oyeron?
+
+775
+00:42:52,570 --> 00:42:53,947
+-Gracias, Pete.
+-Gracias. ¿Hay nueces?
+
+776
+00:42:55,657 --> 00:42:56,992
+-Hola.
+-Hola.
+
+777
+00:42:57,158 --> 00:42:59,119
+Dígame si quiere algo.
+
+778
+00:42:59,286 --> 00:43:01,496
+Pero lo que aún cuesta creer...
+
+779
+00:43:01,663 --> 00:43:04,332
+...es que hayan sobrevivido todos...
+
+780
+00:43:04,499 --> 00:43:06,501
+...incluso dos bebés
+que encontraron en un bote...
+
+781
+00:43:06,668 --> 00:43:07,669
+Los 155 a bordo sobrevivieron
+
+782
+00:43:07,836 --> 00:43:08,837
+Oiga...
+
+783
+00:43:10,839 --> 00:43:11,840
+¿Es usted?
+
+784
+00:43:12,007 --> 00:43:14,301
+-¿Es el piloto? ¿Sully?
+-Sí.
+
+785
+00:43:14,467 --> 00:43:16,177
+-Es usted, ¿cierto?
+-Sí.
+
+786
+00:43:16,594 --> 00:43:18,471
+Un gusto conocerlo.
+
+787
+00:43:19,931 --> 00:43:21,850
+Lo que hizo el otro día fue increíble.
+
+788
+00:43:22,017 --> 00:43:23,143
+Realmente impresionante.
+
+789
+00:43:23,310 --> 00:43:24,311
+Sí, es un héroe.
+
+790
+00:43:24,477 --> 00:43:26,521
+Es un placer conocerlo.
+
+791
+00:43:26,688 --> 00:43:28,189
+Inventamos un trago en su honor...
+
+792
+00:43:28,356 --> 00:43:29,941
+...después del evento. ¿Verdad, Johnny?
+
+793
+00:43:30,108 --> 00:43:31,860
+Así es. De hecho, beberé uno.
+
+794
+00:43:33,320 --> 00:43:34,112
+¡El Sully!
+
+795
+00:43:35,488 --> 00:43:37,032
+Es una medida de vodka Grey Goose...
+
+796
+00:43:38,700 --> 00:43:40,327
+...con un toque de agua.
+
+797
+00:43:40,493 --> 00:43:41,369
+Con un toque de agua.
+
+798
+00:43:45,540 --> 00:43:46,708
+Oiga.
+
+799
+00:43:47,500 --> 00:43:49,127
+Por el 15 de enero.
+
+800
+00:43:49,961 --> 00:43:50,795
+El mejor día del año.
+
+801
+00:43:51,546 --> 00:43:52,380
+-Sully.
+-Sully.
+
+802
+00:43:57,719 --> 00:43:58,678
+Mira, Pete.
+
+803
+00:43:58,845 --> 00:44:01,056
+Sully está aquí y ahí.
+
+804
+00:44:01,222 --> 00:44:03,558
+¡Diablos, Pete! Está en todas partes.
+
+805
+00:44:04,392 --> 00:44:05,393
+¡Sí!
+
+806
+00:44:05,560 --> 00:44:06,686
+¡Sully!
+
+807
+00:44:08,855 --> 00:44:10,815
+Es un verdadero héroe. ¿Lo sabe?
+
+808
+00:44:20,075 --> 00:44:22,243
+Avanza, Paulie. Te veo en el uno.
+
+809
+00:44:22,410 --> 00:44:23,244
+De acuerdo.
+
+810
+00:44:29,501 --> 00:44:32,670
+Hay 21 personas a bordo.
+Los informes indican hielo cerca de GW.
+
+811
+00:44:32,837 --> 00:44:34,589
+-Gracias. Copiado.
+-Bien.
+
+812
+00:44:34,756 --> 00:44:37,175
+Hay 21 en el TJ, salgo de Midtown,
+desde el siete.
+
+813
+00:44:49,145 --> 00:44:50,146
+POLICÍA DE NUEVA YORK
+UNIDAD AERONÁUTICA
+
+814
+00:44:50,313 --> 00:44:51,314
+Increíble.
+
+815
+00:44:51,481 --> 00:44:52,982
+No puedo creer que te atrevas a decir eso.
+
+816
+00:44:53,149 --> 00:44:55,026
+Es una ofensa para la ciudad.
+
+817
+00:44:55,402 --> 00:44:57,445
+Lo repetiré.
+Dennis Eckersley es sin duda...
+
+818
+00:44:57,612 --> 00:44:59,739
+...el mejor lanzador
+suplente de la historia.
+
+819
+00:44:59,906 --> 00:45:01,282
+¿Te encandiló cómo mueve la pierna?
+
+820
+00:45:01,449 --> 00:45:03,284
+¿Es eso? ¿O es el bigote?
+
+821
+00:45:03,451 --> 00:45:05,453
+Estás celoso
+de que nunca haya sido un Yankee.
+
+822
+00:45:05,620 --> 00:45:06,538
+¿Celoso?
+
+823
+00:45:07,122 --> 00:45:07,956
+Sí.
+
+824
+00:45:29,978 --> 00:45:31,312
+Pasemos a la página siete...
+
+825
+00:45:44,492 --> 00:45:46,453
+¡Sujétense!
+
+826
+00:45:46,619 --> 00:45:47,579
+¡Cabeza abajo, agáchense!
+
+827
+00:45:47,745 --> 00:45:49,330
+Yo lo sostendré.
+
+828
+00:45:49,497 --> 00:45:50,665
+-¡Sujétense!
+-Sí, lo sostendré.
+
+829
+00:45:50,832 --> 00:45:52,000
+De acuerdo.
+
+830
+00:45:52,167 --> 00:45:54,002
+¡Cabeza abajo, agáchense!
+
+831
+00:45:54,169 --> 00:45:56,296
+¡Sujétense!
+
+832
+00:45:56,754 --> 00:45:58,590
+-¡Cabeza abajo, agáchense!
+-No sobreviviremos.
+
+833
+00:45:58,756 --> 00:45:59,591
+Está bien.
+
+834
+00:45:59,757 --> 00:46:00,842
+¡Sujétense!
+
+835
+00:46:01,009 --> 00:46:02,302
+Te quiero, mamá.
+
+836
+00:46:02,469 --> 00:46:04,846
+-¡Cabeza abajo!
+-Al cielo y a las estrellas...
+
+837
+00:46:05,013 --> 00:46:06,848
+-...y de vuelta.
+-Y de vuelta.
+
+838
+00:46:07,015 --> 00:46:09,684
+¡Cabeza abajo, agáchense!
+
+839
+00:46:35,043 --> 00:46:36,461
+¿Qué hacemos, querida?
+
+840
+00:46:51,142 --> 00:46:52,310
+Santo cielo.
+
+841
+00:46:56,648 --> 00:46:57,732
+Evacúen.
+
+842
+00:47:00,360 --> 00:47:01,069
+Evacúen.
+
+843
+00:47:02,362 --> 00:47:03,738
+Tomen los chalecos salvavidas.
+
+844
+00:47:03,905 --> 00:47:05,573
+Abriremos las puertas anteriores.
+
+845
+00:47:14,374 --> 00:47:15,833
+¡Se está inundando aquí atrás!
+
+846
+00:47:16,000 --> 00:47:17,418
+¡Rob Kolodjay!
+
+847
+00:47:17,585 --> 00:47:19,546
+-¡Papá!
+-¡Muévanse!
+
+848
+00:47:21,548 --> 00:47:24,425
+Las salidas posteriores no funcionan.
+
+849
+00:47:24,592 --> 00:47:27,011
+¡Usen las salidas de las alas!
+
+850
+00:47:27,178 --> 00:47:29,430
+¡Colóquense los chalecos salvavidas!
+
+851
+00:47:39,357 --> 00:47:41,359
+¡Vamos, salgan!
+
+852
+00:47:43,236 --> 00:47:44,445
+Avancen.
+
+853
+00:47:44,612 --> 00:47:46,239
+-Puerta derecha o izquierda.
+-Jeff.
+
+854
+00:47:46,406 --> 00:47:47,865
+Está atrás, ¿lo ves?
+
+855
+00:47:48,283 --> 00:47:49,576
+¡Papá!
+
+856
+00:47:58,876 --> 00:48:00,295
+-Avancen.
+-¡Salte!
+
+857
+00:48:02,714 --> 00:48:05,258
+Señor, ¡evacúe ahora mismo!
+
+858
+00:48:10,471 --> 00:48:11,973
+Sheila, el bote no se abrió.
+
+859
+00:48:16,936 --> 00:48:18,479
+Señor, ¡regrese!
+
+860
+00:48:19,731 --> 00:48:20,982
+Tranquilos. Estarán bien.
+
+861
+00:48:21,149 --> 00:48:22,483
+Los botes esperan.
+
+862
+00:48:27,322 --> 00:48:28,656
+Vamos.
+
+863
+00:48:28,823 --> 00:48:30,074
+¡De prisa!
+
+864
+00:48:30,241 --> 00:48:31,909
+Estará frío afuera. Tomen esto.
+
+865
+00:48:32,076 --> 00:48:32,827
+Tengan.
+
+866
+00:48:32,994 --> 00:48:34,746
+Estará frío afuera.
+
+867
+00:48:37,165 --> 00:48:39,000
+-Despacio.
+-Tienen que evacuar.
+
+868
+00:48:39,167 --> 00:48:41,169
+Primero los pies. Con calma.
+
+869
+00:48:41,336 --> 00:48:43,004
+-Hay mucho lugar.
+-Vamos.
+
+870
+00:48:47,592 --> 00:48:49,844
+Bien. Ya pueden saltar.
+
+871
+00:49:06,486 --> 00:49:08,196
+Santo cielo. ¿Es combustible?
+
+872
+00:49:09,364 --> 00:49:10,531
+Tenemos que saltar.
+
+873
+00:49:10,948 --> 00:49:12,200
+¡No, espera!
+
+874
+00:49:22,877 --> 00:49:24,003
+¿Ves eso?
+
+875
+00:49:24,170 --> 00:49:26,381
+Sí. Santo cielo, es un avión.
+
+876
+00:49:26,547 --> 00:49:28,883
+Coloca la escalera de emergencias
+de inmediato.
+
+877
+00:49:29,050 --> 00:49:30,134
+De acuerdo.
+
+878
+00:49:30,468 --> 00:49:31,552
+Carajo.
+
+879
+00:49:32,387 --> 00:49:33,638
+Mayday.
+
+880
+00:49:33,805 --> 00:49:36,349
+Guardia Costera de Nueva York,
+canal 1-6, Thomas Jefferson.
+
+881
+00:49:36,516 --> 00:49:39,644
+Hay un avión de pasajeros en el río norte.
+
+882
+00:49:39,811 --> 00:49:42,063
+Estamos en camino. Les informaremos.
+
+883
+00:49:43,189 --> 00:49:44,565
+¡Vamos!
+
+884
+00:50:00,081 --> 00:50:02,583
+Jimmy, ¡Jeff sigue en el avión!
+
+885
+00:50:03,751 --> 00:50:04,585
+¡No podemos dejarlo!
+
+886
+00:50:04,836 --> 00:50:06,421
+¡Robbie!
+
+887
+00:50:06,587 --> 00:50:08,756
+Robbie, la tripulación lo ayudará, ¿sí?
+
+888
+00:50:08,923 --> 00:50:10,216
+-Lo ayudarán.
+-¡Sigue ahí!
+
+889
+00:50:10,383 --> 00:50:11,676
+Va a estar bien.
+
+890
+00:50:11,843 --> 00:50:13,010
+Va a estar bien.
+
+891
+00:50:13,344 --> 00:50:16,055
+Estoy bien, mamá.
+
+892
+00:50:19,434 --> 00:50:20,727
+-¡Mamá!
+-Déjame.
+
+893
+00:50:20,893 --> 00:50:22,770
+¡Sigan avanzando!
+
+894
+00:50:22,937 --> 00:50:24,564
+Sigan las instrucciones.
+
+895
+00:50:24,731 --> 00:50:26,566
+-Está bien.
+-Hay agua atrás.
+
+896
+00:50:26,733 --> 00:50:28,109
+-Estamos bien.
+-Vamos. ¡Salgan!
+
+897
+00:50:28,276 --> 00:50:30,611
+Uno tras otro. Sigan avanzando.
+
+898
+00:50:30,778 --> 00:50:32,280
+Por aquí. Yo la ayudaré.
+
+899
+00:50:32,447 --> 00:50:33,906
+-Sal de aquí, cariño.
+-Por aquí.
+
+900
+00:50:34,073 --> 00:50:34,866
+Vamos. No puede moverse.
+
+901
+00:50:35,032 --> 00:50:35,783
+-Señor.
+-¿Sí?
+
+902
+00:50:35,950 --> 00:50:36,701
+-¿Puede ayudarnos?
+-Aquí.
+
+903
+00:50:37,285 --> 00:50:39,787
+Aquí hay un flotador. Tómelo.
+
+904
+00:50:40,621 --> 00:50:42,790
+Sigan avanzando.
+
+905
+00:50:42,957 --> 00:50:44,751
+Por las alas.
+
+906
+00:50:46,085 --> 00:50:48,421
+Si tienen chaleco, colóquenselo.
+
+907
+00:50:48,796 --> 00:50:51,090
+Barcos cerca del  Intrepid, avión caído.
+
+908
+00:50:51,257 --> 00:50:54,302
+Hay pasajeros en las alas.
+Actúen con precaución.
+
+909
+00:50:59,223 --> 00:51:00,725
+Tranquilos, van a salir todos.
+
+910
+00:51:05,730 --> 00:51:06,731
+Avancen.
+
+911
+00:51:13,905 --> 00:51:14,906
+¡Vamos!
+
+912
+00:51:15,948 --> 00:51:16,783
+¡Vamos!
+
+913
+00:51:24,332 --> 00:51:26,000
+Cúbranle las piernas con una manta.
+
+914
+00:51:26,167 --> 00:51:27,668
+Necesita un torniquete.
+
+915
+00:51:27,835 --> 00:51:29,796
+Vas a estar bien, cariño. Despacio.
+
+916
+00:51:30,254 --> 00:51:31,506
+Despacio. Una manta.
+
+917
+00:51:32,340 --> 00:51:34,801
+Cúbranle la pierna con una manta.
+Con presión.
+
+918
+00:51:36,511 --> 00:51:37,804
+Está muy frío aquí afuera.
+
+919
+00:51:41,432 --> 00:51:43,351
+Traigan los botiquines a la proa...
+
+920
+00:51:43,518 --> 00:51:45,269
+...y más chalecos salvavidas.
+
+921
+00:51:45,520 --> 00:51:47,438
+¡Estamos aquí!
+
+922
+00:51:50,483 --> 00:51:52,151
+Está bien. Ya estamos aquí.
+
+923
+00:51:57,865 --> 00:51:59,158
+Dame un conteo, Víctor.
+
+924
+00:51:59,325 --> 00:52:00,701
+De acuerdo.
+
+925
+00:52:02,203 --> 00:52:03,162
+Tres...
+
+926
+00:52:03,830 --> 00:52:04,872
+Dos...
+
+927
+00:52:06,374 --> 00:52:08,042
+Estamos bien.
+
+928
+00:52:09,627 --> 00:52:11,128
+Vamos, amigo.
+
+929
+00:52:13,214 --> 00:52:15,508
+Quédate ahí, bebé. Vamos.
+
+930
+00:52:15,675 --> 00:52:16,884
+Tranquilos. Con calma.
+
+931
+00:52:19,637 --> 00:52:21,556
+Vamos. De a uno.
+
+932
+00:52:23,558 --> 00:52:25,393
+Los vamos a sacar a todos.
+
+933
+00:52:57,758 --> 00:53:00,761
+Aquí,  Yogi Berra.
+Estamos a 30 segundos.
+
+934
+00:53:00,928 --> 00:53:04,724
+Con el agua a dos grados
+y una sensación térmica de -20...
+
+935
+00:53:04,891 --> 00:53:07,768
+...a los pasajeros sobrevivientes
+del vuelo 1549...
+
+936
+00:53:07,935 --> 00:53:10,271
+...les quedan minutos de vida.
+
+937
+00:53:10,438 --> 00:53:13,107
+Estamos a cinco. Vemos la aeronave.
+
+938
+00:53:18,446 --> 00:53:19,280
+Deme la mano.
+
+939
+00:53:19,447 --> 00:53:21,616
+Si alguien tiene problemas, espere abajo.
+
+940
+00:53:21,782 --> 00:53:24,452
+Viene más ayuda en camino, ¿sí?
+
+941
+00:53:30,791 --> 00:53:32,293
+POLICÍA DE NUEVA YORK
+
+942
+00:53:38,299 --> 00:53:39,800
+Aguarda.
+
+943
+00:53:46,057 --> 00:53:47,892
+¡Cincuenta metros, vamos!
+
+944
+00:54:02,740 --> 00:54:03,824
+¿Estás bien?
+
+945
+00:54:03,991 --> 00:54:05,952
+Te tengo. Estarás bien, ¿sí?
+
+946
+00:54:06,160 --> 00:54:06,953
+Te tengo.
+
+947
+00:54:09,789 --> 00:54:11,332
+¿Queda alguien? Salgan.
+
+948
+00:54:11,499 --> 00:54:13,084
+Capitán, ¡regrese!
+
+949
+00:54:13,250 --> 00:54:14,627
+¡Salgan!
+
+950
+00:54:19,340 --> 00:54:21,133
+Tenemos que irnos ahora.
+
+951
+00:54:30,518 --> 00:54:31,268
+¡Capitán!
+
+952
+00:54:32,687 --> 00:54:35,106
+Capitán, ¡tenemos que irnos!
+
+953
+00:54:35,272 --> 00:54:37,274
+¡Tenemos que salir del avión, ahora mismo!
+
+954
+00:54:47,994 --> 00:54:51,163
+Bien, salgan. Iré detrás de ustedes.
+
+955
+00:55:04,802 --> 00:55:06,554
+Sully, tenemos que irnos.
+
+956
+00:55:25,990 --> 00:55:28,826
+Están todos bien. Hay ayuda en camino.
+
+957
+00:55:30,703 --> 00:55:33,539
+Hay 26 pasajeros
+en camino al puerto Imperial.
+
+958
+00:55:33,706 --> 00:55:35,499
+Rescatamos 19, van al muelle 81.
+
+959
+00:55:35,666 --> 00:55:39,086
+Tenemos 24 pasajeros a bordo,
+en camino al puerto Imperial.
+
+960
+00:55:39,253 --> 00:55:41,255
+Quienes hayan sobrevivido de milagro...
+
+961
+00:55:41,422 --> 00:55:43,549
+...a la caída del cielo
+al helado río Hudson...
+
+962
+00:55:43,716 --> 00:55:46,761
+...tienen a los 300 mejores oficiales
+de Nueva York al rescate.
+
+963
+00:55:46,927 --> 00:55:50,181
+La única pregunta que queda es:
+¿Será demasiado tarde?
+
+964
+00:55:50,347 --> 00:55:52,933
+En Manhattan, Bobby Cuza, New York One.
+
+965
+00:55:53,100 --> 00:55:54,727
+-Vamos, señor. Deme la mano.
+-Sujétese.
+
+966
+00:55:54,894 --> 00:55:56,937
+Deme la mano, señor. Está bien.
+
+967
+00:55:57,104 --> 00:55:58,522
+Lo tenemos.
+
+968
+00:56:00,232 --> 00:56:01,901
+-Las manos.
+-Hay que darle calor.
+
+969
+00:56:02,359 --> 00:56:03,944
+Tráele una manta, rápido.
+
+970
+00:56:11,702 --> 00:56:13,370
+Creí que moriría.
+
+971
+00:56:13,954 --> 00:56:16,040
+Nadie morirá hoy.
+
+972
+00:56:20,419 --> 00:56:21,712
+Deme la mano.
+
+973
+00:56:28,219 --> 00:56:30,554
+Eso es, Capitán. Por aquí.
+
+974
+00:56:31,972 --> 00:56:34,475
+-Denos la mano, señor.
+-Sully, sujétate.
+
+975
+00:56:36,143 --> 00:56:37,645
+-Sube.
+-Deme la mano.
+
+976
+00:56:43,317 --> 00:56:45,236
+¿Nos traen más mantas?
+
+977
+00:56:45,402 --> 00:56:46,320
+Gracias.
+
+978
+00:56:46,487 --> 00:56:48,739
+-Muchas gracias.
+-De nada.
+
+979
+00:56:49,240 --> 00:56:50,282
+Hagan espacio.
+
+980
+00:56:50,449 --> 00:56:51,450
+De nada.
+
+981
+00:57:13,305 --> 00:57:14,348
+¿Hola?
+
+982
+00:57:14,515 --> 00:57:16,308
+Quería decirte que estoy bien.
+
+983
+00:57:16,475 --> 00:57:18,352
+Qué bien. ¿Vienes en el de las 5:50?
+
+984
+00:57:18,519 --> 00:57:19,645
+Hubo un problema.
+
+985
+00:57:20,437 --> 00:57:22,857
+Pero estoy bien, no tengo ni un rasguño.
+
+986
+00:57:23,315 --> 00:57:24,483
+Enciende la televisión.
+
+987
+00:57:24,859 --> 00:57:27,027
+¿Para qué quieres que la encienda?
+
+988
+00:57:27,361 --> 00:57:28,696
+Lorrie, no puedo hablar ahora.
+
+989
+00:57:28,863 --> 00:57:31,031
+Te llamaré desde el muelle
+cuando todo se calme.
+
+990
+00:57:32,533 --> 00:57:35,035
+Tuve que aterrizar sobre el Hudson.
+
+991
+00:57:36,370 --> 00:57:38,539
+Sully, no comprendo.
+
+992
+00:57:38,956 --> 00:57:42,376
+Te amo, estoy bien.
+Dile a las niñas que estoy bien.
+
+993
+00:57:44,378 --> 00:57:46,005
+Tengo que cortar.
+
+994
+00:57:48,132 --> 00:57:49,717
+Niñas, enciendan la televisión.
+
+995
+00:57:50,843 --> 00:57:52,052
+ÚLTIMO MOMENTO
+
+996
+00:57:52,553 --> 00:57:54,388
+Se realiza el rescate de los pasajeros...
+
+997
+00:57:54,555 --> 00:57:57,892
+...de un vuelo de US Airways
+que se estrelló en el Hudson...
+
+998
+00:57:58,058 --> 00:58:00,561
+-Los pasajeros están siendo rescatados.
+-Santo cielo.
+
+999
+00:58:16,410 --> 00:58:18,287
+CUERPO DE BOMBEROS DE NUEVA YORK
+
+1000
+00:58:22,249 --> 00:58:25,753
+Si tienen la ropa mojada,
+quítensela y cúbranse con las mantas.
+
+1001
+00:58:33,260 --> 00:58:36,263
+CRUZ ROJA ESTADOUNIDENSE
+
+1002
+00:58:36,430 --> 00:58:38,432
+Va a estar bien. ¿Sí, Lucille?
+
+1003
+00:58:38,599 --> 00:58:41,018
+La voy a llevar a la ambulancia.
+
+1004
+00:58:43,938 --> 00:58:46,273
+Tal vez ya esté aquí.
+Quizás llegó antes que nosotros.
+
+1005
+00:58:46,815 --> 00:58:49,485
+¡Hay muchos botes! ¡Jeff!
+
+1006
+00:58:52,488 --> 00:58:53,280
+¡Sully!
+
+1007
+00:58:53,447 --> 00:58:54,490
+¡Dan!
+
+1008
+00:58:58,160 --> 00:59:01,830
+Dan, dime cuántos heridos hay
+y la gravedad, necesito un recuento.
+
+1009
+00:59:01,997 --> 00:59:04,625
+Son 155. Entre pasajeros y tripulación.
+
+1010
+00:59:04,792 --> 00:59:06,293
+Bien. ¿Cómo estás?
+
+1011
+00:59:06,460 --> 00:59:09,004
+Responderé esa pregunta
+cuando lleguemos a 155.
+
+1012
+00:59:09,171 --> 00:59:10,297
+De acuerdo.
+
+1013
+00:59:10,464 --> 00:59:12,132
+Cariño, soy yo.
+
+1014
+00:59:13,300 --> 00:59:15,469
+Algo así. No iré a casa esta noche.
+
+1015
+00:59:17,304 --> 00:59:19,974
+Sherri, no puedo creer
+que esté hablando contigo.
+
+1016
+00:59:26,480 --> 00:59:29,149
+Capitán, vine a llevarlo
+con el alcalde Bloomberg...
+
+1017
+00:59:29,316 --> 00:59:30,985
+...y con el comisario Raymond Kelly.
+
+1018
+00:59:31,151 --> 00:59:32,820
+Si el Alcalde quiere saludarme, que venga.
+
+1019
+00:59:32,987 --> 00:59:33,988
+Aún estamos trabajando.
+
+1020
+00:59:34,154 --> 00:59:36,365
+Sully, yo puedo continuar el recuento.
+
+1021
+00:59:37,157 --> 00:59:37,992
+Jeff.
+
+1022
+00:59:38,158 --> 00:59:40,160
+Jeff, necesito un recuento.
+
+1023
+00:59:40,327 --> 00:59:41,578
+No es posible hacerlo aquí.
+
+1024
+00:59:42,329 --> 00:59:43,205
+Jeff tiene razón.
+
+1025
+00:59:43,372 --> 00:59:45,249
+Ponte ropa seca antes de que te congeles.
+
+1026
+00:59:45,416 --> 00:59:48,085
+Capitán, y ¿si el Alcalde
+y el Comisario vienen aquí?
+
+1027
+00:59:48,252 --> 00:59:50,170
+Dan, como era un vuelo local...
+
+1028
+00:59:50,337 --> 00:59:51,672
+No tenemos un manifiesto.
+
+1029
+00:59:51,839 --> 00:59:54,508
+Tendremos que buscar la información
+de pasajeros uno por uno.
+
+1030
+00:59:54,675 --> 00:59:56,010
+-¿Puedes ayudar?
+-Sí.
+
+1031
+00:59:56,176 --> 00:59:57,678
+Llamaré a John Carey para el recuento.
+
+1032
+00:59:58,220 --> 01:00:00,848
+Escucha. Ya hiciste suficiente.
+Deja que me encargue.
+
+1033
+01:00:12,443 --> 01:00:13,444
+¿Jeff?
+
+1034
+01:00:13,610 --> 01:00:14,528
+¡Papá!
+
+1035
+01:00:14,695 --> 01:00:15,779
+Estoy bien.
+
+1036
+01:00:15,946 --> 01:00:17,948
+Estaba en la otra ala.
+Nos trajeron a Jersey.
+
+1037
+01:00:18,365 --> 01:00:19,783
+No te veía.
+
+1038
+01:00:19,950 --> 01:00:21,368
+No te encontraba.
+
+1039
+01:00:21,535 --> 01:00:23,287
+Te oí gritar mi nombre.
+
+1040
+01:00:24,580 --> 01:00:26,373
+Te respondí. Tal vez el río...
+
+1041
+01:00:26,874 --> 01:00:27,875
+No lo sé. ¿Estás bien?
+
+1042
+01:00:28,042 --> 01:00:29,293
+Te quiero, hijo.
+
+1043
+01:00:31,086 --> 01:00:32,713
+También te quiero.
+
+1044
+01:00:34,381 --> 01:00:36,050
+¿Puedes creer que estemos vivos?
+
+1045
+01:00:37,968 --> 01:00:39,720
+El avión se estrelló...
+
+1046
+01:00:39,887 --> 01:00:41,430
+...¡en el río!
+
+1047
+01:00:42,056 --> 01:00:43,474
+¿Es una broma?
+
+1048
+01:00:47,686 --> 01:00:48,687
+Es increíble.
+
+1049
+01:01:06,288 --> 01:01:08,999
+Jamás estuve tan feliz
+de estar en Nueva York.
+
+1050
+01:01:21,261 --> 01:01:22,096
+Hola, Patty.
+
+1051
+01:01:22,262 --> 01:01:23,597
+El supervisor me envió por ti.
+
+1052
+01:01:23,764 --> 01:01:25,182
+Están todos como locos.
+
+1053
+01:01:25,349 --> 01:01:27,601
+-¿No vas a venir?
+-Creo que no te enteraste.
+
+1054
+01:01:27,768 --> 01:01:30,187
+Perdí contacto con Cactus 1549
+en el Hudson.
+
+1055
+01:01:30,938 --> 01:01:32,272
+Creo que tú no te enteraste.
+
+1056
+01:01:32,439 --> 01:01:34,108
+¡Aterrizó al maldito!
+
+1057
+01:01:34,650 --> 01:01:35,651
+¿Qué?
+
+1058
+01:01:35,818 --> 01:01:38,278
+Los rescataron a todos. ¡Es un milagro!
+
+1059
+01:01:38,445 --> 01:01:40,280
+Creí que los había perdido.
+
+1060
+01:01:40,447 --> 01:01:42,533
+-Hay que poner un televisor aquí.
+-Sin duda.
+
+1061
+01:01:45,035 --> 01:01:47,204
+¿Me dice las pulsaciones?
+
+1062
+01:01:47,788 --> 01:01:49,289
+Son de 110.
+
+1063
+01:01:50,124 --> 01:01:52,000
+Mis pulsaciones en descanso son de 55.
+
+1064
+01:01:52,167 --> 01:01:53,377
+Tener 110...
+
+1065
+01:01:54,211 --> 01:01:55,504
+...no es bueno.
+
+1066
+01:01:55,671 --> 01:01:58,215
+Tiene razón. 110 no es bueno.
+
+1067
+01:01:58,382 --> 01:02:01,677
+Después de lo que vivió,
+110 es extraordinario.
+
+1068
+01:02:01,844 --> 01:02:03,637
+¿Cómo está Doreen?
+
+1069
+01:02:03,804 --> 01:02:05,222
+Sufrió un corte profundo.
+
+1070
+01:02:05,389 --> 01:02:07,015
+Se quedará uno o dos días para tratarla.
+
+1071
+01:02:07,182 --> 01:02:08,308
+Pero ¿va a recuperarse?
+
+1072
+01:02:08,475 --> 01:02:10,853
+Le quedará una cicatriz
+y una gran anécdota.
+
+1073
+01:02:11,019 --> 01:02:12,020
+Aunque nadie le va a creer.
+
+1074
+01:02:12,187 --> 01:02:14,481
+Yo mismo no puedo creerlo
+y estoy frente a usted.
+
+1075
+01:02:14,648 --> 01:02:16,316
+Aterrizó en el Hudson
+y no tiene un raspón.
+
+1076
+01:02:16,483 --> 01:02:17,526
+Arnie.
+
+1077
+01:02:18,902 --> 01:02:21,196
+El sindicato traerá a los más importantes.
+
+1078
+01:02:23,198 --> 01:02:24,533
+Hablé con Dan Britt, Sully.
+
+1079
+01:02:25,659 --> 01:02:26,743
+Tenemos el recuento.
+
+1080
+01:02:27,911 --> 01:02:29,204
+Son 155.
+
+1081
+01:02:31,874 --> 01:02:33,167
+Ciento cincuenta y cinco.
+
+1082
+01:02:33,333 --> 01:02:34,501
+Es oficial.
+
+1083
+01:02:34,710 --> 01:02:36,712
+-Son 155.
+-Son 155.
+
+1084
+01:02:40,883 --> 01:02:42,176
+Son 155.
+
+1085
+01:02:42,885 --> 01:02:44,511
+Gracias, Arnie.
+
+1086
+01:03:16,376 --> 01:03:18,253
+-Hola, Carl.
+-Jeff.
+
+1087
+01:03:19,379 --> 01:03:20,756
+-Sully.
+-Carl.
+
+1088
+01:03:20,923 --> 01:03:22,633
+Toda una hazaña lograste hoy.
+
+1089
+01:03:22,799 --> 01:03:23,884
+Aquí estamos.
+
+1090
+01:03:24,051 --> 01:03:25,928
+Es todo lo que sé por el momento.
+
+1091
+01:03:26,386 --> 01:03:29,598
+Ella es la Srta. May, trabaja en el hotel.
+Quiere hablar con ustedes.
+
+1092
+01:03:29,765 --> 01:03:30,807
+No les robaré tiempo, señores.
+
+1093
+01:03:30,974 --> 01:03:33,727
+El hotel y yo prometemos
+darles privacidad.
+
+1094
+01:03:33,894 --> 01:03:36,396
+Si hay algo que pueda hacer...
+
+1095
+01:03:36,563 --> 01:03:39,733
+De ser posible, me gustaría
+que laven en seco mi uniforme hoy.
+
+1096
+01:03:39,900 --> 01:03:41,401
+Es la única ropa que tengo.
+
+1097
+01:03:41,568 --> 01:03:42,444
+¿Lavar en seco?
+
+1098
+01:03:42,611 --> 01:03:44,238
+Si es demasiado pedir por la hora...
+
+1099
+01:03:44,404 --> 01:03:45,572
+¿Es broma?
+
+1100
+01:03:45,739 --> 01:03:48,408
+Capitán Sullenberger,
+le daría el hotel entero de ser posible.
+
+1101
+01:03:51,620 --> 01:03:52,329
+Bien.
+
+1102
+01:03:53,413 --> 01:03:55,582
+Muchas gracias, Evelyn.
+
+1103
+01:03:55,749 --> 01:03:57,501
+-Lo que sea por Sully.
+-Está bien.
+
+1104
+01:03:57,668 --> 01:03:59,127
+Que tengan buen día.
+
+1105
+01:04:01,588 --> 01:04:02,923
+¿Qué fue eso?
+
+1106
+01:04:03,090 --> 01:04:05,300
+Te abrazó una desconocida.
+
+1107
+01:04:06,677 --> 01:04:08,178
+Vamos, Sully.
+
+1108
+01:04:08,345 --> 01:04:10,347
+¿Cuándo fue la última vez...
+
+1109
+01:04:10,514 --> 01:04:12,599
+...que alguien aterrizó un
+avión en el agua...
+
+1110
+01:04:13,100 --> 01:04:14,434
+...y todos sobrevivieron?
+
+1111
+01:04:16,937 --> 01:04:17,938
+Eso mismo.
+
+1112
+01:04:18,355 --> 01:04:20,816
+Tengo crema y hojas de afeitar...
+
+1113
+01:04:20,983 --> 01:04:22,025
+...pasta dental.
+
+1114
+01:04:23,527 --> 01:04:25,195
+Y ropa nueva.
+
+1115
+01:04:26,780 --> 01:04:28,824
+¿Creíste que éramos ninjas?
+
+1116
+01:04:28,991 --> 01:04:30,659
+Kmart era el único lugar abierto.
+
+1117
+01:04:30,826 --> 01:04:33,287
+Son las 10:00 de la noche en Queens.
+No hay nada más.
+
+1118
+01:04:33,453 --> 01:04:34,621
+Sí.
+
+1119
+01:04:36,123 --> 01:04:37,124
+Sully.
+
+1120
+01:04:37,874 --> 01:04:39,626
+¿Por qué sigues con el uniforme?
+
+1121
+01:04:40,460 --> 01:04:41,461
+No lo sé.
+
+1122
+01:04:41,628 --> 01:04:43,297
+Escuchen. Ha sido un largo día.
+
+1123
+01:04:43,463 --> 01:04:45,215
+¿Por qué no descansan?
+
+1124
+01:04:45,382 --> 01:04:49,219
+Mike Cleary vendrá en la mañana
+a ver cómo están.
+
+1125
+01:04:50,053 --> 01:04:52,139
+-Gracias, Carl.
+-Gracias a ti, Capitán.
+
+1126
+01:04:52,973 --> 01:04:55,309
+Hacía tiempo que no teníamos
+noticias así de buenas.
+
+1127
+01:04:56,810 --> 01:04:58,478
+Sobre todo con relación a un avión.
+
+1128
+01:05:08,322 --> 01:05:09,740
+Hasta luego, Sully.
+
+1129
+01:05:22,419 --> 01:05:27,424
+UN RETRASO ES
+MEJOR QUE UN DESASTRE
+
+1130
+01:05:32,179 --> 01:05:35,515
+Los funcionarios repiten
+que fue el momento justo.
+
+1131
+01:05:35,682 --> 01:05:38,852
+El momento justo
+de los buzos de la policía...
+
+1132
+01:05:39,019 --> 01:05:41,021
+...de los capitanes de los ferris...
+
+1133
+01:05:41,188 --> 01:05:45,359
+...y del inexplicable
+momento justo del piloto.
+
+1134
+01:05:45,525 --> 01:05:48,862
+El capitán "Sully" Sullenberger
+se convirtió en un segundo...
+
+1135
+01:05:49,029 --> 01:05:51,406
+...en alguien que será recordado
+por siempre.
+
+1136
+01:05:51,573 --> 01:05:52,616
+Soy Kristine Johnson...
+
+1137
+01:05:52,783 --> 01:05:53,742
+El momento justo.
+
+1138
+01:05:53,909 --> 01:05:55,702
+...en vivo desde el río Hudson.
+
+1139
+01:05:55,869 --> 01:05:57,788
+New York One Minute. Hay un nuevo video...
+
+1140
+01:05:57,954 --> 01:06:01,041
+...del vuelo 1549 cuando
+aterrizaba sobre el Hudson.
+
+1141
+01:06:01,208 --> 01:06:04,044
+Mientras tanto, buscan el motor del avión.
+
+1142
+01:06:06,880 --> 01:06:08,423
+Oye, Sully, déjeme...
+
+1143
+01:06:15,597 --> 01:06:17,057
+Vamos, responde.
+
+1144
+01:06:17,724 --> 01:06:18,892
+¡Responde!
+
+1145
+01:06:19,726 --> 01:06:21,645
+Larry, oirán la grabación en dos días.
+
+1146
+01:06:21,812 --> 01:06:23,605
+¿Qué tan rápido me harías un favor?
+
+1147
+01:06:23,980 --> 01:06:24,731
+¿Sully?
+
+1148
+01:06:24,898 --> 01:06:28,443
+Sé que Airbus hará simulaciones
+del S22 en la fábrica.
+
+1149
+01:06:28,610 --> 01:06:30,487
+Pero será la semana próxima en Toulouse.
+
+1150
+01:06:30,654 --> 01:06:32,239
+¿Puedes hacer que las reprogramen?
+
+1151
+01:06:32,406 --> 01:06:34,950
+-Es la 1:30 de la mañana.
+-Necesito que lo hagas...
+
+1152
+01:06:35,117 --> 01:06:38,620
+...antes de oír las grabaciones.
+Antes de completar el testimonio.
+
+1153
+01:06:38,787 --> 01:06:39,996
+¿Por qué?
+
+1154
+01:06:40,664 --> 01:06:43,583
+Tengo derecho a ver las simulaciones
+y presiento que...
+
+1155
+01:06:43,750 --> 01:06:47,087
+...con pilotos humanos,
+los resultados serán diferentes.
+
+1156
+01:06:47,254 --> 01:06:49,631
+Y ¿si muestran los mismos resultados?
+
+1157
+01:06:50,966 --> 01:06:53,135
+Si es así, yo mismo te daré mis alas.
+
+1158
+01:06:53,301 --> 01:06:54,761
+Hay que estar en el momento justo.
+
+1159
+01:06:54,928 --> 01:06:56,805
+Puedes lograr lo que sea
+si no estás apurado.
+
+1160
+01:06:56,972 --> 01:06:58,765
+No podría estar más de acuerdo.
+
+1161
+01:06:58,932 --> 01:07:01,268
+Oiremos la grabación el miércoles.
+Faltan 36 horas.
+
+1162
+01:07:01,435 --> 01:07:02,769
+¿Puedes lograrlo?
+
+1163
+01:07:02,936 --> 01:07:05,480
+Lo intentaré.
+Tendré que hacer muchas llamadas.
+
+1164
+01:07:05,647 --> 01:07:08,442
+Ya son las 7:30 en Francia,
+será mejor que comiences.
+
+1165
+01:07:08,608 --> 01:07:10,527
+Gracias, Larry.
+
+1166
+01:07:12,988 --> 01:07:21,288
+DEPTO. DE TRANSPORTE
+ADMINISTRACIÓN FEDERAL DE AVIACIÓN
+
+1167
+01:07:29,629 --> 01:07:30,380
+Hola, Lorrie.
+
+1168
+01:07:30,547 --> 01:07:33,633
+Hola. Lamento molestarte
+antes de la audiencia.
+
+1169
+01:07:33,800 --> 01:07:36,219
+Cariño, ¿qué ocurre?
+
+1170
+01:07:37,512 --> 01:07:40,223
+Me acabo de dar cuenta...
+
+1171
+01:07:41,224 --> 01:07:43,226
+...por primera vez, que había...
+
+1172
+01:07:44,144 --> 01:07:48,148
+Que había 155 personas en el avión,
+y tú eras una de ellas.
+
+1173
+01:07:49,524 --> 01:07:51,401
+Casi te perdemos.
+
+1174
+01:07:52,027 --> 01:07:55,030
+Pero no fue así. Aquí estoy.
+
+1175
+01:07:56,656 --> 01:07:58,492
+¿Cómo lo soportas?
+
+1176
+01:07:58,658 --> 01:08:00,160
+Lo soporto.
+
+1177
+01:08:00,327 --> 01:08:02,204
+Por favor, dime que acabará pronto.
+
+1178
+01:08:02,704 --> 01:08:04,331
+Acabará pronto.
+
+1179
+01:08:04,498 --> 01:08:05,248
+De acuerdo.
+
+1180
+01:08:05,665 --> 01:08:06,750
+Te amo.
+
+1181
+01:08:06,917 --> 01:08:08,335
+Yo también.
+
+1182
+01:08:08,502 --> 01:08:10,670
+Te llamaré cuando terminen.
+
+1183
+01:08:14,549 --> 01:08:16,676
+JUNTA NACIONAL
+DE SEGURIDAD EN EL TRANSPORTE
+
+1184
+01:08:17,594 --> 01:08:21,598
+SALA DE AUDIENCIAS
+
+1185
+01:08:39,366 --> 01:08:41,201
+-Sully.
+-Vamos, Larry.
+
+1186
+01:08:51,962 --> 01:08:54,297
+-Buenos días, Sully.
+-Jeff.
+
+1187
+01:08:54,923 --> 01:08:56,550
+Bienvenidos, damas y caballeros.
+
+1188
+01:08:56,716 --> 01:08:57,884
+Me llamo Charles Porter.
+
+1189
+01:08:58,051 --> 01:08:59,427
+La Junta Nacional
+de Seguridad en el Transporte...
+
+1190
+01:08:59,594 --> 01:09:00,428
+CAPITÁN Chesley Sullenberger
+PRIMER OFICIAL Jeff Skiles
+
+1191
+01:09:00,595 --> 01:09:03,056
+...me asignó esta audiencia pública.
+
+1192
+01:09:03,223 --> 01:09:05,058
+Tenemos mucho material para analizar.
+
+1193
+01:09:05,600 --> 01:09:08,270
+Pero antes de pasar
+a la grabación de la cabina...
+
+1194
+01:09:08,436 --> 01:09:10,313
+...la cual oiremos por primera vez...
+
+1195
+01:09:10,480 --> 01:09:11,898
+...con ustedes, caballeros.
+
+1196
+01:09:12,065 --> 01:09:15,485
+A pedido del capitán Sullenberger
+y del sindicato...
+
+1197
+01:09:15,652 --> 01:09:17,904
+...Airbus accedió a unírsenos
+vía satélite...
+
+1198
+01:09:18,071 --> 01:09:20,073
+...a las simulaciones
+de vuelo con pilotos de hoy.
+
+1199
+01:09:20,240 --> 01:09:21,908
+Cargue el enlace, por favor.
+
+1200
+01:09:22,742 --> 01:09:24,411
+Solo son simulaciones, Sully.
+
+1201
+01:09:24,578 --> 01:09:26,913
+No me harán cambiar de opinión
+sobre lo que pasó.
+
+1202
+01:09:27,581 --> 01:09:29,082
+Tal vez cambie las de ellos.
+
+1203
+01:09:38,925 --> 01:09:39,926
+Aves.
+
+1204
+01:09:41,845 --> 01:09:43,471
+Falla el número uno. También el dos.
+
+1205
+01:09:43,638 --> 01:09:44,806
+Piloto automático apagado.
+
+1206
+01:09:45,307 --> 01:09:46,266
+Piloto apagado.
+
+1207
+01:09:46,433 --> 01:09:47,267
+Director de vuelo apagado.
+
+1208
+01:09:47,434 --> 01:09:48,685
+Director de vuelo apagado.
+
+1209
+01:09:48,852 --> 01:09:51,605
+LaGuardia, aquí Cactus 1549,
+doble falla de motor.
+
+1210
+01:09:51,771 --> 01:09:53,106
+Debemos regresar al aeropuerto.
+
+1211
+01:09:53,273 --> 01:09:55,942
+Giraré a la izquierda
+para volver a LaGuardia 1-3.
+
+1212
+01:09:56,109 --> 01:09:57,986
+Activaré el indicador de aproximación.
+
+1213
+01:09:58,695 --> 01:10:00,280
+Está activado.
+
+1214
+01:10:00,447 --> 01:10:01,781
+Pista 1-3.
+
+1215
+01:10:03,992 --> 01:10:05,869
+Descenso en dirección.
+
+1216
+01:10:06,786 --> 01:10:08,705
+-Flaps dos.
+-Flaps dos.
+
+1217
+01:10:09,956 --> 01:10:11,625
+Ritmo de descenso 900.
+
+1218
+01:10:14,711 --> 01:10:16,463
+Demasiado bajo, flaps.
+
+1219
+01:10:16,963 --> 01:10:18,340
+Está bajo.
+
+1220
+01:10:18,506 --> 01:10:20,008
+Demasiado bajo, flaps.
+
+1221
+01:10:20,175 --> 01:10:23,386
+Cuarenta, 30, 20...
+
+1222
+01:10:30,894 --> 01:10:34,064
+Aterrizaje exitoso en
+LaGuardia, pista 1-3.
+
+1223
+01:10:35,315 --> 01:10:36,650
+Que conste...
+
+1224
+01:10:36,816 --> 01:10:39,819
+...que los pilotos y las simulaciones
+llegaron al mismo resultado.
+
+1225
+01:10:40,820 --> 01:10:43,031
+Intentemos en Teterboro, por favor.
+
+1226
+01:10:44,157 --> 01:10:45,825
+Cargue la segunda prueba.
+
+1227
+01:10:50,413 --> 01:10:51,498
+Aves.
+
+1228
+01:10:56,252 --> 01:10:57,879
+Dame dirección 3-1-0.
+
+1229
+01:10:58,046 --> 01:10:59,589
+Dirección 3-1-0.
+
+1230
+01:11:01,675 --> 01:11:03,218
+Te daré la dirección a Teterboro.
+
+1231
+01:11:03,385 --> 01:11:04,678
+A Teterboro.
+
+1232
+01:11:12,185 --> 01:11:13,186
+Mil.
+
+1233
+01:11:13,853 --> 01:11:15,021
+Flaps dos.
+
+1234
+01:11:15,188 --> 01:11:16,398
+Flaps dos.
+
+1235
+01:11:21,736 --> 01:11:23,530
+Demasiado cerca del suelo.
+
+1236
+01:11:28,201 --> 01:11:32,205
+Cincuenta, 40, 30, 20...
+
+1237
+01:11:35,917 --> 01:11:38,378
+Aterrizaje exitoso en
+Teterboro, pista 1-9.
+
+1238
+01:11:42,549 --> 01:11:46,386
+Diferentes aeropuertos, pistas,
+dos aterrizajes exitosos.
+
+1239
+01:11:47,887 --> 01:11:50,932
+Solo representamos
+lo que nos dijo la computadora.
+
+1240
+01:11:51,725 --> 01:11:55,061
+Muchas personas intervinieron
+para realizar esto.
+
+1241
+01:11:58,231 --> 01:12:00,900
+Honestamente, no sé cuál es el objetivo.
+
+1242
+01:12:01,401 --> 01:12:03,570
+¿Ahora podemos hablar en serio?
+
+1243
+01:12:05,321 --> 01:12:06,406
+¿Disculpe?
+
+1244
+01:12:06,573 --> 01:12:08,116
+Hemos oído sobre las simulaciones...
+
+1245
+01:12:08,283 --> 01:12:10,827
+...y ahora vemos simulaciones.
+
+1246
+01:12:10,994 --> 01:12:13,163
+Pero no puedo creer...
+
+1247
+01:12:14,080 --> 01:12:18,293
+...que aún no hayan considerado
+el factor humano.
+
+1248
+01:12:18,752 --> 01:12:22,005
+Las simulaciones con humanos muestran
+que podían volver al aeropuerto.
+
+1249
+01:12:22,422 --> 01:12:23,757
+No es así.
+
+1250
+01:12:24,424 --> 01:12:27,093
+Los pilotos no actuaban
+como seres humanos...
+
+1251
+01:12:27,260 --> 01:12:29,763
+...como personas que viven
+la situación por primera vez.
+
+1252
+01:12:29,929 --> 01:12:31,514
+Tal vez no reaccionen como usted.
+
+1253
+01:12:31,681 --> 01:12:33,266
+Luego del impacto contra las aves...
+
+1254
+01:12:33,433 --> 01:12:34,976
+...regresan al aeropuerto.
+
+1255
+01:12:35,143 --> 01:12:37,187
+Como en las simulaciones por computadora.
+
+1256
+01:12:37,353 --> 01:12:38,271
+Correcto.
+
+1257
+01:12:38,438 --> 01:12:41,775
+Sabían dónde girar y hacia
+dónde dirigirse.
+
+1258
+01:12:41,941 --> 01:12:44,778
+No realizaron los controles.
+No encendieron la unidad de potencia.
+
+1259
+01:12:44,944 --> 01:12:47,197
+Tenían los mismos parámetros que usted.
+
+1260
+01:12:47,363 --> 01:12:48,990
+Nadie nos advirtió.
+
+1261
+01:12:50,200 --> 01:12:51,117
+Nadie dijo...
+
+1262
+01:12:51,284 --> 01:12:55,789
+..."Perderán ambos motores
+a la menor altitud jamás vista.
+
+1263
+01:12:56,456 --> 01:12:57,540
+"Pero estén tranquilos.
+
+1264
+01:12:57,707 --> 01:13:00,126
+"Giren a la izquierda hacia LaGuardia...
+
+1265
+01:13:00,293 --> 01:13:02,545
+..."como si fueran a comprar leche".
+
+1266
+01:13:03,171 --> 01:13:06,049
+Tuvimos una falla doble de motor
+a 2.800 pies...
+
+1267
+01:13:06,216 --> 01:13:08,384
+...seguida de un amerizaje...
+
+1268
+01:13:08,551 --> 01:13:11,137
+...con 155 almas a bordo.
+
+1269
+01:13:11,304 --> 01:13:15,141
+Nadie jamás se entrenó
+para un problema semejante.
+
+1270
+01:13:15,308 --> 01:13:16,351
+Nadie.
+
+1271
+01:13:17,310 --> 01:13:20,688
+El aterrizaje en Teterboro,
+con un ángulo de giro irreal...
+
+1272
+01:13:20,855 --> 01:13:23,149
+...no éramos los Thunderbirds.
+
+1273
+01:13:23,691 --> 01:13:25,985
+¿Cuántas veces el piloto
+practicó la maniobra...
+
+1274
+01:13:26,152 --> 01:13:28,238
+...antes de realizarla?
+
+1275
+01:13:29,531 --> 01:13:32,700
+No dudo de los pilotos. Son buenos.
+
+1276
+01:13:33,827 --> 01:13:35,662
+Pero sin duda, recibieron instrucciones...
+
+1277
+01:13:35,829 --> 01:13:38,832
+...de dirigirse al aeropuerto
+luego de chocar contra las aves.
+
+1278
+01:13:39,332 --> 01:13:42,335
+No dieron tiempo para analizar
+ni tomar decisiones.
+
+1279
+01:13:42,502 --> 01:13:46,506
+Estas simulaciones están desprovistas
+de toda humanidad.
+
+1280
+01:13:47,382 --> 01:13:51,719
+¿Cuánto tiempo pasaron los pilotos
+planeando esta situación?
+
+1281
+01:13:51,886 --> 01:13:53,429
+¿Estas simulaciones?
+
+1282
+01:13:56,683 --> 01:13:59,018
+Si buscan un error humano...
+
+1283
+01:14:00,436 --> 01:14:02,230
+...hagan que sea humano.
+
+1284
+01:14:07,193 --> 01:14:09,279
+Esto no fue un juego de video.
+
+1285
+01:14:09,445 --> 01:14:11,197
+Era un asunto de vida o muerte.
+
+1286
+01:14:11,739 --> 01:14:13,908
+Sully tiene razón.
+Eso llevaría algunos segundos.
+
+1287
+01:14:14,075 --> 01:14:16,536
+Pregunte cuántas veces lo practicaron.
+
+1288
+01:14:17,912 --> 01:14:18,913
+Diecisiete.
+
+1289
+01:14:25,086 --> 01:14:26,796
+¿Diecisiete?
+
+1290
+01:14:28,047 --> 01:14:30,383
+El piloto que aterrizó en Teterboro...
+
+1291
+01:14:30,550 --> 01:14:33,553
+...pudo practicar 17 veces...
+
+1292
+01:14:33,720 --> 01:14:36,389
+...antes de la simulación
+que acabamos de ver.
+
+1293
+01:14:41,060 --> 01:14:43,813
+Se le otorgarán 35 segundos
+como tiempo de reacción.
+
+1294
+01:14:45,481 --> 01:14:47,734
+Treinta y cinco segundos
+no son suficientes.
+
+1295
+01:14:48,276 --> 01:14:50,945
+Solo tuvimos 208 segundos en total...
+
+1296
+01:14:51,905 --> 01:14:53,239
+...así que los aceptaré.
+
+1297
+01:14:53,656 --> 01:14:54,908
+Cargue el enlace.
+
+1298
+01:14:55,074 --> 01:14:56,451
+Regreso a LaGuardia.
+
+1299
+01:14:56,618 --> 01:14:59,162
+Ahora con 35 segundos extra
+como tiempo de respuesta.
+
+1300
+01:15:04,334 --> 01:15:05,251
+Aves.
+
+1301
+01:15:05,418 --> 01:15:06,252
+Las vi.
+
+1302
+01:15:06,419 --> 01:15:08,296
+-Dame 35 segundos.
+-Treinta y cinco segundos.
+
+1303
+01:15:15,929 --> 01:15:17,013
+Se terminó el tiempo.
+
+1304
+01:15:17,180 --> 01:15:18,348
+Aquí vamos.
+
+1305
+01:15:19,766 --> 01:15:21,017
+Vector de dirección de vuelo.
+
+1306
+01:15:26,606 --> 01:15:27,815
+En dirección a la 1-3.
+
+1307
+01:15:27,982 --> 01:15:28,816
+De acuerdo.
+
+1308
+01:15:29,317 --> 01:15:30,526
+Activa confirmación.
+
+1309
+01:15:30,693 --> 01:15:32,820
+Bien. Estás confirmado.
+
+1310
+01:15:34,989 --> 01:15:36,783
+Nos dirigimos al aeropuerto.
+
+1311
+01:15:45,458 --> 01:15:46,709
+Atención, obstáculo.
+
+1312
+01:15:47,627 --> 01:15:49,128
+Atención, obstáculo.
+
+1313
+01:15:49,462 --> 01:15:51,839
+Estamos a siete millas de la pista.
+
+1314
+01:15:53,800 --> 01:15:55,510
+Atención, obstáculo.
+
+1315
+01:15:55,969 --> 01:15:57,553
+Terreno.
+
+1316
+01:15:58,638 --> 01:15:59,806
+Ascienda.
+
+1317
+01:16:07,855 --> 01:16:09,691
+Demasiado cerca del suelo.
+
+1318
+01:16:10,149 --> 01:16:12,819
+Vamos muy rápido. ¿Quieres los flaps?
+
+1319
+01:16:13,569 --> 01:16:14,988
+Demasiado cerca del suelo.
+
+1320
+01:16:15,154 --> 01:16:16,322
+No, no acciones los flaps.
+
+1321
+01:16:18,032 --> 01:16:19,742
+Demasiado cerca del suelo.
+
+1322
+01:16:24,205 --> 01:16:28,209
+Cincuenta, 40, 30, 20...
+
+1323
+01:16:41,764 --> 01:16:43,433
+Probemos con Teterboro.
+
+1324
+01:16:45,518 --> 01:16:46,769
+Cargue el enlace, por favor.
+
+1325
+01:16:50,857 --> 01:16:51,733
+Aves.
+
+1326
+01:16:51,899 --> 01:16:53,693
+Piloto automático
+y director de vuelo apagados.
+
+1327
+01:16:53,860 --> 01:16:54,610
+Recuento de tiempo.
+
+1328
+01:16:54,777 --> 01:16:56,237
+-Treinta y cinco segundos.
+-Sí, 35.
+
+1329
+01:16:58,364 --> 01:17:00,033
+Falla de ambos motores.
+
+1330
+01:17:04,537 --> 01:17:05,371
+Gira.
+
+1331
+01:17:05,747 --> 01:17:06,748
+De acuerdo.
+
+1332
+01:17:08,875 --> 01:17:10,710
+Veamos si llegamos.
+
+1333
+01:17:15,089 --> 01:17:16,299
+Dirección 2-9-8.
+
+1334
+01:17:16,466 --> 01:17:17,925
+¿Puedes ver Teterboro?
+
+1335
+01:17:18,092 --> 01:17:19,260
+Sí.
+
+1336
+01:17:23,556 --> 01:17:25,058
+Vamos muy bajo.
+
+1337
+01:17:27,935 --> 01:17:29,729
+Atención, obstáculo.
+
+1338
+01:17:30,563 --> 01:17:31,898
+Ascienda.
+
+1339
+01:17:41,824 --> 01:17:43,951
+No lo lograremos.
+
+1340
+01:18:04,514 --> 01:18:07,266
+¿Alguien necesita ver más simulaciones?
+
+1341
+01:18:11,104 --> 01:18:13,856
+Ahora que vimos
+lo que podría haber pasado...
+
+1342
+01:18:14,023 --> 01:18:16,442
+...¿podemos oír lo que en verdad ocurrió?
+
+1343
+01:18:16,859 --> 01:18:19,821
+Analizaremos los resultados otro día.
+
+1344
+01:18:21,114 --> 01:18:22,323
+Elizabeth.
+
+1345
+01:18:22,782 --> 01:18:23,991
+Que conste...
+
+1346
+01:18:24,158 --> 01:18:27,662
+...que es la grabación de la cabina
+del vuelo 1549 de US Airways...
+
+1347
+01:18:27,829 --> 01:18:30,123
+...del 15 de enero de 2009.
+
+1348
+01:18:30,289 --> 01:18:32,708
+Señores, los auriculares.
+
+1349
+01:18:59,944 --> 01:19:00,945
+¡Aves!
+
+1350
+01:19:09,954 --> 01:19:10,830
+Sí.
+
+1351
+01:19:12,623 --> 01:19:13,624
+Uno está fallando.
+
+1352
+01:19:17,462 --> 01:19:19,755
+Ambos están fallando.
+
+1353
+01:19:24,260 --> 01:19:25,178
+Comienzo encendido.
+
+1354
+01:19:31,517 --> 01:19:32,518
+Iniciaré unidad de potencia.
+
+1355
+01:19:39,525 --> 01:19:40,818
+-Es mi aeronave.
+-Es tu aeronave.
+
+1356
+01:19:41,611 --> 01:19:42,862
+Saca el manual.
+
+1357
+01:19:43,029 --> 01:19:44,530
+Prioridad a la izquierda.
+
+1358
+01:19:44,697 --> 01:19:45,781
+Falla de ambos motores.
+
+1359
+01:19:46,282 --> 01:19:48,367
+Mayday.  Aquí Cactus 1549.
+
+1360
+01:19:48,534 --> 01:19:50,536
+Impacto de aves. Falla de ambos motores.
+
+1361
+01:19:50,703 --> 01:19:52,330
+Regresaremos a LaGuardia.
+
+1362
+01:19:52,830 --> 01:19:53,998
+¿Necesita regresar a LaGuardia?
+
+1363
+01:19:54,165 --> 01:19:55,875
+-Gire a la izquierda 2-2-0.
+-2-2-0.
+
+1364
+01:19:56,042 --> 01:19:58,169
+-¿Qué motor perdió?
+-Ambos motores.
+
+1365
+01:20:08,054 --> 01:20:10,056
+"Si hay combustible,
+modo motor, elija encendido".
+
+1366
+01:20:10,223 --> 01:20:11,682
+-Encendido.
+-Encendido.
+
+1367
+01:20:11,849 --> 01:20:13,226
+Palanca de propulsión,
+revise ralentí.
+
+1368
+01:20:13,392 --> 01:20:14,060
+Ralentí.
+
+1369
+01:20:14,393 --> 01:20:16,479
+Encendido óptimo a 300 nudos.
+
+1370
+01:20:17,230 --> 01:20:19,649
+-No tenemos eso.
+-No.
+
+1371
+01:20:21,234 --> 01:20:24,570
+Cactus 1549, si la conseguimos,
+¿quiere aterrizar en la pista 1-3?
+
+1372
+01:20:26,656 --> 01:20:28,908
+Es imposible. Acabaremos en el Hudson.
+
+1373
+01:20:30,409 --> 01:20:33,162
+Energía eléctrica de emergencia,
+generador desconectado.
+
+1374
+01:20:33,329 --> 01:20:34,914
+Conectado.
+
+1375
+01:20:35,081 --> 01:20:37,833
+Control Aéreo notificado. Squawk 7700.
+
+1376
+01:20:38,000 --> 01:20:39,669
+Transmita mensaje de emergencia.
+Lo hicimos.
+
+1377
+01:20:39,835 --> 01:20:42,505
+Cactus 1549, gire a la izquierda,
+pista 3-1.
+
+1378
+01:20:43,339 --> 01:20:44,215
+Es imposible.
+
+1379
+01:20:44,382 --> 01:20:45,925
+Bien. ¿Qué necesita para aterrizar?
+
+1380
+01:20:46,092 --> 01:20:46,926
+Cortante de viento.
+
+1381
+01:20:47,093 --> 01:20:49,053
+Computadora de dirección apagada,
+luego encendida.
+
+1382
+01:20:51,222 --> 01:20:52,390
+DOBLE FALLA DE MOTOR
+ATERRIZAJE DE EMERGENCIA
+
+1383
+01:21:02,567 --> 01:21:04,777
+Pasaron 10 segundos, Capitán. Vamos.
+
+1384
+01:21:04,944 --> 01:21:06,112
+Hable.
+
+1385
+01:21:06,279 --> 01:21:07,363
+Cactus 1549...
+
+1386
+01:21:07,530 --> 01:21:10,366
+...pista cuatro disponible,
+gire a la izquierda.
+
+1387
+01:21:10,533 --> 01:21:11,951
+No creo que lleguemos a ninguna pista.
+
+1388
+01:21:12,118 --> 01:21:14,078
+Y ¿a nuestra derecha?
+
+1389
+01:21:14,245 --> 01:21:15,746
+¿Algo en Nueva Jersey o en Teterboro?
+
+1390
+01:21:15,913 --> 01:21:17,957
+Sí. A la derecha tiene
+el aeropuerto Teterboro.
+
+1391
+01:21:18,624 --> 01:21:21,377
+Salidas de LaGuardia, tenemos
+un aterrizaje de emergencia.
+
+1392
+01:21:21,544 --> 01:21:22,962
+Torre de Teterboro. Adelante.
+
+1393
+01:21:23,129 --> 01:21:26,549
+Cactus 1549 sobre puente GW.
+Necesita volver al aeropuerto.
+
+1394
+01:21:26,716 --> 01:21:27,967
+Copiado. ¿Necesita asistencia?
+
+1395
+01:21:28,134 --> 01:21:30,261
+Sí. Impacto con aves.
+¿Está disponible la pista uno?
+
+1396
+01:21:37,476 --> 01:21:39,812
+Cactus 1549,
+¿quiere intentar ir a Teterboro?
+
+1397
+01:21:40,980 --> 01:21:41,981
+Obstáculo.
+
+1398
+01:21:49,113 --> 01:21:50,156
+Ascienda.
+
+1399
+01:21:50,323 --> 01:21:51,616
+Evite conflicto.
+
+1400
+01:21:51,782 --> 01:21:54,452
+"No enciende en 30 segundos.
+Motor uno y dos, confirme apagado".
+
+1401
+01:21:54,619 --> 01:21:55,661
+Apagados.
+
+1402
+01:21:56,495 --> 01:21:57,955
+"Espere 30 segundos".
+
+1403
+01:21:58,122 --> 01:21:59,582
+Demasiado cerca del suelo.
+
+1404
+01:22:13,179 --> 01:22:14,680
+Les habla el Capitán.
+
+1405
+01:22:15,264 --> 01:22:16,641
+Prepárense para el impacto.
+
+1406
+01:22:19,977 --> 01:22:21,187
+Quinientos...
+
+1407
+01:22:28,527 --> 01:22:32,031
+Cactus 1549, gire a la derecha 2-8-0.
+Aterrice en la pista uno de Teterboro.
+
+1408
+01:22:32,198 --> 01:22:33,491
+No será posible.
+
+1409
+01:22:33,658 --> 01:22:35,368
+Bien. ¿Qué pista quiere en Teterboro?
+
+1410
+01:22:35,534 --> 01:22:36,786
+Hazlo. Prueba el uno.
+
+1411
+01:22:36,952 --> 01:22:38,454
+Número uno.
+
+1412
+01:22:38,704 --> 01:22:40,122
+No enciende.
+
+1413
+01:22:41,207 --> 01:22:42,541
+Acabaremos en el Hudson.
+
+1414
+01:22:42,708 --> 01:22:43,542
+Demasiado cerca del suelo.
+
+1415
+01:22:43,709 --> 01:22:45,836
+Disculpe. ¿Puede repetir, Cactus?
+
+1416
+01:22:58,891 --> 01:23:00,726
+Bien, acciona los flaps.
+
+1417
+01:23:01,185 --> 01:23:02,228
+Flaps accionados.
+
+1418
+01:23:02,395 --> 01:23:03,979
+Cactus 1549, perdió contacto con radar.
+
+1419
+01:23:04,146 --> 01:23:06,899
+También tiene Newark a las dos en punto,
+a siete millas.
+
+1420
+01:23:07,066 --> 01:23:08,150
+Flaps accionados.
+
+1421
+01:23:08,317 --> 01:23:09,985
+Doscientos cincuenta pies en el aire.
+
+1422
+01:23:15,658 --> 01:23:17,910
+A 170 nudos. No hay propulsión.
+Probaré el otro.
+
+1423
+01:23:18,077 --> 01:23:18,911
+Prueba el otro.
+
+1424
+01:23:19,078 --> 01:23:20,871
+¿Sigue conectado, 1549?
+
+1425
+01:23:21,038 --> 01:23:22,373
+Ciento cincuenta nudos.
+
+1426
+01:23:22,832 --> 01:23:25,209
+-Flaps dos. ¿Quieres más?
+-No. Usemos dos.
+
+1427
+01:23:25,376 --> 01:23:28,087
+Pista 2-9 de Newark
+a las dos en punto a siete millas.
+
+1428
+01:23:28,254 --> 01:23:30,089
+¿Se te ocurre algo?
+
+1429
+01:23:30,589 --> 01:23:31,590
+No.
+
+1430
+01:23:31,757 --> 01:23:33,175
+Suelo.
+
+1431
+01:23:33,342 --> 01:23:34,593
+Ascienda.
+
+1432
+01:23:48,023 --> 01:23:49,275
+Vamos a impactar.
+
+1433
+01:23:50,860 --> 01:23:51,861
+Treinta...
+
+1434
+01:23:56,365 --> 01:23:57,116
+Veinte...
+
+1435
+01:24:36,655 --> 01:24:39,658
+Necesito hacer una pequeña pausa.
+
+1436
+01:24:53,839 --> 01:24:55,466
+¿Qué opinas?
+
+1437
+01:24:56,592 --> 01:24:59,345
+¿Después de oír la grabación?
+
+1438
+01:25:01,847 --> 01:25:03,641
+Te diré lo que opino.
+
+1439
+01:25:05,684 --> 01:25:07,269
+Estoy muy orgulloso.
+
+1440
+01:25:09,021 --> 01:25:11,857
+Y tú estuviste concentrado,
+a pesar de las distracciones.
+
+1441
+01:25:12,024 --> 01:25:13,818
+Con tanto en riesgo.
+
+1442
+01:25:16,362 --> 01:25:18,864
+Lo hicimos juntos. Fuimos un equipo.
+
+1443
+01:25:20,866 --> 01:25:22,034
+Gracias, Sully.
+
+1444
+01:25:22,451 --> 01:25:24,537
+-Hicimos nuestro trabajo.
+-Sí, lo hicimos.
+
+1445
+01:25:43,639 --> 01:25:45,641
+Estuviste bien.
+
+1446
+01:25:46,308 --> 01:25:48,727
+Bien, retomemos la audiencia.
+
+1447
+01:25:48,894 --> 01:25:50,563
+Acomódense, por favor.
+
+1448
+01:25:52,523 --> 01:25:54,066
+Tomen asiento.
+
+1449
+01:26:00,739 --> 01:26:02,867
+Es la primera vez...
+
+1450
+01:26:03,033 --> 01:26:06,912
+...que escucho
+la grabación de un accidente...
+
+1451
+01:26:07,079 --> 01:26:09,331
+...junto al capitán y al primer oficial.
+
+1452
+01:26:11,709 --> 01:26:13,210
+Es algo extraordinario.
+
+1453
+01:26:14,753 --> 01:26:17,256
+Esa no fue una simulación.
+
+1454
+01:26:18,507 --> 01:26:19,925
+No, no lo fue.
+
+1455
+01:26:21,594 --> 01:26:22,845
+Caballeros...
+
+1456
+01:26:23,387 --> 01:26:27,099
+...quiero informarles
+que encontraron el motor izquierdo.
+
+1457
+01:26:28,058 --> 01:26:30,436
+Acabamos de recibir un informe extenso.
+
+1458
+01:26:33,105 --> 01:26:34,773
+Hubo un daño importante...
+
+1459
+01:26:34,940 --> 01:26:37,443
+...en los álabes y las palas
+de los motores.
+
+1460
+01:26:37,610 --> 01:26:40,529
+Cinco palas de compresor se quebraron...
+
+1461
+01:26:40,696 --> 01:26:44,742
+...y ocho álabes de guía variables
+se perdieron.
+
+1462
+01:26:45,242 --> 01:26:47,036
+Entonces ¿no teníamos impulso?
+
+1463
+01:26:47,202 --> 01:26:48,454
+Como declaró...
+
+1464
+01:26:48,954 --> 01:26:51,123
+...estaba totalmente destruido.
+
+1465
+01:26:51,290 --> 01:26:53,542
+Los datos del ACARS eran erróneos.
+
+1466
+01:26:58,297 --> 01:27:01,091
+Quisiera hacer una acotación personal.
+
+1467
+01:27:01,717 --> 01:27:03,594
+Puedo decir con absoluta confianza...
+
+1468
+01:27:03,761 --> 01:27:06,555
+...que después de hablar
+con el resto de la tripulación...
+
+1469
+01:27:07,598 --> 01:27:10,142
+...expertos en aves,
+ingenieros aeronáuticos...
+
+1470
+01:27:10,476 --> 01:27:13,103
+...después de analizar
+todas las alternativas...
+
+1471
+01:27:13,270 --> 01:27:15,648
+...y entrevistar a todos
+los involucrados...
+
+1472
+01:27:15,981 --> 01:27:18,442
+...aún hay un interrogante
+en el resultado...
+
+1473
+01:27:19,318 --> 01:27:21,987
+...y es usted, capitán Sullenberger.
+
+1474
+01:27:22,154 --> 01:27:27,159
+Si lo sacamos de la ecuación,
+el resultado no da.
+
+1475
+01:27:28,827 --> 01:27:30,579
+No estoy de acuerdo.
+
+1476
+01:27:32,164 --> 01:27:35,000
+No fui solo yo. Fuimos todos.
+
+1477
+01:27:35,167 --> 01:27:37,962
+Fueron Jeff, Donna, Sheila, Doreen...
+
+1478
+01:27:38,796 --> 01:27:42,341
+...todos los pasajeros, los rescatistas...
+
+1479
+01:27:42,508 --> 01:27:44,802
+...los de Control Aéreo...
+
+1480
+01:27:44,969 --> 01:27:47,346
+...los del ferri y los buzos.
+
+1481
+01:27:49,473 --> 01:27:51,308
+Todos lo hicimos.
+
+1482
+01:27:52,267 --> 01:27:54,353
+Sobrevivimos.
+
+1483
+01:27:57,773 --> 01:28:01,860
+Primer oficial Skiles,
+¿quiere agregar algo?
+
+1484
+01:28:03,362 --> 01:28:05,489
+¿Habría hecho algo distinto...
+
+1485
+01:28:06,657 --> 01:28:08,325
+...de tener la oportunidad?
+
+1486
+01:28:09,368 --> 01:28:10,536
+Sí.
+
+1487
+01:28:11,161 --> 01:28:12,788
+Lo hubiese hecho en verano.
+
+1488
+01:28:26,010 --> 01:28:28,679
+EL 15 DE ENERO DE 2009,
+MÁS DE 1.200 SOCORRISTAS
+
+1489
+01:28:28,846 --> 01:28:30,305
+Y 7 FERRIS CON 130 PERSONAS A BORDO
+
+1490
+01:28:30,472 --> 01:28:32,558
+RESCATARON A LOS PASAJEROS
+Y TRIPULACIÓN DEL VUELO 1549.
+
+1491
+01:28:32,725 --> 01:28:35,811
+LOS MEJORES DE NUEVA YORK
+TRABAJARON JUNTOS.
+
+1492
+01:28:35,978 --> 01:28:38,230
+LES TOMÓ 24 MINUTOS.
+
+1493
+01:28:51,660 --> 01:28:52,911
+BASADA EN EL LIBRO
+HIGHEST DUTY
+
+1494
+01:28:53,078 --> 01:28:55,372
+POR CHESLEY "SULLY" SULLENBERGER
+Y JEFFREZ ZASLOW
+
+1495
+01:29:48,467 --> 01:29:50,135
+-7F.
+-11F.
+
+1496
+01:29:50,302 --> 01:29:52,387
+-9D.
+-1C.
+
+1497
+01:29:52,554 --> 01:29:54,765
+-25B.
+-26B.
+
+1498
+01:29:54,932 --> 01:29:56,975
+-10B.
+-9A.
+
+1499
+01:29:57,142 --> 01:30:00,062
+-13C.
+-21A y B.
+
+1500
+01:30:00,646 --> 01:30:02,314
+Ciento cincuenta y cinco es un número...
+
+1501
+01:30:02,898 --> 01:30:06,401
+...pero cuando los identificas
+con un rostro...
+
+1502
+01:30:06,568 --> 01:30:08,570
+...y no solo 155 rostros...
+
+1503
+01:30:08,737 --> 01:30:10,906
+...sino los otros rostros...
+
+1504
+01:30:11,073 --> 01:30:12,783
+...las esposas, hijas, hijos...
+
+1505
+01:30:12,950 --> 01:30:14,993
+...padres, madres, hermanos...
+
+1506
+01:30:15,494 --> 01:30:17,621
+...rápidamente se vuelve
+un número enorme.
+
+1507
+01:30:17,788 --> 01:30:19,581
+Les habla el Capitán.
+
+1508
+01:30:24,002 --> 01:30:28,757
+Hoy fue un buen día para la tripulación
+y para mí tanto como para ustedes.
+
+1509
+01:30:29,508 --> 01:30:33,804
+Y gracias a los eventos
+del 15 de enero de 2009...
+
+1510
+01:30:33,971 --> 01:30:39,434
+...sé que estaremos unidos
+en mente y corazón por siempre.
+
+1511
+01:31:34,990 --> 01:31:37,159
+Estoy a cargo de la correspondencia...
+
+1512
+01:31:37,910 --> 01:31:41,371
+...así que leo las cartas
+de la gente de todo el país...
+
+1513
+01:31:41,538 --> 01:31:45,167
+...y recibo las cartas
+que nos llegan de sus familias.
+
+1514
+01:31:45,334 --> 01:31:48,587
+Abro también las tarjetas navideñas.
+Así que quiero agradecerles...
+
+1515
+01:31:48,754 --> 01:31:51,924
+...la gratitud que le han expresado
+a nuestras familias...
+
+1516
+01:31:52,090 --> 01:31:54,426
+...y todas las cartas y tarjetas...
+
+1517
+01:31:54,593 --> 01:31:58,222
+...porque son muy importantes
+para nosotros.
+
+1518
+01:31:58,388 --> 01:31:59,723
+Muchas gracias.
+
+1519
+01:35:46,658 --> 01:35:47,659
+Spanish - LA
