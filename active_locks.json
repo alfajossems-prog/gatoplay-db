@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_60304": {
-      "node": "vps",
-      "title": "Hansel y Gretel: Cazadores de brujas",
-      "ts": 1798749527,
-      "ttl": 7200,
-      "at": "2026-12-31T20:38:47Z"
-    },
     "tmdb_253451": {
       "node": "vps",
       "title": "El instituto de los cuervos 3",
