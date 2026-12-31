@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_68179": {
-      "node": "vps",
-      "title": "Operación Escape",
-      "ts": 1798742028,
-      "ttl": 7200,
-      "at": "2026-12-31T18:33:49Z"
-    },
     "tmdb_24411": {
       "node": "vps",
       "title": "Operación Peligrosa",
