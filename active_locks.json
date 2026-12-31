@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1200320": {
-      "node": "vps",
-      "title": "Poseida en el Desierto",
-      "ts": 1798695652,
-      "ttl": 7200,
-      "at": "2026-12-31T05:40:52Z"
-    },
     "tmdb_1232667": {
       "node": "vps",
       "title": "Te extraño, te amo",
