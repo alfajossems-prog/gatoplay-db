@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1495": {
-      "node": "vps",
-      "title": "Cruzada",
-      "ts": 1798747489,
-      "ttl": 7200,
-      "at": "2026-12-31T20:04:49Z"
-    },
     "tmdb_284019": {
       "node": "vps",
       "title": "Phineas y Ferb: Misión Marvel",
