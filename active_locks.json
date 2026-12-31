@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_322240": {
-      "node": "vps",
-      "title": "Mi papá es un gato",
-      "ts": 1798741694,
-      "ttl": 7200,
-      "at": "2026-12-31T18:28:15Z"
-    },
     "tmdb_68179": {
       "node": "vps",
       "title": "Operación Escape",
