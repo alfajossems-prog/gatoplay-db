@@ -112,11 +112,11 @@
   "pause_banner_url": "https://gatoplay.icu/pause-ad.html",
   "play_smartlink_badge": "",
   "play_smartlink_title": "Iniciar reproducción",
-  "play_smartlink_desc": "Abre el anuncio patrocinado y vuelve a GatoPlay para ver este titulo. \n\nLos anuncios ayudan a Gatoplay a seguir funcionando.",
+  "play_smartlink_desc": "Abre el anuncio patrocinado y vuelve a GatoPlay para ver este titulo. \n\nLos anuncios ayudan a GatoPlay a seguir funcionando.",
   "play_smartlink_btn": "Ver anuncio y reproducir",
   "download_smartlink_badge": "DESCARGA GRATIS",
   "download_smartlink_title": "Desbloquear descarga",
-  "download_smartlink_desc": "Abre el anuncio patrocinado y vuelve a GatoPlay para iniciar tu descarga automáticamente.\n\nLos anuncios ayudan a Gatoplay a seguir funcionando.",
+  "download_smartlink_desc": "Abre el anuncio patrocinado y vuelve a GatoPlay para iniciar tu descarga automáticamente.\n\nLos anuncios ayudan a GatoPlay a seguir funcionando.",
   "download_smartlink_btn": "Ver anuncio y descargar",
   "smartlink_cancel_text": "Cancelar"
 }
