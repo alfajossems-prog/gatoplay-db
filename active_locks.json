@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_70578": {
-      "node": "vps",
-      "title": "Sin salida",
-      "ts": 1798744965,
-      "ttl": 7200,
-      "at": "2026-12-31T19:22:45Z"
-    },
     "tmdb_977294": {
       "node": "vps",
       "title": "Código Venganza",
