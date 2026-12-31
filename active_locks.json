@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1470130": {
-      "node": "vps",
-      "title": "La asistente de la morgue",
-      "ts": 1798696577,
-      "ttl": 7200,
-      "at": "2026-12-31T05:56:17Z"
-    },
     "tmdb_1628116": {
       "node": "vps",
       "title": "BTS: El regreso",
