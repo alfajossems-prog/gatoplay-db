@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1318691": {
-      "node": "vps",
-      "title": "Los Muértimer",
-      "ts": 1798770631,
-      "ttl": 7200,
-      "at": "2027-01-01T02:30:32Z"
-    },
     "tmdb_1415974": {
       "node": "vps",
       "title": "Solitaria es la noche: Los crímenes de la familia Bansal",
