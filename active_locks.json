@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_11881": {
-      "node": "vps",
-      "title": "Milagro en la calle 34",
-      "ts": 1798761076,
-      "ttl": 7200,
-      "at": "2026-12-31T23:51:16Z"
-    },
     "tmdb_81188": {
       "node": "vps",
       "title": "El Origen De Los Guardianes",
