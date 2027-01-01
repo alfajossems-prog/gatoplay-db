@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_269955": {
-      "node": "vps",
-      "title": "Peligrosa Obsesión",
-      "ts": 1798815923,
-      "ttl": 7200,
-      "at": "2027-01-01T15:05:23Z"
-    },
     "tmdb_1429750": {
       "node": "vps",
       "title": "Todos te quieren cuando has muerto",
