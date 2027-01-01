@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_9869": {
-      "node": "vps",
-      "title": "Juego de patriotas",
-      "ts": 1798815224,
-      "ttl": 7200,
-      "at": "2027-01-01T14:53:44Z"
-    },
     "tmdb_269955": {
       "node": "vps",
       "title": "Peligrosa Obsesión",
