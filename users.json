@@ -616,5 +616,23 @@
         "last_seen": 1798693205371
       }
     ]
+  },
+  {
+    "email": "jrchan26@gmail.com",
+    "name": "Jorge Rivera",
+    "password_salt": "d069fcf302d1cc75b573aba9797bb218",
+    "password_hash": "6c303950a5e74a890d7f070cd0d14f918f57a0306500f3acb3178a652cda9b77",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798769701493,
+    "devices": [
+      {
+        "device_id": "3c0a99411813df52",
+        "device_name": "SM-S906U1",
+        "last_seen": 1798769701493
+      }
+    ]
   }
 ]
