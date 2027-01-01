@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_352161": {
-      "node": "vps",
-      "title": "El clan",
-      "ts": 1798814155,
-      "ttl": 7200,
-      "at": "2027-01-01T14:35:55Z"
-    },
     "tmdb_1038627": {
       "node": "vps",
       "title": "Navidad en la granja",
