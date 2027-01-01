@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1422096": {
-      "node": "vps",
-      "title": "Good Boy: Confía en su instinto",
-      "ts": 1798796126,
-      "ttl": 7200,
-      "at": "2027-01-01T09:35:26Z"
-    },
     "tmdb_1379963": {
       "node": "vps",
       "title": "Dímelo bajito",
