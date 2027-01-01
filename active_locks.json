@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_10495": {
-      "node": "vps",
-      "title": "Karate Kid III: El desafío final",
-      "ts": 1798803033,
-      "ttl": 7200,
-      "at": "2027-01-01T11:30:33Z"
-    },
     "tmdb_643882": {
       "node": "vps",
       "title": "Intercambio de princesas 2",
