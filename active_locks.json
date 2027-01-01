@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_38843": {
-      "node": "vps",
-      "title": "Ramona y su hermana",
-      "ts": 1798803890,
-      "ttl": 7200,
-      "at": "2027-01-01T11:44:50Z"
-    },
     "tmdb_9530": {
       "node": "vps",
       "title": "Locas Vacaciones Sobre Ruedas",
