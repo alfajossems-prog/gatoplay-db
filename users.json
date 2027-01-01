@@ -634,5 +634,23 @@
         "last_seen": 1798769701493
       }
     ]
+  },
+  {
+    "email": "manuelito25800@gmail.com",
+    "name": "Manuel",
+    "password_salt": "c9e8fa76f8719372cd703a81be07b2b1",
+    "password_hash": "af498bb3f395a1e92d69e3092ee5ea210e999925493a950d49f75f886c744bd1",
+    "is_premium": false,
+    "expires_at": 0,
+    "activated_code": "",
+    "code_history": [],
+    "created_at": 1798781131295,
+    "devices": [
+      {
+        "device_id": "761f46b249a34d2b",
+        "device_name": "2602EPTC0G",
+        "last_seen": 1798781131295
+      }
+    ]
   }
 ]
