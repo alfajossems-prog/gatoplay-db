@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1379963": {
-      "node": "vps",
-      "title": "Dímelo bajito",
-      "ts": 1798796578,
-      "ttl": 7200,
-      "at": "2027-01-01T09:42:58Z"
-    },
     "tmdb_1330167": {
       "node": "vps",
       "title": "Lo Que Se Esconde Bajo el Agua",
