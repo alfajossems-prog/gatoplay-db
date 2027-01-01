@@ -13,13 +13,6 @@
       "ts": 1798767474,
       "ttl": 7200,
       "at": "2027-01-01T01:37:54Z"
-    },
-    "tmdb_88212": {
-      "node": "vps",
-      "title": "Patrulla de aterrizaje. Operación: El secreto de Santa",
-      "ts": 1798769667,
-      "ttl": 7200,
-      "at": "2027-01-01T02:14:27Z"
     }
   }
 }
