@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_116135_s03e08": {
-      "node": "vps",
-      "title": "Vikingos: Valhalla",
-      "ts": 1798822561,
-      "ttl": 7200,
-      "at": "2027-01-01T16:56:02Z"
-    },
     "tmdb_456_s36e01": {
       "node": "vps",
       "title": "Los Simpson",
