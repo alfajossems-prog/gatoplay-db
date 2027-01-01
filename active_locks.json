@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1038627": {
-      "node": "vps",
-      "title": "Navidad en la granja",
-      "ts": 1798814818,
-      "ttl": 7200,
-      "at": "2027-01-01T14:46:58Z"
-    },
     "tmdb_9869": {
       "node": "vps",
       "title": "Juego de patriotas",
