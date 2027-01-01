@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_643882": {
-      "node": "vps",
-      "title": "Intercambio de princesas 2",
-      "ts": 1798803751,
-      "ttl": 7200,
-      "at": "2027-01-01T11:42:32Z"
-    },
     "tmdb_38843": {
       "node": "vps",
       "title": "Ramona y su hermana",
