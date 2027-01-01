@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_927": {
-      "node": "vps",
-      "title": "Gremlins",
-      "ts": 1798760347,
-      "ttl": 7200,
-      "at": "2026-12-31T23:39:07Z"
-    },
     "tmdb_360920": {
       "node": "vps",
       "title": "El Grinch",
