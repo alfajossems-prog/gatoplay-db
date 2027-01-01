@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_81188": {
-      "node": "vps",
-      "title": "El Origen De Los Guardianes",
-      "ts": 1798761679,
-      "ttl": 7200,
-      "at": "2027-01-01T00:01:19Z"
-    },
     "tmdb_13187": {
       "node": "vps",
       "title": "La Navidad de Charlie Brown",
