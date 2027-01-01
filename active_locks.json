@@ -6,13 +6,6 @@
       "ts": 1798802268,
       "ttl": 7200,
       "at": "2027-01-01T11:17:49Z"
-    },
-    "tmdb_85": {
-      "node": "vps",
-      "title": "Los cazadores del arca perdida",
-      "ts": 1798802878,
-      "ttl": 7200,
-      "at": "2027-01-01T11:27:58Z"
     }
   }
 }
