@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_976893": {
-      "node": "vps",
-      "title": "Días Perfectos",
-      "ts": 1798816402,
-      "ttl": 7200,
-      "at": "2027-01-01T15:13:22Z"
-    },
     "tmdb_394759": {
       "node": "vps",
       "title": "Ovejas y Lobos",
