@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1491902": {
-      "node": "vps",
-      "title": "Nunca te rindas",
-      "ts": 1798795564,
-      "ttl": 7200,
-      "at": "2027-01-01T09:26:04Z"
-    },
     "tmdb_1407862": {
       "node": "vps",
       "title": "Fuera de foco",
