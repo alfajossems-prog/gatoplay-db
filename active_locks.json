@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_13187": {
-      "node": "vps",
-      "title": "La Navidad de Charlie Brown",
-      "ts": 1798762283,
-      "ttl": 7200,
-      "at": "2027-01-01T00:11:23Z"
-    },
     "tmdb_51052": {
       "node": "vps",
       "title": "Operación Regalo",
