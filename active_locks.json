@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_9879": {
-      "node": "vps",
-      "title": "Striptease",
-      "ts": 1798817593,
-      "ttl": 7200,
-      "at": "2027-01-01T15:33:14Z"
-    },
     "tmdb_116135_s03e06": {
       "node": "vps",
       "title": "Vikingos: Valhalla",
