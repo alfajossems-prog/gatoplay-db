@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1103437": {
-      "node": "vps",
-      "title": "No alimentes a los niños",
-      "ts": 1798766307,
-      "ttl": 7200,
-      "at": "2027-01-01T01:18:28Z"
-    },
     "tmdb_12193": {
       "node": "vps",
       "title": "Ni en tu casa ni en la mía",
