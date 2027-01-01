@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1507275": {
-      "node": "vps",
-      "title": "PAW Patrol especial de Navidad",
-      "ts": 1798769747,
-      "ttl": 7200,
-      "at": "2027-01-01T02:15:47Z"
-    },
     "tmdb_1176128": {
       "node": "vps",
       "title": "Papá Noel no es real",
