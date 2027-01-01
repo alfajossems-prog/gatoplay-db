@@ -13,13 +13,6 @@
       "ts": 1798766515,
       "ttl": 7200,
       "at": "2027-01-01T01:21:55Z"
-    },
-    "tmdb_772": {
-      "node": "vps",
-      "title": "Mi pobre angelito 2: Perdido en Nueva York",
-      "ts": 1798767155,
-      "ttl": 7200,
-      "at": "2027-01-01T01:32:35Z"
     }
   }
 }
