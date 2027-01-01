@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_928": {
-      "node": "vps",
-      "title": "Gremlins 2: La nueva generación",
-      "ts": 1798763505,
-      "ttl": 7200,
-      "at": "2027-01-01T00:31:46Z"
-    },
     "tmdb_13673": {
       "node": "vps",
       "title": "Una Navidad De Locos",
