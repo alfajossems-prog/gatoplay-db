@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1176128": {
-      "node": "vps",
-      "title": "Papá Noel no es real",
-      "ts": 1798770378,
-      "ttl": 7200,
-      "at": "2027-01-01T02:26:18Z"
-    },
     "tmdb_1318691": {
       "node": "vps",
       "title": "Los Muértimer",
