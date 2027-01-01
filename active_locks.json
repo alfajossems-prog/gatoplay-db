@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_12193": {
-      "node": "vps",
-      "title": "Ni en tu casa ni en la mía",
-      "ts": 1798766515,
-      "ttl": 7200,
-      "at": "2027-01-01T01:21:55Z"
-    },
     "tmdb_1588413": {
       "node": "vps",
       "title": "Mirreyes contra Godínez: Un Especial de Navidad",
