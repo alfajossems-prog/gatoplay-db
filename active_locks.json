@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1588413": {
-      "node": "vps",
-      "title": "Mirreyes contra Godínez: Un Especial de Navidad",
-      "ts": 1798767183,
-      "ttl": 7200,
-      "at": "2027-01-01T01:33:03Z"
-    },
     "tmdb_10147": {
       "node": "vps",
       "title": "Un santa no tan santo",
