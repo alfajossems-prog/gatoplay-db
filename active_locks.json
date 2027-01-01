@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_456_s36e02": {
-      "node": "vps",
-      "title": "Los Simpson",
-      "ts": 1798827924,
-      "ttl": 7200,
-      "at": "2027-01-01T18:25:25Z"
-    },
     "tmdb_456_s36e03": {
       "node": "vps",
       "title": "Los Simpson",
