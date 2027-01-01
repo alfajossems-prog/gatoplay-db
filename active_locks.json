@@ -13,13 +13,6 @@
       "ts": 1798763505,
       "ttl": 7200,
       "at": "2027-01-01T00:31:46Z"
-    },
-    "tmdb_1046032": {
-      "node": "vps",
-      "title": "Los tipos malos: Una Navidad muy mala",
-      "ts": 1798763788,
-      "ttl": 7200,
-      "at": "2027-01-01T00:36:28Z"
     }
   }
 }
