@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_1205515": {
-      "node": "vps",
-      "title": "Lo siento, bebé",
-      "ts": 1798801034,
-      "ttl": 7200,
-      "at": "2027-01-01T10:57:15Z"
-    },
     "tmdb_1433719": {
       "node": "vps",
       "title": "High Ground: En la tierra de los justos",
