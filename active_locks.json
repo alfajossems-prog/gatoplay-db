@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_659384": {
-      "node": "vps",
-      "title": "Pasajero 666",
-      "ts": 1798888974,
-      "ttl": 7200,
-      "at": "2027-01-02T11:22:54Z"
-    },
     "tmdb_653746": {
       "node": "vps",
       "title": "El Disidente",
