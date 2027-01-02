@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_999127": {
-      "node": "vps",
-      "title": "Broad Peak",
-      "ts": 1798851114,
-      "ttl": 7200,
-      "at": "2027-01-02T00:51:54Z"
-    },
     "tmdb_997703": {
       "node": "vps",
       "title": "Buba",
