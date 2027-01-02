@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_672741": {
-      "node": "vps",
-      "title": "Hasta la muerte",
-      "ts": 1798880163,
-      "ttl": 7200,
-      "at": "2027-01-02T08:56:03Z"
-    },
     "tmdb_671269": {
       "node": "vps",
       "title": "Karem, La Posesión",
