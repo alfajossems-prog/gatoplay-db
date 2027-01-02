@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_675256": {
-      "node": "vps",
-      "title": "ClownDoll",
-      "ts": 1798878458,
-      "ttl": 7200,
-      "at": "2027-01-02T08:27:38Z"
-    },
     "tmdb_670981": {
       "node": "vps",
       "title": "Noche de fuego",
