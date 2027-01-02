@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_661930": {
-      "node": "vps",
-      "title": "La Nube",
-      "ts": 1798888765,
-      "ttl": 7200,
-      "at": "2027-01-02T11:19:25Z"
-    },
     "tmdb_659384": {
       "node": "vps",
       "title": "Pasajero 666",
