@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_809968": {
-      "node": "vps",
-      "title": "Bartkowiak",
-      "ts": 1798873209,
-      "ttl": 7200,
-      "at": "2027-01-02T07:00:09Z"
-    },
     "tmdb_811050": {
       "node": "vps",
       "title": "La Leyenda de la Bruja de Navidad: El Origen",
