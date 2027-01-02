@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_661231": {
-      "node": "vps",
-      "title": "El Arma del Engaño",
-      "ts": 1798887872,
-      "ttl": 7200,
-      "at": "2027-01-02T11:04:32Z"
-    },
     "tmdb_659994": {
       "node": "vps",
       "title": "Los Granjeros",
