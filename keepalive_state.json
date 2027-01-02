@@ -1,23 +1,19 @@
 {
   "__meta__": {
-    "last_batch_run": 1798829380.2456617,
-    "pd_day": "2027-01-01",
-    "pd_bytes_today": 320109262,
+    "last_batch_run": 1798875752.0644276,
+    "pd_day": "2027-01-02",
+    "pd_bytes_today": 0,
     "last_report_day": "2026-12-30",
     "daily_stats": {
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "batches": 1,
-      "pd_ok": 1,
-      "pd_bytes": 320109262,
-      "pd_fresh": 300,
-      "st_ok": 51,
-      "voe_ok": 4,
-      "fail": 4,
-      "dead_titles": [
-        "VOE: BTS: El regreso",
-        "VOE: Lo que hay dentro",
-        "VOE: Cazador X: La última misión"
-      ]
+      "pd_ok": 0,
+      "pd_bytes": 0,
+      "pd_fresh": 58,
+      "st_ok": 60,
+      "voe_ok": 0,
+      "fail": 0,
+      "dead_titles": []
     }
   },
   "urls": {
@@ -28646,6 +28642,1068 @@
       "server": "Streamtape",
       "last_try": 1798829380.2047865,
       "last_ok": 1798829380.2047887,
+      "last_status": "OK"
+    },
+    "https://pixeldrain.com/u/Z12LkpmA": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E01",
+      "server": "Pixeldrain",
+      "last_try": 1798874022.291759,
+      "last_ok": 1798857453.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/j4kz33DC": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E02",
+      "server": "Pixeldrain",
+      "last_try": 1798874022.482871,
+      "last_ok": 1798859307.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/r5zSNRVJ": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E08",
+      "server": "Pixeldrain",
+      "last_try": 1798874022.6759338,
+      "last_ok": 1798860113.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/tLMd8aww": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E10",
+      "server": "Pixeldrain",
+      "last_try": 1798874022.897165,
+      "last_ok": 1798855888.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/gu9FrPgJ": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E09",
+      "server": "Pixeldrain",
+      "last_try": 1798874023.0921037,
+      "last_ok": 1798857139.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/kPRJt2Uw": {
+      "hits": 0,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E02",
+      "server": "Pixeldrain",
+      "last_try": 1798874023.2904327,
+      "last_ok": 1798831749.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/QS4c5Dmn": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E08",
+      "server": "Pixeldrain",
+      "last_try": 1798874023.4845686,
+      "last_ok": 1798855353.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Kqjp45qY": {
+      "hits": 0,
+      "entry_id": "tmdb_312359",
+      "title": "Dragon Ball Super: Beerus S01E05",
+      "server": "Pixeldrain",
+      "last_try": 1798874023.8301709,
+      "last_ok": 1798852981.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/BDm5EU1J": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E05",
+      "server": "Pixeldrain",
+      "last_try": 1798874024.040673,
+      "last_ok": 1798859850.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/8KvHNjoB": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E08",
+      "server": "Pixeldrain",
+      "last_try": 1798874024.231881,
+      "last_ok": 1798861791.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/KzhEGRu5": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E03",
+      "server": "Pixeldrain",
+      "last_try": 1798874024.4405289,
+      "last_ok": 1798856254.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/99SttRzf": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E03",
+      "server": "Pixeldrain",
+      "last_try": 1798874024.640431,
+      "last_ok": 1798860934.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Yz24oTmt": {
+      "hits": 0,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E05",
+      "server": "Pixeldrain",
+      "last_try": 1798874024.8362248,
+      "last_ok": 1798832193.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/AJNZZk5x": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E01",
+      "server": "Pixeldrain",
+      "last_try": 1798874025.0283442,
+      "last_ok": 1798859276.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/ctAxPqRA": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E07",
+      "server": "Pixeldrain",
+      "last_try": 1798874025.2307045,
+      "last_ok": 1798856898.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/KS69XYa8": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E08",
+      "server": "Pixeldrain",
+      "last_try": 1798874025.4251902,
+      "last_ok": 1798857084.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/RDLCpq4e": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E02",
+      "server": "Pixeldrain",
+      "last_try": 1798874025.616462,
+      "last_ok": 1798857623.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Z3afSrZQ": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E01",
+      "server": "Pixeldrain",
+      "last_try": 1798874025.8055472,
+      "last_ok": 1798855968.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Ry7fPmUT": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E09",
+      "server": "Pixeldrain",
+      "last_try": 1798874025.99631,
+      "last_ok": 1798861742.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/pN9QfKJ8": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E02",
+      "server": "Pixeldrain",
+      "last_try": 1798874026.1869824,
+      "last_ok": 1798854412.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/HBGxJ3b3": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E09",
+      "server": "Pixeldrain",
+      "last_try": 1798874026.376575,
+      "last_ok": 1798855648.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Q9fatptA": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E01",
+      "server": "Pixeldrain",
+      "last_try": 1798874026.567834,
+      "last_ok": 1798854142.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/BZysEAe3": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E06",
+      "server": "Pixeldrain",
+      "last_try": 1798874026.7574086,
+      "last_ok": 1798855059.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/TmerTGRy": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E06",
+      "server": "Pixeldrain",
+      "last_try": 1798874026.9418232,
+      "last_ok": 1798861524.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/4PZH1UYv": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E06",
+      "server": "Pixeldrain",
+      "last_try": 1798874027.1285787,
+      "last_ok": 1798856784.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/P7CgFQo8": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E03",
+      "server": "Pixeldrain",
+      "last_try": 1798874027.355109,
+      "last_ok": 1798859580.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/4RPvZAhF": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E10",
+      "server": "Pixeldrain",
+      "last_try": 1798874027.5427642,
+      "last_ok": 1798857364.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/roTYZiV7": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E04",
+      "server": "Pixeldrain",
+      "last_try": 1798874027.755161,
+      "last_ok": 1798859572.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/k4LepJLz": {
+      "hits": 0,
+      "entry_id": "tmdb_4523",
+      "title": "Encantada",
+      "server": "Pixeldrain",
+      "last_try": 1798874027.941568,
+      "last_ok": 1797718346.0,
+      "last_status": "PD_FRESH(13d)"
+    },
+    "https://pixeldrain.com/u/FUfEPLhR": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E02",
+      "server": "Pixeldrain",
+      "last_try": 1798874028.1315103,
+      "last_ok": 1798860826.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/wy8CxLbf": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E07",
+      "server": "Pixeldrain",
+      "last_try": 1798874028.3428397,
+      "last_ok": 1798860187.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/9fcmT9oV": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E05",
+      "server": "Pixeldrain",
+      "last_try": 1798874028.5395517,
+      "last_ok": 1798856558.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/MCkEzE8n": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E06",
+      "server": "Pixeldrain",
+      "last_try": 1798874028.7275448,
+      "last_ok": 1798859877.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/G59h4MHb": {
+      "hits": 0,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E04",
+      "server": "Pixeldrain",
+      "last_try": 1798874028.9135983,
+      "last_ok": 1798832062.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/MutFbuus": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E07",
+      "server": "Pixeldrain",
+      "last_try": 1798874029.1033382,
+      "last_ok": 1798855445.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/oTWq4PJC": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E04",
+      "server": "Pixeldrain",
+      "last_try": 1798874029.2970986,
+      "last_ok": 1798857838.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Zh4aeh4w": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E09",
+      "server": "Pixeldrain",
+      "last_try": 1798874029.5145679,
+      "last_ok": 1798858856.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/EAKGix2F": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E05",
+      "server": "Pixeldrain",
+      "last_try": 1798874029.711084,
+      "last_ok": 1798858160.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/s4FoTKYT": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E04",
+      "server": "Pixeldrain",
+      "last_try": 1798874029.9687324,
+      "last_ok": 1798856581.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Nu29ZA8q": {
+      "hits": 0,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E01",
+      "server": "Pixeldrain",
+      "last_try": 1798874030.1844146,
+      "last_ok": 1798828014.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/XjfW89FY": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E10",
+      "server": "Pixeldrain",
+      "last_try": 1798874030.395162,
+      "last_ok": 1798859009.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/PfuXxVsh": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E07",
+      "server": "Pixeldrain",
+      "last_try": 1798874030.6107352,
+      "last_ok": 1798861507.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/d5MBmm3v": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E07",
+      "server": "Pixeldrain",
+      "last_try": 1798874030.8261468,
+      "last_ok": 1798858488.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/znsaYL8H": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E02",
+      "server": "Pixeldrain",
+      "last_try": 1798874031.0223267,
+      "last_ok": 1798856237.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/HSNhPGkQ": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E03",
+      "server": "Pixeldrain",
+      "last_try": 1798874031.21365,
+      "last_ok": 1798854744.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/HqSkUVEs": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E09",
+      "server": "Pixeldrain",
+      "last_try": 1798874031.4020674,
+      "last_ok": 1798860437.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/8etED6HU": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E10",
+      "server": "Pixeldrain",
+      "last_try": 1798874031.5917463,
+      "last_ok": 1798861937.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Nu2onJtB": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E10",
+      "server": "Pixeldrain",
+      "last_try": 1798874031.7804418,
+      "last_ok": 1798860608.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Myxubeif": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E01",
+      "server": "Pixeldrain",
+      "last_try": 1798874031.9670033,
+      "last_ok": 1798860670.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/jze48J6c": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E05",
+      "server": "Pixeldrain",
+      "last_try": 1798874032.1684089,
+      "last_ok": 1798861243.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/3mRU7HXa": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E03",
+      "server": "Pixeldrain",
+      "last_try": 1798874032.4290993,
+      "last_ok": 1798858003.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/eTbUUaR6": {
+      "hits": 0,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E06",
+      "server": "Pixeldrain",
+      "last_try": 1798874032.6213028,
+      "last_ok": 1798849254.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/otum2V3u": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E04",
+      "server": "Pixeldrain",
+      "last_try": 1798874032.8367367,
+      "last_ok": 1798854769.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Lvaz55XZ": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E08",
+      "server": "Pixeldrain",
+      "last_try": 1798874033.1348586,
+      "last_ok": 1798858684.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/Sxh4D1Hk": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E06",
+      "server": "Pixeldrain",
+      "last_try": 1798874033.334251,
+      "last_ok": 1798858317.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/L1giqzHB": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E04",
+      "server": "Pixeldrain",
+      "last_try": 1798874033.530366,
+      "last_ok": 1798861215.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/tKdDH9Ey": {
+      "hits": 0,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E03",
+      "server": "Pixeldrain",
+      "last_try": 1798874033.7215657,
+      "last_ok": 1798831923.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://pixeldrain.com/u/FPhA5Gki": {
+      "hits": 0,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E05",
+      "server": "Pixeldrain",
+      "last_try": 1798874033.9113677,
+      "last_ok": 1798855023.0,
+      "last_status": "PD_FRESH(0d)"
+    },
+    "https://streamtape.com/e/46qeK6jGgZuKov8": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E05",
+      "server": "Streamtape",
+      "last_try": 1798874057.108088,
+      "last_ok": 1798874057.1080916,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/XyOOlOOlVPTDjy7": {
+      "hits": 1,
+      "entry_id": "tmdb_696806",
+      "title": "El proyecto Adam",
+      "server": "Streamtape",
+      "last_try": 1798874085.9330084,
+      "last_ok": 1798874085.933012,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/3kMdKqe1WmcdWa4": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E09",
+      "server": "Streamtape",
+      "last_try": 1798874114.7183275,
+      "last_ok": 1798874114.71833,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/yD76LLAaWQhBzk": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E07",
+      "server": "Streamtape",
+      "last_try": 1798874142.113844,
+      "last_ok": 1798874142.113846,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/abdgB69KlPFbM9": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E09",
+      "server": "Streamtape",
+      "last_try": 1798874171.8479476,
+      "last_ok": 1798874171.8479502,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/jpJ2zj3oyyhz0Kq": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E07",
+      "server": "Streamtape",
+      "last_try": 1798874199.8425705,
+      "last_ok": 1798874199.8425727,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/KX1VjzWvDYU0YQR": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E08",
+      "server": "Streamtape",
+      "last_try": 1798874226.6657386,
+      "last_ok": 1798874226.6657405,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/V0GkMXRyAMsKGv0": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E08",
+      "server": "Streamtape",
+      "last_try": 1798874255.5127053,
+      "last_ok": 1798874255.5127072,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/61m3zdvmzeI9rb3": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E01",
+      "server": "Streamtape",
+      "last_try": 1798874285.041881,
+      "last_ok": 1798874285.0418835,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/a2xKz9rYPqcMAB": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E10",
+      "server": "Streamtape",
+      "last_try": 1798874313.8729584,
+      "last_ok": 1798874313.872961,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/DQOdodgKPAukjxR": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E06",
+      "server": "Streamtape",
+      "last_try": 1798874340.552491,
+      "last_ok": 1798874340.5524929,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/0ZZ3qybbQ2Ubq8q": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E06",
+      "server": "Streamtape",
+      "last_try": 1798874369.7118342,
+      "last_ok": 1798874369.711836,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/lxyl8BkbDXs7M7P": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E02",
+      "server": "Streamtape",
+      "last_try": 1798874397.6014295,
+      "last_ok": 1798874397.6014316,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/o1wQW3jXPWcW1l": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E03",
+      "server": "Streamtape",
+      "last_try": 1798874426.8743358,
+      "last_ok": 1798874426.8743382,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/17JB6z3JDGUeoGL": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E08",
+      "server": "Streamtape",
+      "last_try": 1798874455.192519,
+      "last_ok": 1798874455.1925213,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/yBoxxPY0L8Cymq": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E04",
+      "server": "Streamtape",
+      "last_try": 1798874484.3710656,
+      "last_ok": 1798874484.3710685,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/4z239G2KbaUKbm8": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E09",
+      "server": "Streamtape",
+      "last_try": 1798874511.1875124,
+      "last_ok": 1798874511.1875145,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/3kjQWWX2VASd1BV": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E03",
+      "server": "Streamtape",
+      "last_try": 1798874538.5664563,
+      "last_ok": 1798874538.5664592,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ga9WZxAdDaUqw94": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E07",
+      "server": "Streamtape",
+      "last_try": 1798874566.9855468,
+      "last_ok": 1798874566.985549,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/jkxB2AlvrauzZvx": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E06",
+      "server": "Streamtape",
+      "last_try": 1798874595.7824163,
+      "last_ok": 1798874595.7824266,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/41QMPGxrMairJj": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E03",
+      "server": "Streamtape",
+      "last_try": 1798874625.4056613,
+      "last_ok": 1798874625.4056637,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/8qwO2wX8Pytob9a": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E04",
+      "server": "Streamtape",
+      "last_try": 1798874654.9752069,
+      "last_ok": 1798874654.9752088,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/41ARml7V1wIK60v": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E04",
+      "server": "Streamtape",
+      "last_try": 1798874682.8789709,
+      "last_ok": 1798874682.878973,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/6KdYyJBLbWH998K": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E04",
+      "server": "Streamtape",
+      "last_try": 1798874709.9882932,
+      "last_ok": 1798874709.988296,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/gYQ0OKaoRlIqD94": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E01",
+      "server": "Streamtape",
+      "last_try": 1798874739.5944896,
+      "last_ok": 1798874739.5944922,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/jZOW9p0QMwHzRRO": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E07",
+      "server": "Streamtape",
+      "last_try": 1798874767.072424,
+      "last_ok": 1798874767.0724258,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/g0lVXwrdjotYgq": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E05",
+      "server": "Streamtape",
+      "last_try": 1798874797.2407155,
+      "last_ok": 1798874797.2407186,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/MrY67Jg9wehd0K": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E03",
+      "server": "Streamtape",
+      "last_try": 1798874825.1553526,
+      "last_ok": 1798874825.155354,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/WbGr7j78OdipOd": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E06",
+      "server": "Streamtape",
+      "last_try": 1798874853.2369108,
+      "last_ok": 1798874853.2369132,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/l00zyQDW2MTzOM": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E04",
+      "server": "Streamtape",
+      "last_try": 1798874881.4577165,
+      "last_ok": 1798874881.4577193,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/zx9evXzM2dhkDM": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E10",
+      "server": "Streamtape",
+      "last_try": 1798874909.1537435,
+      "last_ok": 1798874909.153746,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/V7oW8aqp07uKmOm": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E02",
+      "server": "Streamtape",
+      "last_try": 1798874937.0038688,
+      "last_ok": 1798874937.0038714,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/R7zQDYZbkRIdMwO": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E01",
+      "server": "Streamtape",
+      "last_try": 1798874964.9795754,
+      "last_ok": 1798874964.9795773,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/XWZwbKGrJQfBVq": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E09",
+      "server": "Streamtape",
+      "last_try": 1798874993.909297,
+      "last_ok": 1798874993.9092994,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/wzqqqjrYKdCj4z": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E10",
+      "server": "Streamtape",
+      "last_try": 1798875021.690084,
+      "last_ok": 1798875021.6900866,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/zb1wB8x6l2sG18": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E09",
+      "server": "Streamtape",
+      "last_try": 1798875050.041874,
+      "last_ok": 1798875050.0418763,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/gRKjxO8lMRcvPo": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E03",
+      "server": "Streamtape",
+      "last_try": 1798875079.2153661,
+      "last_ok": 1798875079.2153685,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/VBQZdVKq9wiKG7y": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E01",
+      "server": "Streamtape",
+      "last_try": 1798875107.6858742,
+      "last_ok": 1798875107.6858768,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/7bgO67244VtApxl": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E05",
+      "server": "Streamtape",
+      "last_try": 1798875135.9289355,
+      "last_ok": 1798875135.9289374,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/4q2dYKjKb9fpRW": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E08",
+      "server": "Streamtape",
+      "last_try": 1798875164.363168,
+      "last_ok": 1798875164.3631706,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/R70WDx633oUdw64": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E05",
+      "server": "Streamtape",
+      "last_try": 1798875193.0611255,
+      "last_ok": 1798875193.0611296,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/OXDxQKBoletZZRp": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E07",
+      "server": "Streamtape",
+      "last_try": 1798875220.844808,
+      "last_ok": 1798875220.84481,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/DGo0aw9XezikzGL": {
+      "hits": 1,
+      "entry_id": "tmdb_1400336",
+      "title": "La nueva Focker",
+      "server": "Streamtape",
+      "last_try": 1798875248.7848332,
+      "last_ok": 1798875248.784836,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/reL1AeR63rFbrGY": {
+      "hits": 1,
+      "entry_id": "tmdb_456",
+      "title": "Los Simpson S36E01",
+      "server": "Streamtape",
+      "last_try": 1798875278.5369582,
+      "last_ok": 1798875278.5369606,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/KG6ZOJyMomi0kLL": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E04",
+      "server": "Streamtape",
+      "last_try": 1798875312.710406,
+      "last_ok": 1798875312.7104084,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/6oj2k6l6jKt97Oy": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S04E03",
+      "server": "Streamtape",
+      "last_try": 1798875341.908828,
+      "last_ok": 1798875341.90883,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/2DlkvjXab4sZXqe": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E02",
+      "server": "Streamtape",
+      "last_try": 1798875371.8456721,
+      "last_ok": 1798875371.8456738,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/d3glPYlgxefk463": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E02",
+      "server": "Streamtape",
+      "last_try": 1798875401.1686945,
+      "last_ok": 1798875401.1686974,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/MZ8xpvJ1jWCmR0m": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E02",
+      "server": "Streamtape",
+      "last_try": 1798875428.8315878,
+      "last_ok": 1798875428.8315902,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/QJDrAA413Mu0M7m": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E06",
+      "server": "Streamtape",
+      "last_try": 1798875458.4631205,
+      "last_ok": 1798875458.4631226,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/3Ap3Aokk3Gs2kX": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E05",
+      "server": "Streamtape",
+      "last_try": 1798875487.5508788,
+      "last_ok": 1798875487.550881,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/b3g8BGkO6xFdd6": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E10",
+      "server": "Streamtape",
+      "last_try": 1798875516.5800455,
+      "last_ok": 1798875516.5800476,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/robW1yABDDCxVO": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S03E08",
+      "server": "Streamtape",
+      "last_try": 1798875544.688108,
+      "last_ok": 1798875544.6881104,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/8VVq44QWd8FobZa": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S02E01",
+      "server": "Streamtape",
+      "last_try": 1798875574.0456483,
+      "last_ok": 1798875574.0456512,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/wkKwjmqXkOUJ9yw": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E06",
+      "server": "Streamtape",
+      "last_try": 1798875602.3155348,
+      "last_ok": 1798875602.3155372,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/BOjWeX2Av1tGyK": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E10",
+      "server": "Streamtape",
+      "last_try": 1798875632.1969156,
+      "last_ok": 1798875632.1969178,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/7jaOvqBMWoCA9oz": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S05E02",
+      "server": "Streamtape",
+      "last_try": 1798875661.6907375,
+      "last_ok": 1798875661.6907394,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/eK7jlAr1oqHY6Z6": {
+      "hits": 1,
+      "entry_id": "tmdb_312359",
+      "title": "Dragon Ball Super: Beerus S01E05",
+      "server": "Streamtape",
+      "last_try": 1798875691.743049,
+      "last_ok": 1798875691.743056,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/bwDvWw0x4vcQe8": {
+      "hits": 1,
+      "entry_id": "tmdb_107113",
+      "title": "Solo Asesinatos en el Edificio S01E05",
+      "server": "Streamtape",
+      "last_try": 1798875722.7395608,
+      "last_ok": 1798875722.7395635,
+      "last_status": "OK"
+    },
+    "https://streamtape.com/e/ALmQB3VvPmcZ04": {
+      "hits": 1,
+      "entry_id": "tmdb_4523",
+      "title": "Encantada",
+      "server": "Streamtape",
+      "last_try": 1798875752.021691,
+      "last_ok": 1798875752.0217087,
       "last_status": "OK"
     }
   }
