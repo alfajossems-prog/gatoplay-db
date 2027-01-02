@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_675024": {
-      "node": "vps",
-      "title": "El exorcismo de Carmen Farías",
-      "ts": 1798877070,
-      "ttl": 7200,
-      "at": "2027-01-02T08:04:30Z"
-    },
     "tmdb_673271": {
       "node": "vps",
       "title": "13: El musical",
