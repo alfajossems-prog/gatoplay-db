@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_845783": {
-      "node": "vps",
-      "title": "Baghead: Contacto Con La Muerte",
-      "ts": 1798872063,
-      "ttl": 7200,
-      "at": "2027-01-02T06:41:03Z"
-    },
     "tmdb_844417": {
       "node": "vps",
       "title": "Sombras de un crimen",
