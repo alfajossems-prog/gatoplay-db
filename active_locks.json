@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_659959": {
-      "node": "vps",
-      "title": "Verano del 85",
-      "ts": 1798887158,
-      "ttl": 7200,
-      "at": "2027-01-02T10:52:38Z"
-    },
     "tmdb_661374": {
       "node": "vps",
       "title": "Glass Onion: Un misterio de Knives Out",
