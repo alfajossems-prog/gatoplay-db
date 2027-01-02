@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_674996": {
-      "node": "vps",
-      "title": "El Rey de todo el mundo",
-      "ts": 1798876782,
-      "ttl": 7200,
-      "at": "2027-01-02T07:59:43Z"
-    },
     "tmdb_675024": {
       "node": "vps",
       "title": "El exorcismo de Carmen Farías",
