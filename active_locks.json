@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_728754": {
-      "node": "vps",
-      "title": "Quédate conmigo, Doraemon 2",
-      "ts": 1798875107,
-      "ttl": 7200,
-      "at": "2027-01-02T07:31:47Z"
-    },
     "tmdb_674652": {
       "node": "vps",
       "title": "La Aventura Sobre Dos Ruedas",
