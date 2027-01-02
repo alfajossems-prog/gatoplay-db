@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_664236": {
-      "node": "vps",
-      "title": "Extintos",
-      "ts": 1798886568,
-      "ttl": 7200,
-      "at": "2027-01-02T10:42:49Z"
-    },
     "tmdb_659959": {
       "node": "vps",
       "title": "Verano del 85",
