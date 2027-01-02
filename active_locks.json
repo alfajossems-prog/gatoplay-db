@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_667869": {
-      "node": "vps",
-      "title": "La vida ante sí",
-      "ts": 1798883018,
-      "ttl": 7200,
-      "at": "2027-01-02T09:43:38Z"
-    },
     "tmdb_665899": {
       "node": "vps",
       "title": "Invisibles",
