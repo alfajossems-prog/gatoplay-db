@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_671295": {
-      "node": "vps",
-      "title": "Milagro Azul",
-      "ts": 1798879265,
-      "ttl": 7200,
-      "at": "2027-01-02T08:41:05Z"
-    },
     "tmdb_668461": {
       "node": "vps",
       "title": "El País de los Sueños",
