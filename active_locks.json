@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_670981": {
-      "node": "vps",
-      "title": "Noche de fuego",
-      "ts": 1798879014,
-      "ttl": 7200,
-      "at": "2027-01-02T08:36:54Z"
-    },
     "tmdb_671295": {
       "node": "vps",
       "title": "Milagro Azul",
