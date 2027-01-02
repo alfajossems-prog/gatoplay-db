@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_675327": {
-      "node": "vps",
-      "title": "Una sombra en la nube",
-      "ts": 1798877579,
-      "ttl": 7200,
-      "at": "2027-01-02T08:12:59Z"
-    },
     "tmdb_673319": {
       "node": "vps",
       "title": "Tanta felicidad me mata",
