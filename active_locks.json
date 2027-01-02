@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_673271": {
-      "node": "vps",
-      "title": "13: El musical",
-      "ts": 1798877297,
-      "ttl": 7200,
-      "at": "2027-01-02T08:08:17Z"
-    },
     "tmdb_675327": {
       "node": "vps",
       "title": "Una sombra en la nube",
