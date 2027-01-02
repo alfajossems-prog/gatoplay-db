@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_130853_s01e10": {
-      "node": "vps",
-      "title": "Bad Monkey: Negocios turbios",
-      "ts": 1798866230,
-      "ttl": 7200,
-      "at": "2027-01-02T05:03:51Z"
-    },
     "tmdb_250670_s01e01": {
       "node": "vps",
       "title": "Maxton Hall: Un mundo entre nosotros",
