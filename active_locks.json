@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_669664": {
-      "node": "vps",
-      "title": "Vacaciones contigo... Y tu mujer",
-      "ts": 1798881168,
-      "ttl": 7200,
-      "at": "2027-01-02T09:12:48Z"
-    },
     "tmdb_667257": {
       "node": "vps",
       "title": "Cosas imposibles",
