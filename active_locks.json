@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_674652": {
-      "node": "vps",
-      "title": "La Aventura Sobre Dos Ruedas",
-      "ts": 1798875483,
-      "ttl": 7200,
-      "at": "2027-01-02T07:38:04Z"
-    },
     "tmdb_673309": {
       "node": "vps",
       "title": "American Underdog: La Historia De Kurt Warner",
