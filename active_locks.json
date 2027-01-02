@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_667216": {
-      "node": "vps",
-      "title": "Muerte Infinita",
-      "ts": 1798884327,
-      "ttl": 7200,
-      "at": "2027-01-02T10:05:28Z"
-    },
     "tmdb_663870": {
       "node": "vps",
       "title": "Jinetes de la justicia",
