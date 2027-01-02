@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_660353": {
-      "node": "vps",
-      "title": "Ted K Unabomber",
-      "ts": 1798888351,
-      "ttl": 7200,
-      "at": "2027-01-02T11:12:31Z"
-    },
     "tmdb_661930": {
       "node": "vps",
       "title": "La Nube",
