@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_667739": {
-      "node": "vps",
-      "title": "El hombre de Toronto",
-      "ts": 1798883552,
-      "ttl": 7200,
-      "at": "2027-01-02T09:52:33Z"
-    },
     "tmdb_665894": {
       "node": "vps",
       "title": "Un romance de verdad",
