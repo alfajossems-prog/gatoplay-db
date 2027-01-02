@@ -1,0 +1,6778 @@
+1
+00:00:06,354 --> 00:00:08,604
+<font face="sans-serif" size="71"><i>Inicio de secuencia de encendido.</i></font>
+
+2
+00:00:08,688 --> 00:00:11,229
+<font face="sans-serif" size="71"><i>Seis, cinco, cuatro,</i></font>
+
+3
+00:00:11,313 --> 00:00:13,771
+<font face="sans-serif" size="71"><i>tres, dos, uno, cero.</i></font>
+
+4
+00:00:13,854 --> 00:00:15,146
+<font face="sans-serif" size="71">NETFLIX PRESENTA</font>
+
+5
+00:00:15,229 --> 00:00:16,688
+<font face="sans-serif" size="71"><i>Motores encendidos.</i></font>
+
+6
+00:00:17,188 --> 00:00:18,271
+<font face="sans-serif" size="71"><i>Despegue.</i></font>
+
+7
+00:00:42,896 --> 00:00:46,188
+<font face="sans-serif" size="71"><i>Es la primavera de 1969.</i></font>
+
+8
+00:00:46,271 --> 00:00:50,188
+<font face="sans-serif" size="71"><i>El lugar es la escuela primaria Ed White
+en El Lago, Texas,</i></font>
+
+9
+00:00:50,271 --> 00:00:53,229
+<font face="sans-serif" size="71"><i>a las afueras de South Houston
+cerca de la NASA.</i></font>
+
+10
+00:00:53,313 --> 00:00:57,021
+<font face="sans-serif" size="71"><i>¿El momento de este día fatídico
+que puso todo en marcha?</i></font>
+
+11
+00:00:57,521 --> 00:00:59,104
+<font face="sans-serif" size="71"><i>El recreo de cuarto grado.</i></font>
+
+12
+00:00:59,688 --> 00:01:00,896
+<font face="sans-serif" size="71"><i>No, ese no soy yo.</i></font>
+
+13
+00:01:00,979 --> 00:01:04,438
+<font face="sans-serif" size="71"><i>Ese es Ricky Rodriguez,
+uno de mis muchos amigos vagos.</i></font>
+
+14
+00:01:04,521 --> 00:01:08,438
+<font face="sans-serif" size="71"><i>Acababan de cambiar las reglas,
+no podíamos arrojarnos la pelota.</i></font>
+
+15
+00:01:08,521 --> 00:01:11,104
+<font face="sans-serif" size="71"><i>Esa era la parte divertida del kickball.</i></font>
+
+16
+00:01:11,188 --> 00:01:13,229
+<font face="sans-serif" size="71"><i>Nos costaba acostumbrarnos.</i></font>
+
+17
+00:01:13,313 --> 00:01:16,604
+<font face="sans-serif" size="71"><i>Y ese es el señor St. George,
+profesor de gimnasia,</i></font>
+
+18
+00:01:16,688 --> 00:01:18,354
+<font face="sans-serif" size="71"><i>llevando a Ricky a la pared.</i></font>
+
+19
+00:01:19,563 --> 00:01:22,063
+<font face="sans-serif" size="71"><i>Su método disciplinario
+era muy específico.</i></font>
+
+20
+00:01:22,146 --> 00:01:24,771
+<font face="sans-serif" size="71"><i>Dibujaba un círculo
+en la pared más cercana.</i></font>
+
+21
+00:01:25,271 --> 00:01:27,563
+<font face="sans-serif" size="71">Apoya la nariz ahí y no te muevas.</font>
+
+22
+00:01:28,146 --> 00:01:30,854
+<font face="sans-serif" size="71"><i>Siempre estaba un poco más alto
+que una postura cómoda.</i></font>
+
+23
+00:01:30,938 --> 00:01:34,396
+<font face="sans-serif" size="71"><i>Te quedabas en puntas de pie
+hasta que terminara la clase.</i></font>
+
+24
+00:01:37,271 --> 00:01:41,063
+<font face="sans-serif" size="71"><i>La única vez que me lo hizo a mí,
+yo estaba preparado.</i></font>
+
+25
+00:01:41,563 --> 00:01:44,979
+<font face="sans-serif" size="71"><i>Me di cuenta de que la clave
+era abrir las piernas un poco</i></font>
+
+26
+00:01:45,063 --> 00:01:49,396
+<font face="sans-serif" size="71"><i>para quedar un poco más bajo
+cuando él hacía el cálculo.</i></font>
+
+27
+00:01:50,646 --> 00:01:51,646
+<font face="sans-serif" size="71">Pon la nariz ahí.</font>
+
+28
+00:01:52,479 --> 00:01:54,354
+<font face="sans-serif" size="71"><i>Ese soy yo. Stanley.</i></font>
+
+29
+00:01:54,854 --> 00:01:58,313
+<font face="sans-serif" size="71"><i>Todos me llamaban Stan,
+a menos que estuviera en problemas</i></font>
+
+30
+00:01:58,396 --> 00:02:01,021
+<font face="sans-serif" size="71"><i>o cuando pasaban lista.</i></font>
+
+31
+00:02:01,979 --> 00:02:04,896
+<font face="sans-serif" size="71"><i>En kickball era campocorto
+y defensor en general.</i></font>
+
+32
+00:02:04,979 --> 00:02:08,271
+<font face="sans-serif" size="71"><i>Siempre me pedían
+que atrapara todo lo que pudiera.</i></font>
+
+33
+00:02:08,354 --> 00:02:11,688
+<font face="sans-serif" size="71"><i>Y, además, pateaba muy bien.</i></font>
+
+34
+00:02:11,771 --> 00:02:13,604
+<font face="sans-serif" size="71"><i>Pero volvamos a cómo empezó todo.</i></font>
+
+35
+00:02:13,688 --> 00:02:17,521
+<font face="sans-serif" size="71"><i>Esos sujetos
+cambiaron mi vida para siempre.</i></font>
+
+36
+00:02:17,604 --> 00:02:18,854
+<font face="sans-serif" size="71">Es nuestro chico.</font>
+
+37
+00:02:32,979 --> 00:02:33,938
+<font face="sans-serif" size="71">ULTRASECRETO</font>
+
+38
+00:02:34,021 --> 00:02:37,021
+<font face="sans-serif" size="71">Te vimos jugar kickball
+y hablamos con tus maestros.</font>
+
+39
+00:02:37,104 --> 00:02:38,063
+<font face="sans-serif" size="71">Nos impresionaron</font>
+
+40
+00:02:39,354 --> 00:02:41,438
+<font face="sans-serif" size="71">algunos de tus trabajos de ciencia</font>
+
+41
+00:02:41,521 --> 00:02:45,813
+<font face="sans-serif" size="71">y que ganaras el premio a la salud física
+tres años seguidos.</font>
+
+42
+00:02:45,896 --> 00:02:48,979
+<font face="sans-serif" size="71">Eres el candidato perfecto
+para esta misión.</font>
+
+43
+00:02:49,063 --> 00:02:50,271
+<font face="sans-serif" size="71">¿Misión?</font>
+
+44
+00:02:50,354 --> 00:02:51,438
+<font face="sans-serif" size="71">¿Para qué?</font>
+
+45
+00:02:51,521 --> 00:02:54,438
+<font face="sans-serif" size="71">El tiempo corre, así que iremos al grano.</font>
+
+46
+00:02:55,188 --> 00:02:57,271
+<font face="sans-serif" size="71">Sin querer, hicimos el modulo lunar</font>
+
+47
+00:02:58,188 --> 00:02:59,313
+<font face="sans-serif" size="71">muy pequeño.</font>
+
+48
+00:02:59,896 --> 00:03:01,813
+<font face="sans-serif" size="71">Pero eso no nos detendrá.</font>
+
+49
+00:03:01,896 --> 00:03:04,604
+<font face="sans-serif" size="71">- ¿Cómo pasó eso?
+- ¿Eres bueno en matemáticas?</font>
+
+50
+00:03:05,188 --> 00:03:07,896
+<font face="sans-serif" size="71">- Sí.
+- ¿Siempre obtienes la mejor nota?</font>
+
+51
+00:03:08,563 --> 00:03:09,854
+<font face="sans-serif" size="71">- No.
+- Ahí tienes.</font>
+
+52
+00:03:11,479 --> 00:03:14,438
+<font face="sans-serif" size="71">Estamos así de cerca,
+pero tenemos que probar</font>
+
+53
+00:03:16,063 --> 00:03:19,604
+<font face="sans-serif" size="71">esta versión accidentalmente más pequeña
+en la Luna y pronto.</font>
+
+54
+00:03:19,688 --> 00:03:22,479
+<font face="sans-serif" size="71">Y necesitamos
+que un niño como tú nos ayude</font>
+
+55
+00:03:22,563 --> 00:03:24,729
+<font face="sans-serif" size="71">para llegar antes que los rusos a la Luna.</font>
+
+56
+00:03:24,813 --> 00:03:26,729
+<font face="sans-serif" size="71">¿Por qué no envían un chimpancé?</font>
+
+57
+00:03:26,813 --> 00:03:30,771
+<font face="sans-serif" size="71">Porque tú sabes más palabras del idioma.</font>
+
+58
+00:03:31,396 --> 00:03:33,479
+<font face="sans-serif" size="71">Stan, eres nuestra única esperanza.</font>
+
+59
+00:03:33,563 --> 00:03:36,313
+<font face="sans-serif" size="71">Vamos, ¿qué dices? Hazlo por tu país.</font>
+
+60
+00:03:36,396 --> 00:03:38,563
+<font face="sans-serif" size="71">¡Hazlo por el mundo libre!</font>
+
+61
+00:03:41,604 --> 00:03:42,521
+<font face="sans-serif" size="71">Bueno.</font>
+
+62
+00:03:43,729 --> 00:03:44,563
+<font face="sans-serif" size="71">Excelente.</font>
+
+63
+00:03:45,229 --> 00:03:48,646
+<font face="sans-serif" size="71">- El entrenamiento secreto empieza pronto.
+- ¿Secreto?</font>
+
+64
+00:03:48,729 --> 00:03:51,021
+<font face="sans-serif" size="71">Ultrasecreto, Stan.</font>
+
+65
+00:03:51,104 --> 00:03:53,646
+<font face="sans-serif" size="71">Es una operación encubierta.
+No existe, ¿sí?</font>
+
+66
+00:03:54,479 --> 00:03:56,646
+<font face="sans-serif" size="71">Esta reunión nunca sucedió.</font>
+
+67
+00:03:57,229 --> 00:03:58,563
+<font face="sans-serif" size="71">Nadie puede saberlo.</font>
+
+68
+00:03:58,646 --> 00:04:01,479
+<font face="sans-serif" size="71">Ni tus padres
+ni tus hermanos ni tus hermanas.</font>
+
+69
+00:04:01,979 --> 00:04:03,021
+<font face="sans-serif" size="71">Nadie.</font>
+
+70
+00:04:03,104 --> 00:04:03,938
+<font face="sans-serif" size="71">Esperen.</font>
+
+71
+00:04:04,021 --> 00:04:06,479
+<font face="sans-serif" size="71">¿Cómo vamos a hacerlo?</font>
+
+72
+00:04:06,563 --> 00:04:08,396
+<font face="sans-serif" size="71">¿Dónde creerán todos que estoy?</font>
+
+73
+00:04:08,479 --> 00:04:09,479
+<font face="sans-serif" size="71">Campamento de verano.</font>
+
+74
+00:04:09,563 --> 00:04:12,479
+<font face="sans-serif" size="71">Te recomendaron,
+aceptaron y dieron una beca</font>
+
+75
+00:04:12,563 --> 00:04:14,438
+<font face="sans-serif" size="71">para el Campamento Grizzly,</font>
+
+76
+00:04:14,521 --> 00:04:18,229
+<font face="sans-serif" size="71">un campamento especial
+cerca del Lago Traverse, Michigan.</font>
+
+77
+00:04:18,313 --> 00:04:21,563
+<font face="sans-serif" size="71">Fuiste a fines de mayo
+y te quedaste casi todo junio.</font>
+
+78
+00:04:22,896 --> 00:04:27,729
+<font face="sans-serif" size="71">No te mentiré, el clima y los bichos
+fueron pesados, pero la pasaste muy bien.</font>
+
+79
+00:04:30,104 --> 00:04:31,771
+<font face="sans-serif" size="71">Así es.</font>
+
+80
+00:04:33,479 --> 00:04:35,146
+<font face="sans-serif" size="71">Algunas cosas no se olvidan.</font>
+
+81
+00:04:42,146 --> 00:04:43,938
+<font face="sans-serif" size="71">SIMULACIONES Y ENTRENAMIENTO</font>
+
+82
+00:04:45,729 --> 00:04:47,438
+<font face="sans-serif" size="71">PROYECTO APOLO</font>
+
+83
+00:04:50,771 --> 00:04:52,521
+<font face="sans-serif" size="71">VOLTIOS</font>
+
+84
+00:05:14,771 --> 00:05:16,146
+<font face="sans-serif" size="71"><i>Bien, ¡pausa!</i></font>
+
+85
+00:05:16,229 --> 00:05:19,938
+<font face="sans-serif" size="71"><i>Olvidemos todo esto por ahora.
+Volveremos a esta parte después.</i></font>
+
+86
+00:05:20,021 --> 00:05:22,729
+<font face="sans-serif" size="71"><i>Primero, les contaré
+cómo era la vida entonces.</i></font>
+
+87
+00:05:22,813 --> 00:05:25,104
+<font face="sans-serif" size="71"><i>Era una gran época para ser un niño.</i></font>
+
+88
+00:05:25,188 --> 00:05:27,771
+<font face="sans-serif" size="71"><i>Vivir en Houston a finales de los 60,</i></font>
+
+89
+00:05:27,854 --> 00:05:29,604
+<font face="sans-serif" size="71"><i>en especial cerca de la NASA,</i></font>
+
+90
+00:05:29,688 --> 00:05:32,354
+<font face="sans-serif" size="71"><i>era como vivir
+donde la ciencia ficción cobraba vida.</i></font>
+
+91
+00:05:32,438 --> 00:05:35,896
+<font face="sans-serif" size="71"><i>Era el auge
+del futuro tecnológico optimista</i></font>
+
+92
+00:05:35,979 --> 00:05:39,271
+<font face="sans-serif" size="71"><i>y estábamos en el centro
+de todo lo nuevo y lo mejor.</i></font>
+
+93
+00:05:39,771 --> 00:05:42,604
+<font face="sans-serif" size="71"><i>Principalmente, claro,
+el programa espacial.</i></font>
+
+94
+00:05:44,354 --> 00:05:46,313
+<font face="sans-serif" size="71"><i>Declararon la meta de llegar a la Luna</i></font>
+
+95
+00:05:46,396 --> 00:05:50,396
+<font face="sans-serif" size="71"><i>cuando Kennedy dio su discurso
+en la Universidad de Rice en Houston.</i></font>
+
+96
+00:05:50,479 --> 00:05:52,646
+<font face="sans-serif" size="71">"¿Por qué la Luna?", dicen algunos.</font>
+
+97
+00:05:53,229 --> 00:05:55,313
+<font face="sans-serif" size="71">"¿Por qué elegir esta meta?".</font>
+
+98
+00:05:56,104 --> 00:05:58,063
+<font face="sans-serif" size="71">También podrían preguntarse:</font>
+
+99
+00:05:58,146 --> 00:06:00,563
+<font face="sans-serif" size="71">"¿Por qué escalar la montaña más alta?</font>
+
+100
+00:06:00,646 --> 00:06:04,479
+<font face="sans-serif" size="71">¿Por qué, hace 35 años,
+volamos sobre el Atlántico?</font>
+
+101
+00:06:04,563 --> 00:06:06,688
+<font face="sans-serif" size="71">¿Por qué Rice se enfrenta a Texas?".</font>
+
+102
+00:06:06,771 --> 00:06:08,646
+<font face="sans-serif" size="71">Elegimos ir a la Luna.</font>
+
+103
+00:06:10,938 --> 00:06:15,521
+<font face="sans-serif" size="71">Elegimos ir a la Luna en esta década
+y hacer las otras cosas,</font>
+
+104
+00:06:15,604 --> 00:06:19,063
+<font face="sans-serif" size="71">no porque sean fáciles,
+sino porque son difíciles.</font>
+
+105
+00:06:20,271 --> 00:06:24,104
+<font face="sans-serif" size="71"><i>El Centro Espacial se trasladó
+a las afueras de la ciudad en 1962.</i></font>
+
+106
+00:06:25,479 --> 00:06:29,729
+<font face="sans-serif" size="71"><i>Ese año, Houston empezó a construir
+el primer estadio cubierto del mundo.</i></font>
+
+107
+00:06:29,813 --> 00:06:31,979
+<font face="sans-serif" size="71"><i>La octava maravilla.</i></font>
+
+108
+00:06:32,063 --> 00:06:33,396
+<font face="sans-serif" size="71"><i>El Astrodome.</i></font>
+
+109
+00:06:34,479 --> 00:06:38,854
+<font face="sans-serif" size="71"><i>Al inaugurar la obra,</i> <i>en lugar de hacer
+la excavación ceremonial con palas,</i></font>
+
+110
+00:06:38,938 --> 00:06:42,479
+<font face="sans-serif" size="71"><i>los funcionarios dispararon
+pistolas Colt 45 al suelo.</i></font>
+
+111
+00:06:43,479 --> 00:06:45,979
+<font face="sans-serif" size="71"><i>El estadio tuvo
+el primer tanteador animado</i></font>
+
+112
+00:06:46,063 --> 00:06:48,521
+<font face="sans-serif" size="71"><i>con todo tipo de gráficos iluminados.</i></font>
+
+113
+00:06:48,604 --> 00:06:50,979
+<font face="sans-serif" size="71"><i>Lo mejor era cuando hacían un jonrón</i></font>
+
+114
+00:06:51,063 --> 00:06:54,688
+<font face="sans-serif" size="71"><i>o, como ellos dicen,
+ponían la pelota en Astro órbita.</i></font>
+
+115
+00:06:54,771 --> 00:06:58,479
+<font face="sans-serif" size="71"><i>Había un enorme espectáculo
+de fuegos artificiales electrónicos.</i></font>
+
+116
+00:07:01,646 --> 00:07:04,563
+<font face="sans-serif" size="71"><i>Y fue el primer lugar
+que tuvo césped artificial,</i></font>
+
+117
+00:07:05,063 --> 00:07:08,438
+<font face="sans-serif" size="71"><i>que no necesita regarse,
+cortarse ni desmalezarse.</i></font>
+
+118
+00:07:08,521 --> 00:07:10,479
+<font face="sans-serif" size="71"><i>La expresión perfecta de la época</i></font>
+
+119
+00:07:10,563 --> 00:07:13,354
+<font face="sans-serif" size="71"><i>donde todo era nuevo,
+hecho por el hombre y, por eso, mejor.</i></font>
+
+120
+00:07:13,438 --> 00:07:16,021
+<font face="sans-serif" size="71"><i>Si bien Joe Namath
+dijo que era como jugar sobre cemento,</i></font>
+
+121
+00:07:16,104 --> 00:07:19,771
+<font face="sans-serif" size="71"><i>parecía que conquistábamos
+a la naturaleza y sus restricciones.</i></font>
+
+122
+00:07:19,854 --> 00:07:21,979
+<font face="sans-serif" size="71"><i>Y sabíamos que, más temprano que tarde,</i></font>
+
+123
+00:07:22,063 --> 00:07:25,021
+<font face="sans-serif" size="71"><i>podríamos vivir en la Luna
+o en un planeta cercano.</i></font>
+
+124
+00:07:25,104 --> 00:07:27,896
+<font face="sans-serif" size="71"><i>Seguramente, en un domo
+en una colonia espacial.</i></font>
+
+125
+00:07:27,979 --> 00:07:30,396
+<font face="sans-serif" size="71"><i>Y, gracias a la innovación tecnológica,</i></font>
+
+126
+00:07:30,479 --> 00:07:31,979
+<font face="sans-serif" size="71"><i>era fácil imaginar</i></font>
+
+127
+00:07:32,063 --> 00:07:35,271
+<font face="sans-serif" size="71"><i>que, probablemente,
+todos viviríamos más de cien años.</i></font>
+
+128
+00:07:35,354 --> 00:07:37,354
+<font face="sans-serif" size="71"><i>Por ejemplo, en el centro médico,</i></font>
+
+129
+00:07:37,896 --> 00:07:41,104
+<font face="sans-serif" size="71"><i>DeBakey y Cooley
+perfeccionaban el trasplante cardíaco.</i></font>
+
+130
+00:07:41,188 --> 00:07:42,604
+<font face="sans-serif" size="71"><i>Y, en lo personal,</i></font>
+
+131
+00:07:42,688 --> 00:07:47,146
+<font face="sans-serif" size="71"><i>fuimos de las primeras regiones
+en tener teléfonos con botones.</i></font>
+
+132
+00:07:47,229 --> 00:07:48,479
+<font face="sans-serif" size="71">Escuchen esto.</font>
+
+133
+00:07:48,563 --> 00:07:53,313
+<font face="sans-serif" size="71"><i>Era lo mejor, ya no había que discar.
+Y podías hacer canciones con los tonos.</i></font>
+
+134
+00:07:53,396 --> 00:07:56,063
+<font face="sans-serif" size="71"><i>Mi hermana Vicky
+era la musical de la familia.</i></font>
+
+135
+00:07:56,146 --> 00:07:58,604
+<font face="sans-serif" size="71"><i>Ella era la más grande, le seguía Steve,</i></font>
+
+136
+00:07:59,188 --> 00:08:02,604
+<font face="sans-serif" size="71"><i>luego Jana, Greg, Stephanie y yo.</i></font>
+
+137
+00:08:03,646 --> 00:08:04,646
+<font face="sans-serif" size="71">Bien, ahora tú.</font>
+
+138
+00:08:06,313 --> 00:08:07,146
+<font face="sans-serif" size="71">Bien.</font>
+
+139
+00:08:12,021 --> 00:08:13,521
+<font face="sans-serif" size="71"><i>¿Hola?</i></font>
+
+140
+00:08:23,313 --> 00:08:25,354
+<font face="sans-serif" size="71"><i>Sí, el país estaba en guerra.</i></font>
+
+141
+00:08:25,438 --> 00:08:28,854
+<font face="sans-serif" size="71"><i>Había ciudades en llamas
+y caos en todas partes.</i></font>
+
+142
+00:08:31,313 --> 00:08:34,021
+<font face="sans-serif" size="71"><i>Pero desde la perspectiva
+de un niño de los suburbios,</i></font>
+
+143
+00:08:34,104 --> 00:08:36,104
+<font face="sans-serif" size="71"><i>todo pasaba en la televisión.</i></font>
+
+144
+00:08:36,604 --> 00:08:39,271
+<font face="sans-serif" size="71"><i>Y a esa edad,
+piensas que todo eso es normal.</i></font>
+
+145
+00:08:39,854 --> 00:08:41,063
+<font face="sans-serif" size="71"><i>Otra protesta.</i></font>
+
+146
+00:08:41,563 --> 00:08:43,729
+<font face="sans-serif" size="71"><i>Otro líder famoso asesinado.</i></font>
+
+147
+00:08:43,813 --> 00:08:46,146
+<font face="sans-serif" size="71"><i>Supongo que así actúan los adultos.</i></font>
+
+148
+00:08:46,229 --> 00:08:50,688
+<font face="sans-serif" size="71"><i>En nuestra familia, solo Vicky encarnaba
+la brecha generacional de la época.</i></font>
+
+149
+00:08:51,271 --> 00:08:52,104
+<font face="sans-serif" size="71"><i>Era la única</i></font>
+
+150
+00:08:52,188 --> 00:08:55,646
+<font face="sans-serif" size="71"><i>que parecía saber o preocuparse
+por lo que pasaba en el mundo.</i></font>
+
+151
+00:08:56,313 --> 00:08:59,896
+<font face="sans-serif" size="71"><i>Lo más cerca que estuvimos de la acción
+fue en Houston con mamá,</i></font>
+
+152
+00:08:59,979 --> 00:09:04,313
+<font face="sans-serif" size="71"><i>cerca de la universidad donde pasó
+una eternidad haciendo un posgrado.</i></font>
+
+153
+00:09:07,771 --> 00:09:09,646
+<font face="sans-serif" size="71">- Miren cómo se visten.
+- ¿Esos?</font>
+
+154
+00:09:09,729 --> 00:09:12,354
+<font face="sans-serif" size="71">Ven, por esto nos mudamos a los suburbios.</font>
+
+155
+00:09:12,438 --> 00:09:14,813
+<font face="sans-serif" size="71">Para alejarnos de este tipo de personas.</font>
+
+156
+00:09:14,896 --> 00:09:16,563
+<font face="sans-serif" size="71">Los cuadrados tienen miedo.</font>
+
+157
+00:09:16,646 --> 00:09:18,938
+<font face="sans-serif" size="71">No, su hermana miente.</font>
+
+158
+00:09:20,146 --> 00:09:25,021
+<font face="sans-serif" size="71">Nos mudamos por el trabajo de su padre.
+Estaba cansado de viajar dos horas al día.</font>
+
+159
+00:09:25,104 --> 00:09:25,979
+<font face="sans-serif" size="71">¿Entendieron?</font>
+
+160
+00:09:26,063 --> 00:09:27,521
+<font face="sans-serif" size="71">- Sí, mamá.
+- Entendimos.</font>
+
+161
+00:09:27,604 --> 00:09:28,438
+<font face="sans-serif" size="71">Entendimos.</font>
+
+162
+00:09:28,938 --> 00:09:30,938
+<font face="sans-serif" size="71">Mamá, ¿ese es un hippie?</font>
+
+163
+00:09:32,771 --> 00:09:34,771
+<font face="sans-serif" size="71">Sí, es un hippie.</font>
+
+164
+00:09:34,854 --> 00:09:35,979
+<font face="sans-serif" size="71">¿Y ese?</font>
+
+165
+00:09:37,229 --> 00:09:39,021
+<font face="sans-serif" size="71">No, su pelo no es tan largo.</font>
+
+166
+00:09:39,771 --> 00:09:42,521
+<font face="sans-serif" size="71">Pero tiene pantalones acampanados.</font>
+
+167
+00:09:45,104 --> 00:09:47,396
+<font face="sans-serif" size="71">Bien. Entonces sí es un hippie.</font>
+
+168
+00:09:48,646 --> 00:09:50,021
+<font face="sans-serif" size="71">Me agradan los hippies.</font>
+
+169
+00:09:52,646 --> 00:09:55,354
+<font face="sans-serif" size="71"><i>Y en los nuevos suburbios
+al sur de Houston,</i></font>
+
+170
+00:09:55,438 --> 00:09:58,354
+<font face="sans-serif" size="71"><i>súbitamente aparecían viviendas nuevas.</i></font>
+
+171
+00:09:58,938 --> 00:10:01,938
+<font face="sans-serif" size="71"><i>Nuestro barrio estaba lleno
+de casas en construcción.</i></font>
+
+172
+00:10:02,021 --> 00:10:03,771
+<font face="sans-serif" size="71"><i>El terreno era todo plano.</i></font>
+
+173
+00:10:03,854 --> 00:10:07,896
+<font face="sans-serif" size="71"><i>Lo más cercano a una colina
+era el paso elevado de la interestatal.</i></font>
+
+174
+00:10:07,979 --> 00:10:10,063
+<font face="sans-serif" size="71"><i>Hablamos de llanuras costeras,</i></font>
+
+175
+00:10:10,146 --> 00:10:12,729
+<font face="sans-serif" size="71"><i>apenas nueve metros
+sobre el nivel del mar.</i></font>
+
+176
+00:10:12,813 --> 00:10:14,854
+<font face="sans-serif" size="71"><i> No pusieron suficientes drenajes</i></font>
+
+177
+00:10:14,938 --> 00:10:17,896
+<font face="sans-serif" size="71"><i>y, cada vez que llovía mucho,
+todo se inundaba.</i></font>
+
+178
+00:10:18,396 --> 00:10:19,896
+<font face="sans-serif" size="71">¡Cuidado! ¡Una serpiente!</font>
+
+179
+00:10:21,604 --> 00:10:22,604
+<font face="sans-serif" size="71">¡Cada vez!</font>
+
+180
+00:10:23,563 --> 00:10:28,563
+<font face="sans-serif" size="71"><i>No había sentido de la historia aquí,
+porque todo alrededor era nuevo.</i></font>
+
+181
+00:10:28,646 --> 00:10:33,104
+<font face="sans-serif" size="71"><i>Innumerables centros comerciales
+con tiendas de víveres, hamburgueserías,</i></font>
+
+182
+00:10:33,188 --> 00:10:34,729
+<font face="sans-serif" size="71"><i>y, lo mejor de todo,</i></font>
+
+183
+00:10:34,813 --> 00:10:36,896
+<font face="sans-serif" size="71"><i>la bolera y la sala de juegos.</i></font>
+
+184
+00:10:37,396 --> 00:10:40,438
+<font face="sans-serif" size="71"><i>Al menos una vez por semana,
+íbamos a jugar bolos.</i></font>
+
+185
+00:10:41,813 --> 00:10:44,646
+<font face="sans-serif" size="71"><i>Jugábamos a los bolos
+si nuestros padres pagaban,</i></font>
+
+186
+00:10:44,729 --> 00:10:46,938
+<font face="sans-serif" size="71"><i>pero en la sala de juegos
+estaba la acción.</i></font>
+
+187
+00:10:47,521 --> 00:10:51,938
+<font face="sans-serif" size="71"><i>Desarrollamos un sistema autónomo
+que aumentaba nuestra escasa mesada.</i></font>
+
+188
+00:10:52,021 --> 00:10:55,729
+<font face="sans-serif" size="71"><i>Con 25 centavos cada uno,
+teníamos un refresco de 15 centavos</i></font>
+
+189
+00:10:55,813 --> 00:10:57,688
+<font face="sans-serif" size="71"><i>y una partida de </i>pinball<i> de 10.</i></font>
+
+190
+00:11:00,938 --> 00:11:04,313
+<font face="sans-serif" size="71"><i>Nos concentrábamos en los juegos
+que dominábamos, como el Aquarius.</i></font>
+
+191
+00:11:04,896 --> 00:11:07,563
+<font face="sans-serif" size="71"><i>Toda la presión estaba en el primer juego.</i></font>
+
+192
+00:11:07,646 --> 00:11:10,271
+<font face="sans-serif" size="71"><i>Había que ganar,
+no solo para seguir jugando,</i></font>
+
+193
+00:11:10,354 --> 00:11:13,313
+<font face="sans-serif" size="71"><i>sino para que la máquina
+nos diera juegos gratis.</i></font>
+
+194
+00:11:13,813 --> 00:11:18,021
+<font face="sans-serif" size="71"><i>Cuando era la hora de ir a casa,
+se los vendíamos por 50 centavos</i></font>
+
+195
+00:11:18,104 --> 00:11:20,771
+<font face="sans-serif" size="71"><i>a algún mayor
+al que le parecía un buen trato.</i></font>
+
+196
+00:11:28,104 --> 00:11:29,729
+<font face="sans-serif" size="71"><i>Tal vez parte del atractivo</i></font>
+
+197
+00:11:29,813 --> 00:11:32,438
+<font face="sans-serif" size="71"><i>era que allí se reunían
+los matones locales.</i></font>
+
+198
+00:11:32,521 --> 00:11:34,688
+<font face="sans-serif" size="71"><i>Nos maravillaba su arrogancia</i></font>
+
+199
+00:11:34,771 --> 00:11:37,021
+<font face="sans-serif" size="71"><i>y los métodos que usaban
+para ganarle al sistema,</i></font>
+
+200
+00:11:37,104 --> 00:11:40,146
+<font face="sans-serif" size="71"><i>ya fuera alterando
+la inclinación de la máquina</i></font>
+
+201
+00:11:40,229 --> 00:11:43,063
+<font face="sans-serif" size="71"><i>o jugando sin gastar dinero.</i></font>
+
+202
+00:11:43,563 --> 00:11:48,271
+<font face="sans-serif" size="71"><i>Si lo hacías bien, aparentemente,
+la maquina iniciaba un juego nuevo.</i></font>
+
+203
+00:11:48,771 --> 00:11:50,271
+<font face="sans-serif" size="71"><i>Era magistral.</i></font>
+
+204
+00:11:51,063 --> 00:11:53,396
+<font face="sans-serif" size="71"><i>Intenté esa maniobra por muchos años,</i></font>
+
+205
+00:11:53,479 --> 00:11:54,771
+<font face="sans-serif" size="71"><i>pero nunca me salió.</i></font>
+
+206
+00:11:58,479 --> 00:12:01,396
+<font face="sans-serif" size="71"><i>Nuestra casa
+fue de las primeras de nuestra calle.</i></font>
+
+207
+00:12:01,896 --> 00:12:05,563
+<font face="sans-serif" size="71"><i>El barrio era un sitio en construcción
+con materiales disponibles.</i></font>
+
+208
+00:12:06,354 --> 00:12:09,271
+<font face="sans-serif" size="71"><i>Podías hacer un fuerte
+con las maderas desechadas.</i></font>
+
+209
+00:12:10,313 --> 00:12:11,479
+<font face="sans-serif" size="71"><i>Y eso debía bastar,</i></font>
+
+210
+00:12:11,563 --> 00:12:15,021
+<font face="sans-serif" size="71"><i>porque faltaban unas décadas
+para las casas en el árbol.</i></font>
+
+211
+00:12:15,771 --> 00:12:17,854
+<font face="sans-serif" size="71">Papá, ¿esto no es robar?</font>
+
+212
+00:12:17,938 --> 00:12:19,896
+<font face="sans-serif" size="71">Bueno, como yo lo veo,</font>
+
+213
+00:12:19,979 --> 00:12:22,146
+<font face="sans-serif" size="71">nos cobraron demasiado por la casa,</font>
+
+214
+00:12:22,229 --> 00:12:24,438
+<font face="sans-serif" size="71">así que técnicamente nos deben.</font>
+
+215
+00:12:25,104 --> 00:12:27,896
+<font face="sans-serif" size="71">Es solo una tabla de madera,
+no se darán cuenta.</font>
+
+216
+00:12:27,979 --> 00:12:30,063
+<font face="sans-serif" size="71"><i>Todavía no sé si mi padre</i></font>
+
+217
+00:12:30,146 --> 00:12:33,146
+<font face="sans-serif" size="71"><i>no llegaba bien a fin de mes</i></font>
+
+218
+00:12:33,229 --> 00:12:34,854
+<font face="sans-serif" size="71"><i>o si era un estafador.</i></font>
+
+219
+00:12:34,938 --> 00:12:37,146
+<font face="sans-serif" size="71">Jala. Que la red quede tirante. Así.</font>
+
+220
+00:12:37,229 --> 00:12:41,354
+<font face="sans-serif" size="71"><i>Pero la única misión de la familia
+era ahorrar todo el dinero posible.</i></font>
+
+221
+00:12:41,854 --> 00:12:42,896
+<font face="sans-serif" size="71">Bien.</font>
+
+222
+00:12:47,854 --> 00:12:49,729
+<font face="sans-serif" size="71">¡Oye!</font>
+
+223
+00:12:49,813 --> 00:12:51,021
+<font face="sans-serif" size="71">No terminaste.</font>
+
+224
+00:12:51,771 --> 00:12:53,104
+<font face="sans-serif" size="71">Colócalo otra vez.</font>
+
+225
+00:12:55,729 --> 00:12:58,021
+<font face="sans-serif" size="71">Aprieta por completo la manilla.</font>
+
+226
+00:12:58,521 --> 00:13:00,271
+<font face="sans-serif" size="71">Ahora levanta la manguera.</font>
+
+227
+00:13:04,271 --> 00:13:05,771
+<font face="sans-serif" size="71">Esa gasolina era mía.</font>
+
+228
+00:13:05,854 --> 00:13:06,979
+<font face="sans-serif" size="71">- La pagué.
+- Papá…</font>
+
+229
+00:13:07,063 --> 00:13:07,896
+<font face="sans-serif" size="71">Ya lo sabe.</font>
+
+230
+00:13:08,813 --> 00:13:12,146
+<font face="sans-serif" size="71"><i>Si bien mi padre estaba a cargo
+de los envíos en la NASA…</i></font>
+
+231
+00:13:12,229 --> 00:13:14,313
+<font face="sans-serif" size="71">Ve a vencer a esos rusos.</font>
+
+232
+00:13:14,396 --> 00:13:15,979
+<font face="sans-serif" size="71">Entendido, camarada.</font>
+
+233
+00:13:16,063 --> 00:13:17,938
+<font face="sans-serif" size="71"><i>…y al parecer ganaba suficiente</i></font>
+
+234
+00:13:18,021 --> 00:13:20,688
+<font face="sans-serif" size="71"><i>para más o menos
+mantener a una familia con seis hijos,</i></font>
+
+235
+00:13:20,771 --> 00:13:25,604
+<font face="sans-serif" size="71"><i>me avergonzaba que hiciera papeleo
+y que no tuviera que ver con las misiones.</i></font>
+
+236
+00:13:25,688 --> 00:13:28,313
+<font face="sans-serif" size="71">Existe y no existe la posibilidad de…</font>
+
+237
+00:13:28,396 --> 00:13:31,354
+<font face="sans-serif" size="71"><i>Estaba lo más lejos posible
+de ser astronauta.</i></font>
+
+238
+00:13:31,438 --> 00:13:33,354
+<font face="sans-serif" size="71">Mi padre calcula las coordenadas</font>
+
+239
+00:13:33,438 --> 00:13:36,729
+<font face="sans-serif" size="71">para que cuando los astronautas
+caen en el océano,</font>
+
+240
+00:13:37,229 --> 00:13:39,396
+<font face="sans-serif" size="71">la Marina pueda recogerlos.</font>
+
+241
+00:13:39,479 --> 00:13:42,854
+<font face="sans-serif" size="71">Cuando la cuenta regresiva termina,</font>
+
+242
+00:13:42,938 --> 00:13:47,271
+<font face="sans-serif" size="71">mi padre es quien presiona el botón
+que hace despegar todo.</font>
+
+243
+00:13:47,354 --> 00:13:49,146
+<font face="sans-serif" size="71">Cuando volvía de la escuela…</font>
+
+244
+00:13:49,229 --> 00:13:51,146
+<font face="sans-serif" size="71"><i>Supongo que era un fabulador,</i></font>
+
+245
+00:13:51,229 --> 00:13:53,979
+<font face="sans-serif" size="71"><i>que es la forma linda
+de decir "mentiroso persistente".</i></font>
+
+246
+00:13:54,063 --> 00:13:55,688
+<font face="sans-serif" size="71">Así que me acerqué.</font>
+
+247
+00:13:55,771 --> 00:13:57,188
+<font face="sans-serif" size="71">Entonces me di cuenta</font>
+
+248
+00:13:57,271 --> 00:14:01,771
+<font face="sans-serif" size="71">de que le salían cables
+que llegaban hasta el espacio exterior.</font>
+
+249
+00:14:01,854 --> 00:14:04,021
+<font face="sans-serif" size="71">Era una especie de robot.</font>
+
+250
+00:14:04,938 --> 00:14:07,396
+<font face="sans-serif" size="71">Esperaba poder traerlo hoy,</font>
+
+251
+00:14:07,479 --> 00:14:10,604
+<font face="sans-serif" size="71">pero, de repente,
+los cables se lo llevaron.</font>
+
+252
+00:14:13,438 --> 00:14:16,313
+<font face="sans-serif" size="71">La maestra dijo
+que no llevaste nada a la presentación.</font>
+
+253
+00:14:16,813 --> 00:14:20,188
+<font face="sans-serif" size="71">Decidí exponer, y dejar que ellos
+se imaginaran el resto.</font>
+
+254
+00:14:20,271 --> 00:14:22,271
+<font face="sans-serif" size="71">Dijo que le dijiste a la clase</font>
+
+255
+00:14:22,354 --> 00:14:26,021
+<font face="sans-serif" size="71">que tu padre estará abordo
+del Apolo 14 o 15 en 1972.</font>
+
+256
+00:14:26,104 --> 00:14:28,063
+<font face="sans-serif" size="71">Cariño, ¿es cierto?</font>
+
+257
+00:14:28,729 --> 00:14:31,729
+<font face="sans-serif" size="71">¿Por qué papá no hace algo importante
+en la NASA?</font>
+
+258
+00:14:31,813 --> 00:14:34,479
+<font face="sans-serif" size="71">- Es un poco vergonzoso.
+- Stan.</font>
+
+259
+00:14:35,313 --> 00:14:39,479
+<font face="sans-serif" size="71">Tu padre trabajó mucho
+para ser el líder de su departamento.</font>
+
+260
+00:14:39,563 --> 00:14:42,063
+<font face="sans-serif" size="71">Está a cargo de todo lo que llega allí</font>
+
+261
+00:14:42,146 --> 00:14:45,563
+<font face="sans-serif" size="71">desde un bolígrafo a un traje espacial.
+Es importante, ¿sí?</font>
+
+262
+00:14:45,646 --> 00:14:46,479
+<font face="sans-serif" size="71">Bueno.</font>
+
+263
+00:14:47,104 --> 00:14:51,313
+<font face="sans-serif" size="71">¿Pero por qué no puede ser astronauta
+o algo más genial?</font>
+
+264
+00:14:51,396 --> 00:14:55,271
+<font face="sans-serif" size="71">Cariño, no todos pueden ser astronautas.</font>
+
+265
+00:14:55,354 --> 00:14:58,604
+<font face="sans-serif" size="71">Todos hacen su parte,
+y se necesita mucha gente,</font>
+
+266
+00:14:58,688 --> 00:15:00,479
+<font face="sans-serif" size="71">incluido tu padre. ¿Sí?</font>
+
+267
+00:15:00,563 --> 00:15:02,104
+<font face="sans-serif" size="71">- Entiendo.
+- Bien.</font>
+
+268
+00:15:02,188 --> 00:15:03,104
+<font face="sans-serif" size="71"><i>Era cierto.</i></font>
+
+269
+00:15:03,188 --> 00:15:05,729
+<font face="sans-serif" size="71"><i>El vecino de atrás
+trabajaba en los cascos.</i></font>
+
+270
+00:15:05,813 --> 00:15:08,063
+<font face="sans-serif" size="71"><i>Los padres de varios amigos
+eran ingenieros allí.</i></font>
+
+271
+00:15:08,146 --> 00:15:10,688
+<font face="sans-serif" size="71"><i>La mamá de una compañera
+ayudaba a hacer los trajes.</i></font>
+
+272
+00:15:10,771 --> 00:15:13,729
+<font face="sans-serif" size="71"><i>Todos hacían algo para la NASA.</i></font>
+
+273
+00:15:13,813 --> 00:15:17,604
+<font face="sans-serif" size="71"><i>Mi papá hacía su parte,
+aunque me pareciera insignificante.</i></font>
+
+274
+00:15:18,771 --> 00:15:19,729
+<font face="sans-serif" size="71"><i>Como dije,</i></font>
+
+275
+00:15:19,813 --> 00:15:23,938
+<font face="sans-serif" size="71"><i>yo era el último de seis
+en nuestra familia estilo </i>La tribu<i> </i>Brady.</font>
+
+276
+00:15:24,021 --> 00:15:26,271
+<font face="sans-serif" size="71"><i>Y el único que nació en los 60.</i></font>
+
+277
+00:15:26,354 --> 00:15:28,104
+<font face="sans-serif" size="71"><i>Para cuando yo nací,</i></font>
+
+278
+00:15:28,188 --> 00:15:32,146
+<font face="sans-serif" size="71"><i>mis padres se habían cansado
+de documentar lo que hacían sus hijos.</i></font>
+
+279
+00:15:33,479 --> 00:15:35,938
+<font face="sans-serif" size="71"><i>Yo me incorporé a un sistema existente,</i></font>
+
+280
+00:15:36,021 --> 00:15:37,188
+<font face="sans-serif" size="71"><i>pero eso era todo.</i></font>
+
+281
+00:15:37,688 --> 00:15:40,688
+<font face="sans-serif" size="71"><i>Casi no aparezco
+en fotos o videos familiares.</i></font>
+
+282
+00:15:40,771 --> 00:15:43,063
+<font face="sans-serif" size="71"><i>Mis hermanos me molestaban por eso.</i></font>
+
+283
+00:15:43,563 --> 00:15:46,271
+<font face="sans-serif" size="71">¿Ves que no estás en ninguna foto?</font>
+
+284
+00:15:46,938 --> 00:15:49,896
+<font face="sans-serif" size="71">Temen decírtelo, pero eres adoptado.</font>
+
+285
+00:15:50,479 --> 00:15:54,021
+<font face="sans-serif" size="71">Mamá y papá no quieren decírtelo,
+pero te recogimos en un orfanato.</font>
+
+286
+00:15:54,104 --> 00:15:56,688
+<font face="sans-serif" size="71">Te eligieron
+de un grupo de bebés gritones.</font>
+
+287
+00:15:56,771 --> 00:15:58,104
+<font face="sans-serif" size="71">Qué gracioso.</font>
+
+288
+00:15:58,188 --> 00:16:02,688
+<font face="sans-serif" size="71"><i>Luego supe que después de que nací,
+mamá empezó a tomar la píldora,</i></font>
+
+289
+00:16:02,771 --> 00:16:05,896
+<font face="sans-serif" size="71"><i>pero no le dijo al cura
+por temor a que la excomulgaran.</i></font>
+
+290
+00:16:13,771 --> 00:16:16,729
+<font face="sans-serif" size="71"><i>Al lado nuestro vivían los Patek,</i></font>
+
+291
+00:16:16,813 --> 00:16:21,479
+<font face="sans-serif" size="71"><i>que claramente no usaban contracepción
+porque tenían un hijo por año.</i></font>
+
+292
+00:16:21,979 --> 00:16:23,646
+<font face="sans-serif" size="71"><i>Su madre tenía tanto trabajo</i></font>
+
+293
+00:16:23,729 --> 00:16:27,771
+<font face="sans-serif" size="71"><i>que a veces les daba bandas elásticas
+a sus hijos para masticar entre comidas.</i></font>
+
+294
+00:16:28,771 --> 00:16:30,979
+<font face="sans-serif" size="71"><i>Y le obsesionaba la limpieza.</i></font>
+
+295
+00:16:31,063 --> 00:16:33,563
+<font face="sans-serif" size="71"><i>Mantenía su casa impecable,</i></font>
+
+296
+00:16:33,646 --> 00:16:36,854
+<font face="sans-serif" size="71"><i>y para lograrlo
+dejaba a sus hijos todo el día afuera.</i></font>
+
+297
+00:16:36,938 --> 00:16:38,854
+<font face="sans-serif" size="71"><i>Excepto al recién nacido, claro.</i></font>
+
+298
+00:16:40,021 --> 00:16:42,938
+<font face="sans-serif" size="71"><i>Dejaba al segundo más pequeño
+con sus hermanos</i></font>
+
+299
+00:16:43,021 --> 00:16:46,146
+<font face="sans-serif" size="71"><i>mientras ella
+se quedaba con el bebé y limpiaba.</i></font>
+
+300
+00:16:47,188 --> 00:16:49,813
+<font face="sans-serif" size="71"><i>De vez en cuando, algo así pasaba.</i></font>
+
+301
+00:16:52,313 --> 00:16:55,604
+<font face="sans-serif" size="71"><i>Pero de alguna manera
+todos sobrevivimos a la niñez.</i></font>
+
+302
+00:16:55,688 --> 00:16:56,688
+<font face="sans-serif" size="71">Espere.</font>
+
+303
+00:16:59,188 --> 00:17:01,063
+<font face="sans-serif" size="71"><i>Cuando el Sr. Patek volvía de trabajar,</i></font>
+
+304
+00:17:01,146 --> 00:17:05,021
+<font face="sans-serif" size="71"><i>se sentaba en el garaje abierto
+y fumaba toda la tarde.</i></font>
+
+305
+00:17:05,604 --> 00:17:08,854
+<font face="sans-serif" size="71"><i>Supongo que hacía su parte
+para mantener limpia la casa.</i></font>
+
+306
+00:17:11,854 --> 00:17:14,688
+<font face="sans-serif" size="71"><i>Nosotros seis
+éramos un ejército de trabajadores.</i></font>
+
+307
+00:17:15,313 --> 00:17:18,979
+<font face="sans-serif" size="71"><i>Manteníamos la casa y el jardín limpios
+con un sistema preciso.</i></font>
+
+308
+00:17:20,729 --> 00:17:22,813
+<font face="sans-serif" size="71"><i>Además</i> <i>de todo el trabajo exterior,</i></font>
+
+309
+00:17:22,896 --> 00:17:25,771
+<font face="sans-serif" size="71"><i>yo también tenía que vaciar
+los botes de basura.</i></font>
+
+310
+00:17:26,271 --> 00:17:28,688
+<font face="sans-serif" size="71"><i>No sé si existían las bolsas de plástico,</i></font>
+
+311
+00:17:28,771 --> 00:17:32,396
+<font face="sans-serif" size="71"><i>pero no hubiera importado
+porque usábamos bolsas de compras</i></font>
+
+312
+00:17:32,479 --> 00:17:36,646
+<font face="sans-serif" size="71"><i>que solían tener pérdidas
+según la basura líquida que tiráramos.</i></font>
+
+313
+00:17:37,146 --> 00:17:40,229
+<font face="sans-serif" size="71"><i>Y, por supuesto, yo debía
+limpiar el piso después.</i></font>
+
+314
+00:17:41,021 --> 00:17:44,729
+<font face="sans-serif" size="71"><i>Tal vez porque no podíamos pagarlo,
+pero casi nunca salíamos a comer.</i></font>
+
+315
+00:17:44,813 --> 00:17:49,313
+<font face="sans-serif" size="71"><i>Mamá era muy buena inventando comidas
+y llevándolas a cabo durante días.</i></font>
+
+316
+00:17:49,396 --> 00:17:52,813
+<font face="sans-serif" size="71"><i>El jamón enlatado
+tenía azúcar y ananá arriba el domingo.</i></font>
+
+317
+00:17:52,896 --> 00:17:56,521
+<font face="sans-serif" size="71"><i>El lunes había jamón al horno.
+El martes, sándwiches de jamón.</i></font>
+
+318
+00:17:56,604 --> 00:17:59,854
+<font face="sans-serif" size="71"><i>Y la sopa de los miércoles
+tenía restos de jamón.</i></font>
+
+319
+00:17:59,938 --> 00:18:03,313
+<font face="sans-serif" size="71"><i>Otros básicos eran
+sopa de tomate y sándwiches de queso,</i></font>
+
+320
+00:18:03,396 --> 00:18:05,563
+<font face="sans-serif" size="71"><i>pasta con atún y papas fritas,</i></font>
+
+321
+00:18:06,188 --> 00:18:08,021
+<font face="sans-serif" size="71"><i>tarta, pastel de carne,</i></font>
+
+322
+00:18:08,604 --> 00:18:12,896
+<font face="sans-serif" size="71"><i>miles de variantes de pollo
+y, por supuesto, mucha crema de choclo.</i></font>
+
+323
+00:18:12,979 --> 00:18:15,188
+<font face="sans-serif" size="71"><i>Lo divertido eran huevos rellenos,</i></font>
+
+324
+00:18:15,271 --> 00:18:17,729
+<font face="sans-serif" size="71"><i>helados caseros, salchichas envueltas</i></font>
+
+325
+00:18:17,813 --> 00:18:21,063
+<font face="sans-serif" size="71"><i>y, en ocasiones especiales, maíz inflado.</i></font>
+
+326
+00:18:22,021 --> 00:18:24,896
+<font face="sans-serif" size="71"><i>También fue la primera ola
+de la moda de los moldes de gelatina.</i></font>
+
+327
+00:18:28,604 --> 00:18:30,854
+<font face="sans-serif" size="71"><i>Los almuerzos escolares
+eran de producción propia.</i></font>
+
+328
+00:18:30,938 --> 00:18:33,021
+<font face="sans-serif" size="71"><i>Los domingos, ayudábamos a mamá</i></font>
+
+329
+00:18:33,104 --> 00:18:37,354
+<font face="sans-serif" size="71"><i>a preparar los sándwiches
+de toda la semana.</i></font>
+
+330
+00:18:37,438 --> 00:18:42,313
+<font face="sans-serif" size="71"><i>Los congelábamos para luego descongelarlos
+la noche previa a cada día de la semana.</i></font>
+
+331
+00:18:48,229 --> 00:18:50,771
+<font face="sans-serif" size="71"><i>A veces no terminaban de descongelarse</i></font>
+
+332
+00:18:50,854 --> 00:18:55,063
+<font face="sans-serif" size="71"><i>y comíamos un sándwich de mortadela
+medio congelado y húmedo.</i></font>
+
+333
+00:19:01,438 --> 00:19:03,979
+<font face="sans-serif" size="71"><i>Mis abuelos vivían
+en un viejo barrio de Houston.</i></font>
+
+334
+00:19:04,063 --> 00:19:06,188
+<font face="sans-serif" size="71"><i>Los visitábamos los fines de semana.</i></font>
+
+335
+00:19:07,104 --> 00:19:09,354
+<font face="sans-serif" size="71">Lo golpeas con cuidado.</font>
+
+336
+00:19:13,979 --> 00:19:15,354
+<font face="sans-serif" size="71">Hasta que se endereza.</font>
+
+337
+00:19:15,854 --> 00:19:16,688
+<font face="sans-serif" size="71">¿Ves?</font>
+
+338
+00:19:16,771 --> 00:19:19,813
+<font face="sans-serif" size="71">Un clavo dura para siempre,
+nunca debes desecharlos.</font>
+
+339
+00:19:19,896 --> 00:19:22,021
+<font face="sans-serif" size="71">Asegúrate de guardarlos bien.</font>
+
+340
+00:19:22,771 --> 00:19:26,063
+<font face="sans-serif" size="71"><i>Mis abuelos
+habían vivido la gran depresión</i></font>
+
+341
+00:19:26,146 --> 00:19:28,604
+<font face="sans-serif" size="71"><i>y sentían que sucedería de nuevo
+en cualquier momento.</i></font>
+
+342
+00:19:28,688 --> 00:19:29,729
+<font face="sans-serif" size="71">No te golpees.</font>
+
+343
+00:19:32,188 --> 00:19:34,854
+<font face="sans-serif" size="71"><i>Guardaban todo lo que tuviera
+un mínimo valor</i></font>
+
+344
+00:19:34,938 --> 00:19:36,688
+<font face="sans-serif" size="71"><i>y reutilizaban todo lo que podían.</i></font>
+
+345
+00:19:36,771 --> 00:19:37,896
+<font face="sans-serif" size="71">Ya lo tienes.</font>
+
+346
+00:19:39,771 --> 00:19:43,438
+<font face="sans-serif" size="71"><i>Incluso las servilletas de papel,
+lo que llevaba a preguntarse,</i></font>
+
+347
+00:19:43,521 --> 00:19:47,354
+<font face="sans-serif" size="71"><i>¿por qué usarlas en lugar de las de tela?</i></font>
+
+348
+00:19:47,438 --> 00:19:50,063
+<font face="sans-serif" size="71"><i>Pero nunca nadie dijo nada.</i></font>
+
+349
+00:19:50,563 --> 00:19:51,688
+<font face="sans-serif" size="71">No iremos…</font>
+
+350
+00:19:51,771 --> 00:19:54,729
+<font face="sans-serif" size="71"><i>Y juro que mi abuela
+nos llevaba a ver </i>La novicia rebelde</font>
+
+351
+00:19:54,813 --> 00:19:56,229
+<font face="sans-serif" size="71"><i>cada seis meses.</i></font>
+
+352
+00:20:03,188 --> 00:20:06,021
+<font face="sans-serif" size="71"><i>No sé si estuvo en cartelera durante años</i></font>
+
+353
+00:20:06,104 --> 00:20:07,938
+<font face="sans-serif" size="71"><i>o si volvían a traerla.</i></font>
+
+354
+00:20:08,438 --> 00:20:10,521
+<font face="sans-serif" size="71"><i>Era una salida más con la abuela,</i></font>
+
+355
+00:20:11,521 --> 00:20:13,688
+<font face="sans-serif" size="71"><i>que, como las películas que elegía,</i></font>
+
+356
+00:20:14,188 --> 00:20:16,729
+<font face="sans-serif" size="71"><i>era muy dulce y no tenía muchos defectos.</i></font>
+
+357
+00:20:18,813 --> 00:20:22,521
+<font face="sans-serif" size="71"><i>Mi otra abuela
+era más inquieta y paranoica,</i></font>
+
+358
+00:20:22,604 --> 00:20:24,063
+<font face="sans-serif" size="71"><i>pero muy entretenida.</i></font>
+
+359
+00:20:24,729 --> 00:20:27,063
+<font face="sans-serif" size="71"><i>Se quedaba con nosotros largos periodos</i></font>
+
+360
+00:20:27,146 --> 00:20:29,646
+<font face="sans-serif" size="71"><i>y nos entretenía con teorías conspirativas</i></font>
+
+361
+00:20:29,729 --> 00:20:31,479
+<font face="sans-serif" size="71"><i>y escenarios catastróficos.</i></font>
+
+362
+00:20:31,563 --> 00:20:36,271
+<font face="sans-serif" size="71">Ahora sabemos que J. F. K.
+no murió ese día en Dallas.</font>
+
+363
+00:20:38,229 --> 00:20:42,688
+<font face="sans-serif" size="71">Al pobre lo dejaron como un vegetal
+por las heridas de bala en el cerebro.</font>
+
+364
+00:20:43,188 --> 00:20:46,979
+<font face="sans-serif" size="71">Pero lo mantienen vivo en secreto</font>
+
+365
+00:20:47,063 --> 00:20:48,813
+<font face="sans-serif" size="71">en una isla griega.</font>
+
+366
+00:20:50,271 --> 00:20:53,396
+<font face="sans-serif" size="71">Creen que no soportaríamos
+ver al presidente así,</font>
+
+367
+00:20:53,479 --> 00:20:56,896
+<font face="sans-serif" size="71">y por eso nos protegen de la verdad.</font>
+
+368
+00:20:57,604 --> 00:20:59,896
+<font face="sans-serif" size="71">Es la isla de Aristóteles Onassis.</font>
+
+369
+00:21:00,438 --> 00:21:02,771
+<font face="sans-serif" size="71">Y eso explica su matrimonio con Jackie.</font>
+
+370
+00:21:05,354 --> 00:21:07,979
+<font face="sans-serif" size="71"><i>Para ella, el mundo se deterioraba</i></font>
+
+371
+00:21:08,063 --> 00:21:09,396
+<font face="sans-serif" size="71"><i>y rápido.</i></font>
+
+372
+00:21:11,063 --> 00:21:14,438
+<font face="sans-serif" size="71">La superpoblación
+está sofocando al planeta.</font>
+
+373
+00:21:15,479 --> 00:21:16,729
+<font face="sans-serif" size="71">En pocos años,</font>
+
+374
+00:21:16,813 --> 00:21:19,938
+<font face="sans-serif" size="71">llegaremos a un punto sin retorno.</font>
+
+375
+00:21:20,729 --> 00:21:24,313
+<font face="sans-serif" size="71">Los científicos dicen
+que la Tierra no puede soportar</font>
+
+376
+00:21:24,396 --> 00:21:28,896
+<font face="sans-serif" size="71">más de 3500 millones de personas
+y, que en algún momento de los 70,</font>
+
+377
+00:21:28,979 --> 00:21:33,063
+<font face="sans-serif" size="71">no habrá suficiente alimento
+para la mayoría de las personas,</font>
+
+378
+00:21:33,146 --> 00:21:36,854
+<font face="sans-serif" size="71">y eso generará hambruna y guerras.</font>
+
+379
+00:21:37,729 --> 00:21:39,938
+<font face="sans-serif" size="71">No sé qué harán con los cadáveres…</font>
+
+380
+00:21:40,021 --> 00:21:43,354
+<font face="sans-serif" size="71">Basta, mamá. Basta de paranoia.</font>
+
+381
+00:21:43,438 --> 00:21:45,729
+<font face="sans-serif" size="71">Asustas a los niños y me vuelves loca.</font>
+
+382
+00:21:45,813 --> 00:21:47,646
+<font face="sans-serif" size="71">No te callas. Basta, por favor.</font>
+
+383
+00:21:47,729 --> 00:21:49,521
+<font face="sans-serif" size="71">Basta.</font>
+
+384
+00:21:51,313 --> 00:21:55,313
+<font face="sans-serif" size="71"><i>Cuesta más de 4500 millones al año
+trasladar la basura…</i></font>
+
+385
+00:21:55,396 --> 00:21:59,604
+<font face="sans-serif" size="71"><i>Sí, con tales amenazas inminentes,
+el futuro era aterrador.</i></font>
+
+386
+00:21:59,688 --> 00:22:02,146
+<font face="sans-serif" size="71"><i>Nos decían que si todo continuaba igual,</i></font>
+
+387
+00:22:02,229 --> 00:22:06,229
+<font face="sans-serif" size="71"><i>estaríamos hasta las rodillas en la basura
+usando máscaras para respirar.</i></font>
+
+388
+00:22:06,313 --> 00:22:09,396
+<font face="sans-serif" size="71"><i>Hicieron un buen trabajo
+asustando a todos.</i></font>
+
+389
+00:22:09,479 --> 00:22:10,938
+<font face="sans-serif" size="71"><i>Debe haber funcionado.</i></font>
+
+390
+00:22:11,021 --> 00:22:12,604
+<font face="sans-serif" size="71"><i>El presidente Nixon aprobó</i></font>
+
+391
+00:22:12,688 --> 00:22:15,313
+<font face="sans-serif" size="71"><i>la Ley de Aire Limpio y la de Agua Limpia.</i></font>
+
+392
+00:22:15,396 --> 00:22:18,021
+<font face="sans-serif" size="71"><i>Pronto se volvió inaceptable
+arrojar basura.</i></font>
+
+393
+00:22:22,813 --> 00:22:27,354
+<font face="sans-serif" size="71">Esa, Steven, es la diferencia
+entre un pueblerino y un pobre diablo.</font>
+
+394
+00:22:27,438 --> 00:22:31,688
+<font face="sans-serif" size="71">El pueblerino arroja las latas en su auto
+o en la caja de su camioneta.</font>
+
+395
+00:22:31,771 --> 00:22:34,646
+<font face="sans-serif" size="71">El pobre diablo las arroja por la ventana</font>
+
+396
+00:22:34,729 --> 00:22:36,188
+<font face="sans-serif" size="71">y es un cochino.</font>
+
+397
+00:22:36,271 --> 00:22:37,271
+<font face="sans-serif" size="71">Eso no es bueno.</font>
+
+398
+00:22:38,521 --> 00:22:40,188
+<font face="sans-serif" size="71">¿Entonces somos pueblerinos?</font>
+
+399
+00:22:40,271 --> 00:22:41,646
+<font face="sans-serif" size="71">Claro que no.</font>
+
+400
+00:22:42,146 --> 00:22:45,271
+<font face="sans-serif" size="71">Un pueblerino deja las latas ahí tiradas.</font>
+
+401
+00:22:45,854 --> 00:22:48,604
+<font face="sans-serif" size="71">Tú vas a levantarlas
+cuando lleguemos a casa.</font>
+
+402
+00:22:50,646 --> 00:22:51,604
+<font face="sans-serif" size="71">Toma el volante.</font>
+
+403
+00:22:52,229 --> 00:22:53,271
+<font face="sans-serif" size="71">- ¿Qué?
+- Conduce.</font>
+
+404
+00:22:55,188 --> 00:22:56,438
+<font face="sans-serif" size="71"><i>Así es.</i></font>
+
+405
+00:22:56,521 --> 00:23:01,188
+<font face="sans-serif" size="71"><i>Entonces no era ilegal beber y conducir.
+Solo no podías estar legalmente ebrio.</i></font>
+
+406
+00:23:01,271 --> 00:23:02,229
+<font face="sans-serif" size="71">Pide un deseo.</font>
+
+407
+00:23:02,313 --> 00:23:03,354
+<font face="sans-serif" size="71">Papá, yo…</font>
+
+408
+00:23:03,438 --> 00:23:06,063
+<font face="sans-serif" size="71"><i>Recuerdo que ponía la anilla
+adentro de la lata</i></font>
+
+409
+00:23:06,729 --> 00:23:11,688
+<font face="sans-serif" size="71"><i>y yo no sabía si era un ritual
+o su esfuerzo por no generar basura.</i></font>
+
+410
+00:23:11,771 --> 00:23:13,688
+<font face="sans-serif" size="71"><i>En cualquier caso, era valorable</i></font>
+
+411
+00:23:14,188 --> 00:23:18,063
+<font face="sans-serif" size="71"><i>porque las arrojaban por todas partes
+y podías rebanarte un pie.</i></font>
+
+412
+00:23:18,646 --> 00:23:22,063
+<font face="sans-serif" size="71"><i>Sin embargo, oí que seis personas al año
+morían ahogadas</i></font>
+
+413
+00:23:22,146 --> 00:23:24,979
+<font face="sans-serif" size="71"><i>cuando la anilla volvía a salir
+y se la tragaban.</i></font>
+
+414
+00:23:25,479 --> 00:23:28,021
+<font face="sans-serif" size="71"><i>Siempre pensaba
+que tal vez ese era el día.</i></font>
+
+415
+00:23:28,521 --> 00:23:31,063
+<font face="sans-serif" size="71"><i>Pero como muchos otros
+escenarios catastróficos,</i></font>
+
+416
+00:23:31,146 --> 00:23:32,854
+<font face="sans-serif" size="71"><i>por suerte, jamás pasó.</i></font>
+
+417
+00:23:33,563 --> 00:23:36,979
+<font face="sans-serif" size="71"><i>Era demasiada disonancia
+para una mente joven.</i></font>
+
+418
+00:23:37,063 --> 00:23:40,354
+<font face="sans-serif" size="71"><i>Por un lado, sí,
+el mundo se iba al diablo.</i></font>
+
+419
+00:23:43,563 --> 00:23:45,229
+<font face="sans-serif" size="71"><i>Estábamos en guerra en Vietnam,</i></font>
+
+420
+00:23:45,313 --> 00:23:49,146
+<font face="sans-serif" size="71"><i>pero más aterradora era la Guerra Fría
+contra la Unión Soviética,</i></font>
+
+421
+00:23:49,229 --> 00:23:53,063
+<font face="sans-serif" size="71"><i>que en cualquier momento
+podría arrojarnos una bomba de hidrógeno.</i></font>
+
+422
+00:23:53,604 --> 00:23:56,896
+<font face="sans-serif" size="71"><i>Fuimos la última generación
+que aprendió a protegerse de una bomba.</i></font>
+
+423
+00:24:01,021 --> 00:24:02,729
+<font face="sans-serif" size="71"><i>Es una bomba. Protéjanse.</i></font>
+
+424
+00:24:02,813 --> 00:24:04,813
+<font face="sans-serif" size="71"><i>Recuerdo pensar que un escritorio</i></font>
+
+425
+00:24:04,896 --> 00:24:08,646
+<font face="sans-serif" size="71"><i>no nos protegería
+contra los gases y la radiación.</i></font>
+
+426
+00:24:09,229 --> 00:24:10,229
+<font face="sans-serif" size="71"><i>Pero bueno.</i></font>
+
+427
+00:24:10,729 --> 00:24:11,938
+<font face="sans-serif" size="71"><i>Hacías el simulacro.</i></font>
+
+428
+00:24:14,146 --> 00:24:17,813
+<font face="sans-serif" size="71"><i>Por otro lado, el futuro
+era increíble y optimista.</i></font>
+
+429
+00:24:17,896 --> 00:24:20,229
+<font face="sans-serif" size="71"><i>Iríamos a la Luna y más allá.</i></font>
+
+430
+00:24:21,229 --> 00:24:23,938
+<font face="sans-serif" size="71"><i>Era fácil dejarse llevar
+por la promesa del futuro</i></font>
+
+431
+00:24:24,021 --> 00:24:27,979
+<font face="sans-serif" size="71"><i>y de que la ciencia y la tecnología
+acabarían arreglando casi todo.</i></font>
+
+432
+00:24:28,646 --> 00:24:32,604
+<font face="sans-serif" size="71"><i>La máxima encarnación
+de esos sentimientos positivos era la NASA</i></font>
+
+433
+00:24:32,688 --> 00:24:34,854
+<font face="sans-serif" size="71"><i>y, claro, los astronautas.</i></font>
+
+434
+00:24:37,271 --> 00:24:39,271
+<font face="sans-serif" size="71"><i>Aún recordamos sus nombres.</i></font>
+
+435
+00:24:39,354 --> 00:24:40,688
+<font face="sans-serif" size="71"><i>Los siete del Mercury:</i></font>
+
+436
+00:24:40,771 --> 00:24:43,938
+<font face="sans-serif" size="71"><i>John Glenn, Scott Carpenter, Alan Shepard,</i></font>
+
+437
+00:24:44,021 --> 00:24:45,854
+<font face="sans-serif" size="71"><i>Walter Schirra, Gordon Cooper,</i></font>
+
+438
+00:24:45,938 --> 00:24:48,229
+<font face="sans-serif" size="71"><i>Gus Grissom, Deke Slayton.</i></font>
+
+439
+00:24:48,313 --> 00:24:50,396
+<font face="sans-serif" size="71"><i>Luego, los hombres del Apolo:</i></font>
+
+440
+00:24:50,479 --> 00:24:53,146
+<font face="sans-serif" size="71"><i>Pete Conrad, Neil Armstrong, Buzz Aldrin,</i></font>
+
+441
+00:24:53,229 --> 00:24:55,146
+<font face="sans-serif" size="71"><i>Michael Collins, Frank Borman,</i></font>
+
+442
+00:24:55,229 --> 00:24:56,896
+<font face="sans-serif" size="71"><i>James Lovell, Gene Cernan,</i></font>
+
+443
+00:24:56,979 --> 00:24:58,813
+<font face="sans-serif" size="71"><i>John Young, Alan Bean.</i></font>
+
+444
+00:24:58,896 --> 00:25:01,104
+<font face="sans-serif" size="71"><i>Eran los más valientes. Los mejores.</i></font>
+
+445
+00:25:01,188 --> 00:25:04,563
+<font face="sans-serif" size="71"><i>Este es un reporte especial de CBS News.</i></font>
+
+446
+00:25:05,146 --> 00:25:07,646
+<font face="sans-serif" size="71"><i>Los primeros tres astronautas del Apolo</i></font>
+
+447
+00:25:07,729 --> 00:25:09,938
+<font face="sans-serif" size="71"><i>quedaron atrapados
+y murieron por un incendio</i></font>
+
+448
+00:25:10,021 --> 00:25:13,271
+<font face="sans-serif" size="71"><i>que arrasó su nave esta tarde
+durante una prueba de…</i></font>
+
+449
+00:25:13,354 --> 00:25:15,688
+<font face="sans-serif" size="71"><i>Cuando Gus Grissom,
+Roger Chaffee y Ed White</i></font>
+
+450
+00:25:15,771 --> 00:25:17,938
+<font face="sans-serif" size="71"><i>murieron en una prueba del Apolo 1,</i></font>
+
+451
+00:25:18,438 --> 00:25:20,063
+<font face="sans-serif" size="71"><i>recuerdo que mi mamá lloró.</i></font>
+
+452
+00:25:20,854 --> 00:25:24,146
+<font face="sans-serif" size="71"><i>Nuestra escuela llevaba el nombre
+de Ed White antes de la tragedia.</i></font>
+
+453
+00:25:25,063 --> 00:25:27,271
+<font face="sans-serif" size="71"><i>Después, se convirtió en un homenaje.</i></font>
+
+454
+00:25:28,354 --> 00:25:31,521
+<font face="sans-serif" size="71"><i>Pero el mundo cambiaba,
+y también cómo nos veíamos en él.</i></font>
+
+455
+00:25:32,438 --> 00:25:37,063
+<font face="sans-serif" size="71"><i>Cuando el Apolo 8 tomó la famosa foto
+de la Tierra sobre la Luna en Nochebuena,</i></font>
+
+456
+00:25:37,563 --> 00:25:40,521
+<font face="sans-serif" size="71"><i>nos dio una perspectiva
+que nunca habíamos tenido.</i></font>
+
+457
+00:25:41,896 --> 00:25:46,146
+<font face="sans-serif" size="71"><i>Allí estábamos todos juntos
+en una pelota azul flotando en el espacio.</i></font>
+
+458
+00:25:46,229 --> 00:25:50,688
+<font face="sans-serif" size="71"><i>Decían que cuando los humanos
+entendieran el significado de todo esto,</i></font>
+
+459
+00:25:50,771 --> 00:25:54,604
+<font face="sans-serif" size="71"><i>habría un cambio de consciencia
+y ya no habría más guerras.</i></font>
+
+460
+00:26:14,771 --> 00:26:18,771
+<font face="sans-serif" size="71"><i>Y en nuestra pequeña parte
+de esa pelota azul, adónde miraras,</i></font>
+
+461
+00:26:18,854 --> 00:26:22,396
+<font face="sans-serif" size="71"><i>había referencias a la NASA
+y al programa espacial tripulado.</i></font>
+
+462
+00:26:23,396 --> 00:26:27,188
+<font face="sans-serif" size="71"><i>En nuestro patio de juegos,
+había un cohete para escalar y pilotear.</i></font>
+
+463
+00:26:27,271 --> 00:26:31,271
+<font face="sans-serif" size="71"><i>Todos sabían que las naves espaciales
+no tenían volante, pero bueno.</i></font>
+
+464
+00:26:31,854 --> 00:26:34,896
+<font face="sans-serif" size="71"><i>La carrera espacial
+atravesaba toda nuestra cultura.</i></font>
+
+465
+00:26:34,979 --> 00:26:36,771
+<font face="sans-serif" size="71"><i>Se introdujo en todo,</i></font>
+
+466
+00:26:37,271 --> 00:26:39,688
+<font face="sans-serif" size="71"><i>incluso en los anuncios promocionales.</i></font>
+
+467
+00:26:39,771 --> 00:26:41,229
+<font face="sans-serif" size="71"><i>Era ridículo.</i></font>
+
+468
+00:26:41,313 --> 00:26:43,063
+<font face="sans-serif" size="71"><i>¡Hola, soy Sam el astronauta!</i></font>
+
+469
+00:26:43,146 --> 00:26:45,771
+<font face="sans-serif" size="71"><i>¡Y estas ofertas son de otro mundo!</i></font>
+
+470
+00:26:45,854 --> 00:26:48,938
+<font face="sans-serif" size="71"><i>Cuánto más se acerquen a la Luna,
+más bajarán nuestros precios.</i></font>
+
+471
+00:26:49,021 --> 00:26:50,438
+<font face="sans-serif" size="71"><i>Aceptaremos todo.</i></font>
+
+472
+00:26:50,521 --> 00:26:54,021
+<font face="sans-serif" size="71"><i>Naves espaciales, módulos lunares,
+¡hasta autos usados!</i></font>
+
+473
+00:26:59,896 --> 00:27:03,146
+<font face="sans-serif" size="71"><i>Los días de despegue
+en la escuela se repetía el ritual.</i></font>
+
+474
+00:27:03,646 --> 00:27:05,604
+<font face="sans-serif" size="71"><i>La maestra traía un televisor.</i></font>
+
+475
+00:27:06,938 --> 00:27:09,604
+<font face="sans-serif" size="71"><i>Observábamos el cohete en su plataforma,</i></font>
+
+476
+00:27:10,604 --> 00:27:14,563
+<font face="sans-serif" size="71"><i>y luego contábamos al unísono
+durante los últimos 10 segundos.</i></font>
+
+477
+00:27:14,646 --> 00:27:17,604
+<font face="sans-serif" size="71">Diez, nueve, ocho,</font>
+
+478
+00:27:17,688 --> 00:27:21,896
+<font face="sans-serif" size="71">siete, seis, cinco, cuatro,</font>
+
+479
+00:27:21,979 --> 00:27:26,354
+<font face="sans-serif" size="71">tres, dos, uno. ¡Despegue!</font>
+
+480
+00:27:27,771 --> 00:27:30,438
+<font face="sans-serif" size="71"><i>Tenemos despegue.</i></font>
+
+481
+00:27:32,896 --> 00:27:36,813
+<font face="sans-serif" size="71"><i>Luego observábamos en la pantalla
+cómo el cohete despegaba.</i></font>
+
+482
+00:27:37,354 --> 00:27:41,354
+<font face="sans-serif" size="71"><i>La clase de ciencia era emocionante,
+se sentía como hechos actuales.</i></font>
+
+483
+00:27:41,438 --> 00:27:44,771
+<font face="sans-serif" size="71"><i>Todo era astronomía,
+cosmología y cosas del Apolo.</i></font>
+
+484
+00:27:44,854 --> 00:27:48,313
+<font face="sans-serif" size="71">Hasta que Edwin Hubble
+probó lo contrario en 1922,</font>
+
+485
+00:27:48,396 --> 00:27:52,938
+<font face="sans-serif" size="71">los humanos pensaban que todo el universo
+consistía de nuestra galaxia.</font>
+
+486
+00:27:53,021 --> 00:27:57,688
+<font face="sans-serif" size="71">Ahora sabemos que somos una
+de 100 000 millones de galaxias.</font>
+
+487
+00:27:58,938 --> 00:28:02,146
+<font face="sans-serif" size="71">Hasta ahora, no hay pruebas
+de otros sistemas solares</font>
+
+488
+00:28:02,229 --> 00:28:06,104
+<font face="sans-serif" size="71">o planetas fuera de los que conocemos.</font>
+
+489
+00:28:06,896 --> 00:28:10,146
+<font face="sans-serif" size="71">Pero las chances de que seamos
+los únicos nueve planetas del universo,</font>
+
+490
+00:28:10,229 --> 00:28:12,354
+<font face="sans-serif" size="71">y el único planeta con vida,</font>
+
+491
+00:28:12,438 --> 00:28:17,146
+<font face="sans-serif" size="71">son de una
+en diez mil millones de billones.</font>
+
+492
+00:28:17,229 --> 00:28:21,271
+<font face="sans-serif" size="71">Lo que sea que pasó
+para formar nuestro sistema solar</font>
+
+493
+00:28:21,354 --> 00:28:24,104
+<font face="sans-serif" size="71">sin duda también formó otros. ¿No?</font>
+
+494
+00:28:24,188 --> 00:28:28,271
+<font face="sans-serif" size="71">Es el mismo material,
+gravedad y condiciones.</font>
+
+495
+00:28:28,354 --> 00:28:30,896
+<font face="sans-serif" size="71">Es decir, no hay forma
+de que estemos solos.</font>
+
+496
+00:28:30,979 --> 00:28:34,104
+<font face="sans-serif" size="71">Es cuestión de tiempo
+hasta que tengamos un encuentro</font>
+
+497
+00:28:34,188 --> 00:28:36,979
+<font face="sans-serif" size="71">con seres de otras partes del universo.</font>
+
+498
+00:28:37,063 --> 00:28:38,729
+<font face="sans-serif" size="71">Si no es que ya sucedió.</font>
+
+499
+00:28:38,813 --> 00:28:41,271
+<font face="sans-serif" size="71">2001: ODISEA DEL ESPACIO
+EL PLANETA DE LOS SIMIOS</font>
+
+500
+00:28:44,646 --> 00:28:48,021
+<font face="sans-serif" size="71"><i>Ya habíamos ido a Júpiter y más allá
+en la película</i> 2001,</font>
+
+501
+00:28:48,604 --> 00:28:51,438
+<font face="sans-serif" size="71"><i>sin duda pronto estaríamos allí.</i></font>
+
+502
+00:28:56,604 --> 00:28:58,396
+<font face="sans-serif" size="71"><i>La película me fascinó tanto</i></font>
+
+503
+00:28:58,479 --> 00:29:02,354
+<font face="sans-serif" size="71"><i>que le contaba su significado
+a cualquiera que me escuchara.</i></font>
+
+504
+00:29:03,563 --> 00:29:05,563
+<font face="sans-serif" size="71">Y cuando va más allá de Júpiter,</font>
+
+505
+00:29:05,646 --> 00:29:08,188
+<font face="sans-serif" size="71">entra en un extraño túnel del tiempo.</font>
+
+506
+00:29:08,271 --> 00:29:10,813
+<font face="sans-serif" size="71">Muchas luces brillantes pasan rápido</font>
+
+507
+00:29:10,896 --> 00:29:13,521
+<font face="sans-serif" size="71">y, de pronto,
+está en una habitación vieja.</font>
+
+508
+00:29:13,604 --> 00:29:16,479
+<font face="sans-serif" size="71">Y él mismo es viejo.</font>
+
+509
+00:29:16,563 --> 00:29:19,271
+<font face="sans-serif" size="71">Después, ve el bloque negro,</font>
+
+510
+00:29:19,354 --> 00:29:21,521
+<font face="sans-serif" size="71">el mismo que vio en Júpiter,</font>
+
+511
+00:29:21,604 --> 00:29:23,688
+<font face="sans-serif" size="71">al pie de su lecho de muerte.</font>
+
+512
+00:29:24,521 --> 00:29:25,438
+<font face="sans-serif" size="71">¿O no es?</font>
+
+513
+00:29:25,938 --> 00:29:28,313
+<font face="sans-serif" size="71">Se estira para tocarlo,</font>
+
+514
+00:29:28,396 --> 00:29:31,854
+<font face="sans-serif" size="71">y se transforma en un bebé
+que todavía no nació.</font>
+
+515
+00:29:38,979 --> 00:29:41,354
+<font face="sans-serif" size="71"><i>Como dije, estaba en todas partes.</i></font>
+
+516
+00:29:42,104 --> 00:29:46,604
+<font face="sans-serif" size="71"><i>Nos decían que nuestra generación
+podría tener su luna de miel en la Luna.</i></font>
+
+517
+00:29:47,188 --> 00:29:48,646
+<font face="sans-serif" size="71"><i>Y, que a fines de siglo,</i></font>
+
+518
+00:29:48,729 --> 00:29:52,021
+<font face="sans-serif" size="71"><i>podríamos abordar un vuelo
+de seis meses hacia Marte.</i></font>
+
+519
+00:29:52,521 --> 00:29:54,313
+<font face="sans-serif" size="71"><i>Todo estaba tan cerca.</i></font>
+
+520
+00:29:54,813 --> 00:29:58,229
+<font face="sans-serif" size="71"><i>Literalmente, los astronautas
+nos sobrevolaban en aviones</i></font>
+
+521
+00:29:58,313 --> 00:30:01,146
+<font face="sans-serif" size="71"><i>porque la Base Aérea de Ellington
+estaba muy cerca.</i></font>
+
+522
+00:30:01,229 --> 00:30:05,063
+<font face="sans-serif" size="71"><i>Era común oír un zumbido en el cielo,</i></font>
+
+523
+00:30:05,146 --> 00:30:08,146
+<font face="sans-serif" size="71"><i>ver un </i>jet<i> pasar y desaparecer rápido</i></font>
+
+524
+00:30:08,729 --> 00:30:12,521
+<font face="sans-serif" size="71"><i>y luego oír el boom sónico
+de la barrera del sonido que se rompe.</i></font>
+
+525
+00:30:17,229 --> 00:30:19,604
+<font face="sans-serif" size="71"><i>Solíamos volver rápido de la escuela</i></font>
+
+526
+00:30:19,688 --> 00:30:21,646
+<font face="sans-serif" size="71"><i>para ver </i>Sombras tenebrosas,</font>
+
+527
+00:30:21,729 --> 00:30:23,646
+<font face="sans-serif" size="71"><i>un programa que nos obsesionaba.</i></font>
+
+528
+00:30:25,521 --> 00:30:27,479
+<font face="sans-serif" size="71"><i>Una historia extraña y aterradora</i></font>
+
+529
+00:30:27,563 --> 00:30:30,979
+<font face="sans-serif" size="71"><i>de una antigua familia patricia
+que vivía en un castillo junto al mar</i></font>
+
+530
+00:30:31,063 --> 00:30:34,438
+<font face="sans-serif" size="71"><i>y un vampiro eterno, Barnabas Collins.</i></font>
+
+531
+00:30:42,396 --> 00:30:44,854
+<font face="sans-serif" size="71"><i>La televisión era una batalla continua.</i></font>
+
+532
+00:30:44,938 --> 00:30:46,604
+<font face="sans-serif" size="71"><i>Obtener buena recepción</i></font>
+
+533
+00:30:46,688 --> 00:30:50,188
+<font face="sans-serif" size="71"><i>en la era de las antenas
+y solo tres canales era un desafío.</i></font>
+
+534
+00:30:50,688 --> 00:30:54,396
+<font face="sans-serif" size="71"><i>Luego, al menos en mi familia,
+había que delimitar el territorio</i></font>
+
+535
+00:30:54,479 --> 00:30:58,313
+<font face="sans-serif" size="71"><i>y defender corporalmente
+lo que se vería los próximos 30 minutos.</i></font>
+
+536
+00:30:58,896 --> 00:31:01,188
+<font face="sans-serif" size="71"><i>Había muchos programas buenos.</i></font>
+
+537
+00:31:01,271 --> 00:31:03,813
+<font face="sans-serif" size="71"><i>Era difícil elegir
+y nunca te decepcionaban.</i></font>
+
+538
+00:31:04,854 --> 00:31:06,271
+<font face="sans-serif" size="71">Los Beverly ricos,</font>
+
+539
+00:31:06,354 --> 00:31:08,563
+<font face="sans-serif" size="71">La ley del revólver, Mis tres hijos,</font>
+
+540
+00:31:08,646 --> 00:31:10,354
+<font face="sans-serif" size="71">La familia Munster, Bonanza,</font>
+
+541
+00:31:10,438 --> 00:31:14,271
+<font face="sans-serif" size="71">Hechizada, Viaje a las estrellas,
+Adam-12, El superagente 86,</font>
+
+542
+00:31:14,354 --> 00:31:17,354
+<font face="sans-serif" size="71">Gomer Pyle, Batman,
+La isla de Gilligan, Flipper,</font>
+
+543
+00:31:17,438 --> 00:31:19,688
+<font face="sans-serif" size="71">Expreso a Petticoat, Andy Griffith,</font>
+
+544
+00:31:19,771 --> 00:31:21,854
+<font face="sans-serif" size="71">Mi bella genio, Los locos Addams,</font>
+
+545
+00:31:21,938 --> 00:31:24,854
+<font face="sans-serif" size="71">Dick Van Dyke,
+El avispón verde, Barco a la vista,</font>
+
+546
+00:31:24,938 --> 00:31:27,771
+<font face="sans-serif" size="71">Misión imposible,
+Granjero último modelo, Hogan,</font>
+
+547
+00:31:27,854 --> 00:31:31,021
+<font face="sans-serif" size="71">Dragnet 1967, Hawái 5-0,
+<i>por nombrar solo algunos.</i></font>
+
+548
+00:31:31,104 --> 00:31:34,021
+<font face="sans-serif" size="71"><i>Y estaban los programas
+de solo una temporada,</i></font>
+
+549
+00:31:34,104 --> 00:31:36,854
+<font face="sans-serif" size="71"><i>que todos olvidaron, menos yo.</i></font>
+
+550
+00:31:36,938 --> 00:31:40,271
+<font face="sans-serif" size="71"><i>En </i>El túnel del tiempo,
+<i>dos científicos se pierden en el tiempo</i></font>
+
+551
+00:31:40,354 --> 00:31:42,729
+<font face="sans-serif" size="71"><i>y aparecen
+en momentos notables de la historia:</i></font>
+
+552
+00:31:42,813 --> 00:31:45,396
+<font face="sans-serif" size="71"><i>el Titanic, Little Bighorn,
+el asesinato de Lincoln.</i></font>
+
+553
+00:31:46,521 --> 00:31:49,021
+<font face="sans-serif" size="71"><i>También estaba </i>It's About Time,</font>
+
+554
+00:31:49,104 --> 00:31:54,063
+<font face="sans-serif" size="71"><i>una comedia sobre dos astronautas
+que entran en un túnel del tiempo</i></font>
+
+555
+00:31:54,688 --> 00:31:57,854
+<font face="sans-serif" size="71"><i>y viven en la prehistoria
+con cavernícolas y dinosaurios.</i></font>
+
+556
+00:31:59,729 --> 00:32:01,521
+<font face="sans-serif" size="71"><i>- ¡Ya creo!
+- ¡Yo también!</i></font>
+
+557
+00:32:03,021 --> 00:32:05,563
+<font face="sans-serif" size="71"><i>También fue la primera ola
+de la redifusión.</i></font>
+
+558
+00:32:05,646 --> 00:32:09,229
+<font face="sans-serif" size="71"><i>Emitían programas
+apenas más antiguos a toda hora.</i></font>
+
+559
+00:32:09,729 --> 00:32:13,563
+<font face="sans-serif" size="71"><i>Y a la noche, seguían emitiendo</i>
+La dimensión desconocida.</font>
+
+560
+00:32:13,646 --> 00:32:16,021
+<font face="sans-serif" size="71"><i>Cuando era más pequeño,
+y no sabía qué era,</i></font>
+
+561
+00:32:16,104 --> 00:32:19,063
+<font face="sans-serif" size="71"><i>lo llamaba </i>El programa
+del aterrador ojo que vuela.</font>
+
+562
+00:32:19,146 --> 00:32:22,604
+<font face="sans-serif" size="71"><i>Una dimensión de la vista, de la mente.</i></font>
+
+563
+00:32:23,146 --> 00:32:27,688
+<font face="sans-serif" size="71"><i>Están entrando en una tierra
+de sombras y sustancia, de cosas e ideas.</i></font>
+
+564
+00:32:27,771 --> 00:32:29,396
+<font face="sans-serif" size="71"><i>Los sábados a la mañana,</i></font>
+
+565
+00:32:29,479 --> 00:32:32,396
+<font face="sans-serif" size="71"><i>nos levantábamos temprano
+y mirábamos la señal de ajuste</i></font>
+
+566
+00:32:32,479 --> 00:32:34,729
+<font face="sans-serif" size="71"><i>hasta que empezara la diversión.</i></font>
+
+567
+00:32:36,854 --> 00:32:40,354
+<font face="sans-serif" size="71"><i>Lo sábados por la noche,
+había un programa llamado </i>Weird</font>
+
+568
+00:32:40,438 --> 00:32:42,854
+<font face="sans-serif" size="71"><i>que empezaba con música espeluznante.</i></font>
+
+569
+00:32:42,938 --> 00:32:46,188
+<font face="sans-serif" size="71"><i>Bienvenidos a </i>Weird.</font>
+
+570
+00:32:47,021 --> 00:32:50,229
+<font face="sans-serif" size="71"><i>Pasaban películas como </i>La mujer gigante,</font>
+
+571
+00:32:50,313 --> 00:32:52,563
+<font face="sans-serif" size="71">El hombre increíble,</font>
+
+572
+00:32:52,646 --> 00:32:55,479
+<font face="sans-serif" size="71">El enigma de otro mundo,
+El principio del fin,</font>
+
+573
+00:32:56,146 --> 00:32:59,396
+<font face="sans-serif" size="71">La mancha voraz,
+Matango: La maravilla infernal.</font>
+
+574
+00:32:59,479 --> 00:33:03,104
+<font face="sans-serif" size="71"><i>Cualquier cosa con mutaciones
+causadas por la bomba atómica.</i></font>
+
+575
+00:33:03,688 --> 00:33:05,354
+<font face="sans-serif" size="71"><i>Aquí termina la transmisión.</i></font>
+
+576
+00:33:05,438 --> 00:33:06,271
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+577
+00:33:06,354 --> 00:33:08,104
+<font face="sans-serif" size="71"><i>Ahora, el himno nacional.</i></font>
+
+578
+00:33:09,063 --> 00:33:12,938
+<font face="sans-serif" size="71"><i>Las transmisiones terminaban
+cerca de la medianoche.</i></font>
+
+579
+00:33:13,021 --> 00:33:14,146
+<font face="sans-serif" size="71">Apaga todo.</font>
+
+580
+00:33:15,396 --> 00:33:19,479
+<font face="sans-serif" size="71"><i>Los domingos por la noche,
+un sentimiento espantoso se instalaba.</i></font>
+
+581
+00:33:20,479 --> 00:33:22,063
+<font face="sans-serif" size="71">El maravilloso mundo del color,</font>
+
+582
+00:33:22,146 --> 00:33:25,854
+<font face="sans-serif" size="71"><i>así se llamaba antes de ser</i>
+El maravilloso mundo de Disney,</font>
+
+583
+00:33:25,938 --> 00:33:28,938
+<font face="sans-serif" size="71"><i>estaba impregnado
+de una sensación de melancolía.</i></font>
+
+584
+00:33:29,021 --> 00:33:33,146
+<font face="sans-serif" size="71"><i>Al día siguiente teníamos clases,
+y no importaba si el programa era bueno,</i></font>
+
+585
+00:33:33,729 --> 00:33:37,313
+<font face="sans-serif" size="71"><i>la libertad y la diversión
+del fin de semana se terminaban.</i></font>
+
+586
+00:33:37,979 --> 00:33:39,146
+<font face="sans-serif" size="71"><i>Una vez al año,</i></font>
+
+587
+00:33:39,229 --> 00:33:42,604
+<font face="sans-serif" size="71"><i>emitían </i>El mago de Oz <i>en la televisión.</i></font>
+
+588
+00:33:43,396 --> 00:33:45,604
+<font face="sans-serif" size="71"><i>Todos nos juntábamos a verla.</i></font>
+
+589
+00:33:46,729 --> 00:33:48,896
+<font face="sans-serif" size="71">Pronto aparecerá el color y…</font>
+
+590
+00:33:48,979 --> 00:33:50,938
+<font face="sans-serif" size="71"><i>Era mucho más que una película.</i></font>
+
+591
+00:33:52,229 --> 00:33:55,396
+<font face="sans-serif" size="71"><i>Hasta que tuvimos televisión a color,
+todo había sido blanco y negro,</i></font>
+
+592
+00:33:55,479 --> 00:33:56,479
+<font face="sans-serif" size="71"><i>incluso Oz.</i></font>
+
+593
+00:33:58,604 --> 00:34:02,771
+<font face="sans-serif" size="71"><i>Tanto en color o blanco y negro,
+cuando aparecían los monos voladores</i></font>
+
+594
+00:34:02,854 --> 00:34:05,979
+<font face="sans-serif" size="71"><i>mi hermana Stephanie se cubría o se iba.</i></font>
+
+595
+00:34:10,354 --> 00:34:13,646
+<font face="sans-serif" size="71"><i>En las noticias,
+la guerra de Vietnam era una constante,</i></font>
+
+596
+00:34:13,729 --> 00:34:16,229
+<font face="sans-serif" size="71"><i>y se abría paso
+en casi todo lo que seguía.</i></font>
+
+597
+00:34:16,313 --> 00:34:20,146
+<font face="sans-serif" size="71"><i>El Comando de EE. UU. reporta
+148 estadounidenses muertos…</i></font>
+
+598
+00:34:20,229 --> 00:34:21,979
+<font face="sans-serif" size="71"><i>Para un niño, era confuso.</i></font>
+
+599
+00:34:22,521 --> 00:34:24,563
+<font face="sans-serif" size="71"><i>Los adultos nos hacían sentir culpa.</i></font>
+
+600
+00:34:24,646 --> 00:34:28,438
+<font face="sans-serif" size="71">Todos terminen sus platos.
+Hay niños hambrientos en Vietnam.</font>
+
+601
+00:34:31,021 --> 00:34:33,646
+<font face="sans-serif" size="71"><i>Estábamos en guerra, los bombardeábamos,</i></font>
+
+602
+00:34:33,729 --> 00:34:35,813
+<font face="sans-serif" size="71"><i>¿pero nos preocupaban sus hijos?</i></font>
+
+603
+00:34:35,896 --> 00:34:38,021
+<font face="sans-serif" size="71">DE: HOUSTON
+A: VIETNAM</font>
+
+604
+00:34:40,229 --> 00:34:41,063
+<font face="sans-serif" size="71">¡Acá!</font>
+
+605
+00:34:42,104 --> 00:34:42,938
+<font face="sans-serif" size="71">¡Acá!</font>
+
+606
+00:34:44,813 --> 00:34:47,021
+<font face="sans-serif" size="71"><i>Nuestro barrio
+era el lugar ideal donde crecer</i></font>
+
+607
+00:34:47,104 --> 00:34:50,104
+<font face="sans-serif" size="71"><i>porque estaba lleno
+de niños de nuestra edad.</i></font>
+
+608
+00:34:50,188 --> 00:34:52,188
+<font face="sans-serif" size="71"><i>Era fácil armar equipos.</i></font>
+
+609
+00:34:52,896 --> 00:34:55,646
+<font face="sans-serif" size="71"><i>Jugábamos en algún patio, en la calle</i></font>
+
+610
+00:34:55,729 --> 00:34:57,354
+<font face="sans-serif" size="71"><i>o, para algunas cosas,</i></font>
+
+611
+00:34:57,438 --> 00:34:59,854
+<font face="sans-serif" size="71"><i>íbamos donde terminaba el barrio.</i></font>
+
+612
+00:34:59,938 --> 00:35:03,063
+<font face="sans-serif" size="71"><i>Allí había un campo grande
+y una planta de tratamiento de agua.</i></font>
+
+613
+00:35:03,146 --> 00:35:05,229
+<font face="sans-serif" size="71"><i>Lo llamábamos Parque Cloacal.</i></font>
+
+614
+00:35:05,938 --> 00:35:07,479
+<font face="sans-serif" size="71"><i>Cuando llovía o de noche,</i></font>
+
+615
+00:35:07,563 --> 00:35:11,479
+<font face="sans-serif" size="71"><i>con Greg inventamos un juego de béisbol
+que podíamos jugar en el garaje.</i></font>
+
+616
+00:35:12,854 --> 00:35:15,979
+<font face="sans-serif" size="71">Le toca batear
+a la estrella de los Astros, Jim Wynn.</font>
+
+617
+00:35:17,521 --> 00:35:19,063
+<font face="sans-serif" size="71">¡Jonrón!</font>
+
+618
+00:35:19,646 --> 00:35:21,771
+<font face="sans-serif" size="71">¡El cañón de juguete!</font>
+
+619
+00:35:22,813 --> 00:35:27,188
+<font face="sans-serif" size="71">¡Y el marcador enloquece!</font>
+
+620
+00:35:28,354 --> 00:35:31,354
+<font face="sans-serif" size="71"><i>Teníamos cartas de jugadores
+y formábamos un equipo.</i></font>
+
+621
+00:35:31,438 --> 00:35:34,188
+<font face="sans-serif" size="71"><i>Todo conducía
+a nuestra propia Serie Mundial.</i></font>
+
+622
+00:35:35,854 --> 00:35:39,521
+<font face="sans-serif" size="71"><i>Eso fue antes de que la pelota
+de gomaespuma cambiara todo.</i></font>
+
+623
+00:35:41,646 --> 00:35:43,896
+<font face="sans-serif" size="71"><i>A veces, había peleas en el banquillo.</i></font>
+
+624
+00:35:43,979 --> 00:35:49,521
+<font face="sans-serif" size="71">A continuación: ¡Boog Powell!</font>
+
+625
+00:35:52,146 --> 00:35:53,688
+<font face="sans-serif" size="71">¡Ya verás!</font>
+
+626
+00:35:55,979 --> 00:35:56,979
+<font face="sans-serif" size="71">¡A la carga!</font>
+
+627
+00:35:57,646 --> 00:36:00,229
+<font face="sans-serif" size="71"><i>Nunca olvidaré a los niños del barrio.</i></font>
+
+628
+00:36:00,313 --> 00:36:03,563
+<font face="sans-serif" size="71"><i>Por ejemplo Larry,
+que tenía un caso severo de tiña.</i></font>
+
+629
+00:36:04,563 --> 00:36:08,854
+<font face="sans-serif" size="71"><i>Parecía que nos turnábamos
+para ser el del yeso.</i></font>
+
+630
+00:36:10,563 --> 00:36:13,521
+<font face="sans-serif" size="71"><i>También estaba Byron,
+hijo de un científico de la NASA,</i></font>
+
+631
+00:36:13,604 --> 00:36:16,063
+<font face="sans-serif" size="71"><i>y el pirómano con un juego de química,</i></font>
+
+632
+00:36:16,896 --> 00:36:20,479
+<font face="sans-serif" size="71"><i>que siempre construía
+dispositivos de propulsión tipo cohete.</i></font>
+
+633
+00:36:20,563 --> 00:36:23,396
+<font face="sans-serif" size="71"><i>A veces, ponía un grillo de piloto.</i></font>
+
+634
+00:36:24,396 --> 00:36:27,104
+<font face="sans-serif" size="71">Tres, dos, uno.</font>
+
+635
+00:36:29,396 --> 00:36:31,854
+<font face="sans-serif" size="71"><i>Oh, Susana,</i></font>
+
+636
+00:36:31,938 --> 00:36:33,646
+<font face="sans-serif" size="71"><i>no llores más por mí…</i></font>
+
+637
+00:36:33,729 --> 00:36:37,396
+<font face="sans-serif" size="71"><i>Y estaba Tony, el ingenioso sabiondo
+que te metía en problemas.</i></font>
+
+638
+00:36:37,479 --> 00:36:39,521
+<font face="sans-serif" size="71"><i>…y un banjo en mis rodillas.</i></font>
+
+639
+00:36:39,604 --> 00:36:43,229
+<font face="sans-serif" size="71"><i>Se especializaba
+en cambiarles la letra a las canciones.</i></font>
+
+640
+00:36:43,313 --> 00:36:46,271
+<font face="sans-serif" size="71"><i>Inventaba versiones obscenas.</i></font>
+
+641
+00:36:46,354 --> 00:36:49,396
+<font face="sans-serif" size="71"><i>Old Dan Tucker era un gran hombre.</i></font>
+
+642
+00:36:49,479 --> 00:36:52,354
+<font face="sans-serif" size="71"><i>Se lavaba la cara en una sartén.</i></font>
+
+643
+00:36:52,438 --> 00:36:55,104
+<font face="sans-serif" size="71"><i>Se peinaba con una rueda de carreta.</i></font>
+
+644
+00:36:55,188 --> 00:36:57,563
+<font face="sans-serif" size="71"><i>Murió por un dolor en…</i></font>
+
+645
+00:36:57,646 --> 00:36:58,479
+<font face="sans-serif" size="71">¡Sus pelotas!</font>
+
+646
+00:36:58,563 --> 00:36:59,896
+<font face="sans-serif" size="71">Stan, Tony,</font>
+
+647
+00:36:59,979 --> 00:37:01,521
+<font face="sans-serif" size="71">salgan al pasillo.</font>
+
+648
+00:37:03,188 --> 00:37:05,479
+<font face="sans-serif" size="71"><i>Lo malo de ser niño en esa época</i></font>
+
+649
+00:37:05,563 --> 00:37:09,271
+<font face="sans-serif" size="71"><i>era que pensaban que era buena idea
+entrenarnos como si fuéramos animales</i></font>
+
+650
+00:37:09,354 --> 00:37:13,229
+<font face="sans-serif" size="71"><i>que necesitaban que les recuerden
+cómo debían comportarse.</i></font>
+
+651
+00:37:13,813 --> 00:37:15,854
+<font face="sans-serif" size="71"><i>Siempre estabas muy cerca</i></font>
+
+652
+00:37:15,938 --> 00:37:18,354
+<font face="sans-serif" size="71"><i>de que algún adulto te diera una paliza.</i></font>
+
+653
+00:37:18,938 --> 00:37:20,896
+<font face="sans-serif" size="71"><i>Padres, directores, entrenadores,</i></font>
+
+654
+00:37:20,979 --> 00:37:23,604
+<font face="sans-serif" size="71"><i>incluso los padres de tus amigos
+que tenían el acuerdo:</i></font>
+
+655
+00:37:23,688 --> 00:37:26,313
+<font face="sans-serif" size="71"><i>"yo zurro a tus hijos y tú a los míos".</i></font>
+
+656
+00:37:27,271 --> 00:37:30,479
+<font face="sans-serif" size="71"><i>Pero nadie daba más miedo
+que nuestro director.</i></font>
+
+657
+00:37:30,563 --> 00:37:32,229
+<font face="sans-serif" size="71"><i>La mismísima Parca,</i></font>
+
+658
+00:37:32,729 --> 00:37:33,646
+<font face="sans-serif" size="71"><i>el Sr. Cowan.</i></font>
+
+659
+00:37:36,146 --> 00:37:38,979
+<font face="sans-serif" size="71">¿Están aquí afuera
+por razones disciplinarias?</font>
+
+660
+00:37:43,813 --> 00:37:44,896
+<font face="sans-serif" size="71">Otra vez.</font>
+
+661
+00:37:46,729 --> 00:37:47,604
+<font face="sans-serif" size="71">Acompáñenme.</font>
+
+662
+00:37:57,188 --> 00:37:58,104
+<font face="sans-serif" size="71">No.</font>
+
+663
+00:37:58,188 --> 00:37:59,896
+<font face="sans-serif" size="71">Bien. Vuelve a clase.</font>
+
+664
+00:38:10,729 --> 00:38:12,688
+<font face="sans-serif" size="71">Tony, Stan,</font>
+
+665
+00:38:13,396 --> 00:38:14,646
+<font face="sans-serif" size="71">pasen.</font>
+
+666
+00:38:14,729 --> 00:38:17,688
+<font face="sans-serif" size="71"><i>Eran otros tiempos.
+La vida era más sencilla.</i></font>
+
+667
+00:38:17,771 --> 00:38:22,021
+<font face="sans-serif" size="71"><i>Todos éramos más prescindibles
+y nadie pensaba demasiado en la seguridad.</i></font>
+
+668
+00:38:26,354 --> 00:38:27,979
+<font face="sans-serif" size="71"><i>Por ejemplo, ahí estamos,</i></font>
+
+669
+00:38:28,479 --> 00:38:30,979
+<font face="sans-serif" size="71"><i>en la autopista a 100 kilómetros por hora,</i></font>
+
+670
+00:38:31,479 --> 00:38:34,604
+<font face="sans-serif" size="71"><i>yendo a la playa
+con la camioneta llena de niños.</i></font>
+
+671
+00:38:34,688 --> 00:38:36,188
+<font face="sans-serif" size="71"><i>A nadie se le ocurrió</i></font>
+
+672
+00:38:36,271 --> 00:38:40,396
+<font face="sans-serif" size="71"><i>que estábamos a una leve colisión
+o vuelco de morir en un accidente.</i></font>
+
+673
+00:38:43,563 --> 00:38:47,354
+<font face="sans-serif" size="71"><i>Comer paletas en la piscina
+podía volverse un desastre.</i></font>
+
+674
+00:38:49,396 --> 00:38:52,729
+<font face="sans-serif" size="71"><i>Por cómo las congelaban
+se convertían en hielo seco</i></font>
+
+675
+00:38:52,813 --> 00:38:54,813
+<font face="sans-serif" size="71"><i>y se nos pegaban a la lengua.</i></font>
+
+676
+00:38:55,479 --> 00:38:58,854
+<font face="sans-serif" size="71"><i>Además, la piscina comunal
+siempre tenía demasiado cloro,</i></font>
+
+677
+00:38:58,938 --> 00:39:01,313
+<font face="sans-serif" size="71"><i>y nos quemaba los ojos.</i></font>
+
+678
+00:39:02,604 --> 00:39:05,688
+<font face="sans-serif" size="71"><i>Todavía no habían perfeccionado
+el tema químico,</i></font>
+
+679
+00:39:05,771 --> 00:39:09,313
+<font face="sans-serif" size="71"><i>y ni imaginábamos que algo que hicieran
+pudiera ser dañino.</i></font>
+
+680
+00:39:09,396 --> 00:39:13,646
+<font face="sans-serif" size="71"><i>Sin duda, fuimos la última generación
+que pensaba que era divertido</i></font>
+
+681
+00:39:13,729 --> 00:39:16,729
+<font face="sans-serif" size="71"><i>perseguir a los camiones
+que rociaban insecticidas.</i></font>
+
+682
+00:39:17,229 --> 00:39:19,438
+<font face="sans-serif" size="71"><i>Y no era nada raro regresar a casa</i></font>
+
+683
+00:39:19,521 --> 00:39:22,438
+<font face="sans-serif" size="71"><i>para encontrar
+que habían rociado todo con veneno</i></font>
+
+684
+00:39:22,521 --> 00:39:25,271
+<font face="sans-serif" size="71"><i>para matar esa única cucaracha detectada.</i></font>
+
+685
+00:39:26,729 --> 00:39:30,479
+<font face="sans-serif" size="71"><i>Y vean la técnica motivacional
+del entrenador infantil.</i></font>
+
+686
+00:39:30,563 --> 00:39:33,646
+<font face="sans-serif" size="71"><i>Por cada error que cometías
+en el juego anterior,</i></font>
+
+687
+00:39:33,729 --> 00:39:35,938
+<font face="sans-serif" size="71"><i>debías pararte frente a tres compañeros,</i></font>
+
+688
+00:39:36,021 --> 00:39:39,604
+<font face="sans-serif" size="71"><i>que, cual escuadrón de fusilamiento,
+intentaban golpearte con la pelota.</i></font>
+
+689
+00:39:41,771 --> 00:39:45,563
+<font face="sans-serif" size="71"><i>Mi estrategia era intentar atrapar
+la del de mejor puntería,</i></font>
+
+690
+00:39:45,646 --> 00:39:48,771
+<font face="sans-serif" size="71"><i>esquivar otra y esperar que el otro falle.</i></font>
+
+691
+00:39:48,854 --> 00:39:50,896
+<font face="sans-serif" size="71"><i>Tal vez salías con vida.</i></font>
+
+692
+00:39:50,979 --> 00:39:52,729
+<font face="sans-serif" size="71"><i>Sí, entre toda la diversión,</i></font>
+
+693
+00:39:52,813 --> 00:39:57,063
+<font face="sans-serif" size="71"><i>parecía que el castigo, el dolor
+y las lesiones nunca estaban lejos.</i></font>
+
+694
+00:39:57,563 --> 00:39:59,771
+<font face="sans-serif" size="71"><i>Como el juego Red Rover.</i></font>
+
+695
+00:39:59,854 --> 00:40:04,479
+<font face="sans-serif" size="71">Red Rover, Red Rover, que venga Stan.</font>
+
+696
+00:40:07,938 --> 00:40:13,229
+<font face="sans-serif" size="71">Red Rover, Red Rover, que venga Ronnie.</font>
+
+697
+00:40:13,729 --> 00:40:16,729
+<font face="sans-serif" size="71"><i>Jugábamos ciertos juegos
+hasta que pasaba algo así.</i></font>
+
+698
+00:40:19,479 --> 00:40:22,313
+<font face="sans-serif" size="71"><i>Significaba que estábamos grandes
+para ese juego</i></font>
+
+699
+00:40:22,396 --> 00:40:25,771
+<font face="sans-serif" size="71"><i>y debíamos elegir uno nuevo.</i></font>
+
+700
+00:40:26,354 --> 00:40:28,771
+<font face="sans-serif" size="71"><i>Si no jugábamos al béisbol,
+fútbol o básquetbol,</i></font>
+
+701
+00:40:28,854 --> 00:40:30,896
+<font face="sans-serif" size="71"><i>salíamos de aventura en bicicleta.</i></font>
+
+702
+00:40:35,729 --> 00:40:40,104
+<font face="sans-serif" size="71"><i>Todos aprendimos a reparar bicicletas,
+en especial ruedas pinchadas.</i></font>
+
+703
+00:40:41,313 --> 00:40:43,813
+<font face="sans-serif" size="71"><i>Y parecía que cualquier
+viaje largo en auto</i></font>
+
+704
+00:40:43,896 --> 00:40:46,438
+<font face="sans-serif" size="71"><i>incluía un cambio obligatorio
+de neumático pinchado.</i></font>
+
+705
+00:40:47,396 --> 00:40:50,521
+<font face="sans-serif" size="71"><i>Tal vez porque aún no existía
+el cinturón de acero</i></font>
+
+706
+00:40:50,604 --> 00:40:52,479
+<font face="sans-serif" size="71"><i>y los neumáticos eran malos,</i></font>
+
+707
+00:40:53,063 --> 00:40:56,188
+<font face="sans-serif" size="71"><i>o porque mi padre
+compraba neumáticos usados.</i></font>
+
+708
+00:40:56,938 --> 00:40:58,979
+<font face="sans-serif" size="71">¿Y si compras un neumático nuevo?</font>
+
+709
+00:40:59,479 --> 00:41:03,354
+<font face="sans-serif" size="71">No coincidiría con los otros tres
+y se vería raro, Steven.</font>
+
+710
+00:41:04,521 --> 00:41:07,854
+<font face="sans-serif" size="71"><i>Teníamos todo tipo de juegos
+dependiendo de quién jugara.</i></font>
+
+711
+00:41:08,354 --> 00:41:11,896
+<font face="sans-serif" size="71"><i>Si había muchas niñas,
+en general, hermanas de los niños,</i></font>
+
+712
+00:41:11,979 --> 00:41:14,521
+<font face="sans-serif" size="71"><i>jugábamos a un juego
+llamado Hacer estatuas.</i></font>
+
+713
+00:41:14,604 --> 00:41:16,021
+<font face="sans-serif" size="71">Cuidado.</font>
+
+714
+00:41:16,104 --> 00:41:18,938
+<font face="sans-serif" size="71"><i>Tenías que decir la estatua de qué eras.</i></font>
+
+715
+00:41:20,146 --> 00:41:21,104
+<font face="sans-serif" size="71">Panqueque.</font>
+
+716
+00:41:21,188 --> 00:41:22,104
+<font face="sans-serif" size="71">Un fénix.</font>
+
+717
+00:41:22,188 --> 00:41:23,229
+<font face="sans-serif" size="71">Una ola.</font>
+
+718
+00:41:23,313 --> 00:41:24,521
+<font face="sans-serif" size="71">Astronauta.</font>
+
+719
+00:41:25,354 --> 00:41:27,813
+<font face="sans-serif" size="71"><i>Por la noche, los juegos eran adentro</i></font>
+
+720
+00:41:28,396 --> 00:41:29,771
+<font face="sans-serif" size="71"><i>o en el porche trasero.</i></font>
+
+721
+00:41:30,271 --> 00:41:32,479
+<font face="sans-serif" size="71"><i>Había muchos juegos de mesa clásicos.</i></font>
+
+722
+00:41:32,563 --> 00:41:34,354
+<font face="sans-serif" size="71">Cinco, seis, siete…</font>
+
+723
+00:41:34,438 --> 00:41:38,479
+<font face="sans-serif" size="71"><i>A veces, cuando mis padres
+invitaban a otras familias a casa,</i></font>
+
+724
+00:41:38,563 --> 00:41:41,813
+<font face="sans-serif" size="71"><i>preparábamos otros juegos
+como el de pescar manzanas.</i></font>
+
+725
+00:41:41,896 --> 00:41:43,354
+<font face="sans-serif" size="71">Vean y aprendan.</font>
+
+726
+00:41:43,438 --> 00:41:46,021
+<font face="sans-serif" size="71">Haré el nuevo récord mundial.</font>
+
+727
+00:41:46,104 --> 00:41:47,479
+<font face="sans-serif" size="71">Tres, dos, uno. Ahora.</font>
+
+728
+00:41:47,563 --> 00:41:51,188
+<font face="sans-serif" size="71"><i>En un momento,
+Greg encontró la forma de ganar siempre.</i></font>
+
+729
+00:41:52,146 --> 00:41:56,354
+<font face="sans-serif" size="71"><i>Era tan dominante y terco al respecto,
+que todos dejamos de jugar.</i></font>
+
+730
+00:41:56,438 --> 00:41:57,688
+<font face="sans-serif" size="71">¡Así se hace!</font>
+
+731
+00:42:01,438 --> 00:42:04,646
+<font face="sans-serif" size="71"><i>Mis tres hermanas,
+en general, eran la oposición,</i></font>
+
+732
+00:42:04,729 --> 00:42:06,854
+<font face="sans-serif" size="71"><i>pero tenían sus ventajas.</i></font>
+
+733
+00:42:07,354 --> 00:42:11,604
+<font face="sans-serif" size="71"><i>Vicky consiguió trabajo en Baskin-Robbins,
+la heladería revolucionaria</i></font>
+
+734
+00:42:11,688 --> 00:42:17,021
+<font face="sans-serif" size="71"><i>que ofrecía 31 alucinantes sabores,
+y le daban dos bolas gratis por turno.</i></font>
+
+735
+00:42:17,104 --> 00:42:19,604
+<font face="sans-serif" size="71">Probaré el de banana con chocolate.</font>
+
+736
+00:42:20,354 --> 00:42:21,271
+<font face="sans-serif" size="71">Buena elección.</font>
+
+737
+00:42:21,354 --> 00:42:25,104
+<font face="sans-serif" size="71"><i>Los primeros dos o tres meses,
+se los comió ella.</i></font>
+
+738
+00:42:25,604 --> 00:42:28,813
+<font face="sans-serif" size="71"><i>Hasta que se cansó del helado
+y comenzó a regalarlo.</i></font>
+
+739
+00:42:28,896 --> 00:42:31,688
+<font face="sans-serif" size="71"><i>Por eso pasábamos
+cuando terminaba su turno.</i></font>
+
+740
+00:42:32,354 --> 00:42:33,188
+<font face="sans-serif" size="71">Gracias.</font>
+
+741
+00:42:34,813 --> 00:42:38,063
+<font face="sans-serif" size="71">¿Adivino cuál debo servirte
+para que me lleves a casa?</font>
+
+742
+00:42:39,354 --> 00:42:40,188
+<font face="sans-serif" size="71">Solo…</font>
+
+743
+00:42:40,979 --> 00:42:42,313
+<font face="sans-serif" size="71">Puedes decirlo.</font>
+
+744
+00:42:42,396 --> 00:42:43,229
+<font face="sans-serif" size="71">Vainilla.</font>
+
+745
+00:42:43,313 --> 00:42:44,563
+<font face="sans-serif" size="71">- ¿Vainilla?
+- Sí.</font>
+
+746
+00:42:44,646 --> 00:42:45,979
+<font face="sans-serif" size="71">- ¿De vainilla?
+- Sí.</font>
+
+747
+00:42:46,063 --> 00:42:48,104
+<font face="sans-serif" size="71">- De todos los sabores…
+- Sí.</font>
+
+748
+00:42:48,188 --> 00:42:49,021
+<font face="sans-serif" size="71">Dámelo.</font>
+
+749
+00:42:49,104 --> 00:42:50,313
+<font face="sans-serif" size="71">Bien.</font>
+
+750
+00:42:50,396 --> 00:42:51,229
+<font face="sans-serif" size="71">Sí.</font>
+
+751
+00:42:51,729 --> 00:42:55,604
+<font face="sans-serif" size="71"><i>No recuerdo que Steve probara
+otro sabor que no fuera vainilla.</i></font>
+
+752
+00:42:55,688 --> 00:42:58,896
+<font face="sans-serif" size="71"><i>Un desperdicio
+de todos los sabores exóticos, claro,</i></font>
+
+753
+00:42:58,979 --> 00:43:02,229
+<font face="sans-serif" size="71"><i>pero admiraba su compromiso y coherencia.</i></font>
+
+754
+00:43:04,104 --> 00:43:07,146
+<font face="sans-serif" size="71"><i>Mis hermanas también decidían
+qué música se escuchaba en casa.</i></font>
+
+755
+00:43:07,229 --> 00:43:10,063
+<font face="sans-serif" size="71"><i>Y tenían gustos muy variados.</i></font>
+
+756
+00:43:10,146 --> 00:43:13,188
+<font face="sans-serif" size="71"><i>A la menor, Stephanie,
+le gustaba todo lo popular.</i></font>
+
+757
+00:43:13,271 --> 00:43:16,813
+<font face="sans-serif" size="71"><i>Escuchaba "Sugar Sugar" de The Archies</i></font>
+
+758
+00:43:16,896 --> 00:43:19,271
+<font face="sans-serif" size="71"><i>una y otra vez.</i></font>
+
+759
+00:43:19,354 --> 00:43:21,729
+<font face="sans-serif" size="71"><i>The Archies eran personajes de un cómic,</i></font>
+
+760
+00:43:21,813 --> 00:43:24,729
+<font face="sans-serif" size="71"><i>pero eso no les impidió
+tener el mayor éxito de 1969.</i></font>
+
+761
+00:43:32,771 --> 00:43:33,604
+<font face="sans-serif" size="71">Bien.</font>
+
+762
+00:43:34,104 --> 00:43:35,438
+<font face="sans-serif" size="71">Es la última vez, ¿sí?</font>
+
+763
+00:43:36,396 --> 00:43:38,229
+<font face="sans-serif" size="71">- Bueno.
+- Ya me cansó.</font>
+
+764
+00:43:39,729 --> 00:43:42,854
+<font face="sans-serif" size="71"><i>A mi hermana del medio, Jana,
+le encantaba The Monkees</i></font>
+
+765
+00:43:42,938 --> 00:43:46,438
+<font face="sans-serif" size="71"><i>y, ahora que lo pienso,
+cualquier grupo con chicos apuestos.</i></font>
+
+766
+00:43:48,979 --> 00:43:51,313
+<font face="sans-serif" size="71"><i>Mis gustos estaban, digamos, madurando.</i></font>
+
+767
+00:43:51,396 --> 00:43:53,354
+<font face="sans-serif" size="71"><i>Hacia Herb Alpert, por ejemplo.</i></font>
+
+768
+00:43:53,438 --> 00:43:56,646
+<font face="sans-serif" size="71"><i>O al menos
+una tapa de álbum en particular.</i></font>
+
+769
+00:43:59,146 --> 00:44:01,646
+<font face="sans-serif" size="71"><i>Vicky tenía el mejor gusto musical, claro.</i></font>
+
+770
+00:44:01,729 --> 00:44:05,313
+<font face="sans-serif" size="71"><i>Y siempre nos enseñaba
+el significado oculto de las canciones.</i></font>
+
+771
+00:44:08,979 --> 00:44:11,104
+<font face="sans-serif" size="71">El verdadero significado está oculto</font>
+
+772
+00:44:11,188 --> 00:44:15,854
+<font face="sans-serif" size="71">y tenemos que descifrarlo,
+como "Lucy in the Sky with Diamonds".</font>
+
+773
+00:44:17,479 --> 00:44:18,521
+<font face="sans-serif" size="71">LSD.</font>
+
+774
+00:44:20,396 --> 00:44:24,396
+<font face="sans-serif" size="71">Quienes están sintonizados lo ven,
+pero los "rectos" no lo entienden.</font>
+
+775
+00:44:27,396 --> 00:44:29,438
+<font face="sans-serif" size="71">¡Cielos! ¡Apágalo!</font>
+
+776
+00:44:31,688 --> 00:44:33,146
+<font face="sans-serif" size="71">- ¡No!
+- Bien.</font>
+
+777
+00:44:33,854 --> 00:44:35,271
+<font face="sans-serif" size="71">Jana.</font>
+
+778
+00:44:35,354 --> 00:44:37,396
+<font face="sans-serif" size="71"><i>Jana siempre tenía accidentes.</i></font>
+
+779
+00:44:37,479 --> 00:44:41,313
+<font face="sans-serif" size="71"><i>Fue la primera en recibir puntos,
+la primera en romperse un hueso.</i></font>
+
+780
+00:44:41,396 --> 00:44:42,896
+<font face="sans-serif" size="71"><i>Siempre le pasaban cosas.</i></font>
+
+781
+00:44:42,979 --> 00:44:45,813
+<font face="sans-serif" size="71"><i>Ser niña parecía dar mucho trabajo.</i></font>
+
+782
+00:44:46,313 --> 00:44:48,729
+<font face="sans-serif" size="71"><i>El pelo lacio estaba de moda,</i></font>
+
+783
+00:44:49,396 --> 00:44:52,479
+<font face="sans-serif" size="71"><i>pero era difícil lograrlo
+con la humedad de Houston.</i></font>
+
+784
+00:44:52,563 --> 00:44:55,396
+<font face="sans-serif" size="71"><i>Esto era antes
+de los productos y secadores de pelo.</i></font>
+
+785
+00:44:56,479 --> 00:45:00,271
+<font face="sans-serif" size="71"><i>Los ruleros eran tan pequeños,
+que usaban latas de jugo.</i></font>
+
+786
+00:45:00,354 --> 00:45:04,104
+<font face="sans-serif" size="71"><i>Mis hermanas eran más ingeniosas
+y también más dramáticas.</i></font>
+
+787
+00:45:04,688 --> 00:45:06,188
+<font face="sans-serif" size="71">Ouija, ¿estás aquí?</font>
+
+788
+00:45:07,646 --> 00:45:10,479
+<font face="sans-serif" size="71">SI - OUIJA - NO</font>
+
+789
+00:45:13,271 --> 00:45:14,646
+<font face="sans-serif" size="71">- ¡SÍ!
+- Dios mío.</font>
+
+790
+00:45:17,021 --> 00:45:18,146
+<font face="sans-serif" size="71">Bien.</font>
+
+791
+00:45:18,229 --> 00:45:20,479
+<font face="sans-serif" size="71">¿Robert gusta de mí?</font>
+
+792
+00:45:25,896 --> 00:45:27,771
+<font face="sans-serif" size="71">¡Sí!</font>
+
+793
+00:45:27,854 --> 00:45:30,604
+<font face="sans-serif" size="71"><i>En nuestro dormitorio,
+Steve, Greg y yo coincidíamos</i></font>
+
+794
+00:45:30,688 --> 00:45:32,938
+<font face="sans-serif" size="71"><i>en que Raquel Welch
+era la mujer más hermosa,</i></font>
+
+795
+00:45:33,021 --> 00:45:36,188
+<font face="sans-serif" size="71"><i>como se ve en películas como:</i>
+Un millón de años A.C.,</font>
+
+796
+00:45:36,271 --> 00:45:38,938
+<font face="sans-serif" size="71">Viaje fantástico <i>y </i>¡Bandolero!</font>
+
+797
+00:45:39,021 --> 00:45:42,063
+<font face="sans-serif" size="71"><i>Recuerdo que Steve
+tenía unas Playboy escondidas.</i></font>
+
+798
+00:46:02,604 --> 00:46:05,354
+<font face="sans-serif" size="71"><i>Y nunca supimos qué hermana nos delató.</i></font>
+
+799
+00:46:06,729 --> 00:46:09,021
+<font face="sans-serif" size="71"><i>En la radio siempre pasaban éxitos.</i></font>
+
+800
+00:46:10,104 --> 00:46:13,604
+<font face="sans-serif" size="71"><i>Uno de mis favoritos
+era "In The Year 2525"</i></font>
+
+801
+00:46:13,688 --> 00:46:15,771
+<font face="sans-serif" size="71"><i>con su amenazante futuro distópico.</i></font>
+
+802
+00:46:19,021 --> 00:46:22,229
+<font face="sans-serif" size="71"><i>Y muchas chicas que conocía
+tenían canciones con su nombre.</i></font>
+
+803
+00:46:43,271 --> 00:46:47,104
+<font face="sans-serif" size="71"><i>Había una canción con nombre de hombre,
+pero el nombre era Sue.</i></font>
+
+804
+00:46:47,188 --> 00:46:49,021
+<font face="sans-serif" size="71"><i>…se me heló la sangre y dije:</i></font>
+
+805
+00:46:49,104 --> 00:46:50,854
+<font face="sans-serif" size="71"><i>"me llamo Sue.</i></font>
+
+806
+00:46:50,938 --> 00:46:52,396
+<font face="sans-serif" size="71"><i>¿Cómo estás?</i></font>
+
+807
+00:46:53,063 --> 00:46:54,896
+<font face="sans-serif" size="71"><i>Ahora vas a morir…"</i></font>
+
+808
+00:46:55,688 --> 00:46:58,979
+<font face="sans-serif" size="71"><i>Nos encantaba el final
+donde censuraban una palabrota.</i></font>
+
+809
+00:46:59,063 --> 00:47:01,604
+<font face="sans-serif" size="71"><i>Con plomo en tus entrañas
+y un escupitajo en el ojo</i></font>
+
+810
+00:47:01,688 --> 00:47:04,896
+<font face="sans-serif" size="71"><i>Porque soy el pip que te llamó Sue.</i></font>
+
+811
+00:47:06,354 --> 00:47:10,104
+<font face="sans-serif" size="71"><i>Hay que decir que era el apogeo
+de las llamadas en broma,</i></font>
+
+812
+00:47:10,188 --> 00:47:12,104
+<font face="sans-serif" size="71"><i>mucho antes del identificador de llamadas.</i></font>
+
+813
+00:47:12,188 --> 00:47:14,188
+<font face="sans-serif" size="71"><i>Pasábamos de los clásicos como…</i></font>
+
+814
+00:47:14,271 --> 00:47:16,438
+<font face="sans-serif" size="71">¿Su televisor anda?</font>
+
+815
+00:47:16,979 --> 00:47:18,854
+<font face="sans-serif" size="71">Entonces mejor amárrelo.</font>
+
+816
+00:47:21,146 --> 00:47:22,521
+<font face="sans-serif" size="71"><i>A los más elaborados…</i></font>
+
+817
+00:47:22,604 --> 00:47:26,813
+<font face="sans-serif" size="71">Hola, Soy Tommy O. de KRB
+en Nombra esa canción.</font>
+
+818
+00:47:26,896 --> 00:47:28,604
+<font face="sans-serif" size="71">¿Con quién hablo?</font>
+
+819
+00:47:28,688 --> 00:47:30,229
+<font face="sans-serif" size="71"><i>Me llamo Martha.</i></font>
+
+820
+00:47:30,313 --> 00:47:32,729
+<font face="sans-serif" size="71">¡Es tu día de suerte, Martha!</font>
+
+821
+00:47:32,813 --> 00:47:35,688
+<font face="sans-serif" size="71">El premio es de $285,</font>
+
+822
+00:47:35,771 --> 00:47:37,896
+<font face="sans-serif" size="71">y será tuyo si adivinas la canción</font>
+
+823
+00:47:37,979 --> 00:47:40,396
+<font face="sans-serif" size="71">tras escucharla por cinco segundos.</font>
+
+824
+00:47:40,479 --> 00:47:41,563
+<font face="sans-serif" size="71">¿Estás lista?</font>
+
+825
+00:47:41,646 --> 00:47:43,021
+<font face="sans-serif" size="71"><i>Creo que sí.</i></font>
+
+826
+00:47:43,521 --> 00:47:45,146
+<font face="sans-serif" size="71">Nombra esta canción.</font>
+
+827
+00:47:56,354 --> 00:47:58,896
+<font face="sans-serif" size="71">Martha, ¿sabes el nombre?</font>
+
+828
+00:47:58,979 --> 00:48:00,646
+<font face="sans-serif" size="71"><i>¿Es "Wichita Lineman"?</i></font>
+
+829
+00:48:00,729 --> 00:48:03,146
+<font face="sans-serif" size="71">¡Sí, así es! Ganaste el premio.</font>
+
+830
+00:48:05,979 --> 00:48:08,229
+<font face="sans-serif" size="71">Jana, atiende, di que estamos cenando.</font>
+
+831
+00:48:09,604 --> 00:48:11,479
+<font face="sans-serif" size="71">- ¿Quién será?
+- Es grosero.</font>
+
+832
+00:48:11,563 --> 00:48:13,563
+<font face="sans-serif" size="71"><i>En cambio, papá tuvo la respuesta</i></font>
+
+833
+00:48:13,646 --> 00:48:17,354
+<font face="sans-serif" size="71"><i>cuando éramos el blanco continuo
+de un bromista telefónico.</i></font>
+
+834
+00:48:17,438 --> 00:48:18,354
+<font face="sans-serif" size="71">Es él otra vez.</font>
+
+835
+00:48:18,938 --> 00:48:21,229
+<font face="sans-serif" size="71">Tengo algo para ese desgraciado.</font>
+
+836
+00:48:25,938 --> 00:48:26,771
+<font face="sans-serif" size="71">¿Hola?</font>
+
+837
+00:48:27,938 --> 00:48:30,604
+<font face="sans-serif" size="71">Vaya, qué interesante.</font>
+
+838
+00:48:31,271 --> 00:48:33,938
+<font face="sans-serif" size="71">Tú escucha atentamente esto.</font>
+
+839
+00:48:38,396 --> 00:48:39,563
+<font face="sans-serif" size="71">¡Papá!</font>
+
+840
+00:48:40,313 --> 00:48:42,521
+<font face="sans-serif" size="71">Eso debería reventarle el tímpano.</font>
+
+841
+00:48:42,604 --> 00:48:45,771
+<font face="sans-serif" size="71"><i>Recuerdo haber sentido lástima
+por el bromista.</i></font>
+
+842
+00:48:45,854 --> 00:48:47,813
+<font face="sans-serif" size="71"><i>El castigo me pareció demasiado.</i></font>
+
+843
+00:48:49,604 --> 00:48:52,063
+<font face="sans-serif" size="71"><i>Cuando nuestro equipo no jugaba,</i></font>
+
+844
+00:48:52,146 --> 00:48:54,646
+<font face="sans-serif" size="71"><i>íbamos a ver jugar a nuestros amigos,</i></font>
+
+845
+00:48:54,729 --> 00:48:57,479
+<font face="sans-serif" size="71"><i>a perder el tiempo
+y perseguir pelotas nulas.</i></font>
+
+846
+00:48:58,979 --> 00:49:01,813
+<font face="sans-serif" size="71"><i>Trae la pelota
+y te damos un raspado gratis.</i></font>
+
+847
+00:49:04,771 --> 00:49:08,354
+<font face="sans-serif" size="71">- Quiero uno de fresas.
+- Una pelota nula.</font>
+
+848
+00:49:08,438 --> 00:49:10,896
+<font face="sans-serif" size="71">Y un dulce en barra.</font>
+
+849
+00:49:13,188 --> 00:49:14,271
+<font face="sans-serif" size="71">Aquí está el tuyo.</font>
+
+850
+00:49:15,896 --> 00:49:16,729
+<font face="sans-serif" size="71">Y el tuyo.</font>
+
+851
+00:49:16,813 --> 00:49:18,354
+<font face="sans-serif" size="71">Gracias, señor.</font>
+
+852
+00:49:19,354 --> 00:49:22,938
+<font face="sans-serif" size="71"><i>También te daban un raspado gratis
+si juntabas una bolsa de basura.</i></font>
+
+853
+00:49:33,729 --> 00:49:38,479
+<font face="sans-serif" size="71"><i>Confío en Dios.
+Amo a mi país y respetaré sus leyes.</i></font>
+
+854
+00:49:38,563 --> 00:49:41,021
+<font face="sans-serif" size="71"><i>Jugaré limpio y me esforzaré por ganar.</i></font>
+
+855
+00:49:41,104 --> 00:49:44,271
+<font face="sans-serif" size="71"><i>Pero gane o pierda,
+siempre daré lo mejor de mí.</i></font>
+
+856
+00:49:44,354 --> 00:49:50,104
+<font face="sans-serif" size="71"><i>Ahora miren la bandera
+mientras escuchan el himno nacional.</i></font>
+
+857
+00:49:53,854 --> 00:49:57,563
+<font face="sans-serif" size="71"><i>Recuerdo que me conmovían tanto
+el juramento y el himno nacional</i></font>
+
+858
+00:49:57,646 --> 00:50:00,354
+<font face="sans-serif" size="71"><i>que no me importaba
+si ganábamos o perdíamos.</i></font>
+
+859
+00:50:01,521 --> 00:50:05,229
+<font face="sans-serif" size="71"><i>Ese sentimiento me duraba
+hasta el primer lanzamiento.</i></font>
+
+860
+00:50:18,146 --> 00:50:19,646
+<font face="sans-serif" size="71"><i>No había mejor niñera</i></font>
+
+861
+00:50:19,729 --> 00:50:22,313
+<font face="sans-serif" size="71"><i>que tres películas seguidas
+en el Majestic,</i></font>
+
+862
+00:50:23,063 --> 00:50:25,646
+<font face="sans-serif" size="71"><i>que a pesar de su nombre,
+estaba muy deteriorado.</i></font>
+
+863
+00:50:26,229 --> 00:50:30,021
+<font face="sans-serif" size="71"><i>Recuerdo una vez
+que proyectaron </i>La conquista de la Luna,</font>
+
+864
+00:50:30,104 --> 00:50:32,188
+<font face="sans-serif" size="71"><i>en la que llegamos a la Luna</i></font>
+
+865
+00:50:32,271 --> 00:50:34,771
+<font face="sans-serif" size="71"><i>y notamos que los rusos también llegaron,</i></font>
+
+866
+00:50:35,271 --> 00:50:37,813
+<font face="sans-serif" size="71"><i>pero, claro, murieron en el aterrizaje.</i></font>
+
+867
+00:50:39,104 --> 00:50:41,938
+<font face="sans-serif" size="71"><i>Como acto simbólico
+el astronauta estadounidense</i></font>
+
+868
+00:50:42,021 --> 00:50:44,771
+<font face="sans-serif" size="71"><i>pone las banderas de los dos países.</i></font>
+
+869
+00:50:45,646 --> 00:50:46,938
+<font face="sans-serif" size="71"><i>¡Es un mundo loco!</i></font>
+
+870
+00:50:47,479 --> 00:50:49,688
+<font face="sans-serif" size="71"><i>Le siguieron dos películas de terror.</i></font>
+
+871
+00:50:49,771 --> 00:50:51,354
+<font face="sans-serif" size="71">The Frozen Dead,</font>
+
+872
+00:50:51,438 --> 00:50:55,813
+<font face="sans-serif" size="71"><i>en la que un científico nazi revive
+a un grupo de líderes nazis congelados.</i></font>
+
+873
+00:50:58,896 --> 00:51:00,438
+<font face="sans-serif" size="71"><i>Y </i>La estatua viviente,</font>
+
+874
+00:51:00,521 --> 00:51:04,188
+<font face="sans-serif" size="71"><i>en la que un asistente de museo loco,
+interpretado por Roddy McDowall,</i></font>
+
+875
+00:51:04,271 --> 00:51:08,688
+<font face="sans-serif" size="71"><i>da vida a un golem del siglo XVI
+poniendo un pequeño pergamino en su boca.</i></font>
+
+876
+00:51:09,396 --> 00:51:11,688
+<font face="sans-serif" size="71"><i>Es indestructible, según la profecía,</i></font>
+
+877
+00:51:11,771 --> 00:51:14,729
+<font face="sans-serif" size="71"><i>y se vuelve su cómplice
+en un asesinato y mucho caos.</i></font>
+
+878
+00:51:14,813 --> 00:51:15,646
+<font face="sans-serif" size="71">¡Mátalo!</font>
+
+879
+00:51:25,146 --> 00:51:28,521
+<font face="sans-serif" size="71"><i>La película termina
+con el golem caminando hacia el mar.</i></font>
+
+880
+00:51:28,604 --> 00:51:33,146
+<font face="sans-serif" size="71"><i>Entonces no había continuaciones,
+así que el golem nunca salió del mar.</i></font>
+
+881
+00:51:38,021 --> 00:51:40,729
+<font face="sans-serif" size="71"><i>Nunca olvidaré la fiesta de Año Nuevo</i></font>
+
+882
+00:51:40,813 --> 00:51:44,354
+<font face="sans-serif" size="71"><i>cuando estaba por comenzar
+el fatídico año 1969.</i></font>
+
+883
+00:51:44,854 --> 00:51:46,688
+<font face="sans-serif" size="71"><i>Los adultos festejaron adentro.</i></font>
+
+884
+00:51:47,271 --> 00:51:51,396
+<font face="sans-serif" size="71"><i>La mayoría estábamos en el patio
+haciendo guerra de bengalas.</i></font>
+
+885
+00:51:56,729 --> 00:51:58,313
+<font face="sans-serif" size="71"><i>Y la piromanía de Byron</i></font>
+
+886
+00:51:58,396 --> 00:52:02,271
+<font face="sans-serif" size="71"><i>alcanzó un nuevo nivel
+con un trozo de tubería de desagüe,</i></font>
+
+887
+00:52:02,354 --> 00:52:03,854
+<font face="sans-serif" size="71"><i>una pequeña explosión</i></font>
+
+888
+00:52:03,938 --> 00:52:06,313
+<font face="sans-serif" size="71"><i>y una pelota de softball
+ardiendo por el cielo.</i></font>
+
+889
+00:52:09,854 --> 00:52:11,938
+<font face="sans-serif" size="71">¿Listos para la cuenta regresiva?</font>
+
+890
+00:52:12,021 --> 00:52:13,688
+<font face="sans-serif" size="71">Bien. Empecemos.</font>
+
+891
+00:52:14,354 --> 00:52:16,438
+<font face="sans-serif" size="71">Diez, nueve,</font>
+
+892
+00:52:16,521 --> 00:52:18,479
+<font face="sans-serif" size="71">ocho, siete,</font>
+
+893
+00:52:18,563 --> 00:52:19,854
+<font face="sans-serif" size="71">seis,</font>
+
+894
+00:52:19,938 --> 00:52:21,771
+<font face="sans-serif" size="71">cinco, cuatro,</font>
+
+895
+00:52:21,854 --> 00:52:24,479
+<font face="sans-serif" size="71">tres, dos, uno.</font>
+
+896
+00:52:24,563 --> 00:52:26,354
+<font face="sans-serif" size="71">¡Feliz año nuevo!</font>
+
+897
+00:52:41,521 --> 00:52:45,188
+<font face="sans-serif" size="71"><i>Creo que es un buen momento
+para volver donde habíamos quedado.</i></font>
+
+898
+00:52:47,646 --> 00:52:49,854
+<font face="sans-serif" size="71"><i>Sí, ríanse todo lo que quieran.</i></font>
+
+899
+00:52:51,688 --> 00:52:53,146
+<font face="sans-serif" size="71"><i>Pero me dijeron esto:</i></font>
+
+900
+00:52:54,063 --> 00:52:56,646
+<font face="sans-serif" size="71">Buen trabajo, Stan, no te desmayaste.</font>
+
+901
+00:52:58,563 --> 00:52:59,896
+<font face="sans-serif" size="71">El vómito no importa.</font>
+
+902
+00:52:59,979 --> 00:53:03,438
+<font face="sans-serif" size="71">Todos los astronautas,
+desde Glenn a Armstrong, vomitan.</font>
+
+903
+00:53:03,521 --> 00:53:04,646
+<font face="sans-serif" size="71">Al menos la primera vez.</font>
+
+904
+00:53:06,063 --> 00:53:08,729
+<font face="sans-serif" size="71"><i>Mi infancia había sido bastante normal,</i></font>
+
+905
+00:53:08,813 --> 00:53:11,104
+<font face="sans-serif" size="71"><i>pero mi tiempo en la NASA no lo fue.</i></font>
+
+906
+00:53:11,188 --> 00:53:14,104
+<font face="sans-serif" size="71"><i>Tuve un entrenamiento intenso.</i></font>
+
+907
+00:53:14,188 --> 00:53:16,979
+<font face="sans-serif" size="71"><i>Este, de hecho,
+se llamaba el Cometa del vómito.</i></font>
+
+908
+00:53:24,188 --> 00:53:26,313
+<font face="sans-serif" size="71"><i>Me encantaba estar a menos gravedad,</i></font>
+
+909
+00:53:26,396 --> 00:53:29,438
+<font face="sans-serif" size="71"><i>pero era como aprender a caminar
+en un cuerpo nuevo.</i></font>
+
+910
+00:53:29,521 --> 00:53:31,188
+<font face="sans-serif" size="71"><i>También estudiaba mucho.</i></font>
+
+911
+00:53:31,271 --> 00:53:33,854
+<font face="sans-serif" size="71"><i>No era emocionante,
+pero necesario, supongo.</i></font>
+
+912
+00:53:34,938 --> 00:53:37,396
+<font face="sans-serif" size="71"><i>Buzz Aldrin inventó
+el entrenamiento bajo el agua</i></font>
+
+913
+00:53:37,479 --> 00:53:39,521
+<font face="sans-serif" size="71"><i>después del fallido Gemini.</i></font>
+
+914
+00:53:40,021 --> 00:53:41,229
+<font face="sans-serif" size="71"><i>Era aterrador.</i></font>
+
+915
+00:53:49,604 --> 00:53:52,688
+<font face="sans-serif" size="71"><i>Y, por si acaso, tenían que pensar,
+entrenarme y planear</i></font>
+
+916
+00:53:52,771 --> 00:53:55,354
+<font face="sans-serif" size="71"><i>para posibles escenarios de supervivencia.</i></font>
+
+917
+00:53:55,938 --> 00:53:58,938
+<font face="sans-serif" size="71"><i>Desde quedar varado en una selva
+a cruzar un desierto.</i></font>
+
+918
+00:54:00,188 --> 00:54:04,146
+<font face="sans-serif" size="71"><i>Tenías que poder hacer ropa
+y protegerte con tu paracaídas.</i></font>
+
+919
+00:54:06,146 --> 00:54:08,729
+<font face="sans-serif" size="71"><i>Recuerdo pensar
+que si este era mi destino,</i></font>
+
+920
+00:54:08,813 --> 00:54:10,729
+<font face="sans-serif" size="71"><i>sería el menor de mis problemas,</i></font>
+
+921
+00:54:10,813 --> 00:54:13,438
+<font face="sans-serif" size="71"><i>como esos episodios
+de </i>Dimensión desconocida.</font>
+
+922
+00:54:16,604 --> 00:54:19,479
+<font face="sans-serif" size="71"><i>Al terminar el entrenamiento,
+hice un curso acelerado,</i></font>
+
+923
+00:54:20,063 --> 00:54:22,271
+<font face="sans-serif" size="71"><i>tal vez no debería llamarlo así,</i></font>
+
+924
+00:54:22,771 --> 00:54:25,771
+<font face="sans-serif" size="71"><i>para dominar todos los aspectos
+de lo que en secreto llamaban</i></font>
+
+925
+00:54:25,854 --> 00:54:27,729
+<font face="sans-serif" size="71"><i>el Apolo 10 1/2.</i></font>
+
+926
+00:54:28,229 --> 00:54:31,729
+<font face="sans-serif" size="71"><i>Tuve que aprenderme los controles,
+incluso sin mirar.</i></font>
+
+927
+00:54:32,271 --> 00:54:33,354
+<font face="sans-serif" size="71">¿Altitud?</font>
+
+928
+00:54:35,979 --> 00:54:36,979
+<font face="sans-serif" size="71">Listo.</font>
+
+929
+00:54:37,063 --> 00:54:38,146
+<font face="sans-serif" size="71">¿Cronómetro?</font>
+
+930
+00:54:38,229 --> 00:54:39,979
+<font face="sans-serif" size="71">- Listo.
+- ¿Temporizador?</font>
+
+931
+00:54:41,313 --> 00:54:42,146
+<font face="sans-serif" size="71">Listo.</font>
+
+932
+00:54:43,188 --> 00:54:44,813
+<font face="sans-serif" size="71"><i>La simulación era una cosa,</i></font>
+
+933
+00:54:44,896 --> 00:54:49,021
+<font face="sans-serif" size="71"><i>pero para ver cómo es aterrizar una nave
+con 1/6 de gravedad,</i></font>
+
+934
+00:54:49,104 --> 00:54:50,521
+<font face="sans-serif" size="71"><i>crearon este monstruo.</i></font>
+
+935
+00:54:50,604 --> 00:54:53,438
+<font face="sans-serif" size="71"><i>El Vehículo de entrenamiento
+de aterrizaje lunar,</i></font>
+
+936
+00:54:53,521 --> 00:54:55,063
+<font face="sans-serif" size="71"><i>o LLTV.</i></font>
+
+937
+00:55:06,021 --> 00:55:08,979
+<font face="sans-serif" size="71"><i>Neil Armstrong casi muere
+intentando aterrizarlo.</i></font>
+
+938
+00:55:09,063 --> 00:55:12,271
+<font face="sans-serif" size="71"><i>Logró salir segundos antes
+de que chocara y explotara,</i></font>
+
+939
+00:55:12,354 --> 00:55:14,521
+<font face="sans-serif" size="71"><i>y se fue a almorzar como si nada.</i></font>
+
+940
+00:55:16,021 --> 00:55:18,771
+<font face="sans-serif" size="71"><i>Así era Neil. Siempre campante.</i></font>
+
+941
+00:55:19,604 --> 00:55:23,854
+<font face="sans-serif" size="71"><i>Luego de aprender todo sobre la nave,
+venía la simulación integrada.</i></font>
+
+942
+00:55:26,104 --> 00:55:29,188
+<font face="sans-serif" size="71"><i>Kranz, Bostick y los demás
+estaban en los controles,</i></font>
+
+943
+00:55:29,271 --> 00:55:30,854
+<font face="sans-serif" size="71"><i>yo estaba en el simulador,</i></font>
+
+944
+00:55:31,396 --> 00:55:34,813
+<font face="sans-serif" size="71"><i>y todos estábamos a prueba
+frente a los supervisores.</i></font>
+
+945
+00:55:35,313 --> 00:55:37,438
+<font face="sans-serif" size="71"><i>Voces ominosas
+detrás de un vidrio polarizado.</i></font>
+
+946
+00:55:37,521 --> 00:55:39,313
+<font face="sans-serif" size="71">Fuga en la propulsión del CSM.</font>
+
+947
+00:55:39,396 --> 00:55:43,104
+<font face="sans-serif" size="71">Apagado del motor S-IVB
+durante el modo de aborto, solapamiento.</font>
+
+948
+00:55:43,188 --> 00:55:45,271
+<font face="sans-serif" size="71"><i>Les decían "los super".</i></font>
+
+949
+00:55:45,354 --> 00:55:47,979
+<font face="sans-serif" size="71"><i>Detrás de ese vidrio
+en la sala de control,</i></font>
+
+950
+00:55:48,063 --> 00:55:51,313
+<font face="sans-serif" size="71"><i>inventaban los escenarios
+más diabólicos que puedan imaginar.</i></font>
+
+951
+00:55:52,438 --> 00:55:55,563
+<font face="sans-serif" size="71"><i>Para que, pasara lo que pasara,
+estuvieras preparado.</i></font>
+
+952
+00:55:56,063 --> 00:55:59,729
+<font face="sans-serif" size="71"><i>Durante el programa Gemini,
+alguien tuvo que fingir un ataque cardíaco</i></font>
+
+953
+00:55:59,813 --> 00:56:01,813
+<font face="sans-serif" size="71"><i>para ver cómo reaccionaban todos.</i></font>
+
+954
+00:56:02,563 --> 00:56:04,396
+<font face="sans-serif" size="71"><i>Todos lo odiaron.</i></font>
+
+955
+00:56:04,479 --> 00:56:05,813
+<font face="sans-serif" size="71">Última simulación.</font>
+
+956
+00:56:05,896 --> 00:56:09,188
+<font face="sans-serif" size="71">Vamos, aterricemos a salvo
+y demos por terminado el día,</font>
+
+957
+00:56:09,271 --> 00:56:11,896
+<font face="sans-serif" size="71">con suerte, a tiempo para unas cervezas.</font>
+
+958
+00:56:11,979 --> 00:56:13,396
+<font face="sans-serif" size="71">Una cola para ti, Stan.</font>
+
+959
+00:56:13,479 --> 00:56:15,438
+<font face="sans-serif" size="71">Tang está bien.</font>
+
+960
+00:56:15,521 --> 00:56:18,563
+<font face="sans-serif" size="71">Bien. Ya puedes empezar a descender.</font>
+
+961
+00:56:18,646 --> 00:56:21,104
+<font face="sans-serif" size="71">Encendido del motor. 10 % de propulsión.</font>
+
+962
+00:56:21,813 --> 00:56:22,688
+<font face="sans-serif" size="71"><i>Luce bien.</i></font>
+
+963
+00:56:23,271 --> 00:56:24,896
+<font face="sans-serif" size="71">Ahora, máxima potencia.</font>
+
+964
+00:56:24,979 --> 00:56:26,354
+<font face="sans-serif" size="71">Máxima potencia.</font>
+
+965
+00:56:26,438 --> 00:56:27,729
+<font face="sans-serif" size="71">Trescientos metros.</font>
+
+966
+00:56:31,604 --> 00:56:34,979
+<font face="sans-serif" size="71">Apareció una alarma de programa 1201.</font>
+
+967
+00:56:36,063 --> 00:56:38,854
+<font face="sans-serif" size="71">- ¿1201? ¿Qué diablos es eso, Bales?
+- Aguarda.</font>
+
+968
+00:56:39,604 --> 00:56:40,813
+<font face="sans-serif" size="71"><i>Doscientos metros.</i></font>
+
+969
+00:56:40,896 --> 00:56:43,104
+<font face="sans-serif" size="71">"Sobrecarga.
+No puede completar las tareas".</font>
+
+970
+00:56:43,188 --> 00:56:44,979
+<font face="sans-serif" size="71">Los sistemas parecen en orden.</font>
+
+971
+00:56:45,563 --> 00:56:46,854
+<font face="sans-serif" size="71">Jack, ¿qué pasa?</font>
+
+972
+00:56:47,563 --> 00:56:50,771
+<font face="sans-serif" size="71">Es una alarma de auxilio.
+La computadora se sobrecargó.</font>
+
+973
+00:56:51,646 --> 00:56:54,021
+<font face="sans-serif" size="71">Ciento cincuenta metros.
+Aquí todo se ve bien.</font>
+
+974
+00:56:54,604 --> 00:56:56,604
+<font face="sans-serif" size="71">Cien metros. Aguarden.</font>
+
+975
+00:56:56,688 --> 00:56:58,563
+<font face="sans-serif" size="71">¡Alarma 1202!</font>
+
+976
+00:56:58,646 --> 00:57:00,021
+<font face="sans-serif" size="71">¿1202?</font>
+
+977
+00:57:00,104 --> 00:57:02,729
+<font face="sans-serif" size="71">No veo nada mal, pero esto no es bueno.</font>
+
+978
+00:57:02,813 --> 00:57:04,188
+<font face="sans-serif" size="71">Deberíamos abortar.</font>
+
+979
+00:57:05,438 --> 00:57:07,896
+<font face="sans-serif" size="71">Algo le pasa a la computadora. Abortemos.</font>
+
+980
+00:57:08,813 --> 00:57:10,188
+<font face="sans-serif" size="71">¿Abortaremos?</font>
+
+981
+00:57:11,646 --> 00:57:13,729
+<font face="sans-serif" size="71">- Abortemos.
+- ¡Maldición! Aborta.</font>
+
+982
+00:57:17,438 --> 00:57:18,938
+<font face="sans-serif" size="71">¡No había que abortar!</font>
+
+983
+00:57:19,521 --> 00:57:23,563
+<font face="sans-serif" size="71"><i>Si leyeran el manual atentamente,
+sabrían que tenían que seguir.</i></font>
+
+984
+00:57:23,646 --> 00:57:25,438
+<font face="sans-serif" size="71">Ahora, tenemos astronautas</font>
+
+985
+00:57:25,521 --> 00:57:28,063
+<font face="sans-serif" size="71">regresando a la Tierra humillados,</font>
+
+986
+00:57:28,146 --> 00:57:30,229
+<font face="sans-serif" size="71">millones de dólares desperdiciados</font>
+
+987
+00:57:30,313 --> 00:57:32,521
+<font face="sans-serif" size="71">y asientos en primera fila
+para ver a los rusos</font>
+
+988
+00:57:32,604 --> 00:57:34,979
+<font face="sans-serif" size="71">plantar su bandera allá en agosto.</font>
+
+989
+00:57:37,688 --> 00:57:38,521
+<font face="sans-serif" size="71">¿Contentos?</font>
+
+990
+00:57:43,229 --> 00:57:45,896
+<font face="sans-serif" size="71"><i>Para cuando ya estaba listo
+para el despegue,</i></font>
+
+991
+00:57:45,979 --> 00:57:49,229
+<font face="sans-serif" size="71"><i>estaba muy tranquilo,
+sentía que ya lo había hecho.</i></font>
+
+992
+00:57:49,729 --> 00:57:51,938
+<font face="sans-serif" size="71"><i>Me habían preparado para pelear.</i></font>
+
+993
+00:57:52,021 --> 00:57:54,271
+<font face="sans-serif" size="71"><i>Estaba más entusiasmado que nervioso.</i></font>
+
+994
+00:57:54,771 --> 00:57:56,188
+<font face="sans-serif" size="71"><i>Tal vez demasiado tranquilo.</i></font>
+
+995
+00:57:56,271 --> 00:57:57,354
+<font face="sans-serif" size="71">Stan, ¿listo?</font>
+
+996
+00:57:57,854 --> 00:57:58,854
+<font face="sans-serif" size="71">Listo.</font>
+
+997
+00:58:03,604 --> 00:58:05,604
+<font face="sans-serif" size="71"><i>Y así fui a la Luna y volví.</i></font>
+
+998
+00:58:05,688 --> 00:58:09,479
+<font face="sans-serif" size="71"><i>Llevamos a cabo la misión secreta
+Apolo 10 1/2 sin problemas.</i></font>
+
+999
+00:58:09,979 --> 00:58:12,271
+<font face="sans-serif" size="71"><i>Pero después fue
+como si no hubiera pasado.</i></font>
+
+1000
+00:58:12,354 --> 00:58:14,688
+<font face="sans-serif" size="71"><i>Ningún titular ni desfiles de honor.</i></font>
+
+1001
+00:58:15,271 --> 00:58:17,563
+<font face="sans-serif" size="71"><i>No podía contarle ni a mi familia.</i></font>
+
+1002
+00:58:18,521 --> 00:58:23,229
+<font face="sans-serif" size="71"><i>Cuando Apolo 11 despegó el 16 de julio
+y aterrizó en la Luna cuatro días después,</i></font>
+
+1003
+00:58:23,313 --> 00:58:26,104
+<font face="sans-serif" size="71"><i>yo lo vi por televisión
+como todo el mundo.</i></font>
+
+1004
+00:58:27,104 --> 00:58:29,438
+<font face="sans-serif" size="71"><i>Pero para mí era como un sueño.</i></font>
+
+1005
+00:58:29,938 --> 00:58:33,854
+<font face="sans-serif" size="71"><i>Era el único en la Tierra
+que sabía lo que estaban viviendo.</i></font>
+
+1006
+00:58:33,938 --> 00:58:35,646
+<font face="sans-serif" size="71"><i>Era como estar ahí con ellos.</i></font>
+
+1007
+00:58:36,896 --> 00:58:37,813
+<font face="sans-serif" size="71"><i>Pero no estaba.</i></font>
+
+1008
+00:58:39,063 --> 00:58:40,063
+<font face="sans-serif" size="71"><i>Estaba aquí.</i></font>
+
+1009
+00:58:42,938 --> 00:58:44,729
+<font face="sans-serif" size="71">¿Ves el Saturno V?</font>
+
+1010
+00:58:44,813 --> 00:58:47,854
+<font face="sans-serif" size="71">Lo suben a una barcaza
+en Alabama, donde lo construyeron.</font>
+
+1011
+00:58:47,938 --> 00:58:51,271
+<font face="sans-serif" size="71">Pasa por Tennessee y Ohio,
+y luego baja a Mississippi.</font>
+
+1012
+00:58:51,354 --> 00:58:54,396
+<font face="sans-serif" size="71">Atraviesa el Golfo de México,
+rodea Florida,</font>
+
+1013
+00:58:54,479 --> 00:58:56,438
+<font face="sans-serif" size="71">y luego lo dejan en Cabo Kennedy.</font>
+
+1014
+00:58:56,521 --> 00:59:00,521
+<font face="sans-serif" size="71">Claro, si hay que traerlo aquí,
+debes ir hacia la derecha del Golfo,</font>
+
+1015
+00:59:00,604 --> 00:59:03,729
+<font face="sans-serif" size="71">de ahí a la Bahía de Galveston,
+luego Lago Clear,</font>
+
+1016
+00:59:03,813 --> 00:59:07,729
+<font face="sans-serif" size="71">y después podríamos cruzar
+la NASA Road 1 y recogerlo allí.</font>
+
+1017
+00:59:09,729 --> 00:59:11,396
+<font face="sans-serif" size="71">¿Tú estás a cargo de todo eso?</font>
+
+1018
+00:59:12,063 --> 00:59:14,688
+<font face="sans-serif" size="71">Si eso no es enviar y recibir,
+no sé qué es.</font>
+
+1019
+00:59:14,771 --> 00:59:18,646
+<font face="sans-serif" size="71"><i>…hora del Este. Ese enorme vehículo
+de lanzamiento de 36 pisos…</i></font>
+
+1020
+00:59:18,729 --> 00:59:21,563
+<font face="sans-serif" size="71">Pero, no. Kyle de Florida se ocupa de eso.</font>
+
+1021
+00:59:21,646 --> 00:59:26,063
+<font face="sans-serif" size="71"><i>T-menos 34 minutos y contando,
+y todo va muy bien.</i></font>
+
+1022
+00:59:26,146 --> 00:59:28,979
+<font face="sans-serif" size="71"><i>Los astronautas están muy bien,
+según el reporte,</i></font>
+
+1023
+00:59:29,063 --> 00:59:33,146
+<font face="sans-serif" size="71"><i>mientras esperan
+el lanzamiento del Apolo 11.</i></font>
+
+1024
+00:59:33,229 --> 00:59:34,604
+<font face="sans-serif" size="71"><i>Los sistemas de la nave</i></font>
+
+1025
+00:59:34,688 --> 00:59:37,396
+<font face="sans-serif" size="71"><i>están funcionando perfecto
+en la verificación final.</i></font>
+
+1026
+00:59:37,479 --> 00:59:39,646
+<font face="sans-serif" size="71"><i>El tiempo es bueno,</i></font>
+
+1027
+00:59:39,729 --> 00:59:42,438
+<font face="sans-serif" size="71"><i>y parece que el hombre
+despegará esta mañana</i></font>
+
+1028
+00:59:42,521 --> 00:59:46,229
+<font face="sans-serif" size="71"><i>hacia una gran aventura
+para terriza en la Luna…</i></font>
+
+1029
+00:59:46,313 --> 00:59:47,521
+<font face="sans-serif" size="71">¿Estás nervioso?</font>
+
+1030
+00:59:47,604 --> 00:59:50,229
+<font face="sans-serif" size="71">- No, para nada.
+- ¿Por qué estaría nervioso?</font>
+
+1031
+00:59:50,313 --> 00:59:51,146
+<font face="sans-serif" size="71">No lo estoy.</font>
+
+1032
+00:59:51,229 --> 00:59:54,938
+<font face="sans-serif" size="71">Tu papá también es parte de esto.</font>
+
+1033
+00:59:55,021 --> 00:59:57,188
+<font face="sans-serif" size="71">Muchas personas son parte.</font>
+
+1034
+00:59:57,271 --> 01:00:01,938
+<font face="sans-serif" size="71"><i>…no tenemos un lenguaje
+para describir esto.</i></font>
+
+1035
+01:00:02,021 --> 01:00:08,438
+<font face="sans-serif" size="71"><i>Ya no podremos decir "hasta el cielo".
+"El cielo es el límite". ¿Qué significa?</i></font>
+
+1036
+01:00:08,521 --> 01:00:11,896
+<font face="sans-serif" size="71"><i>¿La Luna le parece extraña y lejana?</i></font>
+
+1037
+01:00:11,979 --> 01:00:14,771
+<font face="sans-serif" size="71"><i>No, hay cosas más lejanas que la Luna.</i></font>
+
+1038
+01:00:17,438 --> 01:00:22,021
+<font face="sans-serif" size="71"><i>Ahora, por supuesto, estoy pensando
+en lo que sigue. Marte y más.</i></font>
+
+1039
+01:00:22,104 --> 01:00:25,646
+<font face="sans-serif" size="71"><i>¿Ya estás pensando en Marte?
+¡Aún no llegamos a la Luna!</i></font>
+
+1040
+01:00:26,146 --> 01:00:29,854
+<font face="sans-serif" size="71"><i>Supongo que así son
+los escritores de ciencia ficción.</i></font>
+
+1041
+01:00:29,938 --> 01:00:31,688
+<font face="sans-serif" size="71"><i>Hallaremos sorpresas en la Luna.</i></font>
+
+1042
+01:00:31,771 --> 01:00:34,854
+<font face="sans-serif" size="71"><i>No sé si en este primer viaje,
+pero en algún momento.</i></font>
+
+1043
+01:00:35,354 --> 01:00:38,438
+<font face="sans-serif" size="71"><i>No sé si hallarán un gran monolito negro.</i></font>
+
+1044
+01:00:39,646 --> 01:00:41,354
+<font face="sans-serif" size="71"><i>Una referencia a </i>2001…</font>
+
+1045
+01:00:41,438 --> 01:00:43,979
+<font face="sans-serif" size="71">¡Stan! ¡Ven, está por despegar!</font>
+
+1046
+01:00:50,896 --> 01:00:54,438
+<font face="sans-serif" size="71"><i>Los motores que generan la propulsión</i></font>
+
+1047
+01:00:54,521 --> 01:00:59,771
+<font face="sans-serif" size="71"><i>tienen una potencia combinada
+equivalente a 543 aviones de combate.</i></font>
+
+1048
+01:00:59,854 --> 01:01:04,646
+<font face="sans-serif" size="71"><i>Queman 2 568 240 litros de combustible,</i></font>
+
+1049
+01:01:04,729 --> 01:01:07,521
+<font face="sans-serif" size="71"><i>el equivalente a 98 vagones cisterna,</i></font>
+
+1050
+01:01:07,604 --> 01:01:11,188
+<font face="sans-serif" size="71"><i>la capacidad del tanque de agua
+de un pequeño pueblo.</i></font>
+
+1051
+01:01:11,896 --> 01:01:17,646
+<font face="sans-serif" size="71"><i>El vehículo de lanzamiento
+pesa tanto como el submarino Nautilus.</i></font>
+
+1052
+01:01:18,313 --> 01:01:21,146
+<font face="sans-serif" size="71"><i>En el despegue,
+el ruido alcanza los 120 decibelios.</i></font>
+
+1053
+01:01:21,229 --> 01:01:25,063
+<font face="sans-serif" size="71"><i>Como unos ocho millones
+de equipos </i>hi-fi <i>sonando a la vez.</i></font>
+
+1054
+01:01:42,438 --> 01:01:44,729
+<font face="sans-serif" size="71">Controladores,
+¿preparados para el lanzamiento?</font>
+
+1055
+01:01:44,813 --> 01:01:46,146
+<font face="sans-serif" size="71"><i>- Controladores.</i>
+- Sí.</font>
+
+1056
+01:01:46,229 --> 01:01:47,354
+<font face="sans-serif" size="71"><i>- Retro.
+- Sí.</i></font>
+
+1057
+01:01:47,438 --> 01:01:48,479
+<font face="sans-serif" size="71"><i>- FIDO.
+- Sí.</i></font>
+
+1058
+01:01:48,563 --> 01:01:49,479
+<font face="sans-serif" size="71"><i>- Control.
+- Sí.</i></font>
+
+1059
+01:01:49,563 --> 01:01:50,646
+<font face="sans-serif" size="71"><i>- Telcom.
+- Sí.</i></font>
+
+1060
+01:01:50,729 --> 01:01:51,979
+<font face="sans-serif" size="71"><i>- GNC.
+- Sí.</i></font>
+
+1061
+01:01:52,063 --> 01:01:53,146
+<font face="sans-serif" size="71"><i>- Cirujano.
+- Sí.</i></font>
+
+1062
+01:01:53,229 --> 01:01:55,188
+<font face="sans-serif" size="71"><i>CapCom, podemos continuar.</i></font>
+
+1063
+01:01:55,271 --> 01:01:57,063
+<font face="sans-serif" size="71">Sesenta segundos y contando.</font>
+
+1064
+01:02:00,854 --> 01:02:04,854
+<font face="sans-serif" size="71"><i>El reporte se ve bien esta noche.
+T-menos 25 segundos.</i></font>
+
+1065
+01:02:06,688 --> 01:02:09,313
+<font face="sans-serif" size="71">Muévete, tu cabeza está en el medio.</font>
+
+1066
+01:02:09,396 --> 01:02:10,604
+<font face="sans-serif" size="71">Sí, dale.</font>
+
+1067
+01:02:11,104 --> 01:02:12,688
+<font face="sans-serif" size="71"><i>T-menos 15 segundos.</i></font>
+
+1068
+01:02:12,771 --> 01:02:14,021
+<font face="sans-serif" size="71"><i>La guía es interna.</i></font>
+
+1069
+01:02:14,104 --> 01:02:14,938
+<font face="sans-serif" size="71">Más abajo.</font>
+
+1070
+01:02:15,021 --> 01:02:16,396
+<font face="sans-serif" size="71"><i>Doce, once,</i></font>
+
+1071
+01:02:16,479 --> 01:02:18,354
+<font face="sans-serif" size="71"><i>diez, nueve.</i></font>
+
+1072
+01:02:18,438 --> 01:02:20,604
+<font face="sans-serif" size="71"><i>Inicia la secuencia de encendido.</i></font>
+
+1073
+01:02:20,688 --> 01:02:22,813
+<font face="sans-serif" size="71"><i>Seis, cinco,</i></font>
+
+1074
+01:02:22,896 --> 01:02:24,604
+<font face="sans-serif" size="71"><i>cuatro, tres,</i></font>
+
+1075
+01:02:24,688 --> 01:02:26,604
+<font face="sans-serif" size="71"><i>dos, uno.</i></font>
+
+1076
+01:02:26,688 --> 01:02:28,938
+<font face="sans-serif" size="71"><i>Cero. Motores encendidos.</i></font>
+
+1077
+01:02:29,438 --> 01:02:30,396
+<font face="sans-serif" size="71"><i>Despegue.</i></font>
+
+1078
+01:02:30,479 --> 01:02:31,938
+<font face="sans-serif" size="71"><i>Tenemos despegue.</i></font>
+
+1079
+01:02:55,729 --> 01:02:56,979
+<font face="sans-serif" size="71"><i>Tiembla el edificio.</i></font>
+
+1080
+01:02:57,813 --> 01:03:00,438
+<font face="sans-serif" size="71"><i>Ese golpeteo
+al que nos hemos acostumbrado.</i></font>
+
+1081
+01:03:01,896 --> 01:03:05,396
+<font face="sans-serif" size="71"><i>Qué momento. El hombre camino a la Luna.</i></font>
+
+1082
+01:03:09,771 --> 01:03:11,688
+<font face="sans-serif" size="71">Luce bien. Está centrado.</font>
+
+1083
+01:03:21,396 --> 01:03:24,396
+<font face="sans-serif" size="71"><i>Hasta ahora tiene
+una buena trayectoria, ¿no, Wally?</i></font>
+
+1084
+01:03:24,479 --> 01:03:25,938
+<font face="sans-serif" size="71"><i>Muy buena.</i></font>
+
+1085
+01:03:29,229 --> 01:03:31,271
+<font face="sans-serif" size="71">1.6 kilómetros hacia el objetivo.</font>
+
+1086
+01:03:32,188 --> 01:03:34,188
+<font face="sans-serif" size="71"><i>Casi 6.44 kilómetros.</i></font>
+
+1087
+01:03:35,229 --> 01:03:37,521
+<font face="sans-serif" size="71">2408 kilómetros por hora.</font>
+
+1088
+01:03:38,188 --> 01:03:39,813
+<font face="sans-serif" size="71"><i>Todo salió como esperaban.</i></font>
+
+1089
+01:03:39,896 --> 01:03:41,979
+<font face="sans-serif" size="71"><i>- ¿Aún lo ves?
+- Sí, claro.</i></font>
+
+1090
+01:03:44,646 --> 01:03:45,479
+<font face="sans-serif" size="71"><i>Bien.</i></font>
+
+1091
+01:03:45,979 --> 01:03:47,271
+<font face="sans-serif" size="71">Primera separación.</font>
+
+1092
+01:03:47,354 --> 01:03:48,979
+<font face="sans-serif" size="71"><i>Se ve bien.</i></font>
+
+1093
+01:03:58,396 --> 01:04:02,021
+<font face="sans-serif" size="71"><i>¿Sabes qué? Esta bikini
+la hizo una compañía papelera.</i></font>
+
+1094
+01:04:02,896 --> 01:04:04,521
+<font face="sans-serif" size="71"><i>¡El confil es fantástico!</i></font>
+
+1095
+01:04:05,021 --> 01:04:09,313
+<font face="sans-serif" size="71"><i>Se parece al papel en algo.
+Es tan barato que puedes desecharlo.</i></font>
+
+1096
+01:04:10,688 --> 01:04:11,646
+<font face="sans-serif" size="71">Vaya.</font>
+
+1097
+01:04:11,729 --> 01:04:13,021
+<font face="sans-serif" size="71">Con respecto a eso,</font>
+
+1098
+01:04:14,063 --> 01:04:15,646
+<font face="sans-serif" size="71">tengo cosas que hacer.</font>
+
+1099
+01:04:16,396 --> 01:04:18,688
+<font face="sans-serif" size="71"><i>Este es el café.</i></font>
+
+1100
+01:04:20,604 --> 01:04:22,563
+<font face="sans-serif" size="71"><i>No importa que luzca diferente.</i></font>
+
+1101
+01:04:23,854 --> 01:04:25,354
+<font face="sans-serif" size="71"><i>Así es el café…</i></font>
+
+1102
+01:04:26,771 --> 01:04:29,979
+<font face="sans-serif" size="71"><i>Soy Jethro Bodine llamando
+a la gente del espacio por telepatía.</i></font>
+
+1103
+01:04:30,479 --> 01:04:34,729
+<font face="sans-serif" size="71"><i>Seguro buscan un terrícola inteligente
+para llevarse a Marte o Venus…</i></font>
+
+1104
+01:04:37,646 --> 01:04:39,188
+<font face="sans-serif" size="71"><i>¡Deben ser marcianos!</i></font>
+
+1105
+01:04:41,396 --> 01:04:42,396
+<font face="sans-serif" size="71"><i>¿Qué dicen?</i></font>
+
+1106
+01:04:42,479 --> 01:04:43,438
+<font face="sans-serif" size="71">Un momento.</font>
+
+1107
+01:04:43,521 --> 01:04:45,854
+<font face="sans-serif" size="71">¿Qué es esta basura? ¡Jethro!</font>
+
+1108
+01:04:46,979 --> 01:04:48,438
+<font face="sans-serif" size="71">¿Y la cobertura?</font>
+
+1109
+01:04:49,896 --> 01:04:51,229
+<font face="sans-serif" size="71"><i>Esta tercera etapa…</i></font>
+
+1110
+01:04:51,313 --> 01:04:53,396
+<font face="sans-serif" size="71">Es un día histórico.</font>
+
+1111
+01:04:53,479 --> 01:04:56,479
+<font face="sans-serif" size="71"><i>…y 47 segundos para acelerar…</i></font>
+
+1112
+01:04:56,563 --> 01:04:58,313
+<font face="sans-serif" size="71">Históricamente aburrido.</font>
+
+1113
+01:04:58,396 --> 01:04:59,354
+<font face="sans-serif" size="71">¿Perdón?</font>
+
+1114
+01:04:59,438 --> 01:05:01,063
+<font face="sans-serif" size="71"><i>…para llevarlos a la Luna…</i></font>
+
+1115
+01:05:01,146 --> 01:05:01,979
+<font face="sans-serif" size="71">Nada.</font>
+
+1116
+01:05:02,063 --> 01:05:03,938
+<font face="sans-serif" size="71"><i>28 529 kilómetros por hora.</i></font>
+
+1117
+01:05:05,813 --> 01:05:07,354
+<font face="sans-serif" size="71"><i>La aceleración va bien.</i></font>
+
+1118
+01:05:08,229 --> 01:05:11,604
+<font face="sans-serif" size="71"><i>Se encendió justo cuando se esperaba.</i></font>
+
+1119
+01:05:13,188 --> 01:05:16,146
+<font face="sans-serif" size="71"><i>Al parecer, se monitoreó la potencia.</i></font>
+
+1120
+01:05:16,229 --> 01:05:19,063
+<font face="sans-serif" size="71"><i>La telemetría y el radar van bien.</i></font>
+
+1121
+01:05:19,688 --> 01:05:22,313
+<font face="sans-serif" size="71"><i>La velocidad excede
+los 38 400 kilómetros por hora.</i></font>
+
+1122
+01:05:22,396 --> 01:05:24,979
+<font face="sans-serif" size="71"><i>Altitud, 328 kilómetros.</i></font>
+
+1123
+01:05:26,063 --> 01:05:27,979
+<font face="sans-serif" size="71"><i>Estás fuera de órbita, Stan.</i></font>
+
+1124
+01:05:34,813 --> 01:05:37,813
+<font face="sans-serif" size="71"><i>Parece que el Apolo
+tiene problemas para elevarse.</i></font>
+
+1125
+01:05:39,938 --> 01:05:43,896
+<font face="sans-serif" size="71"><i>Confirman una interrupción en un motor.
+No hay noticias desde la nave.</i></font>
+
+1126
+01:05:50,271 --> 01:05:53,313
+<font face="sans-serif" size="71"><i>Estos minutos nos preocupan.</i></font>
+
+1127
+01:05:54,729 --> 01:05:57,396
+<font face="sans-serif" size="71">Apolo 10 1/2, aquí Houston. ¿Me copia?</font>
+
+1128
+01:06:02,729 --> 01:06:05,938
+<font face="sans-serif" size="71"><i>Recibido, Houston. Aquí Apolo 10 1/2.</i></font>
+
+1129
+01:06:06,021 --> 01:06:08,229
+<font face="sans-serif" size="71"><i>Fue un paseo magnífico.</i></font>
+
+1130
+01:06:08,313 --> 01:06:10,771
+<font face="sans-serif" size="71"><i>Recibido, Apolo 10 1/2. Lo informaremos.</i></font>
+
+1131
+01:06:10,854 --> 01:06:13,938
+<font face="sans-serif" size="71">Parece que va bien encaminado.</font>
+
+1132
+01:06:21,896 --> 01:06:24,729
+<font face="sans-serif" size="71"><i>Y ese fue el comienzo
+de mi viaje a la Luna.</i></font>
+
+1133
+01:06:25,229 --> 01:06:28,063
+<font face="sans-serif" size="71"><i>Si bien avanzaba
+a 12 000 kilómetros por hora,</i></font>
+
+1134
+01:06:28,854 --> 01:06:32,688
+<font face="sans-serif" size="71"><i>a mi me parecieron
+tres días y medio de viaje muy largos.</i></font>
+
+1135
+01:06:40,979 --> 01:06:42,229
+<font face="sans-serif" size="71">Tres, dos…</font>
+
+1136
+01:06:42,313 --> 01:06:46,479
+<font face="sans-serif" size="71"><i>La cobertura continuó en la televisión,
+y la creciente expectativa</i></font>
+
+1137
+01:06:46,563 --> 01:06:49,521
+<font face="sans-serif" size="71"><i>de lo que pasaría en unos días
+estaba muy presente.</i></font>
+
+1138
+01:06:50,104 --> 01:06:53,063
+<font face="sans-serif" size="71"><i>Pero volar unos días hacia la Luna
+es mucho tiempo.</i></font>
+
+1139
+01:06:53,646 --> 01:06:57,438
+<font face="sans-serif" size="71"><i>- Y era verano.</i>
+- ¡Empieza<i> Sombras tenebrosas!</i></font>
+
+1140
+01:06:58,646 --> 01:07:00,438
+<font face="sans-serif" size="71">¡Adiós! Hasta mañana.</font>
+
+1141
+01:07:01,021 --> 01:07:03,396
+<font face="sans-serif" size="71"><i>Recuerdo que esa noche fuimos al autocine.</i></font>
+
+1142
+01:07:03,479 --> 01:07:06,896
+<font face="sans-serif" size="71"><i>Desplegamos el típico
+esquema de ahorro de papá.</i></font>
+
+1143
+01:07:06,979 --> 01:07:08,854
+<font face="sans-serif" size="71">Cuatro adultos y dos</font>
+
+1144
+01:07:09,813 --> 01:07:11,896
+<font face="sans-serif" size="71">son niños menores de 12.</font>
+
+1145
+01:07:11,979 --> 01:07:14,646
+<font face="sans-serif" size="71">Así que pasan gratis, ¿no?</font>
+
+1146
+01:07:15,229 --> 01:07:17,813
+<font face="sans-serif" size="71">Bien. Son seis dólares.</font>
+
+1147
+01:07:18,604 --> 01:07:19,938
+<font face="sans-serif" size="71">Mejor que lo creas.</font>
+
+1148
+01:07:26,979 --> 01:07:27,813
+<font face="sans-serif" size="71">¡Vamos!</font>
+
+1149
+01:07:33,021 --> 01:07:34,021
+<font face="sans-serif" size="71">Cielos.</font>
+
+1150
+01:07:38,854 --> 01:07:42,146
+<font face="sans-serif" size="71">- Queremos ver <i>Vórtice de fuego.</i>
+- No, no van a verla.</font>
+
+1151
+01:07:42,229 --> 01:07:45,938
+<font face="sans-serif" size="71">- ¡Pero actúa John Wayne!
+- Yo quiero ver <i>Los Robinson suizos.</i></font>
+
+1152
+01:07:46,021 --> 01:07:49,021
+<font face="sans-serif" size="71">Entonces quédate aquí a verla.</font>
+
+1153
+01:07:49,521 --> 01:07:51,104
+<font face="sans-serif" size="71">Vamos a ver <i>Vórtice de fuego.</i></font>
+
+1154
+01:07:51,188 --> 01:07:53,188
+<font face="sans-serif" size="71">- Bueno.
+- Está bien.</font>
+
+1155
+01:07:53,271 --> 01:07:56,771
+<font face="sans-serif" size="71">El auto va a quedarse aquí,</font>
+
+1156
+01:07:56,854 --> 01:07:58,438
+<font face="sans-serif" size="71">¡regresen cuando termine!</font>
+
+1157
+01:07:58,521 --> 01:07:59,521
+<font face="sans-serif" size="71">- Sí.
+- Bien.</font>
+
+1158
+01:07:59,604 --> 01:08:02,813
+<font face="sans-serif" size="71">- ¿Qué dijo?
+- Que regresemos cuando termine.</font>
+
+1159
+01:08:03,646 --> 01:08:04,646
+<font face="sans-serif" size="71">Gracias.</font>
+
+1160
+01:08:06,896 --> 01:08:08,646
+<font face="sans-serif" size="71">Esperen. Acomódense.</font>
+
+1161
+01:08:09,688 --> 01:08:11,313
+<font face="sans-serif" size="71">Sí, qué agradable.</font>
+
+1162
+01:08:15,688 --> 01:08:18,188
+<font face="sans-serif" size="71"><i>Siempre era divertido deambular.</i></font>
+
+1163
+01:08:18,271 --> 01:08:20,688
+<font face="sans-serif" size="71"><i>Buscábamos parejas que se besaban.</i></font>
+
+1164
+01:08:21,354 --> 01:08:24,854
+<font face="sans-serif" size="71"><i>Los delataban
+las luces de freno titilando.</i></font>
+
+1165
+01:08:33,646 --> 01:08:36,146
+<font face="sans-serif" size="71"><i>Fue la última etapa de la niñez
+donde disfruté</i></font>
+
+1166
+01:08:36,229 --> 01:08:39,438
+<font face="sans-serif" size="71"><i>la comodidad especial
+de quedarse dormido en el auto.</i></font>
+
+1167
+01:08:41,771 --> 01:08:44,646
+<font face="sans-serif" size="71"><i>Podías dormirte
+sabiendo que todo estaría bien.</i></font>
+
+1168
+01:08:45,146 --> 01:08:47,688
+<font face="sans-serif" size="71"><i>Y que despertarías en tu cama al otro día.</i></font>
+
+1169
+01:08:49,271 --> 01:08:51,521
+<font face="sans-serif" size="71"><i>En el espacio estaba más solo.</i></font>
+
+1170
+01:08:57,188 --> 01:09:00,271
+<font face="sans-serif" size="71"><i>Al día siguiente, fuimos a la playa
+en la camioneta de un amiga.</i></font>
+
+1171
+01:09:00,354 --> 01:09:02,146
+<font face="sans-serif" size="71"><i>Era una hora de viaje.</i></font>
+
+1172
+01:09:07,104 --> 01:09:10,854
+<font face="sans-serif" size="71"><i>La querida Galveston.
+La única playa que conocíamos.</i></font>
+
+1173
+01:09:14,896 --> 01:09:18,979
+<font face="sans-serif" size="71"><i>Siempre era tan divertido.
+Con los autos y las salchichas crudas.</i></font>
+
+1174
+01:09:22,729 --> 01:09:26,604
+<font face="sans-serif" size="71"><i>Y solo con entrar al agua,
+en cierto punto, arriesgábamos la vida</i></font>
+
+1175
+01:09:27,271 --> 01:09:30,563
+<font face="sans-serif" size="71"><i>porque había una resaca
+que te arrastraba bajo el agua</i></font>
+
+1176
+01:09:30,646 --> 01:09:33,021
+<font face="sans-serif" size="71"><i>y te sacaba en algún lugar de Luisiana.</i></font>
+
+1177
+01:09:33,688 --> 01:09:34,771
+<font face="sans-serif" size="71"><i>Si te salvabas de eso,</i></font>
+
+1178
+01:09:34,854 --> 01:09:38,063
+<font face="sans-serif" size="71"><i>había medusas por todos lados,
+listas para picarte,</i></font>
+
+1179
+01:09:38,146 --> 01:09:41,604
+<font face="sans-serif" size="71"><i>y balanos en los postes
+que salían del agua,</i></font>
+
+1180
+01:09:41,688 --> 01:09:43,313
+<font face="sans-serif" size="71"><i>listos para hacerte trizas.</i></font>
+
+1181
+01:09:44,146 --> 01:09:47,813
+<font face="sans-serif" size="71"><i>Parecía que siempre había
+un derrame de petróleo en el golfo</i></font>
+
+1182
+01:09:47,896 --> 01:09:50,979
+<font face="sans-serif" size="71"><i>que dejaba bolitas de alquitrán
+por todas partes.</i></font>
+
+1183
+01:09:51,063 --> 01:09:52,229
+<font face="sans-serif" size="71"><i>Al final del día,</i></font>
+
+1184
+01:09:52,313 --> 01:09:55,354
+<font face="sans-serif" size="71"><i>nos limpiábamos los pies negros
+con gasolina.</i></font>
+
+1185
+01:09:55,438 --> 01:09:58,104
+<font face="sans-serif" size="71"><i>Y durante esos días,
+por la misión a la Luna,</i></font>
+
+1186
+01:09:58,188 --> 01:10:01,521
+<font face="sans-serif" size="71"><i>en la tele pasaban
+películas clásicas de ciencia ficción.</i></font>
+
+1187
+01:10:01,604 --> 01:10:02,563
+<font face="sans-serif" size="71"><i>La más memorable</i></font>
+
+1188
+01:10:02,646 --> 01:10:07,104
+<font face="sans-serif" size="71"><i>fue la versión de 1950
+de </i>Destino, la Luna, <i>de Robert Heinlein,</i></font>
+
+1189
+01:10:07,188 --> 01:10:09,229
+<font face="sans-serif" size="71"><i>que predijo casi 20 años antes</i></font>
+
+1190
+01:10:09,313 --> 01:10:12,229
+<font face="sans-serif" size="71"><i>mucho de lo que pasaría en 1969.</i></font>
+
+1191
+01:10:13,313 --> 01:10:17,438
+<font face="sans-serif" size="71"><i>Es increíble todo lo que acertó:
+el primer lanzamiento fallido.</i></font>
+
+1192
+01:10:18,146 --> 01:10:20,354
+<font face="sans-serif" size="71"><i>Un texano exigiendo
+que se construyera todo aquí.</i></font>
+
+1193
+01:10:20,438 --> 01:10:23,354
+<font face="sans-serif" size="71"><i>Solo quiero decir,
+que mejor hacerlo en Texas.</i></font>
+
+1194
+01:10:23,438 --> 01:10:24,646
+<font face="sans-serif" size="71"><i>Las fuerzas G.</i></font>
+
+1195
+01:10:24,729 --> 01:10:25,854
+<font face="sans-serif" size="71"><i>La ingravidez.</i></font>
+
+1196
+01:10:26,771 --> 01:10:27,896
+<font face="sans-serif" size="71"><i>La vista de la Tierra.</i></font>
+
+1197
+01:10:29,979 --> 01:10:32,563
+<font face="sans-serif" size="71">- ¿Qué haces?
+- ¿Qué haces?</font>
+
+1198
+01:10:32,646 --> 01:10:34,146
+<font face="sans-serif" size="71">Janis Joplin está en <i>Dick Cavett.</i></font>
+
+1199
+01:10:35,229 --> 01:10:37,354
+<font face="sans-serif" size="71"><i>Pero la película no había terminado.</i></font>
+
+1200
+01:10:37,438 --> 01:10:39,938
+<font face="sans-serif" size="71"><i>Ustedes dominaron la tele
+toda la noche, nos toca.</i></font>
+
+1201
+01:10:40,021 --> 01:10:41,938
+<font face="sans-serif" size="71"><i>¿Te enciendo, niña?</i></font>
+
+1202
+01:10:44,229 --> 01:10:46,979
+<font face="sans-serif" size="71"><i>Es mi cantante favorito. ¿Cómo sabías?</i></font>
+
+1203
+01:10:48,229 --> 01:10:49,813
+<font face="sans-serif" size="71"><i>- Creo que no.
+- No.</i></font>
+
+1204
+01:10:50,896 --> 01:10:53,021
+<font face="sans-serif" size="71"><i>No me tenía fe…</i></font>
+
+1205
+01:10:53,104 --> 01:10:54,146
+<font face="sans-serif" size="71">¡Stan!</font>
+
+1206
+01:10:54,646 --> 01:10:55,646
+<font face="sans-serif" size="71">¡No!</font>
+
+1207
+01:10:55,729 --> 01:10:59,688
+<font face="sans-serif" size="71"><i>Meterse en la música,
+en el fondo de la música,</i></font>
+
+1208
+01:10:59,771 --> 01:11:02,771
+<font face="sans-serif" size="71"><i>no quedarse en la superficie
+como hacen muchas cantantes.</i></font>
+
+1209
+01:11:02,854 --> 01:11:05,854
+<font face="sans-serif" size="71"><i>Ellas… en la superficie de la melodía,</i></font>
+
+1210
+01:11:05,938 --> 01:11:08,354
+<font face="sans-serif" size="71"><i>en lugar de sentir la música.</i></font>
+
+1211
+01:11:09,854 --> 01:11:11,479
+<font face="sans-serif" size="71"><i>Es una buena respuesta.</i></font>
+
+1212
+01:11:11,563 --> 01:11:15,688
+<font face="sans-serif" size="71"><i>Pasamos gran parte del día siguiente,
+como muchos otros días de verano,</i></font>
+
+1213
+01:11:15,771 --> 01:11:16,813
+<font face="sans-serif" size="71"><i>en la piscina.</i></font>
+
+1214
+01:11:17,396 --> 01:11:19,438
+<font face="sans-serif" size="71"><i>Todos teníamos clavados especiales.</i></font>
+
+1215
+01:11:19,521 --> 01:11:21,646
+<font face="sans-serif" size="71"><i>Yo perfeccioné la navaja,</i></font>
+
+1216
+01:11:21,729 --> 01:11:24,896
+<font face="sans-serif" size="71"><i>la bomba y, el no tan conocido,
+orador sentado.</i></font>
+
+1217
+01:11:26,688 --> 01:11:29,313
+<font face="sans-serif" size="71"><i>Greg también era bueno creando clavados.</i></font>
+
+1218
+01:11:31,646 --> 01:11:35,146
+<font face="sans-serif" size="71"><i>Pero lo mejor
+era almorzar pastel de Fritos,</i></font>
+
+1219
+01:11:35,729 --> 01:11:40,104
+<font face="sans-serif" size="71"><i>que no era más que una bolsa de Fritos
+con mucho chile adentro.</i></font>
+
+1220
+01:12:04,104 --> 01:12:06,229
+<font face="sans-serif" size="71"><i>Cuando entré en la órbita lunar,</i></font>
+
+1221
+01:12:06,313 --> 01:12:09,646
+<font face="sans-serif" size="71"><i>viajaba a 13 300 kilómetros por hora</i></font>
+
+1222
+01:12:10,229 --> 01:12:13,271
+<font face="sans-serif" size="71"><i>y alrededor de un cuerpo celeste
+que ningún terrícola había pisado.</i></font>
+
+1223
+01:12:14,771 --> 01:12:18,563
+<font face="sans-serif" size="71"><i>Miré hacia abajo mientras pasaba
+sobre el Mar de la Tranquilidad.</i></font>
+
+1224
+01:12:19,063 --> 01:12:21,104
+<font face="sans-serif" size="71"><i>No me</i> <i>pareció muy tranquilo.</i></font>
+
+1225
+01:12:21,188 --> 01:12:23,688
+<font face="sans-serif" size="71"><i>¿Dónde demonios iba a aterrizar?</i></font>
+
+1226
+01:12:24,729 --> 01:12:26,104
+<font face="sans-serif" size="71"><i>Hola. Soy Johnny Cash.</i></font>
+
+1227
+01:12:27,271 --> 01:12:31,479
+<font face="sans-serif" size="71"><i>Esa noche al volver de la piscina,
+vimos el show de Johnny Cash.</i></font>
+
+1228
+01:12:31,563 --> 01:12:33,563
+<font face="sans-serif" size="71"><i>Damas y caballeros, ¡The Monkees!</i></font>
+
+1229
+01:12:34,729 --> 01:12:36,229
+<font face="sans-serif" size="71">- ¡Son ellos!
+- Dios mío.</font>
+
+1230
+01:12:36,313 --> 01:12:37,646
+<font face="sans-serif" size="71">¡Davy es tan lindo!</font>
+
+1231
+01:12:37,729 --> 01:12:41,479
+<font face="sans-serif" size="71"><i>Volvimos rápido porque Stephanie y Jana
+dijeron que estarían The Monkees.</i></font>
+
+1232
+01:12:44,188 --> 01:12:47,271
+<font face="sans-serif" size="71"><i>Estaban Micky, Davy y Mike,
+¿pero dónde estaba Peter?</i></font>
+
+1233
+01:12:51,354 --> 01:12:55,438
+<font face="sans-serif" size="71"><i>Y, luego, Joni Mitchell
+cantó a dúo con Johnny.</i></font>
+
+1234
+01:13:02,313 --> 01:13:04,521
+<font face="sans-serif" size="71">Tiene la voz más interesante.</font>
+
+1235
+01:13:05,813 --> 01:13:08,813
+<font face="sans-serif" size="71">Es una artista tan versátil.
+También es pintora.</font>
+
+1236
+01:13:20,563 --> 01:13:24,646
+<font face="sans-serif" size="71"><i>Hasta que llegó el gran día.
+El 20 de julio de 1969.</i></font>
+
+1237
+01:13:25,729 --> 01:13:28,396
+<font face="sans-serif" size="71"><i>Aterrizarían en la Luna por la tarde</i></font>
+
+1238
+01:13:28,479 --> 01:13:30,646
+<font face="sans-serif" size="71"><i>y caminarían sobre ella en la noche.</i></font>
+
+1239
+01:13:30,729 --> 01:13:33,104
+<font face="sans-serif" size="71"><i>Pero papá tenía una sorpresa para todos.</i></font>
+
+1240
+01:13:33,188 --> 01:13:36,688
+<font face="sans-serif" size="71">Nos dieron unas entradas con descuento
+para AstroWorld,</font>
+
+1241
+01:13:36,771 --> 01:13:38,313
+<font face="sans-serif" size="71">pero son para hoy.</font>
+
+1242
+01:13:38,396 --> 01:13:40,313
+<font face="sans-serif" size="71">Pueden ir, por supuesto,</font>
+
+1243
+01:13:40,396 --> 01:13:44,771
+<font face="sans-serif" size="71">o pueden quedarse aquí
+a ver el alunizaje con nosotros.</font>
+
+1244
+01:13:44,854 --> 01:13:46,229
+<font face="sans-serif" size="71">- ¡AstroWorld!
+- ¡AstroWorld!</font>
+
+1245
+01:13:46,979 --> 01:13:49,021
+<font face="sans-serif" size="71">¿Nos perderemos el alunizaje?</font>
+
+1246
+01:13:49,104 --> 01:13:52,396
+<font face="sans-serif" size="71">No, la caminata será más tarde,
+ya estarán en casa.</font>
+
+1247
+01:13:52,979 --> 01:13:56,521
+<font face="sans-serif" size="71">Bueno, vamos a votar.
+Vicky, ¿qué haces hoy?</font>
+
+1248
+01:13:56,604 --> 01:13:57,896
+<font face="sans-serif" size="71">Trabajo hasta las cinco.</font>
+
+1249
+01:13:58,896 --> 01:14:00,938
+<font face="sans-serif" size="71">- Steve.
+- Haré algunos jardines.</font>
+
+1250
+01:14:01,021 --> 01:14:02,021
+<font face="sans-serif" size="71">Claro.</font>
+
+1251
+01:14:02,938 --> 01:14:04,229
+<font face="sans-serif" size="71">¿Y ustedes cuatro?</font>
+
+1252
+01:14:04,729 --> 01:14:07,771
+<font face="sans-serif" size="71">- ¿Quién quiere ir a AstroWorld?
+- ¡Sí!</font>
+
+1253
+01:14:08,604 --> 01:14:12,729
+<font face="sans-serif" size="71"><i>Nadie podía decirle no a AstroWorld.
+Era el mejor lugar del mundo.</i></font>
+
+1254
+01:14:13,479 --> 01:14:17,521
+<font face="sans-serif" size="71"><i>Era un parque de diversiones enorme
+frente a la autopista del Astrodome.</i></font>
+
+1255
+01:14:18,021 --> 01:14:20,354
+<font face="sans-serif" size="71"><i>La versión de Houston de Disneyland.</i></font>
+
+1256
+01:14:20,438 --> 01:14:23,229
+<font face="sans-serif" size="71"><i>Un lugar de aventuras
+y emoción ininterrumpidas.</i></font>
+
+1257
+01:14:23,854 --> 01:14:25,688
+<font face="sans-serif" size="71"><i>Allí todo era "astro".</i></font>
+
+1258
+01:14:25,771 --> 01:14:26,771
+<font face="sans-serif" size="71"><i>La Astro Rueda.</i></font>
+
+1259
+01:14:28,729 --> 01:14:29,896
+<font face="sans-serif" size="71"><i>La Astro Aguja.</i></font>
+
+1260
+01:14:30,729 --> 01:14:31,771
+<font face="sans-serif" size="71"><i>El Camino Astro.</i></font>
+
+1261
+01:14:32,688 --> 01:14:34,646
+<font face="sans-serif" size="71"><i>También estaba el dragón negro.</i></font>
+
+1262
+01:14:35,521 --> 01:14:36,729
+<font face="sans-serif" size="71"><i>La Cascada de Bambú.</i></font>
+
+1263
+01:14:37,354 --> 01:14:39,063
+<font face="sans-serif" size="71"><i>Y el paseo giratorio en auto.</i></font>
+
+1264
+01:14:40,021 --> 01:14:43,104
+<font face="sans-serif" size="71"><i>En el paseo en barco
+por el Mundo Perdido había caimanes</i></font>
+
+1265
+01:14:43,188 --> 01:14:45,354
+<font face="sans-serif" size="71"><i>y nativos que te disparaban flechas.</i></font>
+
+1266
+01:14:46,479 --> 01:14:50,438
+<font face="sans-serif" size="71"><i>Nuestra estrategia era llegar
+apenas abrían las puertas</i></font>
+
+1267
+01:14:50,938 --> 01:14:54,438
+<font face="sans-serif" size="71"><i>e ir directo al fondo del parque
+al paseo en trineo alpino.</i></font>
+
+1268
+01:14:55,354 --> 01:14:57,479
+<font face="sans-serif" size="71"><i>Sin dudas era el juego más popular.</i></font>
+
+1269
+01:14:59,354 --> 01:15:01,521
+<font face="sans-serif" size="71"><i>Tal vez lograbas subirte varias veces</i></font>
+
+1270
+01:15:01,604 --> 01:15:05,604
+<font face="sans-serif" size="71"><i>antes de que la fila se hiciera muy larga
+y tuvieras que esperar 45 minutos.</i></font>
+
+1271
+01:15:07,313 --> 01:15:09,188
+<font face="sans-serif" size="71"><i>La atracción era emocionante.</i></font>
+
+1272
+01:15:11,396 --> 01:15:12,896
+<font face="sans-serif" size="71"><i>Había una cascada grande.</i></font>
+
+1273
+01:15:16,688 --> 01:15:18,021
+<font face="sans-serif" size="71"><i>Una zona de avalancha.</i></font>
+
+1274
+01:15:20,979 --> 01:15:22,104
+<font face="sans-serif" size="71"><i>Un túnel con eco</i></font>
+
+1275
+01:15:22,188 --> 01:15:25,604
+<font face="sans-serif" size="71"><i>donde lo que gritabas,
+lo escuchabas en la próxima cueva.</i></font>
+
+1276
+01:15:25,688 --> 01:15:28,396
+<font face="sans-serif" size="71">- ¡Hola al futuro!
+- ¡Davy Jones por siempre!</font>
+
+1277
+01:15:28,479 --> 01:15:29,813
+<font face="sans-serif" size="71">¡Te extraño!</font>
+
+1278
+01:15:33,271 --> 01:15:34,563
+<font face="sans-serif" size="71"><i>¡Hola al futuro!</i></font>
+
+1279
+01:15:34,646 --> 01:15:36,063
+<font face="sans-serif" size="71"><i>¡Davy Jones por siempre!</i></font>
+
+1280
+01:15:36,146 --> 01:15:37,646
+<font face="sans-serif" size="71"><i>¡Te extraño!</i></font>
+
+1281
+01:15:40,688 --> 01:15:43,229
+<font face="sans-serif" size="71"><i>Y todo terminaba en un final increíble.</i></font>
+
+1282
+01:15:43,313 --> 01:15:45,563
+<font face="sans-serif" size="71"><i>El camino era muy placentero,</i></font>
+
+1283
+01:15:46,063 --> 01:15:49,271
+<font face="sans-serif" size="71"><i>luego, llegabas a una curva,
+y el coche desaceleraba.</i></font>
+
+1284
+01:15:49,354 --> 01:15:50,896
+<font face="sans-serif" size="71"><i>Ahí veías que te dirigías</i></font>
+
+1285
+01:15:50,979 --> 01:15:55,188
+<font face="sans-serif" size="71"><i>a una oscura y premonitoria abertura
+que parecía una mina en la montaña.</i></font>
+
+1286
+01:16:06,979 --> 01:16:09,688
+<font face="sans-serif" size="71"><i>Y cuando pensabas
+que todo había vuelto a la normalidad…</i></font>
+
+1287
+01:16:17,813 --> 01:16:21,104
+<font face="sans-serif" size="71"><i>El hombre de las nieves
+seguro era un estudiante de teatro.</i></font>
+
+1288
+01:16:21,604 --> 01:16:23,896
+<font face="sans-serif" size="71"><i>Una vez lo vimos fumando.</i></font>
+
+1289
+01:16:26,438 --> 01:16:27,271
+<font face="sans-serif" size="71">¡Farsante!</font>
+
+1290
+01:16:41,063 --> 01:16:44,771
+<font face="sans-serif" size="71"><i>Cortaremos la transmisión
+y nos comunicaremos luego.</i></font>
+
+1291
+01:16:48,021 --> 01:16:52,188
+<font face="sans-serif" size="71"><i>Faltan 40 minutos para el alunizaje.</i></font>
+
+1292
+01:16:52,271 --> 01:16:56,104
+<font face="sans-serif" size="71"><i>Y ahora faltan nueve minutos
+para que empecemos a escuchar</i></font>
+
+1293
+01:16:56,188 --> 01:16:59,646
+<font face="sans-serif" size="71"><i>al módulo de comando dando la vuelta,</i></font>
+
+1294
+01:16:59,729 --> 01:17:02,688
+<font face="sans-serif" size="71"><i>la revolución número 14
+alrededor de la Luna.</i></font>
+
+1295
+01:17:02,771 --> 01:17:06,854
+<font face="sans-serif" size="71"><i>Este aterrizaje
+no es tan simple como suena.</i></font>
+
+1296
+01:17:06,938 --> 01:17:09,354
+<font face="sans-serif" size="71"><i>Deben pasar accidentes geográficos altos</i></font>
+
+1297
+01:17:09,438 --> 01:17:14,021
+<font face="sans-serif" size="71"><i>antes de que se posen
+en una superficie plana de la Luna.</i></font>
+
+1298
+01:17:14,104 --> 01:17:17,771
+<font face="sans-serif" size="71"><i>Lo difícil es acercarse tanto
+y después marcharse,</i></font>
+
+1299
+01:17:17,854 --> 01:17:19,104
+<font face="sans-serif" size="71"><i>después de tanto trabajo.</i></font>
+
+1300
+01:17:19,188 --> 01:17:23,396
+<font face="sans-serif" size="71"><i>Creo que debe ser la mayor presión
+que cualquier tripulación tendrá.</i></font>
+
+1301
+01:17:23,896 --> 01:17:26,229
+<font face="sans-serif" size="71"><i>Ahora deben enderezar la nave.</i></font>
+
+1302
+01:17:26,521 --> 01:17:28,063
+<font face="sans-serif" size="71">ALTITUD ML 14 KILÓMETROS</font>
+
+1303
+01:17:36,729 --> 01:17:38,604
+<font face="sans-serif" size="71">Debemos aprobarlo antes de empezar.</font>
+
+1304
+01:17:38,688 --> 01:17:40,938
+<font face="sans-serif" size="71"><i>- ¿Aprueba el descenso? Retro.
+- Sí.</i></font>
+
+1305
+01:17:41,021 --> 01:17:42,063
+<font face="sans-serif" size="71"><i>- FIDO.
+- Sí.</i></font>
+
+1306
+01:17:42,146 --> 01:17:42,979
+<font face="sans-serif" size="71">-<i> Control.
+- Sí.</i></font>
+
+1307
+01:17:43,063 --> 01:17:44,063
+<font face="sans-serif" size="71"><i>- Telcom.
+- Sí.</i></font>
+
+1308
+01:17:44,146 --> 01:17:44,979
+<font face="sans-serif" size="71"><i>- GNC.
+- Sí.</i></font>
+
+1309
+01:17:45,063 --> 01:17:46,104
+<font face="sans-serif" size="71"><i>- Eecom.
+- Sí.</i></font>
+
+1310
+01:17:46,854 --> 01:17:50,229
+<font face="sans-serif" size="71">- Aprobado el descenso.
+<i>- Se ve bien.</i></font>
+
+1311
+01:17:55,521 --> 01:17:57,604
+<font face="sans-serif" size="71"><i>Es otro hito importante.</i></font>
+
+1312
+01:17:57,688 --> 01:17:59,396
+<font face="sans-serif" size="71"><i>Altitud: 12 kilómetros.</i></font>
+
+1313
+01:18:00,063 --> 01:18:03,646
+<font face="sans-serif" size="71"><i>Veo una alarma. Alarma 1202.</i></font>
+
+1314
+01:18:08,063 --> 01:18:11,604
+<font face="sans-serif" size="71">Entendido. 1202. Copiado.
+Seguimos adelante.</font>
+
+1315
+01:18:11,688 --> 01:18:14,438
+<font face="sans-serif" size="71"><i>- Convergiendo en Delta-H.
+- Control, tenemos velocidad.</i></font>
+
+1316
+01:18:14,521 --> 01:18:16,021
+<font face="sans-serif" size="71"><i>¿Qué es la alarma, Wally?</i></font>
+
+1317
+01:18:16,104 --> 01:18:19,271
+<font face="sans-serif" size="71"><i>Es algo esperable, al parecer es…</i></font>
+
+1318
+01:18:20,688 --> 01:18:21,521
+<font face="sans-serif" size="71"><i>una función.</i></font>
+
+1319
+01:18:21,604 --> 01:18:24,604
+<font face="sans-serif" size="71"><i>- Aparece en las computadoras.
+- Delta, te ves bien.</i></font>
+
+1320
+01:18:24,688 --> 01:18:27,646
+<font face="sans-serif" size="71">Al menos es más divertido
+que el simulador.</font>
+
+1321
+01:18:29,188 --> 01:18:30,729
+<font face="sans-serif" size="71"><i>Bien. Entendido.</i></font>
+
+1322
+01:18:31,813 --> 01:18:34,313
+<font face="sans-serif" size="71"><i>Podían abortar el aterrizaje en ese punto.</i></font>
+
+1323
+01:18:35,188 --> 01:18:37,188
+<font face="sans-serif" size="71"><i>Estamos a minutos.</i></font>
+
+1324
+01:18:37,271 --> 01:18:39,729
+<font face="sans-serif" size="71">Ahora, 800 kilómetros por hora.</font>
+
+1325
+01:18:40,771 --> 01:18:43,479
+<font face="sans-serif" size="71"><i>Aún tenemos la guía
+del radar de aterrizaje.</i></font>
+
+1326
+01:18:44,604 --> 01:18:45,771
+<font face="sans-serif" size="71"><i>Baja rápido.</i></font>
+
+1327
+01:18:48,438 --> 01:18:51,229
+<font face="sans-serif" size="71"><i>Desciende a 800 kilómetros por hora.</i></font>
+
+1328
+01:18:51,729 --> 01:18:53,396
+<font face="sans-serif" size="71"><i>Altitud: 1.2 kilómetros.</i></font>
+
+1329
+01:18:53,479 --> 01:18:55,313
+<font face="sans-serif" size="71">Aprobado el aterrizaje, Eagle.</font>
+
+1330
+01:18:56,021 --> 01:18:57,104
+<font face="sans-serif" size="71"><i>Entendido.</i></font>
+
+1331
+01:18:57,688 --> 01:18:58,563
+<font face="sans-serif" size="71">Un kilómetro.</font>
+
+1332
+01:18:58,646 --> 01:19:01,688
+<font face="sans-serif" size="71">Listos. 600 metros, 47 grados.</font>
+
+1333
+01:19:01,771 --> 01:19:04,271
+<font face="sans-serif" size="71">Entendido, Eagle. Se ve bien. Adelante.</font>
+
+1334
+01:19:08,479 --> 01:19:10,021
+<font face="sans-serif" size="71"><i>Altitud: 500 metros.</i></font>
+
+1335
+01:19:12,438 --> 01:19:13,354
+<font face="sans-serif" size="71">Cuatrocientos.</font>
+
+1336
+01:19:13,938 --> 01:19:15,021
+<font face="sans-serif" size="71">Se ve bien.</font>
+
+1337
+01:19:15,104 --> 01:19:18,563
+<font face="sans-serif" size="71"><i>Ya pueden ver bien el área.
+Es un momento crítico.</i></font>
+
+1338
+01:19:18,646 --> 01:19:20,896
+<font face="sans-serif" size="71"><i>Sobrevolarán. Tomarán la decisión.</i></font>
+
+1339
+01:19:20,979 --> 01:19:22,688
+<font face="sans-serif" size="71">Doscientos metros.</font>
+
+1340
+01:19:24,479 --> 01:19:25,438
+<font face="sans-serif" size="71"><i>Luce bien aquí.</i></font>
+
+1341
+01:19:26,188 --> 01:19:27,521
+<font face="sans-serif" size="71">Ciento sesenta metros.</font>
+
+1342
+01:19:27,604 --> 01:19:31,104
+<font face="sans-serif" size="71">- <i>La información llega muy bien.
+- Treinta metros. Aterrizaje en 19.</i></font>
+
+1343
+01:19:31,688 --> 01:19:33,438
+<font face="sans-serif" size="71">Gran cráter. Muy rocoso.</font>
+
+1344
+01:19:35,604 --> 01:19:36,438
+<font face="sans-serif" size="71">Bueno…</font>
+
+1345
+01:19:37,938 --> 01:19:41,563
+<font face="sans-serif" size="71">tendrás que tomar los controles
+y aterrizarlo tú mismo.</font>
+
+1346
+01:19:52,271 --> 01:19:54,646
+<font face="sans-serif" size="71"><i>- Sesenta segundos.</i>
+- Sesenta segundos.</font>
+
+1347
+01:19:54,729 --> 01:19:55,729
+<font face="sans-serif" size="71">Luces.</font>
+
+1348
+01:19:55,813 --> 01:19:59,354
+<font face="sans-serif" size="71">Dos y medio descenso. Avanza.</font>
+
+1349
+01:20:00,438 --> 01:20:01,271
+<font face="sans-serif" size="71">Doce metros.</font>
+
+1350
+01:20:01,896 --> 01:20:03,188
+<font face="sans-serif" size="71">Levantando polvo.</font>
+
+1351
+01:20:04,188 --> 01:20:05,021
+<font face="sans-serif" size="71"><i>Nueve metros.</i></font>
+
+1352
+01:20:06,021 --> 01:20:07,229
+<font face="sans-serif" size="71">Sombra grande.</font>
+
+1353
+01:20:10,063 --> 01:20:12,146
+<font face="sans-serif" size="71"><i>Todo se ve bien. Un medio descenso.</i></font>
+
+1354
+01:20:12,688 --> 01:20:13,521
+<font face="sans-serif" size="71"><i>Adelante.</i></font>
+
+1355
+01:20:15,104 --> 01:20:16,646
+<font face="sans-serif" size="71"><i>- ¿Sin nivel?
+- Sin nivel.</i></font>
+
+1356
+01:20:16,729 --> 01:20:18,354
+<font face="sans-serif" size="71">Veinte segundos de combustible.</font>
+
+1357
+01:20:20,813 --> 01:20:23,021
+<font face="sans-serif" size="71">Adelante. A la derecha.</font>
+
+1358
+01:20:24,563 --> 01:20:25,563
+<font face="sans-serif" size="71">Luz de contacto.</font>
+
+1359
+01:20:27,771 --> 01:20:28,896
+<font face="sans-serif" size="71">Motor apagado.</font>
+
+1360
+01:20:29,479 --> 01:20:31,021
+<font face="sans-serif" size="71">Brazo del motor apagado.</font>
+
+1361
+01:20:36,813 --> 01:20:38,563
+<font face="sans-serif" size="71"><i>- Motor apagado.</i>
+- Llegamos.</font>
+
+1362
+01:20:38,646 --> 01:20:39,979
+<font face="sans-serif" size="71"><i>4-13 adentro.</i></font>
+
+1363
+01:20:40,729 --> 01:20:41,854
+<font face="sans-serif" size="71"><i>¡Hombre en la Luna!</i></font>
+
+1364
+01:20:44,188 --> 01:20:45,688
+<font face="sans-serif" size="71">Eagle. ¿Estás ahí?</font>
+
+1365
+01:20:46,854 --> 01:20:48,938
+<font face="sans-serif" size="71">Houston, aquí Base Tranquilidad.</font>
+
+1366
+01:20:49,729 --> 01:20:51,271
+<font face="sans-serif" size="71">El Eagle aterrizó.</font>
+
+1367
+01:20:54,146 --> 01:20:57,021
+<font face="sans-serif" size="71">Entendido, Tranquilidad. Te copiamos.</font>
+
+1368
+01:20:57,104 --> 01:20:59,021
+<font face="sans-serif" size="71">Los muchachos estaban azules.</font>
+
+1369
+01:20:59,104 --> 01:21:00,938
+<font face="sans-serif" size="71">Volvimos a respirar. Gracias.</font>
+
+1370
+01:21:04,188 --> 01:21:05,313
+<font face="sans-serif" size="71"><i>¡Cielos!</i></font>
+
+1371
+01:21:07,771 --> 01:21:10,104
+<font face="sans-serif" size="71"><i>- Vaya.
+- Estaremos ocupados un momento.</i></font>
+
+1372
+01:21:10,604 --> 01:21:11,938
+<font face="sans-serif" size="71">Eso es muy bueno.</font>
+
+1373
+01:21:12,438 --> 01:21:14,688
+<font face="sans-serif" size="71">SIMULACIÓN DE CBS NEWS</font>
+
+1374
+01:21:14,771 --> 01:21:16,396
+<font face="sans-serif" size="71">Santo cielo.</font>
+
+1375
+01:21:25,938 --> 01:21:29,646
+<font face="sans-serif" size="71"><i>Estábamos arriba del Camino Astro
+cuando nos enteramos.</i></font>
+
+1376
+01:21:29,729 --> 01:21:32,229
+<font face="sans-serif" size="71">- ¡Aterrizaron!
+- ¡Están en la Luna!</font>
+
+1377
+01:21:32,729 --> 01:21:34,688
+<font face="sans-serif" size="71">¡Genial! ¡Lo lograron!</font>
+
+1378
+01:21:35,854 --> 01:21:37,396
+<font face="sans-serif" size="71">¡Sí!</font>
+
+1379
+01:21:39,313 --> 01:21:40,229
+<font face="sans-serif" size="71">¡Lo lograron!</font>
+
+1380
+01:21:40,313 --> 01:21:42,688
+<font face="sans-serif" size="71">- ¡Alunizaron!
+- ¡Sí! ¡Lo lograron!</font>
+
+1381
+01:21:45,396 --> 01:21:48,854
+<font face="sans-serif" size="71"><i>Estaban en la Luna, pero nadie sabía
+cuándo iban a caminar,</i></font>
+
+1382
+01:21:48,938 --> 01:21:51,688
+<font face="sans-serif" size="71"><i>así que nos manteníamos
+pegados a la pantalla.</i></font>
+
+1383
+01:21:51,771 --> 01:21:56,021
+<font face="sans-serif" size="71">The Times<i> publicó ayer un editorial
+diciendo que Nixon intenta usar esto…</i></font>
+
+1384
+01:21:56,104 --> 01:21:59,438
+<font face="sans-serif" size="71"><i>Se perdió en la historia,
+pero a muchos les molestaba</i></font>
+
+1385
+01:21:59,521 --> 01:22:01,604
+<font face="sans-serif" size="71"><i>el costo de ir a la Luna.</i></font>
+
+1386
+01:22:01,688 --> 01:22:05,396
+<font face="sans-serif" size="71"><i>Lo que se podía hacer con ese dinero
+y lo que representaba.</i></font>
+
+1387
+01:22:05,479 --> 01:22:09,271
+<font face="sans-serif" size="71"><i>…como España en el siglo XV.
+Estamos descubriendo un nuevo mundo.</i></font>
+
+1388
+01:22:09,354 --> 01:22:14,854
+<font face="sans-serif" size="71"><i>Pero me pregunto si no tenemos
+nuestra propia Inquisición en Vietnam,</i></font>
+
+1389
+01:22:14,938 --> 01:22:17,479
+<font face="sans-serif" size="71"><i>en nombre de esa religión
+el anticomunismo…</i></font>
+
+1390
+01:22:17,563 --> 01:22:21,396
+<font face="sans-serif" size="71">¿Qué hace ella en televisión justo hoy?</font>
+
+1391
+01:22:21,479 --> 01:22:22,813
+<font face="sans-serif" size="71">¿Quién la puso?</font>
+
+1392
+01:22:23,979 --> 01:22:26,479
+<font face="sans-serif" size="71">Seguro los teléfonos están sonando en CBS.</font>
+
+1393
+01:22:26,563 --> 01:22:29,063
+<font face="sans-serif" size="71">- Me gusta cómo luce.
+- Me encanta su pelo.</font>
+
+1394
+01:22:29,146 --> 01:22:33,354
+<font face="sans-serif" size="71"><i>Si observas el Cabo Kennedy,
+ves que está rodeado de mucha pobreza.</i></font>
+
+1395
+01:22:33,438 --> 01:22:35,146
+<font face="sans-serif" size="71"><i>Y en el Centro Houston,</i></font>
+
+1396
+01:22:35,229 --> 01:22:38,521
+<font face="sans-serif" size="71"><i>menos del 4 % de los empleados son negros…</i></font>
+
+1397
+01:22:38,604 --> 01:22:40,271
+<font face="sans-serif" size="71">¿Es verdad, papá?</font>
+
+1398
+01:22:40,354 --> 01:22:43,938
+<font face="sans-serif" size="71">¿Cuántos chicos negros hay en tu clase?
+¿Uno? Sí, es cierto.</font>
+
+1399
+01:22:44,021 --> 01:22:45,188
+<font face="sans-serif" size="71"><i>…es perturbador.</i></font>
+
+1400
+01:22:46,104 --> 01:22:50,521
+<font face="sans-serif" size="71">- ¿Cuándo caminarán en la Luna?
+- Sí, ¿qué esperan?</font>
+
+1401
+01:22:50,604 --> 01:22:52,438
+<font face="sans-serif" size="71"><i>…en lo que respecta a la ciencia.</i></font>
+
+1402
+01:22:52,521 --> 01:22:58,063
+<font face="sans-serif" size="71"><i>El dinero que usaron para llegar a la Luna
+pudo usarse para alimentar personas negras</i></font>
+
+1403
+01:22:58,146 --> 01:23:01,438
+<font face="sans-serif" size="71"><i>en Harlem y en todo el país.</i></font>
+
+1404
+01:23:01,521 --> 01:23:04,771
+<font face="sans-serif" size="71"><i>No me importa la Luna,
+inviertan eso en Harlem.</i></font>
+
+1405
+01:23:05,563 --> 01:23:06,396
+<font face="sans-serif" size="71">Tiene razón.</font>
+
+1406
+01:23:06,479 --> 01:23:09,438
+<font face="sans-serif" size="71"><i>Como dijo el Dr. Paine
+con el Apolo anterior,</i></font>
+
+1407
+01:23:09,521 --> 01:23:11,563
+<font face="sans-serif" size="71"><i>es un triunfo para los cuadrados.</i></font>
+
+1408
+01:23:11,646 --> 01:23:15,188
+<font face="sans-serif" size="71"><i>Por eso a algunos les parece chocante…</i></font>
+
+1409
+01:23:15,271 --> 01:23:16,854
+<font face="sans-serif" size="71"><i>Después del día en AstroWorld,</i></font>
+
+1410
+01:23:16,938 --> 01:23:20,938
+<font face="sans-serif" size="71"><i>era difícil mantenerse despierto
+mientras la cobertura seguía y seguía.</i></font>
+
+1411
+01:23:21,438 --> 01:23:22,604
+<font face="sans-serif" size="71"><i>Esperamos mucho</i></font>
+
+1412
+01:23:22,688 --> 01:23:25,229
+<font face="sans-serif" size="71"><i>mientras los astronautas se vestían</i></font>
+
+1413
+01:23:25,313 --> 01:23:27,229
+<font face="sans-serif" size="71"><i>y la cabina se despresurizaba.</i></font>
+
+1414
+01:23:27,729 --> 01:23:29,063
+<font face="sans-serif" size="71"><i>Sentí su dolor.</i></font>
+
+1415
+01:23:29,729 --> 01:23:33,521
+<font face="sans-serif" size="71"><i>Pero no podía dejar de pensar
+en los años de sueños y esfuerzo</i></font>
+
+1416
+01:23:33,604 --> 01:23:36,104
+<font face="sans-serif" size="71"><i>que estaban a minutos de hacerse realidad.</i></font>
+
+1417
+01:23:36,896 --> 01:23:38,854
+<font face="sans-serif" size="71">Oye. Están por salir.</font>
+
+1418
+01:23:38,938 --> 01:23:39,771
+<font face="sans-serif" size="71"><i>Bien.</i></font>
+
+1419
+01:23:40,521 --> 01:23:43,354
+<font face="sans-serif" size="71"><i>No ve hacia donde va. Sale de espaldas.</i></font>
+
+1420
+01:23:44,104 --> 01:23:45,021
+<font face="sans-serif" size="71"><i>No quería</i></font>
+
+1421
+01:23:46,063 --> 01:23:48,104
+<font face="sans-serif" size="71"><i>engancharse con el costado de la abertura.</i></font>
+
+1422
+01:23:49,104 --> 01:23:51,229
+<font face="sans-serif" size="71"><i>El traje y la mochila son delicados.</i></font>
+
+1423
+01:23:51,854 --> 01:23:53,771
+<font face="sans-serif" size="71"><i>Houston, estoy en el pórtico.</i></font>
+
+1424
+01:23:55,354 --> 01:23:56,354
+<font face="sans-serif" size="71"><i>Entendido, Neil.</i></font>
+
+1425
+01:23:57,104 --> 01:24:01,271
+<font face="sans-serif" size="71"><i>Recibimos imagen en la televisión.
+Tres pasos más, luego uno largo.</i></font>
+
+1426
+01:24:01,771 --> 01:24:02,604
+<font face="sans-serif" size="71"><i>Bien.</i></font>
+
+1427
+01:24:03,396 --> 01:24:06,313
+<font face="sans-serif" size="71"><i>Ahí está. Un pie baja por los escalones.</i></font>
+
+1428
+01:24:07,146 --> 01:24:09,313
+<font face="sans-serif" size="71"><i>Neil, te vemos bajando la escalera.</i></font>
+
+1429
+01:24:12,896 --> 01:24:15,354
+<font face="sans-serif" size="71"><i>Estoy en la base de la escalera.</i></font>
+
+1430
+01:24:15,438 --> 01:24:18,604
+<font face="sans-serif" size="71"><i>Los pies de aterrizaje del módulo lunar
+están hundidos</i></font>
+
+1431
+01:24:19,479 --> 01:24:21,188
+<font face="sans-serif" size="71"><i>unos cuatro o cinco centímetros,</i></font>
+
+1432
+01:24:21,271 --> 01:24:26,979
+<font face="sans-serif" size="71"><i>si bien la superficie
+parece ser de grano muy fino</i> <i>al acercarte.</i></font>
+
+1433
+01:24:27,063 --> 01:24:28,604
+<font face="sans-serif" size="71"><i>Casi parece polvo.</i></font>
+
+1434
+01:24:28,688 --> 01:24:30,396
+<font face="sans-serif" size="71"><i>Mira esas imágenes.</i></font>
+
+1435
+01:24:31,104 --> 01:24:33,063
+<font face="sans-serif" size="71"><i>Saldré del módulo lunar ahora.</i></font>
+
+1436
+01:24:41,688 --> 01:24:44,229
+<font face="sans-serif" size="71"><i>Armstrong está en la Luna. Neil Armstrong.</i></font>
+
+1437
+01:24:44,313 --> 01:24:45,146
+<font face="sans-serif" size="71">Ahí está.</font>
+
+1438
+01:24:45,688 --> 01:24:49,313
+<font face="sans-serif" size="71"><i>El estadounidense de 38 años
+está de pie en la superficie de la Luna.</i></font>
+
+1439
+01:24:49,396 --> 01:24:51,563
+<font face="sans-serif" size="71">Sí, señor.</font>
+
+1440
+01:24:51,646 --> 01:24:53,896
+<font face="sans-serif" size="71"><i>Es un pequeño paso para el hombre,</i></font>
+
+1441
+01:24:54,813 --> 01:24:57,729
+<font face="sans-serif" size="71"><i>pero un gran salto para la humanidad.</i></font>
+
+1442
+01:25:17,271 --> 01:25:19,854
+<font face="sans-serif" size="71"><i>La superficie es fina y polvorosa.</i></font>
+
+1443
+01:25:19,938 --> 01:25:24,063
+<font face="sans-serif" size="71"><i>Puedo levantarla con el dedo del pie.</i></font>
+
+1444
+01:25:25,104 --> 01:25:28,729
+<font face="sans-serif" size="71"><i>Se adhiere en capas finas,</i></font>
+
+1445
+01:25:29,438 --> 01:25:32,354
+<font face="sans-serif" size="71"><i>como carbón en polvo,</i></font>
+
+1446
+01:25:33,104 --> 01:25:36,188
+<font face="sans-serif" size="71"><i>a la suela y los lados de mis botas.</i></font>
+
+1447
+01:25:36,688 --> 01:25:41,479
+<font face="sans-serif" size="71"><i>Las huellas de mis botas y las pisadas</i></font>
+
+1448
+01:25:42,104 --> 01:25:46,063
+<font face="sans-serif" size="71"><i>en las finas partículas arenosas.</i></font>
+
+1449
+01:25:47,146 --> 01:25:48,979
+<font face="sans-serif" size="71"><i>Mira ese salto.</i></font>
+
+1450
+01:25:51,021 --> 01:25:52,646
+<font face="sans-serif" size="71"><i>¿Listos para que salga?</i></font>
+
+1451
+01:25:52,729 --> 01:25:55,229
+<font face="sans-serif" size="71"><i>Mira qué relajado.</i></font>
+
+1452
+01:25:55,313 --> 01:25:56,271
+<font face="sans-serif" size="71"><i>Sí.</i></font>
+
+1453
+01:25:57,396 --> 01:26:00,729
+<font face="sans-serif" size="71"><i>- Parece divertido, ¿no?
+- Bien. Eso es.</i></font>
+
+1454
+01:26:01,896 --> 01:26:02,729
+<font face="sans-serif" size="71"><i>¿Estás listo?</i></font>
+
+1455
+01:26:15,521 --> 01:26:17,729
+<font face="sans-serif" size="71"><i>- Hermosa vista.
+- ¿Verdad que sí?</i></font>
+
+1456
+01:26:18,813 --> 01:26:20,646
+<font face="sans-serif" size="71"><i>Es un espectáculo magnífico.</i></font>
+
+1457
+01:26:22,646 --> 01:26:24,188
+<font face="sans-serif" size="71"><i>Una desolación magnífica.</i></font>
+
+1458
+01:26:28,938 --> 01:26:33,438
+<font face="sans-serif" size="71"><i>Vemos las pisadas del hombre
+dejando huellas en la Luna.</i></font>
+
+1459
+01:26:33,521 --> 01:26:37,271
+<font face="sans-serif" size="71"><i>Sin atmósfera allí, sin viento
+ni lluvia que las borre,</i></font>
+
+1460
+01:26:37,354 --> 01:26:40,188
+<font face="sans-serif" size="71"><i>podrían durar mucho tiempo.</i></font>
+
+1461
+01:26:43,563 --> 01:26:45,854
+<font face="sans-serif" size="71"><i>Houston, Columbia
+en alta ganancia. Cambio.</i></font>
+
+1462
+01:26:45,938 --> 01:26:50,313
+<font face="sans-serif" size="71"><i>Entendido. La EVA va muy bien.
+Están plantando la bandera.</i></font>
+
+1463
+01:26:51,479 --> 01:26:54,854
+<font face="sans-serif" size="71"><i>Plantaron la bandera.
+Pueden ver las franjas y estrellas.</i></font>
+
+1464
+01:26:54,938 --> 01:26:57,771
+<font face="sans-serif" size="71"><i>Pueden ver
+las franjas y estrellas en la Luna.</i></font>
+
+1465
+01:26:57,854 --> 01:26:59,688
+<font face="sans-serif" size="71"><i>Es hermoso. Hermoso.</i></font>
+
+1466
+01:27:00,188 --> 01:27:02,271
+<font face="sans-serif" size="71"><i>El conocido salto de canguro.</i></font>
+
+1467
+01:27:03,771 --> 01:27:06,063
+<font face="sans-serif" size="71"><i>Se están poniendo muy juguetones.</i></font>
+
+1468
+01:27:06,729 --> 01:27:08,646
+<font face="sans-serif" size="71"><i>Base Tranquilidad, aquí Houston.</i></font>
+
+1469
+01:27:08,729 --> 01:27:11,271
+<font face="sans-serif" size="71"><i>¿Podemos verlos a ambos en la cámara?</i></font>
+
+1470
+01:27:11,979 --> 01:27:13,813
+<font face="sans-serif" size="71"><i>El presidente de Estados Unidos</i></font>
+
+1471
+01:27:13,896 --> 01:27:16,313
+<font face="sans-serif" size="71"><i>quiere decirles unas palabras. Cambio.</i></font>
+
+1472
+01:27:17,313 --> 01:27:18,604
+<font face="sans-serif" size="71"><i>Será un honor.</i></font>
+
+1473
+01:27:19,104 --> 01:27:23,396
+<font face="sans-serif" size="71"><i>Les hablo desde el teléfono
+del despacho oval en la Casa Blanca.</i></font>
+
+1474
+01:27:23,479 --> 01:27:27,896
+<font face="sans-serif" size="71"><i>Sin dudas es la llamada telefónica
+más histórica que se haya hecho.</i></font>
+
+1475
+01:27:27,979 --> 01:27:31,854
+<font face="sans-serif" size="71"><i>No puedo decirles lo orgullosos
+que estamos todos de lo que hicieron.</i></font>
+
+1476
+01:27:31,938 --> 01:27:34,646
+<font face="sans-serif" size="71"><i>Nunca estaremos más orgullosos.</i></font>
+
+1477
+01:27:34,729 --> 01:27:36,563
+<font face="sans-serif" size="71"><i>Gracias a lo que hicieron,</i></font>
+
+1478
+01:27:37,479 --> 01:27:41,313
+<font face="sans-serif" size="71"><i>los cielos se convirtieron
+en una parte del mundo del hombre.</i></font>
+
+1479
+01:27:42,229 --> 01:27:46,063
+<font face="sans-serif" size="71"><i>Y mientras nos hablan
+desde el Mar de la Tranquilidad,</i></font>
+
+1480
+01:27:47,063 --> 01:27:53,063
+<font face="sans-serif" size="71"><i>nos inspira a redoblar el esfuerzo
+de traer paz y tranquilidad a la Tierra.</i></font>
+
+1481
+01:27:53,146 --> 01:27:54,938
+<font face="sans-serif" size="71"><i>Por un momento invaluable</i></font>
+
+1482
+01:27:55,938 --> 01:27:57,771
+<font face="sans-serif" size="71"><i>en toda la historia del hombre,</i></font>
+
+1483
+01:27:58,271 --> 01:28:01,479
+<font face="sans-serif" size="71"><i>todas las personas del mundo están unidas.</i></font>
+
+1484
+01:28:02,313 --> 01:28:04,729
+<font face="sans-serif" size="71"><i>Unidas en el orgullo de lo que lograron,</i></font>
+
+1485
+01:28:05,229 --> 01:28:10,063
+<font face="sans-serif" size="71"><i>y unidas en las oraciones
+para que regresen a salvo a la Tierra.</i></font>
+
+1486
+01:28:10,146 --> 01:28:11,938
+<font face="sans-serif" size="71">Bien. Buenas noches.</font>
+
+1487
+01:28:12,021 --> 01:28:12,979
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+1488
+01:28:13,063 --> 01:28:14,604
+<font face="sans-serif" size="71"><i>Gracias, señor Presidente…</i></font>
+
+1489
+01:28:14,688 --> 01:28:16,604
+<font face="sans-serif" size="71">- Buenas noches.
+- Buenas noches.</font>
+
+1490
+01:28:16,688 --> 01:28:18,188
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+1491
+01:28:20,104 --> 01:28:21,521
+<font face="sans-serif" size="71">Hasta mañana.</font>
+
+1492
+01:28:21,604 --> 01:28:23,396
+<font face="sans-serif" size="71"><i>…no hay ningún chimpancé allí…</i></font>
+
+1493
+01:28:23,479 --> 01:28:25,813
+<font face="sans-serif" size="71">- También me iré a la cama.
+- Bueno.</font>
+
+1494
+01:28:27,063 --> 01:28:28,021
+<font face="sans-serif" size="71">- ¿Steven?
+- Oye.</font>
+
+1495
+01:28:28,104 --> 01:28:29,313
+<font face="sans-serif" size="71"><i>Qué día hemos visto…</i></font>
+
+1496
+01:28:29,396 --> 01:28:32,271
+<font face="sans-serif" size="71">- Déjalo ir.
+- Estoy cansado. Buenas noches.</font>
+
+1497
+01:28:32,354 --> 01:28:33,979
+<font face="sans-serif" size="71"><i>…como nunca hemos visto.</i></font>
+
+1498
+01:28:34,063 --> 01:28:37,021
+<font face="sans-serif" size="71"><i>Hoy lo vimos con nuestros propios ojos</i></font>
+
+1499
+01:28:37,104 --> 01:28:39,854
+<font face="sans-serif" size="71"><i>gracias a este milagro que felizmente</i></font>
+
+1500
+01:28:39,938 --> 01:28:43,771
+<font face="sans-serif" size="71"><i>llegó al mismo tiempo que la exploración
+del espacio por el hombre: la televisión.</i></font>
+
+1501
+01:28:43,854 --> 01:28:49,688
+<font face="sans-serif" size="71"><i>Vimos al hombre explorar la Luna
+en otras imágenes magníficas,</i></font>
+
+1502
+01:28:49,771 --> 01:28:53,396
+<font face="sans-serif" size="71"><i>teniendo en cuenta que se obtuvieron
+a casi 400 000 kilómetros</i></font>
+
+1503
+01:28:53,479 --> 01:28:54,979
+<font face="sans-serif" size="71"><i>en la superficie de la Luna.</i></font>
+
+1504
+01:28:55,063 --> 01:28:59,021
+<font face="sans-serif" size="71"><i>El hombre alunizó
+y dio sus primeros pasos allí.</i></font>
+
+1505
+01:28:59,104 --> 01:29:01,688
+<font face="sans-serif" size="71"><i>Me pregunto, Eric Sevareid,</i></font>
+
+1506
+01:29:01,771 --> 01:29:03,771
+<font face="sans-serif" size="71"><i>qué se puede agregar a eso.</i></font>
+
+1507
+01:29:05,021 --> 01:29:07,146
+<font face="sans-serif" size="71"><i>Le encontraron una belleza exótica</i></font>
+
+1508
+01:29:07,229 --> 01:29:10,979
+<font face="sans-serif" size="71"><i>que, supongo, jamás podrán describirnos.</i></font>
+
+1509
+01:29:13,396 --> 01:29:17,563
+<font face="sans-serif" size="71"><i>Y tal vez no sea una belleza
+que podrán apreciar futuros observadores.</i></font>
+
+1510
+01:29:21,479 --> 01:29:23,229
+<font face="sans-serif" size="71"><i>Desde hace miles de años,</i></font>
+
+1511
+01:29:23,313 --> 01:29:26,229
+<font face="sans-serif" size="71"><i>el sueño del hombre ha sido pisar la Luna.</i></font>
+
+1512
+01:29:26,813 --> 01:29:30,688
+<font face="sans-serif" size="71"><i>Ahora, después de haberlo visto suceder,
+sabiendo que sucedió,</i></font>
+
+1513
+01:29:30,771 --> 01:29:32,646
+<font face="sans-serif" size="71"><i>aún parece un sueño.</i></font>
+
+1514
+01:29:32,729 --> 01:29:35,354
+<font face="sans-serif" size="71"><i>Y supongo que lo es.
+Un sueño hecho realidad.</i></font>
+
+1515
+01:29:50,688 --> 01:29:52,021
+<font face="sans-serif" size="71">- Greg.
+- ¿Qué?</font>
+
+1516
+01:29:52,104 --> 01:29:52,938
+<font face="sans-serif" size="71">Ve a la cama.</font>
+
+1517
+01:29:56,854 --> 01:29:57,688
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+1518
+01:29:58,188 --> 01:29:59,188
+<font face="sans-serif" size="71">Buenas noches.</font>
+
+1519
+01:30:05,063 --> 01:30:06,021
+<font face="sans-serif" size="71">Vaya.</font>
+
+1520
+01:30:06,688 --> 01:30:08,521
+<font face="sans-serif" size="71">Felicitaciones. Lo lograste.</font>
+
+1521
+01:30:08,604 --> 01:30:09,813
+<font face="sans-serif" size="71">Todos lo logramos.</font>
+
+1522
+01:30:09,896 --> 01:30:12,146
+<font face="sans-serif" size="71">Qué lindo que digas eso.</font>
+
+1523
+01:30:18,771 --> 01:30:21,063
+<font face="sans-serif" size="71">¿Stan llegó a ver los primeros pasos?</font>
+
+1524
+01:30:21,146 --> 01:30:24,521
+<font face="sans-serif" size="71">No sé. Estaban cansados.
+AstroWorld los dejó agotados.</font>
+
+1525
+01:30:24,604 --> 01:30:28,896
+<font face="sans-serif" size="71">Quiero que pueda contarles a sus nietos
+que vio los primeros pasos en la Luna.</font>
+
+1526
+01:30:32,438 --> 01:30:34,479
+<font face="sans-serif" size="71">Ya sabes cómo funciona la memoria.</font>
+
+1527
+01:30:35,063 --> 01:30:37,646
+<font face="sans-serif" size="71">Incluso si estaba dormido,
+creerá que lo vio todo.</font>
+
+1528
+01:31:37,813 --> 01:31:41,771
+<font face="sans-serif" size="71">MÁS DE 400 000 PERSONAS TRABAJARON
+EN EL PROGRAMA ESPACIAL APOLO</font>
+
+1529
+01:31:43,438 --> 01:31:45,854
+<font face="sans-serif" size="71">MÁS DE 600 MILLONES DE PERSONAS
+EN TODO EL MUNDO</font>
+
+1530
+01:31:45,938 --> 01:31:48,229
+<font face="sans-serif" size="71">VIERON LA PRIMERA
+CAMINATA LUNAR POR TELEVISIÓN</font>
+
+1531
+01:31:49,521 --> 01:31:55,313
+<font face="sans-serif" size="71">DESDE 1969 HASTA 1972, 12 HOMBRES
+(Y UN NIÑO) CAMINARON SOBRE LA LUNA</font>
+
+1532
+01:31:56,396 --> 01:31:58,146
+<font face="sans-serif" size="71">NADIE REGRESÓ…</font>
+
+1533
+01:31:58,229 --> 01:32:00,479
+<font face="sans-serif" size="71">TODAVÍA</font>
+
+1534
+01:37:17,104 --> 01:37:19,604
+<font face="sans-serif" size="71">Subtítulos: Laura Aguilar</font>
