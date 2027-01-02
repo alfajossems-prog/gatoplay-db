@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_812635": {
-      "node": "vps",
-      "title": "Chevalier: Pasión y Libertad",
-      "ts": 1798872871,
-      "ttl": 7200,
-      "at": "2027-01-02T06:54:31Z"
-    },
     "tmdb_809968": {
       "node": "vps",
       "title": "Bartkowiak",
