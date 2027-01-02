@@ -1,0 +1,4912 @@
+1
+00:00:47,202 --> 00:00:48,937
+¿Eso es un avión?
+
+2
+00:00:54,310 --> 00:00:56,278
+¿Qué diablos es eso?
+
+3
+00:01:19,398 --> 00:01:25,001
+<i>UNIVERSIDAD DE CINCINNATI
+CINCINNATI, OHIO</i>
+
+4
+00:01:26,233 --> 00:01:29,422
+<i>DEPARTAMENTO DE
+CIENCIAS MATEMÁTICAS</i>
+
+5
+00:01:30,379 --> 00:01:33,146
+Disculpe, ¿Profesora Hendricks?
+
+6
+00:01:36,083 --> 00:01:38,486
+¿Por qué no me dio
+crédito por la número cinco?
+
+7
+00:01:45,326 --> 00:01:47,093
+Porque no escribiste nada.
+
+8
+00:01:48,428 --> 00:01:52,826
+Te perdiste una solución trivial
+x= 0 y y= 0.
+
+9
+00:01:52,866 --> 00:01:54,896
+No me la perdí.
+No creí que fuera importante.
+
+10
+00:01:54,935 --> 00:01:57,436
+Encuentra "todas" las soluciones.
+
+11
+00:01:58,038 --> 00:02:00,707
+¿Entiende la definición de "todas",
+señor Echevaro?
+
+12
+00:02:07,214 --> 00:02:09,676
+"A veces se pueden encontrar
+soluciones no-triviales,
+
+13
+00:02:09,715 --> 00:02:12,413
+a veces no se pueden.
+Paradójicamente, es cuando...
+
+14
+00:02:12,451 --> 00:02:16,783
+...la solución trivial es la única solución,
+que es el caso más importante".
+
+15
+00:02:16,821 --> 00:02:19,320
+Exacto. Este es un sistema
+homogéneo de ecuaciones...
+
+16
+00:02:19,359 --> 00:02:22,923
+...y la pregunta importante es si
+hay alguna solución no-trivial.
+
+17
+00:02:22,962 --> 00:02:25,408
+Si esa es la pregunta importante,
+¿por qué no sólo nos preguntó...
+
+18
+00:02:25,432 --> 00:02:27,360
+...si había alguna solución no-trivial?
+
+19
+00:02:27,398 --> 00:02:31,030
+Porque quiero que matemáticamente
+encuentres todas las soluciones.
+
+20
+00:02:31,070 --> 00:02:34,901
+Pero la cuestión más importante es
+si la solución trivial es la única.
+
+21
+00:02:34,939 --> 00:02:35,939
+Ciertamente.
+
+22
+00:02:35,975 --> 00:02:38,377
+Ese es el caso de este problema.
+
+23
+00:02:39,378 --> 00:02:42,145
+Entonces, ¿por qué es
+trivial si es tan importante?
+
+24
+00:02:42,381 --> 00:02:46,878
+Ahora, ví que x= 0 y y= 0 era la única,
+así que no perdí el tiempo con esa,
+
+25
+00:02:46,918 --> 00:02:48,080
+la así llamada "trivial".
+
+26
+00:02:48,119 --> 00:02:50,015
+Creo que estás
+convulsionando tus palabras.
+
+27
+00:02:50,053 --> 00:02:53,190
+No lo hago. Es muy engañoso.
+El libro incluso dice, "paradójicamente".
+
+28
+00:02:53,458 --> 00:02:54,659
+Siéntate.
+
+29
+00:03:00,964 --> 00:03:03,301
+¿Alguien más antes
+de que termine aquí?
+
+30
+00:03:03,866 --> 00:03:05,067
+Gracias.
+
+31
+00:03:05,902 --> 00:03:08,204
+Así que, en el laboratorio
+para la próxima vez...
+
+32
+00:03:08,406 --> 00:03:11,374
+...deberían hacer los
+problemas del 1 al 43.
+
+33
+00:03:12,442 --> 00:03:15,272
+<i>El PIB de la Tierra de la Asunción
+es de $30.000,</i>
+
+34
+00:03:15,312 --> 00:03:16,680
+<i>el nivel de precios es 28,</i>
+
+35
+00:03:16,748 --> 00:03:18,814
+la oferta de dinero es de $560.000,
+¿verdad?
+
+36
+00:03:19,116 --> 00:03:21,246
+Así que, si el Gobierno
+decide inundar el mercado,
+
+37
+00:03:21,285 --> 00:03:24,482
+aumentar la oferta monetaria
+en un factor de 1.31,
+
+38
+00:03:24,520 --> 00:03:26,951
+¿qué variable económica
+se verá afectada,
+
+39
+00:03:26,989 --> 00:03:28,918
+y cuál será su nuevo valor?
+
+40
+00:03:31,161 --> 00:03:34,161
+¿Por qué todos los problemas tienen
+que tener lugar en la Tierra de la Asunción?
+
+41
+00:03:34,163 --> 00:03:36,700
+¿No pueden nombrar,
+cómo, a un país real?
+
+42
+00:03:37,867 --> 00:03:41,337
+Bueno, es más fácil que decir
+"Asumamos" cada vez.
+
+43
+00:03:42,438 --> 00:03:45,674
+¿Sabías que por eso se llama
+la "Tierra de la Asunción"?
+
+44
+00:03:46,207 --> 00:03:48,438
+- Hablando de inundar el mercado.
+- ¡Hola!
+
+45
+00:03:48,476 --> 00:03:51,714
+¿Sabías que si todo el mundo
+deja de usar condones,
+
+46
+00:03:52,113 --> 00:03:54,358
+realmente reduciría la tasa de
+enfermedades de transmisión sexual?
+
+47
+00:03:54,382 --> 00:03:57,217
+Habría más gente
+sin ETS haciéndolo.
+
+48
+00:03:57,320 --> 00:04:00,220
+Así que, las posibilidades de
+contagiarte de algo, serían más bajas.
+
+49
+00:04:00,423 --> 00:04:02,691
+No me pagas lo suficiente
+por esta mierda.
+
+50
+00:04:16,688 --> 00:04:20,165
+<i>NOTICIAS
+TESTIGOS REPORTAN UN AVISTAMIENTO
+MISTERIOSO EN CVG</i>
+
+51
+00:04:47,999 --> 00:04:49,845
+Derek, ¿quieres hacer lo del
+laboratorio esta noche?
+
+52
+00:04:49,869 --> 00:04:51,570
+¿Terminar con eso
+antes del examen?
+
+53
+00:04:53,373 --> 00:04:55,775
+- ¿Derek?
+- ¿Se han enterado de esto?
+
+54
+00:05:00,313 --> 00:05:02,261
+"Las operaciones de vuelo en
+el Aeropuerto Internacional...
+
+55
+00:05:02,263 --> 00:05:03,672
+...de Cincinnati al Norte
+de Kentucky...
+
+56
+00:05:03,883 --> 00:05:05,815
+...fueron suspendidas
+temporalmente esta tarde...
+
+57
+00:05:05,817 --> 00:05:07,953
+...después de los informes
+de una misteriosa aeronave...
+
+58
+00:05:07,986 --> 00:05:09,554
+...sobre el Aeropuerto.
+
+59
+00:05:09,654 --> 00:05:12,758
+Los testigos incluían mecánicos de ruta
+y a otros empleados del Aeropuerto".
+
+60
+00:05:12,859 --> 00:05:14,287
+Este artículo dice que parecía...
+
+61
+00:05:14,327 --> 00:05:15,650
+...un disco plateado del
+tamaño de una moneda...
+
+62
+00:05:15,652 --> 00:05:17,003
+...de diez centavos,
+justo debajo de las nubes.
+
+63
+00:05:17,027 --> 00:05:19,459
+Amigo,
+Natalie no quiere oír nada de esto.
+
+64
+00:05:19,498 --> 00:05:21,876
+"Un mecánico de rampa de United que
+deseaba permanecer en el anonimato...
+
+65
+00:05:21,900 --> 00:05:23,500
+...presenció a la aeronave
+y la vio partir.
+
+66
+00:05:23,535 --> 00:05:26,175
+Sin embargo, se sorprendió al
+escuchar las conversaciones por radio...
+
+67
+00:05:26,203 --> 00:05:28,448
+...entre un piloto y el control de tierra
+varios minutos después...
+
+68
+00:05:28,472 --> 00:05:31,170
+...a las 3:12 p.m. cuando
+alguien en la Torre dijo,
+
+69
+00:05:31,208 --> 00:05:32,128
+todavía está aquí".
+
+70
+00:05:32,145 --> 00:05:34,625
+La gente en la Torre trabaja con
+horarios todo el día, ¿de acuerdo?
+
+71
+00:05:34,689 --> 00:05:35,989
+Horarios muy específicos.
+
+72
+00:05:36,013 --> 00:05:38,444
+No hay forma de que
+entiendan algo así mal.
+
+73
+00:05:38,482 --> 00:05:40,978
+Así que, el hecho de que un tipo
+esté diciendo una cosa...
+
+74
+00:05:41,018 --> 00:05:44,687
+...y todos los demás digan otra cosa,
+no tiene sentido.
+
+75
+00:05:46,194 --> 00:05:50,799
+<i>OFICINAS DEL FBI
+WASHINGTON, D.C.</i>
+
+76
+00:05:52,029 --> 00:05:54,325
+<i>¿Cuánto tiempo lo viste?</i>
+
+77
+00:05:54,365 --> 00:05:58,267
+<i>- Me escapé. Tenía miedo.
+- ¿Por qué tenías miedo?</i>
+
+78
+00:05:58,668 --> 00:06:02,573
+<i>- Por el ruido.
+- ¿Cómo sonaba?</i>
+
+79
+00:06:03,907 --> 00:06:06,910
+<i>- Como si alguien tocara la flauta.
+- ¿Hacía mucho ruido?</i>
+
+80
+00:06:07,043 --> 00:06:10,780
+<i>- ¿Cuál es el número de caso?
+- RW11-02-04.</i>
+
+81
+00:06:11,581 --> 00:06:15,585
+Rebecca Watkins, Omega, Georgia.
+
+82
+00:06:16,084 --> 00:06:19,689
+<i>- ¿Código de acceso?
+- Azul-15-EOXC.</i>
+
+83
+00:06:20,423 --> 00:06:22,153
+<i>¿Qué puedo hacer por usted,
+señor Ahls?</i>
+
+84
+00:06:22,192 --> 00:06:24,426
+Me gustaría archivar este caso.
+
+85
+00:06:25,027 --> 00:06:26,257
+Evidencia insuficiente.
+
+86
+00:06:26,296 --> 00:06:28,698
+El sujeto está siendo
+liberado de la vigilancia.
+
+87
+00:06:28,996 --> 00:06:31,801
+<i>Se sentía como si todo el
+aire se estuviera acabando...</i>
+
+88
+00:06:32,234 --> 00:06:36,098
+<i>...y que las plantas iban
+a morir y todo estaba mal.</i>
+
+89
+00:06:36,138 --> 00:06:37,683
+<i>El contenido está
+siendo accedido ahora.</i>
+
+90
+00:06:37,707 --> 00:06:39,935
+<i>¿Quiere que vea quién
+está accediendo a esto?</i>
+
+91
+00:06:39,975 --> 00:06:41,443
+No, córtalo.
+
+92
+00:06:44,479 --> 00:06:47,942
+<i>De acuerdo, BLACKBOX-RW-11-02-04
+ha sido archivado...</i>
+
+93
+00:06:47,982 --> 00:06:50,380
+<i>...y ya no es remotamente accesible
+en ningún nivel de autorización.</i>
+
+94
+00:06:50,419 --> 00:06:52,481
+<i>¿Puedo hacer algo más por usted,
+señor Ahls?</i>
+
+95
+00:06:52,521 --> 00:06:53,889
+No. Gracias.
+
+96
+00:07:03,396 --> 00:07:05,326
+<i>- Ahls.
+- Recibimos una llamada del DHS...</i>
+
+97
+00:07:05,366 --> 00:07:11,071
+<i>...sobre un avistamiento en el sector 6,
+UTC negativo 4, latitud 39.04319,</i>
+
+98
+00:07:11,172 --> 00:07:16,137
+<i>longitud negativa 84.65842,
+elevación del terreno 896,</i>
+
+99
+00:07:16,176 --> 00:07:18,878
+<i>elevación UAP aproximada de 2.800.</i>
+
+100
+00:07:19,179 --> 00:07:21,241
+<i>Estaba justo sobre el
+Aeropuerto de Cincinnati.</i>
+
+101
+00:07:21,281 --> 00:07:22,549
+¿Radio?
+
+102
+00:07:22,782 --> 00:07:25,179
+<i>Interceptamos una señal
+en todas las frecuencias.</i>
+
+103
+00:07:25,218 --> 00:07:28,721
+<i>Te estamos enviando la señal del radar
+desde el momento del avistamiento.</i>
+
+104
+00:07:33,534 --> 00:07:36,825
+<i>DESCONOCIDO</i>
+
+105
+00:07:47,167 --> 00:07:52,006
+<i>2.5 HORAS DESPUÉS DEL
+AVISTAMIENTO</i>
+
+106
+00:07:52,042 --> 00:07:53,707
+Entrevistamos a todos los testigos,
+
+107
+00:07:53,746 --> 00:07:56,576
+y ahora creemos que
+era un pequeño dron...
+
+108
+00:08:14,197 --> 00:08:15,996
+Roland Junger,
+Director del Aeropuerto.
+
+109
+00:08:16,035 --> 00:08:18,163
+Le habría sugerido que
+volaran directamente aquí...
+
+110
+00:08:18,201 --> 00:08:20,748
+Espero que sus cámaras estén a la
+altura de las especificaciones del DHS.
+
+111
+00:08:20,772 --> 00:08:23,168
+Porque voy a necesitar las
+imágenes de cada una de ellas...
+
+112
+00:08:23,206 --> 00:08:24,674
+...en toda esta instalación.
+
+113
+00:08:24,709 --> 00:08:27,772
+Todas las terminales, puertas, pasillos,
+tiendas, vestuarios de empleados,
+
+114
+00:08:27,812 --> 00:08:29,361
+reclamaciones de equipaje,
+pistas de aterrizaje,
+
+115
+00:08:29,390 --> 00:08:31,480
+vallas, hangares, estacionamientos.
+
+116
+00:08:31,649 --> 00:08:33,594
+También voy a necesitar todas
+las grabaciones de la Torre,
+
+117
+00:08:33,618 --> 00:08:37,582
+manifiestos de pasajeros, y mi equipo va a
+necesitar cuatro habitaciones,
+
+118
+00:08:37,622 --> 00:08:39,416
+salas de conferencias
+preferiblemente.
+
+119
+00:08:39,456 --> 00:08:41,534
+No tengo cuatro salas de conferencias
+aquí en la terminal.
+
+120
+00:08:41,558 --> 00:08:44,254
+Tiene dos,
+más el EOC, tomaré eso...
+
+121
+00:08:44,294 --> 00:08:47,030
+...y una de sus habitaciones
+más grandes, y le diré cuál.
+
+122
+00:08:47,229 --> 00:08:49,494
+Así que, ¿quiere que cierre todo...
+
+123
+00:08:49,533 --> 00:08:52,311
+...y comience a echar a la gente de
+sus oficinas a mitad del día?
+
+124
+00:08:52,335 --> 00:08:53,765
+No, nada se cierra.
+
+125
+00:08:53,804 --> 00:08:57,107
+Todo sigue normal,
+pero hay otra cosa.
+
+126
+00:08:57,808 --> 00:09:00,409
+El hombre que está dando una
+conferencia de prensa en el frente,
+
+127
+00:09:00,476 --> 00:09:03,611
+necesitamos terminarla,
+inmediatamente. Gracias.
+
+128
+00:09:07,084 --> 00:09:11,114
+<i>Miles de pasajeros de todo el mundo
+vuelan por el CVG todos los días,</i>
+
+129
+00:09:11,152 --> 00:09:13,483
+<i>¿pero, qué hay de los
+de fuera de este mundo?</i>
+
+130
+00:09:13,521 --> 00:09:16,386
+<i>Hoy más temprano, los empleados
+de las aerolíneas y los pasajeros...</i>
+
+131
+00:09:16,425 --> 00:09:18,186
+<i>...afirmaron que vieron
+un objeto misterioso...</i>
+
+132
+00:09:18,226 --> 00:09:20,456
+<i>...sobrevolando por el Aeropuerto
+durante varios minutos...</i>
+
+133
+00:09:20,496 --> 00:09:24,327
+<i>...antes de que se disparara al cielo,
+dejando un agujero en las nubes.</i>
+
+134
+00:09:24,365 --> 00:09:26,377
+<i>Entonces, ¿qué te dan cuatro
+mil millones de años luz...</i>
+
+135
+00:09:26,401 --> 00:09:28,296
+<i>...de millas de viajero frecuente?</i>
+
+136
+00:09:28,336 --> 00:09:31,068
+<i>Bueno, no tan rápido. El portavoz
+del Aeropuerto, Dave Ellison,</i>
+
+137
+00:09:31,107 --> 00:09:33,841
+<i>dio una conferencia de prensa
+para tratar ese incidente.</i>
+
+138
+00:09:34,309 --> 00:09:36,009
+<i>Entrevistamos a todos los testigos...</i>
+
+139
+00:09:36,244 --> 00:09:38,641
+<i>...y ahora creemos que era un
+pequeño dron.</i>
+
+140
+00:09:38,680 --> 00:09:41,659
+<i>De cuatro a cinco pies de diámetro,
+que se dirigía a nuestro espacio aéreo.</i>
+
+141
+00:09:41,683 --> 00:09:44,579
+Eso es lo que va a pasar si Amazon
+hacen toda sus entregas con drones.
+
+142
+00:09:44,619 --> 00:09:46,515
+Arrojando paquetes en
+medio de las pistas.
+
+143
+00:09:46,553 --> 00:09:49,619
+No fue un dron, ¿de acuerdo?
+Las descripciones no concuerdan,
+
+144
+00:09:49,657 --> 00:09:51,092
+los tiempos no coinciden.
+
+145
+00:09:51,425 --> 00:09:54,162
+El mecánico de rampa dijo
+que era del tamaño de una...
+
+146
+00:09:56,463 --> 00:09:57,898
+¿De una qué?
+
+147
+00:09:58,732 --> 00:10:00,691
+Una moneda de diez centavos
+que se mantenía a distancia.
+
+148
+00:10:02,236 --> 00:10:04,104
+¿Coincide con lo que
+había en la tele?
+
+149
+00:10:04,404 --> 00:10:06,873
+¿Cuánto dijo ese tipo,
+4-5 pies?
+
+150
+00:10:07,140 --> 00:10:08,207
+De ninguna manera.
+
+151
+00:10:08,306 --> 00:10:09,752
+Quiero decir, ¿cómo se calcula eso?
+
+152
+00:10:09,776 --> 00:10:11,544
+No sabes lo alto que era.
+
+153
+00:10:11,645 --> 00:10:15,341
+Bueno, alguien dijo que estaba a
+unos 30 o 60 pies bajo las nubes.
+
+154
+00:10:15,381 --> 00:10:18,018
+- ¿Qué tan alta era la cobertura de nubes?
+- ¿Son cerca de 3.550?
+
+155
+00:10:18,852 --> 00:10:20,486
+- ¿No?
+- ¡Cállate, Lee!
+
+156
+00:10:20,519 --> 00:10:26,993
+Eran 2.900 pies,
+así que de 27 a 2.800.
+
+157
+00:10:27,560 --> 00:10:31,724
+Entonces, digamos que 2.750.
+
+158
+00:10:31,764 --> 00:10:33,842
+Amigo, ¿no tienes exámenes para
+los que estudiar o algo así?
+
+159
+00:10:33,866 --> 00:10:36,634
+¿Tú no tienes exámenes para
+los que estudiar o algo así?
+
+160
+00:10:36,769 --> 00:10:39,070
+- Sí. Sí.
+- Eso es lo que pensé. Adiós.
+
+161
+00:10:39,772 --> 00:10:42,208
+¿Qué tan grande es una
+moneda de diez centavos?
+
+162
+00:10:44,442 --> 00:10:46,543
+Diecisiete punto nueve milímetros.
+
+163
+00:10:47,344 --> 00:10:49,280
+Diecisiete punto nueve milímetros.
+
+164
+00:10:49,447 --> 00:10:51,583
+Ahora, ¿cuál es la
+longitud del brazo? Como...
+
+165
+00:10:52,550 --> 00:10:56,186
+¿Qué es eso? Como dos pies.
+Tal vez un poco menos. ¿20 pulgadas?
+
+166
+00:10:57,621 --> 00:11:00,190
+- Veintidós pulgadas.
+- Mierda.
+
+167
+00:11:00,291 --> 00:11:02,260
+Me olvidé del panel
+del Profesor Magg.
+
+168
+00:11:02,594 --> 00:11:03,927
+Es este fin de semana.
+
+169
+00:11:04,228 --> 00:11:06,557
+Ya sabes esa cosa que estoy
+preparando, ayudando en la puerta.
+
+170
+00:11:06,597 --> 00:11:08,632
+Todavía vas a venir, ¿verdad?
+
+171
+00:11:10,534 --> 00:11:12,165
+- ¿Derek?
+- Sí.
+
+172
+00:11:12,203 --> 00:11:13,664
+Bueno,
+no me voy a quedar hasta tarde...
+
+173
+00:11:13,704 --> 00:11:17,940
+...porque tengo que tomar la práctica
+del GRE a la mañana siguiente.
+
+174
+00:11:19,543 --> 00:11:20,743
+¿Dónde está eso?
+
+175
+00:11:20,911 --> 00:11:24,313
+Está cerca de Xavier.
+Es como una caminata de 30 minutos.
+
+176
+00:11:25,883 --> 00:11:28,814
+- Te llevaré.
+- No tienes auto.
+
+177
+00:11:28,852 --> 00:11:32,221
+- Tomaré prestado el de Lee.
+- ¿Lee estará de acuerdo?
+
+178
+00:11:32,555 --> 00:11:33,855
+Bueno...
+
+179
+00:11:34,290 --> 00:11:36,793
+¿Puedes asegurarte?
+Porque no puedo perderme esto.
+
+180
+00:11:37,794 --> 00:11:39,829
+- No puedo perderme esto.
+- Sí.
+
+181
+00:11:40,763 --> 00:11:44,634
+X es igual a 88. ¡No coincide!
+
+182
+00:11:44,801 --> 00:11:48,632
+X es igual a 88. ¡Estaba mintiendo!
+El tipo de la tele estaba mintiendo.
+
+183
+00:11:48,671 --> 00:11:51,207
+No mide cuatro o cinco pies.
+Es mucho más grande.
+
+184
+00:11:54,877 --> 00:11:57,307
+<i>- ¿Hola?
+- Hola. ¿Señor Ellison?</i>
+
+185
+00:11:57,345 --> 00:11:59,047
+<i>- Sí.
+- Sólo me preguntaba...</i>
+
+186
+00:11:59,281 --> 00:12:00,926
+<i>...si pudiéramos hacer algunas preguntas
+sobre el avistamiento en el Aeropuerto.</i>
+
+187
+00:12:00,950 --> 00:12:03,812
+- Lo siento. ¿Quién habla?
+- Me llamo Derek Echevaro,
+
+188
+00:12:03,852 --> 00:12:05,914
+y conseguí su número de celular...
+
+189
+00:12:05,954 --> 00:12:07,916
+...del buzón de voz
+de su oficina.
+
+190
+00:12:07,956 --> 00:12:09,351
+¿Para quién trabajas?
+
+191
+00:12:09,391 --> 00:12:11,955
+<i>The News Record.
+Sólo teníamos algunas preguntas...</i>
+
+192
+00:12:11,993 --> 00:12:13,633
+...queríamos preguntar,
+basándonos en los testimonios...
+
+193
+00:12:13,635 --> 00:12:15,006
+...de los testigos,
+y cosas que aprendimos...
+
+194
+00:12:15,030 --> 00:12:16,300
+<i>Nunca he oído hablar de
+The News Record.</i>
+
+195
+00:12:16,332 --> 00:12:19,867
+<i>- ¿Eso tiene su base en Ohio?
+- Universidad de Cincinnati.</i>
+
+196
+00:12:19,901 --> 00:12:22,137
+¿Universidad? ¿Quieres decir...
+
+197
+00:12:36,817 --> 00:12:38,514
+<i>- ¿Sí?
+- Creo que nos desconectaron.</i>
+
+198
+00:12:38,552 --> 00:12:40,011
+No vuelvas a llamar a este número.
+
+199
+00:12:40,087 --> 00:12:42,799
+<i>Sólo quiero saber por qué pensó que
+tenía un diámetro de cuatro o cinco pies.</i>
+
+200
+00:12:42,823 --> 00:12:45,958
+<i>Un testimonio dice que era del tamaño de
+una moneda de diez centavos a distancia.</i>
+
+201
+00:12:45,960 --> 00:12:48,991
+La cobertura de nubes era de 2.900 pies,
+y estaba a unos 100 a 200 pies...
+
+202
+00:12:49,029 --> 00:12:51,965
+...por debajo, lo que lo
+haría de 88 pies de diámetro.
+
+203
+00:13:08,614 --> 00:13:11,510
+<i>Señor, Whitley está en el
+campo con un testigo potencial...</i>
+
+204
+00:13:11,550 --> 00:13:13,353
+...y dice que tiene
+problemas cardíacos.
+
+205
+00:13:13,719 --> 00:13:15,897
+Hay muchos otros testigos
+con los que necesitan hablar.
+
+206
+00:13:15,921 --> 00:13:18,190
+Llama a una ambulancia
+y haz que se vayan.
+
+207
+00:13:21,093 --> 00:13:24,457
+Los paramédicos tendrán que llevarla
+a Edgewood en vez de a Florencia.
+
+208
+00:13:24,496 --> 00:13:25,696
+Disculpe.
+
+209
+00:13:26,498 --> 00:13:28,432
+Sigo recibiendo
+llamadas de este tipo.
+
+210
+00:13:29,101 --> 00:13:32,271
+Dice que sabe que la aeronave
+tenía 88 pies de diámetro.
+
+211
+00:13:37,475 --> 00:13:39,537
+¿Conseguiste el nombre
+de esta persona?
+
+212
+00:13:39,577 --> 00:13:41,746
+Derek Echevaro.
+
+213
+00:13:44,649 --> 00:13:45,982
+Gracias, Dave.
+
+214
+00:13:48,686 --> 00:13:51,354
+¿Alguna cámara vio la UAP?
+
+215
+00:13:51,856 --> 00:13:53,925
+- Saca lo de la puerta A8.
+- Sí, señor.
+
+216
+00:13:54,825 --> 00:13:57,260
+<i>No, no hay nada. ¿Qué tal A18?</i>
+
+217
+00:13:58,461 --> 00:14:01,096
+<i>¿Tenemos una vista más
+clara de la pista Sur?</i>
+
+218
+00:14:02,934 --> 00:14:05,630
+<i>No veo nada. ¿Y el perímetro Norte?</i>
+
+219
+00:14:05,669 --> 00:14:07,037
+<i>Ahí lo tiene.</i>
+
+220
+00:14:09,406 --> 00:14:12,537
+<i>No hay nada.
+Volvamos a la terminal en A4.</i>
+
+221
+00:14:12,576 --> 00:14:13,841
+<i>Sí, señor.</i>
+
+222
+00:14:13,843 --> 00:14:15,506
+<i>Muy bien, congela eso.</i>
+
+223
+00:14:15,545 --> 00:14:17,508
+<i>Quiero los nombres de
+todos esos pasajeros.</i>
+
+224
+00:14:17,547 --> 00:14:20,150
+<i>Ahora, llévame al mostrador.</i>
+
+225
+00:14:21,151 --> 00:14:23,886
+<i>Congela eso.
+De acuerdo, rebobínalo.</i>
+
+226
+00:14:25,487 --> 00:14:28,353
+<i>Quiero a todos esos empleados y
+a todos los demás del suelo...</i>
+
+227
+00:14:28,391 --> 00:14:29,825
+<i>...en la Sala de Conferencias A.</i>
+
+228
+00:14:29,926 --> 00:14:32,294
+<i>Me han dicho que esto es una
+investigación Federal ahora.</i>
+
+229
+00:14:32,528 --> 00:14:37,266
+Así que deberían saber que si
+alguno de ustedes habla con alguien,
+
+230
+00:14:38,067 --> 00:14:41,837
+sus compañeros de trabajo,
+sus amigos, su familia,
+
+231
+00:14:41,870 --> 00:14:43,504
+incluyendo a sus cónyuges,
+
+232
+00:14:44,605 --> 00:14:46,669
+podrían ser acusados de
+obstrucción a la justicia.
+
+233
+00:14:46,708 --> 00:14:50,640
+¿Dónde están los demás?
+¿Por qué sólo nosotros estamos aquí?
+
+234
+00:14:50,678 --> 00:14:52,157
+Sí, ¿por qué sólo
+estamos nosotros aquí?
+
+235
+00:14:52,181 --> 00:14:53,643
+¿Qué está pasando?
+
+236
+00:14:57,219 --> 00:15:01,445
+<i>17 HORAS DESPUÉS DEL
+AVISTAMIENTO</i>
+
+237
+00:15:01,456 --> 00:15:04,424
+Dicen que ahora es un avión.
+Natalie me envió un mensaje.
+
+238
+00:15:09,197 --> 00:15:10,398
+Mira esto.
+
+239
+00:15:12,000 --> 00:15:14,167
+De acuerdo.
+
+240
+00:15:16,536 --> 00:15:18,533
+"Después de revisar el
+testimonio del testigo,
+
+241
+00:15:18,572 --> 00:15:20,583
+los funcionarios Federales
+han llegado a la conclusión...
+
+242
+00:15:20,607 --> 00:15:22,437
+...que la misteriosa aeronave...
+
+243
+00:15:22,476 --> 00:15:26,078
+...vista sobre el Aeropuerto Internacional
+de Cincinnati al Norte de Kentucky,
+
+244
+00:15:26,213 --> 00:15:31,011
+era de hecho un avión Gulfstream IV
+con una longitud de 88 pies... "
+
+245
+00:15:31,051 --> 00:15:32,352
+Ochenta y ocho pies...
+
+246
+00:15:33,820 --> 00:15:36,414
+"Coincide con las descripciones
+de los testigos...
+
+247
+00:15:36,416 --> 00:15:38,584
+...y, los investigadores están seguros...
+
+248
+00:15:38,624 --> 00:15:40,422
+...que el misterio ha sido resuelto".
+
+249
+00:15:40,460 --> 00:15:41,894
+¡Está usando mis Matemáticas!
+
+250
+00:15:41,996 --> 00:15:45,397
+Está usando lo que le dije
+por teléfono, para encubrirlo.
+
+251
+00:15:46,132 --> 00:15:49,964
+Apuesto a que no hay registro de
+que un Gulfstream IV haya entrado...
+
+252
+00:15:50,003 --> 00:15:52,103
+...o salido del Aeropuerto ese día.
+
+253
+00:15:52,938 --> 00:15:56,804
+Busca Cincinnati.
+
+254
+00:15:58,144 --> 00:16:02,080
+ATCAudioLive.
+
+255
+00:16:10,189 --> 00:16:12,919
+- Nadie subiría lo grabado.
+- No, es transmisión en vivo.
+
+256
+00:16:12,957 --> 00:16:16,027
+La gente escucha eso todo el día,
+todos los días.
+
+257
+00:16:16,694 --> 00:16:18,196
+Alguien lo debió grabar.
+
+258
+00:17:04,040 --> 00:17:05,770
+Nos iremos pronto, ¿de acuerdo?
+
+259
+00:17:05,809 --> 00:17:07,275
+No te quedarás solo.
+
+260
+00:17:27,796 --> 00:17:29,626
+<i>El vuelo de unidad de mantenimiento...</i>
+
+261
+00:17:29,664 --> 00:17:31,309
+<i>...se está uniendo a Alpha
+desde el Internacional,</i>
+
+262
+00:17:31,333 --> 00:17:33,163
+<i>¿cuál es tu número, otra vez?</i>
+
+263
+00:17:33,202 --> 00:17:34,831
+<i>Unidad de mantenimiento 44.</i>
+
+264
+00:17:50,283 --> 00:17:50,920
+Hola.
+
+265
+00:17:51,184 --> 00:17:53,061
+<i>¡Oye! ¿Cuándo vamos a
+hacer lo del laboratorio?</i>
+
+266
+00:17:53,085 --> 00:17:54,685
+No lo sé.
+
+267
+00:17:54,786 --> 00:17:57,422
+Hoy no es un buen día.
+No fuí a Diff. EQ.
+
+268
+00:17:57,823 --> 00:18:00,192
+<i>¿Por qué no? ¿No tuviste un examen?</i>
+
+269
+00:18:01,259 --> 00:18:02,189
+<i>¿Dónde estás?</i>
+
+270
+00:18:02,228 --> 00:18:03,994
+Estoy en el Aeropuerto
+de Cincinnati.
+
+271
+00:18:04,296 --> 00:18:07,131
+Esta terminal está llena
+de Agentes Federales.
+
+272
+00:18:07,967 --> 00:18:09,129
+¿Por qué seguirían aquí...
+
+273
+00:18:09,167 --> 00:18:11,503
+...si ya se hubieran dado
+cuenta de lo que era?
+
+274
+00:18:12,138 --> 00:18:15,373
+<i>Es un Aeropuerto. ¿Cómo entraste?</i>
+
+275
+00:18:15,906 --> 00:18:17,718
+Compré el boleto más
+barato que pude encontrar.
+
+276
+00:18:17,742 --> 00:18:19,872
+<i>¡Derek! Tenemos que
+hacer lo del laboratorio hoy.</i>
+
+277
+00:18:19,910 --> 00:18:22,179
+<i>No puedo sacar una B en
+la clase de Hendricks.</i>
+
+278
+00:18:23,080 --> 00:18:24,648
+¿Profesora Hendricks?
+
+279
+00:18:25,216 --> 00:18:26,384
+Hola...
+
+280
+00:18:27,118 --> 00:18:29,620
+Sólo me preguntaba,
+es un momento tan loco.
+
+281
+00:18:29,652 --> 00:18:33,118
+Con mis exámenes parciales uno
+tras otro, me preguntaba...
+
+282
+00:18:33,158 --> 00:18:36,694
+Si estás solicitando una extensión,
+la respuesta es no.
+
+283
+00:18:37,162 --> 00:18:38,361
+¿Por qué?
+
+284
+00:18:40,096 --> 00:18:44,963
+Derek, eres uno de los estudiantes
+más brillantes que haya tenido,
+
+285
+00:18:45,002 --> 00:18:48,438
+y también eres el más
+perturbador y argumentativo.
+
+286
+00:18:49,339 --> 00:18:53,303
+Incluso cuando sabes que otras personas
+tienen razón, argumentas tu punto de vista.
+
+287
+00:18:53,343 --> 00:18:56,174
+Bueno, esa cosa de trivial-no trivial
+fue tan confusa...
+
+288
+00:18:56,212 --> 00:18:59,314
+No, no lo es... No lo es para ti.
+
+289
+00:19:00,417 --> 00:19:03,285
+Estás becado por la
+Fundación Akamai.
+
+290
+00:19:04,052 --> 00:19:06,221
+Sí,
+leo los archivos de mis alumnos.
+
+291
+00:19:07,089 --> 00:19:09,785
+Y obtuviste esa beca porque
+te colocaste en la Olimpiada...
+
+292
+00:19:09,825 --> 00:19:13,028
+...que es uno de los mejores
+concursos de Matemáticas del país,
+
+293
+00:19:13,560 --> 00:19:16,057
+y estás fallando en mi clase.
+
+294
+00:19:19,368 --> 00:19:21,670
+¿Hay algo de lo que
+tengamos que hablar?
+
+295
+00:19:27,042 --> 00:19:28,242
+No.
+
+296
+00:19:41,289 --> 00:19:42,918
+<i>Llevo mucho tiempo en el CVG...</i>
+
+297
+00:19:42,958 --> 00:19:45,020
+<i>...y nunca he visto un
+objeto como este.</i>
+
+298
+00:19:45,060 --> 00:19:47,922
+<i>¿Cómo estuvo el Aeropuerto
+después del avistamiento?</i>
+
+299
+00:19:47,962 --> 00:19:49,225
+<i>¿Caos, me imagino?</i>
+
+300
+00:19:49,263 --> 00:19:51,364
+<i>Fue bastante caótico.</i>
+
+301
+00:19:51,433 --> 00:19:54,663
+<i>El Gobierno apareció
+después de unas dos horas...</i>
+
+302
+00:19:54,703 --> 00:19:57,265
+<i>...y había Agentes por todas partes.
+Y luego nos trajeron a todos...</i>
+
+303
+00:19:57,304 --> 00:19:59,663
+<i>...a una sala de conferencias,
+a todos los que lo habían visto.</i>
+
+304
+00:19:59,807 --> 00:20:01,436
+<i>No nos dijeron lo que estaba pasando.</i>
+
+305
+00:20:01,474 --> 00:20:02,804
+<i>Nos quitaron los teléfonos.</i>
+
+306
+00:20:02,842 --> 00:20:05,006
+<i>Nos mantuvieron allí
+durante unas diez horas.</i>
+
+307
+00:20:05,045 --> 00:20:08,181
+<i>No nos dejaban llamar a casa,
+no nos dejaban usar el Internet.</i>
+
+308
+00:20:08,349 --> 00:20:10,182
+<i>Fue... Fue aterrador.</i>
+
+309
+00:20:10,451 --> 00:20:12,946
+<i>Un empleado de la aerolínea
+dijo que oyó hablar por radio...</i>
+
+310
+00:20:12,986 --> 00:20:14,882
+<i>...a pilotos y otros
+trabajadores del Aeropuerto...</i>
+
+311
+00:20:14,920 --> 00:20:16,790
+<i>...sobre el objeto no identificado.</i>
+
+312
+00:20:17,022 --> 00:20:19,019
+<i>Sin embargo, a pesar de
+las repetidas peticiones,</i>
+
+313
+00:20:19,058 --> 00:20:20,721
+<i>la FAA aún no ha entregado...</i>
+
+314
+00:20:20,759 --> 00:20:24,797
+<i>...alguna transcripción o grabación
+de la radio de la Torre de ese día.</i>
+
+315
+00:20:31,803 --> 00:20:34,573
+¿De verdad crees que alguien
+va a tener esta grabación aquí?
+
+316
+00:20:36,308 --> 00:20:40,374
+¿Esto es parte del
+foro de la aerolínea?
+
+317
+00:20:40,412 --> 00:20:42,648
+Es una sala de chat en Tor.
+
+318
+00:20:43,081 --> 00:20:44,282
+¿Qué es "Tor"?
+
+319
+00:20:46,884 --> 00:20:50,016
+Es una de las formas de
+entrar a la Dark Web,
+
+320
+00:20:50,054 --> 00:20:52,084
+que es donde la gente hace
+cosas que son ilegales...
+
+321
+00:20:52,124 --> 00:20:54,158
+...porque es muy difícil de rastrear.
+
+322
+00:20:57,562 --> 00:20:59,497
+¿"Sus planes contra nosotros"?
+
+323
+00:21:00,299 --> 00:21:01,833
+¿Los planes de quién
+contra nosotros?
+
+324
+00:21:02,301 --> 00:21:04,434
+<i>Es la Guerra de los
+Mundos de H.G. Wells.</i>
+
+325
+00:21:04,435 --> 00:21:05,896
+<i>¿CREES QUE LA REMOVIERON?</i>
+
+326
+00:21:09,306 --> 00:21:13,777
+"ATCronnie, Pilot81604".
+
+327
+00:21:14,978 --> 00:21:17,190
+Ya sabes, son sólo un montón
+de gente con trajes de Yoda...
+
+328
+00:21:17,214 --> 00:21:18,715
+...inventando cuentas falsas.
+
+329
+00:21:19,784 --> 00:21:21,513
+Puede que no sea un
+piloto de un 747,
+
+330
+00:21:21,551 --> 00:21:23,481
+podría ser alguien que
+vuele aviones pequeños...
+
+331
+00:21:23,521 --> 00:21:28,759
+Sí, o podría ser alguien que nació
+el 16 de agosto del 2004, ¿verdad?
+
+332
+00:21:29,192 --> 00:21:31,989
+¿Cuáles son los números al final?
+¿81604?
+
+333
+00:21:32,845 --> 00:21:34,209
+Probablemente de 13 años.
+
+334
+00:21:35,065 --> 00:21:37,428
+Aquí vamos.
+"CincyDawn" dice que las tiene.
+
+335
+00:21:37,466 --> 00:21:38,734
+¿Dawn?
+
+336
+00:21:39,468 --> 00:21:42,066
+¿D-A-W-N? ¿Te gusta el nombre Dawn?
+
+337
+00:21:42,104 --> 00:21:44,802
+- ¿Cuál es su problema?
+- ¡Dios!
+
+338
+00:21:44,840 --> 00:21:47,137
+¿Qué? Probablemente vaya a la UC.
+
+339
+00:21:47,177 --> 00:21:48,838
+Probablemente no esté interesada.
+
+340
+00:21:48,877 --> 00:21:50,996
+- Probablemente sea muy inteligente...
+- Probablemente tenga 13.
+
+341
+00:21:51,914 --> 00:21:53,382
+- Cierto.
+- Cierto.
+
+342
+00:21:54,104 --> 00:21:55,595
+<i>¿ME LAS MANDARÍAS?</i>
+
+343
+00:21:57,286 --> 00:21:58,788
+¿Por qué hay tantos archivos?
+
+344
+00:21:58,887 --> 00:22:01,924
+United, American, estás son
+todas las diferentes frecuencias.
+
+345
+00:22:04,325 --> 00:22:06,428
+Aquí vamos, aquí está la Torre.
+
+346
+00:22:08,997 --> 00:22:11,027
+<i>United 367 preparándose
+para el despegue.</i>
+
+347
+00:22:11,066 --> 00:22:13,010
+<i>No estoy seguro de que estén
+detectando esto en el radar,</i>
+
+348
+00:22:13,035 --> 00:22:15,346
+<i>pero a nuestra izquierda
+parece un dron teledirigido,</i>
+
+349
+00:22:15,348 --> 00:22:16,348
+<i>una especie de dron.</i>
+
+350
+00:22:16,372 --> 00:22:17,705
+<i>¿En la carretera?</i>
+
+351
+00:22:17,971 --> 00:22:20,002
+<i>No, al Sur de eso.
+Abajo, de la Torre.</i>
+
+352
+00:22:20,041 --> 00:22:22,338
+<i>Altitud tal vez de 2.700 pies.
+Por favor, aconséjenme.</i>
+
+353
+00:22:23,911 --> 00:22:25,974
+<i>No veo nada,
+pero echaré un vistazo.</i>
+
+354
+00:22:26,013 --> 00:22:27,056
+¿Qué demonios fue ese ruido?
+
+355
+00:22:27,080 --> 00:22:28,377
+<i>¿Lo tiene a la vista ahora?</i>
+
+356
+00:22:28,416 --> 00:22:30,517
+<i>No se mueve, sólo está ahí.</i>
+
+357
+00:22:30,551 --> 00:22:32,547
+<i>Recibido, 3-6-7. En espera.</i>
+
+358
+00:22:32,687 --> 00:22:33,905
+<i>¿Alguien más ha oído esto?</i>
+
+359
+00:22:34,017 --> 00:22:35,282
+<i>¿Qué pasa, Hal?</i>
+
+360
+00:22:36,958 --> 00:22:40,794
+<i>Tres seis siete, estoy recibiendo
+confirmación aquí abajo de que sigue ahí.</i>
+
+361
+00:22:40,927 --> 00:22:43,329
+¿Qué dijo? ¿Dijo Al?
+
+362
+00:22:44,064 --> 00:22:47,061
+<i>- Recibido, 3-6-7. En espera.
+- ¿Alguien más ha oído esto?</i>
+
+363
+00:22:47,099 --> 00:22:48,869
+<i>¿Qué pasa, Hal?</i>
+
+364
+00:22:49,202 --> 00:22:50,871
+Suena como "Hal". Oí una "H".
+
+365
+00:22:51,204 --> 00:22:52,233
+<i>Tres seis siete,</i>
+
+366
+00:22:52,271 --> 00:22:54,307
+<i>- estoy recibiendo confirmación.
+- Sí.</i>
+
+367
+00:23:03,083 --> 00:23:05,011
+<i>- Torre.
+- Hola, estoy buscando a Hal.</i>
+
+368
+00:23:05,050 --> 00:23:06,586
+Hal, Al, Hal.
+
+369
+00:23:07,220 --> 00:23:08,349
+<i>¿Hal Lapierre?</i>
+
+370
+00:23:08,387 --> 00:23:10,488
+Sí. ¿Está de turno ahora mismo?
+
+371
+00:23:10,524 --> 00:23:11,533
+<i>Deje que lo compruebe.</i>
+
+372
+00:23:11,591 --> 00:23:14,593
+Buena suerte con Hal, amigo.
+Te traeré un trago.
+
+373
+00:23:14,895 --> 00:23:16,929
+¡Oye, Zach! ¿Dónde está el vodka?
+
+374
+00:23:22,368 --> 00:23:26,304
+<i>Dos, tres... 523...</i>
+
+375
+00:23:26,906 --> 00:23:28,468
+<i>Cinco sobre...</i>
+
+376
+00:23:28,506 --> 00:23:31,242
+<i>¿Hola? ¿Quién llama?</i>
+
+377
+00:23:31,610 --> 00:23:33,712
+Señor, no pudo haberlo visto.
+
+378
+00:23:34,144 --> 00:23:35,345
+<i>¿Quién habla?</i>
+
+379
+00:23:35,347 --> 00:23:37,577
+Dijeron que vio al OVNI,
+en la radio.
+
+380
+00:23:37,616 --> 00:23:40,312
+Mencionaron que dijo
+que aún estaba allí.
+
+381
+00:23:40,351 --> 00:23:43,048
+<i>¿Eres periodista?
+No puedo hablar de esto.</i>
+
+382
+00:23:43,087 --> 00:23:44,321
+¿Por qué no?
+
+383
+00:23:44,456 --> 00:23:46,185
+<i>Porque no puedo, de acuerdo.
+Lo siento.</i>
+
+384
+00:23:46,223 --> 00:23:49,087
+No, no, espera.
+Entiendo que alguien te dijo que...
+
+385
+00:23:49,127 --> 00:23:50,638
+...no se te permite hablar de ello,
+pero...
+
+386
+00:23:50,662 --> 00:23:52,357
+<i>- No, nunca dije eso.
+- De ninguna manera...</i>
+
+387
+00:23:52,397 --> 00:23:54,397
+...podrías haberlo visto,
+tendrías que haber estado...
+
+388
+00:23:54,431 --> 00:23:56,377
+<i>- ... mirando casi directamente
+hacia arriba, y... - No fue eso...</i>
+
+389
+00:23:56,401 --> 00:23:58,963
+...hay una saliente en la Torre
+que habría bloqueado tu vista.
+
+390
+00:23:59,002 --> 00:24:00,280
+Sé que podrías
+meterte en problemas...
+
+391
+00:24:00,304 --> 00:24:02,147
+<i>- Eso no es...
+- ... por hablar, pero no hay manera...</i>
+
+392
+00:24:02,171 --> 00:24:03,968
+...de que lo hubieras visto,
+aunque estuviera ahí.
+
+393
+00:24:04,007 --> 00:24:05,503
+<i>¡Nunca dije que lo ví!</i>
+
+394
+00:24:07,311 --> 00:24:08,544
+¿Señor Lapierre?
+
+395
+00:24:15,385 --> 00:24:17,487
+No lo vio, lo oyó.
+
+396
+00:24:19,355 --> 00:24:20,556
+La estática.
+
+397
+00:24:22,558 --> 00:24:23,993
+¿Qué... Qué hay con eso?
+
+398
+00:24:24,327 --> 00:24:25,762
+Eso es lo que escuchó.
+
+399
+00:24:27,129 --> 00:24:29,032
+La interferencia es del OVNI.
+
+400
+00:24:31,634 --> 00:24:33,969
+<i>Sí, no se mueve, sólo está ahí.</i>
+
+401
+00:24:34,002 --> 00:24:36,233
+<i>Entendido, tres seis siete,
+en espera.</i>
+
+402
+00:25:00,494 --> 00:25:03,692
+Es una secuencia de tonos.
+Cada uno es una décima de segundo...
+
+403
+00:25:03,732 --> 00:25:07,730
+...representada aquí por estos círculos,
+y luego los guiones son una décima parte...
+
+404
+00:25:07,768 --> 00:25:13,267
+...de un segundo de silencio
+así que en total, son 2.623 símbolos...
+
+405
+00:25:13,307 --> 00:25:15,876
+...que es de cuatro minutos
+y 23 segundos.
+
+406
+00:25:16,745 --> 00:25:18,507
+Y luego empezó a repetirse,
+
+407
+00:25:18,546 --> 00:25:20,676
+pero se detuvo.
+No tengo ni idea de por qué.
+
+408
+00:25:20,715 --> 00:25:22,816
+¿Crees que es algún tipo de señal?
+
+409
+00:25:23,416 --> 00:25:25,785
+¿Qué es eso?
+¿Nueve, cuatro, tres, tres?
+
+410
+00:25:27,420 --> 00:25:30,218
+Bueno, estaba pensando
+que tal vez era binario...
+
+411
+00:25:30,256 --> 00:25:34,493
+...como una computadora de 32 bits
+ve pedazos de 32 y 64 a 64.
+
+412
+00:25:34,527 --> 00:25:38,058
+No tengo ni idea de cómo romper esto,
+pero creo que es una de 14-bit...
+
+413
+00:25:38,096 --> 00:25:41,461
+...porque tienes 14 círculos
+aquí al principio y al final.
+
+414
+00:25:41,501 --> 00:25:43,802
+Así que, si son 14,
+
+415
+00:25:44,237 --> 00:25:48,335
+esta parte sale a 9.433,
+¿de acuerdo?
+
+416
+00:25:48,373 --> 00:25:51,077
+O podrías traerlo en dos
+trozos de siete dígitos,
+
+417
+00:25:51,376 --> 00:25:53,912
+uno tiene 73 y el otro 89.
+
+418
+00:25:56,783 --> 00:25:59,751
+¿Vas a venir otra vez?
+¿Quieres ayudar a resolver esto?
+
+419
+00:25:59,786 --> 00:26:01,247
+No, tengo que estudiar.
+
+420
+00:26:01,285 --> 00:26:03,249
+No hago nada cuando Lee está cerca.
+
+421
+00:26:03,287 --> 00:26:05,556
+¿Al menos te llevarás
+una copia a casa?
+
+422
+00:26:06,693 --> 00:26:08,659
+Buenas tardes.
+
+423
+00:26:09,161 --> 00:26:12,029
+Sistemas no homogéneos.
+
+424
+00:26:12,631 --> 00:26:15,901
+Estos son sistemas que podrían
+no tener ninguna solución.
+
+425
+00:26:22,610 --> 00:26:23,853
+<i>Está abierto.</i>
+
+426
+00:26:24,775 --> 00:26:27,640
+Hola. Me llamo Natalie,
+
+427
+00:26:27,678 --> 00:26:29,374
+estoy en su clase
+de Álgebra Lineal,
+
+428
+00:26:29,412 --> 00:26:31,715
+y me preguntaba sobre las
+cartas de recomendación.
+
+429
+00:26:31,717 --> 00:26:34,780
+Sólo doy cartas de recomendación a los
+estudiantes que terminan con una A,
+
+430
+00:26:34,820 --> 00:26:37,449
+así que hablaré contigo
+al final del semestre.
+
+431
+00:26:37,488 --> 00:26:40,790
+Muy bien, de acuerdo.
+Lo siento si me estoy precipitando.
+
+432
+00:26:44,295 --> 00:26:47,492
+¿Sería posible conseguir una
+extensión en el laboratorio?
+
+433
+00:26:47,531 --> 00:26:50,000
+- Ya le dije a Derek que no.
+- Sí.
+
+434
+00:26:50,534 --> 00:26:52,903
+Tiene muchas cosas
+que hacer ahora mismo.
+
+435
+00:26:54,471 --> 00:26:56,801
+Por lo que he leído,
+muchos de los mejores matemáticos...
+
+436
+00:26:56,841 --> 00:27:01,205
+...hacen su mejor trabajo a principios
+de sus 20; Einstein, Ramanujan...
+
+437
+00:27:01,243 --> 00:27:04,180
+Riemann, Abel, Galois,
+conozco la lista.
+
+438
+00:27:05,415 --> 00:27:06,615
+Usted.
+
+439
+00:27:11,553 --> 00:27:13,554
+Mira, he hecho mis contribuciones.
+
+440
+00:27:14,890 --> 00:27:19,028
+Ahora es tu turno, pero tienes
+que hacer el laboratorio.
+
+441
+00:27:21,330 --> 00:27:25,134
+O lo subes a él bordo,
+o lo haces tú misma.
+
+442
+00:27:28,636 --> 00:27:31,205
+De acuerdo. Gracias.
+
+443
+00:27:38,863 --> 00:27:40,291
+<i>Hola, deja un mensaje.</i>
+
+444
+00:27:40,331 --> 00:27:43,061
+Lee, lo he averiguado. Son fechas.
+
+445
+00:27:43,099 --> 00:27:45,730
+Y está cerca de 0.007297.
+
+446
+00:27:45,769 --> 00:27:49,032
+Esa es la Constante de Estructura Fina,
+pero está en trozos de 14 dígitos.
+
+447
+00:27:49,072 --> 00:27:51,418
+<i>Creo que tal vez están tratando de
+averiguar lo inteligentes que somos.</i>
+
+448
+00:27:51,442 --> 00:27:53,704
+<i>O están tratando de decirnos
+que son de un planeta...</i>
+
+449
+00:27:53,742 --> 00:27:55,656
+<i>...que tiene las mismas
+leyes físicas que las nuestras.</i>
+
+450
+00:27:55,680 --> 00:27:57,889
+<i>Pero no están a cinco mil millones
+de años luz de distancia...</i>
+
+451
+00:27:57,913 --> 00:28:00,416
+Ya se ha dado cuenta. Es la FSC.
+
+452
+00:28:04,421 --> 00:28:07,084
+¿No es el cantante como la
+parte principal de la banda?
+
+453
+00:28:07,122 --> 00:28:09,135
+Así que, también podría ser
+una banda de covers con,
+
+454
+00:28:09,159 --> 00:28:11,269
+ya saben, con cómo el mismo
+guitarrista y todo eso,
+
+455
+00:28:11,293 --> 00:28:14,090
+pero me siento como en
+un nivel básico, como,
+
+456
+00:28:14,128 --> 00:28:16,431
+es bastante diferente, ¿verdad?
+Quiero decir, no lo sé.
+
+457
+00:28:18,500 --> 00:28:21,301
+Lee, ¿recibiste mi mensaje?
+Usan Matemáticas básicas...
+
+458
+00:28:21,336 --> 00:28:22,276
+...como forma de comunicación.
+
+459
+00:28:22,311 --> 00:28:25,039
+1+2= 3, 3-2= 1.
+
+460
+00:28:25,139 --> 00:28:28,040
+Bien, y la Constante de
+Estructura Fina está ahí.
+
+461
+00:28:28,042 --> 00:28:30,921
+Así que tal vez están tratando de decirnos
+que en realidad son de algún lugar cercano,
+
+462
+00:28:30,945 --> 00:28:34,044
+o tal vez sólo están tratando de
+establecer un lenguaje matemático común...
+
+463
+00:28:34,083 --> 00:28:35,312
+...para que podamos decodificarlo.
+
+464
+00:28:35,351 --> 00:28:37,194
+Quiero decir, cualquiera
+que sepa Matemáticas básicas...
+
+465
+00:28:37,219 --> 00:28:42,824
+...y Física, conoce números
+como 3.14159 y 0.007297.
+
+466
+00:28:43,392 --> 00:28:47,128
+Sí, por supuesto. ¿Qué es este 38?
+
+467
+00:28:47,762 --> 00:28:49,162
+Eso es binario.
+
+468
+00:28:50,198 --> 00:28:54,063
+Luego hay 2.623 veces 2.953.
+
+469
+00:28:54,102 --> 00:28:57,799
+Bien, entonces 2.623 es el
+número total de bits en la señal.
+
+470
+00:28:57,838 --> 00:28:59,401
+Cada uno dura una décima de segundo.
+
+471
+00:28:59,439 --> 00:29:03,271
+Eso es aproximadamente
+774.572 segundos.
+
+472
+00:29:03,311 --> 00:29:05,807
+Así que eso es casi exactamente
+nueve días, de acuerdo.
+
+473
+00:29:05,846 --> 00:29:07,814
+Así que, el martes,
+el día del avistamiento,
+
+474
+00:29:07,980 --> 00:29:09,493
+más nueve días,
+eso es el próximo jueves.
+
+475
+00:29:09,517 --> 00:29:11,217
+Eso es dentro de seis días.
+
+476
+00:29:13,520 --> 00:29:15,654
+De acuerdo, ¿y qué pasará el jueves?
+
+477
+00:29:16,423 --> 00:29:18,190
+Tal vez volverán.
+
+478
+00:29:22,496 --> 00:29:25,292
+<i>QUEDAN 5 DÍAS Y 17 HORAS
+- No soy astrofísico,
+así que gracias por venir.</i>
+
+479
+00:29:25,332 --> 00:29:29,234
+<i>QUEDAN 5 DÍAS Y 17 HORAS
+- Sólo quiero hacerles unas preguntas
+sobre la Constante de Estructura Fina.</i>
+
+480
+00:29:29,536 --> 00:29:31,418
+Me han dicho que podrían
+arrojar algo de luz sobre ello,
+
+481
+00:29:31,420 --> 00:29:32,482
+sobre cómo podría ser usada...
+
+482
+00:29:32,506 --> 00:29:34,835
+...como punto de referencia para
+determinar la inteligencia...
+
+483
+00:29:34,874 --> 00:29:36,741
+...o señalar un lugar en el espacio.
+
+484
+00:29:37,343 --> 00:29:40,773
+El uso de la FSC para
+determinar la inteligencia...
+
+485
+00:29:40,813 --> 00:29:42,346
+...es bastante sencillo,
+
+486
+00:29:42,348 --> 00:29:45,483
+pero usarla para localizar un lugar
+en el espacio, es problemático.
+
+487
+00:29:45,917 --> 00:29:48,780
+Digamos que la FSC es diferente
+en diferentes partes del espacio,
+
+488
+00:29:48,820 --> 00:29:51,589
+de lo que esencialmente
+no hay evidencia.
+
+489
+00:29:51,823 --> 00:29:54,920
+Si la FSC dependiera de
+cosas como la densidad local,
+
+490
+00:29:54,958 --> 00:29:58,357
+y si dos lugares,
+muy lejos el uno del otro...
+
+491
+00:29:58,396 --> 00:30:00,865
+...tuvieran la misma densidad local,
+
+492
+00:30:00,932 --> 00:30:03,500
+también podrían tener la misma FSC.
+
+493
+00:30:03,803 --> 00:30:05,797
+Y si le da ese número a alguien,
+
+494
+00:30:05,837 --> 00:30:07,905
+¿cómo sabrían a qué lugar ir?
+
+495
+00:30:08,573 --> 00:30:11,836
+Pero si tuviéramos más de una,
+¿no podríamos usarlas...
+
+496
+00:30:11,874 --> 00:30:14,679
+...de la misma forma que usamos los
+púlsares para identificar ubicaciones?
+
+497
+00:30:14,845 --> 00:30:16,880
+A una distancia mucho mayor,
+obviamente.
+
+498
+00:30:17,247 --> 00:30:20,513
+La idea de que es diferente en
+diferentes partes del espacio...
+
+499
+00:30:20,552 --> 00:30:22,886
+...no es realmente el foco
+de la investigación ahora.
+
+500
+00:30:26,255 --> 00:30:29,020
+Sabe, tengo una sala llena de
+científicos que no han podido...
+
+501
+00:30:29,059 --> 00:30:30,694
+...explicarme nada.
+
+502
+00:30:34,231 --> 00:30:36,926
+<i>El misterio continúa con
+respecto al objeto visto...</i>
+
+503
+00:30:36,966 --> 00:30:39,863
+<i>...sobre el CVG el martes pasado...</i>
+
+504
+00:30:39,901 --> 00:30:42,466
+<i>...del que la FAA dice que ya
+no está sin identificar,</i>
+
+505
+00:30:42,506 --> 00:30:45,842
+<i>ya que en realidad era
+un avión Gulfstream IV.</i>
+
+506
+00:30:45,942 --> 00:30:49,808
+<i>Reportes de actividad más extraña alrededor
+del momento del avistamiento han aparecido,</i>
+
+507
+00:30:49,847 --> 00:30:53,748
+<i>incluyendo la interrupción generalizada
+de las señales de radio y telefonía celular.</i>
+
+508
+00:30:53,883 --> 00:30:57,014
+<i>Verizon, AT&T y Sprint confirmaron...</i>
+
+509
+00:30:57,053 --> 00:31:00,316
+<i>...interrupciones importantes del
+servicio en el área de Ohio y Kentucky...</i>
+
+510
+00:31:00,356 --> 00:31:04,291
+<i>...cerca del Aeropuerto,
+siendo T-Mobile el menos afectado.</i>
+
+511
+00:31:04,292 --> 00:31:10,441
+<i>QUEDAN 5 DÍAS Y 5 HORAS</i>
+
+512
+00:31:37,224 --> 00:31:38,588
+<i>¿Estuviste abierto el martes pasado?</i>
+
+513
+00:31:38,627 --> 00:31:40,302
+<i>¿Te has enterado de
+lo del Aeropuerto?</i>
+
+514
+00:31:40,326 --> 00:31:42,491
+<i>No, no lo ví, pero me enteré.</i>
+
+515
+00:31:42,529 --> 00:31:44,541
+<i>Y creo que podría haber
+interferido con mi teléfono celular.</i>
+
+516
+00:31:44,565 --> 00:31:46,567
+<i>No dejaba de tener estática.</i>
+
+517
+00:31:51,539 --> 00:31:53,906
+<i>¡Oye! ¿Abriste el martes pasado?</i>
+
+518
+00:32:02,315 --> 00:32:04,477
+Entonces,
+esto fue un OVNI, ¿verdad?
+
+519
+00:32:04,517 --> 00:32:06,818
+Y había extraterrestres en este...
+
+520
+00:32:07,020 --> 00:32:08,755
+...¿cómo crees que eran?
+
+521
+00:32:09,656 --> 00:32:11,396
+¿Te refieres a si
+creo que son como...
+
+522
+00:32:11,397 --> 00:32:13,760
+...pequeñas personas grises
+con grandes ojos negros?
+
+523
+00:32:14,928 --> 00:32:17,764
+- Sí.
+- De acuerdo.
+
+524
+00:32:18,431 --> 00:32:19,631
+Piensa en esto.
+
+525
+00:32:20,966 --> 00:32:22,630
+Puedo tomar estos dos saleros,
+¿verdad?
+
+526
+00:32:22,669 --> 00:32:25,736
+Ponerlos frente a ti y contarlos.
+Uno, dos,
+
+527
+00:32:26,038 --> 00:32:27,535
+porque permanecen en su lugar,
+
+528
+00:32:27,573 --> 00:32:28,602
+¿cierto?
+
+529
+00:32:28,640 --> 00:32:30,302
+Pero si yo fuera de
+un planeta líquido,
+
+530
+00:32:30,342 --> 00:32:33,239
+y no me refiero a un planeta que
+sólo está cubierto de océano,
+
+531
+00:32:33,278 --> 00:32:35,542
+sino uno que está
+fundido hasta el final,
+
+532
+00:32:35,580 --> 00:32:37,343
+en el momento en
+que puse el segundo,
+
+533
+00:32:37,381 --> 00:32:38,917
+- el primero...
+- ¡Se quemará!
+
+534
+00:32:39,116 --> 00:32:41,952
+- No, Lee. El primero...
+- O se iría.
+
+535
+00:32:41,986 --> 00:32:43,515
+Bueno, podría haberse movido.
+
+536
+00:32:46,122 --> 00:32:47,993
+Sabes, te pregunté cómo se verían.
+
+537
+00:32:49,260 --> 00:32:52,898
+Bueno...
+Probablemente parezcan...
+
+538
+00:32:54,231 --> 00:32:57,568
+...algo más allá de lo
+que puedas imaginar.
+
+539
+00:33:02,006 --> 00:33:03,649
+"Encontré algo en la señal. Te diré...
+
+540
+00:33:03,674 --> 00:33:05,775
+...si vienes a la fiesta esta noche".
+
+541
+00:33:06,310 --> 00:33:07,545
+¿Qué fiesta?
+
+542
+00:33:08,011 --> 00:33:10,014
+Probablemente sea eso de Sigma Kai.
+
+543
+00:33:11,081 --> 00:33:12,917
+¿Es... Es Natalie?
+
+544
+00:33:13,000 --> 00:33:15,262
+<i>¿QUÉ ES?</i>
+
+545
+00:33:19,556 --> 00:33:22,058
+9.433 es un número primo.
+
+546
+00:33:22,625 --> 00:33:24,961
+El multiplicador al
+final de la señal.
+
+547
+00:33:25,028 --> 00:33:27,896
+Nueve mil cuatrocientos
+treinta y tres veces 38.
+
+548
+00:33:29,599 --> 00:33:30,676
+Entonces, ¿qué significa eso?
+
+549
+00:33:30,700 --> 00:33:32,142
+Bueno,
+una secuencia de números primos...
+
+550
+00:33:32,166 --> 00:33:34,412
+...podría significar que vienen de
+una forma de vida inteligente,
+
+551
+00:33:34,436 --> 00:33:39,007
+pero uno por sí sólo no
+significa nada necesariamente.
+
+552
+00:33:40,142 --> 00:33:42,911
+- Entonces, ¿vas a ir?
+- ¿A qué?
+
+553
+00:33:43,212 --> 00:33:46,013
+A la fiesta a la que
+acabas de aceptar ir.
+
+554
+00:33:46,682 --> 00:33:48,517
+Nos dirigimos a las ocho.
+
+555
+00:33:51,053 --> 00:33:53,482
+Tienes razón, esto es estúpido.
+No puedo, lo siento.
+
+556
+00:33:53,522 --> 00:33:54,723
+Este es el primero...
+
+557
+00:34:00,461 --> 00:34:02,731
+Envíame un mensaje si
+cambias de opinión.
+
+558
+00:34:53,713 --> 00:34:55,107
+<i>Policía del campus.</i>
+
+559
+00:34:55,147 --> 00:34:57,543
+Sí, hola, acabo de llegar a casa,
+
+560
+00:34:57,583 --> 00:35:00,279
+y alguien ha entrado en mi
+apartamento, de acuerdo.
+
+561
+00:35:00,319 --> 00:35:04,757
+Todas mis cosas están...
+Ay, mierda.
+
+562
+00:35:05,624 --> 00:35:06,991
+Mi webcam está encendida.
+
+563
+00:35:09,628 --> 00:35:12,391
+Hay un ejecutable corriendo
+en los Procesos del Sistema...
+
+564
+00:35:12,431 --> 00:35:15,067
+...y mi webcam estaba encendida.
+Yo no la encendí.
+
+565
+00:35:17,503 --> 00:35:19,038
+¿Podrías tener un virus?
+
+566
+00:35:19,039 --> 00:35:21,166
+<i>DE NATALIE:
+¿A QUE TE REFIERES CON QUE ALGUIEN ENTRÓ?
+¿TE ENCUENTRAS BIEN?</i>
+
+567
+00:35:22,240 --> 00:35:24,741
+No es un virus.
+No se comporta como un virus.
+
+568
+00:35:26,344 --> 00:35:29,547
+¿Alguien entró aquí por la fuerza?
+
+569
+00:35:30,381 --> 00:35:31,581
+Sí.
+
+570
+00:35:31,849 --> 00:35:34,552
+Sólo tengo una pregunta más.
+¿De quién es esto?
+
+571
+00:36:16,047 --> 00:36:21,922
+<i>QUEDAN 4 DÍAS Y 7 HORAS</i>
+
+572
+00:36:23,866 --> 00:36:25,863
+Había un ejecutable
+corriendo en segundo plano...
+
+573
+00:36:25,901 --> 00:36:27,630
+...y no tenía ni idea de lo que era.
+
+574
+00:36:27,670 --> 00:36:29,332
+Intenté reformatear la computadora,
+
+575
+00:36:29,371 --> 00:36:30,668
+pero apareció de nuevo.
+
+576
+00:36:30,706 --> 00:36:32,268
+También estaba en la
+computadora de Lee.
+
+577
+00:36:32,307 --> 00:36:33,903
+<i>Hola, deja un mensaje.</i>
+
+578
+00:36:33,943 --> 00:36:36,620
+- Ví algo en el monitor de actividad.
+- Sigue sin responder.
+
+579
+00:36:36,644 --> 00:36:37,789
+Parece que alguien estaba...
+
+580
+00:36:37,813 --> 00:36:39,981
+Había intentado
+cambiar el tamaño de...
+
+581
+00:36:44,386 --> 00:36:48,822
+Veintiséis, veintitrés,
+no tienen otros divisores...
+
+582
+00:36:49,290 --> 00:36:51,793
+...que no sean 43 y 61, ¿verdad?
+
+583
+00:36:53,728 --> 00:36:55,596
+Ambos son primos.
+
+584
+00:37:00,935 --> 00:37:05,172
+Así que, si cambio el tamaño
+de la ventana 61 por 43...
+
+585
+00:37:06,940 --> 00:37:08,142
+¡Es una cuadrícula!
+
+586
+00:37:08,842 --> 00:37:12,012
+¡Todos los puntos alineados!
+¿Por qué no ví esto antes?
+
+587
+00:37:12,279 --> 00:37:15,577
+Querían que supiéramos que
+2.623 significaba algo,
+
+588
+00:37:15,616 --> 00:37:17,216
+como la señal de Arecibo.
+
+589
+00:37:18,050 --> 00:37:19,829
+La señal que Frank Drake
+y Carl Sagan...
+
+590
+00:37:19,853 --> 00:37:22,616
+...mandaron al espacio en los años '70,
+¿verdad?
+
+591
+00:37:22,656 --> 00:37:24,891
+Ese era un número
+semi-primo también.
+
+592
+00:37:26,692 --> 00:37:29,228
+Tenemos que irnos.
+El panel de discusión del Profesor Magg,
+
+593
+00:37:29,462 --> 00:37:30,663
+es hoy.
+
+594
+00:37:32,865 --> 00:37:38,004
+Nueve cuatro tres, tres veces 38.
+Nueve cuatro tres, tres veces 22.
+
+595
+00:37:38,471 --> 00:37:40,206
+¿Qué significan estás dos líneas?
+
+596
+00:37:42,909 --> 00:37:46,845
+Me pregunto si tienen algo que ver
+con la Constante de Estructura Fina.
+
+597
+00:37:51,580 --> 00:37:57,841
+<i>QUEDAN 3 DÍAS Y 19 HORAS</i>
+
+598
+00:38:04,329 --> 00:38:06,593
+¿Alguien puede explicarme
+cómo se puede usar esto...
+
+599
+00:38:06,631 --> 00:38:08,631
+...para determinar a la inteligencia?
+
+600
+00:38:08,967 --> 00:38:11,634
+¿Además de localizar
+a un lugar en el espacio?
+
+601
+00:38:14,973 --> 00:38:18,375
+¿Cómo es que no sabemos todo lo que
+hay que saber sobre este número?
+
+602
+00:38:18,876 --> 00:38:20,244
+¿Gente?
+
+603
+00:38:20,511 --> 00:38:22,940
+Les garantizo que si este
+fuera el Proyecto Manhattan...
+
+604
+00:38:22,980 --> 00:38:25,843
+...o todos estuvieran intentando
+descifrar la máquina Enigma,
+
+605
+00:38:25,883 --> 00:38:28,280
+las cosas serían un
+poco diferentes aquí.
+
+606
+00:38:28,319 --> 00:38:31,287
+Así que, voy a tratar de poner esto
+en un poco de perspectiva para ustedes.
+
+607
+00:38:34,357 --> 00:38:36,392
+Diez a los dieciséis
+vatios de energía.
+
+608
+00:38:38,028 --> 00:38:40,758
+Sé que todos conocen
+la escala de Kardashev,
+
+609
+00:38:40,797 --> 00:38:43,665
+civilizaciones Tipo I, Tipo II,
+Tipo III...
+
+610
+00:38:44,400 --> 00:38:48,498
+El Tipo I es una civilización global
+que controla un nivel de energía...
+
+611
+00:38:48,538 --> 00:38:51,341
+...aproximadamente equivalente
+a toda la energía solar...
+
+612
+00:38:51,374 --> 00:38:53,109
+...golpeando la
+superficie del planeta.
+
+613
+00:38:53,476 --> 00:38:57,280
+Diez a los dieciséis
+o diecisiete vatios.
+
+614
+00:39:19,950 --> 00:39:22,779
+El tipo II controla toda
+la energía de una estrella...
+
+615
+00:39:22,819 --> 00:39:24,622
+...y el Tipo III es galáctica.
+
+616
+00:39:26,923 --> 00:39:31,428
+Ahora mismo, nosotros
+estamos en un Tipo 0.7.
+
+617
+00:39:31,995 --> 00:39:35,158
+Nos estamos convirtiendo
+en una civilización global,
+
+618
+00:39:35,198 --> 00:39:36,995
+pero aún no hemos
+llegado a ese punto.
+
+619
+00:39:37,034 --> 00:39:43,373
+Controlamos... Aproximadamente
+de 10 a 13 vatios de energía.
+
+620
+00:39:43,506 --> 00:39:46,576
+Ahora, científicos como ustedes,
+
+621
+00:39:46,875 --> 00:39:50,173
+han calculado que posiblemente
+podríamos hacer la transición...
+
+622
+00:39:50,213 --> 00:39:53,482
+...a un Tipo I, en los próximos
+cien años más o menos,
+
+623
+00:39:54,183 --> 00:39:56,318
+si no nos destruimos a
+nosotros mismos primero.
+
+624
+00:39:58,120 --> 00:40:01,824
+Deberíamos ver evidencia de
+civilizaciones Tipo I, Tipo II, Tipo III...
+
+625
+00:40:01,924 --> 00:40:05,222
+...en todas partes del Universo,
+si es que existieran,
+
+626
+00:40:05,260 --> 00:40:07,362
+¿pero qué hemos
+encontrado hasta ahora?
+
+627
+00:40:07,463 --> 00:40:10,566
+Nada, lo que me hace pensar que...
+
+628
+00:40:11,400 --> 00:40:14,297
+...o es muy raro o imposible...
+
+629
+00:40:14,337 --> 00:40:17,300
+...dar el primer paso para
+convertirse en un Tipo I,
+
+630
+00:40:17,340 --> 00:40:19,802
+pero lo que sea,
+o quien sea, que apareció...
+
+631
+00:40:19,841 --> 00:40:21,576
+...en el CVG el otro día,
+
+632
+00:40:22,844 --> 00:40:25,146
+viajó grandes distancias
+para llegar aquí.
+
+633
+00:40:26,247 --> 00:40:28,544
+Tienen un dominio de los
+viajes espaciales que,
+
+634
+00:40:28,583 --> 00:40:30,885
+bueno, ni siquiera podemos
+empezar a entender.
+
+635
+00:40:32,286 --> 00:40:35,188
+Lo más probable es que ya
+hayan dado ese primer paso,
+
+636
+00:40:35,457 --> 00:40:36,858
+tal vez incluso el segundo.
+
+637
+00:40:39,260 --> 00:40:41,323
+Y tenemos que averiguar
+cómo lo hicieron...
+
+638
+00:40:41,363 --> 00:40:42,390
+...y aprender de ello...
+
+639
+00:40:42,430 --> 00:40:44,631
+...porque no sé ustedes, pero...
+
+640
+00:40:44,965 --> 00:40:47,200
+Estoy bastante seguro de que
+no podemos hacerlo solos.
+
+641
+00:41:01,481 --> 00:41:03,551
+<i>Son las ocho en punto,
+¿has intentado llamar a Lee?</i>
+
+642
+00:41:03,582 --> 00:41:05,351
+Va a estar bien.
+
+643
+00:41:05,585 --> 00:41:08,063
+En el momento en que te sentaste,
+tenías la computadora abierta...
+
+644
+00:41:08,087 --> 00:41:09,955
+...¡y estabas trabajando
+en esa mierda!
+
+645
+00:41:10,322 --> 00:41:12,400
+Apuesto a que te olvidaste
+totalmente de lo de mañana.
+
+646
+00:41:12,424 --> 00:41:15,521
+Vas a tomar la práctica del GRE
+a las 9:00, yo te llevo.
+
+647
+00:41:15,561 --> 00:41:18,592
+Ahora, ¿podrías por favor...
+Podrías venir conmigo...
+
+648
+00:41:18,631 --> 00:41:20,526
+...porque hay algo que
+quiero mostrarte?
+
+649
+00:41:20,566 --> 00:41:22,029
+Derek, me voy a casa.
+
+650
+00:41:22,067 --> 00:41:23,802
+No dormí nada anoche.
+
+651
+00:41:23,901 --> 00:41:25,638
+Estoy segura de que Lee tampoco.
+
+652
+00:41:26,037 --> 00:41:27,533
+¿Y si lo echan de la escuela?
+
+653
+00:41:27,573 --> 00:41:29,742
+Su padre es un gran
+benefactor de la UC.
+
+654
+00:41:32,277 --> 00:41:34,679
+Bien, ¿vendrás conmigo? ¿Por favor?
+
+655
+00:41:45,456 --> 00:41:46,791
+Por aquí.
+
+656
+00:41:53,164 --> 00:41:57,769
+De acuerdo, entonces si esta es la
+distancia entre el Sol y la Tierra,
+
+657
+00:41:58,301 --> 00:42:00,972
+¿a qué distancia crees que está
+la siguiente estrella más cercana?
+
+658
+00:42:01,238 --> 00:42:02,706
+¿Próxima Centauri?
+
+659
+00:42:03,507 --> 00:42:04,708
+¿20 pies?
+
+660
+00:42:06,143 --> 00:42:07,344
+¿Ves, 71?
+
+661
+00:42:08,512 --> 00:42:11,648
+Alrededor del doble de
+esa distancia, 4.3 millas.
+
+662
+00:42:12,482 --> 00:42:14,016
+Ahora, si esa es nuestra escala,
+
+663
+00:42:14,384 --> 00:42:16,687
+¿qué tan grande crees
+que sea la galaxia?
+
+664
+00:42:19,623 --> 00:42:22,225
+Tendrías que seguir
+caminando en esa dirección...
+
+665
+00:42:22,693 --> 00:42:25,996
+...hasta que vuelvas aquí,
+alrededor de todo el mundo,
+
+666
+00:42:26,262 --> 00:42:28,497
+y luego hazlo tres veces más.
+
+667
+00:42:29,231 --> 00:42:30,833
+Y eso es sólo nuestra galaxia.
+
+668
+00:42:31,301 --> 00:42:35,064
+Hay al menos 100 mil millones
+de otras galaxias ahí afuera.
+
+669
+00:42:35,104 --> 00:42:37,373
+Derek,
+¿sabes por qué hice ese panel hoy?
+
+670
+00:42:39,007 --> 00:42:42,640
+Porque vivo en la Tierra. Y necesito
+estar bien con el Profesor Magg.
+
+671
+00:42:42,678 --> 00:42:45,513
+Así me dará una
+recomendación para el posgrado.
+
+672
+00:42:46,181 --> 00:42:48,343
+¿Cuál es tu plan?
+¿Qué estás haciendo?
+
+673
+00:42:48,383 --> 00:42:51,514
+Porque parece que lo único
+que te importa es esa señal.
+
+674
+00:42:51,753 --> 00:42:53,822
+Es lo único que me importa.
+
+675
+00:43:02,630 --> 00:43:04,966
+Cuando era niño, ví algo.
+
+676
+00:43:08,436 --> 00:43:11,806
+Estaba en el comedor
+donde trabajaba mi mamá...
+
+677
+00:43:15,710 --> 00:43:19,580
+<i>...y, ví estas luces afuera.</i>
+
+678
+00:43:20,715 --> 00:43:24,685
+<i>No como una luz de helicóptero,
+o un avión, o lo que sea.</i>
+
+679
+00:43:26,453 --> 00:43:31,357
+Quiero decir, ellas...
+Se estaban moviendo juntas.
+
+680
+00:43:33,226 --> 00:43:35,289
+Y no era como un video granulado...
+
+681
+00:43:35,328 --> 00:43:36,764
+...donde no puedes ver nada.
+
+682
+00:43:37,498 --> 00:43:38,764
+Yo lo ví.
+
+683
+00:43:41,535 --> 00:43:44,971
+<i>Traté de decírselo,
+pero no me escuchó.</i>
+
+684
+00:43:48,441 --> 00:43:50,076
+<i>¿Qué se suponía que debía hacer?</i>
+
+685
+00:43:50,377 --> 00:43:51,711
+Creerme.
+
+686
+00:43:53,513 --> 00:43:55,081
+Hacer algo.
+
+687
+00:43:57,215 --> 00:43:59,952
+- No lo sé.
+- Ponte en su lugar.
+
+688
+00:44:00,754 --> 00:44:03,788
+Ya sabes, que tu hijo empieza a
+hablar de extraterrestres.
+
+689
+00:44:07,526 --> 00:44:09,061
+¿Sabes lo que pienso?
+
+690
+00:44:10,296 --> 00:44:12,030
+Creo que no le importaba.
+
+691
+00:44:15,734 --> 00:44:17,769
+De acuerdo,
+así que tienes un peso encima.
+
+692
+00:44:18,603 --> 00:44:21,873
+No te da derecho a tratar
+a los demás como mierda.
+
+693
+00:44:28,513 --> 00:44:30,115
+Pasan cientos de años...
+
+694
+00:44:31,683 --> 00:44:34,618
+...y la gente hace pequeñas,
+minúsculas mejoras.
+
+695
+00:44:35,819 --> 00:44:39,857
+Y luego hay una oportunidad
+de dar un gran salto adelante.
+
+696
+00:44:40,291 --> 00:44:42,893
+Como con la relatividad,
+o ir a la luna.
+
+697
+00:44:44,728 --> 00:44:46,597
+Cuando es tu semana
+de los finales,
+
+698
+00:44:46,798 --> 00:44:48,694
+te aíslas de todo el mundo.
+
+699
+00:44:48,732 --> 00:44:52,002
+Vas a la biblioteca,
+bebes 100 latas de Red Bull.
+
+700
+00:44:52,570 --> 00:44:54,666
+No hablas con nadie
+durante cuatro días,
+
+701
+00:44:54,706 --> 00:44:57,974
+porque sabes que
+todo depende de ello.
+
+702
+00:44:58,675 --> 00:45:00,643
+Esta es mi semana de finales.
+
+703
+00:45:02,412 --> 00:45:05,415
+¿Cuáles son las preguntas
+más importantes del mundo?
+
+704
+00:45:06,149 --> 00:45:07,583
+"¿Hay un Dios?"
+
+705
+00:45:09,151 --> 00:45:10,920
+"¿Qué pasa cuando morimos?"
+
+706
+00:45:11,722 --> 00:45:15,992
+Y...
+"¿Estamos solos en el Universo?"
+
+707
+00:45:18,829 --> 00:45:21,931
+Si alguien responde a
+alguna de esas preguntas,
+
+708
+00:45:22,632 --> 00:45:24,599
+lo cambiaría todo.
+
+709
+00:45:45,487 --> 00:45:48,156
+Nunca estamos tan
+solos como creemos.
+
+710
+00:46:06,206 --> 00:46:09,943
+Oye, hemos...
+Hemos estado tratando de llamarte.
+
+711
+00:46:10,811 --> 00:46:12,011
+El teléfono está muerto.
+
+712
+00:46:13,713 --> 00:46:15,510
+¿Qué, te pusieron una multa o qué?
+
+713
+00:46:17,785 --> 00:46:20,854
+¿No te echaran de la escuela,
+cierto?
+
+714
+00:46:31,396 --> 00:46:35,801
+Lee, yo...
+No sabía que eso estaba ahí,
+
+715
+00:46:36,602 --> 00:46:39,800
+pero, creo que alguien monitorea
+nuestras computadoras.
+
+716
+00:46:39,838 --> 00:46:41,039
+¿Quién?
+
+717
+00:46:41,808 --> 00:46:44,176
+¿Qué carajos va a hacer
+la Policía al respecto?
+
+718
+00:46:44,444 --> 00:46:47,813
+Correcto. Probablemente
+debería haber llamado al FBI.
+
+719
+00:46:48,715 --> 00:46:52,117
+Así que básicamente,
+me metí en problemas por nada.
+
+720
+00:46:57,221 --> 00:46:59,585
+Casi lo descubrimos, ¿de acuerdo?
+
+721
+00:46:59,624 --> 00:47:02,727
+Si lo pones en una cuadrícula,
+43 por 61,
+
+722
+00:47:03,427 --> 00:47:05,163
+tiene mucho más sentido.
+
+723
+00:47:06,665 --> 00:47:08,461
+Y hay dos líneas en ella...
+
+724
+00:47:08,499 --> 00:47:10,701
+...y creo que podrían ser coordenadas.
+
+725
+00:47:20,343 --> 00:47:22,079
+- ¿Me prestás tu auto?
+- No.
+
+726
+00:47:22,781 --> 00:47:24,409
+¿Puedes llevarme al
+Aeropuerto entonces?
+
+727
+00:47:24,447 --> 00:47:27,812
+¡Viejo! Tengo exámenes.
+¿Tú no?
+
+728
+00:47:27,852 --> 00:47:32,022
+El martes, pero Dave Ellison
+tiene que ver esto.
+
+729
+00:47:32,522 --> 00:47:33,690
+¿Y luego qué?
+
+730
+00:47:33,990 --> 00:47:35,920
+¿Se va a desmoronar
+y admitirlo todo?
+
+731
+00:47:35,960 --> 00:47:37,861
+No veo cómo pueda negarlo.
+
+732
+00:47:39,930 --> 00:47:41,630
+¿No puedes tomar un autobús?
+
+733
+00:47:41,831 --> 00:47:44,696
+La única forma de atraparlo es
+entrando o saliendo del trabajo.
+
+734
+00:47:44,734 --> 00:47:46,597
+Y si no puedo entrar en
+el grupo de empleados,
+
+735
+00:47:46,635 --> 00:47:48,305
+iba a seguirlo.
+
+736
+00:47:48,637 --> 00:47:49,838
+¿A su casa?
+
+737
+00:47:52,675 --> 00:47:53,871
+Esta es la última vez.
+
+738
+00:47:53,909 --> 00:47:56,612
+Nunca más te pediré nada.
+
+739
+00:49:16,590 --> 00:49:17,757
+¡Ese es él!
+
+740
+00:49:20,133 --> 00:49:22,547
+<i>DE NATALIE:
+¿A QUE HORAS LLEGAS AQUÍ?</i>
+
+741
+00:49:27,565 --> 00:49:29,402
+- ¡Ve, viejo!
+- Sí.
+
+742
+00:49:29,501 --> 00:49:31,035
+¡Antes de que se escape!
+
+743
+00:49:31,037 --> 00:49:33,449
+<i>DE NATALIE:
+LO DEL GRE ES EN MEDIA HORA.</i>
+
+744
+00:49:47,118 --> 00:49:48,719
+¿Señor Ellison?
+
+745
+00:49:48,921 --> 00:49:51,066
+¿Sabía que había un mensaje
+codificado en la grabación de la Torre?
+
+746
+00:49:51,090 --> 00:49:52,784
+- ¿Qué?
+- En la grabación de la Torre.
+
+747
+00:49:52,824 --> 00:49:55,454
+Sonaba a interferencia,
+pero en realidad era una señal.
+
+748
+00:49:55,492 --> 00:49:56,888
+Lo siento. ¿Quién eres?
+
+749
+00:49:56,928 --> 00:49:58,806
+Soy Derek. Hablamos por
+teléfono la semana pasada.
+
+750
+00:49:58,830 --> 00:50:01,560
+¿Disculpen? ¿Este es el lote a largo plazo?
+Creo que estoy perdido.
+
+751
+00:50:01,598 --> 00:50:04,062
+Usted dio una conferencia de prensa
+a las cinco de ese día.
+
+752
+00:50:04,102 --> 00:50:07,566
+Lo ví en la tele y dijo que
+había entrevistado a todo el mundo.
+
+753
+00:50:07,604 --> 00:50:09,001
+¿Lo hizo usted mismo?
+
+754
+00:50:09,040 --> 00:50:10,308
+¿Qué tan a fondo fue?
+
+755
+00:50:10,375 --> 00:50:12,104
+¿Fueron cinco minutos
+o dos horas o...?
+
+756
+00:50:12,142 --> 00:50:13,905
+- No lo sé...
+- Entonces, ¿no lo hizo?
+
+757
+00:50:13,945 --> 00:50:15,779
+- No me dijo nada...
+- ¿Quién?
+
+758
+00:50:16,079 --> 00:50:17,843
+Entonces, ¿sólo había un tipo?
+
+759
+00:50:17,881 --> 00:50:20,478
+¿Y a cuánta gente entrevistó?
+Digo, sé sobre ocho...
+
+760
+00:50:20,516 --> 00:50:22,829
+...del artículo de noticias y no
+podría haber empezado hasta...
+
+761
+00:50:22,853 --> 00:50:25,350
+- ¿Hay algún problema aquí?
+- A las 3:30 o 4:00 como mínimo.
+
+762
+00:50:25,390 --> 00:50:27,934
+Así que si había un tipo,
+y cada uno duraba como media hora,
+
+763
+00:50:27,958 --> 00:50:29,723
+y hubo ocho testigos oculares,
+
+764
+00:50:29,725 --> 00:50:32,490
+no veo cómo pudo empezar una
+conferencia de prensa a las cinco.
+
+765
+00:50:32,528 --> 00:50:33,930
+¿Hay algún problema aquí?
+
+766
+00:50:34,564 --> 00:50:36,109
+Hablamos con todos
+ellos un poco antes...
+
+767
+00:50:36,133 --> 00:50:38,863
+Dijo que: "Ese día entrevistamos
+a todos los testigos".
+
+768
+00:50:38,901 --> 00:50:40,485
+Las entrevistas reales
+no tuvieron lugar...
+
+769
+00:50:40,486 --> 00:50:41,580
+¡Pero usted no las hizo!
+
+770
+00:50:41,604 --> 00:50:44,039
+¿Sabes cuántas amenazas
+recibe el Aeropuerto cada día?
+
+771
+00:50:44,074 --> 00:50:46,137
+Si no es alguien amenazando
+con volar un avión,
+
+772
+00:50:46,175 --> 00:50:48,805
+se arman con cortadores de cajas,
+o secuestradores,
+
+773
+00:50:48,843 --> 00:50:50,908
+o dispararan a la gente en la terminal,
+lo que sea.
+
+774
+00:50:50,947 --> 00:50:52,776
+En medio de todo esto,
+
+775
+00:50:52,815 --> 00:50:54,426
+tengo algunos trabajadores
+de mantenimiento que dicen...
+
+776
+00:50:54,450 --> 00:50:56,780
+...que vieron algo cerca de las pistas,
+pero se fue,
+
+777
+00:50:56,819 --> 00:50:59,414
+así que comprobamos la vigilancia.
+No hay indicios de ello.
+
+778
+00:50:59,454 --> 00:51:01,400
+- La Torre no vio nada.
+- No pudieron haber...
+
+779
+00:51:01,424 --> 00:51:02,800
+Entonces,
+¿qué se supone que hagamos?
+
+780
+00:51:02,825 --> 00:51:05,088
+¿Emitir una advertencia de
+no volar a tus alienígenas?
+
+781
+00:51:05,126 --> 00:51:06,804
+¿Intentar convencer a la
+Fuerza Aérea de que se apure...
+
+782
+00:51:06,828 --> 00:51:09,431
+...para derribar algo que no
+podemos encontrar en el radar?
+
+783
+00:51:09,597 --> 00:51:10,626
+¿Cerrar el Aeropuerto...
+
+784
+00:51:10,664 --> 00:51:12,128
+...y que la gente pierda sus vuelos...
+
+785
+00:51:12,168 --> 00:51:14,178
+...por algo que la mayoría de
+la gente no cree que existe?
+
+786
+00:51:14,202 --> 00:51:16,131
+Aunque la gente de la
+Torre dijera que vio...
+
+787
+00:51:16,171 --> 00:51:19,035
+- ¡No vieron nada!
+- Tiene ocho descripciones independientes.
+
+788
+00:51:19,074 --> 00:51:21,170
+- De sus propios empleados...
+- ¿Usted lo vio?
+
+789
+00:51:21,209 --> 00:51:22,871
+Hicimos una
+investigación a fondo...
+
+790
+00:51:22,911 --> 00:51:25,089
+- ¡Las entrevistas fueron formales!
+- Encontramos que era un Gulfstream IV.
+
+791
+00:51:25,113 --> 00:51:27,425
+- ¡Revise a la Torre! Con detalle.
+- Coincide con lo que vieron.
+
+792
+00:51:27,449 --> 00:51:29,192
+- ¿Cómo lo supieron?
+- Lo que los demás vieron.
+
+793
+00:51:29,216 --> 00:51:32,186
+- ¿Cómo lo sabrían?
+- ¡Porque es lo que les dije que dijeran!
+
+794
+00:51:36,724 --> 00:51:38,459
+Los quiero fuera de aquí.
+
+795
+00:51:47,935 --> 00:51:50,069
+Natalie, él lo admitió.
+
+796
+00:51:50,169 --> 00:51:52,239
+Dave admitió que fue
+un encubrimiento.
+
+797
+00:51:55,908 --> 00:51:58,544
+- ¿Has oído lo que he dicho?
+- Sí.
+
+798
+00:52:00,780 --> 00:52:02,882
+¿Estás...? ¿Estás enfadada conmigo?
+
+799
+00:52:03,950 --> 00:52:06,284
+¿Qué necesitas, Derek?
+¿Notas de estudio?
+
+800
+00:52:06,686 --> 00:52:07,881
+¿Qué? No.
+
+801
+00:52:07,919 --> 00:52:09,388
+¿Entonces, por qué estás aquí?
+
+802
+00:52:09,622 --> 00:52:10,784
+Vine aquí para contarte esto...
+
+803
+00:52:10,822 --> 00:52:13,125
+...porque no contestás tu teléfono.
+
+804
+00:52:13,760 --> 00:52:15,487
+¿Entiendes lo enorme que es esto?
+
+805
+00:52:15,527 --> 00:52:17,023
+¡Me perdí el GRE por tu culpa!
+
+806
+00:52:17,063 --> 00:52:18,826
+¡La práctica del GRE!
+
+807
+00:52:18,865 --> 00:52:22,300
+Derek, si tuvieras la
+oportunidad de rehacer las cosas...
+
+808
+00:52:23,036 --> 00:52:25,641
+...y todas las circunstancias
+fueran las mismas,
+
+809
+00:52:25,643 --> 00:52:27,472
+¿todavía me habrías dejado allí?
+
+810
+00:52:31,043 --> 00:52:32,544
+Eso es lo que yo pensaba.
+
+811
+00:52:33,278 --> 00:52:36,113
+Mira, ¿qué tengo que
+hacer para arreglar esto?
+
+812
+00:52:36,782 --> 00:52:40,918
+No puedes, ¿de acuerdo?
+Tuviste una decisión y ya la tomaste.
+
+813
+00:52:44,687 --> 00:52:45,889
+¿Natalie?
+
+814
+00:53:32,569 --> 00:53:36,037
+<i>No te quedarás solo.
+Lo sabes, ¿verdad?</i>
+
+815
+00:53:56,992 --> 00:53:59,261
+<i>¿Crees que es algún tipo de señal?</i>
+
+816
+00:54:46,338 --> 00:54:47,740
+¡Ay, mierda!
+
+817
+00:55:40,390 --> 00:55:41,692
+¡Vamos!
+
+818
+00:56:06,816 --> 00:56:08,216
+¿Hola?
+
+819
+00:56:08,218 --> 00:56:10,820
+<i>¿Puedo hablar con la
+Profesora Hendricks, por favor?</i>
+
+820
+00:56:11,052 --> 00:56:12,316
+¿Quién habla?
+
+821
+00:56:12,355 --> 00:56:16,225
+<i>Soy Derek.
+Estoy en una de sus clases.</i>
+
+822
+00:56:18,294 --> 00:56:21,162
+Es Derek.
+Dice que es un estudiante.
+
+823
+00:56:27,103 --> 00:56:30,839
+¿Derek?
+¿Cómo conseguiste este número?
+
+824
+00:56:31,072 --> 00:56:32,902
+<i>Sé que es tarde y no
+debería estar aquí,</i>
+
+825
+00:56:32,941 --> 00:56:34,610
+<i>- pero tengo algo...
+- ¿Aquí?</i>
+
+826
+00:56:35,977 --> 00:56:38,154
+Hay números a los que puedes llamar
+donde profesionales capacitados...
+
+827
+00:56:38,178 --> 00:56:39,990
+- ... están disponibles las 24 horas...
+- Es la mejor...
+
+828
+00:56:40,014 --> 00:56:42,425
+- ¡Es la mejor matemática que conozco!
+- Para lidiar con este asunto.
+
+829
+00:56:42,449 --> 00:56:45,253
+Esto no es un problema de libros
+de texto de mierda, ¿de acuerdo?
+
+830
+00:56:45,420 --> 00:56:48,790
+Esto es más complicado que cualquier
+cosa que haya visto antes.
+
+831
+00:56:48,821 --> 00:56:52,327
+Y si estoy en lo cierto, tengo hasta
+las tres de mañana para averiguarlo.
+
+832
+00:56:53,161 --> 00:56:55,194
+<i>¿De dónde ha salido esto?</i>
+
+833
+00:56:55,330 --> 00:56:57,230
+La radio de la Torre
+en un Aeropuerto.
+
+834
+00:56:58,533 --> 00:57:00,802
+Becca, ¿está todo bien?
+
+835
+00:57:01,268 --> 00:57:03,270
+Sí. Vuelve a la cama.
+
+836
+00:57:04,004 --> 00:57:05,272
+Sólo será un minuto.
+
+837
+00:57:06,540 --> 00:57:08,135
+Disculpen si los desperté.
+
+838
+00:57:08,175 --> 00:57:09,509
+No, no lo hiciste.
+
+839
+00:57:13,781 --> 00:57:16,782
+Sabes que hubo un hombre
+que vivió hace mucho tiempo,
+
+840
+00:57:16,916 --> 00:57:19,217
+un hombre brillante, un inventor.
+
+841
+00:57:21,522 --> 00:57:23,757
+Se llevó el crédito por el
+trabajo de otras personas.
+
+842
+00:57:24,290 --> 00:57:26,287
+Realizó experimentos peligrosos...
+
+843
+00:57:26,325 --> 00:57:29,128
+...con radiación, que le costó
+a su asistente sus brazos.
+
+844
+00:57:29,896 --> 00:57:32,092
+Incluso ayudó a crear
+la silla eléctrica,
+
+845
+00:57:32,131 --> 00:57:34,427
+y la usó para matar a alguien
+con el fin de probar...
+
+846
+00:57:34,467 --> 00:57:38,371
+...que la tecnología de su
+competidor era peligrosa.
+
+847
+00:57:41,541 --> 00:57:43,376
+Su nombre era Thomas Edison.
+
+848
+00:57:46,279 --> 00:57:48,880
+Me pareces esa clase de persona,
+Derek.
+
+849
+00:57:50,483 --> 00:57:53,318
+No me malinterpretes,
+me gusta la electricidad,
+
+850
+00:57:53,351 --> 00:57:55,214
+y el mundo necesita gente así,
+
+851
+00:57:55,252 --> 00:57:59,094
+pero, ciertamente no me
+gustaría ser su amiga.
+
+852
+00:58:01,426 --> 00:58:03,328
+Lo siento, ¿podrías sentarte?
+
+853
+00:58:08,833 --> 00:58:10,901
+¿Dijiste que esto vino
+de una radio de la Torre?
+
+854
+00:58:11,000 --> 00:58:12,236
+Sí.
+
+855
+00:58:12,437 --> 00:58:14,348
+Hubo algo sobre el
+Aeropuerto la semana pasada.
+
+856
+01:00:22,340 --> 01:00:23,842
+Sí, me enteré de eso.
+
+857
+01:00:24,442 --> 01:00:28,913
+Creo que esto es una señal de esa,
+aeronave.
+
+858
+01:00:31,849 --> 01:00:35,419
+¿Sabes qué es lo que nunca he entendido
+de los teóricos de la conspiración?
+
+859
+01:00:35,885 --> 01:00:38,170
+Digamos que estacionaste
+tu auto en el mismo lugar,
+
+860
+01:00:38,172 --> 01:00:39,816
+todos los días fuera de la escuela.
+
+861
+01:00:39,856 --> 01:00:42,526
+- No tengo un auto.
+- Digamos que sí.
+
+862
+01:00:43,394 --> 01:00:46,595
+Y digamos que lo estacionaste en
+el mismo lugar todos los días.
+
+863
+01:00:46,597 --> 01:00:49,960
+Y entonces un día,
+saliste y tu auto no estaba allí,
+
+864
+01:00:49,998 --> 01:00:52,669
+y en su lugar,
+había un cono naranja.
+
+865
+01:00:53,303 --> 01:00:55,801
+¿Asumirías automáticamente
+que tu auto se habría convertido...
+
+866
+01:00:55,839 --> 01:00:58,869
+...en un cono naranja?
+¿O asumirías que...
+
+867
+01:00:58,908 --> 01:01:00,352
+- Profesora...
+- ... ha sido remolcado, o...
+
+868
+01:01:00,376 --> 01:01:02,388
+...que accidentalmente estacionaste
+en un lugar diferente?
+
+869
+01:01:02,412 --> 01:01:04,681
+No veo qué tiene que
+ver eso con nada.
+
+870
+01:01:05,415 --> 01:01:07,950
+No saltas automáticamente...
+
+871
+01:01:07,983 --> 01:01:10,452
+...a las explicaciones más extremas.
+
+872
+01:01:11,186 --> 01:01:14,384
+Primero analizas las razonables.
+
+873
+01:01:14,423 --> 01:01:17,224
+¡Lo he hecho, obviamente!
+
+874
+01:01:18,226 --> 01:01:21,962
+Y nada de lo que pasó en el
+Aeropuerto tiene sentido.
+
+875
+01:01:23,565 --> 01:01:24,833
+Para nada.
+
+876
+01:01:26,868 --> 01:01:28,737
+¿Tienes la grabación de la Torre?
+
+877
+01:01:29,438 --> 01:01:31,835
+<i>No, al Sur,
+junto a ustedes en la Torre.</i>
+
+878
+01:01:31,873 --> 01:01:33,842
+<i>Altitud tal vez de 2.700 pies...</i>
+
+879
+01:01:35,910 --> 01:01:38,344
+<i>No veo nada,
+pero echaré un vistazo.</i>
+
+880
+01:01:38,980 --> 01:01:40,241
+<i>¿Lo está viendo ahora?</i>
+
+881
+01:01:40,281 --> 01:01:42,583
+<i>- Sí, no se mueve...
+- No.</i>
+
+882
+01:01:43,084 --> 01:01:45,804
+Las intensidades de la señal son
+diferentes en los distintos canales.
+
+883
+01:01:47,021 --> 01:01:50,064
+La más fuerte es en
+operaciones American Ground,
+
+884
+01:01:50,066 --> 01:01:51,424
+y luego en la Torre,
+
+885
+01:01:52,259 --> 01:01:54,327
+y luego la más
+baja es en United.
+
+886
+01:02:02,636 --> 01:02:07,135
+Bien.
+La de United está en 131.075 MHz,
+
+887
+01:02:07,173 --> 01:02:10,310
+la Torre está a 360.85,
+
+888
+01:02:10,677 --> 01:02:14,848
+American es a 460.675.
+
+889
+01:02:17,450 --> 01:02:20,018
+Se hace más fuerte a medida
+que aumenta la frecuencia.
+
+890
+01:02:25,124 --> 01:02:26,425
+Los teléfonos.
+
+891
+01:02:29,251 --> 01:02:31,937
+<i>ENCONTRAR "FRECUENCIAS DE CELULAR"</i>
+
+892
+01:02:33,465 --> 01:02:37,164
+T-Mobile es de 700 a
+1.700 MHz y superior.
+
+893
+01:02:37,202 --> 01:02:40,372
+El resto son 800, 850...
+
+894
+01:02:45,611 --> 01:02:47,813
+Todas las portadoras
+tenían interferencias...
+
+895
+01:02:47,979 --> 01:02:51,449
+...excepto por T-Mobile
+para algunas llamadas.
+
+896
+01:02:52,316 --> 01:02:55,820
+Así que entre 700 y... Gracias...
+
+897
+01:02:55,987 --> 01:02:58,588
+1.700 MHz, se detuvo.
+
+898
+01:03:06,631 --> 01:03:09,961
+Espere, el SETI dijo que
+deberías usar 1.420 MHz...
+
+899
+01:03:10,000 --> 01:03:11,612
+...cuando estás enviando una señal,
+porque tiene...
+
+900
+01:03:11,636 --> 01:03:14,567
+...la misma frecuencia de radiación
+que el Hidrógeno neutro,
+
+901
+01:03:14,605 --> 01:03:17,706
+y el Hidrógeno es el elemento
+más común en el Universo.
+
+902
+01:03:18,441 --> 01:03:21,778
+Cualquier forma de vida
+inteligente sabría que es especial.
+
+903
+01:03:22,279 --> 01:03:25,614
+Así que, tal vez transmiten
+a todas las frecuencias...
+
+904
+01:03:27,184 --> 01:03:29,581
+...hasta llegar a los 1.420 MHz,
+
+905
+01:03:29,619 --> 01:03:33,455
+y la intensifican ahí,
+para llamar nuestra atención.
+
+906
+01:03:34,056 --> 01:03:36,425
+¿Qué utiliza 1.400 MHz?
+
+907
+01:03:38,093 --> 01:03:41,764
+- Sistemas de telemetría inalámbrica.
+- Hospitales.
+
+908
+01:03:42,097 --> 01:03:44,075
+Cualquier hospital incluso
+remotamente cerca del Aeropuerto...
+
+909
+01:03:44,099 --> 01:03:46,001
+...se habría vuelto
+completamente loco.
+
+910
+01:03:49,171 --> 01:03:53,402
+<i>Santa Isabel.
+Hola, soy el doctor Edison.</i>
+
+911
+01:03:53,442 --> 01:03:56,073
+Del Centro Médico de la
+Universidad de Cincinnati.
+
+912
+01:03:56,111 --> 01:03:59,610
+Nos preguntábamos si habían tenido
+recientemente algún problema...
+
+913
+01:03:59,648 --> 01:04:02,678
+...con sus sistemas de
+telemetría inalámbricos.
+
+914
+01:04:02,718 --> 01:04:05,520
+<i>Sí, creo que sí. La semana pasada.</i>
+
+915
+01:04:05,788 --> 01:04:07,990
+<i>Tuvimos que enviar
+pacientes a Edgewood.</i>
+
+916
+01:04:09,090 --> 01:04:12,026
+Lo único que no sabemos
+son estás dos líneas.
+
+917
+01:04:12,126 --> 01:04:17,432
+9.433 veces 38 y 9.433 veces 22.
+
+918
+01:04:19,367 --> 01:04:22,971
+Tal vez son patrones de aterrizaje,
+o tal vez sean coordenadas.
+
+919
+01:04:23,438 --> 01:04:26,536
+207.526 metros Norte.
+
+920
+01:04:26,574 --> 01:04:28,404
+¿Cómo sabrían lo que es un metro?
+
+921
+01:04:28,443 --> 01:04:30,845
+O un pie, o lo que sea.
+
+922
+01:04:31,045 --> 01:04:32,355
+Tal vez ni siquiera
+sea el Norte y el Este.
+
+923
+01:04:32,379 --> 01:04:33,508
+Tal vez sea al Oeste y al Sur.
+
+924
+01:04:33,581 --> 01:04:37,521
+Bueno, las ecuaciones deben leerse de
+izquierda a derecha y de abajo hacia arriba,
+
+925
+01:04:37,618 --> 01:04:39,720
+y así tendría sentido que...
+
+926
+01:04:40,253 --> 01:04:43,457
+...las coordenadas pudieran ser
+ascendentes y repetitivas.
+
+927
+01:04:45,058 --> 01:04:47,793
+Pero, creo que necesitas
+hablar con un físico...
+
+928
+01:04:48,795 --> 01:04:50,792
+...o un astrofísico.
+
+929
+01:04:50,831 --> 01:04:52,665
+Podría recomendarte a un par.
+
+930
+01:04:54,701 --> 01:04:56,534
+¿Qué? Profesora.
+
+931
+01:04:56,637 --> 01:04:59,701
+Sé que crees que si miramos
+esa señal el tiempo suficiente,
+
+932
+01:04:59,740 --> 01:05:01,435
+que algo va a encajar,
+
+933
+01:05:01,474 --> 01:05:03,074
+pero no puedes forzarlo.
+
+934
+01:05:03,509 --> 01:05:06,073
+Y ciertamente no soy la persona...
+
+935
+01:05:06,112 --> 01:05:08,014
+...que va a ayudarte a descifrarla.
+
+936
+01:05:08,180 --> 01:05:11,374
+Quiero decir, ¿Matemáticas,
+Ciencia, Física?
+
+937
+01:05:11,376 --> 01:05:13,119
+Es un juego de jóvenes.
+
+938
+01:05:14,487 --> 01:05:16,588
+Riemann. Galois.
+
+939
+01:05:18,457 --> 01:05:19,752
+Einstein.
+
+940
+01:05:19,792 --> 01:05:23,162
+Eugène Ehrhart tenía
+60 años cuando se doctoró.
+
+941
+01:05:24,162 --> 01:05:25,764
+¿El polinomio de Ehrhart?
+
+942
+01:05:26,598 --> 01:05:28,832
+Yitang Zhang, tenía 57 años...
+
+943
+01:05:29,334 --> 01:05:31,431
+...cuando probó que había
+un número infinito...
+
+944
+01:05:31,469 --> 01:05:34,068
+...de pares consecutivos de primos...
+
+945
+01:05:34,106 --> 01:05:36,336
+...que estaban separados
+por menos de 70 millones.
+
+946
+01:05:36,374 --> 01:05:37,669
+Dos ejemplos.
+
+947
+01:05:37,709 --> 01:05:41,074
+Schrodinger. Fröhlich. Smale.
+
+948
+01:05:41,112 --> 01:05:43,948
+¡Está bien! Está bien.
+
+949
+01:05:46,350 --> 01:05:47,751
+Pero te digo...
+
+950
+01:05:49,253 --> 01:05:50,721
+...no puedes forzarlo.
+
+951
+01:05:57,728 --> 01:06:00,998
+Y a veces, te quedas atascado.
+
+952
+01:06:13,509 --> 01:06:15,079
+Conozco esa mirada.
+
+953
+01:06:18,648 --> 01:06:19,916
+De acuerdo.
+
+954
+01:06:21,784 --> 01:06:23,085
+Te estoy echando.
+
+955
+01:06:30,793 --> 01:06:35,198
+Nosotros somos sirvientes, en lugar
+de maestros de Matemáticas.
+
+956
+01:06:36,165 --> 01:06:39,768
+Entonces, ¿está diciendo que sólo
+tengo que esperar a que llegue a mí?
+
+957
+01:06:40,169 --> 01:06:42,903
+¿Conoce la definición de
+"nosotros", señor Echevaro?
+
+958
+01:07:02,689 --> 01:07:07,795
+<i>SATÉLITE ESTATAL DE OHIO
+CENTRO DE COMUNICACIONES</i>
+
+959
+01:07:08,969 --> 01:07:10,310
+¡Deténganse!
+
+960
+01:07:13,221 --> 01:07:15,288
+- ¿Qué tenemos?
+- Señor...
+
+961
+01:07:18,740 --> 01:07:20,640
+Muy bien, déjenlos pasar.
+
+962
+01:07:20,975 --> 01:07:22,332
+Abriendo.
+
+963
+01:07:22,333 --> 01:07:30,017
+<i>QUEDAN 14 HORAS</i>
+
+964
+01:08:08,788 --> 01:08:12,224
+Tenemos que estar recogiendo todos
+los canales del Estado ahora mismo.
+
+965
+01:09:19,555 --> 01:09:20,889
+Buenas tardes.
+
+966
+01:09:47,115 --> 01:09:52,320
+Capítulo cuatro.
+Valores propios y vectores propios.
+
+967
+01:09:54,521 --> 01:09:58,259
+Ahora,
+sí tenemos una matriz cuadrada "A"...
+
+968
+01:09:58,425 --> 01:10:00,754
+...que representa una
+transformación lineal,
+
+969
+01:10:00,794 --> 01:10:03,658
+entonces esta matriz
+que multiplica el vector...
+
+970
+01:10:03,697 --> 01:10:08,802
+...es igual a un lambda escalar
+multiplicado por el mismo vector.
+
+971
+01:10:09,069 --> 01:10:11,765
+Ahora,
+la "v" se llama un vector propio,
+
+972
+01:10:11,805 --> 01:10:14,102
+y la lambda se llama
+un valor propio,
+
+973
+01:10:14,140 --> 01:10:15,942
+y este tipo de problemas tienen...
+
+974
+01:10:16,042 --> 01:10:17,906
+...aplicaciones en todo tipo de cosas,
+
+975
+01:10:17,944 --> 01:10:20,045
+como la ingeniería estructural,
+y...
+
+976
+01:10:20,147 --> 01:10:22,915
+...y transiciones de giro
+e Hidrógeno neutro.
+
+977
+01:10:33,760 --> 01:10:36,328
+Y tiene una longitud de
+onda de 21 centímetros.
+
+978
+01:10:40,833 --> 01:10:43,102
+Eso sería significativo, ¿no?
+
+979
+01:10:44,037 --> 01:10:45,237
+¿Derek?
+
+980
+01:10:49,942 --> 01:10:51,170
+Eso no importa.
+
+981
+01:10:51,210 --> 01:10:54,012
+La matriz es doble,
+o la mitad, o lo que sea.
+
+982
+01:10:54,112 --> 01:10:56,314
+Veintiún centímetros.
+
+983
+01:10:58,082 --> 01:11:00,018
+Veintiún centímetros, ¿de qué?
+
+984
+01:11:00,118 --> 01:11:02,220
+La frecuencia del Hidrógeno.
+
+985
+01:11:06,623 --> 01:11:09,553
+La línea espectral
+del Hidrógeno neutro...
+
+986
+01:11:09,593 --> 01:11:12,058
+...tiene una frecuencia de 1.420 MHz...
+
+987
+01:11:12,096 --> 01:11:14,965
+...y una longitud de onda
+de 21 centímetros.
+
+988
+01:11:17,834 --> 01:11:21,438
+Dos líneas, de 38 incrementos al Este.
+
+989
+01:11:22,039 --> 01:11:23,340
+Y 22 al Norte.
+
+990
+01:11:23,975 --> 01:11:26,972
+Y luego multiplicas
+ambas por 9.433.
+
+991
+01:11:27,010 --> 01:11:28,878
+Y luego por 21 centímetros.
+
+992
+01:11:29,746 --> 01:11:32,349
+La longitud de onda es
+la unidad de medida.
+
+993
+01:11:32,748 --> 01:11:34,151
+Si son coordenadas.
+
+994
+01:11:52,736 --> 01:11:55,304
+¿Lee? ¿Lee?
+
+995
+01:12:04,512 --> 01:12:07,082
+Necesito usar tu auto.
+
+996
+01:12:08,083 --> 01:12:10,518
+¿Por favor?
+Sólo tengo una hora hasta las tres.
+
+997
+01:12:14,590 --> 01:12:15,739
+Vete, viejo.
+
+998
+01:12:16,529 --> 01:12:17,946
+Lánzate.
+
+999
+01:12:27,935 --> 01:12:30,338
+- Gracias.
+- Sí.
+
+1000
+01:13:08,141 --> 01:13:12,278
+Nosotros somos sirvientes, en lugar
+de maestros de Matemáticas.
+
+1001
+01:13:12,812 --> 01:13:16,449
+¿Recuerdas cuando te dije que
+9.433 era un número primo?
+
+1002
+01:13:16,615 --> 01:13:17,492
+Sí.
+
+1003
+01:13:17,577 --> 01:13:20,085
+<i>Eso sería significativo, ¿no?</i>
+
+1004
+01:13:20,653 --> 01:13:22,053
+¿Derek?
+
+1005
+01:13:24,589 --> 01:13:26,491
+¿Cómo crees que serían?
+
+1006
+01:16:59,029 --> 01:17:00,564
+Aquí está la llave, señor.
+
+1007
+01:17:07,937 --> 01:17:09,466
+Caballeros,
+¿nos disculpan, por favor?
+
+1008
+01:17:09,506 --> 01:17:11,174
+Sí, señor.
+
+1009
+01:17:14,411 --> 01:17:16,446
+Vamos a quitarte esas.
+
+1010
+01:17:46,974 --> 01:17:49,309
+El avistamiento en el
+CVG no fue el primero.
+
+1011
+01:17:50,245 --> 01:17:51,546
+Hubo otros.
+
+1012
+01:17:52,980 --> 01:17:55,851
+Y cada vez que intentamos
+establecer contacto con ellos...
+
+1013
+01:17:55,882 --> 01:17:59,319
+...usando una variación de la
+señal de Arecibo, fallamos.
+
+1014
+01:18:04,592 --> 01:18:07,327
+Ponen una Constante de
+Estructura Fina en su mensaje...
+
+1015
+01:18:07,893 --> 01:18:10,162
+...para construir un
+lenguaje matemático en común.
+
+1016
+01:18:15,035 --> 01:18:17,904
+No sabía que se podía usar para
+determinar la inteligencia.
+
+1017
+01:18:19,539 --> 01:18:21,268
+En la nueva señal
+que recibimos hoy,
+
+1018
+01:18:21,308 --> 01:18:23,376
+hay 19 decimales.
+
+1019
+01:18:23,442 --> 01:18:25,612
+Sólo podemos medirla hasta 12.
+
+1020
+01:18:26,513 --> 01:18:29,783
+<i>Y esta es mucho más compleja
+que todo lo que hemos visto.</i>
+
+1021
+01:18:30,150 --> 01:18:33,386
+<i>La última era de 14 bits,
+pero ésta es de 42 bits.</i>
+
+1022
+01:18:33,587 --> 01:18:36,050
+<i>Y no sólo está colocada
+en una cuadrícula,</i>
+
+1023
+01:18:36,088 --> 01:18:37,757
+<i>es tridimensional.</i>
+
+1024
+01:18:39,226 --> 01:18:42,489
+Lo que nos dice un par de cosas.
+Una...
+
+1025
+01:18:42,529 --> 01:18:44,730
+Son mucho más listos que nosotros.
+
+1026
+01:18:46,633 --> 01:18:49,902
+Y dos, donde estamos
+tratando de encontrarlos,
+
+1027
+01:18:50,903 --> 01:18:52,871
+podríamos estar
+equivocados por mucho.
+
+1028
+01:18:54,640 --> 01:18:57,337
+En su primera señal, enviaron
+coordenadas bidimensionales...
+
+1029
+01:18:57,375 --> 01:18:58,571
+...de aquí en la Tierra.
+
+1030
+01:25:24,690 --> 01:25:26,519
+En esta nueva señal,
+creo que enviaron...
+
+1031
+01:25:26,557 --> 01:25:28,894
+Coordenadas tridimensionales
+en el espacio.
+
+1032
+01:25:29,962 --> 01:25:34,025
+Bueno, el enfoque de la
+investigación ahora no es que cambie...
+
+1033
+01:25:34,065 --> 01:25:38,768
+...por todo el Universo,
+sino que cambia con el tiempo.
+
+1034
+01:25:43,241 --> 01:25:47,344
+De acuerdo, así que tenemos que encontrar
+una forma más precisa de medir la FSC.
+
+1035
+01:25:49,579 --> 01:25:53,349
+Lo que significa desarrollar
+nuevas tecnologías, nuevas teorías.
+
+1036
+01:25:54,552 --> 01:25:58,621
+Y eso podría tomar
+5 años o 500.
+
+1037
+01:25:59,689 --> 01:26:01,724
+O cinco meses, con tu ayuda.
+
+1038
+01:26:07,062 --> 01:26:09,331
+¿Y entiendes lo que esto significa?
+
+1039
+01:26:18,008 --> 01:26:19,672
+No estamos solos.
+
+1040
+01:26:32,788 --> 01:26:34,865
+<i>Y luego está esa historia de la
+que puede que ya hayan oído hablar.</i>
+
+1041
+01:26:34,901 --> 01:26:37,453
+<i>Los empleados de United Airlines
+que juran que fue algo de otro mundo...</i>
+
+1042
+01:26:37,488 --> 01:26:40,851
+<i>...en los cielos sobre el Aeropuerto
+O'Hare de Chicago el 7 de noviembre,</i>
+
+1043
+01:26:40,887 --> 01:26:43,381
+<i>pero ni la FAA,
+ni su propio empleador,</i>
+
+1044
+01:26:43,415 --> 01:26:44,985
+<i>parecen estar tomándolos en serio.</i>
+
+1045
+01:26:45,020 --> 01:26:47,436
+<i>El Chicago Tribune, ha entrevistado
+a varias personas anónimamente,</i>
+
+1046
+01:26:47,470 --> 01:26:50,694
+<i>incluyendo trabajadores de mantenimiento,
+encargados de equipajes y pilotos,</i>
+
+1047
+01:26:50,729 --> 01:26:54,578
+<i>los que han descrito un objeto
+gris oscuro, parecido a un platillo.</i>
+
+1048
+01:26:54,613 --> 01:26:57,023
+<i>Que flotaba bajo, sobre el Pasillo C...</i>
+
+1049
+01:26:57,099 --> 01:26:59,444
+<i>...de la terminal de United Airlines,
+justo antes del atardecer.</i>
+
+1050
+01:26:59,478 --> 01:27:00,795
+<i>Antes de que se disparara al cielo.</i>
+
+1051
+01:27:00,831 --> 01:27:02,262
+<i>Algunos dicen que
+se movió muy rápido,</i>
+
+1052
+01:27:02,298 --> 01:27:04,303
+<i>que literalmente dejó un
+agujero en las nubes.</i>
+
+1053
+01:27:04,337 --> 01:27:06,846
+<i>United Airlines afirma que no
+tuvieron registro del avistamiento,</i>
+
+1054
+01:27:06,881 --> 01:27:09,025
+<i>a pesar de que los empleados
+dicen que rellenaron los informes.</i>
+
+1055
+01:27:09,189 --> 01:27:11,505
+<i>La FAA inicialmente
+le dijo a el Tribune...</i>
+
+1056
+01:27:11,539 --> 01:27:13,760
+<i>...que tampoco tenía
+información sobre un OVNI.</i>
+
+1057
+01:27:13,828 --> 01:27:16,123
+<i>Luego, después de que los
+periódicos llenaron el papeleo bajo...</i>
+
+1058
+01:27:16,158 --> 01:27:19,289
+<i>...la Ley de Libertad de Información,
+la FAA descubrió una llamada de...</i>
+
+1059
+01:27:19,323 --> 01:27:22,546
+<i>...el supervisor de United Airlines a
+la Torre de control del Aeropuerto...</i>
+
+1060
+01:27:22,582 --> 01:27:25,054
+<i>...preguntando si el
+objeto estaba en el radar.</i>
+
+1061
+01:27:25,188 --> 01:27:26,989
+<i>Y ahora, la Agencia ha concluido...</i>
+
+1062
+01:27:27,024 --> 01:27:29,317
+<i>...que y cito,
+"fue un fenómeno meteorológico".</i>
+
+1063
+01:27:29,352 --> 01:27:31,960
+<i>Y considera a esto
+como a un caso cerrado...</i>
+
+1064
+01:28:34,790 --> 01:28:44,790
+<i>UFO (2018)
+TaMaBin</i>
