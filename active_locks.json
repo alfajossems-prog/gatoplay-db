@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_250670_s03e01": {
-      "node": "vps",
-      "title": "Maxton Hall: Un mundo entre nosotros",
-      "ts": 1798869819,
-      "ttl": 7200,
-      "at": "2027-01-02T06:03:39Z"
-    },
     "tmdb_250670_s03e02": {
       "node": "vps",
       "title": "Maxton Hall: Un mundo entre nosotros",
