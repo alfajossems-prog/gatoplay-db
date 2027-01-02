@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_654895": {
-      "node": "vps",
-      "title": "Corriendo hacia tí",
-      "ts": 1798889854,
-      "ttl": 7200,
-      "at": "2027-01-02T11:37:35Z"
-    },
     "tmdb_655363": {
       "node": "vps",
       "title": "Post Mortem",
