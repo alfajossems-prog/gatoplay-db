@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_666219": {
-      "node": "vps",
-      "title": "Héroe de la libertad",
-      "ts": 1798882249,
-      "ttl": 7200,
-      "at": "2027-01-02T09:30:49Z"
-    },
     "tmdb_668346": {
       "node": "vps",
       "title": "El Rezador",
