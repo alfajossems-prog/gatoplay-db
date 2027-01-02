@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_665899": {
-      "node": "vps",
-      "title": "Invisibles",
-      "ts": 1798883220,
-      "ttl": 7200,
-      "at": "2027-01-02T09:47:00Z"
-    },
     "tmdb_667739": {
       "node": "vps",
       "title": "El hombre de Toronto",
