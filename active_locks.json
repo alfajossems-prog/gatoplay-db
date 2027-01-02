@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_653712": {
-      "node": "vps",
-      "title": "El asesinato de dos amantes",
-      "ts": 1798890609,
-      "ttl": 7200,
-      "at": "2027-01-02T11:50:09Z"
-    },
     "tmdb_656796": {
       "node": "vps",
       "title": "Hoy se arregla el mundo",
