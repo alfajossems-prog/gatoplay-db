@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_664031": {
-      "node": "vps",
-      "title": "En el mejor momento",
-      "ts": 1798885975,
-      "ttl": 7200,
-      "at": "2027-01-02T10:32:55Z"
-    },
     "tmdb_664236": {
       "node": "vps",
       "title": "Extintos",
