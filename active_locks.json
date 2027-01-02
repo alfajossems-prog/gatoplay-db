@@ -1,12 +1,5 @@
 {
   "locks": {
-    "tmdb_107113_s01e04": {
-      "node": "vps",
-      "title": "Solo Asesinatos en el Edificio",
-      "ts": 1798854151,
-      "ttl": 7200,
-      "at": "2027-01-02T01:42:31Z"
-    },
     "tmdb_107113_s01e05": {
       "node": "vps",
       "title": "Solo Asesinatos en el Edificio",
